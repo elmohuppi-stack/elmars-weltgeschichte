@@ -699,8 +699,6 @@ Diese Modelle unterscheiden sich in ihren Details, schließen sich aber nicht in
 
 Die Vorstellung einer komplexen afrikanischen Entstehungsgeschichte wird durch die Kombination von Fossilien, Genetik und archäologischen Funden zunehmend gestützt.
 
-smithsonianmag.com+1
-
 ### **Ein bemerkenswerter Fund: Florisbad**
 
 In Südafrika wurde ein ungefähr 260.000 Jahre alter Schädel entdeckt, der ebenfalls eine Mischung unterschiedlicher Merkmale aufweist.
