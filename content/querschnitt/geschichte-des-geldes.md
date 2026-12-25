@@ -55,7 +55,7 @@ Die Geschichte des Geldes ist deshalb auch eine Geschichte der politischen und w
 
 Um diese Entwicklung zu verstehen, müssen wir weit zurückgehen – in eine Zeit, in der es weder Münzen noch Banken, weder Staaten im modernen Sinne noch einheitliche Währungssysteme gab.
 
-### 1. Was ist Geld eigentlich? Die drei grundlegenden Funktionen
+## 1. Was ist Geld eigentlich? Die drei grundlegenden Funktionen
 
 Bevor wir uns der historischen Entwicklung widmen, müssen wir klären, was Geld von anderen wertvollen Gegenständen unterscheidet.
 
@@ -142,7 +142,7 @@ Die Geschichte kennt Muscheln, Vieh, Salz, Getreide, Tee, Tabak, Kupfer, Eisen, 
 
 Entscheidend war nie allein das Material, sondern die gesellschaftliche Übereinkunft über seinen Wert und seine Verwendung.
 
-### 2. Die Ursprünge des Geldes: Mesopotamien und die ersten Hochkulturen
+## 2. Die Ursprünge des Geldes: Mesopotamien und die ersten Hochkulturen
 
 ### 2.1 Die Landwirtschaft verändert die wirtschaftlichen Beziehungen
 
@@ -270,7 +270,7 @@ Die Festlegung bestimmter Preise, Gewichte und Zinsen sollte wirtschaftliche Ver
 
 Die frühe Geldgeschichte ist deshalb von Anfang an eng mit der Entstehung staatlicher Institutionen verbunden.
 
-### 3. Geld vor den Münzen: Die Vielfalt früher Währungssysteme
+## 3. Geld vor den Münzen: Die Vielfalt früher Währungssysteme
 
 Mesopotamien war keineswegs die einzige Region, in der frühe Formen von Geld entstanden.
 
@@ -349,7 +349,7 @@ Das erinnert überraschend stark an moderne digitale Zahlungssysteme.
 
 Auch dort muss nicht zwangsläufig ein Gegenstand bewegt werden. Es genügt, wenn ein verlässliches System den Eigentümer einer wirtschaftlichen Forderung neu verbucht.
 
-### 4. Die Erfindung der Münze: Eine Revolution im antiken Handel
+## 4. Die Erfindung der Münze: Eine Revolution im antiken Handel
 
 ### 4.1 Die ersten Münzen in Lydien
 
@@ -472,7 +472,7 @@ Hier zeigt sich bereits ein Muster, das sich durch die gesamte Geldgeschichte zi
 
 **Ein Staat kann den nominellen Wert seines Geldes festlegen. Er kann aber nicht beliebig bestimmen, wie viel Vertrauen die Menschen tatsächlich in dieses Geld haben.**
 
-### 5. Das Mittelalter: Als Europa seine eigene Geldwirtschaft neu entwickeln musste
+## 5. Das Mittelalter: Als Europa seine eigene Geldwirtschaft neu entwickeln musste
 
 ### 5.1 Nach Rom: Der wirtschaftliche Raum zerfällt
 
@@ -600,7 +600,7 @@ Damit wurde ein grundlegendes Prinzip sichtbar:
 
 Die Geschichte der Banken ist deshalb von Anfang an auch eine Geschichte der Beziehungen zwischen privatem Kapital und staatlicher Herrschaft.
 
-### 6. Die Entstehung des Papiergeldes: China geht Europa um Jahrhunderte voraus
+## 6. Die Entstehung des Papiergeldes: China geht Europa um Jahrhunderte voraus
 
 ### 6.1 Warum Papiergeld überhaupt notwendig wurde
 
@@ -678,7 +678,7 @@ Die Banken und Kaufleute entwickelten zunächst andere Instrumente: Wechselbrief
 
 Erst als größere Bankhäuser und staatliche Finanzinstitutionen entstanden, konnte sich Papiergeld in Europa dauerhaft etablieren.
 
-### 7. Die Entstehung des modernen Bankwesens und die Geburt des Buchgeldes
+## 7. Die Entstehung des modernen Bankwesens und die Geburt des Buchgeldes
 
 ### 7.1 Von den Geldwechslern zu den Banken
 
@@ -784,7 +784,7 @@ Die moderne Geldwirtschaft besteht somit aus mehreren Ebenen:
 
 Das ist ein fundamentaler Unterschied zum klassischen Gold- und Silbermünzensystem.
 
-### 8. Das 18. und 19. Jahrhundert: Papiergeld, Nationalstaaten und der Goldstandard
+## 8. Das 18. und 19. Jahrhundert: Papiergeld, Nationalstaaten und der Goldstandard
 
 ### 8.1 John Law und das Experiment mit dem Papiergeld in Frankreich
 
@@ -908,7 +908,7 @@ Es entstand ein grundlegender Zielkonflikt:
 
 Diese Frage prägt die Geldpolitik bis heute.
 
-### 9. Der Erste Weltkrieg und das Ende der klassischen Goldwährung
+## 9. Der Erste Weltkrieg und das Ende der klassischen Goldwährung
 
 ### 9.1 Der Krieg verändert die Geldordnung
 
@@ -983,7 +983,7 @@ Damit verlor der klassische internationale Goldstandard seine zentrale Stellung.
 
 the UK's central bank+1
 
-### 10. Bretton Woods: Die Geburt der Dollarordnung
+## 10. Bretton Woods: Die Geburt der Dollarordnung
 
 ### 10.1 Eine neue Weltordnung nach dem Zweiten Weltkrieg
 
@@ -1074,7 +1074,7 @@ Das ist ein fundamentaler Wandel gegenüber früheren Geldsystemen.
 
 Geld ist heute in erster Linie eine institutionell geregelte Forderungs- und Zahlungseinheit.
 
-### 11. Die Geschichte der wichtigsten Währungen: Aufstieg und Untergang
+## 11. Die Geschichte der wichtigsten Währungen: Aufstieg und Untergang
 
 Die Geschichte des Geldes ist auch eine Geschichte von Währungen, die ganze Regionen und manchmal die Weltwirtschaft dominierten und später verschwanden.
 
@@ -1191,7 +1191,7 @@ Stattdessen müssen Anpassungen über Löhne, Preise, Produktivität, Kapitalbew
 
 Der Euro ist deshalb nicht nur ein monetäres, sondern auch ein politisches und institutionelles Experiment.
 
-### 12. Alternative Zahlungssysteme: Nicht alles Geld muss eine staatliche Währung sein
+## 12. Alternative Zahlungssysteme: Nicht alles Geld muss eine staatliche Währung sein
 
 Eine besonders interessante Seite der Geldgeschichte ist die Tatsache, dass staatliche Währungen keineswegs immer die einzige Möglichkeit waren, wirtschaftliche Leistungen zu verrechnen.
 
@@ -1379,7 +1379,7 @@ Ein Unternehmen erhält ein Guthaben, das es später bei anderen Teilnehmern des
 
 Damit entsteht ein geschlossenes Verrechnungssystem, das bestimmte Funktionen einer Währung übernimmt.
 
-### 13. Das moderne Geldsystem: Bargeld, Buchgeld und Giralgeld
+## 13. Das moderne Geldsystem: Bargeld, Buchgeld und Giralgeld
 
 Wir kommen nun zu dem Geldsystem, das unseren heutigen Alltag bestimmt.
 
@@ -1478,7 +1478,7 @@ Später kamen mobile Zahlungssysteme hinzu.
 
 Das Grundprinzip blieb allerdings weitgehend dasselbe: Hinter den digitalen Oberflächen stehen Konten, Forderungen, Banken und Zahlungsdienstleister.
 
-### 14. Alternative Geldformen der Gegenwart: Kryptowährungen und digitale Zentralbankwährungen
+## 14. Alternative Geldformen der Gegenwart: Kryptowährungen und digitale Zentralbankwährungen
 
 ### 14.1 Bitcoin: Der Versuch, Geld ohne zentrale Institution zu schaffen
 
@@ -1608,7 +1608,7 @@ Eine Währung, deren Verwendung technisch eingeschränkt werden kann, bietet neu
 
 Hier könnte eine der wichtigsten zukünftigen Veränderungen der Geldgeschichte liegen.
 
-### 15. Warum verschwinden Währungen? Die sieben großen Ursachen
+## 15. Warum verschwinden Währungen? Die sieben großen Ursachen
 
 Wenn wir die Geldgeschichte über mehrere Jahrtausende betrachten, erkennen wir, dass Währungen selten einfach aus der Mode kommen.
 
@@ -1688,7 +1688,7 @@ Das können Gold, ausländische Währungen, Waren oder alternative Verrechnungss
 
 Die Geschichte zeigt: Geld lässt sich nicht allein durch Gesetze stabilisieren. Eine funktionierende Währung benötigt glaubwürdige Institutionen und eine tragfähige wirtschaftliche Grundlage.
 
-### 16. Geld als Instrument politischer Macht
+## 16. Geld als Instrument politischer Macht
 
 Ein besonders wichtiger Aspekt der Geldgeschichte ist die Verbindung zwischen Geld und politischer Macht.
 
@@ -1782,7 +1782,7 @@ Unter anderem können sie sich in ihrer eigenen Währung international verschuld
 
 Das ist ein wichtiger Grund, warum die Zukunft der internationalen Währungsordnung auch geopolitisch so bedeutend ist.
 
-### 17. Was passiert eigentlich mit dem Wert unseres Geldes? Inflation, Deflation und Kaufkraft
+## 17. Was passiert eigentlich mit dem Wert unseres Geldes? Inflation, Deflation und Kaufkraft
 
 [wapbaike.baidu.com](https://wapbaike.baidu.com/tashuo/browse/content?id=8a0f55399cdf22e5f74f8795\&utm_source=chatgpt.com)
 
@@ -1866,7 +1866,7 @@ Allerdings ist auch Gold kein vollkommen stabiler Wertmaßstab. Sein Marktpreis 
 
 Es ist deshalb wichtig, zwischen Gold als historischem Geld, als Reservevermögen und als Anlageobjekt zu unterscheiden.
 
-### 18. Die Zukunft des Geldes: Was wird aus Bargeld, Banken und staatlichen Währungen?
+## 18. Die Zukunft des Geldes: Was wird aus Bargeld, Banken und staatlichen Währungen?
 
 Wir stehen möglicherweise vor einer weiteren grundlegenden Veränderung der Geldgeschichte.
 

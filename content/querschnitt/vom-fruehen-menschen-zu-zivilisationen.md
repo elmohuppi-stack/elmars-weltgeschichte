@@ -35,7 +35,7 @@ Um diese Entwicklung zu verstehen, müssen wir ungefähr 20.000 Jahre zurückgeh
 
 **Eine wichtige Unterscheidung vorweg:** Archäologen sprechen von der Vorgeschichte, solange keine schriftlichen Quellen existieren. Mit den ersten Städten und Staaten beginnt die Frühgeschichte beziehungsweise die frühe Geschichte. Der Übergang vollzog sich regional zu unterschiedlichen Zeiten. In Mesopotamien gibt es bereits im späten 4. Jahrtausend v. Chr. umfangreiche Schriftzeugnisse, während andere Regionen noch lange ohne Schrift auskamen.
 
-### 1. Die Welt vor der Landwirtschaft: Wie lebten die Menschen als Jäger und Sammler?
+## 1. Die Welt vor der Landwirtschaft: Wie lebten die Menschen als Jäger und Sammler?
 
 Um die spätere Revolution zu verstehen, müssen wir uns zunächst von einer verbreiteten Vorstellung lösen: Jäger und Sammler waren keine primitiven Menschen, die ständig auf der Suche nach Nahrung durch eine unwirtliche Welt irrten.
 
@@ -121,7 +121,7 @@ Die Höhlenmalereien von Lascaux und Chauvet, die kleinen Frauenfiguren des Jung
 
 **Die entscheidende Ausgangslage lautet daher:** Als die Landwirtschaft entstand, traf sie nicht auf eine technisch und geistig primitive Menschheit. Sie entwickelte sich aus bereits hochkomplexen Gesellschaften, die über umfangreiches Wissen über Tiere, Pflanzen und ihre Umwelt verfügten.
 
-### 2. Die letzte Eiszeit endet: Warum sich die Lebensbedingungen grundlegend verändern
+## 2. Die letzte Eiszeit endet: Warum sich die Lebensbedingungen grundlegend verändern
 
 [bg.copernicus.org](https://bg.copernicus.org/articles/22/6631/2025/?utm_source=chatgpt.com)
 
@@ -189,7 +189,7 @@ Menschen konnten sie sammeln, transportieren, lagern und verarbeiten.
 
 Damit waren wesentliche Voraussetzungen für eine spätere Landwirtschaft bereits vorhanden.
 
-### 3. Die Natufier: Die ersten Menschen, die teilweise sesshaft wurden, ohne Bauern zu sein
+## 3. Die Natufier: Die ersten Menschen, die teilweise sesshaft wurden, ohne Bauern zu sein
 
 Eine der interessantesten Kulturen des Übergangs war die Natufien-Kultur. Sie existierte ungefähr zwischen 12.500 und 9.500 v. Chr. in der südlichen Levante.
 
@@ -284,7 +284,7 @@ Die Gebäude waren teilweise mit Steinmauern ausgestattet. Es wurden außerdem F
 
 Die Fundstätte zeigt, dass Jäger und Sammler bereits vor der eigentlichen Landwirtschaft in relativ großen und dauerhaft genutzten Siedlungen leben konnten.
 
-### 4. Die eigentliche Revolution: Wie der Mensch begann, Pflanzen anzubauen
+## 4. Die eigentliche Revolution: Wie der Mensch begann, Pflanzen anzubauen
 
 Wann begann die Landwirtschaft?
 
@@ -426,7 +426,7 @@ Damit wurde es möglich, Menschen zu ernähren, die nicht selbst unmittelbar an 
 
 Das sollte später für Handwerker, Händler, Priester, Beamte und Herrscher entscheidend werden.
 
-### 5. Die Domestizierung der Nutztiere: Wie aus Wildtieren Haustiere wurden
+## 5. Die Domestizierung der Nutztiere: Wie aus Wildtieren Haustiere wurden
 
 Die Domestizierung von Tieren war ein weiterer grundlegender Schritt.
 
@@ -571,7 +571,7 @@ Das bedeutet: Die ersten Herdenhalter konnten bereits Tiere kontrollieren, obwoh
 
 PMC+2
 
-### 6. Warum wurden die Menschen überhaupt Bauern? Die große wissenschaftliche Kontroverse
+## 6. Warum wurden die Menschen überhaupt Bauern? Die große wissenschaftliche Kontroverse
 
 [radiomitre.cienradios.com](https://radiomitre.cienradios.com/mitre-y-el-campo/el-adn-revela-los-secretos-de-los-primeros-agricultores/?utm_source=chatgpt.com)
 
@@ -691,7 +691,7 @@ Auch die moderne Forschung betont zunehmend, dass Pflanzenanbau und Domestizieru
 
 Economic Prehistory+2
 
-### 7. Göbekli Tepe: Mussten die Menschen zuerst Bauern werden, um Monumente zu errichten?
+## 7. Göbekli Tepe: Mussten die Menschen zuerst Bauern werden, um Monumente zu errichten?
 
 Eine der faszinierendsten archäologischen Entdeckungen der letzten Jahrzehnte ist Göbekli Tepe im Südosten der heutigen Türkei.
 
@@ -763,7 +763,7 @@ Die ältere Vorstellung, Göbekli Tepe sei ausschließlich ein Tempel gewesen, w
 
 **Die eigentliche Bedeutung:** Monumentale Architektur, komplexe soziale Organisation und symbolische Kultur waren keine exklusiven Errungenschaften der ersten Bauern. Sie existierten bereits in der Übergangszeit.
 
-### 8. Die ersten richtigen Dörfer: Der Mensch wird dauerhaft sesshaft
+## 8. Die ersten richtigen Dörfer: Der Mensch wird dauerhaft sesshaft
 
 Zwischen ungefähr 10.000 und 7.000 v. Chr. entwickelte sich im Nahen Osten eine neue Form menschlicher Siedlung.
 
@@ -866,7 +866,7 @@ Es könnte durchaus Unterschiede bei Einfluss, Besitz und Ansehen gegeben haben.
 
 Die konkrete soziale Organisation bleibt jedoch Gegenstand wissenschaftlicher Diskussion.
 
-### 9. Die Landwirtschaft entsteht nicht nur im Nahen Osten
+## 9. Die Landwirtschaft entsteht nicht nur im Nahen Osten
 
 Eine weitere wichtige Erkenntnis lautet:
 
@@ -963,7 +963,7 @@ Die zeitliche Einordnung einzelner früher Anbauversuche und vollständiger Dome
 
 **Die große Erkenntnis:** Landwirtschaft ist keine Erfindung einer einzelnen Hochkultur. Sie entstand unabhängig in mehreren Weltregionen, weil unterschiedliche Gesellschaften vergleichbare Herausforderungen mit den jeweils verfügbaren Pflanzen und Tieren bewältigten.
 
-### 10. Wie die Landwirtschaft nach Europa kam
+## 10. Wie die Landwirtschaft nach Europa kam
 
 [link3d.de](https://link3d.de/?utm_source=chatgpt.com)
 
@@ -1068,7 +1068,7 @@ Einige Gemeinschaften dürften deshalb zunächst wenig Interesse daran gehabt ha
 
 Die Übernahme der Landwirtschaft war kein automatischer Vorgang.
 
-### 11. Die gesellschaftlichen Folgen: Was veränderte sich durch die Sesshaftigkeit?
+## 11. Die gesellschaftlichen Folgen: Was veränderte sich durch die Sesshaftigkeit?
 
 Die Landwirtschaft war nicht einfach eine neue Methode der Nahrungsbeschaffung.
 
@@ -1200,7 +1200,7 @@ Archäologische Befunde aus dem Neolithikum zeigen sowohl friedliche als auch ge
 
 Es wäre falsch, den Beginn von Krieg und Gewalt erst mit der Landwirtschaft gleichzusetzen. Gewalt gab es schon vorher. Sesshaftigkeit konnte jedoch die wirtschaftlichen Anreize und Folgen von Konflikten verändern.
 
-### 12. Von den Dörfern zu den Städten: Wie entstanden die ersten Zivilisationen?
+## 12. Von den Dörfern zu den Städten: Wie entstanden die ersten Zivilisationen?
 
 [artefacts-berlin.de](https://www.artefacts-berlin.de/?utm_source=chatgpt.com)
 
@@ -1381,7 +1381,7 @@ Die ersten großen Zivilisationen waren damit nicht einfach nur größere Dörfe
 
 Sie verfügten über eine neue Form institutionalisierter Gesellschaft.
 
-### 13. Eine entscheidende Frage: War die Landwirtschaft wirklich ein Fortschritt?
+## 13. Eine entscheidende Frage: War die Landwirtschaft wirklich ein Fortschritt?
 
 Die gesamte Entwicklung wird häufig als Fortschrittsgeschichte erzählt:
 
@@ -1421,7 +1421,7 @@ Die Gesellschaft wurde zunehmend abhängig von ihrer eigenen Nahrungsproduktion.
 
 Die Rückkehr zu einer vollständig mobilen Lebensweise wurde dadurch immer schwieriger.
 
-### 14. Was wissen wir sicher, was ist umstritten?
+## 14. Was wissen wir sicher, was ist umstritten?
 
 Das ist vielleicht der wichtigste Teil der gesamten Betrachtung. Die Archäologie hat in den vergangenen Jahrzehnten enorme Fortschritte gemacht. Trotzdem gibt es große Wissenslücken.
 
@@ -1492,7 +1492,7 @@ Das lässt sich nicht pauschal beantworten.
 
 Mehr produzierte Nahrung bedeutete nicht automatisch mehr Wohlstand für jeden Einzelnen. Die Ernährung konnte schlechter sein, die Arbeitsbelastung steigen und die soziale Ungleichheit zunehmen.
 
-### 15. Die wichtigsten Entwicklungsschritte auf einer gemeinsamen Zeitleiste
+## 15. Die wichtigsten Entwicklungsschritte auf einer gemeinsamen Zeitleiste
 
 Die folgende Übersicht fasst die wichtigsten Entwicklungen zusammen. Die Zeitangaben sind Näherungswerte. Sie beziehen sich auf die frühesten wichtigen Belege beziehungsweise auf regionale Entwicklungen, nicht auf einen weltweit einheitlichen Beginn.
 
@@ -1534,7 +1534,7 @@ Ungefähre Datierungen, vor Christus
 
     Städte, Verwaltung, politische Institutionen und frühe Schrift in Mesopotamien.
 
-### 16. Der eigentliche historische Zusammenhang: Eine Kette von Veränderungen
+## 16. Der eigentliche historische Zusammenhang: Eine Kette von Veränderungen
 
 Wenn man die gesamte Entwicklung betrachtet, wird deutlich, dass die Entstehung der Zivilisationen nicht das Ergebnis einer einzigen Erfindung war.
 
@@ -1570,7 +1570,7 @@ Verwaltung, Schrift, politische Herrschaft, organisierte Wirtschaft
 
 Diese Abfolge ist ein vereinfachtes Modell. In der Realität verliefen die einzelnen Entwicklungen nicht immer in dieser Reihenfolge und nicht überall gleichzeitig.
 
-### 17. Meine historische Gesamteinschätzung
+## 17. Meine historische Gesamteinschätzung
 
 Aus meiner Sicht sind drei Erkenntnisse besonders wichtig.
 
@@ -1598,7 +1598,7 @@ Die Schrift war dabei nicht der Anfang dieser Entwicklung, sondern eine ihrer sp
 
 Und gerade das ist ein bemerkenswerter Punkt: Die ersten schriftlich dokumentierten Zivilisationen waren bereits das Ergebnis von rund 10.000 Jahren gesellschaftlicher Entwicklung, deren entscheidende Schritte lange vor der Entstehung der Schrift stattgefunden hatten.
 
-### 18. Weiterführende wissenschaftliche Literatur und archäologische Quellen
+## 18. Weiterführende wissenschaftliche Literatur und archäologische Quellen
 
 Wer sich intensiver mit den offenen Fragen beschäftigen möchte, findet hier einige besonders interessante Forschungsarbeiten und Institutionen:
 

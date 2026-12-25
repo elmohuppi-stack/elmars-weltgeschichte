@@ -43,7 +43,7 @@ Und wie entwickelte sich daraus das Versorgungssystem, das wir heute kennen?
 
 Wir werden diese Entwicklung chronologisch verfolgen. Der Schwerpunkt liegt auf dem Alltag gewöhnlicher Menschen – auf Bauern, Handwerkern, Stadtbewohnern, Arbeitern und ihren Familien. Dabei betrachten wir sowohl Europa als auch den Nahen Osten, denn gerade dort entstanden einige der ältesten städtischen Märkte und Handelsstrukturen der Menschheitsgeschichte.
 
-### 1. Die Welt vor den Geschäften: Ernährung und Selbstversorgung in der frühen Landwirtschaft (1000–1000 v. Chr.)
+## 1. Die Welt vor den Geschäften: Ernährung und Selbstversorgung in der frühen Landwirtschaft (1000–1000 v. Chr.)
 
 Um die Geschichte der Lebensmittelversorgung zu verstehen, müssen wir zunächst eine Welt betrachten, in der es noch keine Supermärkte, keine Lebensmittelgeschäfte und nicht einmal ein flächendeckendes Netz professioneller Händler gab.
 
@@ -157,7 +157,7 @@ Getreide wurde häufig als Lohnbestandteil oder Naturalabgabe verwendet. Arbeite
 
 Damit begegnen wir einem Prinzip, das über Jahrtausende eine wichtige Rolle spielen sollte: Die Versorgung mit Nahrung war nicht nur eine Frage des Kaufens, sondern auch der Abgaben, Löhne, Verpflichtungen und sozialen Beziehungen.
 
-### 2. Die griechische Welt: Agora, Bauernmärkte und spezialisierte Händler (800–146 v. Chr.)
+## 2. Die griechische Welt: Agora, Bauernmärkte und spezialisierte Händler (800–146 v. Chr.)
 
 Mit der Entwicklung der griechischen Stadtstaaten entstand eine neue Form städtischen Lebens. Die Bevölkerung konzentrierte sich stärker in Städten, während die landwirtschaftliche Produktion häufig im Umland verblieb.
 
@@ -242,7 +242,7 @@ Die Märkte der griechischen Welt waren dabei keineswegs alle gleich. Neben gro�
 
 Cambridge University Press & Assessment+1
 
-### 3. Das Römische Reich: Eine antike Lebensmittelwirtschaft mit erstaunlich modernen Zügen (146 v. Chr.–500 n. Chr.)
+## 3. Das Römische Reich: Eine antike Lebensmittelwirtschaft mit erstaunlich modernen Zügen (146 v. Chr.–500 n. Chr.)
 
 Die Römer entwickelten eines der umfangreichsten Versorgungssysteme der vorindustriellen Welt.
 
@@ -394,7 +394,7 @@ Ein Gut in einer geeigneten Weinregion konnte beispielsweise Wein für den Fernh
 
 Die ländliche Bevölkerung war somit ebenfalls in Handelsbeziehungen eingebunden.
 
-### 4. Der große Umbruch: Was geschah nach dem Ende des Weströmischen Reiches?
+## 4. Der große Umbruch: Was geschah nach dem Ende des Weströmischen Reiches?
 
 Der Zusammenbruch der weströmischen Herrschaft bedeutete nicht, dass plötzlich alle Märkte verschwanden oder niemand mehr Handel betrieb.
 
@@ -490,7 +490,7 @@ Sie waren auf spezialisierte Produzenten und Händler angewiesen.
 
 Das machte die städtische Lebensmittelversorgung zu einem wichtigen Bestandteil der kommunalen Politik.
 
-### 5. Der mittelalterliche Orient: Basare, Souks und eine hochentwickelte städtische Lebensmittelwirtschaft
+## 5. Der mittelalterliche Orient: Basare, Souks und eine hochentwickelte städtische Lebensmittelwirtschaft
 
 Während sich große Teile Westeuropas nach dem Ende der römischen Herrschaft stärker auf lokale Wirtschaftsstrukturen stützten, entwickelten sich die Städte des Nahen Ostens zu bedeutenden Zentren des Handels.
 
@@ -598,7 +598,7 @@ Springer Nature Link
 
 Damit entstand ein interessantes Nebeneinander: Die bäuerliche Selbstversorgung blieb wichtig, während die städtischen Märkte eine hochentwickelte Form der Lebensmittelverteilung darstellten.
 
-### 6. Das europäische Mittelalter: Wochenmärkte, Zünfte und die Entstehung der Lebensmittelgeschäfte (1000–1500)
+## 6. Das europäische Mittelalter: Wochenmärkte, Zünfte und die Entstehung der Lebensmittelgeschäfte (1000–1500)
 
 Ab ungefähr dem 11. Jahrhundert setzte in vielen Teilen Europas eine wirtschaftliche und demografische Expansion ein.
 
@@ -719,7 +719,7 @@ Die Lebensmittelversorgung wurde zu einer der wichtigsten Aufgaben städtischer 
 
 Cambridge University Press & Assessment+2
 
-### 7. Die frühe Neuzeit: Krämer, Kolonialwaren und die Entstehung des modernen Ladens (1500–1750)
+## 7. Die frühe Neuzeit: Krämer, Kolonialwaren und die Entstehung des modernen Ladens (1500–1750)
 
 Zwischen dem 16. und 18. Jahrhundert veränderte sich die europäische Lebensmittelwirtschaft erneut.
 
@@ -817,7 +817,7 @@ Gleichzeitig blieb sie stark von den Jahreszeiten und den Ernteergebnissen abhä
 
 Ein schlechter Sommer konnte noch immer eine regionale Versorgungskrise auslösen.
 
-### 8. Das 19. Jahrhundert: Die industrielle Revolution verändert die Lebensmittelversorgung grundlegend
+## 8. Das 19. Jahrhundert: Die industrielle Revolution verändert die Lebensmittelversorgung grundlegend
 
 Das 19. Jahrhundert ist vermutlich die wichtigste Umbruchphase in der gesamten Geschichte der modernen Lebensmittelversorgung.
 
@@ -1007,7 +1007,7 @@ Die Verbraucher kauften nicht mehr nur eine Ware beim lokalen Händler, sondern 
 
 Das war ein wichtiger Schritt in Richtung moderner Konsumgesellschaft.
 
-### 9. Das frühe 20. Jahrhundert: Vom Kolonialwarenladen zum Selbstbedienungsgeschäft
+## 9. Das frühe 20. Jahrhundert: Vom Kolonialwarenladen zum Selbstbedienungsgeschäft
 
 Zu Beginn des 20. Jahrhunderts war die Lebensmittelversorgung in europäischen Städten bereits weit entwickelt.
 
@@ -1075,7 +1075,7 @@ Das Prinzip entwickelte sich zunächst besonders stark in den Vereinigten Staate
 
 In Europa wurde die Selbstbedienung vor allem nach dem Zweiten Weltkrieg verbreitet.
 
-### 10. Die Nachkriegszeit: Der Supermarkt entsteht und verändert den Alltag (1945–1980)
+## 10. Die Nachkriegszeit: Der Supermarkt entsteht und verändert den Alltag (1945–1980)
 
 Nach dem Zweiten Weltkrieg begann eine neue Epoche der Lebensmittelversorgung.
 
@@ -1185,7 +1185,7 @@ Die Entwicklung des modernen Supermarkts war allerdings kein plötzlicher Austau
 
 OUP Academic+1
 
-### 11. Die Lebensmittelversorgung seit 1980: Globalisierung, Discounter und industrielle Logistik
+## 11. Die Lebensmittelversorgung seit 1980: Globalisierung, Discounter und industrielle Logistik
 
 Seit den 1980er-Jahren hat sich die Lebensmittelversorgung noch einmal erheblich verändert.
 
@@ -1275,7 +1275,7 @@ Andere nutzen Abholstationen oder Lieferdienste.
 
 Der Lebensmittelhandel entwickelt sich damit erneut weiter.
 
-### 12. Der historische Vergleich: Wie kam eine Familie zu ihrem täglichen Essen?
+## 12. Der historische Vergleich: Wie kam eine Familie zu ihrem täglichen Essen?
 
 Um die gewaltige Veränderung wirklich zu verstehen, lohnt sich ein direkter Vergleich.
 
@@ -1331,7 +1331,7 @@ Die entscheidende Entwicklung war die zunehmende Trennung zwischen Lebensmittelp
 
 Der moderne Stadtbewohner hat kaum noch eine unmittelbare Beziehung zu den Menschen, die seine Nahrung herstellen.
 
-### 13. Warum verschwand die Selbstversorgung?
+## 13. Warum verschwand die Selbstversorgung?
 
 Eine interessante Frage ist, warum sich die Selbstversorgung über Jahrhunderte gehalten hat und schließlich in großen Teilen der europäischen Gesellschaft verschwand.
 
@@ -1367,7 +1367,7 @@ Das war wirtschaftlich häufig sinnvoller.
 
 Allerdings entstand dadurch auch eine neue Abhängigkeit: Der Haushalt ist nun darauf angewiesen, jederzeit über ausreichendes Einkommen und funktionierende Versorgungssysteme zu verfügen.
 
-### 14. Was haben wir durch diese Entwicklung gewonnen – und was verloren?
+## 14. Was haben wir durch diese Entwicklung gewonnen – und was verloren?
 
 Die Entwicklung vom Selbstversorgerhaushalt zum modernen Supermarkt war zweifellos eine der großen Veränderungen des materiellen Lebensstandards.
 
@@ -1419,7 +1419,7 @@ Viele Verbraucher wissen heute kaum noch, wann bestimmte Produkte geerntet werde
 
 Der Einkauf ist einfacher geworden, die Produktion dafür unsichtbarer.
 
-### 15. Die Geschichte der Lebensmittelversorgung in einer großen Entwicklungslinie
+## 15. Die Geschichte der Lebensmittelversorgung in einer großen Entwicklungslinie
 
 Wenn wir die vergangenen 3000 Jahre betrachten, erkennen wir fünf große Entwicklungsphasen.
 
@@ -1453,7 +1453,7 @@ Seit der zweiten Hälfte des 20. Jahrhunderts
 
 Selbstbedienung, Handelsketten, Discounter, Kühlketten und internationale Lieferketten ermöglichen eine ganzjährige Versorgung mit einem enormen Sortiment.
 
-### 16. Schlussbetrachtung: Der Supermarkt als Endpunkt einer 3000-jährigen Entwicklung?
+## 16. Schlussbetrachtung: Der Supermarkt als Endpunkt einer 3000-jährigen Entwicklung?
 
 Der Supermarkt ist nicht einfach eine moderne Erfindung, die irgendwann den traditionellen Markt ersetzt hat.
 
