@@ -15,7 +15,7 @@
  */
 import { execFileSync, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { existsSync, globSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { chmodSync, existsSync, globSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
 import { abgleich } from '../src/lib/abgleich.ts';
@@ -178,7 +178,8 @@ for (const a of offen) {
     const { pfad, ...eintrag } = await vertone(a);
     if (lokal) continue;
     // Erst hochladen, dann eintragen: Die Website verweist nie auf eine fehlende Datei.
-    const kopie = spawnSync('rsync', ['-a', '--chmod=D755,F644', '-e', 'ssh -o BatchMode=yes -o ConnectTimeout=10', pfad, `${SERVER}:${ZIEL}/`], { encoding: 'utf8' });
+    chmodSync(pfad, 0o644); // nginx im Container muss die Datei lesen dürfen
+    const kopie = spawnSync('rsync', ['-tp', '-e', 'ssh -o BatchMode=yes -o ConnectTimeout=10', pfad, `${SERVER}:${ZIEL}/`], { encoding: 'utf8' });
     if (kopie.status) throw new Error(`Hochladen fehlgeschlagen: ${kopie.stderr.trim()}`);
     liste[a.slug] = eintrag;
     writeFileSync(LISTE, `${JSON.stringify(Object.fromEntries(Object.entries(liste).sort(([x], [y]) => x.localeCompare(y))), null, 2)}\n`);
