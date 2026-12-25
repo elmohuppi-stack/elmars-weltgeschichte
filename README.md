@@ -8,7 +8,17 @@ Ein wachsendes Geschichtsbuch aus erzählerischen Essays über Menschheitsgeschi
 - `status: idee` kennzeichnet Themen, die noch nicht ausgearbeitet sind.
 - Quellen und Literatur werden im Artikel dokumentiert; eine gemeinsame Bibliografie kann ergänzend unter `sources/` wachsen.
 - Veröffentlichte Artikel sollen überprüfbare Belege, klare Begriffe und kenntlich gemachte Unsicherheiten enthalten.
-- Die Website-Ausgabe kommt später nach `site/`; der konkrete Generator wird gewählt, wenn der Server und sein Veröffentlichungsweg geprüft sind.
+- `status` ist `idee`, `entwurf`, `in-pruefung` oder `veroeffentlicht` (siehe `EDITORIAL_PLAN.md`). Den Text zeigt die Website nur bei `veroeffentlicht`; Entwürfe sind lokal lesbar.
+- Von einem veröffentlichten Artikel erscheinen Entwurf und Quellen; Leitfrage, Arbeitsthese und Prüfpunkte bleiben intern.
+- Die Website (Astro, statisch) liegt in `site/`.
+
+## Website lokal ansehen
+
+```bash
+cd site && npm ci && npm run dev
+```
+
+Die Suche funktioniert nur in der gebauten Fassung (`npm run build && npm run preview`).
 
 ## Erste Artikelideen
 
@@ -22,6 +32,5 @@ Ein wachsendes Geschichtsbuch aus erzählerischen Essays über Menschheitsgeschi
 ## Nächste technische Schritte
 
 1. Artikelideen zu belastbaren Leitfragen und Gliederungen entwickeln.
-2. Git lokal einrichten und danach ein GitHub-Repository verbinden.
-3. Server und vorhandene Webtechnik prüfen.
-4. Einen statischen Seitengenerator samt Vorschau und Veröffentlichungsweg auswählen.
+2. Website live schalten: committen, pushen, dann einmalig `neue-app weltgeschichte` (siehe `platform/NEUE-APP-PUSH-DEPLOY.md`).
+3. Vertonung mit Google-TTS einrichten.

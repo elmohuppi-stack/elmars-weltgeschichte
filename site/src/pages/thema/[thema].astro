@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import Liste from '../../layouts/Liste.astro';
+import { alleArtikel, themaSlug } from '../../lib/artikel';
+
+export async function getStaticPaths() {
+  const artikel = await alleArtikel();
+  const themen = [...new Set(artikel.flatMap((a) => a.data.topics))];
+  return themen.map((thema) => ({
+    params: { thema: themaSlug(thema) },
+    props: { thema, treffer: artikel.filter((a) => a.data.topics.includes(thema)) },
+  }));
+}
+
+const { thema, treffer } = Astro.props;
+---
+<Base title={thema}>
+  <p class="kicker">Thema</p>
+  <h1>{thema}</h1>
+  <Liste artikel={treffer} />
+</Base>

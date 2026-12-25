@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import Liste from '../layouts/Liste.astro';
+import { alleArtikel, bereich, BEREICHE } from '../lib/artikel';
+
+const artikel = await alleArtikel();
+const gruppen = Object.entries(BEREICHE)
+  .map(([ordner, titel]) => ({ titel, artikel: artikel.filter((a) => bereich(a) === ordner) }))
+  .filter((g) => g.artikel.length);
+---
+<Base>
+  <h1>Ein wachsendes Geschichtsbuch</h1>
+  <p class="vorspann">Erzählerische Essays über Menschheitsgeschichte, Ideen und historische Deutungen.</p>
+  {gruppen.map((g) => (
+    <section>
+      <h2>{g.titel}</h2>
+      <Liste artikel={g.artikel} />
+    </section>
+  ))}
+</Base>

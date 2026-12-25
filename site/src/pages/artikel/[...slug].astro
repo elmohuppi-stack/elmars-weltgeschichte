@@ -1,0 +1,61 @@
+---
+import Base from '../../layouts/Base.astro';
+import Liste from '../../layouts/Liste.astro';
+import { alleArtikel, artikelHtml, bereich, leitfrage, themaSlug, BEREICHE, FASSUNG, STATUS } from '../../lib/artikel';
+
+export async function getStaticPaths() {
+  const artikel = await alleArtikel();
+  return artikel.map((a) => {
+    const gemeinsam = (b: typeof a) => b.data.topics.filter((t) => a.data.topics.includes(t)).length;
+    const familie = a.data.topic ? artikel.filter((b) => b !== a && b.data.topic === a.data.topic) : [];
+    const verwandt = artikel.filter((b) => b !== a && !familie.includes(b) && gemeinsam(b)).sort((x, y) => gemeinsam(y) - gemeinsam(x)).slice(0, 3);
+    return { params: { slug: a.id }, props: { a, familie, verwandt } };
+  });
+}
+
+const { a, familie, verwandt } = Astro.props;
+const fertig = a.data.status === 'veroeffentlicht';
+// Lokal (npm run dev) sind auch Entwürfe lesbar, veröffentlicht nur freigegebene Texte.
+const zeigeText = fertig || (import.meta.env.DEV && a.data.status !== 'idee');
+---
+<Base title={a.data.title} description={a.data.summary}>
+  <article data-pagefind-body>
+    <p class="kicker" data-pagefind-ignore>{BEREICHE[bereich(a)]}{a.data.edition && ` · ${FASSUNG[a.data.edition]}`}{!fertig && <span class="marke-status">{STATUS[a.data.status]}</span>}</p>
+    <h1>{a.data.title}</h1>
+    <p class="vorspann">{a.data.summary}</p>
+
+    {zeigeText && a.data.audio && (
+      <figure data-pagefind-ignore>
+        <audio controls preload="none" src={`/audio/${a.data.audio}`}></audio>
+        <figcaption>Vorgelesen von einer KI-Stimme</figcaption>
+      </figure>
+    )}
+
+    {zeigeText ? (
+      <div class="text" set:html={artikelHtml(a)} />
+    ) : (
+      <div class="hinweis">
+        <p><strong>Dieser Artikel ist noch nicht veröffentlicht.</strong></p>
+        <Fragment set:html={leitfrage(a)} />
+      </div>
+    )}
+  </article>
+
+  <p class="themen">
+    {a.data.topics.map((t) => <a href={`/thema/${themaSlug(t)}/`}>{t}</a>)}
+  </p>
+
+  {familie.length > 0 && (
+    <section>
+      <h2>Mehr zu diesem Thema</h2>
+      <Liste artikel={familie} />
+    </section>
+  )}
+
+  {verwandt.length > 0 && (
+    <section>
+      <h2>Verwandte Artikel</h2>
+      <Liste artikel={verwandt} />
+    </section>
+  )}
+</Base>

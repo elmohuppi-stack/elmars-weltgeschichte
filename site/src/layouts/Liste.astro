@@ -1,0 +1,13 @@
+---
+import { link, STATUS, type Artikel } from '../lib/artikel';
+interface Props { artikel: Artikel[] }
+---
+<ul class="liste">
+  {Astro.props.artikel.map((a) => (
+    <li>
+      <a href={link(a)}>{a.data.title}</a>
+      {STATUS[a.data.status] && <span class="marke-status">{STATUS[a.data.status]}</span>}
+      <p>{a.data.summary}</p>
+    </li>
+  ))}
+</ul>

@@ -1,3 +1,3 @@
-# Website-Ausgabe
+# Website
 
-Vorgesehen für die erzeugte Website. Der Generator und der genaue Veröffentlichungsweg werden festgelegt, nachdem der Server geprüft wurde.
+Statische Astro-Seite, liest die Artikel aus `../content`. Befehle stehen in der README im Hauptverzeichnis.
