@@ -508,7 +508,9 @@ Lange Zeit wurde die Clovis-Kultur als älteste gesicherte amerikanische Kultur 
 
 ### 12.3 Die älteren Funde von Monte Verde
 
-In Chile wurde eine Fundstelle namens Monte Verde entdeckt. Sie enthält archäologische Spuren, die ungefähr 14.500 Jahre alt sind. Damit waren Menschen bereits weit im Süden Amerikas, bevor die klassische Clovis-Kultur entstand. Das war ein entscheidender Durchbruch.
+In Chile wurde eine Fundstelle namens Monte Verde entdeckt. Sie enthält archäologische Spuren, die ungefähr 14.500 Jahre alt sind. Damit wären Menschen bereits weit im Süden Amerikas gewesen, bevor die klassische Clovis-Kultur entstand. Lange galt der Fund deshalb als entscheidender Durchbruch.
+
+Dieses Alter ist heute umstritten. 2026 kam ein Forscherteam zu dem Ergebnis, die Fundschicht sei [erst 4.200 bis 8.200 Jahre alt](https://www.livescience.com/archaeology/americas/monte-verde-one-of-the-earliest-indigenous-sites-in-south-america-is-much-younger-than-thought-study-claims-but-others-call-it-egregiously-poor-geological-work). Der Ausgräber Tom Dillehay und andere widersprechen scharf, und der Streit ist offen. Eine Besiedlung vor der Clovis-Zeit stützt sich aber auch auf andere Funde. Mehr dazu im Artikel [Amerika vor Kolumbus](/artikel/amerika-vor-kolumbus/).
 
 ### 12.4 Die Fußabdrücke von White Sands
 

@@ -433,6 +433,6 @@ Verlinkt sind Untersuchungen zu einzelnen Befunden und Streitfragen. Daten, Bev�
 
 # Prüfpunkte
 
-- Monte Verde: Verlauf der Debatte nach Oktober 2026 verfolgen, auch im Artikel über die Ausbreitung des Menschen.
+- Monte Verde: Verlauf der Debatte nach Oktober 2026 verfolgen, dann auch im Artikel über die Ausbreitung des Menschen nachtragen.
 - Bevölkerungszahlen (Cahokia, Teotihuacán, Tenochtitlán, Inkareich) einzeln belegen.
 - Die ursprünglich angegebenen Oxford-Verweise ließen sich nicht prüfen und wurden weggelassen.
