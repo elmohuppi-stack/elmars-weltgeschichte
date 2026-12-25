@@ -10,7 +10,7 @@ Ein wachsendes Geschichtsbuch aus erzählerischen Essays über Menschheitsgeschi
 - Veröffentlichte Artikel sollen überprüfbare Belege, klare Begriffe und kenntlich gemachte Unsicherheiten enthalten.
 - `status` ist `idee`, `entwurf`, `in-pruefung` oder `veroeffentlicht` (siehe `EDITORIAL_PLAN.md`). Den Text zeigt die Website nur bei `veroeffentlicht`; Entwürfe sind lokal lesbar.
 - Von einem veröffentlichten Artikel erscheinen Entwurf und Quellen; Leitfrage, Arbeitsthese und Prüfpunkte bleiben intern.
-- Die Website (Astro, statisch) liegt in `site/`.
+- Die Website (Astro, statisch) liegt in `site/`. Jeder Push auf `main` geht live unter https://weltgeschichte.elmarhepp.de; Aufbau und Deployment beschreibt [TECHNIK.md](TECHNIK.md).
 
 ## Website lokal ansehen
 
@@ -32,5 +32,4 @@ Die Suche funktioniert nur in der gebauten Fassung (`npm run build && npm run pr
 ## Nächste technische Schritte
 
 1. Artikelideen zu belastbaren Leitfragen und Gliederungen entwickeln.
-2. Website live schalten: committen, pushen, dann einmalig `neue-app weltgeschichte` (siehe `platform/NEUE-APP-PUSH-DEPLOY.md`).
-3. Vertonung mit Google-TTS einrichten.
+2. Vertonung mit Google-TTS einrichten.
