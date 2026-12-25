@@ -1,7 +1,7 @@
 ---
 title: "Wie unsere Zeit eingeteilt wurde: Kalender, Tage und Uhren"
 slug: "kalender-und-zeitmessung"
-status: idee
+status: entwurf
 summary: "Eine Reise durch die Geschichte der Kalender und der Einteilung von Zeit – von frühen Beobachtungen des Himmels bis zu Stunden, Minuten und Sekunden."
 epoch: ["Antike", "Mittelalter", "Neuzeit"]
 topics: ["Kalender", "Astronomie", "Zeitmessung", "Babylonien", "Ägypten", "Rom"]
@@ -21,7 +21,7 @@ Sonnen- und Mondbeobachtung; frühe Kalender; babylonische Zahlensysteme und Zei
 
 # Entwurf
 
-Noch nicht begonnen.
+- [Lange Fassung: Wie die Menschheit die Zeit erfand](kalender-und-zeitmessung-lang.md)
 
 # Quellen und weiterführende Literatur
 

@@ -24,6 +24,7 @@ Die Suche funktioniert nur in der gebauten Fassung (`npm run build && npm run pr
 
 - [Menschwerdung: drei Millionen Jahre bis zur Geschichte](content/epochen/vor-und-fruehgeschichte/menschwerdung-drei-millionen-jahre.md)
 - [Wie unsere Zeit eingeteilt wurde](content/querschnitt/kalender-und-zeitmessung.md)
+- [Wie die Menschheit die Zeit erfand – lange Fassung](content/querschnitt/kalender-und-zeitmessung-lang.md)
 - [Griechenland als Kristallisationspunkt](content/epochen/antike/griechenland-kristallisationspunkt.md)
 - [Rom: Reich, Recht und Infrastruktur](content/epochen/antike/rom-reich-recht-infrastruktur.md)
 - [Der amerikanische Bürgerkrieg: bekannte und unbekannte Seiten](content/epochen/neuzeit/amerikanischer-buergerkrieg.md)
