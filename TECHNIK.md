@@ -23,7 +23,7 @@ content/**/*.md  →  Commit und Push auf main  →  GitHub Actions  →  Server
 - `content/epochen/neuzeit/`
 - `content/querschnitt/`
 
-Andere Ordner lassen den Build scheitern. Eine neue Epoche muss zuerst in `site/src/lib/artikel.ts` unter `BEREICHE` eingetragen werden.
+Andere Ordner lassen den Build scheitern. Eine neue Epoche muss zuerst in `site/src/lib/struktur.ts` eingetragen werden.
 
 **2. Aufbau einhalten:**
 
@@ -33,10 +33,13 @@ title: "Rom: Reich, Recht und Infrastruktur"
 slug: "rom-kurz"
 status: entwurf
 summary: "Ein bis zwei Sätze für Übersichten und Suchmaschinen."
-epoch: ["Antike"]
-topics: ["Rom", "Recht"]
 topic: "rom"
 edition: "kurz"
+topics: ["Rom", "Recht"]
+von: -753
+bis: 476
+region: ["Europa"]
+updated: 2026-12-25
 ---
 
 # Leitfrage
@@ -56,23 +59,36 @@ Weiterer Text.
 - Autor: Titel. Ort Jahr.
 ```
 
+### Themenfamilien
+
+Die Website ordnet alles in vier Ebenen: **Epoche → Abschnitt → Thema → Artikel**. Übersichten zeigen Themen, nicht einzelne Artikel, damit sie auch bei Hunderten Texten lesbar bleiben.
+
+- Artikel mit derselben `topic`-ID bilden ein Thema. Fehlt `topic`, gilt der Name des Themenordners.
+- Ab zwei Artikeln entsteht automatisch die Themenseite `/thema/<topic>/`. Eine optionale `index.md` im Themenordner liefert ihr Titel, Zusammenfassung und Einleitung.
+- Alle Artikel eines Themas müssen in derselben Epoche liegen.
+- Der Abschnitt innerhalb der Epoche (etwa „Das lange 19. Jahrhundert“) ergibt sich aus `von`.
+
 ### Metadaten
 
 | Feld | Pflicht | Bedeutung |
 |---|---|---|
 | `title` | ja | Titel, in Anführungszeichen |
 | `status` | ja | genau `idee`, `entwurf`, `in-pruefung` oder `veroeffentlicht` |
-| `slug` | empfohlen | Adresse `/artikel/<slug>/`; nur a–z, 0–9 und `-`, im ganzen Projekt eindeutig, nach Veröffentlichung nicht mehr ändern |
+| `slug` | empfohlen | Adresse `/artikel/<slug>/`; ohne Angabe Ordner- und Dateiname (`rom/kurz.md` → `rom-kurz`); nur a–z, 0–9 und `-`, im ganzen Projekt eindeutig, nach Veröffentlichung nicht mehr ändern |
 | `summary` | empfohlen | Kurzbeschreibung |
-| `topics` | empfohlen | Liste von Schlagworten; erzeugt Themenseiten und verwandte Artikel. Vorhandene Schreibweisen wiederverwenden |
+| `topics` | empfohlen | Liste von Schlagworten; erzeugt Schlagwortseiten und verwandte Themen. Vorhandene Schreibweisen wiederverwenden |
 | `topic` | nein | gemeinsame ID einer Themenfamilie; verknüpft ihre Fassungen und Perspektiven |
 | `edition` | nein | genau `kurz` oder `lang` |
-| `epoch`, `perspective` | nein | werden gelesen, aber noch nicht angezeigt |
+| `perspective` | nein | Blickwinkel; der Artikel erscheint auf der Themenseite unter „Perspektiven“ |
+| `von`, `bis` | empfohlen | Jahre als ganze Zahl, v. Chr. negativ (`-753`), kein Jahr 0; bestimmen Reihenfolge und Abschnitt. Bei Querschnitten weglassen |
+| `region` | empfohlen | Liste aus `Welt`, `Europa`, `Vorderer Orient`, `Asien`, `Afrika`, `Amerika`, `Ozeanien` |
+| `related` | nein | Liste von `slug`s oder `topic`-IDs, die unter „Verwandte Themen“ zuerst stehen |
+| `updated` | empfohlen | Datum `JJJJ-MM-TT`; steuert „Neu zu lesen“ auf der Startseite |
 | `audio` | nein | noch nicht verwenden, die Vertonung ist noch nicht eingerichtet |
 
-Nicht verwendete optionale Felder ganz weglassen, nicht leer lassen.
+Leere optionale Felder sind erlaubt und gelten als nicht gesetzt. Andere Felder werden ignoriert.
 
-**Achtung bei `slug`:** Haben zwei Dateien denselben `slug`, verschwindet einer der Artikel ohne Build-Fehler von der Website. Vor dem Anlegen prüfen: `grep -rh "^slug:" content | sort | uniq -d` darf nichts ausgeben.
+Der Build bricht mit einer Meldung ab bei doppeltem `slug`, unbekanntem Status, Ordner oder Region und wenn `von` nach `bis` liegt.
 
 ### Was auf der Website erscheint
 
@@ -88,8 +104,8 @@ Nicht verwendete optionale Felder ganz weglassen, nicht leer lassen.
 Die Website ist eine statische [Astro](https://astro.build)-Seite in `site/`. `npm run build` macht Folgendes:
 
 1. Astro liest alle Dateien aus `content/` und prüft die Metadaten (`site/src/content.config.ts`).
-2. `site/src/lib/artikel.ts` entfernt interne Abschnitte und wandelt den Rest in HTML um.
-3. Die Vorlagen in `site/src/pages/` erzeugen Startseite, Artikelseiten und Themenseiten.
+2. `site/src/lib/artikel.ts` bildet die Themen, `site/src/lib/text.ts` entfernt interne Abschnitte und wandelt den Rest in HTML um.
+3. Die Vorlagen in `site/src/pages/` erzeugen Startseite, Epochen, Themen, Artikel, Verzeichnis und Schlagworte.
 4. Pagefind erstellt den Suchindex.
 
 Das Ergebnis liegt in `site/dist/` und wird nicht committet.

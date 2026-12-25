@@ -3,8 +3,14 @@ title: ""
 slug: ""
 status: idee
 summary: ""
-epoch: []
+topic: ""
+edition: ""
+perspective: ""
 topics: []
+von:
+bis:
+region: []
+related: []
 created: ""
 updated: ""
 ---

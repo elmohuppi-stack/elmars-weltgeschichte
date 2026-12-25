@@ -2,10 +2,12 @@
 import Base from '../layouts/Base.astro';
 ---
 <Base title="Suche">
+  <div class="innen schmal">
   <h1>Suche</h1>
-  <input id="suchfeld" type="search" placeholder="Wonach suchst du?" aria-label="Suchbegriff" autofocus />
+  <input id="suchfeld" type="search" aria-label="In allen Artikeln suchen" autofocus />
   <p id="suchstatus" role="status"></p>
-  <ul id="treffer" class="liste"></ul>
+  <ul id="treffer" class="fassungen"></ul>
+  </div>
   <script>
     const feld = document.querySelector<HTMLInputElement>('#suchfeld')!;
     const status = document.querySelector<HTMLElement>('#suchstatus')!;
@@ -31,7 +33,7 @@ import Base from '../layouts/Base.astro';
       status.textContent = daten.length ? '' : 'Nichts gefunden.';
       liste.replaceChildren(...daten.map((d) => {
         const li = document.createElement('li');
-        const a = Object.assign(document.createElement('a'), { href: d.url, textContent: d.meta.title });
+        const a = Object.assign(document.createElement('a'), { href: d.url, textContent: d.meta.title, className: 'titel' });
         const p = document.createElement('p');
         p.innerHTML = d.excerpt; // von pagefind maskiert, nur <mark> ist Markup
         li.append(a, p);

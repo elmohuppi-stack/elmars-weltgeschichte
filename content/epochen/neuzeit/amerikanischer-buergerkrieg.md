@@ -5,6 +5,10 @@ status: idee
 summary: "Ein essayistischer Überblick über Ursachen, Verlauf und Folgen des amerikanischen Bürgerkriegs, einschließlich weniger sichtbarer Perspektiven und Erinnerungskämpfe."
 epoch: ["19. Jahrhundert"]
 topics: ["USA", "Bürgerkrieg", "Sklaverei", "Emanzipation", "Erinnerung"]
+topic: "amerikanischer-buergerkrieg"
+von: 1861
+bis: 1865
+region: ["Amerika"]
 created: ""
 updated: ""
 ---

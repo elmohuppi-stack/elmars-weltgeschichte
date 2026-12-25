@@ -5,6 +5,10 @@ status: idee
 summary: "Ein weiter Überblick über die Entwicklungslinien, die zur Entstehung des modernen Menschen und schließlich zur schriftlich überlieferten Geschichte führten."
 epoch: ["Vor- und Frühgeschichte"]
 topics: ["Evolution", "Menschwerdung", "Sprache", "Werkzeuge", "Schrift"]
+topic: "menschwerdung"
+von: -3000000
+bis: -3200
+region: ["Welt"]
 created: ""
 updated: ""
 ---

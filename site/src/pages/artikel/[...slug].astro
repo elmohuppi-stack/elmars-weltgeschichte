@@ -1,61 +1,85 @@
 ---
 import Base from '../../layouts/Base.astro';
-import Liste from '../../layouts/Liste.astro';
-import { alleArtikel, artikelHtml, bereich, leitfrage, themaSlug, BEREICHE, FASSUNG, STATUS } from '../../lib/artikel';
+import Pfad from '../../komponenten/Pfad.astro';
+import Schlagworte from '../../komponenten/Schlagworte.astro';
+import Themenliste from '../../komponenten/Themenliste.astro';
+import { alleFamilien, artikelLink, istFertig, istLesbar, verwandte, zeitraum, FASSUNG, STATUS } from '../../lib/artikel';
+import { leitfrage, lesetext } from '../../lib/text';
 
 export async function getStaticPaths() {
-  const artikel = await alleArtikel();
-  return artikel.map((a) => {
-    const gemeinsam = (b: typeof a) => b.data.topics.filter((t) => a.data.topics.includes(t)).length;
-    const familie = a.data.topic ? artikel.filter((b) => b !== a && b.data.topic === a.data.topic) : [];
-    const verwandt = artikel.filter((b) => b !== a && !familie.includes(b) && gemeinsam(b)).sort((x, y) => gemeinsam(y) - gemeinsam(x)).slice(0, 3);
-    return { params: { slug: a.id }, props: { a, familie, verwandt } };
+  const alle = await alleFamilien();
+  return alle.flatMap((f) => {
+    // Vor und zurück führt durch die fertigen Themen derselben Epoche.
+    const reihe = alle.filter((g) => g.bereich === f.bereich && (g.fertig || g === f));
+    const i = reihe.indexOf(f);
+    const auch = verwandte(f, alle);
+    return f.artikel.map((a) => ({ params: { slug: a.id }, props: { a, f, auch, davor: reihe[i - 1], danach: reihe[i + 1] } }));
   });
 }
 
-const { a, familie, verwandt } = Astro.props;
-const fertig = a.data.status === 'veroeffentlicht';
-// Lokal (npm run dev) sind auch Entwürfe lesbar, veröffentlicht nur freigegebene Texte.
-const zeigeText = fertig || (import.meta.env.DEV && a.data.status !== 'idee');
+const { a, f, auch, davor, danach } = Astro.props;
+const lesbar = istLesbar(a);
+const { html, kapitel, minuten } = lesetext(a);
+const eigeneSeite = f.link.startsWith('/thema/');
 ---
-<Base title={a.data.title} description={a.data.summary}>
-  <article data-pagefind-body>
-    <p class="kicker" data-pagefind-ignore>{BEREICHE[bereich(a)]}{a.data.edition && ` · ${FASSUNG[a.data.edition]}`}{!fertig && <span class="marke-status">{STATUS[a.data.status]}</span>}</p>
-    <h1>{a.data.title}</h1>
-    <p class="vorspann">{a.data.summary}</p>
+<Base title={a.data.title} description={a.data.summary} epoche={f.bereich.slug}>
+  <div class="innen lesen">
+    <article data-pagefind-body>
+      <Pfad bereich={f.bereich} thema={eigeneSeite ? f : undefined} />
+      <h1>{a.data.title}</h1>
+      <p class="zeitangabe" data-pagefind-ignore>
+        {zeitraum(a.data)}
+        {!istFertig(a) && <span class="status">{STATUS[a.data.status]}</span>}
+      </p>
+      {a.data.summary && <p class="vorspann">{a.data.summary}</p>}
+      <span hidden data-pagefind-filter="epoche">{f.bereich.titel}</span>
 
-    {zeigeText && a.data.audio && (
-      <figure data-pagefind-ignore>
-        <audio controls preload="none" src={`/audio/${a.data.audio}`}></audio>
-        <figcaption>Vorgelesen von einer KI-Stimme</figcaption>
-      </figure>
+      {lesbar && a.data.audio && (
+        <figure data-pagefind-ignore>
+          <audio controls preload="none" src={`/audio/${a.data.audio}`}></audio>
+          <figcaption>Vorgelesen von einer KI-Stimme</figcaption>
+        </figure>
+      )}
+
+      {lesbar ? <div class="text" set:html={html} /> : (
+        <div class="hinweis">
+          <p><strong>Dieser Artikel ist noch nicht erschienen.</strong> Er soll diese Frage beantworten:</p>
+          <Fragment set:html={leitfrage(a)} />
+        </div>
+      )}
+    </article>
+
+    <aside>
+      {lesbar && <p class="dauer">{minuten} Min. Lesezeit</p>}
+      {f.artikel.length > 1 && (
+        <nav aria-label="Texte zu diesem Thema">
+          <h2>Zu diesem Thema</h2>
+          <ul>
+            {f.artikel.map((b) => (
+              <li><a href={artikelLink(b)} aria-current={b === a ? 'page' : undefined}>
+                {b.data.perspective || !b.data.edition ? b.data.title : FASSUNG[b.data.edition]}
+              </a></li>
+            ))}
+          </ul>
+        </nav>
+      )}
+      {lesbar && kapitel.length > 2 && (
+        <nav aria-label="Inhalt des Artikels" class="kapitel">
+          <h2>Inhalt</h2>
+          <ol>{kapitel.map((k) => <li><a href={`#${k.id}`} set:html={k.titel} /></li>)}</ol>
+        </nav>
+      )}
+    </aside>
+  </div>
+
+  <div class="innen">
+    <Schlagworte worte={a.data.topics} />
+    {(davor || danach) && (
+      <nav class="weiter" aria-label="Weiterlesen in dieser Epoche">
+        {davor && <a href={davor.link}><span>Davor</span>{davor.titel}</a>}
+        {danach && <a class="danach" href={danach.link}><span>Danach</span>{danach.titel}</a>}
+      </nav>
     )}
-
-    {zeigeText ? (
-      <div class="text" set:html={artikelHtml(a)} />
-    ) : (
-      <div class="hinweis">
-        <p><strong>Dieser Artikel ist noch nicht veröffentlicht.</strong></p>
-        <Fragment set:html={leitfrage(a)} />
-      </div>
-    )}
-  </article>
-
-  <p class="themen">
-    {a.data.topics.map((t) => <a href={`/thema/${themaSlug(t)}/`}>{t}</a>)}
-  </p>
-
-  {familie.length > 0 && (
-    <section>
-      <h2>Mehr zu diesem Thema</h2>
-      <Liste artikel={familie} />
-    </section>
-  )}
-
-  {verwandt.length > 0 && (
-    <section>
-      <h2>Verwandte Artikel</h2>
-      <Liste artikel={verwandt} />
-    </section>
-  )}
+    {auch.length > 0 && <section class="block"><h2>Verwandte Themen</h2><Themenliste familien={auch} mitEpoche /></section>}
+  </div>
 </Base>

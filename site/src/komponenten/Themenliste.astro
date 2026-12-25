@@ -1,0 +1,21 @@
+---
+import { zeitraum, type Familie } from '../lib/artikel';
+interface Props { familien: Familie[]; mitEpoche?: boolean }
+const { familien, mitEpoche } = Astro.props;
+---
+<ul class="themenliste">
+  {familien.map((f) => (
+    <li data-epoche={f.bereich.slug}>
+      <span class="zeit">{zeitraum(f)}</span>
+      <div>
+        <a class="titel" href={f.link}>{f.titel}</a>
+        {f.text && <p>{f.text}</p>}
+        <p class="angaben">
+          {mitEpoche && <span class="epoche">{f.bereich.titel}</span>}
+          {f.artikel.length > 1 && <span>{f.artikel.length} Texte</span>}
+          {f.status && <span>{f.status}</span>}
+        </p>
+      </div>
+    </li>
+  ))}
+</ul>

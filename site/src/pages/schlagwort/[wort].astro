@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import Themenliste from '../../komponenten/Themenliste.astro';
+import { alleFamilien, schlagwortSlug } from '../../lib/artikel';
+
+export async function getStaticPaths() {
+  const familien = await alleFamilien();
+  // Schreibweisen mit gleicher Adresse ("Ägypten", "ägypten") teilen sich eine Seite.
+  const worte = Map.groupBy(new Set(familien.flatMap((f) => f.schlagworte)), schlagwortSlug);
+  return [...worte].map(([slug, varianten]) => ({
+    params: { wort: slug },
+    props: { wort: varianten[0], treffer: familien.filter((f) => f.schlagworte.some((w) => varianten.includes(w))) },
+  }));
+}
+
+const { wort, treffer } = Astro.props;
+---
+<Base title={wort}>
+  <div class="innen">
+    <nav class="pfad" aria-label="Du bist hier"><a href="/schlagworte/">Schlagworte</a></nav>
+    <h1>{wort}</h1>
+    <Themenliste familien={treffer} mitEpoche />
+  </div>
+</Base>

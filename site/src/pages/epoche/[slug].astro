@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+import Themenliste from '../../komponenten/Themenliste.astro';
+import { alleFamilien, type Familie } from '../../lib/artikel';
+import { BEREICHE } from '../../lib/struktur';
+
+export const getStaticPaths = () => BEREICHE.map((b) => ({ params: { slug: b.slug }, props: { b } }));
+
+const { b } = Astro.props;
+const familien = (await alleFamilien()).filter((f) => f.bereich === b);
+const datiert = familien.filter((f) => f.von !== undefined);
+const undatiert = familien.filter((f) => f.von === undefined);
+const abschnittVon = (f: Familie) => b.abschnitte.findLastIndex((a) => f.von! >= a.ab);
+
+const gruppen = b.abschnitte
+  .map((a, i) => ({ id: `abschnitt-${i + 1}`, titel: a.titel, familien: datiert.filter((f) => abschnittVon(f) === i) }))
+  .filter((g) => g.familien.length);
+const rest = b.abschnitte.length ? undatiert : familien;
+if (rest.length) gruppen.push({ id: 'ohne-datum', titel: gruppen.length ? 'Ohne feste Datierung' : '', familien: rest });
+---
+<Base title={b.titel} description={b.text} epoche={b.slug}>
+  <div class="band"><div class="innen">
+    <h1>{b.titel}</h1>
+    <p>{b.zeitraum}</p>
+    <p>{b.text}</p>
+  </div></div>
+
+  <div class="innen">
+    <nav class="reiter" aria-label="Epochen">
+      {BEREICHE.map((x) => <a href={`/epoche/${x.slug}/`} aria-current={x === b ? 'page' : undefined}>{x.titel}</a>)}
+    </nav>
+
+    {gruppen.length > 1 && familien.length > 12 && (
+      <nav class="sprungliste" aria-label="Abschnitte">
+        {gruppen.map((g) => <a href={`#${g.id}`}>{g.titel} ({g.familien.length})</a>)}
+      </nav>
+    )}
+    {gruppen.map((g) => (
+      <section id={g.id}>
+        {g.titel && <h2>{g.titel}</h2>}
+        <Themenliste familien={g.familien} />
+      </section>
+    ))}
+    {!familien.length && <p class="leer">Zu dieser Epoche gibt es noch keine Themen.</p>}
+  </div>
+</Base>

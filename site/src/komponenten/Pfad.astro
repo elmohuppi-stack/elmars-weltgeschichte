@@ -1,0 +1,9 @@
+---
+import type { Bereich } from '../lib/struktur';
+interface Props { bereich: Bereich; thema?: { titel: string; link: string } }
+const { bereich, thema } = Astro.props;
+---
+<nav class="pfad" aria-label="Du bist hier" data-pagefind-ignore>
+  <a href={`/epoche/${bereich.slug}/`}>{bereich.titel}</a>
+  {thema && <a href={thema.link}>{thema.titel}</a>}
+</nav>

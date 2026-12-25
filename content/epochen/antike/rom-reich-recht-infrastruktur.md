@@ -5,6 +5,10 @@ status: idee
 summary: "Warum Rom so folgenreich wurde: von Reichsbildung und Infrastruktur bis zu Recht, Bürgerstatus und lateinischer Sprache."
 epoch: ["Antike"]
 topics: ["Rom", "Recht", "Bürgerrecht", "Städtebau", "Infrastruktur", "Latein"]
+topic: "rom"
+von: -753
+bis: 476
+region: ["Europa"]
 created: ""
 updated: ""
 ---

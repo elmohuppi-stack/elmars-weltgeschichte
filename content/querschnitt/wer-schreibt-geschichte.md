@@ -5,6 +5,8 @@ status: idee
 summary: "Eine Einführung in die Frage, wie historische Erzählungen entstehen, wessen Stimmen überliefert werden und warum sich Deutungen verändern."
 epoch: ["Alle Epochen"]
 topics: ["Historiografie", "Quellen", "Macht", "Erinnerung", "Geschichtsdeutung"]
+topic: "wer-schreibt-geschichte"
+region: ["Welt"]
 created: ""
 updated: ""
 ---

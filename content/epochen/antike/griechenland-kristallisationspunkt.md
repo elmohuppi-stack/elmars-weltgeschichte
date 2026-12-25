@@ -5,6 +5,10 @@ status: idee
 summary: "Eine Untersuchung der Bedingungen, unter denen sich in der griechischen Welt einflussreiche Formen von Philosophie, Mathematik, Naturkunde, Medizin und politischem Denken entwickelten."
 epoch: ["Antike"]
 topics: ["Griechenland", "Philosophie", "Wissenschaft", "Medizin", "Demokratie"]
+topic: "griechenland"
+von: -800
+bis: -146
+region: ["Europa"]
 created: ""
 updated: ""
 ---

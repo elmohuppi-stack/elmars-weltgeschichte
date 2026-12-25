@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import { alleFamilien, schlagwortSlug } from '../lib/artikel';
+
+const anzahl = new Map<string, number>();
+for (const f of await alleFamilien()) for (const w of f.schlagworte) anzahl.set(w, (anzahl.get(w) ?? 0) + 1);
+const sortiert = [...anzahl].sort(([a], [b]) => a.localeCompare(b, 'de'));
+const buchstaben = [...Map.groupBy(sortiert, ([w]) => w[0].normalize('NFD')[0].toUpperCase())];
+---
+<Base title="Schlagworte">
+  <div class="innen">
+    <h1>Schlagworte</h1>
+    <div class="alphabet">
+      {buchstaben.map(([b, worte]) => (
+        <section>
+          <h2>{b}</h2>
+          <ul>{worte.map(([w, n]) => <li><a href={`/schlagwort/${schlagwortSlug(w)}/`}>{w}</a>{n > 1 && <span>{n}</span>}</li>)}</ul>
+        </section>
+      ))}
+    </div>
+  </div>
+</Base>

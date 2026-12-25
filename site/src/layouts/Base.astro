@@ -1,7 +1,15 @@
 ---
+import '@fontsource-variable/archivo/wdth.css';
+import '@fontsource-variable/literata/opsz.css';
 import '../styles/global.css';
-interface Props { title?: string; description?: string }
-const { title, description = 'Erzählerische Essays über Menschheitsgeschichte, Ideen und historische Deutungen.' } = Astro.props;
+interface Props { title?: string; description?: string; epoche?: string }
+const { title, epoche, description = 'Erzählerische Essays über Menschheitsgeschichte, Ideen und historische Deutungen.' } = Astro.props;
+const wege = [
+  { href: '/', text: 'Epochen' },
+  { href: '/verzeichnis/', text: 'Verzeichnis' },
+  { href: '/schlagworte/', text: 'Schlagworte' },
+  { href: '/suche/', text: 'Suche' },
+];
 ---
 <!doctype html>
 <html lang="de">
@@ -12,17 +20,16 @@ const { title, description = 'Erzählerische Essays über Menschheitsgeschichte,
     <meta name="description" content={description} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   </head>
-  <body>
-    <header>
-      <a class="marke" href="/">Elmars Weltgeschichte</a>
-      <nav>
-        <a href="/">Epochen</a>
-        <a href="/themen/">Themen</a>
-        <a href="/suche/">Suche</a>
+  <body data-epoche={epoche}>
+    <a class="sprung" href="#inhalt">Zum Inhalt</a>
+    <header class="kopf">
+      <a class="name" href="/">Elmars Weltgeschichte</a>
+      <nav aria-label="Hauptnavigation">
+        {wege.map((w) => <a href={w.href} aria-current={Astro.url.pathname === w.href ? 'page' : undefined}>{w.text}</a>)}
       </nav>
     </header>
-    <main><slot /></main>
-    <footer>
+    <main id="inhalt"><slot /></main>
+    <footer class="fuss">
       <a href="https://elmarhepp.de/impressum">Impressum</a>
       <a href="https://elmarhepp.de/datenschutz">Datenschutz</a>
     </footer>

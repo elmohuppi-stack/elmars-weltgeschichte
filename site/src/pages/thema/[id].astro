@@ -1,0 +1,51 @@
+---
+import Base from '../../layouts/Base.astro';
+import Pfad from '../../komponenten/Pfad.astro';
+import Schlagworte from '../../komponenten/Schlagworte.astro';
+import Themenliste from '../../komponenten/Themenliste.astro';
+import { alleFamilien, artikelLink, istLesbar, verwandte, zeitraum, FASSUNG, STATUS } from '../../lib/artikel';
+import { lesetext } from '../../lib/text';
+
+export async function getStaticPaths() {
+  const alle = await alleFamilien();
+  return alle.filter((f) => f.link.startsWith('/thema/')).map((f) => ({ params: { id: f.id }, props: { f, auch: verwandte(f, alle) } }));
+}
+
+const { f, auch } = Astro.props;
+const einleitung = f.uebersicht && istLesbar(f.uebersicht) ? lesetext(f.uebersicht).html : '';
+const teile = [
+  { titel: 'Überblick', artikel: f.artikel.filter((a) => !a.data.perspective) },
+  { titel: 'Perspektiven', artikel: f.artikel.filter((a) => a.data.perspective) },
+].filter((t) => t.artikel.length);
+---
+<Base title={f.titel} description={f.text} epoche={f.bereich.slug}>
+  <div class="innen schmal" data-pagefind-body={f.uebersicht ? '' : undefined}>
+    <Pfad bereich={f.bereich} />
+    <h1>{f.titel}</h1>
+    <p class="zeitangabe">{zeitraum(f)}</p>
+    {f.text && <p class="vorspann">{f.text}</p>}
+
+    {teile.map((t) => (
+      <section>
+        <h2>{t.titel}</h2>
+        <ul class="fassungen">
+          {t.artikel.map((a) => (
+            <li>
+              <a class="titel" href={artikelLink(a)}>{a.data.title}</a>
+              <p class="angaben">
+                {a.data.edition && <span>{FASSUNG[a.data.edition]}</span>}
+                {istLesbar(a) && <span>{lesetext(a).minuten} Min.</span>}
+                {STATUS[a.data.status] && <span>{STATUS[a.data.status]}</span>}
+              </p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    {einleitung && <div class="text" set:html={einleitung} />}
+  </div>
+  <div class="innen schmal">
+    <Schlagworte worte={f.schlagworte} />
+    {auch.length > 0 && <section class="block"><h2>Verwandte Themen</h2><Themenliste familien={auch} mitEpoche /></section>}
+  </div>
+</Base>

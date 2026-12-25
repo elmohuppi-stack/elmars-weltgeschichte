@@ -1,20 +1,71 @@
 ---
 import Base from '../layouts/Base.astro';
-import Liste from '../layouts/Liste.astro';
-import { alleArtikel, bereich, BEREICHE } from '../lib/artikel';
+import Themenliste from '../komponenten/Themenliste.astro';
+import { alleFamilien, chronologisch, zeitraum } from '../lib/artikel';
+import { EPOCHEN, QUERSCHNITT } from '../lib/struktur';
 
-const artikel = await alleArtikel();
-const gruppen = Object.entries(BEREICHE)
-  .map(([ordner, titel]) => ({ titel, artikel: artikel.filter((a) => bereich(a) === ordner) }))
-  .filter((g) => g.artikel.length);
+const familien = await alleFamilien();
+type Familie = (typeof familien)[number];
+const stand = (f: Familie) => Math.max(...[f.uebersicht, ...f.artikel].map((a) => a?.data.updated?.getTime() ?? 0));
+const fertigZuerst = (liste: Familie[]) => liste.toSorted((a, b) => Number(b.fertig) - Number(a.fertig) || stand(b) - stand(a));
+
+/** Zuletzt bearbeitete Themen; ohne Datum gleichmäßig über die Epoche verteilt. Jüngstes zuerst. */
+function auswahl(alle: Familie[], n = 5): Familie[] {
+  const fertige = alle.filter((f) => f.fertig);
+  const quelle = fertige.length >= n ? fertige : fertigZuerst(alle);
+  const gewaehlt = quelle.length <= n || fertige.length < n ? quelle.slice(0, n)
+    : fertige.filter(stand).length >= n ? fertigZuerst(fertige).slice(0, n)
+    : Array.from({ length: n }, (_, i) => fertige[Math.round((i * (fertige.length - 1)) / (n - 1))]);
+  return gewaehlt.toSorted(chronologisch).reverse();
+}
+
+// Oben liegt die jüngste Schicht, wie bei einer Grabung.
+const schichten = EPOCHEN.toReversed().map((e) => {
+  const alle = familien.filter((f) => f.bereich === e);
+  return { ...e, anzahl: alle.length, auswahl: auswahl(alle) };
+});
+const quer = familien.filter((f) => f.bereich === QUERSCHNITT);
+const neu = familien.filter((f) => f.fertig && stand(f)).sort((a, b) => stand(b) - stand(a)).slice(0, 4);
 ---
 <Base>
-  <h1>Ein wachsendes Geschichtsbuch</h1>
-  <p class="vorspann">Erzählerische Essays über Menschheitsgeschichte, Ideen und historische Deutungen.</p>
-  {gruppen.map((g) => (
-    <section>
-      <h2>{g.titel}</h2>
-      <Liste artikel={g.artikel} />
+  <div class="auftakt">
+    <h1>Je tiefer, desto&nbsp;älter.</h1>
+    <p>Essays zur Geschichte der Menschheit, geordnet wie die Schichten einer Grabung: oben die Gegenwart, ganz unten die ersten Werkzeuge.</p>
+  </div>
+
+  <div class="schichten">
+    {schichten.map((s) => (
+      <section class="schicht" data-epoche={s.slug}>
+        <div class="innen">
+          <div>
+            <h2><a href={`/epoche/${s.slug}/`}>{s.titel}</a></h2>
+            <p>{s.zeitraum}</p>
+          </div>
+          {s.anzahl ? (
+            <div>
+              <ul>
+                {s.auswahl.map((f) => <li><a href={f.link}>{f.titel}</a> <span>{zeitraum(f)}</span></li>)}
+              </ul>
+              {s.anzahl > s.auswahl.length && <a class="alle" href={`/epoche/${s.slug}/`}>Alle {s.anzahl} Themen</a>}
+            </div>
+          ) : <p>Hier ist noch nichts ausgegraben.</p>}
+        </div>
+      </section>
+    ))}
+  </div>
+
+  {neu.length > 0 && (
+    <section class="innen block">
+      <h2>Neu zu lesen</h2>
+      <Themenliste familien={neu} mitEpoche />
     </section>
-  ))}
+  )}
+
+  {quer.length > 0 && (
+    <section class="innen block">
+      <h2>Quer durch alle Schichten</h2>
+      <Themenliste familien={fertigZuerst(quer).slice(0, 6)} />
+      {quer.length > 6 && <p><a href={`/epoche/${QUERSCHNITT.slug}/`}>Alle {quer.length} Querschnitte</a></p>}
+    </section>
+  )}
 </Base>

@@ -11,6 +11,8 @@
     "preview": "astro preview"
   },
   "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/literata": "^5.3.1",
     "astro": "~7.3.8",
     "marked": "^18.4.4",
     "pagefind": "^1.6.0"

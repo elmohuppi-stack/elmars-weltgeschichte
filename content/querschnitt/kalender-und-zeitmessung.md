@@ -5,6 +5,8 @@ status: idee
 summary: "Eine Reise durch die Geschichte der Kalender und der Einteilung von Zeit – von frühen Beobachtungen des Himmels bis zu Stunden, Minuten und Sekunden."
 epoch: ["Antike", "Mittelalter", "Neuzeit"]
 topics: ["Kalender", "Astronomie", "Zeitmessung", "Babylonien", "Ägypten", "Rom"]
+topic: "kalender-und-zeitmessung"
+region: ["Welt"]
 created: ""
 updated: ""
 ---

@@ -1,0 +1,7 @@
+---
+import { schlagwortSlug } from '../lib/artikel';
+interface Props { worte: string[] }
+---
+{Astro.props.worte.length > 0 && (
+  <p class="schlagworte">{Astro.props.worte.map((w) => <a href={`/schlagwort/${schlagwortSlug(w)}/`}>{w}</a>)}</p>
+)}
