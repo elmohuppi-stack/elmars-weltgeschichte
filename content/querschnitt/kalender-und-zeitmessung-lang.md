@@ -86,9 +86,7 @@ Unsere heutige Zeitrechnung ist ein historisches Gemeinschaftswerk. Sie verbinde
 
 *Von den ersten Mondbeobachtungen über die Kalender der Babylonier und Römer bis zu unserer heutigen Uhrzeit – eine Geschichte von Astronomie, Religion, Macht und menschlichem Erfindungsgeist.*
 
-Es ist eine bemerkenswerte Sache: Wir leben in einer Welt, in der unser gesamtes gesellschaftliches Leben von Zahlen bestimmt wird, die wir auf Uhren und Kalendern ablesen. Wir wissen, welcher Tag ist, welcher Monat, welches Jahr und wie viele Minuten uns noch bis zu einem Termin bleiben. Wir stellen unsere Uhren, verabreden uns für 15 Uhr und feiern Silvester um Mitternacht.
-
-Aber nichts davon ist selbstverständlich. Die Natur kennt weder Montage noch Februarmonate. Sie kennt keine Stunden und keine Minuten. Sie kennt den Wechsel von Licht und Dunkelheit, die Bewegung des Mondes, den Lauf der Erde um die Sonne und den Wechsel der Jahreszeiten. Unsere Zeitrechnung ist deshalb keine Erfindung eines einzelnen Menschen oder einer einzelnen Kultur. Sie ist das Ergebnis einer jahrtausendelangen Entwicklung, an der Babylonier, Ägypter, Griechen, Römer, christliche Gelehrte und schließlich Astronomen der Neuzeit beteiligt waren.
+Es ist eine bemerkenswerte Sache: Wir leben in einer Welt, in der unser gesamtes gesellschaftliches Leben von Zahlen bestimmt wird, die wir auf Uhren und Kalendern ablesen. Wir wissen, welcher Tag ist, welcher Monat, welches Jahr und wie viele Minuten uns noch bis zu einem Termin bleiben. Wir stellen unsere Uhren, verabreden uns für 15 Uhr und feiern Silvester um Mitternacht. Aber nichts davon ist selbstverständlich. Die Natur kennt weder Montage noch Februarmonate. Sie kennt keine Stunden und keine Minuten. Sie kennt den Wechsel von Licht und Dunkelheit, die Bewegung des Mondes, den Lauf der Erde um die Sonne und den Wechsel der Jahreszeiten. Unsere Zeitrechnung ist deshalb keine Erfindung eines einzelnen Menschen oder einer einzelnen Kultur. Sie ist das Ergebnis einer jahrtausendelangen Entwicklung, an der Babylonier, Ägypter, Griechen, Römer, christliche Gelehrte und schließlich Astronomen der Neuzeit beteiligt waren.
 
 Und besonders interessant ist: Viele unserer heutigen Zeiteinheiten stammen aus ganz unterschiedlichen Kulturen. Unser Kalender ist im Wesentlichen römisch-christlich, die Siebentagewoche hat babylonisch-jüdische Wurzeln, die Einteilung der Stunde in 60 Minuten geht auf die Mathematik Mesopotamiens zurück, und die Definition des Jahres beruht auf der modernen Astronomie. Beginnen wir ganz am Anfang.
 
@@ -108,17 +106,13 @@ Archäologen haben an verschiedenen prähistorischen Fundorten Kerben und Zeiche
 
 Mit dem Beginn der Landwirtschaft vor ungefähr 10.000 bis 12.000 Jahren veränderte sich das Verhältnis des Menschen zur Zeit grundlegend. Ein Jäger konnte sich weitgehend an den unmittelbaren natürlichen Bedingungen orientieren. Ein Bauer musste dagegen vorausplanen. Wann musste gesät werden? Wann war mit Regen zu rechnen? Wann würde die Ernte reif sein? Wann drohten Überschwemmungen?
 
-Ein Mondkalender allein reichte dafür nicht aus. Zwölf Mondmonate ergeben zusammen ungefähr 354 Tage. Das Sonnenjahr dauert aber rund 365,24 Tage. Es entsteht also jedes Jahr eine Differenz von etwa elf Tagen. Nach drei Jahren beträgt sie bereits ungefähr einen Monat. Ein rein am Mond orientierter Kalender würde deshalb allmählich durch die Jahreszeiten wandern. Die Menschen mussten lernen, zwei unterschiedliche astronomische Rhythmen miteinander in Einklang zu bringen: den Mond und die Sonne.
-
-Besonders weit entwickelte Kalender entstanden in den frühen Hochkulturen des Vorderen Orients und Ägyptens.
+Ein Mondkalender allein reichte dafür nicht aus. Zwölf Mondmonate ergeben zusammen ungefähr 354 Tage. Das Sonnenjahr dauert aber rund 365,24 Tage. Es entsteht also jedes Jahr eine Differenz von etwa elf Tagen. Nach drei Jahren beträgt sie bereits ungefähr einen Monat. Ein rein am Mond orientierter Kalender würde deshalb allmählich durch die Jahreszeiten wandern. Die Menschen mussten lernen, zwei unterschiedliche astronomische Rhythmen miteinander in Einklang zu bringen: den Mond und die Sonne. Besonders weit entwickelte Kalender entstanden in den frühen Hochkulturen des Vorderen Orients und Ägyptens.
 
 ## **3. Babylon: Hier entstehen die Grundlagen unserer Zeitrechnung**
 
 In Mesopotamien, zwischen Euphrat und Tigris, entwickelte sich vor mehreren tausend Jahren eine der bedeutendsten astronomischen und mathematischen Traditionen der Menschheitsgeschichte. Die Babylonier beobachteten den Himmel systematisch. Ihre Priester und Gelehrten hielten die Bewegungen von Sonne, Mond und Planeten auf Tontafeln fest. Sie erkannten, dass sich viele Himmelserscheinungen in regelmäßigen Zyklen wiederholten. Aus diesen Beobachtungen entstanden immer genauere Kalender und mathematische Verfahren.
 
-Hier begegnen wir einer Zahl, die uns bis heute begleitet: der 60. Die Babylonier verwendeten ein Zahlensystem zur Basis 60, das sogenannte Sexagesimalsystem. Warum gerade 60? Eine überzeugende Erklärung liegt in seiner mathematischen Brauchbarkeit. Die Zahl 60 lässt sich durch 2, 3, 4, 5, 6, 10, 12, 15, 20 und 30 teilen. Das machte sie für Bruchrechnungen und astronomische Berechnungen ausgesprochen praktisch.
-
-Dieses System hinterließ Spuren, die wir jeden Tag benutzen:
+Hier begegnen wir einer Zahl, die uns bis heute begleitet: der 60. Die Babylonier verwendeten ein Zahlensystem zur Basis 60, das sogenannte Sexagesimalsystem. Warum gerade 60? Eine überzeugende Erklärung liegt in seiner mathematischen Brauchbarkeit. Die Zahl 60 lässt sich durch 2, 3, 4, 5, 6, 10, 12, 15, 20 und 30 teilen. Das machte sie für Bruchrechnungen und astronomische Berechnungen ausgesprochen praktisch. Dieses System hinterließ Spuren, die wir jeden Tag benutzen:
 
 - Eine Stunde hat 60 Minuten.
 - Eine Minute hat 60 Sekunden.
@@ -140,9 +134,7 @@ Auch die Siebentagewoche hat einen engen Bezug zur altorientalischen Himmelsbeob
 
 Diese sieben Himmelskörper wurden mit Gottheiten verbunden und spielten in der Astrologie eine wichtige Rolle. Die Zahl Sieben hatte außerdem religiöse und symbolische Bedeutung. Im babylonischen Kalender gab es besondere Tage innerhalb des Monats, die mit dem Mondzyklus zusammenhingen. Die Siebentagewoche entwickelte sich im Laufe der Zeit zu einem festen gesellschaftlichen Rhythmus. Besonders wichtig war dabei die jüdische Tradition.
 
-Im jüdischen Schöpfungsbericht erschafft Gott die Welt in sechs Tagen und ruht am siebten Tag. Der Sabbat wird zum heiligen Ruhetag. Über das Judentum und später das Christentum verbreitete sich die Siebentagewoche schließlich im Mittelmeerraum und in Europa. Damit war eine Zeiteinheit entstanden, die sich nicht unmittelbar aus einem astronomischen Zyklus ergibt: Eine Woche dauert sieben Tage, obwohl ein Mondmonat nicht genau vier Wochen umfasst.
-
-Das ist eine der bemerkenswertesten Eigenschaften unseres Kalenders. Er verbindet astronomische Naturbeobachtung mit religiös und gesellschaftlich festgelegten Konventionen.
+Im jüdischen Schöpfungsbericht erschafft Gott die Welt in sechs Tagen und ruht am siebten Tag. Der Sabbat wird zum heiligen Ruhetag. Über das Judentum und später das Christentum verbreitete sich die Siebentagewoche schließlich im Mittelmeerraum und in Europa. Damit war eine Zeiteinheit entstanden, die sich nicht unmittelbar aus einem astronomischen Zyklus ergibt: Eine Woche dauert sieben Tage, obwohl ein Mondmonat nicht genau vier Wochen umfasst. Das ist eine der bemerkenswertesten Eigenschaften unseres Kalenders. Er verbindet astronomische Naturbeobachtung mit religiös und gesellschaftlich festgelegten Konventionen.
 
 ## **4. Ägypten: Die Entstehung unseres Jahres mit 365 Tagen**
 
@@ -160,9 +152,7 @@ Das ägyptische Jahr war in drei Jahreszeiten gegliedert:
 - Peret: das Hervortreten der Felder und das Wachstum der Pflanzen.
 - Schemu: die Erntezeit.
 
-Jede Jahreszeit umfasste vier Monate mit jeweils 30 Tagen. Die Monate waren also nicht nur abstrakte Zeitabschnitte. Sie beschrieben unmittelbar den Lebensrhythmus einer Agrargesellschaft. Die Ägypter entwickelten außerdem eine Einteilung des Tages in zwölf Stunden und der Nacht in zwölf Stunden. Damit entstand eine wesentliche Grundlage unserer heutigen 24-Stunden-Einteilung. Allerdings waren diese Stunden ursprünglich nicht gleich lang. Eine Stunde am Tag im Sommer konnte erheblich länger sein als eine Stunde im Winter. Das Gleiche galt umgekehrt für die Nacht.
-
-Erst viel später setzte sich die Vorstellung durch, dass eine Stunde unabhängig von der Jahreszeit immer gleich lang sein sollte.
+Jede Jahreszeit umfasste vier Monate mit jeweils 30 Tagen. Die Monate waren also nicht nur abstrakte Zeitabschnitte. Sie beschrieben unmittelbar den Lebensrhythmus einer Agrargesellschaft. Die Ägypter entwickelten außerdem eine Einteilung des Tages in zwölf Stunden und der Nacht in zwölf Stunden. Damit entstand eine wesentliche Grundlage unserer heutigen 24-Stunden-Einteilung. Allerdings waren diese Stunden ursprünglich nicht gleich lang. Eine Stunde am Tag im Sommer konnte erheblich länger sein als eine Stunde im Winter. Das Gleiche galt umgekehrt für die Nacht. Erst viel später setzte sich die Vorstellung durch, dass eine Stunde unabhängig von der Jahreszeit immer gleich lang sein sollte.
 
 ## **5. Rom: Wie unser heutiger Kalender entstand**
 
@@ -179,9 +169,7 @@ Das wirkt zunächst falsch. September ist schließlich unser neunter Monat. Die 
 
 ### **Die Reform unter Numa Pompilius**
 
-Der römischen Überlieferung zufolge führte König Numa Pompilius eine Reform durch, bei der Januar und Februar hinzukamen. Damit entstand ein Jahr mit zwölf Monaten. Allerdings war die römische Zeitrechnung weiterhin problematisch. Das Kalenderjahr orientierte sich am Mond, während die Jahreszeiten durch die Sonne bestimmt wurden. Die Römer versuchten, das Problem durch zusätzliche Schaltmonate zu lösen. Diese wurden aber nicht immer zuverlässig eingefügt. Die Entscheidung darüber lag bei Priestern und politischen Amtsträgern.
-
-Das hatte durchaus politische Bedeutung: Wer den Kalender kontrollierte, konnte Amtszeiten, Wahlen und andere wichtige Termine beeinflussen. Mit der Zeit geriet der Kalender erheblich aus dem Gleichgewicht. Die Jahreszeiten und die offiziellen Kalenderdaten stimmten nicht mehr zuverlässig überein.
+Der römischen Überlieferung zufolge führte König Numa Pompilius eine Reform durch, bei der Januar und Februar hinzukamen. Damit entstand ein Jahr mit zwölf Monaten. Allerdings war die römische Zeitrechnung weiterhin problematisch. Das Kalenderjahr orientierte sich am Mond, während die Jahreszeiten durch die Sonne bestimmt wurden. Die Römer versuchten, das Problem durch zusätzliche Schaltmonate zu lösen. Diese wurden aber nicht immer zuverlässig eingefügt. Die Entscheidung darüber lag bei Priestern und politischen Amtsträgern. Das hatte durchaus politische Bedeutung: Wer den Kalender kontrollierte, konnte Amtszeiten, Wahlen und andere wichtige Termine beeinflussen. Mit der Zeit geriet der Kalender erheblich aus dem Gleichgewicht. Die Jahreszeiten und die offiziellen Kalenderdaten stimmten nicht mehr zuverlässig überein.
 
 ### **Julius Caesar greift ein**
 
@@ -192,9 +180,7 @@ Im Jahr 46 vor Christus entschloss sich Julius Caesar zu einer grundlegenden Ref
 - Alle vier Jahre wird ein zusätzlicher Tag eingefügt.
 - Das Schaltjahr hat somit 366 Tage.
 
-Der Grund dafür: Das Sonnenjahr dauert ungefähr 365 Tage und sechs Stunden. Die jährlich übrig bleibenden sechs Stunden ergeben nach vier Jahren einen zusätzlichen Tag. Damit war der Kalender erheblich zuverlässiger geworden. Das Jahr 46 vor Christus wurde wegen der notwendigen Korrekturen besonders lang. Es ging als das Jahr der Verwirrung in die Geschichte ein.
-
-Der Julianische Kalender wurde 45 vor Christus eingeführt und blieb für mehr als 1.600 Jahre die Grundlage der europäischen Zeitrechnung.
+Der Grund dafür: Das Sonnenjahr dauert ungefähr 365 Tage und sechs Stunden. Die jährlich übrig bleibenden sechs Stunden ergeben nach vier Jahren einen zusätzlichen Tag. Damit war der Kalender erheblich zuverlässiger geworden. Das Jahr 46 vor Christus wurde wegen der notwendigen Korrekturen besonders lang. Es ging als das Jahr der Verwirrung in die Geschichte ein. Der Julianische Kalender wurde 45 vor Christus eingeführt und blieb für mehr als 1.600 Jahre die Grundlage der europäischen Zeitrechnung.
 
 ## **6. Warum heißen unsere Monate Januar, Februar und März?**
 
@@ -224,9 +210,7 @@ Im 16. Jahrhundert lag der astronomische Frühlingsanfang bereits ungefähr zehn
 - Jahrhundertjahre sind davon ausgenommen.
 - Jahrhundertjahre sind nur dann Schaltjahre, wenn sie durch 400 teilbar sind.
 
-Deshalb war das Jahr 2000 ein Schaltjahr, das Jahr 1900 aber nicht. Und 2100 wird ebenfalls kein Schaltjahr sein. Der Gregorianische Kalender hat eine durchschnittliche Jahreslänge von 365,2425 Tagen. Damit stimmt er sehr gut mit dem tropischen Jahr überein. Die Reform setzte sich allerdings nicht überall sofort durch. Katholische Länder übernahmen sie 1582, protestantische und orthodoxe Gebiete teilweise erst Jahrhunderte später.
-
-In Deutschland beispielsweise erfolgte die Umstellung in protestantischen Gebieten vielerorts erst 1700. Damit war unser heutiger Kalender im Wesentlichen entstanden.
+Deshalb war das Jahr 2000 ein Schaltjahr, das Jahr 1900 aber nicht. Und 2100 wird ebenfalls kein Schaltjahr sein. Der Gregorianische Kalender hat eine durchschnittliche Jahreslänge von 365,2425 Tagen. Damit stimmt er sehr gut mit dem tropischen Jahr überein. Die Reform setzte sich allerdings nicht überall sofort durch. Katholische Länder übernahmen sie 1582, protestantische und orthodoxe Gebiete teilweise erst Jahrhunderte später. In Deutschland beispielsweise erfolgte die Umstellung in protestantischen Gebieten vielerorts erst 1700. Damit war unser heutiger Kalender im Wesentlichen entstanden.
 
 ## **8. Die sieben Wochentage und ihre Namen**
 
@@ -262,9 +246,7 @@ Im Sommer waren die Tagesstunden deshalb länger als im Winter. Eine ägyptische
 
 ### **Die Babylonier und die 60 Minuten**
 
-Hier kommt wieder das babylonische Zahlensystem ins Spiel. Die Babylonier verwendeten das Sexagesimalsystem, also ein Zahlensystem mit der Basis 60. Griechische Astronomen übernahmen diese mathematische Tradition und verwendeten sie für astronomische Berechnungen. In diesem Zusammenhang entwickelte sich auch die Unterteilung von Stunden und kleineren Zeiteinheiten. Eine Stunde wurde in 60 Minuten aufgeteilt, eine Minute wiederum in 60 Sekunden.
-
-Die Bezeichnungen kommen aus dem Lateinischen:
+Hier kommt wieder das babylonische Zahlensystem ins Spiel. Die Babylonier verwendeten das Sexagesimalsystem, also ein Zahlensystem mit der Basis 60. Griechische Astronomen übernahmen diese mathematische Tradition und verwendeten sie für astronomische Berechnungen. In diesem Zusammenhang entwickelte sich auch die Unterteilung von Stunden und kleineren Zeiteinheiten. Eine Stunde wurde in 60 Minuten aufgeteilt, eine Minute wiederum in 60 Sekunden. Die Bezeichnungen kommen aus dem Lateinischen:
 
 - *Pars minuta prima*: der erste kleine Teil.
 - *Pars minuta secunda*: der zweite kleine Teil.
@@ -273,15 +255,11 @@ Daraus wurden Minute und Sekunde. Damit war eine Zeiteinteilung entstanden, die 
 
 ## **10. Sonnenuhren, Wasseruhren und die ersten mechanischen Uhren**
 
-Die Einteilung der Zeit war eine Sache. Sie zuverlässig zu messen, eine andere. Die ersten Sonnenuhren machten sich den Schatten der Sonne zunutze. Ein Stab warf einen Schatten auf eine Fläche, auf der Stundenmarkierungen angebracht waren. Das funktionierte allerdings nur bei Sonnenschein. Für die Nacht und bewölkte Tage entwickelten verschiedene Kulturen Wasseruhren. Bei ihnen floss Wasser aus einem Gefäß oder in ein Gefäß hinein. Anhand des Wasserstandes ließ sich die vergangene Zeit abschätzen.
-
-Auch Sanduhren und Kerzenuhren wurden verwendet. Eine wirkliche Revolution kam im europäischen Mittelalter.
+Die Einteilung der Zeit war eine Sache. Sie zuverlässig zu messen, eine andere. Die ersten Sonnenuhren machten sich den Schatten der Sonne zunutze. Ein Stab warf einen Schatten auf eine Fläche, auf der Stundenmarkierungen angebracht waren. Das funktionierte allerdings nur bei Sonnenschein. Für die Nacht und bewölkte Tage entwickelten verschiedene Kulturen Wasseruhren. Bei ihnen floss Wasser aus einem Gefäß oder in ein Gefäß hinein. Anhand des Wasserstandes ließ sich die vergangene Zeit abschätzen. Auch Sanduhren und Kerzenuhren wurden verwendet. Eine wirkliche Revolution kam im europäischen Mittelalter.
 
 ### **Die mechanische Uhr**
 
-Im 13. und 14. Jahrhundert entstanden in Europa die ersten mechanischen Uhren. Diese frühen Uhren waren zunächst groß und wurden häufig in Kirchtürmen installiert. Sie waren nicht besonders genau. Abweichungen von einer Viertelstunde am Tag waren durchaus üblich. Aber sie veränderten das gesellschaftliche Leben. Bis dahin war die Zeit im Alltag stark durch den Sonnenstand und die natürlichen Rhythmen bestimmt worden. Nun konnte eine Stadt ihre Bewohner durch Glockenschläge zu bestimmten Uhrzeiten rufen.
-
-Die Uhr wurde zu einem Instrument gesellschaftlicher Organisation. Klöster, Kirchen, Märkte und später Fabriken und Bahnhöfe richteten ihre Abläufe zunehmend nach ihr aus.
+Im 13. und 14. Jahrhundert entstanden in Europa die ersten mechanischen Uhren. Diese frühen Uhren waren zunächst groß und wurden häufig in Kirchtürmen installiert. Sie waren nicht besonders genau. Abweichungen von einer Viertelstunde am Tag waren durchaus üblich. Aber sie veränderten das gesellschaftliche Leben. Bis dahin war die Zeit im Alltag stark durch den Sonnenstand und die natürlichen Rhythmen bestimmt worden. Nun konnte eine Stadt ihre Bewohner durch Glockenschläge zu bestimmten Uhrzeiten rufen. Die Uhr wurde zu einem Instrument gesellschaftlicher Organisation. Klöster, Kirchen, Märkte und später Fabriken und Bahnhöfe richteten ihre Abläufe zunehmend nach ihr aus.
 
 ### **Die Pendeluhr**
 
@@ -314,9 +292,7 @@ Wir kommen damit zu einer Frage, die zunächst einfach erscheint: Wie lange daue
 
 **Das tropische Jahr** ist für unseren Kalender das entscheidende Jahr. Es beschreibt die Zeit zwischen zwei aufeinanderfolgenden gleichen Positionen im Jahreszeitenzyklus, beispielsweise von einem Frühlingsanfang zum nächsten. Seine mittlere Dauer beträgt **365,2422 Tage**, also ungefähr 365 Tage, 5 Stunden, 48 Minuten und 45 Sekunden.
 
-**Das siderische Jahr** beschreibt die Zeit, die die Erde benötigt, um gegenüber den weit entfernten Fixsternen wieder dieselbe Position auf ihrer Umlaufbahn zu erreichen. Es dauert ungefähr 365,2564 Tage. Warum gibt es diesen Unterschied? Weil sich die Erdachse langsam verändert. Dieses Phänomen heißt Präzession. Die Erdachse beschreibt dabei über einen Zeitraum von ungefähr 26.000 Jahren einen großen Kreis am Himmel.
-
-Dadurch verschiebt sich auch der Bezugspunkt für den Frühlingsanfang. Für unseren Kalender ist das tropische Jahr entscheidend, weil wir die Jahreszeiten möglichst an denselben Kalendertagen halten möchten.
+**Das siderische Jahr** beschreibt die Zeit, die die Erde benötigt, um gegenüber den weit entfernten Fixsternen wieder dieselbe Position auf ihrer Umlaufbahn zu erreichen. Es dauert ungefähr 365,2564 Tage. Warum gibt es diesen Unterschied? Weil sich die Erdachse langsam verändert. Dieses Phänomen heißt Präzession. Die Erdachse beschreibt dabei über einen Zeitraum von ungefähr 26.000 Jahren einen großen Kreis am Himmel. Dadurch verschiebt sich auch der Bezugspunkt für den Frühlingsanfang. Für unseren Kalender ist das tropische Jahr entscheidend, weil wir die Jahreszeiten möglichst an denselben Kalendertagen halten möchten.
 
 ### **Was ist also ein Kalenderjahr?**
 

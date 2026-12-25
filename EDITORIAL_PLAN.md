@@ -144,3 +144,5 @@ Die Grenze bei Schrift ist eine erzählerische Übergabe an die weitere Geschich
 - Bei Aussagen über „die Menschheit“ benennen, für welche Regionen, Gruppen und Zeiten sie gelten.
 - Quellen im Artikel an den relevanten Stellen sichtbar machen und eine knappe Leseliste ergänzen.
 - Historische Akteure in ihren damaligen Bedingungen zeigen, ohne heutige Maßstäbe und Kategorien unbemerkt zurückzuprojizieren.
+- Absätze bündeln zusammengehörige Gedanken (meist zwei bis fünf Sätze). Ein Ein-Satz-Absatz ist ein bewusstes Stilmittel, nicht der Normalfall.
+- Jeder veröffentlichte Artikel braucht `von`, `bis`, `zeit`, `fragen` und `stationen`, sonst fehlt er auf Zeitachse oder Fragen. `abschnitt` nennt ein Stück einer Überschrift der Ebene `##` oder `###`.
