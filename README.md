@@ -27,7 +27,7 @@ Die Suche funktioniert nur in der gebauten Fassung (`npm run build && npm run pr
 - [Wie die Menschheit die Zeit erfand – lange Fassung](content/querschnitt/kalender-und-zeitmessung-lang.md)
 - [Griechenland als Kristallisationspunkt](content/epochen/antike/griechenland-kristallisationspunkt.md)
 - [Rom: Reich, Recht und Infrastruktur](content/epochen/antike/rom-reich-recht-infrastruktur.md)
-- [Der amerikanische Bürgerkrieg: bekannte und unbekannte Seiten](content/epochen/neuzeit/amerikanischer-buergerkrieg.md)
+- [Der amerikanische Bürgerkrieg (1861–1865): Sklaverei, wirtschaftliche Interessen und der Kampf um die Zukunft einer Nation](content/epochen/neuzeit/amerikanischer-buergerkrieg.md)
 - [Wer schreibt Geschichte?](content/querschnitt/wer-schreibt-geschichte.md)
 
 ## Nächste technische Schritte
