@@ -1,7 +1,7 @@
 ---
 title: "Die Stammesgeschichte des Menschen – eine Reise durch sieben Millionen Jahre"
 slug: "menschwerdung-drei-millionen-jahre"
-status: entwurf
+status: veroeffentlicht
 summary: "Eine ausführliche Reise durch sieben Millionen Jahre Menschheitsgeschichte: Fossilien, Werkzeuge, verschiedene Menschenarten und die offenen Fragen ihrer Verwandtschaft."
 topic: "menschwerdung"
 edition: "lang"
