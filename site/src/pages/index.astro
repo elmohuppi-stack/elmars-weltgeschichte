@@ -1,71 +1,103 @@
 ---
 import Base from '../layouts/Base.astro';
-import Themenliste from '../komponenten/Themenliste.astro';
-import { alleFamilien, chronologisch, zeitraum } from '../lib/artikel';
-import { EPOCHEN, QUERSCHNITT } from '../lib/struktur';
+import { eintraege } from '../lib/einstieg';
 
-const familien = await alleFamilien();
-type Familie = (typeof familien)[number];
-const stand = (f: Familie) => Math.max(...[f.uebersicht, ...f.artikel].map((a) => a?.data.updated?.getTime() ?? 0));
-const fertigZuerst = (liste: Familie[]) => liste.toSorted((a, b) => Number(b.fertig) - Number(a.fertig) || stand(b) - stand(a));
-
-/** Zuletzt bearbeitete Themen; ohne Datum gleichmäßig über die Epoche verteilt. Jüngstes zuerst. */
-function auswahl(alle: Familie[], n = 5): Familie[] {
-  const fertige = alle.filter((f) => f.fertig);
-  const quelle = fertige.length >= n ? fertige : fertigZuerst(alle);
-  const gewaehlt = quelle.length <= n || fertige.length < n ? quelle.slice(0, n)
-    : fertige.filter(stand).length >= n ? fertigZuerst(fertige).slice(0, n)
-    : Array.from({ length: n }, (_, i) => fertige[Math.round((i * (fertige.length - 1)) / (n - 1))]);
-  return gewaehlt.toSorted(chronologisch).reverse();
-}
-
-// Oben liegt die jüngste Schicht, wie bei einer Grabung.
-const schichten = EPOCHEN.toReversed().map((e) => {
-  const alle = familien.filter((f) => f.bereich === e);
-  return { ...e, anzahl: alle.length, auswahl: auswahl(alle) };
-});
-const quer = familien.filter((f) => f.bereich === QUERSCHNITT);
-const neu = familien.filter((f) => f.fertig && stand(f)).sort((a, b) => stand(b) - stand(a)).slice(0, 4);
+const liste = await eintraege();
+const zeile = (e: (typeof liste)[number]) =>
+  e.fertig ? `${e.minuten} Min. lesen${e.hoerminuten ? `, ${e.hoerminuten} Min. hören` : ''}` : e.status || 'In Planung';
 ---
-<Base>
-  <div class="auftakt">
-    <h1>Je tiefer, desto&nbsp;älter.</h1>
-    <p>Essays zur Geschichte der Menschheit, geordnet wie die Schichten einer Grabung: oben die Gegenwart, ganz unten die ersten Werkzeuge.</p>
-  </div>
+<Base reiter="lesen">
+  <h1 class="sprung">Lesetisch: alle Artikel</h1>
+  <div class="tisch">
+    <div class="regal">
+      <input type="search" id="tisch-suche" aria-label="Artikel und Kapitel durchsuchen" placeholder="Artikel und Kapitel durchsuchen" autocomplete="off" />
+      <div class="wahl" role="group" aria-label="Sortierung">
+        <button type="button" data-ordnung="neu" aria-pressed="true">Neueste</button>
+        <button type="button" data-ordnung="alt" aria-pressed="false">Zeitlich</button>
+        <button type="button" data-ordnung="kurz" aria-pressed="false">Kürzeste</button>
+      </div>
+      <ul>
+        {liste.map((e, i) => (
+          <li data-id={e.id} data-geplant={e.fertig ? undefined : ''} hidden={!e.fertig}
+            data-neu={i} data-alt={e.von ?? 99999} data-kurz={e.minuten ?? 99999} data-suche={e.suchtext}>
+            <a href={e.link} data-farbe={e.farbe} aria-current={i === 0 ? 'true' : undefined}>
+              <span class="marke" aria-hidden="true" />
+              <span><b>{e.titel}</b><small>{zeile(e)}</small></span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p class="leer" id="nichts" hidden>Dazu gibt es noch keinen Artikel.</p>
+      <label class="haken"><input type="checkbox" id="geplante" /> Geplante Artikel zeigen</label>
+    </div>
 
-  <div class="schichten">
-    {schichten.map((s) => (
-      <section class="schicht" data-epoche={s.slug}>
-        <div class="innen">
-          <div>
-            <h2><a href={`/epoche/${s.slug}/`}>{s.titel}</a></h2>
-            <p>{s.zeitraum}</p>
+    <div class="vorschau">
+      {liste.map((e, i) => (
+        <section data-vorschau={e.id} data-farbe={e.farbe} hidden={i !== 0}>
+          <div class="blatt">
+            <p class="wann">{e.zeit}</p>
+            <h2>{e.titel}</h2>
+            {e.text && <p class="kurztext">{e.text}</p>}
+            <p class="knoepfe">
+              {e.fertig
+                ? <a class="knopf" href={e.link}>Lesen, {e.minuten} Min.</a>
+                : <a class="knopf" href={e.link}>Worum soll es gehen?</a>}
+              {e.hoerminuten && <a class="knopf zweit" href={`${e.link}#anhoeren`}>▶ Hören, {e.hoerminuten} Min.</a>}
+              {!e.fertig && <span>Noch nicht erschienen.</span>}
+            </p>
           </div>
-          {s.anzahl ? (
-            <div>
-              <ul>
-                {s.auswahl.map((f) => <li><a href={f.link}>{f.titel}</a> <span>{zeitraum(f)}</span></li>)}
-              </ul>
-              {s.anzahl > s.auswahl.length && <a class="alle" href={`/epoche/${s.slug}/`}>Alle {s.anzahl} Themen</a>}
+          {e.kapitel.length > 0 && (
+            <div class="inhalt">
+              <h3>Direkt ins Kapitel</h3>
+              <ol>
+                {e.kapitel.map((k) => <li><a href={k.href}><span>{k.nr}</span><span set:html={k.titel} /></a></li>)}
+              </ol>
             </div>
-          ) : <p>Hier ist noch nichts ausgegraben.</p>}
-        </div>
-      </section>
-    ))}
+          )}
+        </section>
+      ))}
+    </div>
   </div>
 
-  {neu.length > 0 && (
-    <section class="innen block">
-      <h2>Neu zu lesen</h2>
-      <Themenliste familien={neu} mitEpoche />
-    </section>
-  )}
+  <script>
+    const regal = document.querySelector<HTMLElement>('.regal')!;
+    const liste = regal.querySelector('ul')!;
+    const zeilen = [...liste.children] as HTMLElement[];
+    const suche = document.querySelector<HTMLInputElement>('#tisch-suche')!;
+    const geplante = document.querySelector<HTMLInputElement>('#geplante')!;
+    const knoepfe = [...regal.querySelectorAll<HTMLButtonElement>('[data-ordnung]')];
+    const stand = JSON.parse(sessionStorage.getItem('tisch') ?? '{}');
+    let ordnung: string = stand.ordnung ?? 'neu';
+    let wahl: string = stand.wahl ?? zeilen[0]?.dataset.id ?? '';
+    geplante.checked = !!stand.geplante;
 
-  {quer.length > 0 && (
-    <section class="innen block">
-      <h2>Quer durch alle Schichten</h2>
-      <Themenliste familien={fertigZuerst(quer).slice(0, 6)} />
-      {quer.length > 6 && <p><a href={`/epoche/${QUERSCHNITT.slug}/`}>Alle {quer.length} Querschnitte</a></p>}
-    </section>
-  )}
+    function zeigen() {
+      const worte = suche.value.toLowerCase().split(/\s+/).filter(Boolean);
+      for (const z of zeilen) z.hidden = (z.hasAttribute('data-geplant') && !geplante.checked) || !worte.every((w) => z.dataset.suche!.includes(w));
+      liste.append(...zeilen.sort((a, b) => Number(a.dataset[ordnung]) - Number(b.dataset[ordnung]) || Number(a.dataset.neu) - Number(b.dataset.neu)));
+      knoepfe.forEach((k) => k.setAttribute('aria-pressed', String(k.dataset.ordnung === ordnung)));
+      const sichtbar = zeilen.filter((z) => !z.hidden);
+      document.querySelector<HTMLElement>('#nichts')!.hidden = sichtbar.length > 0;
+      const offen = (sichtbar.find((z) => z.dataset.id === wahl) ?? sichtbar[0])?.dataset.id;
+      for (const z of zeilen) z.firstElementChild!.toggleAttribute('aria-current', z.dataset.id === offen);
+      // Bleibt nichts übrig, steht die letzte Vorschau weiter da.
+      if (offen) document.querySelectorAll<HTMLElement>('[data-vorschau]').forEach((v) => (v.hidden = v.dataset.vorschau !== offen));
+      sessionStorage.setItem('tisch', JSON.stringify({ ordnung, wahl, geplante: geplante.checked }));
+    }
+
+    liste.addEventListener('click', (e) => {
+      const z = (e.target as Element).closest('li');
+      // Mit Zusatztaste öffnet der Link wie gewohnt den Artikel.
+      if (!z || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      wahl = z.dataset.id!;
+      zeigen();
+      if (matchMedia('(max-width: 52rem)').matches) document.querySelector('.vorschau')!.scrollIntoView({ behavior: 'smooth' });
+    });
+    knoepfe.forEach((k) => k.addEventListener('click', () => { ordnung = k.dataset.ordnung!; zeigen(); }));
+    suche.addEventListener('input', zeigen);
+    geplante.addEventListener('change', zeigen);
+    zeigen();
+    addEventListener('pageshow', zeigen);
+  </script>
 </Base>

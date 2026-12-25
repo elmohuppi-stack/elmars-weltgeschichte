@@ -33,4 +33,4 @@ Die Suche funktioniert nur in der gebauten Fassung (`npm run build && npm run pr
 ## Nächste technische Schritte
 
 1. Artikelideen zu belastbaren Leitfragen und Gliederungen entwickeln.
-2. Fertige Artikel vertonen: `cd site && npm run vertonen` (siehe [TECHNIK.md](TECHNIK.md)).
+2. Vertonung mit KI-Stimme ist aus Kostengründen ausgesetzt; Leser können sich Artikel vom Browser vorlesen lassen (siehe [TECHNIK.md](TECHNIK.md)).

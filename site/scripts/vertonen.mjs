@@ -45,7 +45,7 @@ const args = process.argv.slice(2);
 const lokal = args.includes('--lokal');
 const nurPlan = args.includes('--plan');
 const gewuenscht = args.filter((a) => !a.startsWith('--'));
-const aussprache = Object.entries(JSON.parse(readFileSync(join(WURZEL, 'aussprache.json'), 'utf8')));
+const aussprache = Object.entries(JSON.parse(readFileSync(join(SITE, 'aussprache.json'), 'utf8')));
 const liste = JSON.parse(readFileSync(LISTE, 'utf8'));
 
 const sprich = (text) => aussprache.reduce((t, [von, nach]) => t.replaceAll(von, nach), text);

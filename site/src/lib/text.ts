@@ -29,19 +29,24 @@ export function sichtbaresMarkdown(body: string): string {
 
 /** `titel` ist maskiertes HTML ohne Tags. */
 export interface Kapitel { id: string; titel: string }
+/** Zwischenüberschrift, auf die Fragen und Stationen zeigen; `kapitel` ist der Titel des umgebenden Kapitels. */
+export interface Anker { id: string; titel: string; kapitel: string }
 
 /** Wandelt den sichtbaren Teil eines Artikels in HTML um und sammelt die Kapitel fürs Inhaltsverzeichnis. */
-export function lesetext(a: Artikel): { html: string; kapitel: Kapitel[]; minuten: number } {
+export function lesetext(a: Artikel): { html: string; kapitel: Kapitel[]; minuten: number; anker: Anker[] } {
   const markdown = sichtbaresMarkdown(a.body ?? '');
   const kapitel: Kapitel[] = [];
+  const anker: Anker[] = [];
   const marked = new Marked({
     renderer: {
       heading({ tokens, depth }) {
         const html = this.parser.parseInline(tokens);
-        if (depth !== 2) return `<h${depth}>${html}</h${depth}>\n`;
-        const id = `kapitel-${kapitel.length + 1}`;
-        kapitel.push({ id, titel: html.replace(/<[^>]+>/g, '') });
-        return `<h2 id="${id}">${html}</h2>\n`;
+        const titel = html.replace(/<[^>]+>/g, '');
+        if (depth !== 2 && depth !== 3) return `<h${depth}>${html}</h${depth}>\n`;
+        const id = depth === 2 ? `kapitel-${kapitel.length + 1}` : `abschnitt-${anker.length + 1}`;
+        if (depth === 2) kapitel.push({ id, titel });
+        anker.push({ id, titel, kapitel: kapitel.at(-1)?.titel ?? titel });
+        return `<h${depth} id="${id}">${html}</h${depth}>\n`;
       },
       table(token) {
         // Breite Tabellen scrollen in sich, nicht die ganze Seite.
@@ -52,5 +57,5 @@ export function lesetext(a: Artikel): { html: string; kapitel: Kapitel[]; minute
     },
   });
   const html = marked.parse(markdown) as string;
-  return { html, kapitel, minuten: Math.max(1, Math.round(markdown.split(/\s+/).length / 200)) };
+  return { html, kapitel, minuten: Math.max(1, Math.round(markdown.split(/\s+/).length / 200)), anker };
 }

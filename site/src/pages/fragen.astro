@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import { fragen } from '../lib/einstieg';
+
+const alle = await fragen();
+const artikel = [...new Map(alle.map((q) => [q.artikel, q.artikelTitel]))];
+---
+<Base title="Fragen" description="Mit einer Frage in die Geschichte einsteigen: kurze Antworten und der Weg ins passende Kapitel." reiter="fragen">
+  <h1 class="sprung">Fragen</h1>
+  <div class="innen fragenseite">
+    <input type="search" id="fragen-suche" aria-label="Fragen durchsuchen" placeholder="Zum Beispiel Woche, Feuer oder Rom" autocomplete="off" />
+    {artikel.length > 1 && (
+      <div class="wahl" role="group" aria-label="Nach Artikel filtern">
+        <button type="button" data-filter="" aria-pressed="true">Alle Fragen</button>
+        {artikel.map(([id, titel]) => <button type="button" data-filter={id} aria-pressed="false">{titel}</button>)}
+      </div>
+    )}
+    <div class="karten">
+      {alle.map((q) => (
+        <details data-farbe={q.farbe} data-artikel={q.artikel} data-suche={`${q.frage} ${q.antwort}`.toLowerCase()}>
+          <summary>{q.frage}</summary>
+          <p class="antwort">{q.antwort}</p>
+          <a href={q.href}>Weiterlesen: {q.artikelTitel}{q.nummer && `, Kapitel ${q.nummer}`}</a>
+        </details>
+      ))}
+    </div>
+    <p id="nichts" hidden={alle.length > 0}>Dazu gibt es noch keine Antwort.</p>
+    <p><button type="button" id="mehr" class="knopf" hidden>Weitere Fragen zeigen</button></p>
+  </div>
+
+  <script>
+    const karten = [...document.querySelectorAll<HTMLElement>('.karten details')];
+    const knoepfe = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')];
+    const suche = document.querySelector<HTMLInputElement>('#fragen-suche')!;
+    const mehr = document.querySelector<HTMLButtonElement>('#mehr')!;
+    let filter = '';
+    let grenze = 24;
+
+    function zeigen() {
+      const worte = suche.value.toLowerCase().split(/\s+/).filter(Boolean);
+      let n = 0;
+      for (const k of karten) {
+        const passt = (!filter || k.dataset.artikel === filter) && worte.every((w) => k.dataset.suche!.includes(w));
+        if (passt) n++;
+        k.hidden = !passt || n > grenze;
+      }
+      mehr.hidden = n <= grenze;
+      document.querySelector<HTMLElement>('#nichts')!.hidden = n > 0;
+      knoepfe.forEach((k) => k.setAttribute('aria-pressed', String(k.dataset.filter === filter)));
+    }
+    knoepfe.forEach((k) => k.addEventListener('click', () => { filter = k.dataset.filter!; grenze = 24; zeigen(); }));
+    suche.addEventListener('input', () => { grenze = 24; zeigen(); });
+    mehr.addEventListener('click', () => { grenze += 24; zeigen(); });
+    zeigen();
+  </script>
+</Base>

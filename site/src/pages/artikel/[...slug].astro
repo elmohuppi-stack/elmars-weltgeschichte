@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Pfad from '../../komponenten/Pfad.astro';
 import Schlagworte from '../../komponenten/Schlagworte.astro';
 import Themenliste from '../../komponenten/Themenliste.astro';
+import Vorlesen from '../../komponenten/Vorlesen.astro';
 import { alleFamilien, artikelLink, istFertig, istLesbar, verwandte, zeitraum, FASSUNG, STATUS } from '../../lib/artikel';
 import { leitfrage, lesetext } from '../../lib/text';
 import { textKennung } from '../../lib/sprechtext';
@@ -32,14 +33,14 @@ const eigeneSeite = f.link.startsWith('/thema/');
       <Pfad bereich={f.bereich} thema={eigeneSeite ? f : undefined} />
       <h1>{a.data.title}</h1>
       <p class="zeitangabe" data-pagefind-ignore>
-        {zeitraum(a.data)}
+        {a.data.zeit ?? zeitraum(a.data)}
         {!istFertig(a) && <span class="status">{STATUS[a.data.status]}</span>}
       </p>
       {a.data.summary && <p class="vorspann">{a.data.summary}</p>}
       <span hidden data-pagefind-filter="epoche">{f.bereich.titel}</span>
 
       {lesbar && audio && (
-        <figure data-pagefind-ignore>
+        <figure data-pagefind-ignore id="anhoeren">
           <audio controls preload="none" src={`/audio/${audio.datei}`}></audio>
           <figcaption>
             Anhören, {Math.max(1, Math.round(audio.sekunden / 60))} Min., gelesen von einer KI-Stimme.
@@ -47,6 +48,8 @@ const eigeneSeite = f.link.startsWith('/thema/');
           </figcaption>
         </figure>
       )}
+
+      {lesbar && !audio && <Vorlesen />}
 
       {lesbar ? <div class="text" set:html={html} /> : (
         <div class="hinweis">

@@ -80,10 +80,37 @@ Die Website ordnet alles in vier Ebenen: **Epoche → Abschnitt → Thema → Ar
 | `topic` | nein | gemeinsame ID einer Themenfamilie; verknüpft ihre Fassungen und Perspektiven |
 | `edition` | nein | genau `kurz` oder `lang` |
 | `perspective` | nein | Blickwinkel; der Artikel erscheint auf der Themenseite unter „Perspektiven“ |
-| `von`, `bis` | empfohlen | Jahre als ganze Zahl, v. Chr. negativ (`-753`), kein Jahr 0; bestimmen Reihenfolge und Abschnitt. Bei Querschnitten weglassen |
+| `von`, `bis` | empfohlen | Jahre als ganze Zahl, v. Chr. negativ (`-753`), kein Jahr 0; bestimmen Reihenfolge, Abschnitt und den Balken auf der Zeitachse. Bei Querschnitten nur, wenn sie eine klare Zeitspanne haben |
 | `region` | empfohlen | Liste aus `Welt`, `Europa`, `Vorderer Orient`, `Asien`, `Afrika`, `Amerika`, `Ozeanien` |
 | `related` | nein | Liste von `slug`s oder `topic`-IDs, die unter „Verwandte Themen“ zuerst stehen |
-| `updated` | empfohlen | Datum `JJJJ-MM-TT`; steuert „Neu zu lesen“ auf der Startseite |
+| `updated` | empfohlen | Datum `JJJJ-MM-TT` der letzten Änderung |
+| `erschienen` | beim Veröffentlichen | Zeitpunkt wie `2026-12-25T10:21:22+01:00`; ordnet „Neueste“ im Lesetisch (ohne Angabe gilt `updated`) |
+| `farbe` | nein | `ocker`, `rot`, `gruen`, `blau` oder `grau`; ohne Angabe die Farbe der Epoche |
+| `zeit` | nein | Text statt der Jahreszahlen, etwa `Von den ersten Bauern bis zur Atomuhr` |
+| `fragen` | empfohlen | Karten im Reiter „Fragen“: Liste aus `frage`, `abschnitt`, `antwort` |
+| `stationen` | empfohlen | Punkte am Regler der Zeitachse: Liste aus `jahr`, `wann`, `titel`, `abschnitt`, `text` |
+
+### Startseite: Lesetisch, Zeitachse, Fragen
+
+Die drei Reiter (`/`, `/zeitachse/`, `/fragen/`) entstehen aus den Metadaten. Damit ein Artikel dort gut erscheint:
+
+```yaml
+erschienen: 2026-12-25T10:21:22+01:00
+von: -10000
+bis: 1967
+fragen:
+  - frage: "Warum hat die Woche sieben Tage?"
+    abschnitt: "Warum hat die Woche sieben Tage"
+    antwort: "Ein bis zwei Sätze, die nur sagen, was auch im Artikel steht."
+stationen:
+  - jahr: -46
+    wann: "46 v. Chr."
+    titel: "Caesar ordnet das Jahr"
+    abschnitt: "Julius Caesar greift ein"
+    text: "Ein bis zwei Sätze."
+```
+
+`abschnitt` ist ein Stück einer `##`- oder `###`-Überschrift desselben Artikels; dorthin führt „Weiterlesen“. Wird sie nicht gefunden, bricht der Build ab. Ein Artikel erscheint auf der Zeitachse als Balken, sobald er `von` hat (auch ein Querschnitt).
 
 Leere optionale Felder sind erlaubt und gelten als nicht gesetzt. Andere Felder werden ignoriert.
 
@@ -117,9 +144,11 @@ cd site && npm ci && npm run build
 
 Läuft der Build ohne Fehler durch, klappt er in der Regel auch auf dem Server. Zum Lesen von Entwürfen: `npm run dev`.
 
-## Vertonung
+## Vorlesen und Vertonung
 
-Veröffentlichte Artikel liest die KI-Stimme „Charon“ (Gemini-TTS). Ausgeführt wird das auf Elmars Rechner, nicht beim Deploy:
+**Die Vertonung mit KI-Stimme ist seit dem 25.12.2026 aus Kostengründen ausgesetzt.** Vorhandene Aufnahmen bleiben online. Artikel ohne Aufnahme liest der Browser der Leser vor, kostenlos und ohne Zutun: den ganzen Artikel oder ab einem Kapitel (`site/src/komponenten/Vorlesen.astro`, Aussprache aus `site/aussprache.json`).
+
+Die folgende Anleitung gilt nur, wenn Elmar ausdrücklich eine neue Aufnahme beauftragt. Die KI-Stimme ist „Charon“ (Gemini-TTS). Ausgeführt wird das auf Elmars Rechner, nicht beim Deploy:
 
 ```bash
 cd site && npm run vertonen
@@ -155,7 +184,7 @@ Fehlt die Google-Anmeldung, führt Elmar `gcloud auth application-default login`
 
 Ändert sich ein Artikel, werden nur die betroffenen Abschnitte neu gesprochen. Bis dahin weist der Player auf den geänderten Text hin. Eine Probe ohne Veröffentlichung: `npm run vertonen -- --lokal <slug>`.
 
-Vorgelesen werden Titel, Überschriften, Absätze, Listen und Zitate. Tabellen, Bilder, Fußnotenzeichen wie `[1]` und die Quellen bleiben stumm. Wichtiges aus Tabellen gehört deshalb auch in den Text. Abkürzungen und schwierige Namen stehen mit ihrer Aussprache in `aussprache.json`.
+Vorgelesen werden Titel, Überschriften, Absätze, Listen und Zitate. Tabellen, Bilder, Fußnotenzeichen wie `[1]` und die Quellen bleiben stumm. Wichtiges aus Tabellen gehört deshalb auch in den Text. Abkürzungen und schwierige Namen stehen mit ihrer Aussprache in `site/aussprache.json`.
 
 ## Deployment
 

@@ -1,0 +1,109 @@
+---
+import Base from '../layouts/Base.astro';
+import { zeitraum } from '../lib/artikel';
+import { eintraege, jahreHer, stationen } from '../lib/einstieg';
+
+const punkte = await stationen();
+const spuren = (await eintraege()).filter((e) => e.von !== undefined).sort((a, b) => a.von! - b.von!);
+const aeltestes = Math.min(-12000, ...spuren.map((e) => e.von!), ...punkte.map((p) => p.jahr));
+const stufen = [
+  { name: 'Alles', vor: jahreHer(aeltestes), text: zeitraum({ von: aeltestes }) },
+  { name: 'Ab den ersten Bauern', vor: 12000, text: 'vor 12.000 Jahren' },
+  { name: 'Ab 1500', vor: jahreHer(1500), text: '1500' },
+];
+---
+<Base title="Zeitachse" description="Von den ersten Menschen bis heute: Stationen und Artikel auf einer Zeitachse." reiter="zeit">
+  <h1 class="sprung">Zeitachse</h1>
+  <div class="innen zeitseite">
+    <div class="stationen" aria-live="polite">
+      {punkte.map((p) => (
+        <section class="station" data-farbe={p.farbe} data-vor={jahreHer(p.jahr)} data-artikel={p.artikel}>
+          <div><p class="wann">{p.wann}</p><h2>{p.titel}</h2></div>
+          <div>
+            <p class="kurztext">{p.text}</p>
+            <p class="knoepfe"><a class="knopf" href={p.href}>Weiterlesen</a> <span>{p.artikelTitel}</span></p>
+          </div>
+        </section>
+      ))}
+    </div>
+
+    {punkte.length > 1 && (
+      <div class="fahrt">
+        <button type="button" id="frueher" aria-label="Früher">‹</button>
+        <input type="range" id="regler" min="0" max={punkte.length - 1} step="1" value="0" aria-label="Zeitpunkt wählen" />
+        <button type="button" id="spaeter" aria-label="Später">›</button>
+      </div>
+    )}
+
+    <div class="spurkopf">
+      <h2>Alle Artikel in der Zeit</h2>
+      <label class="haken"><input type="checkbox" id="geplante" /> Geplante Artikel zeigen</label>
+      <div class="wahl" role="group" aria-label="Ausschnitt">
+        {stufen.map((s, i) => <button type="button" data-stufe={s.vor} data-text={s.text} aria-pressed={String(i === 0)}>{s.name}</button>)}
+      </div>
+    </div>
+    <ul class="spuren">
+      {spuren.map((e) => (
+        <li data-artikel={e.id} data-farbe={e.farbe} data-von={jahreHer(e.von!)} data-bis={jahreHer(e.bis ?? e.von!)} data-geplant={e.fertig ? undefined : ''} hidden={!e.fertig}>
+          <p><a href={e.link}>{e.titel}</a> <span>{e.zeit}{!e.fertig && ', in Planung'}</span></p>
+          <div class="bahn" aria-hidden="true"><i class="balken" /><i class="marke" hidden /></div>
+        </li>
+      ))}
+    </ul>
+    <p class="enden"><span id="anfang">{stufen[0].text}</span><span>heute</span></p>
+  </div>
+
+  <script>
+    const punkte = [...document.querySelectorAll<HTMLElement>('.station')];
+    const spuren = [...document.querySelectorAll<HTMLElement>('.spuren li')];
+    const stufen = [...document.querySelectorAll<HTMLButtonElement>('[data-stufe]')];
+    const regler = document.querySelector<HTMLInputElement>('#regler');
+    const geplante = document.querySelector<HTMLInputElement>('#geplante')!;
+    const stand = JSON.parse(sessionStorage.getItem('zeit') ?? '{}');
+    let nr: number = Math.min(stand.nr ?? 0, Math.max(0, punkte.length - 1));
+    let stufe: number = stand.stufe ?? 0;
+    geplante.checked = !!stand.geplante;
+
+    function zeigen() {
+      const max = Math.log10(Number(stufen[stufe].dataset.stufe)), min = Math.log10(40);
+      // Logarithmisch: die letzten Jahrtausende bekommen Platz neben den Jahrmillionen.
+      const pos = (vor: number) => 100 * (1 - (Math.log10(Math.max(vor, 40)) - min) / (max - min));
+      const jetzt = punkte[nr];
+      punkte.forEach((p, i) => (p.hidden = i !== nr));
+      for (const s of spuren) {
+        s.hidden = s.hasAttribute('data-geplant') && !geplante.checked;
+        const a = Math.max(pos(Number(s.dataset.von)), 0), b = pos(Number(s.dataset.bis));
+        const balken = s.querySelector<HTMLElement>('.balken')!;
+        balken.hidden = b <= 0;
+        balken.style.left = `${a}%`;
+        balken.style.width = `${Math.max(b - a, 0.8)}%`;
+        const marke = s.querySelector<HTMLElement>('.marke')!;
+        const ort = jetzt ? pos(Number(jetzt.dataset.vor)) : -1;
+        marke.hidden = jetzt?.dataset.artikel !== s.dataset.artikel || ort < 0;
+        marke.style.left = `min(calc(100% - 5px), ${ort}%)`;
+      }
+      stufen.forEach((k, i) => k.setAttribute('aria-pressed', String(i === stufe)));
+      document.querySelector('#anfang')!.textContent = stufen[stufe].dataset.text!;
+      if (regler && jetzt) {
+        regler.value = String(nr);
+        regler.setAttribute('aria-valuetext', `${jetzt.querySelector('.wann')!.textContent}: ${jetzt.querySelector('h2')!.textContent}`);
+      }
+      sessionStorage.setItem('zeit', JSON.stringify({ nr, stufe, geplante: geplante.checked }));
+    }
+
+    function geh(neu: number) {
+      nr = Math.max(0, Math.min(punkte.length - 1, neu));
+      // Liegt die Station vor dem Ausschnitt, zoomt die Achse heraus.
+      const vor = Number(punkte[nr].dataset.vor);
+      while (stufe > 0 && vor > Number(stufen[stufe].dataset.stufe)) stufe--;
+      zeigen();
+    }
+
+    document.querySelector('#frueher')?.addEventListener('click', () => geh(nr - 1));
+    document.querySelector('#spaeter')?.addEventListener('click', () => geh(nr + 1));
+    regler?.addEventListener('input', () => geh(Number(regler.value)));
+    stufen.forEach((k, i) => k.addEventListener('click', () => { stufe = i; zeigen(); }));
+    geplante.addEventListener('change', zeigen);
+    zeigen();
+  </script>
+</Base>

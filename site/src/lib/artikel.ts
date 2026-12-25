@@ -46,8 +46,8 @@ const rang = (a: Artikel) => (a.data.perspective ? 2 : 0) + (a.data.edition === 
 
 function baueFamilie(id: string, alle: Artikel[]): Familie {
   const uebersicht = alle.find((a) => pfad(a).endsWith('/index.md'));
-  const artikel = alle.filter((a) => a !== uebersicht).sort((a, b) => rang(a) - rang(b) || a.data.title.localeCompare(b.data.title, 'de'));
-  const haupt = uebersicht ?? artikel[0];
+  const artikel = alle.filter((a) => a !== uebersicht).sort((a, b) => Number(istFertig(b)) - Number(istFertig(a)) || rang(a) - rang(b) || a.data.title.localeCompare(b.data.title, 'de'));
+  const haupt = uebersicht ?? artikel[0]; // erschienene Texte stehen vorn
   const bereiche = eindeutig(alle.map(bereichVon));
   if (bereiche.length > 1) throw new Error(`Thema "${id}" liegt in mehreren Bereichen: ${alle.map(pfad).join(', ')}`);
   const von = alle.flatMap((a) => a.data.von ?? []);

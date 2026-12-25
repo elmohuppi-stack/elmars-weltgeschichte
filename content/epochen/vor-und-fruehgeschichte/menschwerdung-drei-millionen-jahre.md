@@ -12,6 +12,62 @@ region: ["Welt"]
 related: []
 created: "2026-12-25"
 updated: "2026-12-25"
+erschienen: 2026-12-25T10:11:03+01:00
+fragen:
+  - frage: "Wer erfand die Steinwerkzeuge?"
+    abschnitt: "Wer erfand die Steinwerkzeuge"
+    antwort: "Wir wissen es nicht. Die Funde von Lomekwi in Kenia sind etwa 3,3 Millionen Jahre alt und damit älter als die bekannten Vertreter der Gattung Homo."
+  - frage: "Hatten Neandertaler Sprache?"
+    abschnitt: "Hatten Neandertaler Sprache"
+    antwort: "Zungenbein und Gene sprechen für wichtige Voraussetzungen. Wie komplex ihre Kommunikation war, wissen wir nicht."
+  - frage: "Warum überlebte Homo sapiens?"
+    abschnitt: "Warum überlebte Homo sapiens"
+    antwort: "Größere soziale Netzwerke, flexiblere Ernährung, neue Werkzeuge, Klima, Vermischung: Wie viel jeder Faktor beitrug, ist offen."
+  - frage: "Wie lebte Lucy?"
+    abschnitt: "Wie lebte Lucy"
+    antwort: "Sie ging auf dem Boden und kletterte vermutlich gut. Wahrscheinlich ernährte sie sich überwiegend von Pflanzen."
+  - frage: "Begruben Neandertaler ihre Toten?"
+    abschnitt: "Begruben Neandertaler"
+    antwort: "Einige Fundstellen passen zu absichtlichen Bestattungen. Natürliche Ablagerungen könnten sie aber ebenfalls erklären."
+  - frage: "Warum begann der Mensch mit der Landwirtschaft?"
+    abschnitt: "Warum begann der Mensch mit der Landwirtschaft"
+    antwort: "Klima, wachsende Bevölkerung und kultureller Wandel wirkten wohl zusammen. Ein besseres Leben brachte sie zunächst nicht automatisch."
+stationen:
+  - jahr: -7000000
+    wann: "Vor 6 bis 8 Millionen Jahren"
+    titel: "Zwei Linien trennen sich"
+    abschnitt: "Am Anfang steht eine Trennung"
+    text: "In Afrika lebt eine Menschenaffenpopulation, aus der zwei Linien hervorgehen: eine führt zu Schimpansen und Bonobos, die andere zu uns."
+  - jahr: -4400000
+    wann: "Vor 4,4 Millionen Jahren"
+    titel: "Ardi geht auf zwei Beinen"
+    abschnitt: "Ardi"
+    text: "Und klettert weiter: Ihr Greiffuß hat einen abspreizbaren großen Zeh."
+  - jahr: -3180000
+    wann: "Vor 3,18 Millionen Jahren"
+    titel: "Lucy geht aufrecht"
+    abschnitt: "Australopithecus afarensis"
+    text: "Sie ist etwa 1,05 Meter groß, ihr Gehirn ist klein. Der aufrechte Gang war fest etabliert, lange bevor das Gehirn wuchs."
+  - jahr: -1900000
+    wann: "Vor 1,9 Millionen Jahren"
+    titel: "Homo erectus bricht auf"
+    abschnitt: "der erste Weltreisende"
+    text: "Die Art tritt in Afrika auf und verbreitet sich anschließend über weite Teile Asiens."
+  - jahr: -1000000
+    wann: "Vor etwa 1 Million Jahren"
+    titel: "Erste Hinweise auf Feuer"
+    abschnitt: "Feuer – die große"
+    text: "Eindeutige Belege für kontrollierte Feuerstellen sind jünger. Ob Homo erectus regelmäßig Feuer nutzte, ist nicht endgültig geklärt."
+  - jahr: -260000
+    wann: "Vor 260.000 Jahren"
+    titel: "Ein Schädel in Florisbad"
+    abschnitt: "Florisbad"
+    text: "Der Fund aus Südafrika zeigt: Der moderne Mensch muss nicht in einer einzigen Region entstanden sein."
+  - jahr: -40000
+    wann: "Vor 40.000 Jahren"
+    titel: "Musik auf der Schwäbischen Alb"
+    abschnitt: "Musik und die Geburt"
+    text: "Die Flöte aus dem Geißenklösterle gehört zu den ältesten bekannten Musikinstrumenten."
 ---
 
 # Leitfrage

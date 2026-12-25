@@ -3,7 +3,7 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { adresse } from './lib/adresse';
-import { REGIONEN } from './lib/struktur';
+import { FARBEN, REGIONEN } from './lib/struktur';
 
 /** Leere Felder aus der Vorlage ("" oder ohne Wert) gelten als nicht gesetzt. */
 const optional = <T extends z.ZodType>(typ: T) => z.preprocess((wert) => (wert === '' || wert === null ? undefined : wert), typ.optional());
@@ -37,6 +37,13 @@ const artikel = defineCollection({
     bis: jahr,
     region: optional(z.array(z.enum(REGIONEN))),
     updated: optional(z.coerce.date()),
+    // Startseite: Reihenfolge „Neueste“, Farbe und angezeigter Zeitraum
+    erschienen: optional(z.coerce.date()),
+    farbe: optional(z.enum(FARBEN)),
+    zeit: optional(z.string()),
+    // Reiter „Fragen“ und „Zeitachse“; `abschnitt` ist ein Stück einer Überschrift des Artikels
+    fragen: optional(z.array(z.object({ frage: z.string().min(1), antwort: z.string().min(1), abschnitt: z.string().min(1) }))),
+    stationen: optional(z.array(z.object({ jahr: z.number().int().refine((j) => j !== 0, 'Ein Jahr 0 gibt es nicht'), wann: z.string().min(1), titel: z.string().min(1), text: z.string().min(1), abschnitt: z.string().min(1) }))),
   }).refine((d) => d.von === undefined || d.bis === undefined || d.von <= d.bis, '`von` liegt nach `bis`'),
 });
 

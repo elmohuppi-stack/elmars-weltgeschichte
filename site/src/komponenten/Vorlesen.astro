@@ -1,0 +1,121 @@
+---
+// Kostenlose Vorlesefunktion des Browsers für Artikel ohne fertige Aufnahme.
+---
+<div class="vorlesen" data-pagefind-ignore hidden>
+  <p>
+    <button type="button" data-vorlesen="alles">▶ Ganzen Artikel vorlesen</button>
+    <button type="button" data-vorlesen="halt" hidden>Pause</button>
+    <button type="button" data-vorlesen="ende" hidden>Beenden</button>
+  </p>
+  <p class="hinweistext" role="status">Gelesen von der Stimme deines Geräts. Bei jeder Kapitelüberschrift kannst du auch erst dort beginnen.</p>
+</div>
+
+<script>
+  import aussprache from '../../aussprache.json';
+
+  const box = document.querySelector<HTMLElement>('.vorlesen');
+  const text = document.querySelector<HTMLElement>('.text');
+  if (box && text && 'speechSynthesis' in window) {
+    const sprecher = window.speechSynthesis;
+    const knopf = (n: string) => box.querySelector<HTMLButtonElement>(`[data-vorlesen="${n}"]`)!;
+    const [alles, halt, ende] = [knopf('alles'), knopf('halt'), knopf('ende')];
+    const hinweis = box.querySelector<HTMLElement>('.hinweistext')!;
+    const erklaerung = hinweis.textContent!;
+
+    const sprechbar = (s: string) => Object.entries(aussprache as Record<string, string>)
+      .reduce((t, [kurz, lang]) => t.replaceAll(kurz, lang), s).replace(/\[\^?\d+\]/g, '');
+    /** Kurze Häppchen: manche Browser brechen lange Ansagen mittendrin ab. */
+    const haeppchen = (s: string) => (s.match(/[^.!?…;:]+[.!?…;:]*["“”«»)]*\s*/g) ?? [s])
+      .reduce<string[]>((l, satz) => {
+        if (l.length && l.at(-1)!.length + satz.length < 180) l[l.length - 1] += satz; else l.push(satz);
+        return l;
+      }, []);
+
+    // Absätze in Lesereihenfolge; Tabellen und die Quellen am Ende bleiben stumm.
+    const teile: { el: HTMLElement; satz: string }[] = [];
+    const start = new Map<HTMLElement, number>();
+    for (const el of text.querySelectorAll<HTMLElement>('h2, h3, p, li')) {
+      if (el.matches('h2') && /^(Quellen|Literatur|Anmerkungen|Weiterführende)/i.test(el.textContent!.trim())) break;
+      if (el.parentElement!.closest('li')) continue; // schon mit dem Listenpunkt gelesen
+      if (el.matches('h2')) start.set(el, teile.length);
+      for (const satz of haeppchen(sprechbar(el.textContent!.trim()))) if (satz.trim()) teile.push({ el, satz });
+    }
+
+    let stimme: SpeechSynthesisVoice | undefined;
+    let stelle = 0;
+    let lauf = 0;
+    let stumme = 0;
+    let markiert: HTMLElement | undefined;
+
+    function markiere(el?: HTMLElement) {
+      if (el === markiert) return;
+      markiert?.classList.remove('wird-gelesen');
+      markiert = el;
+      el?.classList.add('wird-gelesen');
+      el?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    }
+
+    function zustand(z: 'still' | 'laeuft' | 'pause') {
+      halt.hidden = ende.hidden = z === 'still';
+      halt.textContent = z === 'pause' ? '▶ Weiter' : 'Pause';
+    }
+
+    function sprich(nr: number) {
+      if (nr !== lauf) return;
+      const teil = teile[stelle];
+      if (!teil) return beenden();
+      const ansage = new SpeechSynthesisUtterance(teil.satz);
+      ansage.lang = 'de-DE';
+      ansage.voice = stimme ?? null;
+      let begonnen = false;
+      const seit = performance.now();
+      ansage.onstart = () => (begonnen = true);
+      ansage.onend = () => {
+        if (nr !== lauf) return;
+        // Ohne Tonausgabe melden manche Browser jeden Satz sofort als fertig und rasen durch den Artikel.
+        stumme = !begonnen && performance.now() - seit < 100 ? stumme + 1 : 0;
+        if (stumme >= 3) return scheitern();
+        stelle++;
+        sprich(nr);
+      };
+      ansage.onerror = () => { if (nr === lauf) scheitern(); };
+      markiere(teil.el);
+      sprecher.speak(ansage);
+    }
+
+    function lies(ab: number) {
+      const nr = ++lauf;
+      sprecher.cancel();
+      stelle = ab;
+      stumme = 0;
+      hinweis.textContent = erklaerung;
+      zustand('laeuft');
+      sprich(nr);
+    }
+    // Pause heißt abbrechen und beim selben Satz neu ansetzen: pause() ist in manchen Browsern unzuverlässig.
+    function pause() { lauf++; sprecher.cancel(); zustand('pause'); }
+    function beenden() { lauf++; sprecher.cancel(); stelle = 0; markiere(); zustand('still'); }
+
+    function scheitern() { beenden(); hinweis.textContent = 'Vorlesen klappt in diesem Browser gerade nicht.'; }
+
+    alles.addEventListener('click', () => lies(0));
+    halt.addEventListener('click', () => (halt.textContent === 'Pause' ? pause() : lies(stelle)));
+    ende.addEventListener('click', beenden);
+    addEventListener('pagehide', () => sprecher.cancel());
+
+    function bereit() {
+      const deutsch = sprecher.getVoices().filter((v) => v.lang.toLowerCase().startsWith('de'));
+      if (!deutsch.length || !box!.hidden) return;
+      stimme = deutsch.find((v) => /premium|enhanced|erweitert|natural|google/i.test(v.name)) ?? deutsch.find((v) => v.default) ?? deutsch[0];
+      box!.hidden = false;
+      for (const [titel, ab] of start) {
+        if (ab === 0) continue; // dafür gibt es den Knopf ganz oben
+        const k = Object.assign(document.createElement('button'), { type: 'button', className: 'ab-hier', textContent: '▶ Ab hier vorlesen' });
+        k.addEventListener('click', () => lies(ab));
+        titel.after(k);
+      }
+    }
+    bereit();
+    sprecher.addEventListener('voiceschanged', bereit);
+  }
+</script>

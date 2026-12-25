@@ -13,6 +13,11 @@ region: []
 related: []
 created: ""
 updated: ""
+erschienen:
+farbe: ""
+zeit: ""
+fragen: []
+stationen: []
 ---
 
 # Leitfrage

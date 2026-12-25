@@ -11,6 +11,66 @@ region: ["Welt"]
 created: "2026-12-25"
 updated: "2026-12-25"
 related: []
+erschienen: 2026-12-25T10:21:22+01:00
+farbe: "blau"
+von: -10000
+bis: 1967
+zeit: "Von den ersten Bauern bis zur Atomuhr"
+fragen:
+  - frage: "Warum hat die Woche sieben Tage?"
+    abschnitt: "Warum hat die Woche sieben Tage"
+    antwort: "Die Babylonier kannten sieben Himmelskörper, die sich vor den Fixsternen bewegten. Zum festen Rhythmus wurde die Woche vor allem durch die jüdische Tradition."
+  - frage: "Warum beginnt der Tag um Mitternacht?"
+    abschnitt: "Warum gibt es 24 Stunden"
+    antwort: "Das ist eine Vereinbarung, keine astronomische Notwendigkeit. In anderen Kulturen begann der Tag bei Sonnenaufgang oder Sonnenuntergang."
+  - frage: "Warum hat eine Stunde 60 Minuten?"
+    abschnitt: "Die Babylonier und die 60 Minuten"
+    antwort: "Griechische Astronomen übernahmen das babylonische Zahlensystem zur Basis 60. Die Zahl lässt sich besonders gut teilen."
+  - frage: "Warum heißen Juli und August so?"
+    abschnitt: "Warum heißen unsere Monate"
+    antwort: "Sie erinnern an Julius Caesar und Kaiser Augustus. Vorher hießen sie Quintilis und Sextilis, der fünfte und der sechste Monat."
+  - frage: "Warum fehlen im Jahr 1582 zehn Tage?"
+    abschnitt: "Der gregorianische Kalender"
+    antwort: "Der julianische Kalender ging jedes Jahr rund elf Minuten falsch. Die gregorianische Reform holte den Rückstand auf einmal auf."
+  - frage: "Was ist eigentlich ein Jahr?"
+    abschnitt: "Was ist eigentlich ein Jahr"
+    antwort: "Es kommt darauf an, welches. Das tropische Jahr misst von Frühlingsanfang zu Frühlingsanfang: im Mittel 365,2422 Tage."
+stationen:
+  - jahr: -9000
+    wann: "Vor 10.000 bis 12.000 Jahren"
+    titel: "Bauern brauchen einen Kalender"
+    abschnitt: "Die Landwirtschaft verlangt"
+    text: "Wer sät, muss vorausplanen. Ein reiner Mondkalender wandert jedes Jahr um etwa elf Tage durch die Jahreszeiten."
+  - jahr: -46
+    wann: "46 v. Chr."
+    titel: "Caesar ordnet das Jahr"
+    abschnitt: "Julius Caesar greift ein"
+    text: "Alle vier Jahre ein zusätzlicher Tag. Das Reformjahr wird besonders lang und heißt später Jahr der Verwirrung."
+  - jahr: 1300
+    wann: "13. und 14. Jahrhundert"
+    titel: "Uhren in den Kirchtürmen"
+    abschnitt: "Die mechanische Uhr"
+    text: "Eine Viertelstunde Abweichung am Tag ist üblich. Trotzdem ruft die Glocke nun eine ganze Stadt zur selben Zeit."
+  - jahr: 1582
+    wann: "1582"
+    titel: "Zehn Tage fallen aus"
+    abschnitt: "Der gregorianische Kalender"
+    text: "Auf Donnerstag, den 4. Oktober, folgt Freitag, der 15. Oktober. Der gregorianische Kalender gilt."
+  - jahr: 1656
+    wann: "1656"
+    titel: "Das Pendel macht Uhren genau"
+    abschnitt: "Die Pendeluhr"
+    text: "Christiaan Huygens entwickelt die erste praktisch brauchbare Pendeluhr."
+  - jahr: 1884
+    wann: "1884"
+    titel: "Greenwich wird zur Mitte"
+    abschnitt: "Wie aus der lokalen Sonnenzeit"
+    text: "Die Eisenbahn braucht eine gemeinsame Zeit. Eine Konferenz legt den Nullmeridian fest."
+  - jahr: 1967
+    wann: "1967"
+    titel: "Das Atom bestimmt die Sekunde"
+    abschnitt: "Die letzte Revolution"
+    text: "Sie entspricht nun 9.192.631.770 Schwingungen der Strahlung des Caesium-133-Atoms."
 ---
 
 # Leitfrage
