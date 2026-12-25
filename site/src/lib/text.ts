@@ -1,5 +1,5 @@
 import { Marked } from 'marked';
-import type { Artikel } from './artikel';
+import type { Artikel } from './artikel.ts';
 
 /** Gerüst aus der Artikelvorlage, das Leser nicht sehen sollen. */
 const INTERN = ['Leitfrage', 'Arbeitsthese', 'Möglicher Zuschnitt', 'Prüfpunkte'];
@@ -16,19 +16,23 @@ export function leitfrage(a: Artikel): string {
   return gefunden ? (new Marked().parse(gefunden.text) as string) : '';
 }
 
-/** `titel` ist maskiertes HTML ohne Tags. */
-export interface Kapitel { id: string; titel: string }
-
-/** Wandelt den sichtbaren Teil eines Artikels in HTML um und sammelt die Kapitel fürs Inhaltsverzeichnis. */
-export function lesetext(a: Artikel): { html: string; kapitel: Kapitel[]; minuten: number } {
-  const markdown = abschnitte(a.body ?? '')
+/** Der Artikel ohne interne Abschnitte, Kapitel auf Ebene 2. */
+export function sichtbaresMarkdown(body: string): string {
+  return abschnitte(body)
     .filter((s) => !INTERN.includes(s.titel))
     .map((s) => {
       if (s.titel === 'Entwurf') return s.text.replace(/^## (Einstieg|Hauptteil|Schluss)\s*$/gm, '');
       return s.titel ? `## ${s.titel}\n\n${s.text}` : s.text;
     })
     .join('\n\n');
+}
 
+/** `titel` ist maskiertes HTML ohne Tags. */
+export interface Kapitel { id: string; titel: string }
+
+/** Wandelt den sichtbaren Teil eines Artikels in HTML um und sammelt die Kapitel fürs Inhaltsverzeichnis. */
+export function lesetext(a: Artikel): { html: string; kapitel: Kapitel[]; minuten: number } {
+  const markdown = sichtbaresMarkdown(a.body ?? '');
   const kapitel: Kapitel[] = [];
   const marked = new Marked({
     renderer: {

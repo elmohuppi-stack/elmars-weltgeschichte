@@ -84,7 +84,6 @@ Die Website ordnet alles in vier Ebenen: **Epoche → Abschnitt → Thema → Ar
 | `region` | empfohlen | Liste aus `Welt`, `Europa`, `Vorderer Orient`, `Asien`, `Afrika`, `Amerika`, `Ozeanien` |
 | `related` | nein | Liste von `slug`s oder `topic`-IDs, die unter „Verwandte Themen“ zuerst stehen |
 | `updated` | empfohlen | Datum `JJJJ-MM-TT`; steuert „Neu zu lesen“ auf der Startseite |
-| `audio` | nein | noch nicht verwenden, die Vertonung ist noch nicht eingerichtet |
 
 Leere optionale Felder sind erlaubt und gelten als nicht gesetzt. Andere Felder werden ignoriert.
 
@@ -118,6 +117,46 @@ cd site && npm ci && npm run build
 
 Läuft der Build ohne Fehler durch, klappt er in der Regel auch auf dem Server. Zum Lesen von Entwürfen: `npm run dev`.
 
+## Vertonung
+
+Veröffentlichte Artikel liest die KI-Stimme „Charon“ (Gemini-TTS). Ausgeführt wird das auf Elmars Rechner, nicht beim Deploy:
+
+```bash
+cd site && npm run vertonen
+```
+
+1. Das Skript sucht veröffentlichte Artikel ohne aktuelle Aufnahme. `-- --plan` zeigt sie nur an.
+2. Jeder Abschnitt wird gesprochen, automatisch mitgeschrieben und mit dem Text verglichen. Fehlt etwas, wird er wiederholt; gelingt das nicht, entsteht keine Aufnahme.
+3. Die MP3 wandert auf den Server nach `/var/www/weltgeschichte-audio`, nicht ins Git.
+4. Der Eintrag in `site/src/daten/audio.json` muss committet und gepusht werden, dann erscheint der Player. Die Datei nie von Hand ändern.
+
+### Ablauf für KI-Assistenten
+
+Das geht nur mit Terminalzugriff auf Elmars Mac, nicht in einem reinen Chat im Browser. Nötig sind Netzwerkzugriff, Node ab 22.18, `ffmpeg`, `rsync`, die Google-Anmeldung und der SSH-Zugang `elmarhepp`. Voraussetzungen prüfen:
+
+```bash
+gcloud auth application-default print-access-token >/dev/null && echo "Google ok"
+ssh -o BatchMode=yes -o ConnectTimeout=10 elmarhepp true && echo "Server ok"
+```
+
+Nach Elmars Auftrag, einen Artikel zu vertonen:
+
+1. Der Artikel ist freigegeben und steht auf `status: veroeffentlicht`.
+2. `cd site && npm ci`, falls `site/node_modules` fehlt.
+3. `npm run vertonen -- --plan` ausführen und Elmar die Liste zeigen.
+4. `npm run vertonen -- <slug>` ausführen. Eine Zeile mit `✓` heißt: gesprochen, geprüft und hochgeladen. Bei `✗` die Meldung weitergeben, die Prüfgrenzen im Skript nicht lockern.
+5. `npm run build` muss fehlerfrei laufen.
+6. Den Artikel und `site/src/daten/audio.json` committen und pushen.
+7. Nach dem Deploy prüfen, ob der Player auf der Artikelseite die Aufnahme abspielt.
+
+Fehlt die Google-Anmeldung, führt Elmar `gcloud auth application-default login` selbst aus.
+
+### Regeln der Vertonung
+
+Ändert sich ein Artikel, werden nur die betroffenen Abschnitte neu gesprochen. Bis dahin weist der Player auf den geänderten Text hin. Eine Probe ohne Veröffentlichung: `npm run vertonen -- --lokal <slug>`.
+
+Vorgelesen werden Titel, Überschriften, Absätze, Listen und Zitate. Tabellen, Bilder, Fußnotenzeichen wie `[1]` und die Quellen bleiben stumm. Wichtiges aus Tabellen gehört deshalb auch in den Text. Abkürzungen und schwierige Namen stehen mit ihrer Aussprache in `aussprache.json`.
+
 ## Deployment
 
 1. Der Push auf `main` startet `.github/workflows/deploy.yml`.
@@ -132,5 +171,6 @@ Scheitert der Build, bleibt die bisherige Fassung online und der Lauf wird unter
 - Für Artikel nur Dateien unter `content/` ändern, Bilder unter `site/public/bilder/`.
 - `status: veroeffentlicht` nur setzen, wenn Elmar den Text freigegeben hat.
 - Keine Quellen erfinden. Unsichere Angaben unter `# Prüfpunkte` vermerken.
+- `npm run vertonen` nur auf ausdrücklichen Auftrag ausführen, es kostet Geld.
 - `Dockerfile`, `docker-compose.yml`, `deploy/` und `.github/` nur auf ausdrücklichen Auftrag ändern.
 - Keine Passwörter, Schlüssel oder privaten Daten in das Repository schreiben.

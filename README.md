@@ -32,4 +32,4 @@ Die Suche funktioniert nur in der gebauten Fassung (`npm run build && npm run pr
 ## Nächste technische Schritte
 
 1. Artikelideen zu belastbaren Leitfragen und Gliederungen entwickeln.
-2. Vertonung mit Google-TTS einrichten.
+2. Fertige Artikel vertonen: `cd site && npm run vertonen` (siehe [TECHNIK.md](TECHNIK.md)).

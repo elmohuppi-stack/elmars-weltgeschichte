@@ -6,5 +6,9 @@ services:
     build: .
     ports:
       - "127.0.0.1:${WEB_PORT}:80"
+    # MP3s liegen neben dem Checkout, nicht darin: app-deploy bricht bei fremden Dateien ab.
+    # `npm run vertonen` lädt sie dorthin hoch.
+    volumes:
+      - /var/www/weltgeschichte-audio:/usr/share/nginx/html/audio:ro
     mem_limit: 64m
     restart: unless-stopped
