@@ -1,7 +1,7 @@
 ---
 title: "Der amerikanische Bürgerkrieg (1861–1865): Sklaverei, wirtschaftliche Interessen und der Kampf um die Zukunft einer Nation"
 slug: "amerikanischer-buergerkrieg"
-status: entwurf
+status: veroeffentlicht
 summary: "Ein Essay über Ursachen, Verlauf und Folgen des amerikanischen Bürgerkriegs sowie über Wirtschaftsordnung, politische Macht und die internationale Bedeutung der Union."
 epoch: ["19. Jahrhundert"]
 topics: ["USA", "Bürgerkrieg", "Sklaverei", "Emanzipation", "Wirtschaftsgeschichte", "Reconstruction"]
@@ -10,7 +10,7 @@ von: 1861
 bis: 1865
 region: ["Amerika"]
 created: ""
-updated: ""
+updated: "2026-12-25"
 ---
 
 # Leitfrage
