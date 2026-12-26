@@ -1,5 +1,5 @@
 /* Startseite (Übersicht), Zeitachse, Fragen */
-[data-reiter="zeit"] { --flaeche: #13171a; }
+[data-reiter="zeit"] { --flaeche: var(--grund); }
 [data-reiter="fragen"] { --flaeche: light-dark(#f3ead2, #262013); }
 [data-farbe="ocker"] { --pigment: #7d550c; --hell: #c98f24; }
 [data-farbe="rot"] { --pigment: #9a3324; --hell: #d9735f; }
@@ -101,8 +101,8 @@ main[data-reiter] ~ .fuss { margin-top: 0; }
 .vorschau .knopf { background: var(--text); color: var(--grund); border-color: var(--text); }
 .vorschau .knopf.zweit { background: transparent; color: var(--text); }
 
-/* Zeitachse: immer dunkel */
-.zeitseite { color: #e4e8ea; color-scheme: dark; padding-block: 0 2.5rem; }
+/* Zeitachse */
+.zeitseite { padding-block: 0 2.5rem; }
 .buehne { position: sticky; top: var(--kopfhoehe); z-index: 5; background: var(--flaeche); padding-block: .75rem .25rem; }
 .station { background: var(--pigment); color: #fff; padding: .8rem 1.25rem; display: flex; flex-wrap: wrap; gap: .4rem 2rem; align-items: center; min-height: 7.5rem; }
 .station > div { min-width: 0; }
@@ -115,21 +115,21 @@ main[data-reiter] ~ .fuss { margin-top: 0; }
 .quelle a { font-weight: 700; }
 .fahrt { display: flex; align-items: center; gap: .7rem; margin-top: .5rem; }
 .fahrt button { flex: none; width: 2.75rem; height: 2.4rem; font-size: 1.5rem; line-height: 1; color: inherit; background: none; border: 1px solid #9aa5ac; border-radius: 4px; cursor: pointer; }
-.fahrt input { flex: 1; min-width: 0; height: 2.4rem; margin: 0; accent-color: #f3ead2; }
+.fahrt input { flex: 1; min-width: 0; height: 2.4rem; margin: 0; accent-color: light-dark(#3b444a, #f3ead2); }
 .spurkopf { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.4rem; margin: 1.5rem 0 .6rem; }
 .spurkopf h2 { margin: 0 auto 0 0; font-size: 1.5rem; }
-.spuren li { border-top: 1px solid #2d353a; padding: .6rem .6rem .7rem; margin-inline: -.6rem; transition: background-color .3s; }
-.spuren li[data-aktiv] { background: #2b343a; box-shadow: inset 4px 0 0 var(--hell); }
+.spuren li { border-top: 1px solid var(--linie); padding: .6rem .6rem .7rem; margin-inline: -.6rem; transition: background-color .3s; }
+.spuren li[data-aktiv] { background: light-dark(#e3e8eb, #2b343a); box-shadow: inset 4px 0 0 var(--hell); }
 .spuren p { margin: 0 0 .45rem; display: flex; flex-wrap: wrap; gap: 0 .9rem; align-items: baseline; }
 .spuren a { font-weight: 650; font-size: 1.06rem; text-decoration: none; }
 .spuren a:hover { text-decoration: underline; }
-.spuren span, .enden { color: #aab4ba; font-size: .95rem; }
-.bahn { height: 1.1rem; background: #1c2226; position: relative; overflow: hidden; }
+.spuren span, .enden { color: var(--leise); font-size: .95rem; }
+.bahn { height: 1.1rem; background: light-dark(#eef1f3, #1c2226); position: relative; overflow: hidden; }
 .bahn i { position: absolute; top: 0; bottom: 0; }
 .balken { background: var(--hell); }
 .spuren li[data-geplant] .balken { background: transparent; border: 2px solid var(--hell); }
-.bahn .marke { width: 5px; background: #fff; }
-.enden { display: flex; justify-content: space-between; border-top: 1px solid #2d353a; padding-top: .5rem; margin: 0; }
+.bahn .marke { width: 5px; background: var(--text); }
+.enden { display: flex; justify-content: space-between; border-top: 1px solid var(--linie); padding-top: .5rem; margin: 0; }
 
 /* Fragen */
 .fragenseite { padding-block: 1.5rem 2.5rem; }
@@ -171,6 +171,6 @@ html[data-fassung="lang"] [data-weg="kurz"] { display: none !important; }
 .wege a { position: relative; z-index: 1; font-weight: 700; white-space: nowrap; }
 .tabelle td .wege a { display: inline; font-size: inherit; text-decoration: underline; }
 .spurkopf .fassungen-wahl { font-size: .95rem; }
-.spurkopf .fassungen-wahl { background: transparent; border-color: #2d353a; }
+.spurkopf .fassungen-wahl { background: transparent; border-color: var(--linie); }
 .karten details > a + a { margin-top: -.75rem; }
 .karten details > a.zweit, .karten details > a[data-weg] { font-weight: 400; }
