@@ -39,11 +39,11 @@ Ambedkar, als Kind in der Schule auf einen Sack abseits gesetzt, wurde Vorsitzen
 
 Ein Dalit kann heute Richter oder Staatspräsident werden. Die Gewalt ist dennoch nicht vorbei, Zehntausende Straftaten werden jährlich registriert. Um die Quoten wird heftig gestritten, und 2027 sollen erstmals seit der Unabhängigkeit alle Kasten gezählt werden.
 
-Festgehalten haben an der Ordnung freilich nicht nur die Oberen. Sie bot Arbeit, Verwandte, eigene Feste, und fast jede Gruppe fand jemanden unter sich. Inzwischen erben Töchter wie Söhne, und in Dorfräten ist ein Drittel der Sitze Frauen vorbehalten.
-
 ## Warum sie hält
 
 Die Kaste hängt nicht an einer einzigen Stütze. Verbietet man eine ihrer Formen, lebt sie in Namen, Netzwerken und Hochzeiten weiter. Verändert hat sie sich trotzdem tief: Was als göttliche Ordnung galt, muss sich heute rechtfertigen. In Mahad erinnert man noch immer an jenen Schluck Wasser.
+
+Festgehalten haben an der Ordnung freilich nicht nur die Oberen. Sie bot Arbeit, Verwandte, eigene Feste, und fast jede Gruppe fand jemanden unter sich. Inzwischen erben Töchter wie Söhne, und in Dorfräten ist ein Drittel der Sitze Frauen vorbehalten.
 
 Ob die Briten die moderne Kaste erst geschaffen haben, darüber streiten Fachleute, wie das Kapitel [Gezählt und sortiert](/artikel/kaste-und-gesellschaft/#kapitel-7) erzählt. Und wie Gandhi mit einem Fasten Ambedkar zum Nachgeben zwang, steht im Kapitel [Ambedkar](/artikel/kaste-und-gesellschaft/#kapitel-11). Alles ausführlich in [Kaste, Familie, Frauen](/artikel/kaste-und-gesellschaft/).
 

@@ -25,9 +25,9 @@ Viele hielten das für aussichtslos. Wie konnte es gelingen?
 
 Die Verfassung von 1950 gab allen Erwachsenen das Wahlrecht und schaffte die Unberührbarkeit ab. Statt allen Hindi aufzuzwingen, schnitt man die Bundesstaaten weitgehend nach Sprachen zu. Was nach Zerfall aussah, hielt das Land zusammen. Wo die Zentrale mit Gewalt antwortete, wie im Punjab oder in Kaschmir, wuchsen die Konflikte.
 
-1975 setzte Indira Gandhi die Grundrechte aus, ließ Gegner verhaften und die Presse zensieren. Zwei Jahre später ließ sie wählen und verlor. Die armen Wähler schickten sie fort.
-
 Zuvor hatte das Land über fünfhundert Fürstenstaaten eingegliedert, Millionen Flüchtlinge aufgenommen und mit den Nachbarn mehrere Kriege geführt, aus deren einem 1971 Bangladesch hervorging. Die Grüne Revolution mit neuem Saatgut befreite Indien von der Abhängigkeit von Getreidehilfen. Und nach den langen Jahren der Kongressherrschaft rückten regionale Parteien und Vertreter niedriger Kasten an die Macht.
+
+1975 setzte Indira Gandhi die Grundrechte aus, ließ Gegner verhaften und die Presse zensieren. Zwei Jahre später ließ sie wählen und verlor. Die armen Wähler schickten sie fort.
 
 ## Aufstieg
 

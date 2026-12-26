@@ -223,6 +223,7 @@ Ashoka versuchte, aus einer solchen Antwort eine Politik zu machen. Das gelang n
 
 - World History Encyclopedia: [The Edicts of Ashoka the Great](https://www.worldhistory.org/Edicts_of_Ashoka), nach der englischen Übersetzung von S. Dhammika.
 - [James Prinsep](https://en.wikipedia.org/wiki/James_Prinsep) und die Entzifferung der Brahmi-Schrift.
+- Richard Gombrich: What the Buddha Thought. London 2009.
 
 # Prüfpunkte
 

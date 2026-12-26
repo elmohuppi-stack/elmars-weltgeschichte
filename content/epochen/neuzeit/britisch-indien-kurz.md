@@ -27,11 +27,11 @@ Die Ostindien-Kompanie handelte mit Pfeffer und Stoffen, bis das Mogulreich zerf
 
 Die Folgen waren hart. 1770 starb in einer Hungersnot vielleicht ein Drittel der Menschen Bengalens, während die Steuern weiter eingetrieben wurden. Die berühmten Weber verloren gegen die Maschinen Englands, das seine Waren fast zollfrei einführen durfte.
 
+Die Kompanie gewann selten durch Überlegenheit allein. Ihre Gegner hatten Kanonen und gedrillte Regimenter, aber keine Einigkeit. Fürsten, die sich „schützen“ ließen, mussten britische Truppen bezahlen und verloren Schritt für Schritt Land. Bauern zahlten die Steuer in bar, auch nach schlechten Ernten, und gerieten in die Hand der Geldverleiher. Hunderttausende verpflichteten sich als Vertragsarbeiter auf Zuckerplantagen in Übersee.
+
 ## Der Aufstand
 
 1857 hieß es, die neuen Patronen seien mit Rinder- und Schweinefett geschmiert. Soldaten meuterten, weite Teile Nordindiens erhoben sich, Morde an britischen Familien wurden mit maßloser Gewalt vergolten. Danach übernahm die Krone. Wenig mehr als tausend hohe Beamte lenkten nun das Land, gestützt auf Fürsten, Grundherren und Heerscharen indischer Angestellter.
-
-Die Kompanie gewann selten durch Überlegenheit allein. Ihre Gegner hatten Kanonen und gedrillte Regimenter, aber keine Einigkeit. Fürsten, die sich „schützen“ ließen, mussten britische Truppen bezahlen und verloren Schritt für Schritt Land. Bauern zahlten die Steuer in bar, auch nach schlechten Ernten, und gerieten in die Hand der Geldverleiher. Hunderttausende verpflichteten sich als Vertragsarbeiter auf Zuckerplantagen in Übersee.
 
 ## Schienen und Hunger
 

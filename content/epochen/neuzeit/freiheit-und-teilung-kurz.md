@@ -37,9 +37,9 @@ Nicht alle folgten ihm. Ambedkar stritt für die Unberührbaren, andere setzten 
 
 1947 wollte das erschöpfte Britannien rasch hinaus. Ein Jurist, der Indien nie gesehen hatte, bekam etwa fünf Wochen, um die Grenze zu ziehen. Sie wurde erst nach der Unabhängigkeit bekannt. Mehr als zehn Millionen Menschen flohen. Züge kamen an, in denen nur Tote saßen. Wie viele starben, weiß niemand; die Schätzungen reichen von einigen Hunderttausend bis zu zwei Millionen.
 
-Gandhi fastete gegen die Gewalt. Am 30. Januar 1948 erschoss ihn ein Hindu-Nationalist, dem er zu nachgiebig gegen Muslime war.
-
 Aufhalten konnte die Gewalt kaum jemand. Die Armee wurde selbst geteilt, die neuen Regierungen waren wenige Tage alt, Gerüchte liefen den Flüchtlingen voraus. Frauen wurden verschleppt, Züge überfallen. Manche Nachbarn mordeten, andere versteckten die Bedrohten. Der Schriftsteller Saadat Hasan Manto erzählte von einem Mann, der sich weder nach Indien noch nach Pakistan verlegen lassen will und auf dem Streifen dazwischen liegen bleibt.
+
+Gandhi fastete gegen die Gewalt. Am 30. Januar 1948 erschoss ihn ein Hindu-Nationalist, dem er zu nachgiebig gegen Muslime war.
 
 ## Gewaltlos und blutig
 
