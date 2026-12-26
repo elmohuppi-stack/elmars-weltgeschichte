@@ -36,6 +36,10 @@ Später machten die Assyrer aus dem Krieg eine geplante Unternehmung mit Belager
 
 In Athen brauchte die Flotte Tausende Ruderer, meist ärmere Bürger. Wer die Stadt rettete, ließ sich in der Volksversammlung nicht mehr übergehen. Rom wiederum verband seine Provinzen durch Straßen, auf denen erst Legionen und dann Händler gingen. Aus Militärlagern wurden Städte wie Mainz.
 
+In China zwang der Wettkampf der Streitenden Reiche die Herrscher, ihre Untertanen in Registern zu erfassen. Man musste wissen, wer Steuern zahlen und wer marschieren konnte. Der Sieger vereinheitlichte Maße, Schrift und Münzen und herrschte mit großer Härte. Sein Reich zerfiel bald nach seinem Tod, viele seiner Einrichtungen aber blieben.
+
+Und die Mongolen? Sie verwüsteten ganze Landstriche und verbanden danach Eurasien so eng, dass Waren, Techniken und Wissen weiter reisen konnten als zuvor.
+
 ## Kanonen, Steuern, Rechner
 
 1453 brachen die Geschütze des Sultans die Mauern von Konstantinopel auf. Feuerwaffen waren teuer. Wer mithalten wollte, brauchte stehende Heere, regelmäßige Steuern und Kredit. Aus dieser Not wuchs ein gutes Stück des modernen Staates.
@@ -44,11 +48,15 @@ Die Weltkriege spannten Fabriken und Labore ein. Radar, Raketen, die Atombombe u
 
 ![Schwarzweißfoto: Zwei Frauen bedienen eine wandhohe Maschine voller Röhren, Schalter und Lochstreifen.](/bilder/militaer-colossus.jpg "Der Rechner Colossus in Bletchley Park, mit dem die Briten ab 1944 verschlüsselte deutsche Nachrichten angriffen. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colossus.jpg), gemeinfrei.")
 
+Auch die Eisenbahn zeigt, wie verschlungen die Wege sind. Erfunden wurde sie nicht für Soldaten. Aber Generäle erkannten rasch, dass man auf Schienen ganze Heere verlegen konnte, und das beeinflusste, wo gebaut wurde. Umgekehrt fährt heute jeder, der sein Telefon nach dem Weg fragt, mit einem Dienst, der einmal für Streitkräfte gedacht war.
+
 ## Die Gegenrechnung
 
 So weit klingt es wie eine Erfolgsgeschichte. Doch dieselbe Macht hat Karthago ausgelöscht, Städte Eurasiens unter den Mongolen verwüstet und im 20. Jahrhundert Millionen Menschen das Leben gekostet. Geld und kluge Köpfe, die in Waffen stecken, fehlen anderswo.
 
 Und vieles entstand ganz ohne Feldherren: der Ackerbau, große Teile der Mathematik, der Antrieb der Industrie. Vielleicht ist deshalb nicht der Krieg der eigentliche Motor, sondern die Fähigkeit, viele Menschen und Mittel für ein gemeinsames Ziel zu ordnen. Die lässt sich auch für Kanäle und Krankenhäuser nutzen.
+
+Entscheidend war am Ende wohl, was eine Gesellschaft mit diesen Fähigkeiten anfing. Ob eine Straße nur Truppen trägt oder auch Märkte verbindet, ob ein Rechner nur Geschosse lenkt oder auch Wetter vorhersagt, das ergibt sich nicht von selbst. Und eine bewaffnete Macht muss so eingebunden sein, dass sie sich nicht gegen die eigenen Bürger wenden kann. Auch diese Lehre hat viel Blut gekostet.
 
 ## Weiterlesen
 
