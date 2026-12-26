@@ -4,6 +4,7 @@ slug: "ende-der-eiszeit"
 status: veroeffentlicht
 summary: "Eisschilde schmelzen, das Meer steigt um 120 Meter, Wälder verdrängen die Steppe: wie der Klimawandel vor 20.000 bis 6.000 Jahren Europa, Amerika und den Nahen Osten veränderte."
 topic: "ende-der-eiszeit"
+edition: "lang"
 topics: [Vorgeschichte, Eiszeit, Klima, Migration, Landwirtschaft, Sesshaftigkeit]
 themen: ["Natur & Ernährung", "Mensch & Wanderung"]
 art: "Epoche & Ereignis"
