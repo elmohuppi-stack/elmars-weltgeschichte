@@ -1,8 +1,8 @@
 ---
 title: "Sultane und Moguln"
 slug: "moguln-in-indien"
-status: idee
-summary: "Wie muslimische Dynastien Indien beherrschten und was aus der Begegnung der Religionen entstand."
+status: veroeffentlicht
+summary: "Fünfhundert Jahre lang regierten muslimische Dynastien über ein Land, dessen Mehrheit nicht muslimisch war. Eroberung, Zusammenleben oder beides?"
 topic: "moguln-in-indien"
 edition: "lang"
 topics: ["Indien", "Islam"]
@@ -13,25 +13,152 @@ bis: 1757
 region: ["Asien"]
 related: ["osmanen-safawiden-moguln"]
 updated: 2026-12-26
+erschienen: 2026-12-26T17:30:00+01:00
+fragen:
+  - frage: "Wie kam der Islam nach Indien?"
+    abschnitt: "Händler, Krieger, Heilige"
+    antwort: "Auf mehreren Wegen: mit arabischen Händlern an die Küsten, mit Heeren nach Sindh und in die Nordebene und mit Sufis in Städte und Dörfer."
+  - frage: "Wurden die Inder zum Islam gezwungen?"
+    abschnitt: "Warum die Mehrheit blieb"
+    antwort: "Zwang kam vor, erklärt aber wenig. Die meisten blieben bei ihrem Glauben, und die größten muslimischen Gebiete lagen weit weg von den Hauptstädten."
+  - frage: "Wer war Akbar?"
+    abschnitt: "Akbar"
+    antwort: "Der Mogulherrscher von 1556 bis 1605, der ein Großreich baute, Hindus einbezog, eine Sondersteuer abschaffte und über die Religionen disputieren ließ."
+  - frage: "Warum wurde das Taj Mahal gebaut?"
+    abschnitt: "Ein Grab wie ein Paradies"
+    antwort: "Shah Jahan ließ es als Grabmal für seine Frau Mumtaz Mahal errichten, die 1631 bei einer Geburt starb."
+  - frage: "War Aurangzeb ein Eiferer?"
+    abschnitt: "Aurangzeb"
+    antwort: "Er führte die Sondersteuer für Nichtmuslime wieder ein und ließ Tempel zerstören, regierte aber auch mit vielen Hindus. Das Urteil ist heute politisch heftig umkämpft."
+stationen:
+  - jahr: 1206
+    wann: "1206"
+    titel: "Das Sultanat von Delhi"
+    abschnitt: "Sklaven als Sultane"
+    text: "Ein ehemaliger Militärsklave macht sich in Delhi zum Herrscher."
+  - jahr: 1526
+    wann: "1526"
+    titel: "Panipat"
+    abschnitt: "Babur"
+    text: "Ein Fürst aus Mittelasien besiegt den Sultan und gründet das Mogulreich."
+  - jahr: 1556
+    wann: "1556"
+    titel: "Akbar wird Herrscher"
+    abschnitt: "Akbar"
+    text: "Ein Dreizehnjähriger erbt ein wackliges Reich."
+  - jahr: 1632
+    wann: "um 1632"
+    titel: "Das Taj Mahal"
+    abschnitt: "Ein Grab wie ein Paradies"
+    text: "Der Bau des Grabmals in Agra beginnt."
+  - jahr: 1707
+    wann: "1707"
+    titel: "Aurangzebs Tod"
+    abschnitt: "Der Zerfall"
+    text: "Das riesige Reich beginnt auseinanderzufallen."
 ---
 
 # Leitfrage
 
 Eroberung, Zusammenleben oder beides?
 
-# Möglicher Zuschnitt
+# Entwurf
 
-Lange Fassung mit 5.500 bis 6.000 Wörtern, dazu eine Kurzfassung mit 700 bis 800 (`moguln-in-indien-kurz`, gleiche `topic`-ID).
+In den 1570er Jahren ließ ein Herrscher in seiner neuen Stadt Fatehpur Sikri ein Haus bauen, in dem Gelehrte streiten sollten. Zuerst kamen nur Muslime verschiedener Richtungen, und sie beschimpften einander so heftig, dass der Gastgeber die Geduld verlor. Dann lud er Hindus, Jainas, Parsen und schließlich katholische Priester aus Goa ein. Er selbst konnte vermutlich nicht lesen, ließ sich aber vorlesen und fragte unermüdlich.
 
-1. Sindh und das Delhi-Sultanat
-2. Sufis, Bhakti, Nanak und die Sikhs
-3. Babur
-4. Akbar
-5. Taj Mahal und Hofkunst
-6. Aurangzeb
-7. Marathen und Zerfall
+Er hieß Akbar. Sein Großvater war als Eroberer aus Mittelasien gekommen. Sein Urenkel Aurangzeb sollte Tempel niederreißen lassen. Zwischen diesen Namen liegt ein Streit, der Indien bis heute entzweit: Waren die fünf Jahrhunderte muslimischer Herrschaft eine Zeit der Fremdherrschaft und Zerstörung, oder ist in ihnen etwas gemeinsam gewachsen, ohne das Indien nicht zu denken ist?
+
+## Händler, Krieger, Heilige
+
+Der Islam kam nicht mit einem einzigen Heer. Arabische Händler segelten schon vor seiner Entstehung an die Westküste, um Pfeffer zu kaufen. Als sie Muslime geworden waren, kamen sie weiter, heirateten dort und bauten Moscheen. In Kerala entstanden so alte Gemeinden, die nie von einem muslimischen König regiert wurden.
+
+712 eroberte ein arabisches Heer unter Muhammad bin Qasim das Gebiet Sindh am unteren Indus. Die neuen Herren behandelten Buddhisten und Hindus ähnlich wie Juden und Christen: Sie durften gegen eine Abgabe bei ihrem Glauben bleiben. Weiter drangen die Araber kaum vor.
+
+Drei Jahrhunderte später stieß Mahmud von Ghazni aus dem heutigen Afghanistan immer wieder nach Indien vor. 1025 plünderte er das reiche Shiva-Heiligtum von Somnath. Für ihn waren die Züge Beute und Ruhm, als Verteidiger des Glaubens ließ er sich feiern. Der Gelehrte al-Biruni, der in seinem Gefolge lebte, lernte dagegen Sanskrit und schrieb ein großes, erstaunlich faires Buch über das Denken der Inder. Beides geschah zur selben Zeit.
+
+## Sklaven als Sultane
+
+Am Ende des 12. Jahrhunderts besiegten Heere aus Afghanistan die Fürsten der Nordebene. 1206 machte sich einer ihrer Befehlshaber, ein ehemaliger Militärsklave namens Qutb-ud-din Aibak, in Delhi selbstständig. Damit beginnt das Sultanat, das unter mehreren Dynastien mehr als dreihundert Jahre bestand. Für den Bau der ersten großen Moschee neben dem Turm Qutb Minar verwendete man Säulen aus zerstörten Tempeln, man sieht es ihnen noch an.
+
+Die Sultane stützten sich auf eine Elite aus Türken, Afghanen und Persern. Persisch wurde die Sprache der Verwaltung. Zweimal hatte Delhi ein seltenes Schicksal zu bestehen: Die Mongolen, die Bagdad zerstörten, wurden hier abgewehrt, und Indien wurde Zuflucht für Gelehrte, die vor ihnen flohen. Eine Frau, Razia, regierte einige Jahre selbst, gegen den Willen vieler Großer.
+
+Die Herrschaft reichte manchmal weit in den Süden, meist aber nicht lange. Muhammad bin Tughluq wollte im 14. Jahrhundert die Hauptstadt in den Dekkan verlegen und zwang die Bewohner zum Umzug, was in einem Desaster endete. Im Süden entstand in dieser Zeit das Königreich Vijayanagara, dessen Hauptstadt europäische Reisende mit Rom verglichen. 1398 verwüstete Timur, der Eroberer aus Mittelasien, Delhi so gründlich, dass die Stadt Jahrzehnte brauchte, um sich zu erholen.
+
+## Sufis, Sänger und die Sikhs
+
+Was die Menschen im Alltag zusammenbrachte, waren weniger die Sultane als die Heiligen. Sufis, die Mystiker des Islam, gründeten Niederlassungen, speisten Arme und hörten Musik, in der die Sehnsucht nach Gott besungen wird. Der bekannteste, Nizamuddin in Delhi, hielt Abstand vom Hof. Bis heute besuchen Hindus und Muslime sein Grab und die Schreine anderer Heiliger.
+
+Ihre Frömmigkeit glich in manchem der Bhakti, von der der dritte Teil, [Götter, Epen, Tempel](/artikel/entstehung-des-hinduismus/), erzählt. Der Weber Kabir, im 15. Jahrhundert in Benares in einer muslimischen Familie aufgewachsen, spottete über Priester und Mullahs zugleich und fand Gott im eigenen Inneren. Prinzessin Mirabai sang von ihrer Liebe zu Krishna gegen alle Erwartungen ihrer Familie.
+
+In dieser Luft wirkte Guru Nanak, 1469 im Punjab geboren. Er lehrte den einen, gestaltlosen Gott, ehrliche Arbeit, Teilen und die Gleichheit aller. Aus seinen Anhängern wurden die Sikhs, die Schüler. Die Vorstellung, der Sikhismus sei bloß eine Mischung aus Hinduismus und Islam, weisen viele von ihnen zurück: Sie verstehen ihn als eigene Offenbarung.
+
+## Warum die Mehrheit blieb
+
+Wenn Muslime so lange herrschten, warum wurde Indien nicht muslimisch, wie es Ägypten oder Iran wurden? Die Zahl der Herrschenden war klein, sie brauchten Bauern, Schreiber und Verbündete, die meisten von ihnen Hindus. Die Verbände der Kasten und Dörfer hielten ihre Mitglieder fest. Und wer Sondersteuern zahlte, war für die Kasse nützlicher als ein Bekehrter.
+
+Zwang kam vor, besonders im Krieg und gegenüber Gefangenen. Er erklärt aber nicht, wo der Islam wirklich Mehrheiten gewann. Das geschah vor allem im fernen Ostbengalen und im Westpunjab, nicht rund um Delhi und Agra, wo die Macht saß. Der Historiker Richard Eaton hat gezeigt, dass in Bengalen muslimische Pioniere, oft mit dem Ruf der Heiligkeit, Wald rodeten und die Menschen dort mit dem Reisbau zugleich die neue Religion annahmen, über Generationen. Andere Forschende betonen stärker den sozialen Druck und die Lage niedriger Gruppen. Eine einzige Ursache gibt es nicht.
+
+Auch die Tempel sind ein heikles Kapitel. Sie wurden zerstört, daran gibt es keinen Zweifel. Eaton argumentiert, getroffen worden seien vor allem Tempel, die mit besiegten Königen verbunden waren, ein Schlag gegen deren Herrschaft, und [nicht wahllos alle](https://thediplomat.com/2024/01/richard-eaton-on-the-desecration-of-hindu-temples-in-india). Kritiker halten die Zahlen für viel zu niedrig und die Deutung für beschönigend. Auch Hindukönige hatten gelegentlich Götterbilder ihrer Gegner verschleppt.
+
+## Babur
+
+1526 stand bei Panipat, nördlich von Delhi, ein Heer von vielleicht zwölftausend Mann einem weit größeren gegenüber. Sein Anführer Babur, ein Nachkomme Timurs und Dschingis Khans, hatte sein Stammland in Mittelasien verloren. Er besaß Kanonen und Musketen und eine geschickte Aufstellung mit zusammengebundenen Wagen. Der Sultan von Delhi fiel.
+
+Babur hinterließ eines der offensten Selbstzeugnisse eines Herrschers. Darin klagt er über Indien: keine guten Pferde, keine Melonen, keine Gärten, kein kaltes Wasser. Er legte Gärten an mit fließenden Kanälen, Abbilder eines verlorenen Zuhauses. „Mogul“ leitet sich vom persischen Wort für Mongole ab. Die Dynastie selbst nannte sich nach Timur.
+
+Sein Sohn Humayun verlor das Reich an einen fähigen afghanischen Herrscher, Sher Shah, floh nach Persien und gewann es erst 1555 zurück. Wenige Monate später stürzte er auf der Treppe seiner Bibliothek und starb.
+
+## Akbar
+
+Sein Sohn Akbar war dreizehn. Fast fünfzig Jahre später beherrschte er den ganzen Norden und Teile des Dekkan, ein Reich mit vielleicht hundert Millionen Menschen und damit eines der größten und reichsten der Erde. Er eroberte mit Härte; nach der Einnahme der Festung Chittor 1568 ließ er Zehntausende töten.
+
+Er regierte aber auch klug. Er heiratete Töchter rajputischer Fürsten, die ihren Glauben behielten, und machte ihre Väter und Brüder zu Generälen. Sein Finanzminister Todar Mal, ein Hindu, ließ das Land vermessen und die Steuern nach dem Ertrag festsetzen. 1564 schaffte Akbar die „jizya“ ab, die Kopfsteuer für Nichtmuslime, auch eine Pilgersteuer fiel. Die Offiziere erhielten Ränge und Einkünfte, aber kein erbliches Land, sodass sie vom Herrscher abhängig blieben.
+
+Seine Neugier in Glaubensfragen führte ihn zu dem Grundsatz des „Friedens mit allen“. Er umgab sich mit einem Kreis von Vertrauten, die ihm in besonderer Weise ergeben waren, und ließ Mahabharata und Ramayana ins Persische übersetzen. Strenge Gelehrte sahen darin Abfall vom Islam. Ob er eine neue Religion stiften wollte, ist umstritten; wahrscheinlicher suchte er eine Stellung über allen Lagern.
+
+## Ein Grab wie ein Paradies
+
+Unter Akbars Sohn Jahangir und seiner Frau Nur Jahan, die de facto mitregierte, und dann unter dem Enkel Shah Jahan erreichte die Hofkunst ihren Gipfel. Persische, indische und europäische Einflüsse verschmolzen in Miniaturen, Gärten, Teppichen und Bauten.
+
+1631 starb Shah Jahans Frau Mumtaz Mahal bei der Geburt ihres vierzehnten Kindes. Er ließ ihr in Agra ein Grabmal aus weißem Marmor errichten, am Fluss, inmitten eines vierfach geteilten Gartens, der die Flüsse des Paradieses darstellt. Zwanzigtausend Menschen sollen daran gearbeitet haben, genaue Zahlen gibt es nicht. Dass der Herrscher den Handwerkern die Hände abhacken ließ, ist eine Legende ohne Beleg.
+
+Dieselben Jahre brachten eine furchtbare Hungersnot im Westen des Landes. Europäische Reisende beschreiben Leichen auf den Straßen. Der Glanz des Hofes ruhte auf Steuern, die einen großen Teil der Ernte nahmen. 1658 setzte sein Sohn Aurangzeb den Vater ab und hielt ihn bis zu dessen Tod in der Festung von Agra gefangen, mit Blick auf das Grabmal.
+
+## Aurangzeb
+
+Aurangzeb hatte dafür seine Brüder besiegt und den Ältesten, Dara Shikoh, hinrichten lassen. Dara hatte die Upanishaden ins Persische übersetzen lassen; über eine lateinische Fassung kamen sie später nach Europa. Der sechste Sohn gegen den ersten: Gern wird daraus der Kampf von Frömmigkeit gegen Offenheit gemacht. Es war zuerst ein Kampf um den Thron, wie ihn die Dynastie regelmäßig führte.
+
+Aurangzeb lebte streng, soll Gebetskappen genäht haben und regierte fast fünfzig Jahre. Er führte 1679 die jizya wieder ein, ließ bedeutende Tempel niederreißen, darunter in Benares und Mathura, und den neunten Guru der Sikhs, Tegh Bahadur, hinrichten. Er stützte sich zugleich auf sehr viele Hindu-Offiziere, mehr als seine Vorgänger, und schützte andernorts Tempel mit Urkunden.
+
+Im heutigen Indien ist sein Name zum Schimpfwort geworden. Historikerinnen wie Audrey Truschke mahnen, ihn aus seiner Zeit zu verstehen; andere halten dem entgegen, er sei [auch nach den Maßstäben seiner Vorgänger ein Eiferer](https://scroll.in/article/856178/aurangzeb-was-a-bigot-not-just-by-our-standards-but-by-those-of-his-predecessors-and-peers) gewesen. Der Streit dreht sich um einen Toten und meint die Lebenden.
+
+## Die Gegner
+
+Im Westen erhob sich Shivaji, ein Fürst der Marathen. Aus Bergfestungen führte er schnelle Überfälle, entkam 1666 aus der Gewalt des Kaisers, nach der Erzählung in Obstkörben, und ließ sich 1674 zum König krönen. Heute ist er in Maharashtra ein Nationalheld. Die Sikhs formten sich unter dem zehnten Guru Gobind Singh 1699 zu einer wehrhaften Gemeinschaft, der Khalsa, mit ungeschnittenem Haar und Turban.
+
+Aurangzeb zog selbst in den Süden und blieb mehr als zwei Jahrzehnte im Feldlager. Er eroberte die letzten Sultanate des Dekkan und dehnte das Reich so weit aus wie nie. Die Marathen aber konnte er nicht fassen. Der Krieg verschlang Geld und Männer, Bauern und Grundherren erhoben sich. In einem späten Brief an seinen Sohn schrieb der alte Kaiser, er sei als Fremder gekommen und gehe als Fremder.
+
+## Der Zerfall
+
+Nach seinem Tod 1707 folgten Thronkämpfe und schwache Herrscher. Statthalter machten sich in Bengalen, Hyderabad und Awadh selbstständig. Die Marathen weiteten ihre Macht über große Teile Indiens aus. 1739 plünderte der persische Herrscher Nadir Schah Delhi und nahm den Pfauenthron mit.
+
+Arm war Indien damit nicht geworden. Die Regionen blühten vielerorts, Bengalen lieferte Stoffe in die ganze Welt. Europäische Handelsgesellschaften saßen längst in ihren Stützpunkten an den Küsten. In der Zerstückelung sahen sie ihre Gelegenheit. 1757 schlug ein Angestellter der britischen Ostindien-Kompanie bei Plassey den Herrscher von Bengalen. Davon erzählt der nächste Teil, [Unter britischer Herrschaft](/artikel/britisch-indien/).
+
+## Beides
+
+Eroberung oder Zusammenleben? Die Herrschaft begann mit Gewalt und blieb auf Waffen gestützt, wie fast jede Herrschaft ihrer Zeit. Tempel fielen, Menschen wurden versklavt. Und in denselben Jahrhunderten entstanden die Sprache, die man in Nordindien Hindi und Urdu nennt, die klassische Musik des Nordens, die Küche, die wir für indisch halten, die Lieder Kabirs, die Religion der Sikhs und das Taj Mahal.
+
+Wer nur das eine sieht, muss das andere weglassen. Die Gelehrten in Akbars Haus haben sich nicht geeinigt. Aber sie saßen in einem Raum.
+
+# Quellen und weiterführende Literatur
+
+- Richard Eaton, [Interview zur Tempelzerstörung](https://thediplomat.com/2024/01/richard-eaton-on-the-desecration-of-hindu-temples-in-india). The Diplomat, 2024.
+- Richard Eaton: [Temple Desecration and Indo-Muslim States](https://mail.franpritchett.com/00islamlinks/txt_eaton_temples1.pdf). Frontline, 2000.
+- Richard Eaton: The Rise of Islam and the Bengal Frontier. Berkeley 1993.
+- [Aurangzeb was a bigot](https://scroll.in/article/856178/aurangzeb-was-a-bigot-not-just-by-our-standards-but-by-those-of-his-predecessors-and-peers). Scroll, 2017.
+- Audrey Truschke: Aurangzeb. The Life and Legacy. Stanford 2017.
 
 # Prüfpunkte
 
-- Tempelzerstörungen und Bekehrungen sind umkämpft: Belege und Zahlen prüfen.
-- Den Süden mit Vijayanagara wenigstens knapp nennen.
+- Nachgeschlagen wurden nur Tempelzerstörung und Aurangzeb; Daten und Ereignisse sonst aus gesichertem Handbuchwissen.
+- Bevölkerungs- und Heereszahlen sind grobe Schätzungen.

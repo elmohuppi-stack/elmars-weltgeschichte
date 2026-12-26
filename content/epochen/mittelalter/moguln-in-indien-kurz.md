@@ -1,0 +1,50 @@
+---
+title: "Die Moguln: Kaiser zwischen Disput und Schwert"
+slug: "moguln-in-indien-kurz"
+status: veroeffentlicht
+summary: "Muslimische Herrscher regierten Jahrhunderte lang ein mehrheitlich anderes Volk. Darüber streitet Indien bis heute."
+topic: "moguln-in-indien"
+edition: "kurz"
+topics: ["Indien", "Islam"]
+themen: ["Herrschaft & Staat", "Glaube & Denken"]
+art: "Epoche & Ereignis"
+von: 1200
+bis: 1757
+region: ["Asien"]
+updated: 2026-12-26
+erschienen: 2026-12-26T17:30:00+01:00
+---
+
+# Entwurf
+
+In den 1570er Jahren lässt ein Herrscher ein Haus für Streitgespräche bauen. Muslime, Hindus, Jainas, Parsen und katholische Priester sollen sich dort die Meinung sagen. Der Gastgeber, Akbar, fragt und hört zu. Sein Urenkel wird Tempel niederreißen lassen.
+
+War die muslimische Herrschaft in Indien Eroberung oder Zusammenleben?
+
+## Viele Wege hinein
+
+Der Islam kam mit arabischen Händlern an die Küsten, mit einem Heer nach Sindh und mit Plünderern wie Mahmud von Ghazni ins Land. Ab 1206 regierten Sultane in Delhi, gestützt auf Türken, Afghanen und Perser. Tempel wurden zerstört, neben Delhis großem Turm sieht man ihre Säulen in einer Moschee.
+
+Näher kamen sich die Menschen an den Gräbern der Sufis, der islamischen Mystiker, und in den Liedern von Dichtern wie dem Weber Kabir. Im Punjab entstand mit Guru Nanak die Religion der Sikhs. Muslimisch wurde die Mehrheit nie. Am stärksten wuchs der Islam ausgerechnet fern der Hauptstädte, in Bengalen und im Westpunjab.
+
+## Der Glanz
+
+1526 gründete Babur, ein vertriebener Fürst aus Mittelasien, das Mogulreich. Sein Enkel Akbar machte daraus eines der reichsten Reiche der Welt. Er heiratete Hindu-Prinzessinnen, gab Hindus höchste Ämter und schaffte die Sondersteuer für Nichtmuslime ab. Er eroberte aber auch ohne Gnade.
+
+Unter seinem Enkel Shah Jahan entstand das Taj Mahal, Grabmal für eine Frau, die bei der Geburt ihres vierzehnten Kindes starb. Zur selben Zeit hungerten die Menschen im Westen des Landes.
+
+## Die Härte
+
+Shah Jahans Sohn Aurangzeb sperrte den Vater ein und ließ den Bruder töten. Er führte die Sondersteuer wieder ein und ließ bedeutende Tempel abreißen, beschäftigte aber zugleich viele Hindus in hohen Rängen. Heute ist sein Name in Indien eine politische Waffe. Sein langer Krieg gegen die Marathen erschöpfte das Reich, das nach 1707 zerfiel. In die Lücke stießen die Briten.
+
+## Beides
+
+Gewalt und Austausch gehören in dieselbe Geschichte. Ohne diese Jahrhunderte gäbe es weder das Taj Mahal noch die Sikhs, weder Urdu noch die klassische Musik des Nordens. Die Gelehrten in Akbars Haus haben sich nicht geeinigt. Aber sie saßen in einem Raum.
+
+Warum Indien nicht mehrheitlich muslimisch wurde, erörtert das Kapitel [Warum die Mehrheit blieb](/artikel/moguln-in-indien/#kapitel-4). Und wie der Streit um Aurangzeb heute geführt wird, steht im Kapitel [Aurangzeb](/artikel/moguln-in-indien/#kapitel-8). Alles ausführlich in [Sultane und Moguln](/artikel/moguln-in-indien/).
+
+# Quellen und weiterführende Literatur
+
+- Richard Eaton: [Interview zur Tempelzerstörung](https://thediplomat.com/2024/01/richard-eaton-on-the-desecration-of-hindu-temples-in-india). The Diplomat.
+- Richard Eaton: The Rise of Islam and the Bengal Frontier. Berkeley 1993.
+- Audrey Truschke: Aurangzeb. Stanford 2017.
