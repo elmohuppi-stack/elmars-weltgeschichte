@@ -17,6 +17,10 @@ In `content/` nachsehen, ob es das Thema schon gibt. Eine vorhandene Datei mit `
 - Quellen recherchieren und nur nennen, was wirklich gefunden und geprüft wurde. Nichts erfinden. Ist die Recherche nicht möglich, das im Pull Request deutlich sagen und offene Belege unter `# Prüfpunkte` vermerken.
 - Alle Metadaten ausfüllen, auch `fragen` und `stationen`.
 
+## Bilder, Karten und Schemata
+
+Nach `.claude/skills/artikel-bebildern/SKILL.md` vorgehen (in Claude Code der Skill `artikel-bebildern`). Neue Artikel nur bebildern, wenn Elmar es möchte.
+
 ## Prüfen
 
 ```bash
