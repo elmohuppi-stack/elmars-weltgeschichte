@@ -70,8 +70,6 @@ Wie veränderte das Ende der letzten Eiszeit die Lebensbedingungen der Menschhei
 
 # Entwurf
 
-*Vom Höhepunkt der Vereisung bis zu den ersten Städten: wie schmelzendes Eis Küsten, Wälder und Lebensweisen neu ordnete*
-
 ## Einleitung: Nicht eine neue Menschheit, sondern eine neue Welt
 
 Wer die Frühgeschichte erzählt, spricht meist von Homo sapiens und dem Auszug aus Afrika, dann von der Landwirtschaft und schließlich von den ersten Städten in Mesopotamien und Ägypten. Leicht übersehen wird dabei die Bühne, auf der all das geschah. Ihr Klima war keineswegs stabil: Über Hunderttausende von Jahren wechselten sich Eiszeiten und Warmzeiten ab und bestimmten, wo Menschen leben konnten, welche Tiere und Pflanzen sie vorfanden und welche Landschaften sie durchqueren konnten.
@@ -82,7 +80,7 @@ Der Klimawandel war allerdings nicht die alleinige Ursache der Landwirtschaft od
 
 Alle Jahresangaben „vor heute“ in diesem Artikel sind gerundet.
 
-## 1. Eine völlig andere Welt
+## Eine völlig andere Welt
 
 Die letzte Eiszeit war keine gleichförmige Kälte, sondern eine lange Folge kälterer und wärmerer Phasen. Ihren Höhepunkt, das sogenannte letzte glaziale Maximum, erreichte sie zwischen etwa 26.500 und 19.000 Jahren vor heute. Damals waren die großen Eisschilde am weitesten ausgedehnt.
 
@@ -100,7 +98,7 @@ Für Jäger war das attraktiv. Die Herden zogen oft jahreszeitlich vorhersehbar,
 
 Kalte Zeiten waren nicht zwangsläufig schlechte Zeiten. Offene Landschaften mit vielen großen Tieren boten in manchen Regionen Vorteile, die später verloren gingen. Umgekehrt waren Gebiete, die wir als fruchtbar oder bewohnbar kennen, während der Eiszeit ausgesprochen trocken, etwa Teile des Nahen Ostens und Nordafrikas. Mit der Erwärmung wurde nicht einfach Unbewohnbares bewohnbar. Die Vorteile wanderten von einer Region zur anderen.
 
-## 2. Europa unter dem Eis
+## Europa unter dem Eis
 
 Das Europa des Kältemaximums bestand grob aus drei Zonen: Land unter Gletschern, eisfreies, aber sehr unwirtliches Land und Gegenden, in denen Menschen vergleichsweise gut durch die Kälte kamen.
 
@@ -116,9 +114,7 @@ Auch die Alpen trugen eine mächtige Eismasse, deren Gletscher weit ins Vorland 
 
 Europa war trotzdem nicht menschenleer. Als wichtige Rückzugsräume gelten:
 
-- **Südwestfrankreich und die Iberische Halbinsel.** Die Nähe zu Atlantik und Mittelmeer milderte das Klima, Flusstäler und Küsten boten vielfältige Nahrung. Höhlenmalereien wie die von Lascaux und Altamira zeigen, wie reich die Kultur dieser Gesellschaften war.
-- **Italien.** Während die Alpen vergletschert waren, boten Mittel- und Süditalien zahlreiche eisfreie Lebensräume zwischen Küsten, Hügeln und Gebirgsrändern.
-- **Der Balkan.** Flusssysteme und unterschiedliche Höhenlagen schufen Vielfalt. Zugleich verband die Region Mittelmeerraum, Mitteleuropa und Vorderen Orient.
+In Südwestfrankreich und auf der Iberischen Halbinsel milderten Atlantik und Mittelmeer das Klima, Flusstäler und Küsten boten reiche Nahrung. Höhlenbilder wie die von Lascaux und Altamira zeigen, wie viel diese Gesellschaften hervorbrachten. In Italien blieben, während die Alpen unter Eis lagen, die Mitte und der Süden offen. Und auf dem Balkan schufen Flüsse und Höhenlagen eine große Vielfalt, zugleich führte hier ein Weg vom Mittelmeer und vom Vorderen Orient nach Mitteleuropa.
 
 Abgeschlossene Inseln waren diese Räume nicht. Auch weiter nördlich gab es eisfreie Gebiete, und Menschen bewegten sich je nach Klimaphase über weite Strecken.
 
@@ -130,17 +126,11 @@ Der größte Teil des heutigen Deutschlands lag nicht unter Eis, sah aber völli
 
 Die Entgletscherung verlief ungleichmäßig. Manche Gebiete waren schon vor etwa 18.000 Jahren eisfrei, andere blieben noch Jahrtausende bedeckt. Auch nach dem Rückzug der Gletscher war das Land zunächst kalt und kahl, die Wiederbesiedlung erfolgte in Schritten.
 
-| Zeit vor heute | Entwicklung |
-| --- | --- |
-| 20.000–18.000 Jahre | Die Entgletscherung beginnt an verschiedenen Rändern |
-| 17.000–15.000 Jahre | Eisfreie Landschaften breiten sich in Nord- und Mitteleuropa aus |
-| 15.000–13.000 Jahre | Menschen besiedeln weitere Lebensräume |
-| 12.900–11.700 Jahre | Kälterückfall der Jüngeren Dryas |
-| ab 11.700 Jahren | Holozän, gemäßigte Ökosysteme breiten sich rasch aus |
+Grob gesagt begann das Eis vor 20.000 bis 18.000 Jahren an den Rändern zu weichen. Zwei- bis dreitausend Jahre später breiteten sich in Nord- und Mitteleuropa eisfreie Landschaften aus, und vor 15.000 bis 13.000 Jahren erschlossen sich Menschen weitere davon. Dann kam ein Rückfall in die Kälte, und erst vor 11.700 Jahren setzte sich die Wärme rasch durch.
 
 Großbritannien war in dieser Zeit keine Insel. Große Teile lagen zunächst unter Eis, danach unter Tundra, und das Land hing mit dem Festland zusammen. Erst das steigende Meer trennte beide.
 
-## 3. Eine Erwärmung mit Rückschlägen
+## Eine Erwärmung mit Rückschlägen
 
 Das Eis verschwand weder an einem Tag noch in einer gleichmäßigen Bewegung. Lange, allmähliche Veränderungen wurden von abrupten Sprüngen unterbrochen.
 
@@ -160,7 +150,7 @@ Als Ursache gilt eine Störung der atlantischen Ozeanzirkulation. Eine wichtige 
 
 Vor etwa 11.700 Jahren endete die Jüngere Dryas, in Teilen der Nordhalbkugel ausgesprochen schnell. Damit begann die Epoche, in der wir bis heute leben. Die Gletscher zogen sich weiter zurück, Wälder breiteten sich aus, die Niederschläge verteilten sich neu, und neue Seen und Feuchtgebiete entstanden. Die Menschen richteten ihr Leben auf Wälder, Flüsse und Küsten aus. In Europa entstand daraus die Welt der Mittelsteinzeit, im Nahen Osten begann eine besonders folgenreiche Phase.
 
-## 4. Das Ende der großen Tiere
+## Das Ende der großen Tiere
 
 Eine der sichtbarsten Folgen war der Zusammenbruch der eiszeitlichen Megafauna. Wollhaarmammut und Wollhaarnashorn, Höhlenlöwe und Höhlenhyäne, Riesenhirsch und Steppenbison verschwanden, allerdings nicht gleichzeitig und nicht überall aus denselben Gründen.
 
@@ -174,7 +164,7 @@ Wie wenig es sich um ein einziges Ereignis handelte, zeigen die Mammuts. Auf dem
 
 Ein Mammut lieferte Fleisch und vor allem Fett, außerdem Häute, Sehnen und Knochen für Werkzeuge und Behausungen. Doch die Menschen lebten nie von Mammuts allein. Sie nutzten ein breites Angebot aus Pflanzen, kleinen und großen Tieren, Vögeln und Fischen und verschoben nun das Gewicht. In Europa entstand eine Wirtschaftsweise, die stärker auf Waldtiere, Fischfang und die Pflanzen der Jahreszeit setzte.
 
-## 5. Das Meer steigt: Die Landkarte verändert sich
+## Das Meer steigt: Die Landkarte verändert sich
 
 Der vielleicht folgenreichste und zugleich am wenigsten beachtete Teil der Geschichte spielt an den Küsten. Vor 20.000 Jahren stand das Meer rund 120 bis 130 Meter tiefer. Die flachen Schelfe an den Rändern der Kontinente waren vielerorts trockenes Land mit Flüssen, Seen, Ebenen, Sümpfen und Wäldern. Solche Gegenden waren besonders attraktiv, weil sie die Nahrung des Landes und des Wassers boten.
 
@@ -198,7 +188,7 @@ Doggerland war kein Einzelfall. Trocken lagen auch die Verbindung zwischen Sibir
 
 Für die Forschung ist das ein ernstes Problem. Viele steinzeitliche Fundstellen kennen wir aus Höhlen, Felsdächern und höher gelegenen Plätzen, wo sich Spuren gut erhalten. Wer an den damaligen Küsten lebte, ist dagegen schwer nachzuweisen, denn seine Lagerplätze liegen auf dem Meeresboden. Unser Bild der Frühgeschichte dürfte deshalb verzerrt sein: Wir sehen vor allem die Menschen, deren Lebensräume zufällig erhalten blieben.
 
-## 6. Amerika: Ein Weg öffnet und schließt sich
+## Amerika: Ein Weg öffnet und schließt sich
 
 ### Beringia
 
@@ -218,7 +208,7 @@ Die **Pazifikküste** ist die zweite Möglichkeit. Menschen könnten ihr zu Fuß
 
 Mit dem Schmelzen des Eises versank Beringia. Die Menschen in Amerika waren von ihren asiatischen Herkunftsgebieten nun weitgehend getrennt, wenn auch nicht ohne jeden späteren Kontakt. Der Klimawandel hatte den Weg erst geöffnet und dann wieder geschlossen. Mehr zu den großen Wanderungen erzählt der Artikel über [die Ausbreitung des Menschen](/artikel/ausbreitung-des-menschen/).
 
-## 7. Südostasien und Australien
+## Südostasien und Australien
 
 ### Sundaland
 
@@ -232,7 +222,7 @@ Zwischen Sundaland und Sahul lag aber auch bei tiefstem Meeresspiegel nie eine d
 
 Nach der Eiszeit wurden Neuguinea und Tasmanien von Australien getrennt. Kontakte wurden schwieriger, Traditionen entwickelten sich eigenständig, neue Küsten entstanden. Die Inselwelt, die uns selbstverständlich erscheint, hat ihre heutige Gestalt zu einem guten Teil erst durch den Anstieg des Meeres erhalten.
 
-## 8. Der Nahe Osten: Der Weg zur Landwirtschaft
+## Der Nahe Osten: Der Weg zur Landwirtschaft
 
 Der Vordere Orient lag weit außerhalb der großen Eisschilde und bot auf engem Raum sehr verschiedene Lebensräume. Durchgehend warm und fruchtbar war er nicht, auch hier schwankte das Klima erheblich.
 
@@ -260,15 +250,13 @@ Drei Orte zeigen die Spannweite dieser Zeit:
 
 ![Ein hoher T-förmiger Steinpfeiler mit Tierreliefs steht in einer Grabungsfläche, eingefasst von Trockenmauern.](/bilder/eiszeit-goebekli-tepe.jpg "Ein Pfeiler von Göbekli Tepe mit Reliefs von Tieren. Er wurde errichtet, bevor die bäuerliche Lebensweise voll ausgebildet war. | Foto: Teomancimit, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gobekli_Tepe_2.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
 
-- **Jericho** gehört zu den ältesten dauerhaft bewohnten Siedlungen der Welt. Schon im frühen Neolithikum standen dort eine Mauer und ein steinerner Turm.
-- **Göbekli Tepe** in Südostanatolien, etwa 9600 bis 8200 v. Chr., überrascht mit monumentalen Steinpfeilern. Aufwendige Kultbauten und die Organisation dahinter gab es also schon, bevor die bäuerliche Gesellschaft voll ausgebildet war.
-- **Çatalhöyük** in Anatolien war eine große jungsteinzeitliche Siedlung, deren Bewohner Ackerbau, Viehhaltung und Handwerk verbanden.
+Jericho gehört zu den ältesten dauerhaft bewohnten Siedlungen der Welt, und schon früh in der Jungsteinzeit standen dort eine Mauer und ein steinerner Turm. In Göbekli Tepe in Südostanatolien, etwa 9600 bis 8200 v. Chr., überraschen gewaltige Steinpfeiler: Große Kultbauten samt der nötigen Organisation gab es also schon, bevor die bäuerliche Gesellschaft voll ausgebildet war. Çatalhöyük in Anatolien schließlich war eine große Siedlung, deren Bewohner Ackerbau, Viehhaltung und Handwerk verbanden.
 
 ### Von den Dörfern zu den Städten
 
 Zwischen den ersten Bauern und den ersten Städten Mesopotamiens im 4. Jahrtausend v. Chr. liegen Jahrtausende. Das Klima schuf Voraussetzungen, erklärt aber weder Verwaltung noch Schrift noch Staaten. Dazu brauchte es wachsende Bevölkerungen, gespeicherte Überschüsse, organisierte Bewässerung, Eigentum und Abgaben, Fernhandel und Arbeitsteilung. Diesen Weg verfolgt der Artikel [Vom frühen Menschen zu den ersten Zivilisationen](/artikel/vom-fruehen-menschen-zu-zivilisationen/).
 
-## 9. Europa wird Waldland
+## Europa wird Waldland
 
 Während im Nahen Osten der Ackerbau begann, blieben die Menschen in Europa zunächst Jäger und Sammler. Sie lebten aber in einer völlig anderen Umwelt als ihre Vorfahren.
 
@@ -284,7 +272,7 @@ Flüsse, Seen und Feuchtgebiete boten Fisch, Muscheln, Wasservögel, Rohstoffe u
 
 Die Erwärmung machte nicht alle zu Bauern. Von Anatolien aus erreichte die Landwirtschaft ab etwa 7000 v. Chr. Südosteuropa und um 5500 v. Chr. Mitteleuropa. Dort brachte die Kultur der Linearbandkeramik Ackerbau und Viehzucht, Tongefäße, Dörfer mit großen Langhäusern und neue Formen des Zusammenlebens. Anderswo, etwa in Skandinavien und Teilen des Baltikums, hielten sich Jäger und Sammler noch lange. Über Jahrtausende existierten in Europa verschiedene Lebensformen nebeneinander.
 
-## 10. Andere Regionen, andere Wege
+## Andere Regionen, andere Wege
 
 ### Die grüne Sahara
 
@@ -302,43 +290,13 @@ In China entstand unabhängig vom Nahen Osten eine eigene Landwirtschaft, mit Hi
 
 Japan ist das beste Gegenbeispiel zur Gleichung von Sesshaftigkeit und Ackerbau. Die Jōmon-Kultur begann vor rund 16.000 Jahren. Ihre Menschen jagten, sammelten und fischten, stellten aber schon sehr früh Keramik her und lebten teils in dauerhaften Siedlungen. Reiche Küsten und Wälder versorgten sie über viele Jahrtausende.
 
-## 11. Was wissen wir sicher, was ist umstritten?
+## Was wissen wir sicher, was ist umstritten?
 
 Dass eine Klimaveränderung und ein gesellschaftlicher Wandel ungefähr gleichzeitig auftreten, heißt noch nicht, dass das eine das andere verursacht hat. Die Landwirtschaft entstand im Übergang zur Warmzeit, aber längst nicht überall, und viele Regionen blieben Jahrtausende lang bei Jagd und Sammeln. Gut gesichert sind vor allem die Umweltveränderungen. Vorsicht ist bei den Erklärungen für menschliches Handeln geboten.
 
-| Frage | Forschungsstand |
-| --- | --- |
-| Meeresspiegel im Eiszeitmaximum | Sehr gut belegt: etwa 120–130 m tiefer als heute |
-| Ausdehnung der Eisschilde | Gut rekonstruiert, regionale Details teils unsicher |
-| Beginn des Holozäns | Gut datiert: vor 11.700 Jahren |
-| Jüngere Dryas | Zusammenhang mit der Ozeanzirkulation gut begründet, Auslöser teils umstritten |
-| Rückzugsräume in Europa | Gut belegt, Grenzen und Bevölkerungszahlen unsicher |
-| Aussterben der Megafauna | Klima und Mensch wichtig, Gewichtung regional verschieden |
-| Besiedlung Amerikas | Vor Clovis gut belegt, früheste Daten und Routen diskutiert |
-| Sesshaftigkeit der Natufier | Gut belegt |
-| Ursprung der Landwirtschaft | Klima spielte mit, erklärt ihn aber nicht allein |
-| Ende Doggerlands | Überflutung gesichert, Bedeutung des Tsunamis offen |
-| Grüne Sahara | Gut belegt, regionaler Ablauf wird erforscht |
+Sehr gut belegt ist, dass das Meer im Kältemaximum etwa 120 bis 130 Meter tiefer stand und dass das Holozän vor 11.700 Jahren begann. Auch die Ausdehnung der Eisschilde, die Rückzugsräume in Europa, die Siedlungen der Natufier und die grüne Sahara stehen im Großen fest, selbst wenn Einzelheiten unsicher sind.
 
-## 12. Die wichtigsten Daten
-
-| Vor heute | Ereignis |
-| --- | --- |
-| 26.500–19.000 Jahre | Letztes glaziales Maximum |
-| um 20.000 Jahre | Stärkere Entgletscherung beginnt |
-| um 16.000 Jahre | In Japan beginnt die Jōmon-Kultur |
-| 15.000–11.700 Jahre | Natufien-Kultur in der Levante |
-| spätestens um 15.000 Jahre | Menschen leben in Amerika |
-| 14.700 Jahre | Bølling-Allerød: rasche Erwärmung |
-| 14.600 Jahre | Meltwater Pulse 1A: das Meer steigt sehr schnell |
-| 14.500 Jahre | Die Sahara beginnt zu ergrünen |
-| 12.900–11.700 Jahre | Jüngere Dryas |
-| 11.700 Jahre | Beginn des Holozäns |
-| 11.000–10.000 Jahre | Kulturpflanzen und frühe Dörfer im Nahen Osten |
-| 10.000–8.000 Jahre | Große Teile Sundalands und Doggerlands werden überflutet |
-| um 8.200 Jahre | Kurze Kältephase und Storegga-Tsunami |
-| 7.500–6.000 Jahre | Ackerbau in Mitteleuropa, Doggerlands Reste versinken |
-| um 5.000 Jahre | Erste Städte Mesopotamiens sind etabliert |
+Offener sind die Ursachen. Was genau die Jüngere Dryas auslöste, wie sich Klima und Jagd beim Aussterben der großen Tiere die Schuld teilen, wann und auf welchem Weg die ersten Menschen Amerika erreichten und wie schwer der Tsunami Doggerland traf, darüber wird weiter gestritten. Und den Ursprung der Landwirtschaft erklärt das Klima allein nicht.
 
 ## Schluss: Was blieb und was sich änderte
 
