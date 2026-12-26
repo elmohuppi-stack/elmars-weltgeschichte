@@ -102,6 +102,10 @@ Dieser kurze Satz wurde über zwei Jahrtausende immer wieder ausgelegt. Er verbi
 
 In einem anderen Gespräch will der Weise Yajnavalkya sein Haus verlassen und den Besitz unter seinen beiden Frauen teilen. Die eine, Maitreyi, fragt ihn, ob sie unsterblich würde, wenn ihr die ganze Erde voll Reichtum gehörte. Nein, sagt er. Dann, erwidert sie, was soll ich damit? Lehre mich, was du weißt. Und eine weitere Frau, die Gelehrte Gargi, bringt ihn in einer öffentlichen Disputation vor einem König mit ihren Fragen so weit, dass er ihr sagt, sie solle nicht weiterfragen, sonst falle ihr der Kopf ab. Solche Szenen zeigen Frauen als Denkende, wenn auch als Ausnahmen.
 
+Solche Gespräche fanden nicht nur unter Einsiedlern statt. Könige luden Gelehrte zu Redewettkämpfen und setzten Preise aus, einmal tausend Kühe mit Gold an den Hörnern. Wer siegte, gewann Ansehen, Schüler und Gönner. Die Fragen, die dort verhandelt wurden, klingen erstaunlich frei: Was bleibt vom Menschen, wenn die Stimme ins Feuer, der Atem in den Wind und das Auge zur Sonne geht? Wer träumt, wenn wir träumen? Gibt es im tiefen Schlaf noch jemanden? Eine Antwort lautet, das Selbst lasse sich nur durch Verneinung beschreiben, „nicht so, nicht so“, denn alles, was man benennen kann, ist es nicht.
+
+Daneben stand weiter das gewöhnliche Leben mit seinen Opfern. Die neuen Lehren verdrängten die alten nicht, sie lagerten sich darüber. Die Brahmanen entwickelten später eine Ordnung der Lebensstufen, die beides verbinden sollte: erst Schüler, dann Hausvater, im Alter Waldbewohner und zuletzt Entsagender. So durfte man die Welt verlassen, aber erst, nachdem man ihr Söhne und Opfer gegeben hatte.
+
 ## Die Aussteiger
 
 Außerhalb der Priesterschulen bildete sich eine zweite Bewegung. Männer, seltener Frauen, verließen Familie und Beruf, um als Wanderer zu leben. Man nannte sie „shramanas“, die sich Mühenden. Sie bettelten ihr Essen, schliefen unter Bäumen, übten Atemzucht und Versenkung oder quälten ihren Körper mit Fasten. In den Parks am Rand der Städte trafen sie sich und stritten öffentlich miteinander, und Zuhörer liefen ihnen zu.
@@ -119,6 +123,10 @@ Wann er lebte, ist überraschend unsicher. Lange setzte man seinen Tod um 480 v.
 Die berühmte Erzählung geht so: Der Vater schirmt den Sohn von allem Elend ab. Auf vier Ausfahrten begegnet der junge Mann dennoch einem Alten, einem Kranken, einem Toten und einem wandernden Asketen. In der Nacht verlässt er seine schlafende Frau und den neugeborenen Sohn, schneidet sich das Haar ab und zieht davon. Diese ausgeschmückte Fassung ist Jahrhunderte jünger als die ältesten Texte. Dort sagt der Buddha schlichter, er sei als junger Mann fortgegangen, obwohl Vater und Mutter weinten.
 
 Er lernte bei Meditationsmeistern und erreichte, was sie lehren konnten, fand es aber ungenügend. Dann versuchte er es mit strengster Askese, aß fast nichts, bis er, wie ein Text sagt, beim Berühren des Bauches die Wirbelsäule fassen konnte. Auch das brachte keine Einsicht. Er nahm wieder Nahrung an, eine Schale Milchreis nach der Überlieferung, und setzte sich in der Nähe von Gaya unter einen Feigenbaum. Dort, heißt es, erwachte er. „Buddha“ ist ein Titel und bedeutet „der Erwachte“.
+
+Die ältesten Berichte zeigen den Lehrer mitten in diesem Treiben, als einen unter vielen. Man fragt ihn, worin er sich von den anderen unterscheide, und er muss sich behaupten. Sie zeigen ihn auch als geschickten Gesprächspartner, der sein Gegenüber dort abholt, wo es steht. Einem Brahmanen, der das Opfer preist, erklärt er, das beste Opfer sei Freigebigkeit ohne Tötung. Einer Gruppe von Stadtleuten, die nicht wissen, welchem der vielen Lehrer sie glauben sollen, rät er, nichts bloß deshalb anzunehmen, weil es überliefert ist oder ein Meister es sagt, sondern zu prüfen, ob es zum Guten führt. Diese Rede an die Kalamas wird im Westen oft als Aufruf zum freien Denken zitiert. Sie setzt freilich voraus, dass die Prüfung am Ende zur Lehre führt.
+
+Das Nirvana, das er als Ziel nannte, hat er selten beschrieben. Das Wort meint das Verlöschen, wie bei einer Flamme, der der Brennstoff ausgeht. Ist das Vernichtung? Die Texte weisen das zurück, ebenso wie die Vorstellung eines ewigen Weiterlebens. Gemeint ist zunächst ein Zustand schon in diesem Leben, in dem Gier, Hass und Verblendung erloschen sind.
 
 ## Die erste Rede
 
@@ -140,6 +148,10 @@ Auch Frauen wurden aufgenommen, wenn auch zögernd. Nach der Überlieferung bat 
 
 Nach dem Tod des Lehrers kamen die Mönche zusammen, um seine Worte zu sammeln. Aufgeschrieben wurden sie erst Jahrhunderte später, bis dahin trug sie das Gedächtnis. Was davon auf den Buddha selbst zurückgeht und was spätere Generationen geformt haben, ist deshalb eine dauernde Streitfrage.
 
+Zum Weg gehörte eine tägliche Übung, die heute im Westen am bekanntesten ist. Der Mönch sitzt, folgt dem Atem, beobachtet Körper, Gefühle und Gedanken, wie sie entstehen und vergehen, ohne ihnen nachzulaufen. Die Laien übten vor allem anderes: nicht töten, nicht stehlen, keine sexuellen Verfehlungen, nicht lügen, sich nicht berauschen. Dazu kamen Geben und die Verehrung der Grabhügel, in denen man Überreste des Lehrers aufbewahrte. Für die meisten ging es weniger um das Erwachen als um ein gutes nächstes Leben.
+
+Am Ende seines Lebens, mit etwa achtzig Jahren, erkrankte der Lehrer nach einer Mahlzeit bei einem Schmied und starb in dem kleinen Ort Kushinagara. Einen Nachfolger bestimmte er nach der Überlieferung nicht. Die Lehre selbst solle der Führer sein. Darum spaltete sich die Gemeinschaft in den folgenden Jahrhunderten in viele Schulen. Aus einigen ging die Richtung der Älteren hervor, die heute in Sri Lanka und Südostasien lebt, aus anderen Strömungen das „große Fahrzeug“, das nach China und Japan zog und das Mitgefühl mit allen Wesen in den Mittelpunkt stellte.
+
 ## Die Sieger über sich selbst
 
 Ein Zeitgenosse des Buddha, Vardhamana, genannt Mahavira, „großer Held“, ging einen strengeren Weg. Auch er stammte aus einer führenden Familie im Nordosten und verließ sie als junger Mann. Zwölf Jahre lang übte er härteste Entsagung, ging schließlich ohne Kleider und lehrte dann dreißig Jahre. Seine Anhänger nennen sich Jainas, nach „jina“, Sieger. Für sie ist er nicht der Gründer, sondern der vierundzwanzigste einer Reihe von Lehrern, die den Weg durch den Strom der Wiedergeburten zeigen. Sein Vorgänger Parshva war vermutlich eine wirkliche Gestalt.
@@ -156,11 +168,15 @@ Er besiegte den König Poros, der auf Elefanten kämpfte, und setzte ihn wieder 
 
 Seine Begleiter staunten über nackte Weise, die sie „Gymnosophisten“ nannten. Einer von ihnen, Kalanos, folgte dem Heer nach Persien und ließ sich dort, krank und alt, ruhig auf einem Scheiterhaufen verbrennen. Solche Berichte haben das europäische Bild vom entsagenden Inder früh geprägt.
 
+Die Städte, in denen diese Lehrer wirkten, lagen in Staaten, die sich gegenseitig verschlangen. König Bimbisara von Magadha, ein Gönner des Buddha, soll von seinem eigenen Sohn Ajatashatru gestürzt und zu Tode gehungert worden sein. Der Sohn unterwarf in langem Krieg den Städtebund, zu dem Vaishali gehörte, unter anderem mit Steinschleudern und gepanzerten Wagen, wie die Überlieferung der Jainas erzählt. Nach ihm regierte in Magadha die Familie der Nandas, angeblich niedriger Herkunft, mit einem Heer und einem Schatz, von denen selbst griechische Berichte hörten. Sie hatten das Fundament gelegt, auf dem die Maurya bauten.
+
 ## Ein Reich entsteht
 
 Wenige Jahre nach Alexanders Abzug ergriff Chandragupta Maurya in Magadha die Macht, um 321 v. Chr. Über seine Herkunft gibt es nur Legenden. Als Ratgeber wird ihm der Brahmane Kautilya zugeschrieben, dem ein Lehrbuch der Staatskunst gilt, das Arthashastra. Es behandelt Steuern, Spione, Giftanschläge, Bündnisse und die Regel, dass der Nachbar der natürliche Feind sei und dessen Nachbar der Freund. Der erhaltene Text ist wohl erst Jahrhunderte später fertig geworden. Er zeigt aber, dass indisches Denken auch ganz nüchtern von Macht handeln konnte.
 
 Chandragupta stieß nach Westen vor und schloss mit Seleukos, einem Nachfolger Alexanders, einen Vertrag, bei dem Gebiete im Nordwesten an ihn fielen und Kriegselefanten nach Westen gingen. Ein Gesandter des Seleukos, Megasthenes, lebte in Pataliputra und beschrieb eine riesige, von Holzpalisaden umgebene Stadt. Unter Chandraguptas Sohn reichte das Reich weit in den Süden. Nach der Überlieferung der Jainas endete der Gründer selbst als Mönch, der sich zu Tode fastete.
+
+Ein Reich dieser Größe ließ sich nicht von einer Stadt aus lenken. Prinzen saßen als Statthalter in Taxila, Ujjain und im Süden. Beamte vermaßen Felder, erhoben Abgaben, überwachten Märkte und Gewichte. Die Straße von Pataliputra nach Nordwesten war eine Hauptader. Manche Historiker sehen ein straff geführtes Staatswesen, wie das Lehrbuch des Kautilya es zeichnet. Andere halten dagegen, außerhalb der Kerngebiete sei die Herrschaft locker gewesen, ein Netz aus Städten und Wegen, zwischen denen Waldvölker und örtliche Herren weitgehend für sich lebten. Die Fundorte der Inschriften sprechen dafür, dass der König vor allem an Verkehrsknoten, Grenzen und Rohstoffen Präsenz zeigte.
 
 ## Kalinga
 
@@ -179,6 +195,8 @@ Er schränkte das Schlachten am Hof ein, schützte bestimmte Tiere und gab Gefan
 Persönlich bekannte er sich als Laienanhänger des Buddha. Er besuchte Lumbini und Bodh Gaya und förderte den Orden. Die Überlieferung in Sri Lanka berichtet, sein Sohn Mahinda habe als Mönch die Lehre auf die Insel gebracht. Ashoka selbst nennt in einem Edikt Gesandte zu griechischen Königen im Westen, bis nach Ägypten und Makedonien. Ob sie dort Spuren hinterließen, weiß man nicht.
 
 War das Überzeugung oder Politik? Beides schließt sich nicht aus. Ein Reich aus vielen Völkern und Sprachen brauchte ein Band, das keiner Gruppe allein gehörte. Die Historikerin Romila Thapar hat diese politische Seite betont, andere lesen die Edikte stärker als persönliches Zeugnis. Entscheiden lässt sich das schwer, weil fast nur Ashokas eigene Stimme erhalten ist.
+
+Wie weit die Worte des Königs ins Leben drangen, wissen wir nicht. In einem späten Edikt blickt er zurück und zeigt sich zufrieden: Durch Vorschriften habe er wenig erreicht, durch Überzeugung mehr. Das klingt nach einem Herrscher, der an die Grenzen seiner Macht gestoßen war. Die Legenden der Buddhisten erzählen dagegen von einem Ashoka, der vor seiner Bekehrung eine Folterkammer unterhielt und danach fromm bis zur Verschwendung war. Am Ende habe er dem Orden so viel geschenkt, dass seine Minister ihm die Verfügung über den Schatz entzogen und ihm nur eine halbe Frucht blieb, die er noch weggab. Solche Geschichten sagen mehr über die Erzähler als über den Kaiser. Sie zeigen aber, was man sich von einem gerechten König erhoffte.
 
 ## Was bleibt von Ashoka
 

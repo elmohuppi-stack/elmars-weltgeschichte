@@ -35,11 +35,15 @@ Seine Diagnose klingt wie die eines Arztes. Das Leben ist vom Ungenügen durchzo
 
 Um ihn entstand eine Gemeinschaft von Bettelmönchen und, nach einigem Zögern, auch von Nonnen. Die Geburt sollte dort nicht zählen. Wann genau er lebte, ist bis heute umstritten.
 
+Die Gemeinschaft wuchs, weil Laien sie ernährten und dafür gutes Karma erwarben. Nach dem Tod des Lehrers gab es keinen Nachfolger; die Lehre selbst sollte führen. Daraus entstanden viele Schulen, von denen eine heute in Sri Lanka und Südostasien lebt und andere nach China und Japan zogen. Unterdessen wuchs Magadha am Ganges zur Großmacht. Kurz nachdem Alexander der Große am Indus umgekehrt war, gründete Chandragupta dort das erste Großreich des Subkontinents.
+
 ## Reue in Stein
 
 Rund zweihundert Jahre später regierte Ashoka ein Reich, das fast den ganzen Subkontinent umfasste. Um 261 v. Chr. eroberte er Kalinga an der Ostküste. Danach ließ er verkünden, hunderttausend Menschen seien getötet und noch mehr verschleppt worden, und er bereue es tief.
 
 Er ließ Brunnen graben, Heilstätten einrichten und bat seine Untertanen, fremde Religionen nicht zu schmähen. Ein reiner Friedensfürst war er dennoch nicht. Das eroberte Land gab er nicht zurück, das Heer blieb, die Todesstrafe auch. Und was wir von seiner Reue wissen, stammt vor allem von ihm selbst.
+
+Ashoka ließ seine Botschaften in der Sprache des Volkes einmeißeln, an Straßen und Grenzen, und Beamte sollten sie vorlesen. Am Ende blickte er selbst nüchtern zurück: Vorschriften hätten wenig bewirkt, Überzeugung mehr.
 
 ## Zwei Arten zu überdauern
 
