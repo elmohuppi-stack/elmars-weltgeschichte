@@ -9,7 +9,7 @@ content/**/*.md  →  Commit und Push auf main  →  GitHub Actions  →  Server
 ```
 
 - Live: https://weltgeschichte.elmarhepp.de
-- **Jeder Push auf `main` geht sofort live.** Es gibt keine Zwischenstufe und keine Tests.
+- **Jeder Push auf `main` geht sofort live.** Nur Pull Requests werden vorher automatisch gebaut (`.github/workflows/pruefen.yml`).
 - HTML wird nie von Hand geschrieben und nie committet. Geschrieben wird nur Markdown unter `content/`.
 - Das Repository ist öffentlich: Auch Entwürfe sind auf GitHub lesbar.
 
@@ -199,10 +199,19 @@ Vorgelesen werden Titel, Überschriften, Absätze, Listen und Zitate. Tabellen, 
 
 Scheitert der Build, bleibt die bisherige Fassung online und der Lauf wird unter [Actions](https://github.com/elmohuppi-stack/elmars-weltgeschichte/actions) rot. Zurückrollen: dort *deploy → Run workflow* mit dem vollständigen SHA eines älteren Commits.
 
+## Artikel vom Handy
+
+1. In der Claude-App unter **Code** (oder in ChatGPT unter **Codex**) dieses Repository wählen und den Auftrag schreiben.
+2. Die KI arbeitet nach [AGENTS.md](AGENTS.md) auf einem eigenen Branch. Daraus entsteht ein Pull Request.
+3. Auf GitHub lesen und warten, bis die Prüfung `pruefen` grün ist.
+4. **Merge** veröffentlicht den Artikel.
+
+Danach auf dem Mac zuerst `git pull` ausführen.
+
 ## Regeln für KI-Assistenten
 
 - Für Artikel nur Dateien unter `content/` ändern, Bilder unter `site/public/bilder/`.
-- `status: veroeffentlicht` nur setzen, wenn Elmar den Text freigegeben hat.
+- `status: veroeffentlicht` nur setzen, wenn Elmar den Text freigegeben hat. In einem Pull Request ist Elmars Merge die Freigabe (siehe [AGENTS.md](AGENTS.md)).
 - Keine Quellen erfinden. Unsichere Angaben unter `# Prüfpunkte` vermerken.
 - `npm run vertonen` nur auf ausdrücklichen Auftrag ausführen, es kostet Geld.
 - `Dockerfile`, `docker-compose.yml`, `deploy/` und `.github/` nur auf ausdrücklichen Auftrag ändern.

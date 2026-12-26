@@ -1,0 +1,37 @@
+# Elmars Weltgeschichte: Anleitung für KI-Assistenten
+
+Geschichtswebsite aus Markdown-Artikeln, live unter https://weltgeschichte.elmarhepp.de. Aufträge sind oft kurz und kommen vom Handy („Artikel über die Hanse, lang“). Fehlende Angaben sinnvoll ergänzen und die Wahl im Pull Request nennen, statt nachzufragen.
+
+## Vor dem Schreiben lesen
+
+1. `EDITORIAL_PLAN.md`: Ton, Fassungen, Redaktionsmaßstäbe
+2. `TECHNIK.md`: Ordner, Metadaten, Regeln für KI-Assistenten
+3. `ARTICLE_TEMPLATE.md`: Vorlage
+4. Einen veröffentlichten Artikel als Muster, etwa `content/querschnitt/geschichte-japans.md`
+
+In `content/` nachsehen, ob es das Thema schon gibt. Eine vorhandene Datei mit `status: idee` ausarbeiten, statt eine zweite anzulegen.
+
+## Artikel schreiben
+
+- Auf Deutsch, erzählend und anschaulich; Gesichertes, Vermutetes und Umstrittenes auseinanderhalten.
+- Quellen recherchieren und nur nennen, was wirklich gefunden und geprüft wurde. Nichts erfinden. Ist die Recherche nicht möglich, das im Pull Request deutlich sagen und offene Belege unter `# Prüfpunkte` vermerken.
+- Alle Metadaten ausfüllen, auch `fragen` und `stationen`.
+
+## Prüfen
+
+```bash
+cd site && npm ci && npm run build
+```
+
+Der Build muss fehlerfrei laufen. Kann er nicht laufen, das im Pull Request sagen.
+
+## Abgeben
+
+**In Cloud-Sitzungen (Handy, Web) nie direkt auf `main` pushen.** Jeder Push auf `main` geht sofort live.
+
+1. Eigener Branch, ein Artikel pro Pull Request, Titel „Neuer Artikel: …“.
+2. Im Pull Request darf `status: veroeffentlicht` stehen, mit aktuellem `erschienen` und `updated`: Elmars Merge ist die Freigabe. Will Elmar nur einen Entwurf, `status: entwurf` setzen.
+3. In die Beschreibung: Zusammenfassung in zwei, drei Sätzen, unsichere Stellen, Ergebnis des Builds.
+4. Den Pull Request nie selbst mergen und kein Auto-Merge einschalten.
+
+Auf Elmars Mac gilt, was Elmar in der Sitzung sagt.
