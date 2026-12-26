@@ -1,0 +1,27 @@
+---
+/** Schalter „Beide, Kurz, Lang“. Die Wahl gilt auf allen Seiten und bleibt gespeichert. */
+---
+<div class="ansicht fassungen-wahl" role="group" aria-label="Fassung">
+  <button type="button" data-fassung-wahl="beide">Beide</button>
+  <button type="button" data-fassung-wahl="kurz">Kurz</button>
+  <button type="button" data-fassung-wahl="lang">Lang</button>
+</div>
+{/* Läuft sofort, damit die Seite nicht erst in der falschen Fassung erscheint. */}
+<script is:inline>
+  (() => {
+    const wurzel = document.documentElement;
+    const knoepfe = document.querySelectorAll('[data-fassung-wahl]');
+    const setze = (wert) => {
+      wurzel.dataset.fassung = wert;
+      knoepfe.forEach((k) => k.setAttribute('aria-pressed', String(k.dataset.fassungWahl === wert)));
+    };
+    let gespeichert;
+    try { gespeichert = localStorage.getItem('fassung'); } catch {}
+    setze(gespeichert === 'kurz' || gespeichert === 'lang' ? gespeichert : 'beide');
+    knoepfe.forEach((k) => k.addEventListener('click', () => {
+      setze(k.dataset.fassungWahl);
+      try { localStorage.setItem('fassung', k.dataset.fassungWahl); } catch {}
+      document.dispatchEvent(new Event('fassung'));
+    }));
+  })();
+</script>

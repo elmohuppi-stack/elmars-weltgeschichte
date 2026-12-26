@@ -23,6 +23,10 @@ Nach `.claude/skills/artikel-schreiben/SKILL.md` vorgehen (in Claude Code der Sk
 
 Nach `.claude/skills/artikel-ueberarbeiten/SKILL.md` vorgehen (in Claude Code der Skill `artikel-ueberarbeiten`). Jeder Artikel muss sich gut lesen und gut vorlesen lassen.
 
+## Kurzfassungen
+
+Nach `.claude/skills/artikel-kurzfassung/SKILL.md` vorgehen (in Claude Code der Skill `artikel-kurzfassung`): eine eigene kurze Erzählung mit etwa einem Zehntel der Länge, die neugierig auf den langen Artikel macht.
+
 ## Bilder, Karten und Schemata
 
 Nach `.claude/skills/artikel-bebildern/SKILL.md` vorgehen (in Claude Code der Skill `artikel-bebildern`). Neue Artikel nur bebildern, wenn Elmar es möchte.

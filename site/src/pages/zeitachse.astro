@@ -1,10 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
+import Fassungswahl from '../komponenten/Fassungswahl.astro';
 import { zeitraum } from '../lib/artikel';
 import { eintraege, jahreHer, stationen } from '../lib/einstieg';
 
 const punkte = await stationen();
-const spuren = (await eintraege()).filter((e) => e.von !== undefined).sort((a, b) => a.von! - b.von!);
+const liste = await eintraege();
+const spuren = liste.filter((e) => e.von !== undefined).sort((a, b) => a.von! - b.von!);
+const kurzZu = new Map(liste.filter((e) => e.kurz && !e.nurKurz).map((e) => [e.id, e.kurz!]));
 const aeltestes = Math.min(-12000, ...spuren.map((e) => e.von!), ...punkte.map((p) => p.jahr));
 const stufen = [
   { name: 'Alles', vor: jahreHer(aeltestes), text: zeitraum({ von: aeltestes }) },
@@ -22,7 +25,15 @@ const stufen = [
           <div><p class="wann">{p.wann}</p><h2>{p.titel}</h2></div>
           <div>
             <p class="kurztext">{p.text}</p>
-            <p class="quelle"><a href={p.href}>Weiterlesen</a> <span>{p.artikelTitel}</span></p>
+            <p class="quelle">
+              {kurzZu.has(p.artikel) ? (<>
+                <a class="f-lang" href={p.href}>Weiterlesen</a>
+                <a class="f-kurz" href={kurzZu.get(p.artikel)!.link}>Kurzfassung lesen</a>
+                <a class="f-lang" data-weg="kurz" href={kurzZu.get(p.artikel)!.link}>Kurz, {kurzZu.get(p.artikel)!.minuten} Min.</a>
+                <a class="f-kurz" href={p.href}>Zum Kapitel der langen Fassung</a>
+              </>) : <a href={p.href}>Weiterlesen</a>}
+              <span>{p.artikelTitel}</span>
+            </p>
           </div>
         </section>
       ))}
@@ -39,6 +50,7 @@ const stufen = [
 
     <div class="spurkopf">
       <h2>Alle Artikel in der Zeit</h2>
+      {liste.some((e) => e.kurz) && <Fassungswahl />}
       <label class="haken"><input type="checkbox" id="geplante" /> Geplante Artikel zeigen</label>
       <div class="wahl" role="group" aria-label="Ausschnitt">
         {stufen.map((s, i) => <button type="button" data-stufe={s.vor} data-text={s.text} aria-pressed={String(i === 0)}>{s.name}</button>)}
@@ -46,8 +58,8 @@ const stufen = [
     </div>
     <ul class="spuren">
       {spuren.map((e) => (
-        <li data-artikel={e.id} data-farbe={e.farbe} data-von={jahreHer(e.von!)} data-bis={jahreHer(e.bis ?? e.von!)} data-geplant={e.fertig ? undefined : ''} hidden={!e.fertig}>
-          <p><a href={e.link}>{e.titel}</a> <span>{e.zeit}{!e.fertig && ', in Planung'}</span></p>
+        <li data-artikel={e.id} data-farbe={e.farbe} data-von={jahreHer(e.von!)} data-bis={jahreHer(e.bis ?? e.von!)} data-geplant={e.fertig ? undefined : ''} data-kurz={e.kurz ? '' : undefined} data-nur-kurz={e.nurKurz ? '' : undefined} hidden={!e.fertig}>
+          <p>{e.kurz && !e.nurKurz ? <><a class="f-lang" href={e.link}>{e.titel}</a><a class="f-kurz" href={e.kurz.link}>{e.kurz.titel}</a></> : <a href={e.link}>{e.titel}</a>} <span>{e.zeit}{!e.fertig && ', in Planung'}</span></p>
           <div class="bahn" aria-hidden="true"><i class="balken" /><i class="marke" hidden /></div>
         </li>
       ))}
@@ -74,7 +86,9 @@ const stufen = [
       punkte.forEach((p, i) => (p.hidden = i !== nr));
       for (const s of spuren) {
         s.toggleAttribute('data-aktiv', s.dataset.artikel === jetzt?.dataset.artikel);
-        s.hidden = s.hasAttribute('data-geplant') && !geplante.checked;
+        const fassung = document.documentElement.dataset.fassung;
+        s.hidden = (s.hasAttribute('data-geplant') && !geplante.checked)
+          || (fassung === 'kurz' && !s.hasAttribute('data-kurz')) || (fassung === 'lang' && s.hasAttribute('data-nur-kurz'));
         const a = Math.max(pos(Number(s.dataset.von)), 0), b = pos(Number(s.dataset.bis));
         const balken = s.querySelector<HTMLElement>('.balken')!;
         balken.hidden = b <= 0;
@@ -121,6 +135,7 @@ const stufen = [
     regler?.addEventListener('input', () => geh(Number(regler.value)));
     stufen.forEach((k, i) => k.addEventListener('click', () => { stufe = i; zeigen(); }));
     geplante.addEventListener('change', zeigen);
+    document.addEventListener('fassung', zeigen);
     zeigen();
   </script>
 </Base>

@@ -66,9 +66,20 @@ Weiterer Text.
 Die Website ordnet alles in vier Ebenen: **Epoche → Abschnitt → Thema → Artikel**. Übersichten zeigen Themen, nicht einzelne Artikel, damit sie auch bei Hunderten Texten lesbar bleiben.
 
 - Artikel mit derselben `topic`-ID bilden ein Thema. Fehlt `topic`, gilt der Name des Themenordners.
-- Ab zwei Artikeln entsteht automatisch die Themenseite `/thema/<topic>/`. Eine optionale `index.md` im Themenordner liefert ihr Titel, Zusammenfassung und Einleitung.
+- Ab zwei Artikeln (Kurzfassungen nicht mitgezählt) entsteht automatisch die Themenseite `/thema/<topic>/`. Eine optionale `index.md` im Themenordner liefert ihr Titel, Zusammenfassung und Einleitung.
 - Alle Artikel eines Themas müssen in derselben Epoche liegen.
 - Der Abschnitt innerhalb der Epoche (etwa „Das lange 19. Jahrhundert“) ergibt sich aus `von`.
+
+### Kurze und lange Fassung
+
+Zwei Artikel mit gleichem `topic`, `edition: "kurz"` und `edition: "lang"` (und gleicher oder keiner `perspective`) gelten als ein Paar:
+
+- Startseite, Zeitachse und Fragen zeigen **einen** Eintrag. Der Schalter „Beide, Kurz, Lang“ wählt die Fassung; die Wahl bleibt im Browser gespeichert. Er erscheint erst, wenn eine Kurzfassung veröffentlicht ist.
+- „Kurz“ zeigt auf Startseite und Zeitachse nur Themen mit Kurzfassung. Fragen und Stationen bleiben alle, ihr Hauptlink führt dann zur Kurzfassung.
+- Verzeichnis, Epochen und Schlagworte nennen die lange Fassung. Eine Kurzfassung allein erzeugt keine Themenseite.
+- Die Artikelseite wechselt unter dem Titel zwischen beiden Längen.
+
+`fragen` und `stationen` gehören nur in die lange Fassung.
 
 ### Metadaten
 

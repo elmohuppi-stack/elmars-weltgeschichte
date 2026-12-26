@@ -4,7 +4,7 @@ import Pfad from '../../komponenten/Pfad.astro';
 import Schlagworte from '../../komponenten/Schlagworte.astro';
 import Themenliste from '../../komponenten/Themenliste.astro';
 import Vorlesen from '../../komponenten/Vorlesen.astro';
-import { alleFamilien, artikelLink, istFertig, istLesbar, verwandte, zeitraum, FASSUNG, STATUS } from '../../lib/artikel';
+import { alleFamilien, artikelLink, istFertig, istKurzfassung, istLesbar, verwandte, zeitraum, FASSUNG, STATUS } from '../../lib/artikel';
 import { leitfrage, lesetext } from '../../lib/text';
 import { textKennung } from '../../lib/sprechtext';
 import aufnahmen from '../../daten/audio.json';
@@ -26,6 +26,12 @@ const { html, kapitel, minuten } = lesetext(a);
 const audio = (aufnahmen as Record<string, { datei: string; sekunden: number; text: string; kapitel?: number[] }>)[a.id];
 const veraltet = audio && audio.text !== textKennung(a.data.title, a.body ?? '');
 const eigeneSeite = f.link.startsWith('/thema/');
+// Kurze und lange Fassung desselben Blickwinkels: Schalter unter dem Titel.
+const laengen = lesbar && a.data.edition
+  ? f.artikel.filter((b) => istLesbar(b) && b.data.edition && b.data.perspective === a.data.perspective).sort((x) => (x.data.edition === 'kurz' ? -1 : 1))
+  : [];
+// Die Seitenleiste nennt andere Texte nur, wenn es mehr gibt als die beiden Längen.
+const weitereTexte = f.artikel.filter((b) => istLesbar(b) || !istKurzfassung(b)).length > Math.max(1, laengen.length);
 ---
 <Base title={a.data.title} description={a.data.summary} epoche={f.bereich.slug}>
   <div class="innen lesen">
@@ -37,6 +43,12 @@ const eigeneSeite = f.link.startsWith('/thema/');
         {!istFertig(a) && <span class="status">{STATUS[a.data.status]}</span>}
       </p>
       {a.data.summary && <p class="vorspann">{a.data.summary}</p>}
+      {laengen.length > 1 && (
+        <nav class="laengen" aria-label="Fassung" data-pagefind-ignore>
+          {laengen.map((b) => <a href={artikelLink(b)} aria-current={b === a ? 'page' : undefined}>{FASSUNG[b.data.edition!]} · {lesetext(b).minuten} Min.</a>)}
+        </nav>
+      )}
+      {a.data.edition === 'kurz' && <span hidden data-pagefind-meta="fassung">Kurzfassung</span>}
       <span hidden data-pagefind-filter="epoche">{f.bereich.titel}</span>
 
       {lesbar && <Vorlesen aufnahme={audio} veraltet={veraltet} />}
@@ -51,7 +63,7 @@ const eigeneSeite = f.link.startsWith('/thema/');
 
     <aside>
       {lesbar && <p class="dauer">{minuten} Min. Lesezeit</p>}
-      {f.artikel.length > 1 && (
+      {weitereTexte && (
         <nav aria-label="Texte zu diesem Thema">
           <h2>Zu diesem Thema</h2>
           <ul>

@@ -156,3 +156,16 @@ main[data-reiter] ~ .fuss { margin-top: 0; }
 }
 /* Sehr niedrige Fenster (Handy quer): Karte und Regler scrollen mit */
 @media (max-height: 32rem) { .buehne { position: static; } }
+
+/* Kurze und lange Fassung: die Wahl (Fassungswahl.astro) blendet das jeweils andere aus */
+html:not([data-fassung="kurz"]) .f-kurz { display: none !important; }
+html[data-fassung="kurz"] .f-lang,
+html[data-fassung="kurz"] [data-weg="lang"],
+html[data-fassung="lang"] [data-weg="kurz"] { display: none !important; }
+.wege { display: inline-flex; flex-wrap: wrap; gap: 0 .8rem; }
+.wege a { position: relative; z-index: 1; font-weight: 700; white-space: nowrap; }
+.tabelle td .wege a { display: inline; font-size: inherit; text-decoration: underline; }
+.spurkopf .fassungen-wahl { font-size: .95rem; }
+.spurkopf .fassungen-wahl { background: transparent; border-color: #2d353a; }
+.karten details > a + a { margin-top: -.75rem; }
+.karten details > a.zweit, .karten details > a[data-weg] { font-weight: 400; }

@@ -27,6 +27,8 @@ export const istFertig = (a: Artikel) => a.data.status === 'veroeffentlicht';
 /** Lokal (npm run dev) sind auch Entwürfe lesbar, veröffentlicht nur freigegebene Texte. */
 export const istLesbar = (a: Artikel) => istFertig(a) || (import.meta.env.DEV && a.data.status !== 'idee');
 export const artikelLink = (a: Artikel) => `/artikel/${a.id}/`;
+/** Perspektivtexte zählen als eigene Texte, auch wenn sie kurz sind. */
+export const istKurzfassung = (a: Artikel) => a.data.edition === 'kurz' && !a.data.perspective;
 
 const pfad = (a: Artikel) => a.filePath!.replaceAll('\\', '/').split('content/').slice(1).join('content/');
 
@@ -47,7 +49,8 @@ const rang = (a: Artikel) => (a.data.perspective ? 2 : 0) + (a.data.edition === 
 function baueFamilie(id: string, alle: Artikel[]): Familie {
   const uebersicht = alle.find((a) => pfad(a).endsWith('/index.md'));
   const artikel = alle.filter((a) => a !== uebersicht).sort((a, b) => Number(istFertig(b)) - Number(istFertig(a)) || rang(a) - rang(b) || a.data.title.localeCompare(b.data.title, 'de'));
-  const haupt = uebersicht ?? artikel[0]; // erschienene Texte stehen vorn
+  // Erschienene Texte stehen vorn. Titel und Ziel eines Themas gibt die lange Fassung, nicht die kurze.
+  const haupt = uebersicht ?? artikel.find((a) => !istKurzfassung(a) && istFertig(a) === istFertig(artikel[0])) ?? artikel[0];
   const bereiche = eindeutig(alle.map(bereichVon));
   if (bereiche.length > 1) throw new Error(`Thema "${id}" liegt in mehreren Bereichen: ${alle.map(pfad).join(', ')}`);
   const von = alle.flatMap((a) => a.data.von ?? []);
@@ -55,8 +58,8 @@ function baueFamilie(id: string, alle: Artikel[]): Familie {
   const reihenfolge = ['veroeffentlicht', 'in-pruefung', 'entwurf', 'idee'] as const;
   return {
     id, uebersicht, artikel, titel: haupt.data.title, text: haupt.data.summary, bereich: bereiche[0],
-    // Eine Themenseite für einen einzigen Artikel wäre ein leerer Zwischenschritt.
-    link: uebersicht || artikel.length > 1 ? `/thema/${id}/` : artikelLink(artikel[0]),
+    // Eine Themenseite für einen einzigen Artikel wäre ein leerer Zwischenschritt; eine Kurzfassung zählt nicht mit.
+    link: uebersicht || artikel.filter((a) => !istKurzfassung(a)).length > 1 ? `/thema/${id}/` : artikelLink(haupt),
     von: von.length ? Math.min(...von) : undefined,
     bis: bis.length ? Math.max(...bis) : undefined,
     regionen: eindeutig(alle.flatMap((a) => a.data.region ?? [])),

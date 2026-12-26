@@ -1,5 +1,5 @@
 ---
-import { zeitraum, type Familie } from '../lib/artikel';
+import { istFertig, istKurzfassung, zeitraum, type Familie } from '../lib/artikel';
 interface Props { familien: Familie[]; mitEpoche?: boolean }
 const { familien, mitEpoche } = Astro.props;
 ---
@@ -12,7 +12,8 @@ const { familien, mitEpoche } = Astro.props;
         {f.text && <p>{f.text}</p>}
         <p class="angaben">
           {mitEpoche && <span class="epoche">{f.bereich.titel}</span>}
-          {f.artikel.length > 1 && <span>{f.artikel.length} Texte</span>}
+          {f.artikel.filter((a) => !istKurzfassung(a)).length > 1 && <span>{f.artikel.length} Texte</span>}
+          {f.artikel.some((a) => istKurzfassung(a) && istFertig(a)) && <span>Auch als Kurzfassung</span>}
           {f.status && <span>{f.status}</span>}
         </p>
       </div>

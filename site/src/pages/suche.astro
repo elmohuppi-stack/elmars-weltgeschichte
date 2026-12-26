@@ -36,7 +36,9 @@ import Base from '../layouts/Base.astro';
         const a = Object.assign(document.createElement('a'), { href: d.url, textContent: d.meta.title, className: 'titel' });
         const p = document.createElement('p');
         p.innerHTML = d.excerpt; // von pagefind maskiert, nur <mark> ist Markup
-        li.append(a, p);
+        li.append(a);
+        if (d.meta.fassung) li.append(Object.assign(document.createElement('span'), { textContent: d.meta.fassung, className: 'fassungsmarke' }));
+        li.append(p);
         return li;
       }));
     }

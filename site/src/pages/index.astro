@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
-import { eintraege, type Eintrag } from '../lib/einstieg';
+import Fassungswahl from '../komponenten/Fassungswahl.astro';
+import { eintraege, type Eintrag, type Fassung } from '../lib/einstieg';
 import { ARTEN, EPOCHEN, REGIONEN, THEMEN } from '../lib/struktur';
 
 const liste = await eintraege();
@@ -14,6 +15,11 @@ const gruppen = ([
 /** „Japan: Vom … zur Weltmacht“ wird zu Titel und Untertitel. */
 const teile = (titel: string) => titel.match(/^(.*?)(?::| [–-]) (.*)$/)?.slice(1) ?? [titel, ''];
 const dauer = (e: Eintrag) => (e.fertig ? `${e.minuten} Min.` : e.status || 'In Planung');
+/** Gibt es beide Längen, stehen beide Texte im HTML; die Wahl blendet einen aus. */
+const paar = (e: Eintrag) => (e.nurKurz ? undefined : e.kurz);
+const varianten = (e: Eintrag): { v: Fassung; nur?: string }[] =>
+  paar(e) ? [{ v: e, nur: 'f-lang' }, { v: e.kurz!, nur: 'f-kurz' }] : [{ v: e }];
+const gibtKurz = liste.some((e) => e.kurz);
 /** Zeitleiste logarithmisch, damit die letzten Jahrtausende Platz bekommen. */
 const heute = new Date().getFullYear();
 const ort = (jahr: number) => {
@@ -26,6 +32,7 @@ const spanne = (e: Eintrag) => (e.von === undefined ? undefined : `left:${ort(e.
 const daten = liste.map((e) => ({
   id: e.id, fertig: e.fertig, suche: e.suchtext, themen: e.themen, epochen: e.epochen, regionen: e.regionen, arten: e.arten,
   neu: e.neu, zeit: e.von ?? 99999, az: e.titel, kurz: e.minuten ?? 99999,
+  hatKurz: !!e.kurz, hatLang: !e.nurKurz, minutenKurz: e.kurz?.minuten ?? 99999,
 }));
 ---
 <Base breit>
@@ -39,6 +46,7 @@ const daten = liste.map((e) => ({
         <option value="az">A bis Z</option>
         <option value="kurz">Kürzeste zuerst</option>
       </select>
+      {gibtKurz && <Fassungswahl />}
       <button type="button" class="fknopf" id="fknopf" aria-controls="filter" aria-expanded="false">Filter ▾</button>
       <div class="ansicht" role="group" aria-label="Ansicht">
         <button type="button" data-sicht="karten" aria-pressed="true">Karten</button>
@@ -69,10 +77,12 @@ const daten = liste.map((e) => ({
     <ul class="kacheln" data-ansicht="karten">
       {liste.map((e) => (
         <li class="kachel" data-id={e.id} data-farbe={e.farbe} data-geplant={e.fertig ? undefined : ''} hidden={!e.fertig}>
-          <h2><a href={e.link}>{teile(e.titel)[0]}<span class="unter">{teile(e.titel)[1]}</span></a></h2>
-          <p>{e.text}</p>
+          {varianten(e).map(({ v, nur }) => <h2 class={nur}><a href={v.link}>{teile(v.titel)[0]}<span class="unter">{teile(v.titel)[1]}</span></a></h2>)}
+          {varianten(e).map(({ v, nur }) => <p class={nur}>{v.text}</p>)}
           <div class="marken">{e.themen.map((t) => <button type="button" data-gruppe="themen" data-wert={t}>{t}</button>)}</div>
-          <p class="angaben"><span>{e.zeit}</span><span>{dauer(e)}</span></p>
+          <p class="angaben"><span>{e.zeit}</span>{paar(e) ? (
+            <span class="wege"><a data-weg="kurz" href={e.kurz!.link}>Kurz · {e.kurz!.minuten} Min.</a><a data-weg="lang" href={e.link}>Lang · {e.minuten} Min.</a></span>
+          ) : <span>{dauer(e)}</span>}</p>
           {spanne(e) && <span class="spanne" aria-hidden="true"><i style={spanne(e)} /></span>}
         </li>
       ))}
@@ -92,11 +102,13 @@ const daten = liste.map((e) => ({
         <tbody>
           {liste.map((e) => (
             <tr data-id={e.id} data-farbe={e.farbe} hidden={!e.fertig}>
-              <td><a href={e.link}>{teile(e.titel)[0]}<span class="unter">{teile(e.titel)[1]}</span></a></td>
+              <td>{varianten(e).map(({ v, nur }) => <a class={nur} href={v.link}>{teile(v.titel)[0]}<span class="unter">{teile(v.titel)[1]}</span></a>)}</td>
               <td>{e.zeit}</td>
               <td class="weg">{spanne(e) && <span class="spanne" aria-hidden="true"><i style={spanne(e)} /></span>}</td>
               <td class="weg"><div class="marken">{e.themen.map((t) => <button type="button" data-gruppe="themen" data-wert={t}>{t}</button>)}</div></td>
-              <td>{dauer(e)}</td>
+              <td>{paar(e) ? (
+                <span class="wege"><a data-weg="kurz" href={e.kurz!.link}>Kurz · {e.kurz!.minuten} Min.</a><a data-weg="lang" href={e.link}>Lang · {e.minuten} Min.</a></span>
+              ) : dauer(e)}</td>
             </tr>
           ))}
         </tbody>
@@ -107,7 +119,7 @@ const daten = liste.map((e) => ({
       <ul class="regal">
         {liste.map((e) => (
           <li data-id={e.id} data-farbe={e.farbe} hidden={!e.fertig}>
-            <a href={e.link}>{teile(e.titel)[0]} <small>· {dauer(e)}</small></a>
+            {varianten(e).map(({ v, nur }) => <a class={nur} href={v.link}>{teile(v.titel)[0]} <small>· {e.fertig ? `${v.minuten} Min.` : dauer(e)}</small></a>)}
           </li>
         ))}
       </ul>
@@ -115,14 +127,15 @@ const daten = liste.map((e) => ({
         {liste.map((e) => (
           <section data-vorschau={e.id} data-farbe={e.farbe} hidden>
             <small>{e.zeit}</small>
-            <h2>{teile(e.titel)[0]}<span class="unter">{teile(e.titel)[1]}</span></h2>
-            <p>{e.text}</p>
+            {varianten(e).map(({ v, nur }) => <h2 class={nur}>{teile(v.titel)[0]}<span class="unter">{teile(v.titel)[1]}</span></h2>)}
+            {varianten(e).map(({ v, nur }) => <p class={nur}>{v.text}</p>)}
             <p class="knoepfe">
-              <a class="knopf" href={e.link}>{e.fertig ? `Lesen, ${e.minuten} Min.` : 'Worum soll es gehen?'}</a>
-              {e.hoerminuten && <a class="knopf zweit" href={`${e.link}#anhoeren`}>▶ Hören, {e.hoerminuten} Min.</a>}
+              {paar(e) && <a class="knopf" data-weg="kurz" href={e.kurz!.link}>Kurz lesen, {e.kurz!.minuten} Min.</a>}
+              <a class="knopf" data-weg={paar(e) ? 'lang' : undefined} href={e.link}>{!e.fertig ? 'Worum soll es gehen?' : paar(e) ? `Lang lesen, ${e.minuten} Min.` : `Lesen, ${e.minuten} Min.`}</a>
+              {varianten(e).map(({ v, nur }) => v.hoerminuten && <a class:list={['knopf', 'zweit', nur]} href={`${v.link}#anhoeren`}>▶ Hören, {v.hoerminuten} Min.</a>)}
               {!e.fertig && <span>Noch nicht erschienen.</span>}
             </p>
-            {e.kapitel.length > 0 && <ol>{e.kapitel.map((k) => <li><span>{k.nr}</span><a href={k.href} set:html={k.titel} /></li>)}</ol>}
+            {varianten(e).map(({ v, nur }) => v.kapitel.length > 0 && <ol class={nur}>{v.kapitel.map((k) => <li><span>{k.nr}</span><a href={k.href} set:html={k.titel} /></li>)}</ol>)}
           </section>
         ))}
       </div>
@@ -133,7 +146,9 @@ const daten = liste.map((e) => ({
   <script>
     type Gruppe = 'themen' | 'epochen' | 'regionen' | 'arten';
     type Sortierung = 'neu' | 'zeit' | 'az' | 'kurz';
-    type Artikel = Record<Gruppe, string[]> & { id: string; fertig: boolean; suche: string; neu: number; zeit: number; az: string; kurz: number };
+    type Artikel = Record<Gruppe, string[]> & { id: string; fertig: boolean; suche: string; neu: number; zeit: number; az: string; kurz: number; hatKurz: boolean; hatLang: boolean; minutenKurz: number };
+    /** „beide“, „kurz“ oder „lang“; ohne Schalter gibt es keine Kurzfassung. */
+    const fassung = () => document.documentElement.dataset.fassung ?? 'beide';
 
     const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!;
     const $$ = <T extends HTMLElement = HTMLElement>(s: string) => [...document.querySelectorAll<T>(s)];
@@ -156,6 +171,8 @@ const daten = liste.map((e) => ({
 
     function passt(a: Artikel, ohne?: Gruppe) {
       if (!a.fertig && !geplante.checked) return false;
+      if (fassung() === 'kurz' && !a.hatKurz) return false;
+      if (fassung() === 'lang' && a.fertig && !a.hatLang) return false;
       if (!suche.value.toLowerCase().split(/\s+/).filter(Boolean).every((w) => a.suche.includes(w))) return false;
       return (Object.keys(wahl) as Gruppe[]).every((g) => g === ohne || !wahl[g].size || a[g].some((w) => wahl[g].has(w)));
     }
@@ -163,7 +180,8 @@ const daten = liste.map((e) => ({
     function zeigen() {
       const s = sortierung.value as Sortierung;
       const treffer = artikel.filter((a) => passt(a));
-      treffer.sort((a, b) => (s === 'az' ? a.az.localeCompare(b.az, 'de') : s === 'neu' ? b.neu - a.neu : a[s] - b[s]) || a.az.localeCompare(b.az, 'de'));
+      const wert = s === 'kurz' && fassung() === 'kurz' ? 'minutenKurz' : s;
+      treffer.sort((a, b) => (wert === 'az' ? a.az.localeCompare(b.az, 'de') : wert === 'neu' ? b.neu - a.neu : a[wert] - b[wert]) || a.az.localeCompare(b.az, 'de'));
       if (umgekehrt) treffer.reverse();
       const ids = treffer.map((a) => a.id);
       if (!ids.includes(gewaehlt)) gewaehlt = ids[0] ?? '';
@@ -244,6 +262,7 @@ const daten = liste.map((e) => ({
     });
     suche.addEventListener('input', zeigen);
     geplante.addEventListener('change', zeigen);
+    document.addEventListener('fassung', zeigen);
     sortierung.addEventListener('change', () => { umgekehrt = false; zeigen(); });
     zeigen();
     addEventListener('pageshow', zeigen);

@@ -154,3 +154,9 @@ mark { background: none; color: inherit; font-weight: 700; }
   .register a { grid-column: 1 / -1; }
   .register .angabe { display: none; }
 }
+
+/* Wechsel zwischen kurzer und langer Fassung */
+.laengen { display: flex; flex-wrap: wrap; gap: .5rem; margin: .8rem 0; }
+.laengen a { border: 1px solid var(--linie); border-radius: 6px; padding: .2rem .8rem; text-decoration: none; font-size: .92rem; }
+.laengen a[aria-current] { background: var(--text); border-color: var(--text); color: var(--grund); font-weight: 700; }
+.fassungsmarke { margin-left: .6rem; font-size: .85rem; color: var(--leise); }

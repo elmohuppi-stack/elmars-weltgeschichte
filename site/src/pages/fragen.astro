@@ -1,9 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
+import Fassungswahl from '../komponenten/Fassungswahl.astro';
 import { eintraege, fragen } from '../lib/einstieg';
 import { EPOCHEN, REGIONEN, THEMEN } from '../lib/struktur';
 
-const artikelDaten = new Map((await eintraege()).map((e) => [e.id, e]));
+const liste = await eintraege();
+// Auch eine Kurzfassung mit eigenen Fragen findet ihren Eintrag.
+const artikelDaten = new Map(liste.flatMap((e) => [[e.id, e], ...(e.kurz ? [[e.kurz.id, e] as const] : [])] as const));
+const kurzZu = new Map(liste.filter((e) => e.kurz && !e.nurKurz).map((e) => [e.id, e.kurz!]));
 const alle = (await fragen()).map((q, nr) => ({ ...q, nr, a: artikelDaten.get(q.artikel)! }));
 const artikel = [...new Map(alle.map((q) => [q.artikel, q.artikelTitel]))].sort((a, b) => a[1].localeCompare(b[1], 'de'));
 const gruppen = ([
@@ -24,6 +28,7 @@ const gruppen = ([
         <option value="artikel">Nach Artikel</option>
         <option value="az">Frage A bis Z</option>
       </select>
+      {liste.some((e) => e.kurz) && <Fassungswahl />}
       <button type="button" class="fknopf" id="fknopf" aria-controls="filter" aria-expanded="false">Filter ▾</button>
     </div>
 
@@ -58,7 +63,12 @@ const gruppen = ([
           data-nr={q.nr} data-zeit={q.a.von ?? 99999} data-neu={q.a.neu} data-titel={q.artikelTitel} data-frage={q.frage}>
           <summary>{q.frage}</summary>
           <p class="antwort">{q.antwort}</p>
-          <a href={q.href}>Weiterlesen: {q.artikelTitel}{q.nummer && `, Kapitel ${q.nummer}`}</a>
+          {kurzZu.has(q.artikel) ? (<>
+            <a class="f-lang" href={q.href}>Weiterlesen: {q.artikelTitel}{q.nummer && `, Kapitel ${q.nummer}`}</a>
+            <a class="f-lang" data-weg="kurz" href={kurzZu.get(q.artikel)!.link}>Oder kurz, {kurzZu.get(q.artikel)!.minuten} Min.</a>
+            <a class="f-kurz" href={kurzZu.get(q.artikel)!.link}>Kurzfassung lesen, {kurzZu.get(q.artikel)!.minuten} Min.</a>
+            <a class="f-kurz zweit" href={q.href}>Zum Kapitel der langen Fassung</a>
+          </>) : <a href={q.href}>Weiterlesen: {q.artikelTitel}{q.nummer && `, Kapitel ${q.nummer}`}</a>}
         </details>
       ))}
     </div>

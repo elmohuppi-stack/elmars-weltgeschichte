@@ -19,9 +19,18 @@ function ziel(a: Artikel, abschnitt: string) {
   return { href: `${artikelLink(a)}#${treffer.id}`, nummer: treffer.kapitel.match(/^(\d+)\./)?.[1] };
 }
 
-export interface Eintrag {
-  id: string; titel: string; text: string; link: string; zeit: string; farbe: string; fertig: boolean; status: string;
+/** Was sich zwischen kurzer und langer Fassung unterscheidet. */
+export interface Fassung {
+  id: string; titel: string; text: string; link: string;
   minuten?: number; hoerminuten?: number; kapitel: { nr?: string; titel: string; href: string }[];
+}
+
+/** Ein Eintrag je Gegenstand: die lange Fassung, dazu `kurz`, falls erschienen. */
+export interface Eintrag extends Fassung {
+  zeit: string; farbe: string; fertig: boolean; status: string;
+  kurz?: Fassung;
+  /** Nur die Kurzfassung ist erschienen; dann stehen ihre Angaben im Eintrag selbst. */
+  nurKurz?: boolean;
   neu: number; von?: number; bis?: number; suchtext: string;
   themen: string[]; epochen: string[]; regionen: string[]; arten: string[];
 }
@@ -43,7 +52,26 @@ function filter(f: Familie, artikel: Artikel[], von?: number, bis?: number) {
   };
 }
 
-/** Jeder erschienene Artikel einzeln, dazu je ein Eintrag für Themen, von denen noch nichts erschienen ist. */
+const istKurz = (a: Artikel) => a.data.edition === 'kurz';
+
+function fassung(a: Artikel) {
+  const { kapitel, minuten, anker } = lesetext(a);
+  const audio = (aufnahmen as Record<string, { sekunden: number }>)[a.id];
+  const inhalt = kapitel
+    .filter((k) => k.titel !== a.data.title && !/^(Quellen|Literatur|Weiterführende)/i.test(k.titel))
+    .map((k) => {
+      const [, nr, titel] = k.titel.match(/^(?:(\d+)\.\s*)?(.*)$/)!;
+      return { nr, titel, href: `${artikelLink(a)}#${k.id}` };
+    });
+  return {
+    angaben: { id: a.id, titel: a.data.title, text: a.data.summary, link: artikelLink(a), minuten,
+      hoerminuten: audio && Math.max(1, Math.round(audio.sekunden / 60)), kapitel: inhalt } satisfies Fassung,
+    neu: (a.data.erschienen ?? a.data.updated)?.getTime() ?? 0,
+    woerter: [a.data.title, a.data.summary, ...a.data.topics, ...a.data.themen, ...(a.data.region ?? []), ...anker.map((k) => ohneTags(k.titel))],
+  };
+}
+
+/** Jeder erschienene Artikel, Kurz- und Langfassung zusammen; dazu Themen, von denen noch nichts erschienen ist. */
 export async function eintraege(): Promise<Eintrag[]> {
   const liste = (await alleFamilien()).flatMap((f): Eintrag[] => {
     const erschienen = f.artikel.filter(istFertig);
@@ -52,21 +80,18 @@ export async function eintraege(): Promise<Eintrag[]> {
         status: f.status, kapitel: [], neu: 0, von: f.von, bis: f.bis, ...filter(f, f.artikel, f.von, f.bis),
         suchtext: [f.titel, f.text, ...f.schlagworte, ...f.regionen, ...f.artikel.flatMap((a) => a.data.themen)].join(' ').toLowerCase() }];
     }
-    return erschienen.map((a) => {
-      const { kapitel, minuten, anker } = lesetext(a);
-      const audio = (aufnahmen as Record<string, { sekunden: number }>)[a.id];
-      const inhalt = kapitel
-        .filter((k) => k.titel !== a.data.title && !/^(Quellen|Literatur|Weiterführende)/i.test(k.titel))
-        .map((k) => {
-          const [, nr, titel] = k.titel.match(/^(?:(\d+)\.\s*)?(.*)$/)!;
-          return { nr, titel, href: `${artikelLink(a)}#${k.id}` };
-        });
+    /** Die andere Länge desselben Blickwinkels. */
+    const partner = (a: Artikel) => erschienen.find((b) => istKurz(b) !== istKurz(a) && b.data.perspective === a.data.perspective);
+    return erschienen.filter((a) => !(istKurz(a) && partner(a))).map((a) => {
+      const haupt = fassung(a);
+      const k = istKurz(a) ? undefined : partner(a);
+      const kurz = k && fassung(k);
       return {
-        id: a.id, titel: a.data.title, text: a.data.summary, link: artikelLink(a), zeit: a.data.zeit ?? zeitraum(a.data), farbe: farbe(f, a),
-        fertig: true, status: '', minuten, hoerminuten: audio && Math.max(1, Math.round(audio.sekunden / 60)), kapitel: inhalt,
-        neu: (a.data.erschienen ?? a.data.updated)?.getTime() ?? 0, von: a.data.von, bis: a.data.bis ?? a.data.von,
+        ...haupt.angaben, kurz: istKurz(a) ? haupt.angaben : kurz?.angaben, nurKurz: istKurz(a),
+        zeit: a.data.zeit ?? zeitraum(a.data), farbe: farbe(f, a), fertig: true, status: '',
+        neu: Math.max(haupt.neu, kurz?.neu ?? 0), von: a.data.von, bis: a.data.bis ?? a.data.von,
         ...filter(f, [a], a.data.von, a.data.bis),
-        suchtext: [a.data.title, a.data.summary, ...a.data.topics, ...a.data.themen, ...(a.data.region ?? []), ...anker.map((k) => ohneTags(k.titel))].join(' ').toLowerCase(),
+        suchtext: [...new Set([...haupt.woerter, ...(kurz?.woerter ?? [])])].join(' ').toLowerCase(),
       };
     });
   });
