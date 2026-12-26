@@ -1,17 +1,6 @@
 /* Rubriken „Religionen“ und „Kulturen“ */
 .band a { text-decoration-color: currentColor; }
 .leise { color: var(--leise); margin: 0 0 .75rem; }
-.reihenkopf { display: flex; flex-wrap: wrap; gap: 1.5rem 2.5rem; align-items: flex-start; }
-.reihenkarte { flex: 1 1 24rem; display: block; background: color-mix(in srgb, var(--leise) 10%, var(--grund)); border-top: 6px solid #9a5f9e; border-radius: 6px; padding: 1.25rem 1.4rem; text-decoration: none; }
-[data-epoche="kulturen"] .reihenkarte { border-top-color: #3f9aa8; }
-[data-epoche="geschichte-denken"] .reihenkarte { border-top-color: #9aa5ac; }
-.reihenkarte strong { display: block; font-stretch: 80%; font-size: 1.85rem; line-height: 1.1; }
-.reihenkarte span { display: block; margin: .6rem 0 .9rem; font: 1.06rem/1.5 var(--lese); }
-.reihenkarte b { color: var(--akzent); }
-.kurzfolge { flex: 1 1 20rem; }
-.kurzfolge li { display: flex; gap: .75rem; border-top: 1px solid var(--linie); padding: .35rem 0; }
-.kurzfolge b { color: var(--akzent); min-width: 1.1rem; }
-.kurzfolge a { text-decoration: none; } .kurzfolge a:hover { text-decoration: underline; }
 .spaeter { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(14rem, 100%), 1fr)); gap: .7rem; }
 .spaeter li { border: 1px dashed var(--leise); border-radius: 6px; padding: .9rem 1rem; }
 .spaeter strong { display: block; font-stretch: 85%; font-size: 1.2rem; }
@@ -36,4 +25,61 @@
   .teile li > div { grid-column: 2 / -1; }
   .teile .wann { grid-column: 2; font-size: .92rem; }
   .teile .fassungen-da { font-size: .92rem; }
+}
+
+/* Rubrikseiten: niedriger Kopf, Filterleiste, Reihen nebeneinander oder als eine Liste */
+.band.knapp { padding: .9rem 0; }
+.band.knapp .innen { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1.5rem; }
+.band.knapp h1 { margin: 0; font-size: 2.1rem; }
+.band.knapp p { margin: 0; font-size: 1rem; }
+.filterleiste { position: sticky; top: var(--kopfhoehe); z-index: 5; background: var(--grund); border-bottom: 1px solid var(--linie); padding: .7rem 0; }
+.filterzeile { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.filterzeile + .filterzeile { margin-top: .55rem; }
+.filterleiste :is(button, input, select) { font: inherit; color: var(--text); }
+.filterleiste :is(input, select) { background: var(--grund); border: 1px solid var(--linie); border-radius: 6px; padding: .35rem .6rem; }
+.filterleiste input { flex: 1 1 12rem; min-width: 0; }
+.filterleiste label { display: flex; align-items: center; gap: .35rem; color: var(--leise); font-size: .9rem; }
+.chip { background: color-mix(in srgb, var(--leise) 10%, var(--grund)); border: 1px solid var(--linie); border-radius: 99px; padding: .3rem .9rem; font-weight: 600; cursor: pointer; }
+.chip small { font-weight: 400; opacity: .75; }
+.umschalter { display: inline-flex; border: 1px solid var(--linie); border-radius: 6px; overflow: hidden; }
+.umschalter button { background: none; border: 0; padding: .35rem .8rem; cursor: pointer; }
+.filterleiste [aria-pressed="true"] { background: var(--band); border-color: var(--band); color: #fff; }
+.trefferstand { color: var(--leise); font-size: .9rem; margin: .9rem 0 .4rem; }
+.spalten { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 0 1.6rem; align-items: start; }
+.spalte h2 { margin: 0; border-top: 5px solid var(--akzent); padding: .55rem 0 .5rem; font-size: 1.45rem; }
+.spalte h2 button { all: unset; display: flex; justify-content: space-between; gap: .5rem; width: 100%; }
+.spalte h2 button:focus-visible { outline: 3px solid var(--akzent); outline-offset: 3px; }
+.spalte h2 small { display: none; font-size: 1.1rem; }
+.leittitel { margin: -.25rem 0 .5rem; color: var(--leise); font-size: .88rem; }
+.leittitel a { color: var(--akzent); font-weight: 600; white-space: nowrap; }
+.teil { display: grid; grid-template-columns: 1.6rem minmax(0, 1fr); gap: 0 .5rem; border-top: 1px solid var(--linie); padding: .5rem 0; align-content: start; }
+.teil > :not(.nr) { grid-column: 2; }
+.teil .nr { grid-row: 1; color: var(--akzent); font-weight: 750; font-stretch: 80%; font-size: 1.15rem; line-height: 1.25; }
+.teil .was { grid-row: 1; }
+.teil strong { display: block; font-stretch: 88%; font-size: 1.05rem; line-height: 1.3; }
+.teil strong a { text-decoration: none; } .teil strong a:hover { text-decoration: underline; }
+.teil p { margin: .1rem 0 0; color: var(--leise); font-size: .9rem; }
+.teil .wann { color: var(--leise); font-size: .83rem; }
+.teil .fassungen-da { flex-wrap: wrap; gap: 0 .7rem; font-size: .83rem; }
+.spalten .teil :is(p, .reihe) { display: none; }
+.spalten.breit { grid-template-columns: minmax(0, 1fr); }
+.spalten.breit ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(20rem, 100%), 1fr)); gap: 0 1.6rem; }
+.spalten.breit .teil p { display: block; }
+.gesamtliste { border-bottom: 1px solid var(--linie); }
+.gesamtliste .teil { grid-template-columns: 2rem minmax(0, 1fr) 7.5rem 11rem 7rem; gap: 0 1rem; padding: .6rem 0; }
+.gesamtliste .teil > * { grid-column: auto; grid-row: auto; }
+.gesamtliste .reihe { color: var(--akzent); font-weight: 600; font-size: .85rem; }
+.gesamtliste .fassungen-da { flex-direction: column; align-items: flex-end; }
+@media (max-width: 52rem) {
+  .filterleiste { position: static; }
+  .spalten { grid-template-columns: minmax(0, 1fr); gap: .4rem 0; }
+  .spalten:not(.breit) h2 button { cursor: pointer; }
+  .spalten:not(.breit) h2 small { display: inline; }
+  .spalten:not(.breit) h2 small::after { content: " ▴"; }
+  .spalten:not(.breit) .zu h2 small::after { content: " ▾"; }
+  .spalten:not(.breit) .zu > :not(h2) { display: none; }
+  .gesamtliste .teil { grid-template-columns: 2rem minmax(0, 1fr); }
+  .gesamtliste .teil > :not(.nr) { grid-column: 2; }
+  .gesamtliste .teil .nr { grid-column: 1; grid-row: 1; }
+  .gesamtliste .fassungen-da { flex-direction: row; justify-content: flex-start; }
 }

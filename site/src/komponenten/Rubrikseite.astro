@@ -1,7 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Wirkung from './Wirkung.astro';
-import { RUBRIKEN, reiheLink, teile, teilstaende } from '../lib/religionen';
+import { RUBRIKEN, reiheLink, teile, teilstaende, type Teil } from '../lib/religionen';
+import { artikelLink, type Artikel } from '../lib/artikel';
+import { lesetext } from '../lib/text';
 import '../styles/religionen.css';
 
 interface Props { rubrik: keyof typeof RUBRIKEN; beschreibung: string; einleitung: string; spaeter?: { titel: string; text: string }[] }
@@ -9,30 +11,96 @@ const { rubrik, beschreibung, einleitung, spaeter = [] } = Astro.props;
 const R = RUBRIKEN[rubrik];
 
 const stand = await teilstaende();
+
+/** Jahre aus der Zeitangabe der Reihe, falls der Artikel (noch) keine nennt. */
+function jahre(zeit: string): number[] {
+  const teil = zeit.split('v. Chr.');
+  const zahlen = (s: string) => (s.match(/\d+/g) ?? []).map(Number);
+  const j = teil.flatMap((s, i) => zahlen(s).map((n) => (i < teil.length - 1 ? -n : n)));
+  if (zeit.includes('heute')) j.push(new Date().getFullYear());
+  return j;
+}
+
+function angaben(t: Teil) {
+  const s = stand.get(t.topic)!;
+  const haupt = s.lang ?? s.kurz;
+  const j = jahre(t.zeit);
+  const fassung = (name: string, a?: Artikel) => (a ? { name, link: artikelLink(a), minuten: lesetext(a).minuten } : undefined);
+  return {
+    link: s.link && haupt ? artikelLink(haupt) : undefined,
+    fassungen: [fassung('Kurz', s.kurz), fassung('Lang', s.lang)].filter((f) => f !== undefined),
+    von: haupt?.data.von ?? j[0],
+    bis: haupt?.data.bis ?? j.at(-1),
+    neu: haupt?.data.erschienen?.getTime() ?? 0,
+  };
+}
+
+const reihen = R.reihen.map((r) => ({ r, teile: teile(r).map((t, i) => ({ ...t, ...angaben(t), nr: i + 1 })) }));
+const anzahl = reihen.reduce((n, x) => n + x.teile.length, 0);
 ---
 <Base title={R.titel} description={beschreibung} epoche={R.slug}>
-  <div class="band"><div class="innen">
-    <p>Rubrik</p>
+  <div class="band knapp"><div class="innen">
     <h1>{R.titel}</h1>
     <p>{einleitung}</p>
   </div></div>
 
-  <div class="innen">
-    {R.reihen.map((r) => (
-      <section>
-        <h2>{r.titel}</h2>
-        <div class="reihenkopf">
-          <a class="reihenkarte" href={reiheLink(r)}>
-            <strong>{r.leittitel}</strong>
-            <span>{teile(r).length} Teile, jeder in einer kurzen und einer langen Fassung. Der Reihe nach oder einzeln zu lesen.</span>
-            <b>Reihe ansehen →</b>
-          </a>
-          <ol class="kurzfolge">
-            {teile(r).map((t, i) => <li><b>{i + 1}</b>{stand.get(t.topic)!.link ? <a href={stand.get(t.topic)!.link}>{t.titel}</a> : <span>{t.titel}</span>}</li>)}
-          </ol>
+  <form class="filterleiste" id="filter" role="search" hidden>
+    <div class="innen">
+      {reihen.length > 1 && (
+        <div class="filterzeile" role="group" aria-label="Reihe">
+          <button type="button" class="chip" data-reihe="" aria-pressed="true">Alle <small>{anzahl}</small></button>
+          {reihen.map(({ r, teile }) => <button type="button" class="chip" data-reihe={r.slug} aria-pressed="false">{r.titel} <small>{teile.length}</small></button>)}
         </div>
-      </section>
-    ))}
+      )}
+      <div class="filterzeile">
+        <input type="search" name="q" placeholder="In diesen Reihen suchen …" aria-label="In diesen Reihen suchen" />
+        <label>Zeit <select name="zeit">
+          <option value="">alle</option>
+          <option value="antike">Antike (bis 500)</option>
+          <option value="mittelalter">Mittelalter (500–1500)</option>
+          <option value="neuzeit">Neuzeit (1500–1900)</option>
+          <option value="seit1900">ab 1900</option>
+        </select></label>
+        <label>Sortieren <select name="sort">
+          <option value="">Reihenfolge der Reihe</option>
+          <option value="alt">Älteste Zeit zuerst</option>
+          <option value="jung">Jüngste Zeit zuerst</option>
+          <option value="titel">Titel A–Z</option>
+          <option value="neu">Zuletzt erschienen</option>
+        </select></label>
+        <span class="umschalter" role="group" aria-label="Ansicht">
+          <button type="button" data-ansicht="" aria-pressed="true">{reihen.length > 1 ? 'Nach Reihen' : 'Kompakt'}</button>
+          <button type="button" data-ansicht="liste" aria-pressed="false">{reihen.length > 1 ? 'Alles in einer Liste' : 'Liste'}</button>
+        </span>
+      </div>
+    </div>
+  </form>
+
+  <div class="innen">
+    <p class="trefferstand" id="trefferstand" aria-live="polite"></p>
+    <div class:list={['spalten', { breit: reihen.length === 1 }]} id="spalten" style={`--n:${reihen.length}`}>
+      {reihen.map(({ r, teile }) => (
+        <section class="spalte" data-reihe={r.slug}>
+          <h2><button type="button" aria-expanded="true"><span>{r.titel}</span><small>{teile.length}</small></button></h2>
+          <p class="leittitel">{r.leittitel} · <a href={reiheLink(r)}>Reihe ansehen →</a></p>
+          <ol>
+            {teile.map((t) => (
+              <li class="teil" data-reihe={r.slug} data-nr={t.nr} data-titel={t.titel} data-von={t.von} data-bis={t.bis} data-neu={t.neu}
+                data-suche={`${r.titel} ${t.titel} ${t.text} ${t.zeit}`.toLowerCase()}>
+                <span class="nr">{t.nr}</span>
+                <div class="was"><strong>{t.link ? <a href={t.link}>{t.titel}</a> : t.titel}</strong><p>{t.text}</p></div>
+                <span class="reihe">{r.titel}</span>
+                <span class="wann">{t.zeit}</span>
+                <span class="fassungen-da">
+                  {t.fassungen.length ? t.fassungen.map((f) => <a href={f.link}>{f.name} {f.minuten} Min.</a>) : 'geplant'}
+                </span>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))}
+    </div>
+    <ol class="gesamtliste" id="gesamtliste" hidden></ol>
 
     {spaeter.length > 0 && (
       <section>
@@ -49,3 +117,95 @@ const stand = await teilstaende();
     </section>
   </div>
 </Base>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('#filter')!;
+  const feld = <T extends HTMLElement>(name: string) => form.elements.namedItem(name) as unknown as T;
+  const suche = feld<HTMLInputElement>('q');
+  const zeit = feld<HTMLSelectElement>('zeit');
+  const sort = feld<HTMLSelectElement>('sort');
+  const spalten = document.querySelector<HTMLElement>('#spalten')!;
+  const gesamt = document.querySelector<HTMLOListElement>('#gesamtliste')!;
+  const stand = document.querySelector<HTMLElement>('#trefferstand')!;
+  const bloecke = [...spalten.querySelectorAll<HTMLElement>('.spalte')].map((el) => ({
+    el, slug: el.dataset.reihe!, liste: el.querySelector('ol')!, zeilen: [...el.querySelectorAll<HTMLLIElement>('.teil')],
+  }));
+  const alle = bloecke.flatMap((b) => b.zeilen);
+  const reiheKnoepfe = [...form.querySelectorAll<HTMLButtonElement>('[data-reihe]')];
+  const ansichtKnoepfe = [...form.querySelectorAll<HTMLButtonElement>('[data-ansicht]')];
+
+  const BEREICHE: Record<string, [number, number]> = { antike: [-1e6, 500], mittelalter: [500, 1500], neuzeit: [1500, 1900], seit1900: [1900, 1e6] };
+  const zahl = (li: HTMLElement, name: string, sonst: number) => (li.dataset[name] ? Number(li.dataset[name]) : sonst);
+  // Ohne Sortierwunsch bleibt die Reihenfolge der Seite; Teile ohne Jahr stehen beim Sortieren nach Zeit hinten.
+  const FOLGEN: Record<string, (a: HTMLElement, b: HTMLElement) => number> = {
+    '': (a, b) => alle.indexOf(a as HTMLLIElement) - alle.indexOf(b as HTMLLIElement),
+    alt: (a, b) => zahl(a, 'von', 1e9) - zahl(b, 'von', 1e9),
+    jung: (a, b) => zahl(b, 'bis', -1e9) - zahl(a, 'bis', -1e9),
+    titel: (a, b) => a.dataset.titel!.localeCompare(b.dataset.titel!, 'de'),
+    neu: (a, b) => zahl(b, 'neu', 0) - zahl(a, 'neu', 0),
+  };
+
+  let reihe = '';
+  let ansicht = '';
+  /** Nur auf dem Handy: aufgeklappte Reihen. */
+  const offen = new Set<string>();
+
+  function zeigen() {
+    const q = suche.value.trim().toLowerCase();
+    const bereich = BEREICHE[zeit.value];
+    let treffer = 0;
+    for (const li of alle) {
+      const von = zahl(li, 'von', NaN);
+      const passt = (!reihe || li.dataset.reihe === reihe) && li.dataset.suche!.includes(q)
+        && (!bereich || (von < bereich[1] && Math.max(von + 1, zahl(li, 'bis', von)) > bereich[0]));
+      li.hidden = !passt;
+      if (passt) treffer++;
+    }
+    const liste = ansicht === 'liste';
+    const folge = FOLGEN[sort.value] ?? FOLGEN[''];
+    if (liste) gesamt.append(...[...alle].sort(folge));
+    else for (const b of bloecke) b.liste.append(...[...b.zeilen].sort(folge));
+    spalten.hidden = liste || !treffer;
+    gesamt.hidden = !liste || !treffer;
+    const sichtbar = bloecke.filter((b) => b.zeilen.some((li) => !li.hidden));
+    for (const b of bloecke) {
+      b.el.hidden = !sichtbar.includes(b);
+      // Wer filtert oder sucht, will die Treffer sehen, nicht zugeklappte Überschriften.
+      const auf = offen.has(b.slug) || !!q || !!bereich || !!reihe || bloecke.length === 1;
+      b.el.classList.toggle('zu', !auf);
+      b.el.querySelector('h2 button')!.setAttribute('aria-expanded', String(auf));
+    }
+    spalten.classList.toggle('breit', sichtbar.length === 1);
+    spalten.style.setProperty('--n', String(sichtbar.length));
+    stand.textContent = !treffer ? 'Nichts gefunden. Filter lockern oder anders suchen.'
+      : `${treffer} von ${alle.length} Teilen${bereich && alle.some((li) => !li.dataset.von) ? ' · Teile ohne Jahresangabe sind ausgeblendet' : ''}`;
+    for (const k of reiheKnoepfe) k.setAttribute('aria-pressed', String(k.dataset.reihe === reihe));
+    for (const k of ansichtKnoepfe) k.setAttribute('aria-pressed', String(k.dataset.ansicht === ansicht));
+  }
+
+  /** Die Wahl steht in der Adresse: Zurück-Knopf und geteilte Links behalten sie. */
+  function merken() {
+    const p = new URLSearchParams();
+    for (const [name, wert] of [['q', suche.value], ['reihe', reihe], ['zeit', zeit.value], ['sort', sort.value], ['ansicht', ansicht]]) if (wert) p.set(name, wert);
+    history.replaceState(history.state, '', `${location.pathname}${p.size ? `?${p}` : ''}${location.hash}`);
+    zeigen();
+  }
+
+  const p = new URLSearchParams(location.search);
+  suche.value = p.get('q') ?? '';
+  zeit.value = BEREICHE[p.get('zeit') ?? ''] ? p.get('zeit')! : '';
+  sort.value = FOLGEN[p.get('sort') ?? ''] ? p.get('sort') ?? '' : '';
+  reihe = bloecke.some((b) => b.slug === p.get('reihe')) ? p.get('reihe')! : '';
+  ansicht = p.get('ansicht') === 'liste' ? 'liste' : '';
+
+  form.addEventListener('submit', (e) => e.preventDefault());
+  form.addEventListener('input', merken);
+  for (const k of reiheKnoepfe) k.addEventListener('click', () => { reihe = k.dataset.reihe!; merken(); });
+  for (const k of ansichtKnoepfe) k.addEventListener('click', () => { ansicht = k.dataset.ansicht!; merken(); });
+  for (const b of bloecke) b.el.querySelector('h2 button')!.addEventListener('click', () => {
+    offen.has(b.slug) ? offen.delete(b.slug) : offen.add(b.slug);
+    zeigen();
+  });
+  form.hidden = false;
+  zeigen();
+</script>

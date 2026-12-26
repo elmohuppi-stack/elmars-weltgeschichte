@@ -1,5 +1,5 @@
 /**
- * Rubriken „Religionen“, „Kulturen“ und „Geschichte denken“: Reihen als Leseweg. Die Artikel liegen weiter in ihrer
+ * Rubriken „Religionen“, „Kulturen“ und „Debatten“: Reihen als Leseweg. Die Artikel liegen weiter in ihrer
  * Epoche oder unter content/querschnitt/; zur Reihe gehören sie über ihre `topic`-ID.
  */
 import { alleFamilien, artikelLink, istFertig, istKurzfassung, type Artikel } from './artikel';
@@ -166,7 +166,7 @@ export const DENKEN: Reihe[] = [
 export const RUBRIKEN = {
   religionen: { slug: 'religionen', titel: 'Religionen', farbe: 'violett', reihen: REIHEN },
   kulturen: { slug: 'kulturen', titel: 'Kulturen', farbe: 'petrol', reihen: KULTUREN },
-  denken: { slug: 'geschichte-denken', titel: 'Geschichte denken', farbe: 'grau', reihen: DENKEN },
+  denken: { slug: 'geschichte-denken', titel: 'Debatten', farbe: 'grau', reihen: DENKEN },
 };
 const ALLE = [...REIHEN, ...KULTUREN, ...DENKEN];
 export const rubrik = (r: Reihe) => (DENKEN.includes(r) ? RUBRIKEN.denken : KULTUREN.includes(r) ? RUBRIKEN.kulturen : RUBRIKEN.religionen);
