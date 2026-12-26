@@ -10,7 +10,7 @@ art: "Epoche & Ereignis"
 region: ["Welt"]
 related: ["vom-fruehen-menschen-zu-zivilisationen", "ausbreitung-des-menschen"]
 created: "2026-12-25"
-updated: "2026-12-25"
+updated: "2026-12-26"
 erschienen: 2026-12-25T20:45:00+01:00
 von: -24500
 bis: -3000
@@ -108,6 +108,8 @@ Das Europa des Kältemaximums bestand grob aus drei Zonen: Land unter Gletschern
 
 Der Fennoskandische Eisschild bedeckte Norwegen, Schweden, Finnland, große Teile Dänemarks und des Baltikums sowie Teile Norddeutschlands, Polens und Nordwestrusslands. In Deutschland reichte er zeitweise bis nach Brandenburg.
 
+![Karte Europas mit einem großen weißen Eisschild über Skandinavien, den Britischen Inseln und dem Norden sowie einer kleineren Eiskappe über den Alpen; die Küsten reichen weiter ins Meer als heute.](/bilder/eiszeit-karte-vereisung.jpg "Europa während der letzten Vereisung. Die Eisränder sind frei nach Vorlagen eingezeichnet und nur als grobe Orientierung zu lesen. | Karte: Ulamm, auf Grundlage einer Reliefkarte von San Jose, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Weichsel-W%C3%BCrm-Glaciation.png), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de).")
+
 Auch die Alpen trugen eine mächtige Eismasse, deren Gletscher weit ins Vorland ausgriffen, in die Schweiz, nach Österreich, Süddeutschland, Norditalien und Ostfrankreich. Sie waren zeitweise kein Gebirge mit einzelnen Gletschern, sondern ein zusammenhängender Eiskomplex.
 
 ### Wo Menschen überlebten
@@ -186,6 +188,8 @@ Das anschaulichste Beispiel liegt vor unserer Haustür. Doggerland heißt die he
 
 Das Ende kam schrittweise. Zwischen etwa 10.500 und 6.000 Jahren vor heute ging das meiste Land verloren. Vor rund 8.200 Jahren rutschte außerdem vor Norwegen ein gewaltiges Stück Meeresboden ab. Dieser Storegga-Rutsch löste einen Tsunami aus, der die Nordseeküsten traf. Ob er den letzten größeren Resten Doggerlands den Todesstoß versetzte, ist umstritten, die Überflutung lief jedenfalls längst.
 
+![Vier Karten der südlichen Nordsee nebeneinander: Eine große Landfläche zwischen Britannien und dem Festland schrumpft zu Inseln und verschwindet schließlich.](/bilder/eiszeit-doggerland.jpg "Rekonstruierte Küstenlinien vor etwa 10.000, 9.000, 8.200 und 7.000 Jahren: Aus Doggerland wird ein Archipel, am Ende bleibt die Untiefe der Doggerbank. | Karte: M. Muru, aus Walker u. a., *Antiquity* (2020), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Doggerland.png), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), verkleinert.")
+
 Wie die Bewohner reagierten, wissen wir kaum. Vermutlich gaben Gruppen ihre Wohnplätze auf und wichen auf höheres Land aus.
 
 ### Verlorene Küsten weltweit
@@ -240,6 +244,8 @@ Gemeint ist der Bogen von der Levante über das südöstliche Anatolien und das 
 
 In der Levante blühte zwischen etwa 15.000 und 11.700 Jahren vor heute die Natufien-Kultur. Ihre Menschen lebten von Jagd, Fischfang und dem Sammeln wilder Pflanzen. Dennoch wohnten manche dauerhaft oder lange am selben Ort, bauten feste Häuser und verarbeiteten Wildgetreide mit Mahlsteinen. Die alte Vorstellung, man habe erst den Ackerbau erfunden und sei dann sesshaft geworden, trifft hier nicht zu. Die natürliche Nahrungsgrundlage war reich genug, um zu bleiben.
 
+![Zwei große, tief ausgehöhlte Steinmörser aus Basalt und Kalkstein in einer Museumsausstellung.](/bilder/eiszeit-natufier-moerser.jpg "Mörser der frühen Natufien-Kultur aus Eynan in Israel, ausgestellt im Israel-Museum. So schwere Geräte trägt man nicht von Lager zu Lager. | Foto: Gary Todd, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Limestone_%26_basalt_mortars_from_Eynan,_early_Natufian_circa_12500_BC.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 ### Welche Rolle spielte das Klima?
 
 Im Bølling-Allerød waren weite Teile der Levante feucht und ertragreich, ein günstiger Boden für die Natufier. Dann kam die Jüngere Dryas. Eine verbreitete Erklärung lautet: Die schlechteren Bedingungen zwangen die Menschen, ihre Nahrung selbst zu sichern, also Wildgetreide intensiver zu nutzen und schließlich anzubauen.
@@ -251,6 +257,8 @@ So einfach ist es wohl nicht. Bevölkerungswachstum, intensivere Nahrungssuche u
 Ackerbau und Viehzucht entstanden nicht an einem Ort und nicht in wenigen Jahren. Einkorn, Emmer, Gerste, Linsen, Erbsen und Kichererbsen wurden durch Anbau und Auslese allmählich zu Kulturpflanzen. Bei den Tieren machten Schafe und Ziegen den Anfang, Schweine und Rinder folgten. Das vergleichsweise stabile Klima des Holozäns begünstigte regelmäßige Ernten und dauerhafte Dörfer.
 
 Drei Orte zeigen die Spannweite dieser Zeit:
+
+![Ein hoher T-förmiger Steinpfeiler mit Tierreliefs steht in einer Grabungsfläche, eingefasst von Trockenmauern.](/bilder/eiszeit-goebekli-tepe.jpg "Ein Pfeiler von Göbekli Tepe mit Reliefs von Tieren. Er wurde errichtet, bevor die bäuerliche Lebensweise voll ausgebildet war. | Foto: Teomancimit, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gobekli_Tepe_2.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
 
 - **Jericho** gehört zu den ältesten dauerhaft bewohnten Siedlungen der Welt. Schon im frühen Neolithikum standen dort eine Mauer und ein steinerner Turm.
 - **Göbekli Tepe** in Südostanatolien, etwa 9600 bis 8200 v. Chr., überrascht mit monumentalen Steinpfeilern. Aufwendige Kultbauten und die Organisation dahinter gab es also schon, bevor die bäuerliche Gesellschaft voll ausgebildet war.
@@ -281,6 +289,8 @@ Die Erwärmung machte nicht alle zu Bauern. Von Anatolien aus erreichte die Land
 ### Die grüne Sahara
 
 Die Sahara war nicht immer Wüste. In der Afrikanischen Feuchtperiode, die vor etwa 14.500 Jahren einsetzte, von der Jüngeren Dryas unterbrochen wurde und je nach Region bis vor 6.000 oder 5.000 Jahren dauerte, gab es dort Savannen, Flüsse und große Seen. Elefanten, Giraffen und Antilopen lebten, wo heute Sand und Fels liegen, und Menschen hinterließen Felsbilder von Wildtieren und Rindern.
+
+![In eine rötliche Felswand geritzte Rinder mit weit geschwungenen Hörnern.](/bilder/eiszeit-tassili-rinder.jpg "Rinder als Felsgravur im Tassili n’Ajjer in der algerischen Sahara. Wo heute kaum etwas wächst, hielten Menschen einst Herden. | Foto: Patrick Gruban, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tassili_-_Bulls_(rock_engraving).jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/deed.de), verkleinert.")
 
 Das Ende hatte astronomische Ursachen. Langsame Schwankungen der Erdachse veränderten die Verteilung der Sonneneinstrahlung über das Jahr, der afrikanische Sommermonsun schwächte sich ab, die Vegetation wich zurück. Viele Menschen zogen dorthin, wo noch Wasser floss, nicht zuletzt an den Nil. Die ägyptische Hochkultur erklärt das allein nicht, aber die Verdichtung von Menschen und Ressourcen im Niltal schuf eine ihrer Voraussetzungen.
 
