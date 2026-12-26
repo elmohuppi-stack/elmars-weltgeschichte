@@ -39,6 +39,12 @@ Märkte brauchten Aufsicht. In Kairo prüfte ein eigener Beamter Gewichte und su
 
 Wer zu Hause nicht satt wurde, weil die Ernte verdarb, dem half auch kein Markt. Teures Korn führte immer wieder zu Aufruhr. 1789 zogen die Marktfrauen von Paris nach Versailles, um Brot zu fordern.
 
+## Ein Markt ohne Münzen und Pferde
+
+Auch jenseits des Atlantiks mussten Städte satt werden. In Tlatelolco, neben der Hauptstadt der Azteken, handelten nach spanischen Berichten täglich Zehntausende mit Mais, Bohnen, Truthähnen und fertigen Speisen, und Kakaobohnen dienten als Kleingeld. Alles kam in Kanus oder auf dem Rücken heran. Die Inka wiederum füllten entlang ihrer Straßen Tausende Speicher, unter anderem mit gefriergetrockneten Kartoffeln.
+
+Überall entschied die Haltbarkeit, was reisen konnte. Korn und Öl ließen sich weit verschiffen, Milch kaum bis ins Nachbardorf. Fleisch trieb man auf eigenen Beinen in die Stadt und schlachtete es dort. Salz war deshalb kostbar, und Eis musste man im Winter aus den Seen sägen und in Kellern unter Stroh retten. Neue Speisen wie Kartoffel und Mais brauchten lange, bis sie in Europa angenommen wurden, die Kartoffel vielerorts erst, als Hungerjahre ihren Wert bewiesen.
+
 ## Der Zahltag entscheidet
 
 Im 19. Jahrhundert zogen Millionen in Industriestädte, ohne Acker und Stall. Jetzt entschied der Lohn, ob gegessen wurde. Eisenbahnen brachten Milch über Nacht, Kühlschiffe Fleisch aus Argentinien und Neuseeland.

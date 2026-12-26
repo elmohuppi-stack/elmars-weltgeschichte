@@ -41,6 +41,10 @@ Viele Kulturen sahen im siebten Jahr eine Schwelle. In Sparta kamen Bürgersöhn
 
 Über allem lag der frühe Tod. In vielen Zeiten erreichte nur etwa jedes zweite Neugeborene das Erwachsenenalter. Gleichgültig waren die Eltern deshalb nicht: In Ägypten hängte man Säuglingen Amulette um, und römische Grabsteine zählen das Alter verlorener Kinder auf den Tag genau.
 
+## Besitz und Beute
+
+Nicht jedes Kind gehörte sich oder seinen Eltern. Im Osmanischen Reich holte man Jungen aus christlichen Familien und erzog sie zu Soldaten und Beamten des Sultans. Auf den Plantagen Amerikas waren die Kinder versklavter Frauen von Geburt an Eigentum, und jeder Verkauf konnte sie für immer von der Mutter trennen. Indigene Kinder kamen in Internate, die ihnen Sprache und Herkunft austreiben sollten.
+
 ## Die Fabrik und die Schulbank
 
 Dann kamen die Spinnmaschinen. Kinder hatten immer gearbeitet, doch nun taten sie es zwölf Stunden am Tag im Takt der Maschine, unter Tage sogar im Dunkeln.

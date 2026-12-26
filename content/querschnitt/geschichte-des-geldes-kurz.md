@@ -49,6 +49,14 @@ In China gaben Kaufleute um das Jahr 1000 Quittungen aus, die bald als Geld umli
 
 Europa half sich zunächst mit dem Wechselbrief, der Geld über die Alpen schickte, ohne dass eine Münze reiste. Aus den Tischen der Geldwechsler wurden Banken. Heute entsteht das meiste Geld, wenn eine Bank einen Kredit vergibt und ihn als Guthaben in ihre Bücher schreibt.
 
+## Silber, Gold und Zins
+
+Geld konnte auch zu viel werden. Als der Herrscher von Mali 1324 auf Pilgerfahrt durch Kairo zog, verschenkte er so viel Gold, dass dessen Wert Chronisten zufolge noch Jahre später gedrückt war. Zweihundert Jahre danach überschwemmte Silber aus Potosí die Welt, gefördert von Zwangsarbeitern unter mörderischen Bedingungen. Der spanische Achterpeso war nun von Sevilla bis Manila bekannt, und auf ihn geht der Dollar zurück.
+
+Am Kredit schieden sich die Geister. Die Kirche verbot den Zins, der Koran ebenso, und doch brauchte jeder Handel Geld auf Zeit. Man behalf sich mit Gewinnbeteiligungen und Wechseln. Juden, denen viele Berufe versperrt waren, wurden in den Verleih gedrängt und dafür verfolgt.
+
+Und wo Versprechen gehandelt werden, wachsen Blasen. 1637 brachen in den Niederlanden die Preise für Tulpenzwiebeln ein, 1720 platzten in Paris und London die Träume von Reichtum aus Übersee. Selbst Isaac Newton verlor dabei viel Geld.
+
 ## Ohne Gold
 
 Lange versprach jeder Schein, man könne ihn in Gold tauschen. Kriege sprengten dieses Versprechen. 1944 einigten sich 44 Staaten darauf, ihre Währungen an den Dollar zu binden und den Dollar ans Gold. Am 15. August 1971 erklärte Präsident Nixon die Einlösung für ausgesetzt, vorläufig. Sie kam nie wieder.
