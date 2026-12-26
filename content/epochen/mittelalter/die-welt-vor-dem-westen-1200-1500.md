@@ -119,6 +119,8 @@ Regiert wurde das Reich von Beamten, die Prüfungen bestehen mussten. Wer Gedich
 
 Militärisch war die Dynastie verwundbar. Den Norden hatte sie schon 1127 an die Jurchen verloren. Als die Mongolen kamen, hielten die Südlichen Song jahrzehntelang stand, mit Flüssen, Mauern und Schiffen. 1279 ging die letzte Flotte unter, ein Kind auf dem Thron ertrank mit seinem Ratgeber. Kublai Khan herrschte über ganz China als Kaiser der Yuan-Dynastie.
 
+Auch auf dem Land tat sich viel. Bauern verkauften Tee, Seide und Zuckerrohr für den Markt, Händler brachten die Ware auf Kanälen und Flüssen in die Städte. Kupfermünzen wurden in riesigen Mengen geprägt und fanden sich später in Japan und Südostasien, weil man sie auch dort gern nahm.
+
 ## Byzanz zwischen den Fronten
 
 Um 1200 war Konstantinopel noch die reichste christliche Stadt, mit der gewaltigen Kuppel der Hagia Sophia, mit Werkstätten für Seide und mit Mauern, die seit Jahrhunderten standgehalten hatten. Die Kaiser verstanden sich als Erben Roms. Sie sprachen Griechisch und sahen auf die Lateiner des Westens mit einer Mischung aus Misstrauen und Verachtung. Diese wiederum neideten ihnen den Glanz.
@@ -136,6 +138,8 @@ Seine Stärke war die Organisation. Er brach die alten Sippenverbände auf und t
 Die Eroberungen waren schrecklich. In Zentralasien, vor allem in den Städten des Reiches der Choresm-Schahs, ließen die Heere ganze Bevölkerungen töten, wenn sie Widerstand leisteten. Die Zahlen der Chroniken sind sicher übertrieben, die Verwüstungen selbst sind gut bezeugt. Bewässerungsanlagen verfielen, Gegenden blieben lange leer. Seine Söhne und Enkel setzten fort, was er begonnen hatte: Russische Fürstentümer fielen, 1241 schlugen Mongolen bei Liegnitz und am Sajó Heere aus Polen, Deutschland und Ungarn. Dann zogen sie sich zurück, vermutlich auch wegen des Todes des Großkhans Ögödei, vielleicht wegen Futtermangels. Darüber wird gestritten.
 
 Das Reich, das entstand, war das größte zusammenhängende Landreich der Geschichte. Schon bald zerfiel es in vier Teile: die Goldene Horde an der Wolga, das Ilchanat in Persien, das Tschagatai-Khanat in der Mitte und das Yuan-Reich in China. Sie bekämpften einander und handelten miteinander.
+
+Die Mongolen lernten dabei rasch von den Unterworfenen. Für Belagerungen holten sie chinesische und persische Ingenieure, für die Verwaltung uigurische Schreiber, deren Schrift sie für die eigene Sprache übernahmen. Die Stärke ihres Reiches lag auch darin, Fachleute zu verschleppen und zu nutzen, von wo immer sie kamen.
 
 ## Die Frauen der Khane
 
@@ -155,6 +159,8 @@ Rubruk war nicht der Erste, der für Europa nach Osten ging. Papst Innozenz IV. 
 
 Am Hof selbst herrschte eine Duldung, die aus Berechnung kam. Wer für den Khan betete, war willkommen. Priester, Mönche und Gelehrte wurden von Abgaben befreit, ob sie Christen, Buddhisten oder Muslime waren.
 
+Wer die Reise wagte, brauchte dennoch Geduld und Glück. Von der Krim nach China war man viele Monate unterwegs, mit Kamelen, Ochsenwagen und Booten. Die meisten Kaufleute handelten nicht die ganze Strecke, sondern reichten ihre Ware an Zwischenhändler weiter. Ein Ballen Seide wechselte unterwegs oft die Hände, und mit jedem Mal stieg sein Preis.
+
 ## Die Fürsten und die Horde
 
 Für die russischen Fürstentümer bedeutete die Eroberung eine lange Abhängigkeit. 1240 fiel Kiew. Die Herrscher der Goldenen Horde saßen an der unteren Wolga in Sarai, einer Stadt mit Werkstätten und Moscheen, und regierten aus der Ferne. Wer in Russland Fürst sein wollte, brauchte eine Urkunde des Khans, und dafür reiste man hin, brachte Geschenke und manchmal den eigenen Tod. Tribute wurden eingetrieben, Aufstände mit Strafzügen beantwortet.
@@ -170,6 +176,8 @@ Der berühmteste Europäer in Asien kam aus Venedig. Marco Polo brach als junger
 Das Buch war ein Erfolg und ein Rätsel. Es berichtet von Städten mit unzähligen Brücken, von Papiergeld, vom Brennen schwarzer Steine, also von Kohle, und von einer Insel Japan, die angeblich vor Gold strotzte. Manche Leser hielten das für Erfindung. Die Forscherin Frances Wood hat in den 1990er Jahren gefragt, warum Polo weder die Große Mauer noch die Schriftzeichen noch den Tee erwähnt, und bezweifelt, dass er je in China war. Die Mehrheit der Fachleute hält seine Kenntnis chinesischer Verhältnisse, etwa der Salzsteuer und des Papiergelds, für so genau, dass er dort gewesen sein muss. Die Mauer, wie wir sie kennen, wurde übrigens erst unter den Ming gebaut.
 
 Wichtiger als die Frage, ob jede Einzelheit stimmt, ist die Wirkung. Zweihundert Jahre später las ein Seefahrer aus Genua das Buch mit Randnotizen, die erhalten sind. Er wollte das goldene Japan und den Großkhan auf dem Westweg erreichen. Sein Name war Christoph Kolumbus.
+
+Dass wir so viel über Europäer in Asien reden, liegt auch daran, dass sie davon schrieben. Aus Asien nach Europa reisten weniger Berichte, und noch weniger wurden hier aufbewahrt. Die Kenntnis war ungleich verteilt: China wusste über Europa wenig und hatte dafür kaum Anlass.
 
 ## Nach Bagdad
 
@@ -191,15 +199,19 @@ Seine Züge führten nach Persien, in den Kaukasus, nach Russland, nach Delhi, n
 
 Derselbe Mann ließ Samarkand mit Moscheen, Gärten und Medresen ausbauen und verschleppte dafür Handwerker aus den eroberten Städten. Sein Enkel Ulug Beg baute eine Sternwarte, deren Tafeln später auch in Europa gelesen wurden. In Herat am Hof der Nachkommen blühte die Buchmalerei. Grausamkeit und Kunst wohnten hier so dicht beieinander, dass man sich beim Betrachten der blauen Kuppeln an die Berichte der Überlebenden erinnern muss.
 
+Für die Überlebenden blieb er der Zerstörer. In Indien, Persien und Georgien erzählte man noch lange von seinen Heeren. In Usbekistan dagegen wurde er nach dem Ende der Sowjetunion zum Nationalhelden erhoben, mit Denkmälern auf den Plätzen. Wie man an eine solche Gestalt erinnert, hängt davon ab, wer erinnert.
+
 ## Delhi und der Süden
 
-In Indien hatten seit dem Ende des 12. Jahrhunderts muslimische Krieger aus Afghanistan den Norden erobert. Ihr Sultanat von Delhi regierte über eine Mehrheit von Hindus, mit wechselnden Dynastien, Palastrevolten und großen Feldzügen. Die Mongolen konnte es abwehren. Alauddin Khilji ließ um 1300 Preise auf den Märkten festsetzen, damit er ein großes Heer bezahlen konnte. 1398 plünderte Timur, ein neuer Eroberer aus Zentralasien, Delhi so gründlich, dass die Stadt sich lange nicht erholte.
+In Indien hatten seit dem Ende des 12. Jahrhunderts muslimische Krieger aus Afghanistan den Norden erobert. Ihr Sultanat von Delhi regierte über eine Mehrheit von Hindus, mit wechselnden Dynastien, Palastrevolten und großen Feldzügen. Die Mongolen konnte es abwehren. Alauddin Khilji ließ um 1300 Preise auf den Märkten festsetzen, damit er ein großes Heer bezahlen konnte. 1398 plünderte Timur, von dem eben die Rede war, Delhi so gründlich, dass die Stadt sich lange nicht erholte.
 
 Die Eroberung war keine einfache Geschichte von Sieg und Unterwerfung. Hindu-Fürsten dienten den Sultanen, neue Bauformen verbanden Bogen und Kuppel mit indischer Steinmetzkunst, in den Heiligtümern der Sufis suchten Menschen beider Religionen Rat. Zugleich wurden Tempel zerstört und Sondersteuern von Nichtmuslimen erhoben. Wie viel Gewalt und wie viel Nebeneinander überwog, ist auch heute politisch umstritten.
 
 Im Süden behauptete sich das Reich Vijayanagara, gegründet um 1336, mit einer gewaltigen Hauptstadt, deren Ruinen man in Hampi besichtigen kann. Reisende aus Persien und Portugal staunten über Märkte, Wasserbecken und Festungsringe. An der Küste, in Calicut und anderswo, saßen Kaufleute aus Arabien, Persien, Gujarat, China und dem eigenen Land, die alle vom selben Wind lebten.
 
 Die Baumwolle machte Indien zur Werkstatt. Bunt bedruckte und gefärbte Stoffe aus Gujarat und von der Koromandelküste wurden in Ostafrika, Ägypten und Südostasien getragen. In Kairo fand man Fetzen davon. Dieser Handel brauchte keinen europäischen Zwischenhändler.
+
+Im Alltag sprachen viele in Nordindien eine Sprache, in die persische und arabische Wörter eingingen, aus der später Hindi und Urdu wurden. Dichter wie Amir Chusrau schrieben auf Persisch und in der Volkssprache. Der Mystiker Kabir, ein Weber in Benares, spottete im 15. Jahrhundert über Priester und Gelehrte beider Religionen.
 
 ## Der Ozean der Monsune
 
@@ -208,6 +220,8 @@ Im Indischen Ozean diktierte das Wetter den Kalender. Im Winter wehte der Monsun
 Gehandelt wurde nicht nur Luxus. Reis, Holz, Pferde, Salz, Töpferwaren und Eisen waren die Masse. Pfeffer aus Malabar, Gewürznelken von den Molukken, Seide und Porzellan aus China, Gold aus Simbabwe und Sklaven aus Afrika waren die teuren Güter. Viele Händler waren Muslime, weil das gemeinsame Recht Verträge erleichterte, aber auch Hindus, Jains, Juden und Christen spielten mit. Aus Kairo ist ein Schatz von Papieren erhalten, die Geniza, in der jüdische Kaufleute früherer Jahrhunderte ihre Geschäftsbriefe aufbewahrten. Sie schreiben von Schiffbruch, Heimweh und Preisen für Pfeffer.
 
 Bemerkenswert ist, was fehlte: eine Macht, die das Meer beherrschte. Es gab Piraten, Zölle und Kriege zwischen Häfen. Doch niemand verlangte, dass jedes Schiff seine Erlaubnis habe. Als die Portugiesen nach 1500 genau das versuchten, mit Pässen und Kanonen, war das etwas Neues. Davon erzählt [Eine Welt wird verbunden](/artikel/eine-welt-wird-verbunden-1450-1750/).
+
+Malakka, Calicut und Hormus lebten davon, dass Fremde kommen und wieder gehen konnten. Die Herrscher nahmen Zoll und sicherten dafür Recht. Wurde ein Hafen zu gierig oder unsicher, wichen die Händler in den nächsten aus. Diese Freiheit zu gehen war ein starkes Mittel gegen Willkür.
 
 ## Ein Tag in Kairo
 
@@ -243,13 +257,15 @@ Japan nahm in diesen Jahrhunderten eine eigene Entwicklung. Der Kaiser in Kyoto 
 
 Unter den späteren Shogunen aus dem Haus Ashikaga entstanden Dinge, die man heute mit Japan verbindet: das Nō-Theater, die Teezeremonie, die Gärten aus Stein und Sand. Zugleich führten die Regionalherren endlose Kriege. Der Ōnin-Krieg ab 1467 verwüstete Kyoto. Danach zerfiel das Land in viele Machtgebiete, was Kaufleute und Städte nutzten. Japanische Silberbergwerke sollten im 16. Jahrhundert zu einer der wichtigsten Quellen des Weltsilbers werden.
 
+Abgeschlossen war Japan in dieser Zeit keineswegs. Kaufleute und Mönche fuhren nach China und Korea, brachten Kupfermünzen, Bücher und Tee mit und lieferten Schwerter und Schwefel. An den Küsten machten Seeräuber, die man Wako nannte, das Meer unsicher, unter ihnen Japaner, aber auch Chinesen und Koreaner.
+
 ## Europa am Rand
 
 Und Europa? Es wäre falsch, es klein zu reden. Zwischen 1000 und 1300 wuchs die Bevölkerung, Wälder wurden gerodet, Städte gegründet, Universitäten entstanden. Davon handelt [Das Werden Europas](/artikel/das-werden-europas-800-1300/). Aber im Fernhandel saß es am westlichen Ende und kaufte mehr, als es liefern konnte. Gewürze, Seide und feine Baumwolle kamen aus dem Osten, bezahlt wurden sie oft mit Silber und Gold.
 
 Die Italiener verdienten am meisten. Genua und Venedig hatten Kontore am Schwarzen Meer und in Alexandria. Venedig lenkte 1204 den Vierten Kreuzzug nach Konstantinopel, die größte christliche Stadt wurde von Christen geplündert, und Byzanz erholte sich davon nie ganz. In Italien lernte man die indisch-arabischen Ziffern, unter anderem durch Leonardo Fibonacci, dessen Rechenbuch von 1202 Kaufleuten die neue Methode zeigte. Wechselbriefe und doppelte Buchführung entstanden.
 
-Die Kreuzzüge, die man in Europa als große Zeit erinnert, waren aus Sicht des Nahen Ostens eine unter mehreren Kriegsfronten, und eine nicht besonders erfolgreiche. 1291 fiel Akkon, die letzte große Festung der Kreuzfahrer. Dagegen rückte aus Anatolien eine neue Macht vor, die Osmanen. Am 29. Mai 1453 erstürmten sie unter Sultan Mehmed II. Konstantinopel. Aus der Sicht vieler Europäer war das eine Katastrophe, für die Osmanen der Aufstieg zur Weltmacht. Wie aus den Ruinen des alten Europas etwas Neues entstand, erzählt [Eine alte Welt zerbricht](/artikel/eine-alte-welt-zerbricht-1300-1600/).
+Die Kreuzzüge, die man in Europa als große Zeit erinnert, waren aus Sicht des Nahen Ostens eine unter mehreren Kriegsfronten, und eine nicht besonders erfolgreiche. 1291 fiel Akkon, die letzte große Festung der Kreuzfahrer. Dagegen rückte aus Anatolien eine neue Macht vor, die Osmanen. Die Einnahme Konstantinopels 1453 war für viele Europäer eine Katastrophe, für die Osmanen der Aufstieg zur Weltmacht. Wie aus den Ruinen des alten Europas etwas Neues entstand, erzählt [Eine alte Welt zerbricht](/artikel/eine-alte-welt-zerbricht-1300-1600/).
 
 ## Der Tod reist mit
 
@@ -269,7 +285,7 @@ Wie viel er selbst gesehen hat, ist wie bei Marco Polo nicht in allem sicher. Ge
 
 ## Die Ränder wachsen zusammen
 
-Während Ibn Battuta reiste, besiedelten Seefahrer im Pazifik die letzten unbewohnten großen Inseln. Polynesier erreichten um 1250 bis 1300 Neuseeland, in Booten, mit Schweinen und Süßkartoffeln, geleitet von Sternen, Wellen und Vögeln. Dass die Süßkartoffel aus Südamerika stammt, gibt Forschern Rätsel auf. Vermutlich gab es irgendwann eine Begegnung zwischen den Völkern des Pazifiks und der Küste, ehe die Europäer kamen.
+Während Ibn Battuta reiste, besiedelten Seefahrer im Pazifik die letzten unbewohnten großen Inseln. Polynesier erreichten um 1250 bis 1300 Neuseeland, in Booten, mit Hunden, Ratten und Süßkartoffeln, geleitet von Sternen, Wellen und Vögeln. Dass die Süßkartoffel aus Südamerika stammt, gibt Forschern Rätsel auf. Vermutlich gab es irgendwann eine Begegnung zwischen den Völkern des Pazifiks und der Küste, ehe die Europäer kamen.
 
 Auch in Afrika südlich der Sahara, in Zentralasien und im hohen Norden lebten Menschen, die in den großen Erzählungen selten vorkommen. Die Wikingersiedlungen auf Grönland verschwanden im 15. Jahrhundert, als das Klima kälter wurde und der Absatz von Walrosselfenbein nachließ. Die Inuit, die mit Hunden und Booten aus dem Norden kamen, hielten durch.
 
@@ -293,13 +309,23 @@ Unter seinen Nachfolgern wurde die Große Mauer in ihrer steinernen Form ausgeba
 
 Die Wirtschaft lebte vom Handel, auch wenn die Regierung ihn zu begrenzen suchte. Baumwolle wurde zum Alltagsstoff, Porzellan aus Jingdezhen war in Ostafrika und im Mittelmeerraum begehrt. Das Papiergeld hatte seinen Wert verloren, man rechnete wieder mit Silber. Diese Nachfrage nach Silber sollte bald den Weg des Metalls aus Amerika bestimmen, ohne dass in Peking jemand davon wusste.
 
+Die Prüfungen für die Beamten blieben das Tor zum Aufstieg. Jahr für Jahr lernten junge Männer die klassischen Schriften auswendig, die wenigsten kamen bis zum höchsten Grad. Wer scheiterte, wurde Lehrer, Schreiber oder Händler. So verbreitete sich die Bildung der Elite bis in kleine Städte.
+
 ## Zwischen zwei Meeren
 
 Südostasien lag an der Nahtstelle. Wer von China nach Indien fuhr, musste durch die Straße von Malakka. Hier herrschten nacheinander mehrere Reiche. Das Khmer-Reich von Angkor hatte mit riesigen Wasserbecken und Tempeln im 12. Jahrhundert seine Blüte erlebt und verlor im 15. an Gewicht, wohl auch, weil Dürren und Überschwemmungen das Wassersystem schädigten. Auf Java gebot das Reich Majapahit über ein weites Netz von Verbündeten.
 
 Um 1400 gründete ein Fürst aus Sumatra die Hafenstadt Malakka. Sein Nachfolger nahm den Islam an, die Stadt wurde zum wichtigsten Umschlagplatz zwischen Indien und China. Die Religion kam mit Kaufleuten und Gelehrten, nicht mit Heeren, und verband sich mit älteren Vorstellungen. Im Lauf der Jahrhunderte wurde Indonesien das bevölkerungsreichste muslimische Land der Erde, wovon man damals nichts ahnen konnte.
 
-Im fernen Osten gingen Korea und Japan eigene Wege. In Korea druckte man schon 1377 ein buddhistisches Buch mit beweglichen Metalllettern, Jahrzehnte vor Gutenberg. König Sejong ließ 1443 ein eigenes Alphabet entwickeln, das Hangul, damit auch einfache Leute lesen lernen konnten. Die Gelehrten sahen darin einen Verlust an Würde. Japan hatte die mongolischen Landungsversuche 1274 und 1281 abgewehrt, geholfen von Stürmen, die man später Götterwind nannte. Danach zerrieb sich die Macht in Kriegen der Kriegsherren, während Städte und Handwerk dennoch wuchsen.
+Im fernen Osten gingen Korea und Japan eigene Wege. In Korea druckte man schon 1377 ein buddhistisches Buch mit beweglichen Metalllettern, Jahrzehnte vor Gutenberg. König Sejong ließ 1443 ein eigenes Alphabet entwickeln, das Hangul, damit auch einfache Leute lesen lernen konnten. Manche Gelehrte sahen darin einen Verlust an Würde. In Japan, wo man die Stürme gegen die Mongolen später Götterwind nannte, zerrieb sich die Macht in Kriegen der Regionalherren, während Städte und Handwerk dennoch wuchsen.
+
+## Die Städte Europas und Asiens im Vergleich
+
+Wie groß der Abstand im Einzelnen war, lässt sich an den Städten ahnen. Um 1300 zählte Paris, die größte Stadt nördlich der Alpen, vielleicht 200.000 Einwohner. Venedig, Florenz und Mailand kamen auf etwa 100.000 oder etwas mehr, London auf deutlich weniger. Hangzhou und Kairo waren um ein Vielfaches beziehungsweise um einiges größer. Solche Zahlen sind grob, und je nach Forscher verschieben sie sich um Zehntausende.
+
+Größe allein sagt aber nicht alles. Europäische Städte hatten oft eigene Räte, Privilegien und Siegel, sie führten mitunter Krieg und schlossen Bündnisse. In China stand die Stadt unter Beamten, die der Hof schickte, in Kairo unter dem Sultan. Ob diese Selbstständigkeit später ein Vorteil war, gehört zu den alten Streitfragen. Sie machte Europas Städte jedenfalls zu Orten, an denen viele kleine Mächte nebeneinander Neues versuchten, auch wenn das meiste davon unbemerkt blieb.
+
+Auch der Blick der Reisenden verrät etwas. Europäer in Asien staunten über Größe, Ordnung und Reichtum. Asiaten in Europa, soweit wir ihre Stimmen kennen, waren selten, und ihr Urteil war gemischt. Rabban Sauma lobte die Kirchen und die Gelehrten von Paris. Ein Gefühl der Überlegenheit hatte damals keiner von beiden Seiten allein für sich.
 
 ## Was die Menschen lebten
 
@@ -335,6 +361,8 @@ In den Anden schufen die Inka im 15. Jahrhundert unter Pachacutec und seinen Nac
 
 Diese Welten waren nicht rückständig, sie waren anders. Ihnen fehlten Pferde, Ochsen und Eisen, und sie hatten keine Erfahrung mit Pocken. Als 1492 Kolumbus in der Karibik landete, begann eine Begegnung, deren Folgen kein Zeitgenosse abschätzen konnte. Mehr dazu in [Amerika vor Kolumbus](/artikel/amerika-vor-kolumbus/).
 
+Auch hier gab es Handel über weite Strecken. Türkis aus dem heutigen Südwesten der Vereinigten Staaten, Federn tropischer Vögel, Kakaobohnen und Obsidian wanderten durch viele Hände. In Mittelamerika dienten Kakaobohnen als Kleingeld, auf den Märkten der Mexica boten Tausende ihre Waren an. Ein Zentrum der alten Welt war das freilich nicht, weil es von ihr nichts wusste.
+
 ## Geld, Schrift und Vertrauen
 
 Fernhandel setzt Vertrauen voraus. Wer einem Fremden Ware auf Kredit gibt, muss hoffen, ihn wiederzusehen. Die Lösungen waren vielfältig. In China gab es Papiergeld, das der Staat in Umlauf brachte und oft zu reichlich druckte. In der islamischen Welt konnte man mit einem Schriftstück, der Suftadscha, an einem Ort einzahlen und am anderen abheben. In Italien entstanden Wechselbriefe und Banken mit Filialen von London bis Alexandria. Kaurimuscheln von den Malediven dienten in Indien und Westafrika als Kleingeld.
@@ -350,6 +378,8 @@ Die Frage, die hinter allem steht, klingt einfach und ist es nicht. Misst man Be
 Warum ging dann gerade von Europa nach 1500 die weltweite Expansion aus? Dazu gibt es viele Antworten. Eric Jones betonte die Vielstaaterei, die Erfindungen nicht so leicht ersticken ließ. Abu-Lughod sah den Zusammenbruch der alten Netze als Gelegenheit. Kenneth Pomeranz argumentierte, der große Vorsprung sei erst viel später, um 1800, entstanden. Andere verweisen auf die Silber- und Arbeitskraft Amerikas. Keine dieser Erklärungen reicht allein.
 
 Sicher ist nur, dass 1200 niemand an der Küste Portugals hätte vorhersagen können, dass von dort aus die Meere vermessen würden. Der Aufstieg Europas war keine Selbstverständlichkeit.
+
+Vielleicht ist schon die Frage nach dem Ersten schief. Ein Kaufmann in Hangzhou, ein Gelehrter in Kairo und eine Bäuerin in Frankreich hätten sich kaum in einer Rangliste gesehen. Wichtig war ihnen, ob die Ernte reichte, ob die Wege sicher waren und ob der Herrscher gerecht oder gierig war.
 
 ## An der Schwelle
 
