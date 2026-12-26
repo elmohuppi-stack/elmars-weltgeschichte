@@ -378,6 +378,43 @@
       238.8
     ]
   },
+  "islam-und-europa": {
+    "datei": "islam-und-europa.138ddba9.mp3",
+    "sekunden": 4815,
+    "text": "9341016221ee",
+    "stimme": "ryan",
+    "kapitel": [
+      7,
+      178.2,
+      331.4,
+      1062,
+      1447.6,
+      1846.8,
+      2119.2,
+      2479.8,
+      3078.2,
+      3203.7,
+      3478.8,
+      3970.6,
+      4101.7,
+      4522.2
+    ]
+  },
+  "islam-und-europa-kurz": {
+    "datei": "islam-und-europa-kurz.9de76077.mp3",
+    "sekunden": 345,
+    "text": "366a90e5f1da",
+    "stimme": "ryan",
+    "kapitel": [
+      43.7,
+      85.2,
+      140.8,
+      177.4,
+      212.1,
+      271.6,
+      323.2
+    ]
+  },
   "japan": {
     "datei": "japan.eedf08e9.mp3",
     "sekunden": 4838,
