@@ -27,6 +27,8 @@ Der Islam kam mit arabischen Händlern an die Küsten, mit einem Heer nach Sindh
 
 Näher kamen sich die Menschen an den Gräbern der Sufis, der islamischen Mystiker, und in den Liedern von Dichtern wie dem Weber Kabir. Im Punjab entstand mit Guru Nanak die Religion der Sikhs. Muslimisch wurde die Mehrheit nie. Am stärksten wuchs der Islam ausgerechnet fern der Hauptstädte, in Bengalen und im Westpunjab.
 
+Die Sultane versuchten viel, vom festgesetzten Brotpreis bis zum Kupfergeld, das sofort gefälscht wurde. Im Alltag wuchs etwas Gemischtes: Die Sprachen Hindi und Urdu entstanden, der Dichter Amir Khusrau pries Indien als Paradies, und selbst die Hindukönige des Südens kleideten sich am Hof nach islamischer Mode.
+
 ## Der Glanz
 
 1526 gründete Babur, ein vertriebener Fürst aus Mittelasien, das Mogulreich. Sein Enkel Akbar machte daraus eines der reichsten Reiche der Welt. Er heiratete Hindu-Prinzessinnen, gab Hindus höchste Ämter und schaffte die Sondersteuer für Nichtmuslime ab. Er eroberte aber auch ohne Gnade.
@@ -36,6 +38,8 @@ Unter seinem Enkel Shah Jahan entstand das Taj Mahal, Grabmal für eine Frau, di
 ## Die Härte
 
 Shah Jahans Sohn Aurangzeb sperrte den Vater ein und ließ den Bruder töten. Er führte die Sondersteuer wieder ein und ließ bedeutende Tempel abreißen, beschäftigte aber zugleich viele Hindus in hohen Rängen. Heute ist sein Name in Indien eine politische Waffe. Sein langer Krieg gegen die Marathen erschöpfte das Reich, das nach 1707 zerfiel. In die Lücke stießen die Briten.
+
+Der Thronkampf gehörte zum System, denn eine feste Erbfolge gab es nicht. Und der Zerfall hatte mehr als eine Ursache: zu viele Offiziere für zu wenig Land, ein endloser Krieg und wohlhabende Regionen, die keinen Kaiser mehr brauchten.
 
 ## Beides
 

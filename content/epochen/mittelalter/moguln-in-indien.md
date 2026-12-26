@@ -76,6 +76,10 @@ Der Islam kam nicht mit einem einzigen Heer. Arabische Händler segelten schon v
 
 Drei Jahrhunderte später stieß Mahmud von Ghazni aus dem heutigen Afghanistan immer wieder nach Indien vor. 1025 plünderte er das reiche Shiva-Heiligtum von Somnath. Für ihn waren die Züge Beute und Ruhm, als Verteidiger des Glaubens ließ er sich feiern. Der Gelehrte al-Biruni, der in seinem Gefolge lebte, lernte dagegen Sanskrit und schrieb ein großes, erstaunlich faires Buch über das Denken der Inder. Beides geschah zur selben Zeit.
 
+Wie die Zeitgenossen das Neue erlebten, hängt davon ab, wen man liest. Die Chronisten der Höfe schrieben persisch und feierten ihre Herren als Vernichter des Götzendienstes, mit Zahlen erschlagener Feinde, die man nicht wörtlich nehmen darf. Inschriften in Sanskrit aus derselben Zeit nennen die Ankömmlinge oft schlicht „Türken“, nach ihrer Herkunft und nicht nach ihrem Glauben, und manche loben sogar die Ordnung eines Sultans. Beide Arten von Quellen verfolgen Absichten. Wer nur die Siegesberichte liest, bekommt das Bild eines ununterbrochenen Religionskriegs; wer nur die Kaufmannsinschriften liest, merkt von ihm wenig.
+
+Fest steht, dass die Eroberer neue Kriegstechnik mitbrachten: schnelle Reiter mit Bogen, gute Pferde aus Mittelasien und Befehlshaber, die nicht an Geburt gebunden waren. Ein begabter Sklave konnte zum Heerführer und zum Herrscher aufsteigen. Die einheimischen Fürsten, so tapfer ihre Krieger waren, kämpften oft gegeneinander und setzten auf Elefanten, die unter Pfeilbeschuss zur Gefahr für die eigenen Reihen wurden.
+
 ## Sklaven als Sultane
 
 Am Ende des 12. Jahrhunderts besiegten Heere aus Afghanistan die Fürsten der Nordebene. 1206 machte sich einer ihrer Befehlshaber, ein ehemaliger Militärsklave namens Qutb-ud-din Aibak, in Delhi selbstständig. Damit beginnt das Sultanat, das unter mehreren Dynastien mehr als dreihundert Jahre bestand. Für den Bau der ersten großen Moschee neben dem Turm Qutb Minar verwendete man Säulen aus zerstörten Tempeln, man sieht es ihnen noch an.
@@ -84,6 +88,10 @@ Die Sultane stützten sich auf eine Elite aus Türken, Afghanen und Persern. Per
 
 Die Herrschaft reichte manchmal weit in den Süden, meist aber nicht lange. Muhammad bin Tughluq wollte im 14. Jahrhundert die Hauptstadt in den Dekkan verlegen und zwang die Bewohner zum Umzug, was in einem Desaster endete. Im Süden entstand in dieser Zeit das Königreich Vijayanagara, dessen Hauptstadt europäische Reisende mit Rom verglichen. 1398 verwüstete Timur, der Eroberer aus Mittelasien, Delhi so gründlich, dass die Stadt Jahrzehnte brauchte, um sich zu erholen.
 
+Die Sultane des 14. Jahrhunderts versuchten erstaunlich viel. Ala-ud-din Khalji ließ die Preise für Getreide, Stoffe und Pferde festsetzen und die Märkte von Spitzeln überwachen, um ein großes Heer bezahlen zu können. Er nahm den Grundherren im Umland von Delhi die Vorrechte und verlangte die Hälfte der Ernte. Sein Nachfahre auf dem Thron, Muhammad bin Tughluq, gab Kupfermünzen aus, die den Wert von Silber haben sollten, worauf in den Häusern fleißig gefälscht wurde. Der marokkanische Reisende Ibn Battuta diente ihm jahrelang als Richter und beschrieb ihn als den freigebigsten und zugleich blutigsten aller Männer.
+
+Sein Nachfolger Firuz Shah baute Kanäle und Städte, erhob die Kopfsteuer nun auch von Brahmanen und ließ zugleich die alten Säulen Ashokas nach Delhi schaffen, ohne ihre Schrift lesen zu können. So standen die Worte des buddhistischen Kaisers stumm vor dem Palast eines Sultans.
+
 ## Sufis, Sänger und die Sikhs
 
 Was die Menschen im Alltag zusammenbrachte, waren weniger die Sultane als die Heiligen. Sufis, die Mystiker des Islam, gründeten Niederlassungen, speisten Arme und hörten Musik, in der die Sehnsucht nach Gott besungen wird. Der bekannteste, Nizamuddin in Delhi, hielt Abstand vom Hof. Bis heute besuchen Hindus und Muslime sein Grab und die Schreine anderer Heiliger.
@@ -91,6 +99,10 @@ Was die Menschen im Alltag zusammenbrachte, waren weniger die Sultane als die He
 Ihre Frömmigkeit glich in manchem der Bhakti, von der der dritte Teil, [Götter, Epen, Tempel](/artikel/entstehung-des-hinduismus/), erzählt. Der Weber Kabir, im 15. Jahrhundert in Benares in einer muslimischen Familie aufgewachsen, spottete über Priester und Mullahs zugleich und fand Gott im eigenen Inneren. Prinzessin Mirabai sang von ihrer Liebe zu Krishna gegen alle Erwartungen ihrer Familie.
 
 In dieser Luft wirkte Guru Nanak, 1469 im Punjab geboren. Er lehrte den einen, gestaltlosen Gott, ehrliche Arbeit, Teilen und die Gleichheit aller. Aus seinen Anhängern wurden die Sikhs, die Schüler. Die Vorstellung, der Sikhismus sei bloß eine Mischung aus Hinduismus und Islam, weisen viele von ihnen zurück: Sie verstehen ihn als eigene Offenbarung.
+
+Im Alltag entstand derweil eine gemischte Kultur. Die Sprache der Märkte um Delhi nahm persische, arabische und türkische Wörter auf; daraus entwickelten sich Hindi und Urdu, die sich im Gespräch kaum, in der Schrift aber deutlich unterscheiden. Der Dichter Amir Khusrau, Sohn eines türkischen Vaters und einer indischen Mutter, pries Indien als Paradies, seine Papageien, seine Mangos und seine Gelehrten. Ihm schreibt die Überlieferung Lieder zu, die heute noch an Sufi-Gräbern gesungen werden. In der Baukunst trafen der islamische Bogen und die Kuppel auf die Steinmetzkunst indischer Werkstätten.
+
+Auch Hinduherrscher übernahmen manches. Die Könige von Vijayanagara nannten sich „Sultan unter den Hindukönigen“, trugen am Hof Gewänder nach islamischer Mode und warben muslimische Reiter an. Die Fronten verliefen selten sauber zwischen den Religionen. Verbündete suchte man, wo man sie fand.
 
 ## Warum die Mehrheit blieb
 
@@ -108,6 +120,10 @@ Babur hinterließ eines der offensten Selbstzeugnisse eines Herrschers. Darin kl
 
 Sein Sohn Humayun verlor das Reich an einen fähigen afghanischen Herrscher, Sher Shah, floh nach Persien und gewann es erst 1555 zurück. Wenige Monate später stürzte er auf der Treppe seiner Bibliothek und starb.
 
+Babur und Humayun hatten das Land erobert, aber nicht geordnet. Vieles, worauf Akbar aufbaute, stammte ausgerechnet von ihrem Gegner Sher Shah, der in wenigen Jahren die Währung vereinheitlichte, die silberne Rupie prägte und Fernstraßen mit Rasthäusern anlegen ließ. Als Akbar 1556 den Thron erbte, führte zunächst sein Vormund Bairam Khan die Geschäfte und gewann noch im selben Jahr die entscheidende Schlacht. Wenige Jahre später drängte der junge Herrscher ihn beiseite, dann befreite er sich vom Einfluss der Frauen und Verwandten am Hof. Mit zwanzig regierte er selbst.
+
+Er war ein unruhiger, körperlich starker Mann, der wilde Elefanten ritt, nachts wenig schlief und in Werkstätten selbst Hand anlegte. Sein Freund und Chronist Abul Fazl zeichnete ihn als vollkommenen, von göttlichem Licht erfüllten König. Ein anderer Zeitgenosse, der strenge Badauni, schrieb heimlich eine zweite Geschichte, in der derselbe Mann als Verderber des Glaubens erscheint. Wir haben Glück, beide zu besitzen.
+
 ## Akbar
 
 Sein Sohn Akbar war dreizehn. Fast fünfzig Jahre später beherrschte er den ganzen Norden und Teile des Dekkan, ein Reich mit vielleicht hundert Millionen Menschen und damit eines der größten und reichsten der Erde. Er eroberte mit Härte; nach der Einnahme der Festung Chittor 1568 ließ er Zehntausende töten.
@@ -116,6 +132,10 @@ Er regierte aber auch klug. Er heiratete Töchter rajputischer Fürsten, die ihr
 
 Seine Neugier in Glaubensfragen führte ihn zu dem Grundsatz des „Friedens mit allen“. Er umgab sich mit einem Kreis von Vertrauten, die ihm in besonderer Weise ergeben waren, und ließ Mahabharata und Ramayana ins Persische übersetzen. Strenge Gelehrte sahen darin Abfall vom Islam. Ob er eine neue Religion stiften wollte, ist umstritten; wahrscheinlicher suchte er eine Stellung über allen Lagern.
 
+Der Reichtum des Reiches beruhte auf einer Verwaltung, die bis in die Dörfer reichte, und auf einem regen Handel. Indien verkaufte Stoffe, Indigo, Gewürze und Salpeter und nahm dafür vor allem Silber, das aus Amerika über Europa hereinströmte. Europäische Gesandte staunten über den Hof und fanden wenig Interesse an ihren eigenen Waren. Der Engländer Thomas Roe wartete am Hof Jahangirs lange auf einen Handelsvertrag, den man ihm in der erbetenen Form nie gab.
+
+Jahangir war ein Kenner der Natur und der Malerei, ließ seltene Vögel und Blumen mit großer Genauigkeit abbilden und brüstete sich, an jedem Bild die Hand des Malers zu erkennen. Er war auch dem Wein und dem Opium verfallen. Nur Jahan, eine Witwe persischer Herkunft, die er 1611 heiratete, prägte Münzen mit ihrem Namen, lenkte die Politik und baute für ihren Vater ein Grabmal aus weißem Marmor, das dem Taj Mahal den Weg wies.
+
 ## Ein Grab wie ein Paradies
 
 Unter Akbars Sohn Jahangir und seiner Frau Nur Jahan, die de facto mitregierte, und dann unter dem Enkel Shah Jahan erreichte die Hofkunst ihren Gipfel. Persische, indische und europäische Einflüsse verschmolzen in Miniaturen, Gärten, Teppichen und Bauten.
@@ -123,6 +143,8 @@ Unter Akbars Sohn Jahangir und seiner Frau Nur Jahan, die de facto mitregierte, 
 1631 starb Shah Jahans Frau Mumtaz Mahal bei der Geburt ihres vierzehnten Kindes. Er ließ ihr in Agra ein Grabmal aus weißem Marmor errichten, am Fluss, inmitten eines vierfach geteilten Gartens, der die Flüsse des Paradieses darstellt. Zwanzigtausend Menschen sollen daran gearbeitet haben, genaue Zahlen gibt es nicht. Dass der Herrscher den Handwerkern die Hände abhacken ließ, ist eine Legende ohne Beleg.
 
 Dieselben Jahre brachten eine furchtbare Hungersnot im Westen des Landes. Europäische Reisende beschreiben Leichen auf den Straßen. Der Glanz des Hofes ruhte auf Steuern, die einen großen Teil der Ernte nahmen. 1658 setzte sein Sohn Aurangzeb den Vater ab und hielt ihn bis zu dessen Tod in der Festung von Agra gefangen, mit Blick auf das Grabmal.
+
+Der Thronkampf von 1657 bis 1659 zeigt die Schwäche des Systems. Es gab keine feste Erbfolge. Jeder Prinz regierte eine Provinz mit eigenem Heer und wusste, dass nach dem Tod des Vaters nur einer überleben würde. Als Shah Jahan schwer erkrankte, rückten alle vier Söhne los. Dara, der Liebling des Vaters, war gelehrt und im Feld unerfahren. Er verlor, floh, wurde verraten, in Lumpen auf einem schmutzigen Elefanten durch Delhi geführt und dann getötet. Der französische Arzt Bernier sah den Zug und beschrieb, wie die Menge weinte.
 
 ## Aurangzeb
 
@@ -137,6 +159,8 @@ Im heutigen Indien ist sein Name zum Schimpfwort geworden. Historikerinnen wie A
 Im Westen erhob sich Shivaji, ein Fürst der Marathen. Aus Bergfestungen führte er schnelle Überfälle, entkam 1666 aus der Gewalt des Kaisers, nach der Erzählung in Obstkörben, und ließ sich 1674 zum König krönen. Heute ist er in Maharashtra ein Nationalheld. Die Sikhs formten sich unter dem zehnten Guru Gobind Singh 1699 zu einer wehrhaften Gemeinschaft, der Khalsa, mit ungeschnittenem Haar und Turban.
 
 Aurangzeb zog selbst in den Süden und blieb mehr als zwei Jahrzehnte im Feldlager. Er eroberte die letzten Sultanate des Dekkan und dehnte das Reich so weit aus wie nie. Die Marathen aber konnte er nicht fassen. Der Krieg verschlang Geld und Männer, Bauern und Grundherren erhoben sich. In einem späten Brief an seinen Sohn schrieb der alte Kaiser, er sei als Fremder gekommen und gehe als Fremder.
+
+Warum zerfiel das Reich? Man hat es lange mit Aurangzebs Eifer erklärt. Heute nennt die Forschung mehrere Gründe: Die Zahl der Offiziere wuchs schneller als das Land, aus dessen Steuern sie bezahlt wurden. Der endlose Krieg im Süden band Kräfte, während im Norden die Aufsicht nachließ. Und gerade der Wohlstand stärkte regionale Eliten, die nun keinen Kaiser mehr brauchten. Die religiöse Härte hat Gegner geschaffen, sie war aber kaum die einzige Ursache.
 
 ## Der Zerfall
 
