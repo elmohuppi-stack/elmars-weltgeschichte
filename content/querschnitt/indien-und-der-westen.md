@@ -65,6 +65,10 @@ Schon Alexanders Begleiter berichteten von nackten Weisen, die nichts begehrten.
 
 Die Aufklärung brachte einen neuen Ton. Voltaire spielte indische Weisheit gegen die Kirche aus: Wenn es eine ältere und reinere Religion gab als die der Bibel, war deren Anspruch erschüttert. Schon hier zeigt sich ein Muster, das bleibt. Man sprach über Indien und meinte Europa.
 
+Bevor die Gelehrten kamen, hatte Europa Indien vor allem durch Reisende kennengelernt. Der Franzose François Bernier, Arzt am Hof der Moguln, schilderte im 17. Jahrhundert Thronkämpfe, Witwenverbrennungen und Asketen, die jahrelang den Arm in die Höhe hielten. Seine Berichte wurden viel gelesen und prägten das Bild vom Despoten im Osten und vom Volk, das alles erduldet. Montesquieu und später Marx schöpften aus solchen Quellen. So standen von Anfang an zwei Bilder nebeneinander: das weise Indien und das unbewegliche, unfreie Indien. Beide ließen sich gegen oder für Europa wenden.
+
+Auch die Sprache selbst wurde zur Sensation. Als Jones die Verwandtschaft des Sanskrit mit den europäischen Sprachen beschrieb, verschob sich der Stammbaum der Menschheit, wie man ihn aus der Bibel zu kennen glaubte. Plötzlich waren die Untertanen in Kalkutta entfernte Vettern. Aus dieser Entdeckung entstand die vergleichende Sprachwissenschaft, an der deutsche Gelehrte wie Franz Bopp großen Anteil hatten.
+
 ## Die Übersetzer
 
 Das eigentliche Kennenlernen begann in der Verwaltung. Beamte der Ostindien-Kompanie lernten Sanskrit, um ihre Untertanen nach deren Recht zu regieren. 1785 erschien die erste englische Übersetzung der Bhagavad Gita von Charles Wilkins. William Jones übertrug das Drama „Shakuntala“ des Dichters Kalidasa, das Goethe zu begeisterten Versen bewegte.
@@ -73,6 +77,10 @@ Der Franzose Anquetil-Duperron übersetzte um 1800 eine persische Fassung der Up
 
 So entstand Wissen von großem Wert. Ausgewählt wurde freilich, was alt und geistig erschien. Die Dorfgöttin und der lebendige Ritus galten oft als Verfall einer reinen Lehre.
 
+Nicht alle ließen sich anstecken. Hegel hielt Indien für ein Land des träumenden Geistes, das keine Geschichte im eigentlichen Sinn kenne. Der britische Historiker James Mill, der nie dort gewesen war, schrieb eine vielbändige Geschichte Britisch-Indiens, in der die indische Kultur als roh und abergläubisch erscheint; künftige Verwaltungsbeamte lernten daraus. Verachtung und Schwärmerei hatten eines gemeinsam: Beide sahen ein Land, das außerhalb der Zeit steht.
+
+Die Schwärmerei brachte manchmal Blüten hervor, die den Gelehrten selbst peinlich wurden. Friedrich Schlegel, der Indien so begeistert gepriesen hatte, wandte sich bald enttäuscht ab und wurde ein strenger Katholik. Heinrich Heine spottete über die deutschen Professoren, die am Ganges mehr zu Hause seien als auf der eigenen Straße, und dichtete selbst von den Lotosblumen an diesem Strom.
+
 ## Der Trost eines Philosophen
 
 Schopenhauer fand in den Upanishaden und im Buddhismus Verwandtes zu seinem eigenen Denken: Die Welt, wie wir sie sehen, sei Erscheinung; hinter der Vielzahl der Wesen liege eine Einheit; das Leben sei von unstillbarem Verlangen und darum von Leiden bestimmt. Den indischen Ausdruck „Schleier der Maja“ machte er in Europa populär. Er hielt eine Buddhastatue in seiner Wohnung und meinte, seine Lehre hätte ohne Upanishaden, Platon und Kant nicht entstehen können.
@@ -80,6 +88,10 @@ Schopenhauer fand in den Upanishaden und im Buddhismus Verwandtes zu seinem eige
 Er las die Texte aus dritter Hand, vom Sanskrit ins Persische und vom Persischen ins Latein, und er las sie auf seine Weise. Dass viele indische Denker das Ganze eher als Freude denn als blinden Willen begriffen, passte nicht in sein Bild. Über ihn wanderten indische Gedanken zu Richard Wagner, zu Nietzsche, zu Thomas Mann.
 
 Jenseits des Atlantiks lasen Ralph Waldo Emerson und Henry David Thoreau die Gita. Thoreau schrieb in seiner Hütte am Walden-See, er bade seinen Geist morgens in ihrer Philosophie. Sein Essay über den zivilen Ungehorsam kam später zu Gandhi und damit, gewandelt, nach Indien zurück.
+
+Indische Denker waren an diesem Gespräch längst beteiligt. In Bengalen hatte Ram Mohan Roy zu Beginn des 19. Jahrhunderts die Upanishaden als Zeugnis eines reinen Eingottglaubens gelesen und damit sowohl christlichen Missionaren als auch den Priestern des eigenen Landes widersprochen. Er starb 1833 in Bristol. Die von ihm begründete Reformbewegung pflegte Verbindungen zu den amerikanischen Unitariern. Was der Westen als uralte indische Weisheit empfing, war oft bereits durch diese Reformer gesiebt: ohne Götterbilder, ohne Kaste, vernünftig und weltoffen.
+
+Ihnen zur Seite stand eine andere Gestalt, der Tempelpriester Ramakrishna in Kalkutta, der in Verzückung fiel und erklärte, er habe auf den Wegen mehrerer Religionen dasselbe erfahren. Sein Lieblingsschüler war ein skeptischer Student namens Narendranath Datta, der später den Namen Vivekananda annahm.
 
 ## Geheime Meister
 
@@ -95,6 +107,10 @@ Er trug eine Fassung des Hinduismus vor, die auf dem Vedanta ruhte: Alle Religio
 
 Später lehrte Paramahansa Yogananda in Kalifornien, und seine „Autobiographie eines Yogi“ wurde ein Buch, das Generationen von Suchenden lasen.
 
+Vivekananda blieb nach Chicago mehrere Jahre in Amerika und Europa, hielt Vorträge und gründete Vedanta-Gesellschaften, die noch bestehen. Er sprach auch über Yoga, meinte damit aber vor allem Versenkung, und über Körperübungen äußerte er sich abschätzig. In Indien wurde er zu einem Helden des erwachenden Selbstbewusstseins. Sein Geburtstag ist dort Tag der Jugend, und heutige Politiker berufen sich gern auf ihn.
+
+In Deutschland fand die Suche auch institutionelle Formen. Es entstanden kleine buddhistische Vereine, und in Berlin-Frohnau ließ der Arzt Paul Dahlke in den zwanziger Jahren ein Buddhistisches Haus bauen, das bis heute besteht. Der Philosoph Hermann Graf Keyserling reiste um die Welt und pries in einem viel verkauften Reisetagebuch die indische Innerlichkeit. Der Psychologe Carl Gustav Jung beschäftigte sich mit Mandalas und Yoga, warnte Europäer aber davor, östliche Wege einfach nachzuahmen.
+
 ## Die Morgenlandfahrer
 
 In Deutschland suchte man nach dem Ersten Weltkrieg, als das Vertrauen in den Fortschritt zerbrochen war, erneut im Osten. Hermann Hesse, dessen Eltern und Großvater in Indien als Missionare gewirkt hatten, war 1911 selbst nach Südasien gereist und enttäuscht zurückgekommen. 1922 erschien „Siddhartha“, die Geschichte eines Brahmanensohnes, der dem Buddha begegnet und doch seinen eigenen Weg gehen muss. Ein halbes Jahrhundert später wurde das Buch in Amerika zur Bibel einer Jugendbewegung.
@@ -103,6 +119,10 @@ Der Nobelpreisträger Rabindranath Tagore wurde in diesen Jahren in Europa wie e
 
 Auch Gandhi wurde zur Projektionsfläche und zum Vorbild. Martin Luther King reiste 1959 nach Indien und erklärte, die Methode des gewaltlosen Widerstands habe der schwarzen Bürgerrechtsbewegung den Weg gewiesen.
 
+Nach dem Zweiten Weltkrieg waren es zuerst Dichter, die sich auf den Weg machten. Allen Ginsberg, eine Leitfigur der amerikanischen Beat-Bewegung, verbrachte 1962 und 1963 mehr als ein Jahr in Indien, saß an den Verbrennungsplätzen von Benares und brachte das Singen von Mantras in amerikanische Versammlungen mit. Der mexikanische Dichter Octavio Paz war Botschafter in Delhi und schrieb eindringlich über das Land. Günter Grass lebte in den achtziger Jahren einige Monate in Kalkutta und schilderte vor allem Elend und Müll, was ihm Widerspruch eintrug.
+
+Daneben gab es eine nüchternere Verbindung. Die Bundesrepublik half beim Bau des Stahlwerks in Rourkela und bei der Gründung einer technischen Hochschule in Madras. Die DDR pflegte eigene Beziehungen. Während die einen am Ganges die Erleuchtung suchten, stellten Ingenieure am Hochofen fest, dass es Indien vor allem um Arbeit, Stahl und Ausbildung ging.
+
 ## Rishikesh
 
 Im Februar 1968 bezogen John Lennon, Paul McCartney, George Harrison und Ringo Starr mit ihren Partnerinnen ein Lager in Rishikesh, wo der Ganges aus den Bergen tritt. Ihr Lehrer war Maharishi Mahesh Yogi, der eine einfache Meditation mit einem persönlichen Wort, einem Mantra, lehrte. Harrison hatte schon bei Ravi Shankar Sitar studiert und die indische Musik in die Popwelt geholt.
@@ -110,6 +130,10 @@ Im Februar 1968 bezogen John Lennon, Paul McCartney, George Harrison und Ringo S
 Die Beatles reisten nacheinander ab, im Streit und mit Gerüchten über das Verhalten des Lehrers, aber mit einem Koffer voller neuer Lieder. Hinter ihnen kam ein Strom junger Leute. Der „Hippie Trail“ führte über Istanbul, Teheran und Kabul nach Goa und Kathmandu. Manche fanden, was sie suchten, andere Krankheit, Drogen und Ernüchterung.
 
 Gurus kamen nun auch in den Westen. Die Hare-Krishna-Bewegung sang in den Fußgängerzonen. Bhagwan Shree Rajneesh, später Osho, zog Tausende, darunter viele Deutsche, nach Pune und dann nach Oregon, wo seine Kommune in Kriminalität zusammenbrach. Die Hingabe an einen Meister, die in Indien ihre Formen und Kontrollen hat, konnte ohne diese leicht missbraucht werden.
+
+Die Musik ist vielleicht der Bereich, in dem die Begegnung am tiefsten ging. Indische klassische Musik kennt keine Akkordfolgen wie die europäische. Sie baut auf dem Raga, einer Tonordnung mit eigener Stimmung, oft an eine Tageszeit gebunden, und dem Tala, einem Zyklus von Schlägen, über den Spieler und Trommler frei improvisieren. Ein Stück kann eine Stunde dauern und sich aus fast reglosem Beginn zu rasendem Tempo steigern. Ravi Shankar musste westlichen Zuhörern anfangs erklären, dass man nicht applaudiert, wenn die Musiker nur gestimmt haben, und tat es mit Humor. Komponisten wie Philip Glass und Jazzmusiker wie John Coltrane nahmen Anregungen auf.
+
+Auch die Küche wanderte. In Britannien gilt ein Curry als Nationalgericht, obwohl viele der Gerichte dort erfunden oder von Köchen aus Bangladesch geprägt wurden. Das Wort Curry selbst ist eine europäische Sammelbezeichnung, die in Indien so nicht üblich war.
 
 ## Die Matte
 
@@ -124,6 +148,10 @@ Das stimmt nur halb. „Yoga“ bedeutet in den alten Texten vor allem Sammlung 
 Inzwischen ist Indien nicht mehr nur ein fernes Land. Viele Millionen Menschen indischer Herkunft leben außerhalb, als Ärztinnen in Britannien, Ingenieure in Kalifornien, Pflegekräfte am Golf und in Deutschland, Arbeiter in der Karibik und in Ostafrika, wohin Vorfahren als Vertragsarbeiter gebracht worden waren. Inder leiten große Technologiekonzerne.
 
 Sie bringen Tempel, Feste, Küche und Filme mit und auch ihre Streitfragen, über Kaste und über Politik. Wer heute etwas über Indien wissen will, kann den Kollegen fragen. Er wird vermutlich von Cricket, Familie und Berufssorgen hören und nicht zuerst von Erlösung.
+
+Die Sehnsucht hat auch die Orte verändert, denen sie gilt. Rishikesh nennt sich Welthauptstadt des Yoga und lebt von den Kursen. In Goa und Dharamsala sind ganze Viertel auf westliche Gäste eingestellt. In Dharamsala wohnt seit seiner Flucht aus Tibet 1959 der Dalai Lama, für viele im Westen das Gesicht des Buddhismus überhaupt. Und Inder selbst entdecken manches neu, weil es im Ausland gefeiert wurde. Ein Yogastudio in Bombay, das sich an einem kalifornischen orientiert, ist keine Seltenheit.
+
+Die Richtung des Austauschs ist also längst keine Einbahnstraße mehr. Ideen reisen hin, werden verändert und kommen zurück, wie einst Thoreaus Essay. Wer nach dem echten, unberührten Indien sucht, sucht etwas, das es vermutlich nie gegeben hat, denn auch die alten Texte sind im Streit und im Austausch entstanden.
 
 ## Spiegel oder Fenster
 

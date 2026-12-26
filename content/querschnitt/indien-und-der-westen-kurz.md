@@ -29,9 +29,13 @@ Die Aufklärer spielten indische Weisheit gegen die Kirche aus. Beamte der Ostin
 
 1893 sprach in Chicago der junge Swami Vivekananda: „Schwestern und Brüder Amerikas.“ Der Saal stand auf. Nun bot ein Inder dem Westen Geist an. Hermann Hesse schrieb „Siddhartha“, Martin Luther King lernte von Gandhi, und 1968 meditierten die Beatles am Ganges. Ihnen folgten Scharen junger Leute auf dem Weg nach Goa und Kathmandu.
 
+Die Begegnung ging in beide Richtungen. Indische Reformer hatten die alten Texte bereits neu gelesen, ohne Götterbilder und ohne Kaste, bevor der Westen sie empfing. Ravi Shankar brachte die Musik mit ihren langen Improvisationen auf westliche Bühnen. Und manches, was im Ausland gefeiert wurde, entdeckten Inder selbst wieder neu.
+
 ## Die Matte
 
 Heute rollen Millionen ihre Yogamatte aus. Alt ist das Wort, alt sind die Übungen der Versenkung. Die fließenden Stellungsfolgen der Studios entstanden dagegen weitgehend im 20. Jahrhundert, auch im Austausch mit europäischer Gymnastik. Und die Achtsamkeit, die einmal vom Verlangen befreien sollte, hebt nun in Firmen die Leistung.
+
+Verachtung gab es freilich auch. Der Philosoph Hegel sah in Indien ein Land ohne wirkliche Geschichte, britische Beamte lernten aus Büchern, seine Kultur sei roh. Schwärmer und Verächter hatten etwas gemeinsam: Beide sahen ein Land außerhalb der Zeit. Dabei hat es sich ständig verändert, gestritten und von anderen gelernt, wie die ganze Reihe zeigt.
 
 ## Spiegel und Fenster
 
