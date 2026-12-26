@@ -21,6 +21,49 @@
       1750.6
     ]
   },
+  "japan": {
+    "datei": "japan.eedf08e9.mp3",
+    "sekunden": 4838,
+    "text": "91de10168c90",
+    "stimme": "ryan",
+    "kapitel": [
+      5.8,
+      126.3,
+      271.8,
+      514,
+      777.8,
+      944.4,
+      1153.6,
+      1359.5,
+      1593,
+      1732.3,
+      1985.4,
+      2176.5,
+      2373.3,
+      2703.8,
+      3066.6,
+      3305,
+      3625,
+      3748,
+      4012.9,
+      4147.3,
+      4640.5,
+      4761.1
+    ]
+  },
+  "japan-kurz": {
+    "datei": "japan-kurz.19bc715d.mp3",
+    "sekunden": 445,
+    "text": "92212139fd7f",
+    "stimme": "ryan",
+    "kapitel": [
+      42.9,
+      93.3,
+      180.2,
+      273.3,
+      341.4
+    ]
+  },
   "menschwerdung-drei-millionen-jahre": {
     "datei": "menschwerdung-drei-millionen-jahre.d9c724e9.mp3",
     "sekunden": 3830,
