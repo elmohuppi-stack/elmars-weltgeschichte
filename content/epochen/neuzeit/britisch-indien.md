@@ -73,6 +73,12 @@ Die Kompanie hatte etwas, was ihren Gegnern oft fehlte: Kredit. Sie warb indisch
 
 1765 übertrug ihr der machtlose Mogulkaiser das Recht, in Bengalen die Steuern einzuziehen. Von nun an musste sie kein Silber mehr aus Europa bringen, um Waren zu kaufen. Sie bezahlte sie aus den Abgaben der Menschen, die sie herstellten.
 
+Wer in Indien für die Kompanie arbeitete, lebte gefährlich und hoffte auf schnellen Reichtum. Viele starben in den ersten Jahren an Fieber und Ruhr. Die Überlebenden rauchten die Wasserpfeife, trugen leichte indische Kleidung, und nicht wenige lebten mit indischen Frauen und hatten Kinder mit ihnen. Diese frühe Vertrautheit schloss Gewalt und Gier nicht aus. Sie verschwand, als im 19. Jahrhundert mehr britische Ehefrauen ins Land kamen und die Vorstellung einer überlegenen Rasse die Umgangsformen bestimmte.
+
+Der Siegeszug war keineswegs vorgezeichnet. Die Truppen der Kompanie erlitten Niederlagen, etwa gegen Mysore und die Marathen. Ihre Gegner waren keine rückständigen Mächte; sie gossen Kanonen, beschäftigten europäische Offiziere und drillten eigene Regimenter. Was ihnen fehlte, war Einigkeit. Jeder sah im Nachbarn die größere Gefahr, und die Kompanie schloss mit dem einen Frieden, um den anderen zu schlagen. Verlor sie eine Schlacht, konnte sie aus Bengalen Geld und aus Übersee Nachschub holen. Verloren ihre Gegner, war oft alles verloren.
+
+Ein feineres Mittel war der Schutzvertrag. Ein Fürst durfte auf seinem Thron bleiben, musste aber Truppen der Kompanie in seinem Land unterhalten und bezahlen, einen britischen Berater dulden und auf eigene Außenpolitik verzichten. Geriet er mit den Zahlungen in Rückstand, trat er Gebiete ab. So wuchs die Macht der Firma, oft ohne einen Schuss.
+
 ## Plassey
 
 Die Angestellten der Kompanie nutzten die neue Lage hemmungslos. Sie nahmen Geschenke, die man Bestechung nennen muss, trieben privat Handel und kehrten als reiche Männer heim. In England nannte man sie spöttisch „Nabobs“. Clive erklärte vor einem Parlamentsausschuss, angesichts dessen, was er hätte nehmen können, staune er über seine eigene Mäßigung.
@@ -89,6 +95,10 @@ Um verlässliche Einnahmen zu bekommen, führte sie 1793 in Bengalen die „Daue
 
 Auf den Feldern wuchs nun vieles für den Weltmarkt: Indigo zum Färben, Baumwolle, Tee, vor allem aber Mohn. Aus ihm wurde Opium, das die Kompanie nach China schmuggeln ließ, um den Tee zu bezahlen. Die Folgen für China erzählt die [Geschichte Chinas](/artikel/geschichte-chinas/).
 
+Die Steuerordnungen hatten Folgen bis ins einzelne Haus. In vielen Gegenden verlangte der Staat seinen Anteil in Bargeld und zu festen Terminen, gleich wie die Ernte ausgefallen war. Der Bauer lieh beim Geldverleiher, verpfändete sein Feld und zahlte Zinsen, die er nie tilgen konnte. Die neuen Gerichte setzten Schuldverträge durch, wo früher Dorfbräuche zum Nachgeben gezwungen hatten. 1875 stürmten Bauern im Dekkan die Häuser von Geldverleihern und verbrannten die Schuldbücher.
+
+Besonders verhasst war der Indigo. Pflanzer zwangen Bauern in Bengalen mit Vorschüssen und Schlägern, den Farbstoff statt Reis anzubauen. 1859 weigerten sich ganze Dörfer. Ein bengalisches Theaterstück machte den Aufstand berühmt, seine englische Übersetzung brachte den Verleger, einen Missionar, ins Gefängnis. Danach ging der erzwungene Anbau dort zurück.
+
 ## Die Weber
 
 Um 1700 war indisches Baumwolltuch ein Welterfolg. Europäische Weber fürchteten die Konkurrenz so sehr, dass England die Einfuhr bedruckter Stoffe verbot. Hundert Jahre später hatte sich das Bild gedreht. Die Maschinen in Lancashire spannen und webten billiger, britische Waren kamen fast zollfrei nach Indien, indische nach Britannien aber nicht.
@@ -101,6 +111,10 @@ Die Herren wollten ihr Land verstehen. 1784 gründete der Richter William Jones 
 
 Englisch wurde die Sprache der höheren Bildung. Missionare gründeten Schulen. Gesetze verboten 1829 die Witwenverbrennung und erlaubten 1856 die Wiederheirat, beides auch auf Drängen indischer Reformer wie Ram Mohan Roy. Viele Menschen empfanden die Eingriffe dennoch als Angriff auf ihren Glauben, zumal die neuen Herren nun kaum noch mit den alten Eliten verkehrten und Abstand nach Hautfarbe hielten.
 
+Hunderttausende verließen in diesem Jahrhundert das Land. Nachdem das britische Weltreich 1833 die Sklaverei verboten hatte, fehlten den Zuckerplantagen Arbeiter. Inder unterschrieben, oft ohne zu verstehen was, Verträge über fünf Jahre und wurden nach Mauritius, Trinidad, Guyana, Fidschi oder Natal verschifft. Die Bedingungen waren hart, die versprochene Rückkehr blieb vielen versagt. Ihre Nachkommen stellen in manchen dieser Länder bis heute einen großen Teil der Bevölkerung. In Natal lernte später ein junger Anwalt namens Gandhi ihre Lage kennen.
+
+Auch Soldaten gingen hinaus. Die indische Armee, bezahlt aus indischen Steuern, kämpfte in China, Persien, Ägypten und Ostafrika für Ziele, die London bestimmte. Sie war das eigentliche Werkzeug der britischen Weltmacht östlich von Suez.
+
 ## Der große Aufstand
 
 1857 erhielten die Sepoys ein neues Gewehr. Seine Patronen mussten aufgebissen werden, und es hieß, sie seien mit Rinder- und Schweinefett geschmiert, ein Gräuel für Hindus wie für Muslime. Der Funke traf auf angestauten Zorn: über Sold und Dienst, über die Einziehung von Fürstentümern, über die Entmachtung von Grundherren, über die Furcht vor der Bekehrung.
@@ -109,6 +123,10 @@ Im Mai meuterten die Soldaten in Meerut, zogen nach Delhi und riefen den greisen
 
 Die Vergeltung war maßlos. Dörfer wurden niedergebrannt, Gefangene vor Kanonenmündungen gebunden und zerrissen, Delhi geplündert. Nicht alle Inder schlossen sich an: Der Süden blieb weitgehend ruhig, Sikhs und viele Fürsten standen auf britischer Seite. War es eine Meuterei, ein Bauernaufstand, der erste Unabhängigkeitskrieg? Die Namen verraten die Deutung.
 
+Nach der Niederschlagung wurde der letzte Mogul, Bahadur Shah, vor ein Militärgericht gestellt und nach Birma verbannt. Seine Söhne waren von einem britischen Offizier erschossen worden. In einem der Gedichte, die man ihm zuschreibt, beklagt er, dass ihm in der Heimat nicht einmal zwei Ellen Erde für ein Grab vergönnt seien. Er starb 1862 in Rangun. Damit endete die Dynastie, die Babur gegründet hatte.
+
+Die neuen Herren zogen ihre Lehren. Die Armee wurde umgebaut, mit mehr britischen Soldaten im Verhältnis und mit Regimentern aus Gruppen, die man für treu und kriegerisch hielt, Sikhs, Gurkhas, Panjabis. Die Artillerie blieb in britischer Hand. Die Fürsten erhielten die Zusage, ihre Staaten würden nicht mehr eingezogen, und wurden zu Stützen der Ordnung, mit Salutschüssen nach Rang.
+
 ## Die Krone
 
 1858 löste die Krone die Kompanie ab. Ein Vizekönig regierte im Namen der Königin, die den Indern Glaubensfreiheit und gleiche Behandlung versprach. Eine kleine Spitze von wenig mehr als tausend Beamten des „Indian Civil Service“ lenkte das Land, gestützt auf eine Armee und Hunderttausende indische Angestellte, Polizisten und Schreiber. Das Examen für den höchsten Dienst fand in London statt.
@@ -116,6 +134,8 @@ Die Vergeltung war maßlos. Dörfer wurden niedergebrannt, Gefangene vor Kanonen
 Darin liegt ein großer Teil der Antwort auf die Frage nach den wenigen Briten: Sie regierten durch Inder, mit Fürsten, Grundherren und Aufsteigern, und sie verstanden es, Unterschiede zwischen Religionen, Kasten und Regionen für sich zu nutzen. Die Volkszählungen ordneten jeden in ein Fach.
 
 1877 ließ sich Victoria in Delhi mit großem Pomp zur Kaiserin von Indien ausrufen. In denselben Monaten verhungerten im Süden Millionen.
+
+Zwischen Herrschern und Beherrschten wuchs die Trennung. Britische Beamte wohnten in eigenen Vierteln mit breiten Straßen, Kirchen und Clubs, zu denen Inder keinen Zutritt hatten. In der heißen Jahreszeit zog die Regierung in die kühlen Bergorte, nach Simla am Rand des Himalaya. Als 1883 ein Gesetzentwurf vorsah, dass indische Richter auch über Europäer urteilen dürften, erhob die britische Gemeinschaft einen solchen Sturm, dass er verwässert wurde. Gebildete Inder sahen daran, was die versprochene Gleichheit wert war, und auch, dass organisierter Protest wirkt.
 
 ## Hunger
 
@@ -129,11 +149,15 @@ Ab 1853 fuhren Züge. Um 1900 besaß Indien eines der größten Eisenbahnnetze d
 
 Und doch veränderten die Züge das Leben der Inder. Pilger erreichten ferne Orte, Arbeiter die Städte, Zeitungen ihre Leser. Menschen aus verschiedenen Kasten saßen in denselben Wagen. Ein Land, das sich bereisen ließ, ließ sich auch als eines denken.
 
+Die Technik kam mit, aber ungleich verteilt. Telegrafenleitungen verbanden Kalkutta mit London, ein großes Netz von Bewässerungskanälen machte Teile des Punjab zu Kornkammern, Gerichte und Universitäten arbeiteten nach neuen Regeln. Die Grundschulbildung dagegen erreichte nur eine kleine Minderheit; am Ende der Kolonialzeit konnten weniger als zwanzig von hundert Menschen lesen. Indische Unternehmer wie die Familie Tata gründeten Baumwollfabriken und schließlich ein Stahlwerk, oft gegen Widerstände und ohne den Schutz, den junge Industrien anderswo genossen.
+
 ## Der Abfluss
 
 Schon im 19. Jahrhundert rechnete der Parse Dadabhai Naoroji, der als erster Inder ins britische Unterhaus gewählt wurde, vor, dass Jahr für Jahr Reichtum abfließe: Pensionen, Zinsen, Gebühren, Gewinne. Diese Lehre vom „drain“ wurde zum Kern der nationalen Kritik.
 
 Wie groß war der Abfluss? Die Ökonomin Utsa Patnaik kommt für die Jahre 1765 bis 1938, mit Zinseszins gerechnet, auf [rund 45 Billionen Dollar](https://www.aljazeera.com/opinions/2018/12/19/how-britain-stole-45-trillion-from-india). Der Wirtschaftshistoriker Tirthankar Roy hält [die Rechnung für unhaltbar](https://historyreclaimed.co.uk/did-the-british-loot-india/): Ein Ausfuhrüberschuss sei nicht einfach Raub, ein Teil der Zahlungen habe Kapital und Leistungen vergütet. Dass Indien unter britischer Herrschaft pro Kopf kaum reicher wurde, während Britannien aufstieg, bestreitet fast niemand. Über Ursachen und Summen wird gestritten.
+
+Neben den Juristen regten sich andere. Reformer gründeten Gesellschaften, die den Eingottglauben, die Bildung der Frauen oder die Rückkehr zu den Veden predigten. Dayananda Sarasvati rief im Arya Samaj dazu auf, Götterbilder und Kastendünkel abzuschaffen und zugleich die Kuh zu schützen. Muslime wie Sayyid Ahmad Khan gründeten in Aligarh eine Hochschule, um ihre Gemeinschaft an die moderne Wissenschaft heranzuführen. In Bombay und Poona stritt man darüber, ob erst die Gesellschaft reformiert oder erst die Fremdherrschaft beendet werden müsse. Der Journalist Bal Gangadhar Tilak erklärte, die Selbstregierung sei sein Geburtsrecht, und mobilisierte mit religiösen Festen Massen, was viele Muslime mit Sorge sahen.
 
 ## Eine neue Elite
 

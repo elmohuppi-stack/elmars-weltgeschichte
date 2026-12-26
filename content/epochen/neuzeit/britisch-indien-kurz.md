@@ -31,9 +31,13 @@ Die Folgen waren hart. 1770 starb in einer Hungersnot vielleicht ein Drittel der
 
 1857 hieß es, die neuen Patronen seien mit Rinder- und Schweinefett geschmiert. Soldaten meuterten, weite Teile Nordindiens erhoben sich, Morde an britischen Familien wurden mit maßloser Gewalt vergolten. Danach übernahm die Krone. Wenig mehr als tausend hohe Beamte lenkten nun das Land, gestützt auf Fürsten, Grundherren und Heerscharen indischer Angestellter.
 
+Die Kompanie gewann selten durch Überlegenheit allein. Ihre Gegner hatten Kanonen und gedrillte Regimenter, aber keine Einigkeit. Fürsten, die sich „schützen“ ließen, mussten britische Truppen bezahlen und verloren Schritt für Schritt Land. Bauern zahlten die Steuer in bar, auch nach schlechten Ernten, und gerieten in die Hand der Geldverleiher. Hunderttausende verpflichteten sich als Vertragsarbeiter auf Zuckerplantagen in Übersee.
+
 ## Schienen und Hunger
 
 Die Briten bauten eines der größten Bahnnetze der Welt, nach eigenen Interessen. Als Victoria 1877 zur Kaiserin ausgerufen wurde, verhungerten im Süden Millionen, und Getreide wurde weiter ausgeführt. Wie viel Reichtum abfloss, ist umstritten: Eine Ökonomin kommt auf 45 Billionen Dollar, andere halten die Rechnung für unhaltbar.
+
+Zwischen Herrschern und Beherrschten lag ein tiefer Graben aus eigenen Vierteln und Clubs ohne Zutritt für Inder. Schulen erreichten nur wenige; am Ende der Kolonialzeit konnten weniger als zwanzig von hundert Menschen lesen.
 
 ## Die eigenen Waffen
 
