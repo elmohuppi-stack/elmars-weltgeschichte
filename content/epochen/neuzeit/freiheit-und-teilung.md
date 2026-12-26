@@ -1,8 +1,8 @@
 ---
 title: "Gandhi und die Teilung"
 slug: "freiheit-und-teilung"
-status: idee
-summary: "Wie Indien ohne Befreiungskrieg unabhängig wurde und dennoch in Gewalt zerbrach."
+status: veroeffentlicht
+summary: "Indien errang die Freiheit ohne Befreiungskrieg und zerbrach im selben Augenblick in Gewalt. Wie passt das zusammen?"
 topic: "freiheit-und-teilung"
 edition: "lang"
 topics: ["Indien", "Pakistan"]
@@ -11,28 +11,150 @@ art: "Epoche & Ereignis"
 von: 1915
 bis: 1948
 region: ["Asien"]
-related: []
 updated: 2026-12-26
+erschienen: 2026-12-26T18:10:00+01:00
+fragen:
+  - frage: "Was bedeutet Satyagraha?"
+    abschnitt: "Festhalten an der Wahrheit"
+    antwort: "Gandhis Methode: Unrecht offen und ohne Gewalt verweigern und die Strafe auf sich nehmen, um den Gegner zu bewegen."
+  - frage: "Warum der Salzmarsch?"
+    abschnitt: "Eine Handvoll Salz"
+    antwort: "Das Salzmonopol traf jeden, auch die Ärmsten. Sein Bruch war eine einfache Geste, die alle verstanden."
+  - frage: "Warum wurde Indien geteilt?"
+    abschnitt: "Zwei Nationen"
+    antwort: "Die Muslimliga unter Jinnah forderte einen eigenen Staat, weil sie in einer Hindumehrheit die Muslime gefährdet sah. Kongress, Liga und Briten fanden keine gemeinsame Ordnung."
+  - frage: "Wie viele Menschen starben bei der Teilung?"
+    abschnitt: "Die Züge"
+    antwort: "Die Schätzungen reichen von einigen Hunderttausend bis zu zwei Millionen. Vertrieben wurden mehr als zehn Millionen."
+  - frage: "Wer ermordete Gandhi?"
+    abschnitt: "Die Schüsse"
+    antwort: "Nathuram Godse, ein Hindu-Nationalist, der Gandhi vorwarf, den Muslimen und Pakistan nachzugeben."
+stationen:
+  - jahr: 1919
+    wann: "1919"
+    titel: "Amritsar"
+    abschnitt: "Der Garten in Amritsar"
+    text: "Soldaten schießen in eine eingeschlossene Menge."
+  - jahr: 1930
+    wann: "1930"
+    titel: "Salzmarsch"
+    abschnitt: "Eine Handvoll Salz"
+    text: "Gandhi geht zum Meer und bricht das Salzgesetz."
+  - jahr: 1940
+    wann: "1940"
+    titel: "Lahore"
+    abschnitt: "Zwei Nationen"
+    text: "Die Muslimliga fordert eigene Staaten."
+  - jahr: 1947
+    wann: "August 1947"
+    titel: "Freiheit und Teilung"
+    abschnitt: "Mitternacht"
+    text: "Indien und Pakistan werden unabhängig."
+  - jahr: 1948
+    wann: "Januar 1948"
+    titel: "Der Mord"
+    abschnitt: "Die Schüsse"
+    text: "Gandhi wird in Delhi erschossen."
 ---
 
 # Leitfrage
 
 Warum endete ein gewaltfreier Kampf in einer der größten Fluchtbewegungen der Geschichte?
 
-# Möglicher Zuschnitt
+# Entwurf
 
-Lange Fassung mit 5.500 bis 6.000 Wörtern, dazu eine Kurzfassung mit 700 bis 800 (`freiheit-und-teilung-kurz`, gleiche `topic`-ID).
+In der Nacht zum 15. August 1947 sprach in Delhi Jawaharlal Nehru vor der verfassunggebenden Versammlung. Vor vielen Jahren, sagte er, habe man sich mit dem Schicksal verabredet. Wenn die Welt um Mitternacht schlafe, werde Indien zu Leben und Freiheit erwachen. Draußen läuteten Glocken und tönten Muschelhörner.
 
-1. Kongress und Muslimliga
-2. Gandhis Rückkehr und Methode
-3. Salzmarsch
-4. Nehru, Jinnah, Ambedkar
-5. Krieg und Hunger in Bengalen
-6. Teilung
-7. Gandhis Tod
+Der Mann, den viele den Vater dieser Freiheit nannten, war nicht dabei. Er saß in Kalkutta in einem verlassenen Haus in einem Viertel, in dem sich Hindus und Muslime gegenseitig umgebracht hatten, und wollte nicht feiern. In jenen Wochen begann im Punjab ein Morden, das Hunderttausende das Leben kostete. Wie konnte beides zugleich geschehen?
+
+## Ein Anwalt aus Südafrika
+
+Mohandas Gandhi, 1869 in Gujarat in einer Kaufmannsfamilie geboren, hatte in London Jura studiert und war als schüchterner Anwalt nach Südafrika gegangen. Dort warf man ihn wegen seiner Hautfarbe aus einem Zugabteil erster Klasse. Er blieb mehr als zwanzig Jahre und organisierte die indischen Einwanderer gegen diskriminierende Gesetze. Sein Blick auf Schwarze Südafrikaner blieb lange von Vorurteilen geprägt, was ihm heute vorgehalten wird.
+
+1915 kehrte er zurück, schon bekannt. Er legte den Anzug ab, trug das Tuch der Bauern und reiste dritter Klasse durch das Land, um es kennenzulernen. Der Dichter Rabindranath Tagore gab ihm den Ehrennamen Mahatma, große Seele. Aus der vornehmen Versammlung des Kongresses, von der der vorige Teil, [Unter britischer Herrschaft](/artikel/britisch-indien/), erzählt, machte Gandhi in wenigen Jahren eine Massenbewegung.
+
+## Festhalten an der Wahrheit
+
+Seine Methode nannte er „Satyagraha“, Festhalten an der Wahrheit. Wer Unrecht erfährt, verweigert offen den Gehorsam, ohne Gewalt, und nimmt Schläge und Gefängnis auf sich. Der Gegner soll nicht vernichtet, sondern beschämt und gewonnen werden. Gandhi schöpfte aus vielen Quellen: der Gewaltlosigkeit der Jainas in seiner Heimat, der Bhagavad Gita, der Bergpredigt, Tolstoi und dem Essay Henry David Thoreaus über den zivilen Ungehorsam.
+
+Das war keine Passivität. Es verlangte Disziplin und Mut, und es war politisch klug: Eine Herrschaft, die auf der Mitarbeit von Millionen Indern ruht, wankt, wenn diese nicht mehr mitmachen. Und eine Regierung, die auf Wehrlose einschlägt, verliert vor der Welt und vor den eigenen Wählern.
+
+Gandhi verband damit ein Programm für das Leben. Jeder sollte spinnen, um von englischem Tuch frei zu werden; das Spinnrad wurde zum Zeichen der Bewegung. Er lebte enthaltsam, erprobte Diäten und Keuschheit auf Weisen, die schon seine Vertrauten befremdeten, darunter das Schlafen neben jungen Frauen im hohen Alter. Heilig wie weltfremd, listig wie eigensinnig: Er war all das.
+
+## Der Garten in Amritsar
+
+Im Ersten Weltkrieg hatten mehr als eine Million Inder für das Empire gedient. Man erwartete Selbstverwaltung als Dank. Stattdessen verlängerte London Ausnahmegesetze. Am 13. April 1919 versammelten sich Tausende in Amritsar in einem von Mauern umschlossenen Platz, dem Jallianwala Bagh, trotz eines Verbots. General Reginald Dyer ließ ohne Warnung schießen, bis die Munition fast verbraucht war. Nach amtlicher Zählung starben 379 Menschen, indische Untersuchungen kamen auf weit mehr.
+
+Ein Teil der britischen Öffentlichkeit feierte Dyer als Retter. Für viele Inder war damit das Vertrauen zerbrochen. 1920 rief Gandhi zur Nichtzusammenarbeit auf: Titel zurückgeben, Schulen und Gerichte meiden, englisches Tuch verbrennen. Als 1922 eine Menge in dem Dorf Chauri Chaura eine Polizeiwache anzündete und mehr als zwanzig Polizisten starben, brach er die Kampagne ab. Viele Mitstreiter waren fassungslos. Er ging ins Gefängnis.
+
+## Eine Handvoll Salz
+
+Im März 1930 brach Gandhi, sechzig Jahre alt, mit 78 Gefährten zu Fuß aus seinem Ashram bei Ahmedabad auf. Nach gut 380 Kilometern und 24 Tagen erreichte er bei Dandi das Meer, bückte sich und hob einen Klumpen Salz auf. Damit hatte er das Gesetz gebrochen, denn Salz zu gewinnen war Monopol des Staates, der darauf eine Steuer erhob.
+
+Die Geste verstand jeder Bauer. Überall begannen Menschen Salz zu sieden. Bis zu sechzigtausend wurden verhaftet. Als Freiwillige auf ein Salzwerk zugingen und Reihe um Reihe mit Stöcken niedergeschlagen wurden, ohne sich zu wehren, ging der Bericht eines amerikanischen Reporters um die Welt. Frauen traten in großer Zahl in die Bewegung ein.
+
+Die Unabhängigkeit brachte der Marsch nicht sofort. Gandhi verhandelte 1931 mit dem Vizekönig und fuhr nach London, wo ihn Winston Churchill zuvor einen halbnackten Fakir genannt hatte. Er kam mit leeren Händen zurück. Aber die Frage war nicht mehr, ob Indien sich regieren würde, sondern wann und wie.
+
+## Die anderen Führer
+
+Die Bewegung hatte viele Köpfe. Nehru, in England erzogen, dachte an Fabriken, Wissenschaft und Sozialismus und schüttelte über Gandhis Spinnrad den Kopf, folgte ihm aber. Vallabhbhai Patel organisierte den Parteiapparat. Ambedkar stritt mit Gandhi um die Rechte der Unberührbaren, wie der Teil [Kaste, Familie, Frauen](/artikel/kaste-und-gesellschaft/) erzählt. Und Subhas Chandra Bose hielt Gewaltlosigkeit für zu schwach; er suchte im Krieg die Hilfe Deutschlands und Japans und stellte eine Armee auf.
+
+Auch Terroranschläge und Aufstände gehören zur Geschichte. Der junge Revolutionär Bhagat Singh wurde 1931 gehängt und wird bis heute verehrt. Die Vorstellung, Indien sei allein durch Fasten und Beten frei geworden, lässt viel weg.
+
+## Zwei Nationen
+
+Muhammad Ali Jinnah, ein kühler, eleganter Anwalt, war lange ein Vorkämpfer der Einheit von Hindus und Muslimen gewesen. Gandhis religiös gefärbte Massenpolitik stieß ihn ab. Nach Wahlen, in denen der Kongress 1937 in vielen Provinzen regierte und die Liga schwach abschnitt, wuchs die Sorge, Muslime würden in einem unabhängigen Indien dauerhaft in der Minderheit und ohne Macht sein.
+
+1940 forderte die Muslimliga in Lahore eigenständige Staaten in den Gebieten mit muslimischer Mehrheit. Die Begründung: Hindus und Muslime seien zwei Nationen. Ob Jinnah wirklich die volle Trennung wollte oder ein Faustpfand für einen lockeren Bund, ist unter Historikern umstritten. Auch auf hinduistischer Seite dachten Organisationen Indien als Land der Hindus.
+
+## Krieg und Hunger
+
+1939 erklärte der Vizekönig Indien für kriegführend, ohne einen Inder zu fragen. Die Kongressregierungen traten zurück. 1942 forderte Gandhi die Briten auf: „Verlasst Indien.“ Die gesamte Führung wurde eingesperrt und blieb es bis fast zum Kriegsende. Die Liga blieb in Freiheit und gewann an Gewicht. Mehr als zwei Millionen Inder dienten im Krieg als Freiwillige.
+
+1943 verhungerten in Bengalen und starben an den folgenden Seuchen rund drei Millionen Menschen. Die Ernte war nicht außergewöhnlich schlecht; Inflation, Kriegswirtschaft, Hortung, der Verlust des Reisimports aus Birma und das Versagen der Behörden wirkten zusammen. Churchills Kabinett lehnte Hilfslieferungen lange ab. Wie weit seine Verachtung für Inder entscheidend war, wird heftig debattiert.
+
+## Die letzten Monate
+
+1945 wählte Britannien eine Labour-Regierung. Das Land war erschöpft, die Verwaltung dünn, in der indischen Marine kam es 1946 zur Meuterei. London wollte hinaus. Ein letzter Plan für einen lockeren Bundesstaat scheiterte am Misstrauen beider Seiten. Im August 1946 rief die Liga einen „Tag der direkten Aktion“ aus; in Kalkutta starben in wenigen Tagen Tausende, die Gewalt sprang auf andere Gegenden über.
+
+Der neue Vizekönig Louis Mountbatten setzte auf Tempo. Im Juni 1947 wurde die Teilung beschlossen, die Übergabe auf August vorgezogen. Die Grenze durch Punjab und Bengalen zog ein britischer Jurist, Cyril Radcliffe, der Indien nie zuvor betreten hatte. Er bekam etwa fünf Wochen. Die Linie wurde erst zwei Tage nach der Unabhängigkeit veröffentlicht.
+
+## Mitternacht
+
+Pakistan, in zwei Teilen weit voneinander, wurde am 14. August unabhängig, Indien am 15. Die Fürstenstaaten mussten sich für eine Seite entscheiden. Die meisten taten es unter Druck rasch; in Kaschmir, dessen Hindu-Herrscher ein mehrheitlich muslimisches Volk regierte, begann noch 1947 der erste Krieg, und der Streit dauert an.
+
+In Delhi feierte man. Im Punjab wussten viele Menschen an jenem Tag nicht, in welchem Land ihr Dorf lag.
+
+## Die Züge
+
+Nun setzte sich eine Lawine in Bewegung. Muslime zogen nach Westen und Osten, Hindus und Sikhs in die Gegenrichtung, zu Fuß in kilometerlangen Kolonnen, auf Ochsenkarren, in überfüllten Zügen. Bewaffnete Banden, oft mit Hilfe örtlicher Polizisten, überfielen sie. Züge kamen an, in denen nur Tote saßen. Zehntausende Frauen wurden entführt und vergewaltigt; manche töteten sich oder wurden von den eigenen Verwandten getötet, um der „Schande“ zu entgehen.
+
+Vertrieben wurden je nach Schätzung mehr als zehn bis achtzehn Millionen Menschen. Die Zahl der Toten ist nicht zu ermitteln, die Angaben reichen [von einigen Hunderttausend bis zu zwei Millionen](https://news.harvard.edu/gazette/story/2018/04/harvard-scholars-take-fresh-look-at-the-partition-of-british-india-which-killed-millions). Es gibt auch die anderen Geschichten: Nachbarn, die Nachbarn versteckten, Fremde, die Kinder retteten.
+
+In Indien erinnert man die Teilung als Verstümmelung der Nation, in Pakistan als Geburt und Rettung. Beide Erinnerungen haben ihre Toten.
+
+## Die Schüsse
+
+Gandhi ging in die Gewalt hinein. In Kalkutta fastete er, bis die Anführer der Banden die Waffen brachten. In Delhi begann er im Januar 1948 sein letztes Fasten, für den Schutz der Muslime; dabei drängte er auch darauf, Pakistan die zurückgehaltenen Gelder auszuzahlen.
+
+Am 30. Januar 1948 ging er zum Abendgebet. Nathuram Godse, ein Hindu-Nationalist, verbeugte sich und schoss dreimal. Im Prozess erklärte er, Gandhi habe die Hindus verraten. Nehru sprach im Radio davon, das Licht sei aus dem Leben gegangen. Die Regierung verbot vorübergehend die Organisation RSS, in deren Umfeld Godse gestanden hatte. Sie ist heute mächtiger denn je.
+
+## Gewaltlos und blutig
+
+Indien wurde frei durch eine Mischung: eine Massenbewegung, die die Herrschaft moralisch und praktisch untergrub, einen Krieg, der Britannien erschöpfte, und den Entschluss einer Regierung, zu gehen. Gandhis Anteil daran war groß, wenn auch nicht allein entscheidend.
+
+Gewaltfrei war der Kampf gegen die Briten weitgehend, das Verhältnis zwischen den Indern war es nicht. Eine Bewegung, die Millionen über religiöse Bilder mobilisierte, eine Liga, die Furcht in eine Staatsforderung verwandelte, und eine Kolonialmacht, die überhastet abzog, ließen eine Lage entstehen, die niemand mehr beherrschte. Wie die beiden Staaten damit lebten, erzählt der nächste Teil, [Die größte Demokratie](/artikel/republik-indien/).
+
+# Quellen und weiterführende Literatur
+
+- Harvard Gazette: [Harvard scholars take fresh look at the Partition](https://news.harvard.edu/gazette/story/2018/04/harvard-scholars-take-fresh-look-at-the-partition-of-british-india-which-killed-millions). 2018.
+- [Partition of India](https://en.wikipedia.org/wiki/Partition_of_India). Wikipedia, mit den Spannen der Schätzungen.
+- Ayesha Jalal: The Sole Spokesman. Cambridge 1985.
+- Yasmin Khan: The Great Partition. Yale 2007.
+- Ramachandra Guha: Gandhi 1914–1948. London 2018.
+- M. K. Gandhi: An Autobiography, or The Story of My Experiments with Truth.
 
 # Prüfpunkte
 
-- Opfer und Geflüchtete als Spannen.
-- Indische und pakistanische Deutungen nebeneinander.
-- Gandhi auch mit seinen Widersprüchen.
+- Nachgeschlagen wurden nur die Zahlen zur Teilung; alles Übrige ist gesichertes Handbuchwissen.
+- Die Bücher wurden nicht neu eingesehen.
