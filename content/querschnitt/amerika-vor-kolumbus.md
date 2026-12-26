@@ -4,6 +4,7 @@ slug: "amerika-vor-kolumbus"
 status: veroeffentlicht
 summary: "Städte, Schriften, Kanäle und Imperien, fast ohne Kontakt zur Alten Welt entstanden: wie Menschen Nord-, Mittel- und Südamerika besiedelten und warum sie so verschiedene Wege gingen."
 topic: "amerika-vor-kolumbus"
+edition: "lang"
 topics: [Amerika, Migration, Landwirtschaft, Staat, Schrift, Vorgeschichte]
 themen: ["Mensch & Wanderung", "Herrschaft & Staat", "Natur & Ernährung"]
 art: "Land & Kultur"
@@ -86,19 +87,17 @@ Wie entwickelten sich die Gesellschaften Amerikas ohne dauerhaften Kontakt zur A
 
 # Entwurf
 
-*Von den Fußspuren am eiszeitlichen See bis zu den Straßen der Inka: wie auf zwei Kontinenten eigene Welten entstanden*
+## Spuren am See
 
-## Einleitung: Eine zweite Menschheitsgeschichte
+Irgendwann am Ende der Eiszeit ging ein junger Mensch, vermutlich eine Frau oder ein Jugendlicher, über den nassen Uferschlamm eines Sees im heutigen New Mexico. Die Person trug zumindest auf einem Teil des Weges ein Kleinkind. Ab und zu sind neben den großen Abdrücken die kleinen zu sehen, als wäre das Kind kurz abgesetzt worden. Die Spur läuft [mindestens anderthalb Kilometer weit](https://www.npshistory.com/publications/whsa/qsr-v249-2020.pdf) fast schnurgerade, und später führte sie denselben Weg zurück, ohne Kind. In der Zwischenzeit hatten ein Mammut und ein Riesenfaultier die Fährte gekreuzt. Das Faultier blieb offenbar stehen und richtete sich auf, als hätte es den Geruch des Menschen bemerkt.
 
-Stellen wir uns ein Experiment vor, das niemand planen könnte. Eine kleine Gruppe Menschen gelangt auf zwei unbewohnte Kontinente, wird dann vom Rest der Welt weitgehend getrennt und hat mehr als zehntausend Jahre Zeit. Was würden ihre Nachkommen erfinden? Genau dieses Experiment hat in Amerika stattgefunden. Am Ende standen dort Städte und Tempel, Bewässerungskanäle und Fernhandel, Kalender, Mathematik, Schriften und Imperien.
+Zu den Menschen, die hier gingen, gibt es keine Namen und keine Gräber. Doch ihre Nachkommen und die anderer Einwanderer bauten in den folgenden Jahrtausenden Städte, Kanäle, Sternwarten und Reiche. Sie taten das, ohne von Europa, Asien oder Afrika mehr als gelegentlich berührt zu werden. Kontakte über den Ozean oder die Arktis gab es vor Kolumbus nur vereinzelt, und keiner erklärt, wie die großen Gesellschaften Amerikas entstanden.
 
-Weder Europa noch Asien oder Afrika haben die Grundlagen dafür geliefert. Kontakte über den Ozean oder die Arktis gab es vor Kolumbus nur vereinzelt, und keiner erklärt, wie die großen Gesellschaften Amerikas entstanden. Das macht ihre Geschichte so aufschlussreich: Sie zeigt, was Menschen unabhängig voneinander hervorbringen.
+Damit ist Amerika so etwas wie ein zweiter Durchlauf der Menschheitsgeschichte. Er zeigt, was Menschen unabhängig voneinander hervorbringen. Und er stellt eine Frage, die einfacher klingt, als sie ist: Warum gingen Nord-, Mittel- und Südamerika so verschiedene Wege?
 
 Verbreitet ist die Vorstellung, südlich des Rio Grande habe es Hochkulturen gegeben, im Norden aber nur Jäger und Sammler. Darin steckt ein richtiger Kern, denn Reiche wie die der Azteken und Inka entstanden im Norden nicht. Als Gesamtbild ist sie jedoch falsch. Sie beruht auf einer sehr europäischen Vorstellung davon, wie eine Zivilisation auszusehen hat.
 
 ![Karte von Nord- und Südamerika mit zwölf nummerierten Orten: im Süden der heutigen USA, in Mexiko und Guatemala sowie in Peru und Bolivien.](/bilder/amerika-karte-orte.svg "Wichtige Orte dieses Artikels, aus sehr verschiedenen Jahrtausenden. Sie bestanden nicht alle zur selben Zeit. | Eigene Karte. Küsten: [Natural Earth](https://www.naturalearthdata.com/).")
-
-## Amerika auf einen Blick
 
 | Zeit | Nordamerika | Mesoamerika | Südamerika | Gleichzeitig in der Alten Welt |
 | --- | --- | --- | --- | --- |
@@ -258,6 +257,8 @@ Als die Spanier kamen, beherrschten die Mexica, meist Azteken genannt, das zentr
 
 Ernährt wurde sie auch von den Chinampas, künstlichen Feldern im flachen See, aufgeschichtet aus Schlamm und Pflanzen und von Kanälen umgeben. Sie brachten mehrere Ernten im Jahr.
 
+Als die Spanier 1519 zum ersten Mal von den Bergen herab in das Tal zogen, glaubten manche zu träumen. Der Soldat Bernal Díaz del Castillo schrieb Jahrzehnte später, die steinernen Türme und Häuser, die aus dem Wasser stiegen, hätten [wie eine Verzauberung aus einem Ritterroman](https://www.pbs.org/conquistadors/cortes/cortes_e02.html) gewirkt. Zwei Jahre später lag die Stadt in Trümmern.
+
 Das Reich war kein zentral verwalteter Staat. 1428 schlossen Tenochtitlán, Texcoco und Tlacopán einen Dreibund, den Moctezuma I. und seine Nachfolger weit ausdehnten. Unterworfene Städte behielten oft ihre Herrscher, mussten aber Tribut liefern: Mais, Bohnen, Kakao, Baumwolle, Federn, Edelsteine, Gold und Handwerkswaren. Das machte die Hauptstadt reich und viele Untertanen zu Feinden, was den Spaniern später zugutekam.
 
 Die Azteken schrieben in Bildern, ergänzt durch Lautzeichen für Namen. So hielten sie Orte, Abgaben, Herrscher und Ereignisse fest. Zu ihrer Religion gehörten Menschenopfer, mit denen nach ihrem Glauben der Lauf der Welt in Gang gehalten wurde.
@@ -324,32 +325,7 @@ Die Guaraní, weit verbreitet zwischen dem heutigen Paraguay, Brasilien, Argenti
 
 In der Karibik lebten die Taíno auf Hispaniola, Kuba, Puerto Rico und den Bahamas. Sie bauten Maniok und Süßkartoffeln an, buken aus Maniok haltbares Fladenbrot, fuhren in Kanus von Insel zu Insel und lebten in Dörfern unter Häuptlingen, den Kaziken. Sie waren die ersten Amerikaner, denen Kolumbus begegnete. Wörter wie „Hängematte“, „Kanu“ und „Hurrikan“ gehen auf sie zurück.
 
-## 7. Schrift, Zahlen und Technik im Vergleich
-
-Schrift entstand in Amerika unabhängig, aber sehr ungleich verteilt. Echte Schriften, die Sprache wiedergeben, sind vor allem in Mesoamerika belegt. Andernorts gab es Bildzeichen und andere Gedächtnisstützen.
-
-| Kultur | System | Einordnung |
-| --- | --- | --- |
-| Olmeken | Frühe Zeichen | Ob schon Schrift, ist umstritten |
-| Zapoteken | Hieroglyphen | Frühe, sicher belegte Schrift |
-| Maya | Wort- und Silbenzeichen | Voll ausgebildete Schrift |
-| Mixteken und Azteken | Bilderschrift mit Lautelementen | Für Stammbäume, Geschichte und Abgaben |
-| Wari und Inka | Quipu | Zahlen sicher, weitere Inhalte umstritten |
-| Nordamerika | Verschiedene Bildzeichen | Keine Schrift im engeren Sinn nachgewiesen |
-
-Ebenso eindrucksvoll ist, wie die Menschen ihre Landschaften umbauten.
-
-| Technik | Region | Zweck |
-| --- | --- | --- |
-| Chinampas | Zentralmexiko | Intensiver Anbau auf künstlichen Feldern im See |
-| Terrassen | Anden | Ackerland an steilen Hängen |
-| Erhöhte Felder | Titicacasee und tropisches Tiefland | Schutz vor Nässe und Frost |
-| Puquios | Südküste Perus | Grundwasser für die Wüste |
-| Kanäle | Südwesten, Mexiko, Anden | Bewässerung trockener Böden |
-| Terra preta | Amazonien | Dauerhaft fruchtbare Erde |
-| Qollqas | Inkareich | Vorräte für Staat und Notzeiten |
-
-## 8. Warum die großen Reiche im Süden?
+## 7. Warum die großen Reiche im Süden?
 
 Die Unterschiede zwischen Nord- und Mittel- oder Südamerika waren real. Mit einer höheren Begabung der einen Völker haben sie nichts zu tun. Mehrere Bedingungen wirkten zusammen.
 
@@ -369,70 +345,27 @@ Eine eindeutige Antwort gibt es nicht. Bevölkerungsdichte und Ernten waren viel
 
 Ob es im Norden überhaupt Staaten gab, hängt davon ab, wie streng man den Begriff fasst. Cahokia hatte eine deutliche Rangordnung, war aber kein Flächenstaat wie das Reich der Inka. Wer alle Gesellschaften am selben Maßstab misst, und zwar an einem europäischen, übersieht, was sie tatsächlich geleistet haben.
 
-## 9. 1492: Was Kolumbus vorfand
+## 8. 1492: Was Kolumbus vorfand
 
-Als Kolumbus am 12. Oktober 1492 auf den Bahamas landete, betrat er keinen leeren Kontinent. Zig Millionen Menschen lebten in Amerika, die Schätzungen liegen weit auseinander. In Nordamerika gab es Hunderte Völker mit eigenen Sprachen und Lebensweisen, in Mexiko herrschten die Azteken neben vielen weiteren Staaten, in den Anden stand das Inkareich kurz vor seiner größten Ausdehnung, und Amazonien war bewohnt und gestaltet.
+Als Kolumbus am 12. Oktober 1492 auf den Bahamas landete, betrat er keinen leeren Kontinent. Zig Millionen Menschen lebten in Amerika, die Schätzungen liegen weit auseinander. In Nordamerika gab es Hunderte Völker mit eigenen Sprachen und Lebensweisen. In Mexiko herrschten die Azteken neben vielen weiteren Staaten, in den Anden stand das Inkareich kurz vor seiner größten Ausdehnung, und Amazonien war bewohnt und gestaltet.
 
 Nicht alles, was dieser Artikel beschreibt, bestand damals noch. Teotihuacán lag seit fast tausend Jahren in Ruinen, die großen Städte des südlichen Maya-Tieflands waren vom Wald überwachsen, Cahokia war verlassen. Azteken und Inka dagegen standen auf dem Höhepunkt ihrer Macht. Wenige Jahrzehnte später waren beide Reiche zerstört. Eingeschleppte Krankheiten, Krieg und Zwangsarbeit töteten in den folgenden hundert Jahren den größten Teil der Bevölkerung.
 
-Diese Katastrophe erklärt auch die Lücken in unserem Wissen. Eroberer und Missionare verbrannten Handschriften, unterdrückten Religionen und zerschlugen Institutionen. Von den Büchern der Maya sind nur vier erhalten. Die Völker selbst aber sind nicht verschwunden: Viele Millionen Menschen leben heute als ihre Nachfahren und sprechen ihre Sprachen.
-
-## 10. Was wissen wir sicher, was ist umstritten?
-
-Kaum ein Gebiet der Geschichte hat sich in den letzten Jahrzehnten so verändert. Ausgrabungen, Genetik, Klimaforschung und das Abtasten der Waldböden mit Lasern aus der Luft liefern laufend Neues.
-
-| Frage | Forschungsstand |
-| --- | --- |
-| Herkunft der ersten Menschen | Nordostasien, sehr gut belegt |
-| Ankunft vor Clovis | Gut begründet, frühester Zeitpunkt umstritten |
-| Wege nach Süden | Pazifikküste wahrscheinlich, schwer nachzuweisen |
-| Aussterben der großen Tiere | Klima und Jagd, Gewichtung offen |
-| Alter von Monte Verde | Seit 2026 heftig umstritten |
-| Ursprung der Schrift | Frühe Zeugnisse belegt, Erfinder unklar |
-| Ende von Cahokia und Teotihuacán | Keine abschließende Erklärung |
-| Siedlungen in Amazonien | Regional belegt, Ausmaß wird erforscht |
-| Inhalte der Quipus | Zahlen entschlüsselt, mehr offen |
-| Weniger Großreiche im Norden | Mehrere Faktoren, keine Einzelursache |
-
-## 11. Die wichtigsten Daten
-
-Alle Angaben sind Näherungen, besonders bei Anfang und Ende von Kulturen.
-
-| Zeit | Ereignis |
-| --- | --- |
-| vor 21.000–23.000 Jahren | Fußspuren von White Sands |
-| spätestens vor 15.000–16.000 Jahren | Menschen in Amerika |
-| vor 11.700 Jahren | Ende der Eiszeit |
-| vor 9.000 Jahren | Beginn der Maiszüchtung |
-| um 3000 v. Chr. | Caral |
-| 1700–1100 v. Chr. | Poverty Point |
-| 1500–400 v. Chr. | Olmeken |
-| 900–200 v. Chr. | Chavín |
-| um 500 v. Chr. | Gründung von Monte Albán |
-| 100–800 | Moche |
-| 200–550 | Blüte von Teotihuacán |
-| 250–900 | Klassische Maya-Zeit |
-| 500–1000 | Tiwanaku und Wari |
-| 850–1150 | Chaco Canyon |
-| 900–1150 | Tula |
-| 1050–1350 | Cahokia |
-| 1325 | Gründung Tenochtitláns |
-| ab 1438 | Expansion der Inka |
-| um 1470 | Die Inka erobern das Chimú-Reich |
-| 1492 | Kolumbus erreicht die Karibik |
+Diese Katastrophe erklärt auch die Lücken in unserem Wissen. Was bleibt, holt die Forschung mit Ausgrabungen, Genetik, Klimadaten und dem Abtasten der Waldböden mit Lasern aus der Luft zurück, und kaum ein Gebiet der Geschichte verändert sich so schnell. Eroberer und Missionare verbrannten Handschriften, unterdrückten Religionen und zerschlugen Institutionen. Von den Büchern der Maya sind nur vier erhalten. Die Völker selbst aber sind nicht verschwunden: Viele Millionen Menschen leben heute als ihre Nachfahren und sprechen ihre Sprachen.
 
 ## Schluss: Mehr als ein Weg
 
-Vier Dinge lehrt diese Geschichte. Erstens entstanden Ackerbau, Städte, Schrift und Staat mehrfach und unabhängig voneinander. Sie sind keine Erfindung, die einmal gelang und dann weitergereicht wurde. Zweitens gab es nicht „die“ amerikanische Zivilisation, sondern viele Welten, die sich zum Teil nicht einmal kannten.
+Ackerbau, Städte, Schrift und Staat entstanden in Amerika mehrfach und unabhängig voneinander. Sie sind keine Erfindung, die einmal gelang und dann weitergereicht wurde. Und es gab nicht die eine amerikanische Zivilisation, sondern viele Welten, die sich zum Teil nicht einmal kannten.
 
-Drittens folgen die Bausteine keiner festen Reihenfolge. Poverty Point baute Monumente ohne Ackerbau, die Nordwestküste entwickelte Rang und Reichtum ohne Felder, die Inka verwalteten Millionen ohne Schrift im üblichen Sinn, und kaum eine dieser Gesellschaften nutzte Zugtiere oder das Rad als Fahrzeug. Viertens ist unser Bild noch unfertig, wie Monte Verde und die Funde im Regenwald zeigen.
+Auch eine feste Reihenfolge der Bausteine gab es nicht. Poverty Point baute Monumente ohne Ackerbau, die Nordwestküste entwickelte Rang und Reichtum ohne Felder, und die Inka verwalteten Millionen ohne Schrift im üblichen Sinn. Keine dieser Gesellschaften setzte das Rad als Fahrzeug ein. Wie viel wir noch nicht wissen, zeigen der Streit um Monte Verde und die Funde unter dem Blätterdach Amazoniens.
 
-Die Ausgangsfrage nach den Städten im Süden und den anderen Lebensformen im Norden lässt sich deshalb beantworten, aber nicht als Rangliste. Amerika zeigt, wie viele verschiedene Wege menschliche Gesellschaften einschlagen können.
+Die Frage nach den Städten im Süden und den anderen Lebensformen im Norden lässt sich beantworten, aber nicht als Rangliste. Landschaft, Kulturpflanzen, Lasttiere, Bevölkerungsdichte und politische Entscheidungen setzten verschiedene Möglichkeiten. Die Menschen haben sie verschieden genutzt. Wer damals am See entlangging und ein Kind trug, konnte von keiner dieser Möglichkeiten etwas ahnen.
 
-## Quellen und weiterführende Literatur
+# Quellen und weiterführende Literatur
 
 Verlinkt sind Untersuchungen zu einzelnen Befunden und Streitfragen. Daten, Bevölkerungszahlen und Deutungen ohne Link geben den allgemeinen Forschungsstand wieder und wurden nicht einzeln geprüft.
 
+- [Bennett u. a.: Walking in mud, Remarkable Pleistocene human trackways from White Sands](https://www.npshistory.com/publications/whsa/qsr-v249-2020.pdf) (Quaternary Science Reviews, 2020).
 - [Becerra-Valdivia und Higham: The timing and effect of the earliest human arrivals in North America](https://www.nature.com/articles/s41586-020-2491-6) (Nature, 2020): Zeitpunkt der Besiedlung Nordamerikas.
 - [Pigati u. a.: Independent age estimates resolve the controversy of ancient human footprints at White Sands](https://www.usgs.gov/publications/independent-age-estimates-resolve-controversy-ancient-human-footprints-white-sands) (Science, 2023).
 - [UNESCO: Heilige Stadt Caral-Supe](https://whc.unesco.org/en/list/1269): das älteste bekannte Zentrum der Anden.
@@ -445,6 +378,7 @@ Verlinkt sind Untersuchungen zu einzelnen Befunden und Streitfragen. Daten, Bev�
 
 # Prüfpunkte
 
+- Die Spur mit dem Kleinkind (Bennett u. a. 2020) ist nicht dieselbe wie die auf 21.000 bis 23.000 Jahre datierten Abdrücke; das Alter wird im Text nicht genannt.
 - Monte Verde: Verlauf der Debatte nach Oktober 2026 verfolgen, dann auch im Artikel über die Ausbreitung des Menschen nachtragen.
 - Bevölkerungszahlen (Cahokia, Teotihuacán, Tenochtitlán, Inkareich) einzeln belegen.
 - Die ursprünglich angegebenen Oxford-Verweise ließen sich nicht prüfen und wurden weggelassen.
