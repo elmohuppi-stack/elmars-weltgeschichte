@@ -12,7 +12,7 @@ von: 500
 bis: 1914
 region: ["Europa", "Welt"]
 related: ["rom-untergang-europa", "renaissance", "griechenland"]
-updated: 2026-12-26
+updated: "2026-12-26"
 erschienen: 2026-12-25T12:48:29+01:00
 zeit: "Vom Frühmittelalter bis zum Ersten Weltkrieg, 500–1914"
 fragen:
@@ -109,6 +109,8 @@ Während politische Herrschaftsgebiete zerfielen und sich ständig veränderten,
 
 Eine verbreitete Vorstellung lautet, dass das Mittelalter das antike Wissen vollständig verloren habe und erst die Renaissance dieses wiederentdeckte. Diese Darstellung greift zu kurz. Klöster und kirchliche Schulen bewahrten zahlreiche antike Texte, kopierten Handschriften und pflegten die lateinische Bildungstradition. Besonders wichtig waren die Benediktinerklöster, deren Regel von Benedikt von Nursia im 6. Jahrhundert geprägt wurde. Das Kloster war nicht nur ein Ort des Gebets, sondern auch:
 
+![Buchmalerei: Ein Mann sitzt an einem Schreibpult und schreibt, umgeben von aufgeschlagenen und gestapelten Büchern.](/bilder/christentum-schreiber-mielot.jpg "Der Schreiber und Übersetzer Jean Miélot bei der Arbeit, gemalt in der zweiten Hälfte des 15. Jahrhunderts. Er arbeitete am burgundischen Hof, nicht im Kloster; das Bild zeigt aber anschaulich, wie Bücher vor dem Druck entstanden. | Bild: Brüssel, Königliche Bibliothek, MS 9278, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jean_Mi%C3%A9lot,_Brussels.jpg), gemeinfrei.")
+
 - Eine landwirtschaftliche Produktionseinheit.
 - Ein Bildungszentrum.
 - Eine Bibliothek.
@@ -158,6 +160,8 @@ Diese Universitäten entstanden in einer christlichen Gesellschaft und waren eng
 
 Ein Student konnte beispielsweise in Paris studieren, nach Bologna wechseln und später in Oxford lehren. Latein ermöglichte dabei eine gemeinsame Wissenschaftssprache über politische Grenzen hinweg. Das war ein enormer Vorteil gegenüber einer Welt, in der wissenschaftliche Kommunikation häufig stärker an einzelne Höfe, Regionen oder religiöse Institutionen gebunden war.
 
+![Buchmalerei: Ein Gelehrter trägt von einem hohen Katheder vor, die Studenten sitzen in Reihen, manche lesen mit, einer scheint zu schlafen.](/bilder/christentum-vorlesung-bologna.jpg "Vorlesung des Heinrich von Deutschland, gemalt von Laurentius de Voltolina in der zweiten Hälfte des 14. Jahrhunderts. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laurentius_de_Voltolina_001.jpg), gemeinfrei.")
+
 ### **Die Scholastik: Glauben und Vernunft**
 
 Besonders interessant ist die mittelalterliche Scholastik. Sie wird häufig als Beispiel für die Unterordnung der Vernunft unter den Glauben dargestellt. Das trifft teilweise zu, unterschätzt aber ihre intellektuelle Bedeutung. Scholastische Denker versuchten, religiöse Wahrheiten mit logischer Argumentation und philosophischen Methoden zu untersuchen.
@@ -198,6 +202,8 @@ Europa entwickelte auf diese Weise einen Wettbewerb zwischen politischen und ins
 ## **4. Martin Luther und die Erschütterung der alten Ordnung**
 
 Im Jahr 1517 begann eine Entwicklung, die Europa grundlegend verändern sollte. Der Augustinermönch Martin Luther veröffentlichte seine 95 Thesen gegen den Ablasshandel. Was zunächst als innerkirchliche Reformdebatte begann, entwickelte sich zu einer fundamentalen Erschütterung der europäischen Gesellschaft. Die Reformation war weit mehr als eine religiöse Auseinandersetzung. Sie stellte die Autoritätsordnung des mittelalterlichen Europas infrage. Bis dahin hatte die katholische Kirche eine außergewöhnliche Stellung inne. Sie beanspruchte die maßgebliche Vermittlung zwischen Gott und Mensch, definierte verbindliche Glaubenslehren und verfügte über eine europaweite institutionelle Macht. Luther stellte diese Ordnung infrage. Seine wichtigsten theologischen Gedanken waren:
+
+![Gemälde: Brustbild Martin Luthers mit schwarzer Kappe und schwarzem Gewand vor blaugrünem Grund.](/bilder/christentum-luther-cranach.jpg "Martin Luther 1528, gemalt von Lucas Cranach d. Ä. Solche Bildnisse wurden vielfach wiederholt und machten sein Gesicht bekannt. | Bild: Lucas Cranach d. Ä., Kunstsammlungen der Veste Coburg, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Martin_Luther,_1528_(Veste_Coburg).jpg), gemeinfrei.")
 
 - Die Rechtfertigung des Menschen erfolgt durch den Glauben und nicht durch den Erwerb religiöser Verdienste.
 - Die Bibel besitzt eine höhere Autorität als kirchliche Traditionen und päpstliche Entscheidungen.
@@ -445,6 +451,8 @@ Wenn man die europäische Geschichte zwischen 1600 und 1800 betrachtet, fällt e
 
 Amsterdam wurde zu einem Zentrum des internationalen Handels, der Finanzwirtschaft und des Buchdrucks. England entwickelte sich im 17. und 18. Jahrhundert zu einer führenden Seemacht und schließlich zum Ausgangspunkt der industriellen Revolution. Daher liegt die Frage nahe, nach dem Zusammenhang zwischen Protestantismus und dieser Entwicklung zu fragen.
 
+![Gemälde: Ein von Arkaden umgebener Innenhof voller Kaufleute in dunkler Kleidung mit breiten Hüten.](/bilder/christentum-boerse-amsterdam.jpg "Der Hof der Amsterdamer Börse um 1670, gemalt von Job Berckheyde. Hier trafen sich die Kaufleute, um Waren und Anteile zu handeln. | Bild: Museum Boijmans Van Beuningen, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Berckheyde,_Job_Adriaensz.%E2%80%94Binnenplaats_van_de_Oude_Beurs_te_Amsterdam_na_1668%E2%80%94c.1670%E2%80%94Museum_Boijmans_Van_Beuningen%E2%80%941043_(OK)%E2%80%94WD_item_Q19924911.jpg), gemeinfrei.")
+
 ### **Die Niederlande: Handel, Toleranz und Unternehmertum**
 
 Die niederländische Republik war politisch und religiös vergleichsweise vielfältig. Obwohl die reformierte Kirche eine privilegierte Stellung besaß, existierten auch katholische Gemeinden, jüdische Gemeinschaften und andere religiöse Minderheiten. Die tatsächliche Toleranz war begrenzt und regional unterschiedlich. Dennoch entwickelte sich ein Umfeld, das für Kaufleute, Drucker und Gelehrte attraktiv war. Die Niederlande verfügten über:
@@ -656,6 +664,8 @@ Es gibt keinen vollständigen wissenschaftlichen Konsens darüber, wann genau Eu
 ## **19. Christentum und Kolonialismus: Zivilisierungsanspruch und Gewalt**
 
 Eine ernsthafte Betrachtung des europäischen Aufstiegs darf seine zerstörerischen Seiten nicht ausblenden. Die europäischen Mächte verstanden ihre Expansion häufig auch als religiöse und zivilisatorische Mission. Sie wollten das Christentum verbreiten und betrachteten ihre eigene Kultur oft als überlegen. Das konnte mit einer Vorstellung verbunden sein, andere Gesellschaften seien rückständig und müssten von europäischen Mächten beherrscht werden. Die Folgen waren teilweise katastrophal. Die Eroberung Amerikas führte zur Zerstörung großer indigener Reiche und Gesellschaften. Europäische Kolonialmächte errichteten Herrschaftssysteme, die auf wirtschaftlicher Ausbeutung und politischer Unterwerfung beruhten. Der transatlantische Sklavenhandel verschleppte Millionen Menschen aus Afrika.
+
+![Technische Zeichnung eines Schiffs in Längs- und Querschnitten: Auf den Decks liegen dicht an dicht Hunderte kleine Menschenfiguren.](/bilder/christentum-sklavenschiff-brookes.jpg "Der Plan des britischen Sklavenschiffs „Brookes“ zeigt, wie eng Menschen unter Deck gepfercht wurden. Gegner des Sklavenhandels, viele von ihnen aus religiöser Überzeugung, verbreiteten ihn als Anklage; hier aus Thomas Clarksons Werk von 1808. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drawing_of_the_slave_ship_%27Brookes%27._(IA_dr_drawing-of-the-slave-ship-brookes-10927014).jpg), gemeinfrei.")
 
 ### **War das Christentum eine Rechtfertigung der Kolonialherrschaft?**
 
