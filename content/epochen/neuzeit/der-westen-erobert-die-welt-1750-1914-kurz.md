@@ -59,7 +59,7 @@ In China selbst wuchs die Wut. 1900 erhob sich die Bewegung der Boxer gegen Ausl
 
 1914 schienen die Verhältnisse fest. Doch sie waren jung, kaum ein paar Generationen alt, und die Mächte standen kurz davor, sich selbst zu zerfleischen.
 
-Lies, [warum ein Planetarium den Kaiser nicht beeindruckte](/artikel/der-westen-erobert-die-welt-1750-1914/#kapitel-6), [wie Japan sich neu erfand](/artikel/der-westen-erobert-die-welt-1750-1914/#kapitel-11) und mehr in [Der Westen erobert die Welt](/artikel/der-westen-erobert-die-welt-1750-1914/).
+Lies, [warum ein Planetarium den Kaiser nicht beeindruckte](/artikel/der-westen-erobert-die-welt-1750-1914/#kapitel-6), [wie Japan sich neu erfand](/artikel/der-westen-erobert-die-welt-1750-1914/#kapitel-12) und mehr in [Der Westen erobert die Welt](/artikel/der-westen-erobert-die-welt-1750-1914/).
 
 # Quellen und weiterführende Literatur
 

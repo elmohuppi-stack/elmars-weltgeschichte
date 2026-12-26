@@ -107,13 +107,17 @@ Nach verbreiteten Schätzungen erzeugte Asien damals weit mehr als die Hälfte d
 
 Mehr zu den Jahrhunderten davor erzählt [Eine Welt wird verbunden](/artikel/eine-welt-wird-verbunden-1450-1750/).
 
+Wer damals reiste, hätte Europa nicht überall für überlegen gehalten. Indische Baumwollstoffe waren feiner und billiger als englische, chinesisches Porzellan war in europäischen Haushalten ein Zeichen von Geschmack. Die Kaiser in Peking und die Sultane in Istanbul sahen in den Europäern Händler vom Rand der Welt, nützlich, mitunter lästig. Überlegen waren die Europäer auf den Ozeanen, mit seetüchtigen Schiffen und Kanonen. An Land in Asien zählte das wenig.
+
 ## Kohle und Dampf
 
-In England geschah etwas, das sich erst im Rückblick als Umbruch zeigte. Spinnmaschinen, Dampfmaschinen und Fabriken steigerten die Produktion, zunächst bei Baumwolle und Eisen. Kohle ersetzte Holz, und damit war man nicht mehr an das Wachsen der Wälder gebunden. Ab 1825 fuhren öffentliche Eisenbahnen mit Dampflokomotiven, wenige Jahrzehnte später überquerten Schienen Kontinente.
+In England geschah etwas, dessen Tragweite sich erst im Rückblick zeigte. Spinnmaschinen, Dampfmaschinen und Fabriken steigerten die Produktion, zunächst bei Baumwolle und Eisen. Kohle ersetzte Holz, und damit war man nicht mehr an das Wachsen der Wälder gebunden. Ab 1825 fuhren öffentliche Eisenbahnen mit Dampflokomotiven, wenige Jahrzehnte später überquerten Schienen Kontinente.
 
 Die neue Industrie breitete sich aus: nach Belgien, Frankreich, in die deutschen Länder, die Vereinigten Staaten. Im späten 19. Jahrhundert kamen Stahl, Chemie und Elektrizität dazu, bei denen Deutschland und die USA Großbritannien überholten. Aus den Fabriken kamen nicht nur Stoffe und Lokomotiven, sondern Gewehre mit gezogenem Lauf, Kanonen, Dampfschiffe aus Eisen. Wer sie hatte, konnte Flüsse hinauffahren, auf denen zuvor niemand Krieg führen konnte.
 
 Das Leben der Menschen in den Industrieländern veränderte sich tief. Städte schwollen an, Arbeiter schufteten in langen Schichten, Kinder auch. Langsam, und erst gegen Ende des Jahrhunderts deutlich, stiegen die Löhne und die Lebenserwartung. Davon handelt ausführlicher [Das lange 19. Jahrhundert](/artikel/das-lange-19-jahrhundert-1815-1914/).
+
+Wie sehr die Dampfkraft den Raum veränderte, zeigt eine Fahrt. Die Strecke von England nach Indien dauerte unter Segeln um das Kap oft ein halbes Jahr. Mit Dampfschiff und Suezkanal schrumpfte sie auf wenige Wochen. Ein Befehl aus London, der früher erst eintraf, wenn sich die Lage längst geändert hatte, kam nach dem Bau der Telegrafen noch am selben oder am nächsten Tag an.
 
 ## Das Leben an der Maschine
 
@@ -131,13 +135,15 @@ Auch die Sklaverei gehört in diese Rechnung. Die Baumwolle für die Fabriken vo
 
 Sicher ist auch: Eine Fabrik allein erobert kein Reich. Es brauchte Staaten, die Steuern erheben und Kredite aufnehmen konnten, Flotten, Gesellschaften mit Aktien und eine Bereitschaft zur Gewalt. Es brauchte zudem Gegner, die gerade in Schwierigkeiten waren. China wurde von Hunger und Aufständen erschüttert, das Mogulreich war zerfallen, das Osmanische Reich kämpfte an mehreren Fronten.
 
+Die Schere öffnete sich nicht überall durch Zauberei der Technik. Britische Zölle und Verbote hatten indische Stoffe lange vom heimischen Markt ferngehalten, solange die eigenen Weber sie nicht unterbieten konnten. Als die Maschinen billiger produzierten, predigte man den freien Handel und öffnete mit ihm fremde Märkte. Die Vereinigten Staaten und Deutschland folgten diesem Rat nur halb und schützten ihre junge Industrie durch Zölle. Wer selbst über seine Zölle bestimmen konnte, hatte bessere Karten als ein Land, dem ein Vertrag sie vorschrieb.
+
 ## Waffen und Medizin
 
 Ein Krieg gegen ein großes Land war im 18. Jahrhundert für Europäer außerhalb der eigenen Küsten schwer zu gewinnen. Im 19. änderte sich das. Gewehre wurden von hinten geladen und schossen weiter und schneller. Später kam das Maschinengewehr. Bei Omdurman im Sudan fielen 1898 rund zehntausend Kämpfer des Mahdi-Staates, auf britisch-ägyptischer Seite starben wenige Dutzend. Winston Churchill, der dabei war, beschrieb die Schlacht.
 
 Nicht weniger wichtig war der Sieg über das Fieber. Lange starben Europäer in den Tropen rasch. Chinin, aus der Rinde eines südamerikanischen Baumes gewonnen und bald in Plantagen in Indien angebaut, schützte besser vor der Malaria. Dampfschiffe brachten Truppen und Nachschub auf Flüssen ins Innere, Eisenbahnen auf dem Land.
 
-Diese Mittel verschoben das Kräfteverhältnis für einige Jahrzehnte auf ein Ausmaß, das es vorher nicht gegeben hatte. Sie erklären, warum kleine europäische Truppen große Gebiete beherrschen konnten. Sie erklären nicht, warum man es tat. Dafür gab es Motive: Geld, Ansehen, Sorge vor Rivalen, Sendungsbewusstsein und bei manchen schlicht Abenteuerlust.
+Diese Mittel verschoben das Kräfteverhältnis für einige Jahrzehnte in einem Ausmaß, das es vorher nicht gegeben hatte. Sie erklären, warum kleine europäische Truppen große Gebiete beherrschen konnten. Sie erklären nicht, warum man es tat. Dafür gab es Motive: Geld, Ansehen, Sorge vor Rivalen, Sendungsbewusstsein und bei manchen schlicht Abenteuerlust.
 
 ## Ein höfliches Nein
 
@@ -148,6 +154,8 @@ Diese Mittel verschoben das Kräfteverhältnis für einige Jahrzehnte auf ein Au
 Die Briten hatten ein Problem. Sie kauften immer mehr Tee und hatten den Chinesen wenig zu bieten, was diese wollten, außer Silber. Die Lösung fanden sie in Indien. Dort baute die Ostindienkompanie Opium an, und private Händler schmuggelten es nach China. Der Verkauf wurde zum großen Geschäft. Das Silber floss nun in die andere Richtung, und in China wuchs die Zahl der Abhängigen.
 
 Der kaiserliche Beauftragte Lin Zexu ließ 1839 in Kanton mehr als zwanzigtausend Kisten Opium beschlagnahmen und vernichten. Er schrieb an Königin Victoria und fragte, warum man China mit etwas vergifte, das man zu Hause verbiete. Der Brief erreichte sie vermutlich nie.
+
+Der Kaiser hatte aus seiner Sicht gute Gründe. Sein Reich war riesig, weitgehend selbstversorgt und gewohnt, Fremde als Bittsteller zu empfangen. Eine Gesandtschaft, die Sonderrechte und eine Niederlassung verlangte, sah nach dem ersten Schritt zu Schlimmerem aus. Die Briten wiederum brachten ihre Geschenke als Leistungsschau und waren gekränkt, dass man sie als Tribut verbuchte. Beide Seiten hielten die eigene Ordnung für die selbstverständliche.
 
 ## Opium und Kanonenboote
 
@@ -187,6 +195,16 @@ Zugleich zerfiel das Reich an den Rändern. Griechenland, Serbien, Rumänien, Bu
 
 Persien lag zwischen Russland und Britisch-Indien. Es verlor Gebiete an Russland und vergab Konzessionen an Ausländer. Als ein Schah 1890 den Tabakhandel an eine britische Firma verkaufte, organisierten Händler und Geistliche einen Boykott, und er musste zurückziehen. 1906 erzwang eine Bewegung eine Verfassung. Widerstand hatte also viele Formen, nicht nur die mit Waffen.
 
+Die Reformen stießen auf Widerstände, die man nicht als bloße Rückständigkeit abtun sollte. Sie kosteten Geld, brauchten neue Steuern und nahmen alten Eliten ihre Stellung. Christliche Untertanen sollten gleich sein, mussten aber oft erleben, dass sich im Alltag wenig änderte, muslimische fürchteten um ihren Rang. Zugleich suchten europäische Mächte Vorwände, als Schutzherren einzelner Gruppen einzugreifen. 1908 erzwangen die Jungtürken, Offiziere und Intellektuelle, die Rückkehr zur Verfassung. Wenige Jahre später führten die Balkankriege zu massenhafter Flucht und Vertreibung.
+
+## Ägypten und der Kanal
+
+Ägypten zeigt, wie Modernisierung und Abhängigkeit zusammengehen konnten. Unter Mehmed Ali, einem Offizier aus Makedonien, der seit 1805 herrschte, entstanden Fabriken, Schulen und ein Heer. Baumwolle wurde zum großen Exportgut. Sein Enkel Ismail wollte Ägypten zum Teil Europas machen, baute Eisenbahnen, Opernhaus und Kanal und borgte dafür in großem Stil.
+
+Als die Baumwollpreise fielen, konnte das Land die Zinsen nicht mehr zahlen. 1875 verkaufte Ismail seine Kanalaktien an Großbritannien, bald überwachten europäische Kommissare die Finanzen. Ein ägyptischer Offizier, Ahmad Urabi, führte 1881 und 1882 eine Bewegung an, die Ägypten den Ägyptern versprach. Britische Schiffe beschossen Alexandria, britische Truppen siegten bei Tel el-Kebir, und die Briten blieben bis weit ins 20. Jahrhundert.
+
+Der Kanal war damit eine Lebensader eines Reiches, das sich von Gibraltar über Suez und Aden bis nach Indien spannte. Kanonen an engen Stellen sicherten den Weg, und wer Ägypten hatte, hatte den Schlüssel.
+
 ## Japan antwortet anders
 
 1853 liefen vier amerikanische Schiffe unter Commodore Perry in die Bucht von Edo ein, zwei davon dampfgetrieben, schwarz und rauchend. Das Shogunat musste Häfen öffnen und Verträge schließen, die auch Japan ungleiche Bedingungen auferlegten. Viele empörten sich, und 1868 stürzten junge Samurai aus den südlichen Gebieten das Shogunat. Im Namen des Kaisers Meiji begann ein Umbau ohne Beispiel.
@@ -199,6 +217,8 @@ Warum gelang das in Japan? Genannt werden ein hoher Bildungsstand, dichte Märkt
 
 Der Umbau hatte seine Verlierer. Bauern, die nun Steuern in Geld zahlen mussten, verschuldeten sich und verloren Land. 1877 erhoben sich unzufriedene Samurai unter Saigo Takamori, einem Mann, der selbst an der Restauration mitgewirkt hatte, und wurden vom neuen Wehrpflichtheer geschlagen. In den Fabriken, vor allem in den Seidenspinnereien, arbeiteten junge Mädchen aus armen Familien unter harten Bedingungen, oft mit Schulden an den Betrieb gebunden. Japans Aufstieg war eine Leistung und hatte zugleich einen Preis, den sehr viele Menschen bezahlten, die nie gefragt worden waren.
 
+Korea lernte die Kehrseite dieses Aufstiegs kennen. Das Königreich hatte sich lange gegen Fremde verschlossen, ehe Japan 1876 mit Kriegsschiffen einen Vertrag erzwang, ähnlich dem, den es selbst hatte schließen müssen. 1894 erhoben sich Bauern, die von der Donghak-Lehre geprägt waren, gegen Beamtenwillkür und fremden Einfluss. China und Japan schickten Truppen und führten auf koreanischem Boden Krieg.
+
 ## 1905
 
 Im Februar 1904 griff Japan die russische Flotte in Port Arthur an. Ein Jahr später vernichtete es in der Seeschlacht von Tsushima die Flotte, die Russland um die halbe Welt geschickt hatte. Zum ersten Mal in der Neuzeit hatte eine asiatische Macht eine europäische Großmacht in einem großen Krieg besiegt.
@@ -207,13 +227,15 @@ Die Nachricht lief um die Welt. In Indien, Ägypten, Persien, im Osmanischen Rei
 
 Das Bild von der natürlichen Überlegenheit der Weißen hatte einen Riss bekommen, auch wenn Japan seine eigenen Untertanen nicht besser behandelte als andere Kolonialherren.
 
+Die Wirkung reichte bis in Schulbücher und Wohnzimmer. In Städten von Kairo bis Kalkutta verkaufte man Bilder japanischer Admirale, Eltern sollen Kinder nach ihnen benannt haben. Wer nach Gründen suchte, fand sie in Bildung, Disziplin und nationaler Einheit, und manche zogen daraus den Schluss, man müsse die eigenen Herrscher stürzen, um die fremden loszuwerden.
+
 ## Die Vereinigten Staaten steigen auf
 
 Eine ehemalige Kolonie wurde zur größten Industriemacht. Die Vereinigten Staaten dehnten sich nach Westen aus, durch Kauf, Vertrag und Krieg, unter anderem 1846 bis 1848 gegen Mexiko. Der Preis für die Indigenen war Vertreibung, Krieg und Zwang in Reservate. Millionen Einwanderer kamen aus Europa und lieferten Arbeitskräfte, während Asiaten ab 1882 gezielt ferngehalten wurden.
 
 Der Bürgerkrieg von 1861 bis 1865 entschied, dass die Sklaverei endet und die Union bleibt. Danach wuchsen Eisenbahnen, Stahl und Öl. Um 1900 war die Wirtschaft der USA wohl die größte der Welt. 1898 führten sie Krieg gegen Spanien und übernahmen die Philippinen, wo sie einen langen, blutigen Krieg gegen Unabhängigkeitskämpfer führten. Auch die Republik, die sich gegen ein Imperium gegründet hatte, hatte nun eines. Siehe [USA](/artikel/usa/).
 
-In Lateinamerika waren die meisten Länder um 1825 unabhängig geworden. Sie blieben wirtschaftlich an Europa und später an die USA gebunden, lieferten Kaffee, Kupfer, Weizen und Fleisch und nahmen Kredite auf.
+Wie rasch das ging, spürten die Plains-Völker. Die Siedler kamen mit der Eisenbahn, und mit ihnen Jäger, die die Büffelherden fast ausrotteten, von denen die Lakota und andere lebten. 1876 siegten Krieger unter Sitting Bull und Crazy Horse am Little Bighorn. 1890 erschossen Soldaten bei Wounded Knee weit über hundert Menschen, viele davon Frauen und Kinder. Damit endete der bewaffnete Widerstand weitgehend.
 
 ## Lateinamerika: frei und abhängig
 
@@ -231,6 +253,8 @@ In Zentralasien trafen russische und britische Interessen aufeinander. Die Engl�
 
 Russland selbst war dabei ein Land, das nachholen wollte. Es befreite 1861 die Leibeigenen und baute Industrie auf, blieb aber arm im Vergleich zum Westen und politisch starr.
 
+Auch hier folgten den Soldaten Siedler. In die Steppen der Kasachen zogen Bauern aus Russland und der Ukraine, die Weideland unter den Pflug nahmen. In Turkestan ließ die Verwaltung Baumwolle anbauen, um die Spinnereien bei Moskau zu versorgen. Die örtlichen Religionen und Gerichte duldete man oft, solange Ruhe herrschte und die Steuern kamen.
+
 ## Die Landkarte Afrikas
 
 Bis 1870 beherrschten Europäer in Afrika vor allem Küstenstützpunkte und einige Kolonien wie Algerien, das Frankreich seit 1830 gewaltsam eroberte, und die Kapkolonie. Das Innere schützten Entfernung, Krankheiten und Staaten. Dann halfen Chinin gegen das Fieber, Dampfschiffe auf den Flüssen und neue Waffen. Binnen weniger Jahrzehnte wurde fast der ganze Kontinent aufgeteilt.
@@ -241,15 +265,25 @@ Besonders schrecklich war der Kongo, den König Leopold II. von Belgien als Priv
 
 In Deutsch-Südwestafrika erhoben sich 1904 die Herero und später die Nama. Der General Lothar von Trotha erließ einen Vernichtungsbefehl. Zehntausende starben in der Wüste und in Lagern. Deutschland hat das 2021 als Völkermord anerkannt. In Ostafrika kostete die Niederschlagung des Maji-Maji-Krieges ab 1905 durch verbrannte Erde vermutlich Hunderttausende Leben.
 
-Wie die Aufteilung aussah, zeigt ein Vergleich. 1870 war etwa ein Zehntel des Kontinents unter europäischer Herrschaft, um 1914 waren es rund neun Zehntel. Selbstständig geblieben waren praktisch nur Äthiopien und Liberia, das befreite Sklaven aus den Vereinigten Staaten gegründet hatten. Viele Verträge, die Europäer mit Häuptlingen schlossen, waren Papiere, deren Sinn die Unterzeichner nicht kennen konnten. Wo man sie nicht brauchte, nahm man Gewalt. Die Herrschaft ruhte oft auf wenigen Beamten, die Steuern in Geld forderten. Wer Geld brauchte, musste für die Europäer arbeiten oder anbauen, was sie kaufen wollten.
+Wie die Aufteilung aussah, zeigt ein Vergleich. 1870 war etwa ein Zehntel des Kontinents unter europäischer Herrschaft, um 1914 waren es rund neun Zehntel. Selbstständig geblieben waren praktisch nur Äthiopien und Liberia, das eine amerikanische Gesellschaft für freie und freigelassene Schwarze aus den Vereinigten Staaten gegründet hatte. Viele Verträge, die Europäer mit Häuptlingen schlossen, waren Papiere, deren Sinn die Unterzeichner nicht kennen konnten. Wo man sie nicht brauchte, nahm man Gewalt. Die Herrschaft ruhte oft auf wenigen Beamten, die Steuern in Geld forderten. Wer Geld brauchte, musste für die Europäer arbeiten oder anbauen, was sie kaufen wollten.
 
 ## Ozeanien
 
-Im Pazifik und in Australien verlief die Eroberung mit einer anderen Art von Zerstörung. Die Briten erklärten Australien 1788 faktisch zu einem Land ohne Besitzer, obwohl dort seit Zehntausenden Jahren Menschen lebten. Siedler nahmen das Land für Schafe, es kam zu Gewalttaten und Massakern, Krankheiten töteten viele. In Tasmanien wurde die indigene Bevölkerung innerhalb weniger Jahrzehnte fast vernichtet, ihre Nachkommen leben dennoch.
+Im Pazifik und in Australien verlief die Eroberung mit einer anderen Art von Zerstörung. Die Briten behandelten Australien seit 1788 wie ein Land ohne Besitzer, obwohl dort seit Zehntausenden Jahren Menschen lebten. Siedler nahmen das Land für Schafe, es kam zu Gewalttaten und Massakern, Krankheiten töteten viele. In Tasmanien wurde die indigene Bevölkerung innerhalb weniger Jahrzehnte fast vernichtet, ihre Nachkommen leben dennoch.
 
 In Neuseeland schloss die Krone 1840 mit Maori-Häuptlingen den Vertrag von Waitangi. Die englische und die maorische Fassung sagten Verschiedenes über die Herrschaft, und um diese Unterschiede wird bis heute gestritten. Krieg und Landkäufe folgten.
 
 Die Inseln des Pazifiks wurden gegen Ende des Jahrhunderts verteilt, zwischen Briten, Franzosen, Deutschen und Amerikanern. Auf Hawaii stürzten amerikanische Siedler 1893 mit Unterstützung von Marinesoldaten die Königin Liliuokalani, 1898 annektierten die USA die Inseln. Die Proteste der Bevölkerung, mit Zehntausenden Unterschriften, halfen nichts.
+
+Das Wissen der Unterworfenen ging dabei nicht ganz verloren. Maori gründeten in den 1850er Jahren eine eigene Königsbewegung, um Landverkäufe zu verhindern. In Australien hielten Familien Sprachen und Geschichten am Leben, auch als Behörden später Kinder von ihren Eltern trennten. Heute streiten beide Länder darüber, wie das Unrecht anerkannt und ausgeglichen werden kann.
+
+## Südostasien zwischen den Mächten
+
+Zwischen Indien und China lag eine Region, die fast ganz unter fremde Herrschaft geriet. Auf Java hatten die Niederländer nach einem großen Krieg von 1825 bis 1830 leere Kassen. Sie zwangen die Dörfer, auf einem Teil ihres Landes Kaffee, Zucker und Indigo für den Staat anzubauen. Dieses Kultursystem spülte riesige Summen in die Niederlande und trug in manchen Gegenden zu Hungersnöten bei. 1860 prangerte der frühere Kolonialbeamte Eduard Douwes Dekker unter dem Namen Multatuli die Zustände in seinem Roman Max Havelaar an, ein Buch, das die Heimat aufschreckte.
+
+Die Franzosen eroberten seit 1858 Schritt für Schritt Vietnam und formten mit Kambodscha und Laos die Union Indochina. Die Briten nahmen Birma in drei Kriegen und herrschten auf der Halbinsel Malaya, wo Zinn und bald Kautschuk gewonnen wurden. Zuwanderer aus China und Indien kamen in großer Zahl, und die Gesellschaften, die daraus entstanden, sind bis heute vielsprachig.
+
+Auf den Philippinen hatte sich nach Jahrhunderten spanischer Herrschaft eine gebildete Schicht gebildet. Der Arzt und Schriftsteller José Rizal schrieb Romane gegen Willkür und Klosterherrschaft und wurde 1896 hingerichtet. Die Revolution, die folgte, schien zu siegen, dann kamen die Amerikaner. Widerstand gab es überall in der Region. Er war oft örtlich begrenzt und wurde getrennt niedergeschlagen.
 
 ## China nach der Niederlage
 
@@ -267,13 +301,7 @@ Ein Land blieb unabhängig. Am 1. März 1896 schlug das Heer des äthiopischen K
 
 Viele Menschen lernten die Sprachen und Ideen der Eroberer und wandten sie gegen sie. In Indien gründete sich 1885 der Indische Nationalkongress. In Ägypten, China und der Türkei entstanden Bewegungen, die von Nation, Verfassung und Gleichheit sprachen. Die Freiheitsrede Europas ließ sich nicht an seinen Grenzen festhalten.
 
-## Ägypten und der Kanal
-
-Ägypten zeigt, wie Modernisierung und Abhängigkeit zusammengehen konnten. Unter Mehmed Ali, einem Offizier aus Makedonien, der seit 1805 herrschte, entstanden Fabriken, Schulen und ein Heer. Baumwolle wurde zum großen Exportgut. Sein Enkel Ismail wollte Ägypten zum Teil Europas machen, baute Eisenbahnen, Opernhaus und Kanal und borgte dafür in großem Stil.
-
-Als die Baumwollpreise fielen, konnte das Land die Zinsen nicht mehr zahlen. 1875 verkaufte Ismail seine Kanalaktien an Großbritannien, bald überwachten europäische Kommissare die Finanzen. Ein ägyptischer Offizier, Ahmad Urabi, führte 1881 und 1882 eine Bewegung an, die Ägypten den Ägyptern versprach. Britische Schiffe beschossen Alexandria, britische Truppen siegten bei Tel el-Kebir, und die Briten blieben bis weit ins 20. Jahrhundert.
-
-Der Kanal war damit eine Lebensader eines Reiches, das sich von Gibraltar über Suez und Aden bis nach Indien spannte. Kanonen an engen Stellen sicherten den Weg, und wer Ägypten hatte, hatte den Schlüssel.
+Widerstand hatte dabei selten nur ein Gesicht. Derselbe Herrscher konnte heute verhandeln, morgen kämpfen und übermorgen einen Schutzvertrag unterschreiben, um einen Nachbarn loszuwerden. Manche Menschen traten in Kolonialheere ein, weil sie dort Sold und Schutz fanden. Wer alle in Helden und Verräter teilt, versteht nicht, unter welchem Druck sie entschieden.
 
 ## Frauen im Reich
 
@@ -282,6 +310,8 @@ Die Eroberung veränderte auch das Leben der Frauen, auf beiden Seiten. In den K
 In Afrika brachte die Umstellung auf Exportfrüchte oft neue Lasten, weil Männer zur Arbeit fortzogen oder gezwungen wurden und Frauen die Felder allein bestellten. In Asante führte 1900 die Königinmutter Yaa Asantewaa einen Aufstand gegen die Briten an. Sie wurde auf die Seychellen verbannt.
 
 Europäische Frauen in den Kolonien führten Haushalte mit einheimischem Personal, arbeiteten als Lehrerinnen, Krankenschwestern und Missionarinnen. Einige kritisierten das System, viele stützten es. In den Mutterländern kämpften Frauen um das Wahlrecht, das zuerst 1893 in Neuseeland eingeführt wurde, auch für Maori-Frauen.
+
+Über Ehen und Beziehungen wachten die Kolonialverwaltungen misstrauisch. In den Anfängen hatten Europäer oft mit einheimischen Frauen zusammengelebt. Im späten 19. Jahrhundert wurde die Trennung schärfer gezogen, in manchen deutschen Kolonien verbot man sogenannte Mischehen. Kinder aus solchen Verbindungen standen zwischen den Welten und oft ohne Anerkennung.
 
 ## Draht, Dampf und Gold
 
@@ -292,6 +322,8 @@ Geld floss aus London in Eisenbahnen der ganzen Welt. Viele Währungen waren an 
 Diese Verflechtung nennt man die erste Globalisierung. Sie brachte billigeres Brot für Arbeiter in Europa und neue Absatzmärkte, und sie ruinierte Bauern und Handwerker an vielen Orten.
 
 Die neuen Netze hatten eine Geografie. Die Kabel liefen über britische Stationen, die Banken saßen in London, die Versicherungen ebenfalls. Wer in Santiago oder Bombay Weizen oder Baumwolle verkaufte, wartete auf Preise aus Liverpool. Fiel dort der Kurs, traf es Bauern auf der anderen Seite der Erde, ohne dass sie wussten, warum. Die Welt war näher zusammengerückt, aber die Macht über die Knoten lag bei wenigen.
+
+Nicht alle nahmen die Weltmärkte hin. Als billiges Getreide aus Übersee und Russland die Preise drückte, führten mehrere europäische Staaten, darunter das Deutsche Reich seit 1879, wieder Schutzzölle ein. Die offene Welt jener Jahrzehnte hatte also schon damals Gegner, lange bevor der Weltkrieg sie zerschlug.
 
 ## Menschen für die Plantagen
 
@@ -309,17 +341,29 @@ Museen füllten sich mit Gegenständen aus aller Welt. Manche waren gekauft, vie
 
 Auch die Wissenschaft selbst veränderte sich durch diese Begegnungen. Sprachforscher entdeckten die Verwandtschaft von Sanskrit und europäischen Sprachen, Gelehrte übersetzten chinesische Klassiker. Sie lieferten Bewunderung und zugleich Werkzeuge der Kontrolle. Beides lässt sich schwer trennen.
 
+Auch das Zählen war eine Machtfrage. Wer in einem Register als Angehöriger eines kriegerischen Stammes geführt wurde, fand leichter den Weg ins Heer. Wer als gefährliche Gruppe galt, wie manche Gemeinschaften in Indien nach einem Gesetz von 1871, stand unter dauernder Aufsicht der Polizei. Aus Beschreibungen wurden Schicksale.
+
+## Die Natur unter dem Pflug
+
+Die Eroberung veränderte nicht nur Staaten, sondern Landschaften. In den Prärien Nordamerikas, in den Pampas Argentiniens und in den Ebenen Australiens wurde Grasland zu Weizenfeld und Weide. Wälder in Indien und Birma lieferten Holz für Schiffe und Bahnschwellen. In Ceylon und Assam entstanden Teeplantagen, in Malaya später Kautschukwälder in Reih und Glied.
+
+Mit den Schiffen reisten Seuchen. Die Cholera, lange vor allem in Bengalen zu Hause, erreichte im 19. Jahrhundert in mehreren Wellen Russland, Europa und Amerika. In den 1890er Jahren brachte eine Rinderseuche, vermutlich mit eingeführten Tieren nach Afrika gelangt, große Teile der Herden in Ost- und Südafrika um. Für Hirtenvölker bedeutete das Hunger, und geschwächte Gesellschaften ließen sich leichter unterwerfen.
+
+Manche Zeitgenossen sahen schon die Grenzen. Forstbeamte in Indien warnten vor dem Kahlschlag, in den USA entstand 1872 mit dem Yellowstone-Gebiet der erste Nationalpark, freilich auf Land, das Indigene genutzt hatten.
+
 ## Rechtfertigungen
 
 Die Eroberer hielten sich nicht für Räuber. Sie sprachen von Zivilisation, Christentum, freiem Handel und vom Ende der Sklaverei. Tatsächlich hatte Großbritannien 1807 den Sklavenhandel verboten und in den 1830er Jahren die Sklaverei in seinen Kolonien aufgehoben. Die Flotte verfolgte Sklavenschiffe. Zugleich dienten diese Argumente dazu, Afrika zu besetzen.
 
-Gegen Ende des Jahrhunderts kam eine Lehre hinzu, die Menschen in höhere und niedere Rassen einteilte und sich auf Darwin berief, auch wenn Darwin selbst das so nicht gemeint hatte. Der Dichter Rudyard Kipling schrieb 1899 von der Bürde des weißen Mannes. Andere widersprachen. Der Liberale John Hobson kritisierte 1902, der Imperialismus nütze wenigen Finanzinteressen, nicht der Nation. Lenin griff den Gedanken später auf.
+Gegen Ende des Jahrhunderts kam eine Lehre hinzu, die Menschen in höhere und niedere Rassen einteilte und sich auf Darwin berief, obwohl dessen Theorie eine solche Rangordnung nicht hergab. Der Dichter Rudyard Kipling schrieb 1899 von der Bürde des weißen Mannes. Andere widersprachen. Der Liberale John Hobson kritisierte 1902, der Imperialismus nütze wenigen Finanzinteressen, nicht der Nation. Lenin griff den Gedanken später auf.
 
 ## Was bedeutete es zu Hause?
 
 Die Mehrheit der Menschen in Europa sah nie eine Kolonie. Doch die Welt kam zu ihnen: Zucker, Tee, Kakao, Baumwolle, Gummi für Fahrräder, Palmöl für Seife. Ausstellungen zeigten Dörfer mit Menschen aus fernen Ländern wie Schaustücke. Kinder lernten rote, blaue und grüne Flecken auf der Karte.
 
 Ob die Kolonien sich für die Mutterländer lohnten, ist umstritten. Manche Firmen und Familien verdienten glänzend, der Staat hatte oft Kosten. Für die Weltmächte zählte außerdem das Ansehen. Wer keine Kolonie hatte, fühlte sich zurückgesetzt, und der Wettlauf verschärfte die Rivalitäten, die 1914 in den Krieg führten.
+
+Kritik gab es auch in den Mutterländern. Im Deutschen Reichstag griffen August Bebel und andere die Verbrechen in den Kolonien an. In Großbritannien berichtete Emily Hobhouse über die Lager, in denen während des Burenkrieges Zehntausende Frauen und Kinder der Buren und viele Afrikaner starben. In Frankreich stritt man, ob die Eroberungen den Werten der Republik entsprachen. Mehrheiten fanden diese Stimmen selten.
 
 ## Glaube und Mission
 
@@ -329,11 +373,15 @@ Die Religionen der Kolonisierten veränderten sich ebenfalls. Im Islam suchten R
 
 Wer das Christentum annahm, tat es aus vielen Gründen, aus Überzeugung, Hoffnung auf Schutz oder Zugang zu Schulen. In Afrika wuchsen später eigene Kirchen, die sich von den Missionaren lösten.
 
+Aus der Begegnung entstanden auch ganz neue Bewegungen. In Persien ging aus dem Schiitentum die Religion der Bahai hervor. In Nordamerika hofften viele Lakota auf den Geistertanz, der die Toten und die Büffel zurückbringen sollte, und die Behörden sahen darin Aufruhr. Wo die alte Ordnung zerbrach, suchten Menschen nach einem Sinn und nach einem Weg, wieder handeln zu können.
+
 ## Was blieb
 
 Um 1914 war die Welt neu geordnet. China war geschwächt und hatte 1911 seinen Kaiser gestürzt. Das Osmanische Reich hatte fast seinen ganzen europäischen Besitz verloren. Indien war britisch, Afrika fast vollständig verteilt. Japan und die USA waren zu Mächten geworden, mit denen zu rechnen war.
 
 Die Frage, warum gerade der Westen aufstieg, hat keine einfache Antwort. Kohle und Maschinen waren entscheidend, aber auch Kredit, Staat, Gewalt und der Zustand der Gegner. Und der Vorsprung war kurz, gemessen an der Geschichte. Schon 1914 schickten sich die Mächte an, sich selbst zu zerfleischen. Aus den Trümmern dieser Kriege sollte eine Welt entstehen, in der die Kolonien sich befreiten. Davon erzählt [Die moderne Welt seit 1945](/artikel/die-moderne-welt-seit-1945/).
+
+Geblieben sind auch die Spuren. Grenzen in Afrika und im Nahen Osten, Englisch und Französisch als Amtssprachen, Eisenbahnlinien, die zum Hafen führen und kaum vom Nachbarland zum anderen, Sammlungen in europäischen Museen. Über Rückgaben, Entschädigungen und Worte der Entschuldigung wird heute verhandelt. Die Zeit zwischen 1750 und 1914 ist vorbei, abgeschlossen ist sie nicht.
 
 # Quellen und weiterführende Literatur
 
