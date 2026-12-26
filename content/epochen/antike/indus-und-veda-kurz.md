@@ -27,6 +27,8 @@ Mohenjo-Daro war planvoll gebaut. Die Straßen kreuzten sich annähernd rechtwin
 
 Seltsam ist, was fehlt. Kein Gebäude lässt sich sicher als Palast oder Tempel erkennen, es gibt keine Königsgräber und keine Siegesbilder. Manche Forschende sehen darin eine Gesellschaft, in der sich mehrere Gruppen die Macht teilten. Andere meinen, so viel Ordnung brauche eine starke Hand, die sich nur anders zeigte. Ohne lesbare Texte bleibt das offen.
 
+Das Leben in diesen Städten wirkt erstaunlich greifbar. Kinder spielten mit kleinen Ochsenkarren aus Ton. Handwerker bohrten lange rote Steinperlen, an denen sie viele Tage arbeiteten, und einige dieser Perlen landeten in Gräbern im fernen Mesopotamien. In einer Stadt in der Salzwüste von Gujarat fing man den Regen in Becken auf, die in den Fels gehauen waren. Und doch kennen wir keinen einzigen Menschen beim Namen.
+
 ## Als das Wasser ausblieb
 
 Um 1900 v. Chr. begannen die Städte zu verfallen. Die Geschichte von Eroberern, die sie gestürmt hätten, ist nicht zu halten. Wahrscheinlicher sind lange Dürren und Flüsse, die ihren Lauf änderten. Die Menschen zogen in kleinere Orte, viele nach Osten und Süden. Schrift und genormte Gewichte gingen verloren.
@@ -38,6 +40,8 @@ Danach taucht im Nordwesten eine neue Sprache auf, ein frühes Sanskrit, verwand
 Die neuen Dichter bauten keine Städte. Sie waren Hirten und Krieger, die Götter wie das Feuer und den Regenbringer Indra besangen. Ihre Hymnen, der Rigveda, wurden nicht aufgeschrieben. Priester lernten sie Silbe für Silbe und gaben sie über Jahrhunderte erstaunlich genau weiter.
 
 Einer der späten Hymnen erzählt, wie aus dem Opfer eines Urwesens vier Stände entstanden: Priester aus seinem Mund, Krieger aus den Armen, Bauern und Händler aus den Schenkeln, Diener aus den Füßen. So wurde Ungleichheit zu einem Stück Schöpfung.
+
+In diesen Versen wird eine ferne Welt plötzlich nah. In einem klagt ein Spieler, er komme von den Würfeln nicht los, habe seine Frau verstoßen und laufe doch wieder hin, sobald er sie fallen höre. In einem anderen fragt ein Dichter, woher die Welt kommt, und hält für möglich, dass nicht einmal der höchste Gott es weiß. Aus dieser Art zu fragen entstand später die indische Philosophie.
 
 ## Ein neuer Anfang am Ganges
 

@@ -80,6 +80,10 @@ Dieser Raum ist alles andere als einheitlich. Der Indus fließt durch trockenes 
 
 Die Menschen selbst kamen in mehreren Wellen. Die ersten Vertreter unserer Art erreichten den Subkontinent vor Zehntausenden von Jahren, wie es der Artikel über die [Ausbreitung des Menschen](/artikel/ausbreitung-des-menschen/) erzählt. Ackerbau und Viehzucht sind im Nordwesten sehr früh belegt: In Mehrgarh, im heutigen Belutschistan, bauten Menschen schon um 7000 v. Chr. Gerste an und hielten Tiere. Über Jahrtausende entstanden aus solchen Dörfern größere Siedlungen, mit Töpferei, Fernhandel und Handwerk. Die Städte am Indus sind also nicht vom Himmel gefallen. Sie sind das Ergebnis einer langen Entwicklung an Ort und Stelle.
 
+Mehrgarh zeigt, wie langsam so etwas geht. Die ersten Bewohner lebten in Häusern aus luftgetrockneten Lehmziegeln, mit kleinen Kammern, die wohl als Speicher dienten. Sie bestatteten ihre Toten mit Ketten aus Muscheln und Steinen, die von weither kamen. Später begannen sie, Baumwolle zu nutzen, eine Pflanze, die Indien der Welt schenken sollte und die uns in der Kolonialzeit wieder begegnet. An einigen Zähnen fanden Forschende sogar winzige Bohrungen, Spuren der wohl frühesten bekannten Zahnbehandlungen.
+
+Aus solchen Anfängen entstand über die Jahrtausende ein Netz von Orten in den Tälern und am Rand der Berge. Man züchtete das Buckelrind, das Zebu, das bis heute die indische Landschaft prägt. Man lernte, die Hochwasser des Indus zu nutzen: Wenn der Strom im Spätsommer zurückging, ließ sich in den feuchten Schlamm säen, ohne zu bewässern. Das Land ernährte so viele Menschen, die selbst kein Feld bestellten, Töpfer, Metallarbeiter, Perlenschleifer. Ohne diesen Überschuss gibt es keine Stadt.
+
 ## Eine Stadt aus gebrannten Ziegeln
 
 Um 2600 v. Chr. geschieht dann etwas, das man im Boden deutlich sieht. Innerhalb weniger Generationen werden Siedlungen umgebaut oder neu angelegt, mit Straßen, die sich annähernd rechtwinklig kreuzen. Die Ziegel haben an weit voneinander entfernten Orten dasselbe Verhältnis von Höhe, Breite und Länge, nämlich eins zu zwei zu vier. Das Gebiet dieser Kultur reicht schließlich von Belutschistan bis über Gujarat und vom Himalaya bis ans Arabische Meer. Es war größer als das alte Ägypten und Mesopotamien zusammen.
@@ -89,6 +93,14 @@ Mohenjo-Daro war eine der größten Städte ihrer Zeit, mit vermutlich einigen z
 Auf einer erhöhten Plattform lag ein Becken von etwa zwölf Metern Länge, sorgfältig mit Ziegeln ausgekleidet und mit Erdpech abgedichtet, mit Treppen an beiden Enden. Die Ausgräber nannten es das Große Bad. Ob hier rituelle Waschungen stattfanden, wie man es aus dem späteren Indien kennt, oder ob es einem anderen Zweck diente, weiß niemand. Die Versuchung, Heutiges in diese Ruinen hineinzulesen, ist groß, und man wird ihr in der Forschung immer wieder begegnen.
 
 Sehr genau arbeiteten die Menschen mit Gewichten. Würfel aus gebändertem Stein, in festen Verhältnissen abgestuft, finden sich im ganzen Verbreitungsgebiet. Wer in Harappa Perlen abwog, rechnete mit denselben Einheiten wie jemand an der Küste von Gujarat. Irgendwer muss sich auf diese Maße geeinigt und auf ihre Einhaltung geachtet haben.
+
+Mohenjo-Daro und Harappa sind nur die bekanntesten Orte. In Dholavira, auf einer Insel in der Salzwüste von Gujarat, hatte man es mit Wassermangel zu tun. Die Bewohner fingen den Regen und das Wasser zweier Bachläufe in großen Becken auf, die zum Teil in den Fels gehauen waren. Dort fand sich auch eine Art Schild: etwa zehn große Zeichen, die offenbar über einem Tor angebracht waren. Vielleicht stand dort der Name der Stadt. Wir wissen es nicht.
+
+In Lothal, näher am Meer, gibt es ein langes, ausgemauertes Becken, das viele als Hafendock deuten. Andere halten es für ein Wasserreservoir. Und in Rakhigarhi, nördlich von Delhi, wird noch immer gegraben. Der Ort scheint zu den größten der ganzen Kultur zu gehören. Überhaupt liegt der größte Teil der bekannten Fundstellen unausgegraben unter Feldern und Dörfern. Was wir über diese Zivilisation sagen, beruht auf kleinen Ausschnitten.
+
+Auch der Alltag lässt sich greifen. Man aß Weizen und Gerste, Linsen und Erbsen, hielt Rinder, Schafe und Ziegen und fing Fisch. In Kochgefäßen wurden Spuren von Gewürzpflanzen wie Ingwer und Kurkuma nachgewiesen. Kinder spielten mit kleinen Karren aus Ton, vor die winzige Ochsen gespannt waren, fast genau wie die Ochsenkarren, die man in Dörfern Pakistans und Indiens noch lange sehen konnte. Würfel aus Ton zeigen, dass gespielt wurde. Und Frauen wie Männer trugen Reifen, Ketten und Stirnschmuck.
+
+Der Stolz des Handwerks waren die Perlen aus Karneol. Manche sind über zehn Zentimeter lang und der Länge nach durchbohrt, in einem Stein, der härter ist als gewöhnlicher Stahl. Allein das Bohren einer einzigen langen Perle dauerte viele Tage. Solche Stücke gingen bis nach Mesopotamien, wo man sie Königinnen ins Grab legte.
 
 ## Herrschaft ohne Könige?
 
@@ -130,6 +142,10 @@ Seit einigen Jahren hat die Genetik Neues beigetragen. Eine [große Studie von 2
 
 Die meisten Fachleute lesen das so: Die indoarischen Sprachen kamen mit Zuwanderern aus dem Nordwesten, in einem Vorgang über Jahrhunderte, ohne dass man sich einen Kriegszug denken muss. In Indien ist das eine politische Frage. Wer die Hindukultur als ganz und gar einheimisch ansieht, bestreitet jede bedeutende Zuwanderung und hält die Indusstädte für vedisch. Auch einige Beteiligte der Rakhigarhi-Studie deuteten ihren Befund öffentlich in diese Richtung. Dagegen spricht unter anderem das Pferd: In den Hymnen ist es allgegenwärtig, in den Städten am Indus gibt es dafür kaum sichere Spuren.
 
+Genetik allein erzählt freilich keine Geschichte. Sie sagt, dass Menschen kamen und Kinder mit den Ansässigen hatten. Sie sagt nicht, ob sie als Hirtenfamilien mit ihren Herden einsickerten, ob sie als bewaffnete Gruppen Land nahmen oder beides nacheinander. Auffällig ist, dass die Herkunft aus der Steppe vor allem über Männer weitergegeben worden zu sein scheint und in manchen oberen Kasten häufiger ist als in anderen Gruppen. Das macht die Sache so heikel. Es geht um die Frage, wer in Indien als ursprünglich gelten darf, und um die Frage, woher die alte Elite kam.
+
+Schon im 19. Jahrhundert wurde diese Frage in beide Richtungen benutzt. Britische Beamte erklärten sich gern zu späten Verwandten der Arier. Der Reformer Jyotirao Phule drehte die Erzählung um: Die Brahmanen seien fremde Eroberer, die einfachen Leute die wahren Kinder des Landes. Wer heute über die Einwanderung streitet, streitet auch über diese Erbschaft. Nüchtern betrachtet, sind fast alle Menschen in Südasien Mischungen derselben Herkunftsgruppen in verschiedenen Anteilen.
+
 ## Hymnen aus dem Gedächtnis
 
 Der älteste Text in dieser Sprache ist der Rigveda, eine Sammlung von gut tausend Hymnen. Die meisten Fachleute datieren ihren Kern grob auf die Zeit zwischen 1500 und 1200 v. Chr., entstanden im Punjab und seinen Nachbargebieten. Besungen werden Götter: Indra, der mit der Keule den Drachen erschlägt und die Wasser befreit; Agni, das Feuer, das die Gaben zum Himmel trägt; Varuna, der über die Wahrheit wacht; die Morgenröte, die jeden Tag neu als junge Frau erscheint.
@@ -139,6 +155,10 @@ Die Menschen dieser Hymnen sind Hirten und Krieger. Reichtum zählt man in Rinde
 Das Erstaunlichste an diesen Texten ist ihr Weg zu uns. Sie wurden nicht aufgeschrieben. Priesterfamilien lernten sie Silbe für Silbe, mit Tonhöhen, und sicherten den Wortlaut durch Übungen, in denen man die Wörter in wechselnden Mustern vorwärts und rückwärts sprach. So blieb eine Sprachform über mehr als zweitausend Jahre erstaunlich genau erhalten, lange bevor man sie auf Palmblätter schrieb. Die UNESCO führt das vedische Rezitieren als immaterielles Kulturerbe.
 
 Unter den Hymnen gibt es auch solche, die fragen statt zu preisen. Der Schöpfungshymnus im zehnten Buch überlegt, was war, bevor es Sein und Nichtsein gab, und endet mit dem Gedanken, dass selbst der, der im höchsten Himmel über alles wacht, es vielleicht nicht weiß. Von dieser Art zu fragen führt ein Weg zu den Denkern, von denen der nächste Teil erzählt.
+
+Ein Hymnus gibt einen Eindruck vom Ton. Darin klagt ein Spieler, wie die Würfel ihn nicht loslassen. Seine Frau habe er verstoßen, die Schwiegermutter hasse ihn, und doch laufe er wieder zum Spielplatz, sobald er die braunen Nüsse fallen höre, mit denen man würfelte. Am Ende rät ihm ein Gott, er solle lieber sein Feld bestellen. Mehr als dreitausend Jahre trennen uns von diesem Menschen, und man versteht ihn sofort.
+
+Die Gesellschaft, die hier spricht, war von Männern geführt. Man betete um Söhne, um Vieh und um ein langes Leben von hundert Herbsten. Frauen nahmen an den Opfern neben ihren Männern teil, einige Hymnen werden Dichterinnen zugeschrieben, etwa Lopamudra. Daraus ein goldenes Zeitalter der Gleichheit zu machen, wie es Reformer später taten, geht wohl zu weit. Eher zeigen die Texte, dass manches, was später verboten war, damals noch möglich schien.
 
 ## Vier Stände aus einem Opfer
 
@@ -156,6 +176,12 @@ Eisen taucht in dieser Zeit auf, und lange hat man erzählt, erst die eiserne Ax
 
 Die Zugewanderten trafen dabei auf Menschen, die längst da waren. Die alten Texte sprechen abfällig von den „Dasas“ und von Leuten mit unverständlicher Rede. Doch die Grenze blieb nicht scharf. In das Sanskrit drangen Wörter aus anderen Sprachen ein, Priester verbanden sich mit örtlichen Herrschern, örtliche Götter und Bräuche wanderten in die Religion. Aus dieser langen Mischung, und nicht aus einem einzelnen Anfang, ist die indische Kultur gewachsen. Im Süden blieben dabei die dravidischen Sprachen lebendig, zu denen Tamil, Telugu, Kannada und Malayalam gehören.
 
+Am Opfer lässt sich ablesen, wie sich die Macht veränderte. Die Brahmanas beschreiben Rituale von gewaltigem Aufwand für Könige. Beim Pferdeopfer ließ man ein Ross ein Jahr lang frei umherziehen, begleitet von Kriegern. Wo immer es weidete, musste der örtliche Herr sich unterwerfen oder kämpfen. Am Ende wurde das Tier in einer mehrtägigen Feier getötet. Ein König, der das vollbrachte, durfte sich Herr über alle nennen. Noch viele Jahrhunderte später ließen indische Herrscher dieses Opfer feiern, um ihren Rang zu zeigen.
+
+Gleichzeitig begannen die Ritualkundigen, über den Sinn des Opfers nachzudenken. Wenn die richtige Handlung die Welt trägt, was genau wirkt dabei? Die Worte, der Atem, das Wissen dessen, der opfert? Aus solchen Fragen entstanden die Waldbücher und später die Upanishaden. Der Schritt vom Feuer draußen zu einem Feuer im Inneren ist in diesen Texten zu beobachten.
+
+Der Süden ging in diesen Jahrhunderten eigene Wege. Dort errichteten Menschen große Steingräber und gaben ihren Toten Waffen, Gefäße und Werkzeuge aus Eisen mit. Neuere Datierungen aus Tamil Nadu legen nahe, dass Eisen im Süden sehr früh verarbeitet wurde, vielleicht früher als im Norden; wie weit diese Daten zurückreichen, wird noch geprüft. Sicher ist, dass Indien nie nur eine Entwicklung hatte, die von Nordwesten her alles erfasste.
+
 ## Die zweite Stadt
 
 Um 600 v. Chr. sieht das Land am Ganges anders aus. Die Überlieferung nennt sechzehn große Herrschaftsgebiete. Manche sind Königreiche, andere werden von Versammlungen führender Familien regiert. Unter ihnen steigt Magadha auf, im heutigen Bihar, reich an Reisfeldern, Elefanten und Eisenerz.
@@ -163,6 +189,10 @@ Um 600 v. Chr. sieht das Land am Ganges anders aus. Die Überlieferung nennt sec
 Zum ersten Mal seit dem Ende der Indusstädte entstehen wieder Städte, mit Wällen und Märkten. Händler verwenden gestempelte Silbermünzen. Menschen leben nun dicht beieinander, die sich nicht mehr durch Verwandtschaft kennen. Wer Geld verdient, kann mächtiger werden, als seine Herkunft es vorsah. Und Könige, die Heere unterhalten, brauchen Steuern statt Opferfeste.
 
 In dieser Unruhe beginnen Männer und auch einige Frauen, die alten Antworten zu bezweifeln. Genügt es, richtig zu opfern? Was geschieht nach dem Tod? Gibt es etwas im Menschen, das bleibt? Manche verlassen Haus und Familie, um als Wanderer danach zu suchen. Einer von ihnen wird der Buddha heißen. Davon erzählt der zweite Teil, [Buddha und Ashoka](/artikel/buddha-und-ashoka/).
+
+Das große Epos Mahabharata verlegt seinen Krieg in die Gegend nördlich von Delhi, wo in jener Zeit das Volk der Kurus lebte. Manche möchten darin die Erinnerung an einen wirklichen Kampf sehen. Belegen lässt sich das nicht. Die Dichtung wurde über viele Jahrhunderte erweitert und spiegelt spätere Verhältnisse so sehr wie frühere. Was wir für diese Zeit wirklich haben, sind Scherben, Dorfreste und die Texte der Priester, und beide passen nur stellenweise zusammen.
+
+Archäologisch zeichnet sich die Epoche durch feine graue, schwarz bemalte Keramik ab, später durch eine tiefschwarz glänzende Ware, die man wie Metall zum Klingen bringen konnte. Sie war ein Luxusgut und wurde weit gehandelt. Wo sie auftaucht, sind meist auch die neuen Städte nicht fern.
 
 ## Was von den Städten blieb
 
