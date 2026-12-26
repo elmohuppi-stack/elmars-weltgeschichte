@@ -10,7 +10,7 @@ art: "Land & Kultur"
 region: ["Amerika"]
 related: ["ende-der-eiszeit", "ausbreitung-des-menschen", "vom-fruehen-menschen-zu-zivilisationen"]
 created: "2026-12-25"
-updated: "2026-12-25"
+updated: "2026-12-26"
 erschienen: 2026-12-25T21:18:36+01:00
 farbe: "gruen"
 von: -19000
@@ -95,6 +95,8 @@ Stellen wir uns ein Experiment vor, das niemand planen könnte. Eine kleine Grup
 Weder Europa noch Asien oder Afrika haben die Grundlagen dafür geliefert. Kontakte über den Ozean oder die Arktis gab es vor Kolumbus nur vereinzelt, und keiner erklärt, wie die großen Gesellschaften Amerikas entstanden. Das macht ihre Geschichte so aufschlussreich: Sie zeigt, was Menschen unabhängig voneinander hervorbringen.
 
 Verbreitet ist die Vorstellung, südlich des Rio Grande habe es Hochkulturen gegeben, im Norden aber nur Jäger und Sammler. Darin steckt ein richtiger Kern, denn Reiche wie die der Azteken und Inka entstanden im Norden nicht. Als Gesamtbild ist sie jedoch falsch. Sie beruht auf einer sehr europäischen Vorstellung davon, wie eine Zivilisation auszusehen hat.
+
+![Karte von Nord- und Südamerika mit zwölf nummerierten Orten: im Süden der heutigen USA, in Mexiko und Guatemala sowie in Peru und Bolivien.](/bilder/amerika-karte-orte.svg "Wichtige Orte dieses Artikels, aus sehr verschiedenen Jahrtausenden. Sie bestanden nicht alle zur selben Zeit. | Eigene Karte. Küsten: [Natural Earth](https://www.naturalearthdata.com/).")
 
 ## Amerika auf einen Blick
 
@@ -188,6 +190,8 @@ Wer die Vorstellung vom leeren, städtelosen Norden widerlegen will, führt nach
 
 Mehr als hundert Erdhügel, weite Plätze, Wohnviertel und Werkstätten prägten das Bild, umgeben von Maisfeldern. Der größte Hügel, der Monks Mound, ragt rund 30 Meter hoch und bedeckt mehrere Hektar, alles mit Körben herangetragen. Oben stand vermutlich ein großes Gebäude für die Führung der Stadt.
 
+![Ein gewaltiger, grasbewachsener Erdhügel in mehreren Stufen mit einer Treppe hinauf.](/bilder/amerika-monks-mound.jpg "Monks Mound in Cahokia, von der Treppenseite gesehen. Grasbewachsen und ohne die Gebäude wirkt er heute wie ein natürlicher Hügel. | Foto: Skubasteve834, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Monks_Mound_-_Summer_2024.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), verkleinert.")
+
 Ab dem 13. Jahrhundert schrumpfte Cahokia, im 14. war es weitgehend verlassen. Überschwemmungen, Dürren, Ernteprobleme, politische Konflikte und soziale Spannungen werden diskutiert, keine Erklärung genügt allein. Die Mississippi-Kultur, zu der die Stadt gehörte, verschwand damit nicht. Andere Zentren bestanden weiter, und spanische Expeditionen trafen im 16. Jahrhundert noch auf mächtige Häuptlingstümer.
 
 ### Lachs, Bison und Meereis
@@ -205,6 +209,8 @@ Als Mesoamerika bezeichnet man den Kulturraum von Zentralmexiko bis nach Hondura
 ### Die Olmeken
 
 Zwischen etwa 1500 und 400 v. Chr. entstanden in den Sümpfen an der Golfküste Zentren wie San Lorenzo und La Venta. Berühmt sind die kolossalen Steinköpfe, viele Tonnen schwer, aus Basalt, der über Dutzende Kilometer herbeigeschafft wurde, ohne Räder und Zugtiere. Dahinter stand eine hierarchische Gesellschaft, die Arbeitskraft in großem Stil lenken konnte.
+
+![Kolossaler Steinkopf mit breiten Lippen, breiter Nase und helmartiger Kopfbedeckung in einem Museumssaal.](/bilder/amerika-olmekenkopf.jpg "Ein olmekischer Kolossalkopf aus San Lorenzo im Nationalmuseum für Anthropologie in Mexiko-Stadt. | Foto: Gary Todd, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Olmec_Colossal_Head,_San_Lorenzo,_Veracruz,_1200-600_BC.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 Ihre Kunst mit Jaguaren, Mischwesen und Herrschergestalten wirkte lange nach. Haben die Olmeken auch die Schrift erfunden? Zeichen auf einem Rollsiegel und auf Steinfragmenten nahe La Venta aus der Zeit um 650 v. Chr. wurden so gedeutet. Ob es sich schon um Schrift handelt, ist umstritten. Wahrscheinlich entstand sie im Austausch mehrerer Regionen.
 
@@ -231,6 +237,8 @@ Ein Maya-Reich gab es nie. Dutzende Stadtstaaten handelten miteinander, schlosse
 Die Maya besaßen die am weitesten entwickelte Schrift des alten Amerika. Sie verband Zeichen für ganze Wörter mit Zeichen für Silben und konnte deshalb gesprochene Sprache genau festhalten. Inschriften berichten von Geburten, Thronbesteigungen, Siegen, Bündnissen und Ahnenreihen. Wandmalereien mit Schriftzeichen in San Bartolo in Guatemala zeigen, dass man schon um 300 bis 200 v. Chr. schrieb.
 
 Gerechnet wurde zur Basis zwanzig. Ein Punkt stand für eins, ein Strich für fünf, ein eigenes Zeichen für null, und die Stellung einer Ziffer bestimmte ihren Wert. So ließen sich sehr große Zahlen mit wenigen Zeichen schreiben.
+
+![Seite einer Bilderhandschrift mit Glyphenblöcken, Figuren und Zahlen aus Punkten und Strichen in Rot und Schwarz.](/bilder/amerika-dresdner-codex.jpg "Seite 9 der Dresdner Maya-Handschrift nach der Ausgabe von 1880: Punkte stehen für Einer, Striche für Fünfer. | Bild: E. Förstemann, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dresden_Codex_p09.jpg), gemeinfrei.")
 
 Ein Ritualkalender von 260 Tagen lief neben einem Sonnenjahr von 365 Tagen, beide trafen erst nach 52 Jahren wieder gleich zusammen. Die sogenannte Lange Zählung nummerierte darüber hinaus die Tage seit einem fernen Anfangsdatum und datiert Ereignisse eindeutig. Die Astronomen verfolgten Sonne, Mond und Venus mit bemerkenswerter Genauigkeit. Mehr zu Zahlen und Zeit erzählen die Artikel zur [Geschichte des Rechnens](/artikel/geschichte-des-rechnens/) und zu [Kalendern und Zeitmessung](/artikel/kalender-und-zeitmessung-lang/).
 
@@ -293,6 +301,8 @@ Das Rückgrat war das Straßennetz Qhapaq Ñan mit rund 30.000 Kilometern Wegen,
 ### Knoten statt Schrift
 
 Eine Schrift wie die der Maya besaßen die Inka nicht. Sie verwendeten Quipus: eine Hauptschnur, von der viele Schnüre herabhängen, mit Knoten darin. Art und Lage der Knoten ergaben Zahlen im Dezimalsystem, Farbe, Material und Anordnung trugen weitere Bedeutung. So erfasste man Menschen, Abgaben und Vorräte.
+
+![Eine waagerechte Hauptschnur, von der viele lange, verschiedenfarbige Schnüre herabhängen.](/bilder/amerika-quipu.jpg "Ein Quipu der Inkazeit (1476–1534) im Dallas Museum of Art, nur in Teilen erhalten. | Foto: Daderot, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fragmentary_quipu_(khipu),_a_main_cord_with_top,_subsidiary,_%26_tertiary_cords,_Inca,_Peru,_Late_Horizon,_1476-1534_AD,_cotton,_plant_%26_camelid_fiber,_indigo_%26_red_dye_-_Dallas_Museum_of_Art_-_DSC04704.jpg), gemeinfrei.")
 
 Manche Forscher vermuten, dass Quipus auch Namen oder Erzählungen festhalten konnten. Entschlüsselt ist das nicht. Sicher ist, dass sich damit ein riesiges Reich verwalten ließ, zusammen mit geschulten Fachleuten und mündlicher Überlieferung.
 
