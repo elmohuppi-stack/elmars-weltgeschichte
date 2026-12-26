@@ -157,7 +157,7 @@ Die Punischen Kriege zwischen 264 und 146 v. Chr. waren ein Kampf um die Vorherr
 
 Der karthagische Feldherr Hannibal Barkas überquerte mit seinem Heer die Alpen und fügte den Römern schwere Niederlagen zu. Besonders die Schlacht von Cannae 216 v. Chr. wurde zu einem der berühmtesten militärischen Siege der Antike. Rom kapitulierte jedoch nicht. Es stellte immer wieder neue Armeen auf, organisierte seine Verbündeten neu und führte den Krieg weiter. Schließlich gelang es Scipio Africanus 202 v. Chr., Hannibal bei Zama zu besiegen.
 
-6 v. Chr. wurde Karthago endgültig zerstört. Damit war Rom zur führenden Macht des westlichen Mittelmeerraums aufgestiegen. Die Expansion führte allerdings auch zu tiefgreifenden gesellschaftlichen Veränderungen. Riesige Mengen an Beute, Steuereinnahmen und Sklaven gelangten nach Italien. Wohlhabende Familien konnten immer größere Latifundien erwerben, während viele kleinere Bauern wirtschaftlich unter Druck gerieten. Die militärischen Erfolge veränderten damit nicht nur die äußere Stellung Roms, sondern auch seine innere Gesellschaft.
+146 v. Chr. wurde Karthago endgültig zerstört. Damit war Rom zur führenden Macht des westlichen Mittelmeerraums aufgestiegen. Die Expansion führte allerdings auch zu tiefgreifenden gesellschaftlichen Veränderungen. Riesige Mengen an Beute, Steuereinnahmen und Sklaven gelangten nach Italien. Wohlhabende Familien konnten immer größere Latifundien erwerben, während viele kleinere Bauern wirtschaftlich unter Druck gerieten. Die militärischen Erfolge veränderten damit nicht nur die äußere Stellung Roms, sondern auch seine innere Gesellschaft.
 
 ### **Die Krise der Republik**
 
@@ -571,7 +571,7 @@ Die westliche Kirche übernahm einen erheblichen Teil der kulturellen und organi
 
 ### **Karl der Große und die Wiederbelebung des römischen Kaisertums**
 
-0 n. Chr. wurde Karl der Große in Rom vom Papst zum Kaiser gekrönt. Diese Krönung war mehr als ein religiöser Akt. Sie stellte eine bewusste Wiederaufnahme der römischen Kaisertradition dar. Karl sollte als Nachfolger der römischen Kaiser erscheinen und eine neue christliche Reichsordnung begründen. Daraus entwickelte sich langfristig das Heilige Römische Reich, das über Jahrhunderte eine wichtige Rolle in Mitteleuropa spielte. Der Name selbst zeigt, wie stark Rom als politisches und kulturelles Vorbild weiterwirkte. Das mittelalterliche Kaisertum war zwar keine direkte Fortsetzung des antiken Reiches, aber es bezog seine Legitimation wesentlich aus der römischen Tradition.
+800 n. Chr. wurde Karl der Große in Rom vom Papst zum Kaiser gekrönt. Diese Krönung war mehr als ein religiöser Akt. Sie stellte eine bewusste Wiederaufnahme der römischen Kaisertradition dar. Karl sollte als Nachfolger der römischen Kaiser erscheinen und eine neue christliche Reichsordnung begründen. Daraus entwickelte sich langfristig das Heilige Römische Reich, das über Jahrhunderte eine wichtige Rolle in Mitteleuropa spielte. Der Name selbst zeigt, wie stark Rom als politisches und kulturelles Vorbild weiterwirkte. Das mittelalterliche Kaisertum war zwar keine direkte Fortsetzung des antiken Reiches, aber es bezog seine Legitimation wesentlich aus der römischen Tradition.
 
 ### **Die Wiederentdeckung des antiken Wissens**
 

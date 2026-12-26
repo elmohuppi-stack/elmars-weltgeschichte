@@ -12,7 +12,7 @@ von: 500
 bis: 1914
 region: ["Europa", "Welt"]
 related: ["rom-untergang-europa", "renaissance", "griechenland"]
-updated: 2026-12-25
+updated: 2026-12-26
 erschienen: 2026-12-25T12:48:29+01:00
 zeit: "Vom Frühmittelalter bis zum Ersten Weltkrieg, 500–1914"
 fragen:
@@ -94,14 +94,6 @@ Um das zu verstehen, müssen wir weit zurückgehen.
 
 ## **1. Das Erbe Roms und die Christianisierung Europas**
 
-[MARINE 2027](https://images.openai.com/static-rsc-4/Gt6azR68-t3IKjXqe2LUoVzmkgGe2KGZ69He7-irllmfYLdmFo0oWgGmd4ZDsCpims9NCSriGXAi9hNDORtGwyUQtOJD_mxFSdhN4yUaNKlr3zjnfUozCezVZE5X1Fgcmo3XLQhTaVVyuYnjgFwfOQxahx3tJydEowyB0PFWU3o?purpose=inline)
-
-[Alkuin, czyli światło nauki w głębokim średniowieczu  - Historia - PR24.PL](https://images.openai.com/static-rsc-4/X9ANpiFqrX7-LVCmul01VhISLrEV-Gf-uROphouEDG6BpqRJ76tMgCFHxcoF7NQ9AY6E7bh8d4feDz1WIFMa3H1R91KB40Xw1eLFyPBPEYimwj1eY60yP2NWZoZ63DV2OmAGh6Gq-flQfaQxvgznsq9yqg6ROdwvwyniQ7BxGPI?purpose=inline)
-
-[Charlemagne to the Rescue - WSJ](https://images.openai.com/static-rsc-4/1gRGEeFdGP6pZ82dVPHL_emb-r99E-HbACnA4Ox1wW2Q3uQa-C2TBpMNK4VLTyK7wqPi5d2eCfs8lAZ2J8dNKJhT78SntMXwWuoIFZ-9_7viKG31Fr0J9SoRtFhWeno_MD3EIlw34qjdz5VrcI0sVjz7kNWopDt7L-a5U15wawg?purpose=inline)
-
-[Codex Amiatinus: eighth-century Anglo-Saxon Bible in Italy | Simanaitis Says](https://images.openai.com/static-rsc-4/IgVHAKN82u0Nu66Ec7U5NpeynC8K3EQbLd9YAfz-Bh3-0pI9trP6dBPwMIsECwifnAesWwBmeRazkHi_ezuPuKTO7SvhRMRURD57BcmKg4Mu8wHsnVDs87kDYt2fOLuk6ckC--2nFAHqsQGV8UCGLMj9tfZ0fHhmOL59P-Ty-lQ?purpose=inline)
-
 Als das Weströmische Reich im 5. Jahrhundert zerfiel, verschwand seine politische Ordnung weitgehend. Seine kulturellen und institutionellen Grundlagen überlebten jedoch. Eine der wichtigsten Institutionen, die den Übergang von der Antike zum Mittelalter überbrückten, war die christliche Kirche. Das Christentum hatte sich bereits im Römischen Reich ausgebreitet. Im Jahr 313 wurde es durch die Mailänder Vereinbarung unter Konstantin rechtlich anerkannt. Unter Theodosius I. wurde das nizänische Christentum 380 zur maßgeblichen Reichsreligion. Damit begann eine Entwicklung, die für die spätere europäische Geschichte von kaum zu überschätzender Bedeutung war. Als die römische Zentralverwaltung im Westen verschwand, blieb die Kirche als überregionale Organisation bestehen. Sie verfügte über:
 
 - Eine gemeinsame religiöse Lehre.
@@ -148,12 +140,6 @@ Vor Gott waren Kaiser und Bauer gleichermaßen Menschen. Auch diese Vorstellung 
 
 ## **2. Die mittelalterliche Kirche als europäische Bildungsinstitution**
 
-[IV.4 The method for expounding authorities: the lecture | cabinet](https://images.openai.com/static-rsc-4/IvcdmwdLz9Ghn6C8YmJ-pDg45MWgemXgUCQQTTMGS-YFTmaGpShbI9R0sRWGcmb9uObiEcoZXvZ_MqntAh7BCeaTabg7lt2sO1LUuTjO1zc0WwkEG7PIccnorB-S2aDmjNIoz__t_2C-E5KcmIhbc7OxDm0gPP42bUf9M7F_b4w?purpose=inline)
-
-[Giovanni Antonio Magini – astronomer and cartographer | Italy On This Day](https://images.openai.com/static-rsc-4/BIa_w0w2g9OA7Chb6WP_o4slnPdCDWOo0JyZInz1leClWI-HyWV0rtG5lE_fhYLnsarYRYmGCgp6STt6fASVUSM_aI3e-6LvVVSl3LIwTx84Dy9xuZ_uMRwzqvtrwKOmkmautj_MFzCjhmYtY7BM4vpjEB9CTcVyRuaPuv6SQQA?purpose=inline)
-
-[How Oxford University's buildings evolved, including its 'chiefest wonder' | Country Life](https://images.openai.com/static-rsc-4/bH6F7VUAKkQYa-DXmnVe65r5O7IxPRhz8JrZ3YP2sdesLNkJOx7v4FowmcdvOTX6TifhBhlD-ByBpVhvjtW73ESmrZythONfqs-_EjhSZr8P2X07dpeBGHenAeAdmCLums3fiPS-baRHw0-vbFfhWDUQrfxYDixO_4lQnzyYUQM?purpose=inline)
-
 Eine der bedeutendsten Leistungen des mittelalterlichen Christentums war die Entstehung des europäischen Universitätswesens. Die ersten Universitäten entstanden im Hochmittelalter, insbesondere ab dem 11. und 12. Jahrhundert. Zu den wichtigsten frühen Zentren gehörten:
 
 - Universität Bologna.
@@ -197,8 +183,6 @@ An dieser Stelle ist eine differenzierte Betrachtung nötig. Die christliche Kir
 
 Auf der anderen Seite versuchte sie, bestimmte Grenzen des Denkens zu kontrollieren. Wissenschaftliche Aussagen, die als Widerspruch zur verbindlichen kirchlichen Lehre verstanden wurden, konnten gefährlich werden. Ein bekanntes Beispiel ist der Fall Galileo Galilei.
 
-[Galileo Galilei Portrait by Jusus Sustermans (1636) | Student Handouts](https://images.openai.com/static-rsc-4/qTsfQjRV4m4qv1p9efHZ6hkl-Nr_ZJRTXcAz-2uh7g3CYqquRH1ARalxqABNdAmYje_COfcyJa0SVHBZVM9uWhn_Ab84G1iPfTWAhrVlqg86cFDu_xksNT_6eNLH2O5_bkQC6sI06fgjN-85KYSx7v4s1NyKU9DONnomjhZitmM?purpose=inline)
-
 Galilei vertrat das heliozentrische Weltbild, nach dem die Erde um die Sonne kreist. Seine Auseinandersetzung mit der römischen Inquisition zeigte, dass wissenschaftliche Erkenntnisse mit religiöser Autorität kollidieren konnten. Allerdings war die Situation komplizierter als ein einfacher Konflikt zwischen Wissenschaft und Religion. Auch die wissenschaftliche Beweislage war zu Galileis Lebzeiten noch nicht vollständig. Und innerhalb der Kirche gab es durchaus Wissenschaftler, die astronomische Forschung betrieben. Entscheidend war: Die Kirche beanspruchte in bestimmten Fragen eine Deutungshoheit, die sie nicht ohne Weiteres aufgeben wollte. Das konnte die Entwicklung neuer Erkenntnisse behindern.
 
 ### **Der entscheidende strukturelle Vorteil Europas: Es gab keine einzige allmächtige Autorität**
@@ -212,12 +196,6 @@ Europa entwickelte auf diese Weise einen Wettbewerb zwischen politischen und ins
 # **Teil III – Die Reformation: Eine Revolution des europäischen Denkens**
 
 ## **4. Martin Luther und die Erschütterung der alten Ordnung**
-
-[File:Lucas Cranach (I) workshop - Martin Luther (Uffizi).jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/Y8BLYh-OFt5SA3Y2pfKpyIk_dISwVsKwNsYRSZ1kC4ZiW5f2VRHdZIH4Pe51MdNRTQlQ7gHICv_o_4lAjUxlAMKNSp34F2tWXHxUdEPefzO3VO_GJK7isJHRa3984UoW6UzgI1hcOvuYtzrpOmON5_J737_2LeB3B1_aDPPevoE?purpose=inline)
-
-[Cultuando a Jesus: A Reforma Protestante Parte 1](https://images.openai.com/static-rsc-4/9Fkm7ZqXo81S4nZbaEqEd_iVvzSZ9gT7d1bDL7VAfIVSl_Odmm5Qd5MKOGADuER9PnrhaDn-d1A2mKbsRWrZs-f4_UpF5p66OCpQZ7Jm_XL2aoTG5IBhNAee9lBFmEkvQwdsrIZIsvSQs-JUvXJbs9oEMhrSjRTseoX8sBxiHd0?purpose=inline)
-
-[Eine Sternstunde des Gewissens | Elí Diez-Prida online](https://images.openai.com/static-rsc-4/6sBrbizSMKqxQbBN7PNNdriwvFhNyuhRtr-t_NFtOYJareeWB63f1FXpqyxHDPCxWNoxzYwBMqicpcXTHusT4SbeGLzglN4VBo0YjfcixV1afJbMgwKaOYXM2St8Ju3O8usRdBd9nSPpVonPI91s71QCdklMjy7u7kPToqngRXk?purpose=inline)
 
 Im Jahr 1517 begann eine Entwicklung, die Europa grundlegend verändern sollte. Der Augustinermönch Martin Luther veröffentlichte seine 95 Thesen gegen den Ablasshandel. Was zunächst als innerkirchliche Reformdebatte begann, entwickelte sich zu einer fundamentalen Erschütterung der europäischen Gesellschaft. Die Reformation war weit mehr als eine religiöse Auseinandersetzung. Sie stellte die Autoritätsordnung des mittelalterlichen Europas infrage. Bis dahin hatte die katholische Kirche eine außergewöhnliche Stellung inne. Sie beanspruchte die maßgebliche Vermittlung zwischen Gott und Mensch, definierte verbindliche Glaubenslehren und verfügte über eine europaweite institutionelle Macht. Luther stellte diese Ordnung infrage. Seine wichtigsten theologischen Gedanken waren:
 
@@ -251,12 +229,6 @@ Die katholische Kirche verlor ihr Monopol auf die Auslegung des Christentums in 
 Es wäre jedoch falsch, daraus unmittelbar eine moderne liberale Individualgesellschaft abzuleiten. Luther unterstützte durchaus weltliche Obrigkeiten und lehnte manche Formen politischer Auflehnung entschieden ab. Sein Individualismus war zunächst religiöser, nicht politischer Natur. Trotzdem veränderte die Reformation die geistigen Voraussetzungen Europas.
 
 ## **5. Die Bibel, die Druckerpresse und die Entstehung einer lesenden Gesellschaft**
-
-[Печатный станок гутенберга (40 фото) -  фото - картинки и рисунки: скачать бесплатно](https://images.openai.com/static-rsc-4/HyuVJld-F-6_3SJr2mxZKZd_RytHuSjXsSTl385d1BYIO8p8WYjHLjRu5kRwSlCDDqHK2Na8w_CGJN__EhestWdgO-tI9AhaLwm43kuRmPg6XlQ7w5h-SScrGBdD6LylbfmgZs9GxSRn_QSGM4up0EWDR3IvkuC48_93hlyicQQ?purpose=inline)
-
-[Page from the Gutenberg Bible print](https://images.openai.com/static-rsc-4/W6A85vnDG2HQKl8zov7WKH1fy6iNcWU55QLHJ_q1qy1drMX3Lj0LTr_-Hopupe_elywSFyu8Q_PqvLovYo1s2ig6SONl0KsBVA633_iTfKJvLz5oNWzvkDv1tliz5-JRUdzRu1EuAs9bdAI1_t4ra8MlM8W1k_K8BYvWilePzdI?purpose=inline)
-
-[Запад: Реформация. Рождение современной Европы](https://images.openai.com/static-rsc-4/yOKqRoCwzaJ6FG7mHx-NABXuKMh5JJSraWaXZMO0h08PbykJ89Gi_yl9QS_R7e3B_PwtroyU99yRQSezJlle_mqsg8ychLHeilH9cm-i8A2RHbtOVwvfINfQ8xgGMz0IjfzGSIMO1Z9AA8MR_yRbjmBJP9uqCpMyDKROk3EGTuI?purpose=inline)
 
 Die Reformation fiel in eine Zeit, in der eine andere technische Erfindung bereits begonnen hatte, Europa zu verändern: der Buchdruck mit beweglichen Metalllettern. Johannes Gutenberg hatte um die Mitte des 15. Jahrhunderts in Mainz ein Verfahren entwickelt, mit dem sich Bücher wesentlich effizienter vervielfältigen ließen. Diese Erfindung war eine der wichtigsten technischen Voraussetzungen für die Verbreitung der Reformation.
 
@@ -298,8 +270,6 @@ Herrscher konnten nun zwischen verschiedenen Konfessionen wählen oder die konfe
 
 ### **Der Dreißigjährige Krieg: Die zerstörerische Seite religiöser Konkurrenz**
 
-[Trettioåriga kriget och folkets lidande | varldenshistoria.se](https://images.openai.com/static-rsc-4/CCDlzhYFVVmZorDYiwhgEoRdfs1tPdvFkQ6L2UwerCZpKXVn10NGRZbwX__8ivAsdE8OyJUG7bUavxi9meOZW5YQaoB7IOHQzTJZ9qykXAIIcPMJYp_2Y5tdT4_TDjLIPXhSNmsDVbG50D-xyc1bk_vw_owIcWp7yC7tL00REwE?purpose=inline)
-
 Die religiöse Spaltung führte zunächst keineswegs automatisch zu mehr Freiheit. Der Dreißigjährige Krieg (1618–1648) verwüstete weite Teile Mitteleuropas. Religiöse Konflikte verbanden sich mit dynastischen Machtinteressen, territorialen Ambitionen und den geopolitischen Rivalitäten europäischer Großmächte. Der Krieg zeigte, wie gefährlich es werden konnte, wenn politische Herrschaft und religiöse Einheit miteinander verschmolzen. Der Westfälische Frieden von 1648 schuf eine neue europäische Ordnung. Er stärkte die territoriale Eigenständigkeit der Reichsstände und veränderte die politischen Rahmenbedingungen des Heiligen Römischen Reiches.
 
 Die religiöse Einheit Europas war endgültig verloren. Langfristig entwickelte sich daraus eine politische Realität, in der verschiedene Konfessionen und Staaten nebeneinander existierten. Die Vorstellung, dass eine einzige religiöse Autorität die gesamte europäische Gesellschaft verbindlich ordnen könne, verlor zunehmend ihre Grundlage. Das war ein wichtiger Schritt in Richtung der späteren europäischen Staatenordnung.
@@ -307,12 +277,6 @@ Die religiöse Einheit Europas war endgültig verloren. Langfristig entwickelte 
 # **Teil IV – Protestantismus und Wirtschaft: Die berühmte These von Max Weber**
 
 ## **7. Hat der Protestantismus den Kapitalismus hervorgebracht?**
-
-[Good Bureaucracy: Max Weber on the 100th anniversary of his death | by UCL Institute for Innovation and Public Purpose | UCL IIPP Blog | Medium](https://images.openai.com/static-rsc-4/wgrX-yVr1B7VSRsPU3GEjtH87A0k-2VfWlf21dwD77bB796EpKPCfoOnopYzkwvNINLVDCS5Ab5cQqFk6IFaW66NgBp91H1w2mD_l2dobw-93eW-aR6YuuDvZuH1yI0wvmvMS5KDP0ACkGjsd6eczZ6Wc_7tIt6n4Ofjf99rqEk?purpose=inline)
-
-[Genf: Von der Hochburg des Calvinismus zur Metropole | Sonntags](https://images.openai.com/static-rsc-4/xjdUzfY1Oqyh4Luac-H90SwYWF6fougdCu2FDUq27NsChkZMbtlQMolTmYaPonOkIC-hKNSC96lnSAqqTUHCfezr7_CD6cD1n51yxIMVSVYv4TSfmLMzOUrGbfdxyqTle_kvJhRCNvWZfouOT5wvC3Efr6Yl68t8VyXu5oMpiGo?purpose=inline)
-
-[Smarthistory  –  Secular matters of the global baroque](https://images.openai.com/static-rsc-4/CPA9XrnBWvWZkKEruPue2EDq6RwFd9uFstcE0TIyrnjdjzFvGNIN8lSgDBhsz481qGITGWR779I5rVRH1qsHtNMmPeNqTgHxkasLVvmf-OOPg5-MHKz73r3T6a3Lypz2afNrWkU2k251xx-V-adckj78FrgDq4OAhxoRaE5-RJo?purpose=inline)
 
 Wer den wirtschaftlichen Einfluss des Protestantismus untersucht, kommt kaum an Max Weber vorbei, einem der bekanntesten Soziologen der Geschichte. In seinem 1904/1905 veröffentlichten Werk *Die protestantische Ethik und der Geist des Kapitalismus* entwickelte Weber eine einflussreiche These. Seine Überlegung war, dass bestimmte protestantische Glaubensvorstellungen eine Lebenshaltung begünstigten, die besonders gut zur Entwicklung des modernen Kapitalismus passte. Dabei ging es ihm nicht darum, dass Protestanten grundsätzlich reicher oder geschäftstüchtiger seien. Er untersuchte vielmehr, wie religiöse Vorstellungen das Verhalten von Menschen beeinflussen können.
 
@@ -363,12 +327,6 @@ Diese Entwicklungen fanden in überwiegend katholischen Gesellschaften statt. Au
 # **Teil V – Warum Europa wissenschaftlich so erfolgreich wurde**
 
 ## **8. Das christliche Weltbild und die Entstehung der Naturwissenschaft**
-
-[File:Copernican heliocentrism diagram-2.jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/idWJWt_8i7e_IwGlD7aguD_9DDv53QE2h1jaReB3C1CI_h7wQVU6gpSjCgZiA8Eqp4N3e-UYL6SXaUW2lLOqEpgLSwzWplzdtnF7_1lk1tI1m_7lmePiG2Uox0HnG9kBiaG5XAZL4hN7sRz2Lp36Qy7FHrR_plQFhpD2JyyrYDQ?purpose=inline)
-
-[История телескопа. Рождение](https://images.openai.com/static-rsc-4/N9D5BdWCsjK_OtXxdZaIKS98DkqlR01WprSiNKcKL_m4HVvHZWO5f_d07J-bxBn_cb0eDkdNneAEeSDc-Mt3_DdxvsBXwMsjOhQvYIYabA-rrA4OR5lpWub03MOb2PD0uo7-ouV7DmRTqbYTgbPqb-Md8ZpZPuzOXv9raK1CIhQ?purpose=inline)
-
-[20 Scientists Who Discovered Something Huge Before We Hit the 2000s (or Even 1900s)](https://images.openai.com/static-rsc-4/EIU_iVf30Ne5PaoEzOhZWcTNeg7KU2ytWsegfOG3_0t5DcYel9rc9QI_c75YAcASkvxikecsD3x8UaSvkwSba4fTgzVnTnI43xScFDIuSRZ1l8uZEWQ6Emplm-Nxyp7biAI-FWlzuoPbkm4dhv7yoN3fJbJSJ_8DzAnpDiDRPKE?purpose=inline)
 
 Jetzt kommen wir zu einer besonders interessanten Frage: Warum entwickelte sich gerade in Europa die moderne Naturwissenschaft? Warum entstanden hier die wissenschaftliche Methode, die klassische Physik, die moderne Chemie und später die Grundlagen der industriellen Technologie? Eine mögliche Antwort liegt tatsächlich teilweise in der christlichen Weltanschauung. Allerdings ist der Zusammenhang nicht so offensichtlich, wie man zunächst vermuten könnte.
 
@@ -431,12 +389,6 @@ Diese Institutionen schufen eine neue Form der Wissensproduktion. Wissenschaftli
 
 ## **10. Die europäischen Städte und die Entstehung einer neuen Wirtschaftsordnung**
 
-[L'essor du commerce au Moyen Âge](https://images.openai.com/static-rsc-4/HtEoW74uUWYt9HP_W_zd6DDsR1Z3FQn2H3CdTO1hn9GERcofsi-j8w6dJ-8sEC-BRilvBaMe5z_m_k5AhlGMu7Cd_K5ybQupX8SYRxXIkU3oARBq0yiOlc5W6Ma5g_ZTHFpxNKG7xch0LOi2i43qEJD8exrXYYi0fChT0UmdCFE?purpose=inline)
-
-[Piazza del Mercato Vecchio, Florence by Jan van der Straet](https://images.openai.com/static-rsc-4/MHH0V5OWHt0qQIE3sg37Xzf8XVQDGuVNWtKQsLwNKZqHV5bNqPJ60ZP7I2rWZSwyiOpFTXF5B-lhSKZ_v5di2dr_FuL6jzWKmIDHf0iHBZ8PWKY7mWqyP7aIwpof7-YXayY-o1i47FTPKa0SvKusAuW7uCJ20KFMz7DF8XKHOA4?purpose=inline)
-
-[Der Hafen von Amsterdam von Abraham Storck: Kunstdruck](https://images.openai.com/static-rsc-4/XJglECeV6xpm9oIcSBNY9KEyUa2FMrXF_jRUfgMiYD_Il0HaLrTrg2l3nzQUjeMjKpDTRCYmnvb3I42d0GCS_3CR6dbSIB6jc6b_sNixtQIQoUdQTpJp3f_dgZ8hK50OAOWM5waqpUPpHFWf_tijQCiy3zprVbjnOsvKWtk0jec?purpose=inline)
-
 Oft wird der Beginn des europäischen Aufstiegs erst bei der Reformation oder der industriellen Revolution angesetzt. Das greift zu kurz. Tatsächlich waren viele seiner wirtschaftlichen Grundlagen wesentlich älter. Bereits im Hochmittelalter entstanden in Europa wirtschaftlich dynamische Städte. Besonders wichtig waren die italienischen Handelsstädte. Venedig, Genua und Florenz entwickelten weitreichende Handelsverbindungen, komplexe Finanzgeschäfte und leistungsfähige kaufmännische Institutionen. Auch die Städte der Hanse im Norden Europas wurden zu wichtigen Handelszentren. Die Stadtgesellschaft unterschied sich in mancher Hinsicht von der traditionellen feudalen Gesellschaft. Kaufleute, Handwerker und Bankiers entwickelten eigene Interessen und konnten unter bestimmten Bedingungen politische Macht gewinnen.
 
 ### **Die Entstehung selbstständiger Städte**
@@ -467,12 +419,6 @@ Wirtschaftshistorische Untersuchungen sehen in der Verbindung von politischer Fr
 
 ## **12. Der Atlantikhandel und der Beginn der globalen europäischen Expansion**
 
-[A Caravela Portuguesa - PORTUGALd'antigamente](https://images.openai.com/static-rsc-4/bP_EkCudfkZ3cEw4f1XtEMHDZDpckOkyPFqcold7reg_Yc5VHB0wBYVhh3bMZ4NrlO8fMZ1RxZj3lBZQRtBKmzWOI2mtY13_3xsNGvSKKOshrZ32fklOJ8XKmF-Z4s1emb46tTCLvucLlzTkl6WZZbCzhXWLSgW7mzeuOkBw1T4?purpose=inline)
-
-[Galeón del Pacífico – Enciclopedia Guerrerense](https://images.openai.com/static-rsc-4/pRa43kW-OSDkFW0n3gnObHkHPxhL_GrwCpb-lV6YoKxTBiTTXoZeFiyNz2qRCVmm5MAX72PbE-M5cghEMPSama6gLjo-QOy48g-M2d1Ot-BEr9437gpCOj10XiueDri2xsJIrd6bprngxQqOivDcS_xTTg_x3FuOMkSZb5Qy03g?purpose=inline)
-
-[The Return to Amsterdam of the Second Expedition to the East Indies, Hendrik Cornelisz. Vroom, 1599 - Rijksmuseum | East indies, Dutch golden age, Dutch still life](https://images.openai.com/static-rsc-4/iQbevGJFbzVe90ej5AarGw2lMnuYmaegAe5_QBMObRCfYsw5dJc29F01JlynmQibnSWVqiHSP3NM5_XPaFV_rOoACWbRpnRxWmDvPzslhpA-kXi9yFjAmxdlZokU52bxdqM7G9xXDOr_ENlHiWzoZkF7w65Lu4BqhrWnCmMJRUw?purpose=inline)
-
 Mit den portugiesischen und spanischen Entdeckungsfahrten begann ab dem späten 15. Jahrhundert eine neue Phase der Weltgeschichte. Die europäischen Mächte erschlossen zunehmend direkte Seewege nach Afrika, Asien und Amerika. Die Entdeckung Amerikas durch die Expedition des Kolumbus 1492 war ein Wendepunkt. Portugal etablierte Handelsstützpunkte entlang der afrikanischen Küsten und im Indischen Ozean. Spanien eroberte große Gebiete in Mittel- und Südamerika. Später folgten die Niederlande, England und Frankreich. Diese Expansion beruhte auf mehreren Faktoren:
 
 - Verbesserter Navigationstechnik.
@@ -494,12 +440,6 @@ Eine einflussreiche Untersuchung von Daron Acemoglu, Simon Johnson und James Rob
 # **Teil VII – Protestantismus, Wissenschaft und wirtschaftliche Dynamik im Norden Europas**
 
 ## **13. Warum wurden England und die Niederlande zu führenden Mächten?**
-
-[File:Jacobus Storck - A View of Amsterdam, with the Oude Schans Canal and the Montelbaans Tower NTI DYP 453765-001.jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/BB3RAi3Unw9MYKEsZ9R3vxmxQmqX3PshALPEvYVWsKhrsoc7q4IrU3UJcXKKA5TuU8h4rkKKw_NXp48nHLgytWMDfwZuOzHCOMm8Wlju7C7k8YRasLOpJzHO_BMlwSkH8bsjN9JIYLgXDIBDfWN_FKWuxxSl6NOeIgE0AVQybww?purpose=inline)
-
-[London brenner!](https://images.openai.com/static-rsc-4/dyZIOrQScEmzVMwMTCVR8P5mTMEDXSyZ0Ex6zE8A4DQnE1VAeTu_qmvTGlp741qKRGJitgA5orUT7tHF5B7kZniySRYedOdoHHHv4eAtz1N9T-2HATHY5Ay5AxI8gmIYiAsymq_xQtHOEFzBt5_-WBWKpKp4Enw0OV8c6JPRn0A?purpose=inline)
-
-[File:Royal Society, Crane Court, off Fleet Street, London; a meet Wellcome V0013122.jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/dlqxpJtm3oWN2Ctt72wzY3G3S2jhD6Lg7b0OxQ1OKOh05OHDKUMAUHaDjIopWqb_RnSYW_d6w9_xE4f2M0QvWYo89ljnNjcYycudu6X2l-INwJDUqyztvUif2Nq09Xm7upNRpjhhzgIWAPH11MwrXo-7F7UwJM9eVC9mGguVvOY?purpose=inline)
 
 Wenn man die europäische Geschichte zwischen 1600 und 1800 betrachtet, fällt eine Verschiebung des wirtschaftlichen und wissenschaftlichen Schwerpunkts auf. Während im Mittelalter vor allem italienische Städte wichtige wirtschaftliche Zentren gewesen waren, gewannen nun die Niederlande und England zunehmend an Bedeutung. Beide Länder waren stark protestantisch geprägt. Die Niederländische Republik entwickelte sich im 17. Jahrhundert zu einer der führenden Handels- und Finanzmächte der Welt.
 
@@ -539,12 +479,6 @@ Er war ein Bestandteil dieser gesellschaftlichen Entwicklung. Die protestantisch
 # **Teil VIII – Der militärische Aufstieg Europas**
 
 ## **14. Warum wurde Europa militärisch so überlegen?**
-
-[File:English Ships and the Spanish Armada, August 1588 RMG BHC0262.jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/_wC-HzbEEdI9E9G5Gr8_lv47-677fNKY_Xh6H9uiMnzKWw48bG8oy8wvxuo2D126GztjxoEwfuWo0qN0dpGAkX_Sraiv-SkyymLp7nUvTU6EESIEoGsIyMaEXxL95ST2jtgv0o1ZJNh5n3oN0b9H4YEe6iN-QTkNKV22YEH24dE?purpose=inline)
-
-[Steam Community :: Guide :: Line Infantry: Making the most of them](https://images.openai.com/static-rsc-4/d5ZeDN8iACocveBSGLuoW8OCbCpwne3RkMa9ZqvM7gTmnQ80O9RrPvB1MtuvZQ_WWCSsPW2gTSMfpyw00JwDs7ZhapFfSZUPfJQGiq3RSb6FYh19p_R0-MACG_cbMvI9tuqAWPwAOek4NfxfEDkjSTDcCiYqEQyVdWnuIhUl3JY?purpose=inline)
-
-[HMS Queen Charlotte (1790) - Justapedia](https://images.openai.com/static-rsc-4/S5hlmHXAim7x00Q8A6zGjZ0nDpT4m321ZPyxcWdRDEOD7wpLwUOHXuLYcVQvZPaE0t5abV4o_GRl9EGCf81QY7Ha6JvZrtLNPMrRDAM36CUWP_E0X9Nu_ngYpfR-LVLPtoHgEErOqstnmHTFjrXpzbe2NuOqS0nZqOb-RX3mQEo?purpose=inline)
 
 Der europäische Aufstieg war nicht nur eine Geschichte von Philosophie, Wissenschaft und wirtschaftlichem Wohlstand. Er war ebenso eine Geschichte militärischer Macht. Zwischen dem 15. und 19. Jahrhundert entwickelten europäische Staaten militärische Fähigkeiten, mit denen sie schließlich große Teile der Welt unterwerfen oder politisch dominieren konnten. Wie kam es dazu? Hier spielen Religion und Protestantismus eine deutlich geringere Rolle als bei Bildung und bestimmten kulturellen Entwicklungen. Die wichtigsten Ursachen lagen in der politischen Konkurrenz, der Finanzierung von Kriegen, technischen Innovationen und der Organisation staatlicher Macht.
 
@@ -598,12 +532,6 @@ Die Entwicklung der europäischen Seemacht war nicht primär eine Folge christli
 # **Teil IX – Das Christentum, die Philosophie und die Entstehung der Aufklärung**
 
 ## **16. Wie entwickelte sich aus der christlichen Geisteswelt die europäische Aufklärung?**
-
-[Le salon de Madame Geoffrin | Lelivrescolaire.fr](https://images.openai.com/static-rsc-4/EPx23SVG2qnw13f8Vjdp-aqvUrF9vnmj3bLgrhjyiY-i-JZbGjcC1u7VKUTh7OwWYkiphFkuWmLlmEwauLsPIMCP5hilz-Hj7gVewLP4vIj-8feev3ZGtX8n_Njn3HgRbyz1pU3h373rxwpuC9CJaCpiI5_NQKe7VZU95iAfP5g?purpose=inline)
-
-[A ética de Kant: o imperativo categórico - A Mente é Maravilhosa](https://images.openai.com/static-rsc-4/5ZZ3qAghqG39UmZPGYQeHsO3UY4mfgr71bxocCP08i3P6EkXY6NgkFutcyWYHD-O66LeHFQFvF7tp-xSrIHNVy-wszB9sib0hsULlOMeazoErLImY1ePlgx4h5nx7Y8_EgX-TpG420sbTxxGcfq6Tvia3iz1g69dobkjTtwt7bw?purpose=inline)
-
-[Wolter – gwiazda filozofii i hipokryta - Historia - PR24.PL](https://images.openai.com/static-rsc-4/iDAcJ66L18FQEx8ZpSEriHBFyGWFDx4ANV0AlvN95aVwfjHHEQQIVTZaW1_U0cCamAh1S3JJ1mmDHIbiJ9JvC8unNZoA9uyRfWX25N0r_VOsJHHCcxARz4j-kEF_AmGTpPQeRtaLpWYztdMmCKC_InExABafHIVZdij23IwE_II?purpose=inline)
 
 Eine der interessantesten historischen Entwicklungen ist, dass die europäische Aufklärung ausgerechnet in einer Zivilisation entstand, deren geistige und institutionelle Grundlagen über Jahrhunderte vom Christentum geprägt worden waren. Die Aufklärung entwickelte sich im 17. und 18. Jahrhundert. Sie stellte zunehmend die Frage, ob menschliche Vernunft in der Lage sei, die Welt ohne die verbindliche Autorität traditioneller religiöser und politischer Institutionen zu verstehen. Das war eine tiefgreifende Veränderung.
 
@@ -687,12 +615,6 @@ Die Erklärung der Menschen- und Bürgerrechte von 1789 formulierte universelle 
 
 ## **18. Die große Divergenz: Warum entwickelte sich Europa anders als China, Indien und die islamische Welt?**
 
-[新科目「歴史総合」を読む 1-2-1. 18世紀の東アジア｜みんなの世界史](https://images.openai.com/static-rsc-4/lycBmIprZqBC504QildKJ57RfyqO9D0WlBkvmSjb3YI9j3akw6eN2TvAtI_pMSnWKCyp7j8uoDpXwAFzKyNeE4ganrO-1fe_5tlXdJfkZyjPDD1aaqujh3GxLt63nvdhKqCzSNAzFg7VSMvAN5hyCvcaQkSEGD6ZaIZ7MbxXQj4?purpose=inline)
-
-[Naqsha Rauza-i-Taj Mahal](https://images.openai.com/static-rsc-4/TGHQj2gVteMl7rE8dYtiKsz_CotaCl3SrtTjK90ZD1o98VbUFNStYQLrEFMgzZU1jE78wKX_vkvF049QbQsE8Me3Glo-S_zFHJBV8Uh0bkTwnR0tzwtEuQmBlBIjc6mkOL7CYKVCX26qPhrMiHDeTH3bbx2CksJx8vmB7aiVyio?purpose=inline)
-
-[Interior of 18th Century English Textile Mill](https://images.openai.com/static-rsc-4/XAkPx_9AMVTkC2mlCvQnTLdWwHIlhKKDKbUNxkDCAqzPgv72HKE_DGhYfCEIBGmdZaobGGuERv2VL3c9ZPwdxM7DDhHyq01L0Wzd16QlRLfPXFv312Q768YaNow-1PVJnEJSUxMITgiqxOxH7UAaEQzXkMWSKfNEvQcB4beJcS1rqqodttaCLkgvKbOSSPYi?purpose=inline)
-
 Wir müssen nun eine besonders wichtige Frage stellen. Wenn das Christentum tatsächlich so bedeutend für den europäischen Aufstieg war, warum entwickelten sich andere hochentwickelte Zivilisationen nicht auf ähnliche Weise? China verfügte über eine lange Tradition staatlicher Verwaltung, technischer Innovation und wissenschaftlicher Leistungen. Die islamische Welt hatte über Jahrhunderte bedeutende wissenschaftliche und philosophische Zentren hervorgebracht. Indien verfügte über hochentwickelte Mathematik, Handelssysteme und eine lange Tradition handwerklicher Produktion.
 
 Warum begann ausgerechnet in Europa die industrielle Revolution? Die Wirtschaftshistoriker bezeichnen die langfristige wirtschaftliche Auseinanderentwicklung zwischen Europa und anderen Weltregionen als *Great Divergence*, also große Divergenz. Die Ursachen sind umstritten. Es gibt mehrere wichtige Erklärungsansätze.
@@ -732,12 +654,6 @@ Es gibt keinen vollständigen wissenschaftlichen Konsens darüber, wann genau Eu
 # **Teil XI – Die dunkle Seite der christlich geprägten europäischen Expansion**
 
 ## **19. Christentum und Kolonialismus: Zivilisierungsanspruch und Gewalt**
-
-[To Have Traveled So Far: The Provenance and History of the Kislak Encounter Paintings | Worlds Revealed](https://images.openai.com/static-rsc-4/S1l5uAwlY39PqRQdqdUwOko4z7QqGFNCZVFHSRxOgUx-ev_gYA6Lxe7tGyGqp31Pa_S5GLEstW0_34aV0TVbBKmiPgRag96vdZPw6-DyIb8vQBEb0I2K-1SrqLg9DTHXxWXIRh-QHf6dIhGYER8PIMUpLM2CofUvf-YNOIsbvWk?purpose=inline)
-
-[\*The Arrival of the Portuguese in India: The Narrative of the Conquest of Goa | by Ch Dawood | Medium](https://images.openai.com/static-rsc-4/jfIfiDvlM0W7mLlQwwqy35VtvOodWml8X6M6Sl1Eez7yG2hKFVDw_gpoEdomZMOl-ouNojtKmxdEDcmCO-yHkln0jDZNKlCrx_OrE6oXcVlue4n7K1EvJx2OxPFkEQb-U637cmalT8Ovhagy5NpZ5crWQbRWr1-ry5CGEgr2Kkc?purpose=inline)
-
-[File:Overseas Empires of European Powers, January 1914, H. G. Wells' Outline of History, page 529.jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/T2ITZCSgrlH4VaRWZ-_uayPzREij5s92OTdtUwHlLCwwwKvPLoS32u3hoJUKDVHtd0NkMlhvyWD9bSEEZyA1eu4WwXafp0biGGRME_W7YDJCW1EyxOUlxKgT_7BCCx1LjOwz_HjImpTKeJ77eWTdGri65u2DAkB8b2GB5sdSHGc?purpose=inline)
 
 Eine ernsthafte Betrachtung des europäischen Aufstiegs darf seine zerstörerischen Seiten nicht ausblenden. Die europäischen Mächte verstanden ihre Expansion häufig auch als religiöse und zivilisatorische Mission. Sie wollten das Christentum verbreiten und betrachteten ihre eigene Kultur oft als überlegen. Das konnte mit einer Vorstellung verbunden sein, andere Gesellschaften seien rückständig und müssten von europäischen Mächten beherrscht werden. Die Folgen waren teilweise katastrophal. Die Eroberung Amerikas führte zur Zerstörung großer indigener Reiche und Gesellschaften. Europäische Kolonialmächte errichteten Herrschaftssysteme, die auf wirtschaftlicher Ausbeutung und politischer Unterwerfung beruhten. Der transatlantische Sklavenhandel verschleppte Millionen Menschen aus Afrika.
 
@@ -920,31 +836,21 @@ Das ist keine einfache Erfolgsgeschichte des Christentums. Es ist eine Geschicht
 
 Wer diese Zusammenhänge vertiefen möchte, sollte nicht nur religiöse oder philosophische Geschichtsdarstellungen lesen, sondern auch Wirtschaftsgeschichte, Wissenschaftsgeschichte und politische Ideengeschichte miteinander verbinden.
 
-[The Protestant Ethic and the Spirit of Capitalism by Max Weber: Translated and updated by Stephen Kalberg by Weber, Max (2011) Paperback by Max Weber | Goodreads](https://images.openai.com/static-rsc-4/wQxVmfwTUlHIbTgG8_lTrRChRBRmyXwEi_aa1ULtA4wLf2Q672lX_Owhu6C1IIr9duILwgF9lMkMyxUqCNkGTWtaiZyAhPXbJPp-3w9DGikIK7jlb7r2rHld_9OjPtL9NbQztrMqypytF3bv6d4sAUwyyjTe7lrpY42rj1imqBQ?purpose=inline)
-
 **Die protestantische Ethik und der Geist des Kapitalismus – Max Weber**
 
 Der Klassiker zur Frage, wie religiöse Vorstellungen wirtschaftliches Verhalten beeinflussen können. Unbedingt lesen, auch wenn man Webers These kritisch beurteilt.
-
-[The Rise Of The Western World: A New Economic History Book By Douglass C North,robert Paul Thomas, ('tp') | Indigo](https://images.openai.com/static-rsc-4/LUsoeO0AIb749mxmUbz5JU8omtPgfRJ2EI5M4TqpJtQcvjYrR5bs7FmpUfZru3UDe9p2Exv9kNbVFYo6KZ-WCcABL5ZeSiabczBhg39ITVouUkivx2oOrPidnN2ZxdKHZcgNcKVlcnX3iiMxH6VNrNrA5qCkzfjgVgYd_jn_0dM?purpose=inline)
 
 **The Rise of the Western World – Douglass North und Robert Thomas**
 
 Eine institutionenökonomische Erklärung des europäischen Aufstiegs. Besonders interessant für die Rolle von Eigentumsrechten, Märkten und politischen Institutionen.
 
-[The Great Divergence...](https://images.openai.com/static-rsc-4/Glt68hdg1iWvu2A7MCgrZrAhWJrrb2-qDSKBQ5vZFyPAuHIisDMPCCtZkIVRqXet3i_JaT17uYnOv9PC_28kTUbKnVf58CPOzolbeuQUrbKx2ZWDPyhTek4EE1ZBF32rJ6c4Addg4oZpuuJGQXD7EKIwUfZ3pCdVgleW9GM1DSw?purpose=inline)
-
 **The Great Divergence – Kenneth Pomeranz**
 
 Eine wichtige Gegenposition zu einfachen Erzählungen über die europäische Überlegenheit. Untersucht die wirtschaftlichen Unterschiede zwischen Europa und China.
 
-[Review: The Wealth and Poverty of Nations by David Landes — Usman Khan](https://images.openai.com/static-rsc-4/NnVOerPpOZ08f59H873U86ayvCbUnj8BViTTTUObdNgrhnnch6X8IrIaet7ZBcCtt65az5y95Duy4HWDRGv3j1j3xy5Mh0HIWS779j9t0YFBivxlyJgZtEnmc_I2r3a9KC9qTbx6c6wN6IR8J9Z6kY3lnf3XC8BidemcwJIkdSE?purpose=inline)
-
 **The Wealth and Poverty of Nations – David Landes**
 
 Eine umfassende Untersuchung kultureller, technischer und wirtschaftlicher Ursachen der europäischen Industrialisierung.
-
-[The Scientific Revolution, Shapin](https://images.openai.com/static-rsc-4/rmg1pWJzm7zzrMFWd-ahN28YwU4cRbtdHQv-QjKU-QoWdYA0iS8jiNSIHXDHc7LSHgzqCmYCKKbUkc2UOwvpE6L5vmbrPKRGLkUUkG8zwehSBj4RK6cDyJ8ynjOtCdqZidh3soSXsSzjGxcW_NH5xOr2k5R4EsjiXVztstisNMg?purpose=inline)
 
 **The Scientific Revolution – Steven Shapin**
 

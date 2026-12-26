@@ -12,7 +12,7 @@ von: 200
 bis: 800
 region: ["Europa", "Afrika", "Asien"]
 related: ["rom"]
-updated: 2026-12-25
+updated: 2026-12-26
 erschienen: 2026-12-25T12:36:35+01:00
 zeit: "Vom Römischen Reich zum mittelalterlichen Europa, ca. 200–800"
 fragen:
@@ -82,15 +82,7 @@ stationen:
 
 *Wie eine Weltmacht zerfiel, was mit ihren Menschen geschah und wie aus den Trümmern des Römischen Reiches das mittelalterliche Europa entstand.*
 
-[Fall of the Western Roman Empire - Legio X Fretensis](https://images.openai.com/static-rsc-4/i-GG-jV3fUO-bJlDWPpM5Ryy9HiOqo-eeRa9b5jGLmaRmM-xGtR_bCFE3EY6CVDvvt5r_7rUcHcYNhyz-u7OGGBDFVnZZA6lDMx-lbxqohGyoF4OuUOkBwv7qDjczHOoWfO7ZOHv9XO9vo4flx6BmeMqDrMm-gwV2dKveeUJgiQ?purpose=inline)
-
-[Ancient Europe Worksheets & Facts | Geography, History, Development](https://images.openai.com/static-rsc-4/clHKp511YqMAddxF_f7nxzQMfVwpcXZxGev5Ad8p0baEdCZ7alYP_TUo2UFB9_zkQJuHEOR8RvYfxaY0pdyfX1XAmuhgAafZk8w7PKXbJa5ZrcGl1TUoGbjHwsHmbYIw4i8QA1wv7AYr68u6BLmIg-jnaAl2jqzEMJnhkdtP8ZE?purpose=inline)
-
-[Who was Charlemagne, the Carolingian Emperor of Europe? | Live Science](https://images.openai.com/static-rsc-4/9WijBSMNwtQf2fepEa_DCUo88apbak9nN0J9crPY2Ig37kvMXEp6xfHSvd51xvXfqMdKRPimuHRUpmw6FzQVNvVXSD2fjBWNKwsWxhjmZWVsTY2fHR6guvxg_2nkiC5LeI4MMNMxFffezyjEdGvLdBoF7TdosZHzaSAsbZ0Y-_Q?purpose=inline)
-
-[Take a romp through Ancient Rome’s great buildings with this handy (almost) pocket-sized book - The Art Newspaper - International art news and events](https://images.openai.com/static-rsc-4/WWliDDV5AjgJc7wWrLTfigYtUvXxPwAoOZrkdtqYVwUaVWQOA7xJLqbib3yfcPkZ0equyKP09RohgS0h37hU34KXCcVutOFPDxpCfI-Gb0SUtvtbD_zmgfbyQ9QCoSM17eFX4ChOZP82tFUhyxOVl6binXgS69AufU9itokEg6Y?purpose=inline)
-
-11 Manche historischen Ereignisse markieren mehr als das Ende eines Reiches: Sie stehen für den Untergang einer ganzen Welt. Der Untergang des Weströmischen Reiches gehört dazu. Er war eine jener gewaltigen Zeitenwenden, in denen Menschen erleben mussten, dass die politische, wirtschaftliche und gesellschaftliche Ordnung, die sie für selbstverständlich gehalten hatten, plötzlich nicht mehr funktionierte.
+Manche historischen Ereignisse markieren mehr als das Ende eines Reiches: Sie stehen für den Untergang einer ganzen Welt. Der Untergang des Weströmischen Reiches gehört dazu. Er war eine jener gewaltigen Zeitenwenden, in denen Menschen erleben mussten, dass die politische, wirtschaftliche und gesellschaftliche Ordnung, die sie für selbstverständlich gehalten hatten, plötzlich nicht mehr funktionierte.
 
 Stellen wir uns einen Menschen vor, der um das Jahr 200 in einer römischen Provinz zur Welt kam. Er konnte in einer Welt aufwachsen, die von Britannien bis nach Ägypten, von Spanien bis an den Euphrat durch ein gemeinsames politisches System verbunden war. Es gab Kaiser, Provinzverwaltungen, Straßen, Häfen, Städte, Gerichte, Steuern, Münzen, Garnisonen und eine gemeinsame politische Vorstellung davon, was es bedeutete, zum Römischen Reich zu gehören.
 
@@ -121,8 +113,6 @@ Diese Säulen waren voneinander abhängig. Die Armee brauchte Steuereinnahmen. D
 
 ## **2. Die erste große Erschütterung: Die Reichskrise des dritten Jahrhunderts**
 
-[13. Lesson on Ancient Rome: The Crisis of the Third Century](https://images.openai.com/static-rsc-4/ILQP2Uy-UB4U2IHPsjoE1OUwP_S-dHSYTKRKIB1cKcmO2Zj3R6D3p9b0tXeIeEtyX-heIi-D7uWwLhuAojVPWiI6Q3XqtqzPheIlnZmMa69v7jFqJgsR2-kF9HET_sLOhCaIuvgVX4JRoaX5c8vIO822qobJPctlCiAfbfEg66g?purpose=inline)
-
 Schon lange vor dem endgültigen Ende geriet Rom in eine existenzielle Krise. Zwischen 235 und 284 n. Chr. erlebte das Reich eine Phase, die Historiker als Reichskrise des dritten Jahrhunderts bezeichnen. In weniger als fünfzig Jahren gab es eine Vielzahl von Kaisern und Gegenkaisern. Viele Herrscher verdankten ihre Macht nicht einer anerkannten Nachfolgeregelung, sondern der Unterstützung ihrer Truppen. Die Armee entwickelte sich zunehmend zu einer politischen Macht, die Kaiser einsetzte und wieder beseitigte. Die Folgen waren erheblich.
 
 **Die politische Instabilität führte zu wirtschaftlicher Instabilität.**
@@ -138,8 +128,6 @@ Besonders bemerkenswert ist, dass das Reich zeitweise tatsächlich auseinanderzu
 
 ### **Die Reformen von Diokletian**
 
-[File:Marble portrait of Roman Emperor Diocletian.jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/zfiYfslfigYVopJeCPJaQGYBj5w2GbEYPK_VsTcpwX3W5E-8w81amRztvzztpj40JRyDOdZPtUA47_i46oJexkqP9ohr6WE3UgPksYPVhqD3eGq5rM9_SFf4c1sjhcdsY-uLINejPrL8L_liKrl2VwhWG4KA5xpl1jpM1-S9jGM?purpose=inline)
-
 Mit Diokletian begann 284 eine umfassende Neuorganisation. Er erkannte, dass ein einzelner Kaiser ein so gewaltiges Reich kaum noch wirksam regieren konnte. Deshalb führte er die Tetrarchie ein: eine Herrschaft von vier Kaisern, zwei ranghöheren Augusti und zwei nachgeordneten Caesares. Das System sollte die Regierungsfähigkeit verbessern, die Nachfolge ordnen und die militärische Reaktion auf Bedrohungen beschleunigen. Weitere Reformen betrafen:
 
 - die Aufteilung großer Provinzen in kleinere Verwaltungseinheiten;
@@ -151,8 +139,6 @@ Mit Diokletian begann 284 eine umfassende Neuorganisation. Er erkannte, dass ein
 Das Reich wurde dadurch wieder handlungsfähig. Allerdings hatte die Stabilisierung ihren Preis. Die Verwaltung wurde größer und teurer. Die Steuerlast nahm zu. Die Gesellschaft wurde stärker reguliert. Die militärischen und bürokratischen Anforderungen an die Bevölkerung stiegen. Es entstand ein spätantiker Staat, der wesentlich zentralisierter und durchorganisierter war als das frühere Kaiserreich.
 
 ### **Konstantin und die neue Welt**
-
-[Colossal Statue Of Constantine I - All You SHOULD Know Before Going 2026 (with Reviews)](https://images.openai.com/static-rsc-4/efaTjlkdcSCOKFNM09uGL6TxHXPGSc_e1Vdsn0pm80ScTN3rtwJBpoC8YHwXl72U_S0DweGtgraE_PxzmCWz7puc0pU6eZDNvLkn9kvcqvjwoyvR57SazokouUen9i1Cb7BSgC3yQJfhIEApZ6AW1aEzlB4r7ETAVsnpwQKjadU?purpose=inline)
 
 Unter Konstantin dem Großen folgte eine weitere fundamentale Veränderung. Im Jahr 313 wurde mit der Mailänder Vereinbarung die Religionsausübung der Christen rechtlich ermöglicht. Konstantin begünstigte das Christentum und machte es zu einem wichtigen Bestandteil der imperialen Ordnung. Im Jahr 330 wurde Konstantinopel als neue kaiserliche Hauptstadt eingeweiht. Diese Entscheidung hatte weitreichendere Folgen als bloße Symbolik.
 
@@ -184,8 +170,6 @@ Ein besonders wichtiger Akteur war Stilicho. Er war germanischer Abstammung, abe
 
 ## **5. 376: Die Goten überschreiten die Donau**
 
-[Les racines de l’Europe : Des Goths à la nation gothique, les origines de l’idée de nation en Occident du Ve au VIIe siècle | Theatrum Belli](https://images.openai.com/static-rsc-4/93QmLs4v2M06Y6vFbB3emEIWp9moOdR0s3u_ZpH9SkiPEEdZYragWBiSomL8fdxptI41eiUVnEsM6d1MGwnTeL8okEmy0Deemw1x-6HUMuPkMizVckqsGq-hxiyMthz2mPNiBHFjZWk9MOt9GeuCMdHDzrKx2ikphfoqHH8-re8?purpose=inline)
-
 Ein entscheidender Wendepunkt ereignete sich 376. Die Hunnen hatten in den Jahrzehnten zuvor die Machtverhältnisse in Osteuropa verändert. Sie drängten andere Gruppen nach Westen und lösten Wanderungsbewegungen aus. Eine große Gruppe von Goten suchte deshalb Zuflucht innerhalb der römischen Reichsgrenzen. Die Römer gestatteten ihnen den Grenzübertritt. Sie sollten aufgenommen, versorgt und in die römische Ordnung integriert werden. Doch die Organisation dieser Aufnahme scheiterte auf katastrophale Weise.
 
 Römische Amtsträger behandelten die Flüchtlinge teilweise ausbeuterisch. Es kam zu Korruption, Hunger und Misshandlungen. Die Goten erhoben sich gegen die römische Herrschaft. Im Jahr 378 erlitt das römische Heer bei Adrianopel eine schwere Niederlage. Kaiser Valens fiel. Die Schlacht war nicht das Ende Roms, aber sie zeigte, dass das Reich seine militärischen und politischen Probleme nicht mehr einfach durch traditionelle Methoden lösen konnte.
@@ -195,8 +179,6 @@ Im Jahr 382 kam es zu einer Vereinbarung, die den Goten eine Ansiedlung innerhal
 ## **6. 395: Die dauerhafte Teilung**
 
 Als Kaiser Theodosius I. im Jahr 395 starb, übernahmen seine Söhne die Herrschaft über die beiden Reichsteile. Arcadius regierte im Osten, Honorius im Westen. Dabei ist eine Einschränkung wichtig: Die Verwaltung war schon zuvor mehrfach zwischen verschiedenen Kaisern aufgeteilt worden. Die Teilung von 395 war also nicht die plötzliche Erfindung zweier unabhängiger Staaten. Aber sie verfestigte die politische Trennung.
-
-[Western & Eastern Roman Empire, 395 CE - World History Encyclopedia](https://images.openai.com/static-rsc-4/YBMhta1RoKas7oEYd32hZGep5gY5SR1IkqbiGL49HtlGshpUrxC3ihPsyxnvuaybATBwa3VWOD1KFHm3MShmOq4DwUlXjJf2R7DD6XUPboQygMbhEVyJwfbA3u-jmh7w8NvTx92fAViTW3-fX6IM6dvPpf22DbDpxt1QbKkKJ2w?purpose=inline)
 
 Von nun an entwickelten sich die beiden Reichshälften zunehmend unterschiedlich. Der Osten konnte seine Ressourcen besser mobilisieren und seine Hauptstadt verteidigen. Der Westen musste dagegen immer häufiger mit knappen Mitteln, regionalen Machtkämpfen und militärischen Notlösungen umgehen. Die beiden Kaiserhöfe verfolgten zudem nicht immer dieselben Interessen. Manchmal unterstützte der Osten den Westen, manchmal versuchten beide Seiten, ihre eigenen Probleme auf Kosten des anderen zu lösen. Die politische Einheit Roms war damit nicht mehr selbstverständlich.
 
@@ -208,8 +190,6 @@ Ein weiteres Problem entstand in Britannien. Dort erhoben die Truppen mehrere Ge
 
 ## **8. 410: Die Plünderung Roms**
 
-[Las migraciones y los romanos](https://images.openai.com/static-rsc-4/-xvi7rDIP06Ku6V-o1Z2Bgs7JcaQtq0lnHbDyAWPqhrCKuWWUnFb4ay4fAzW1A_MkaZLfK-0-pkG0228eh0XSLG9i58_86Dh6OrcrV7kVsjQt7GnInKRemXB5VcRl6O2-YYDkqWM6Agn0UqXD6GI3FU-ZYV_lfQfzahHuCZL_nE?purpose=inline)
-
 Im Jahr 410 geschah etwas, das sich die Menschen der antiken Welt kaum hatten vorstellen können. Rom wurde von den Westgoten unter Alarich geplündert. Die Stadt war seit Jahrhunderten das Symbol imperialer Macht. Auch wenn sie längst nicht mehr der eigentliche Regierungssitz war, besaß sie eine enorme symbolische Bedeutung. Seit der gallischen Plünderung im Jahr 390 v. Chr. war Rom nicht mehr von einer fremden Macht eingenommen worden.
 
 Nun geschah es erneut. Die Plünderung war nicht das Ende der Stadt. Sie wurde auch nicht vollständig zerstört. Aber sie erschütterte das Selbstverständnis der römischen Welt. Der Kirchenvater Hieronymus schrieb erschüttert über das Ereignis. Augustinus verfasste später sein monumentales Werk *De civitate Dei*, den Gottesstaat, teilweise vor dem Hintergrund dieser Katastrophe.
@@ -217,8 +197,6 @@ Nun geschah es erneut. Die Plünderung war nicht das Ende der Stadt. Sie wurde a
 Die politische Krise wurde damit zugleich zu einer geistigen Krise. Wenn Rom fallen konnte, was bedeutete das für die Vorstellung einer ewigen Weltordnung? Und wenn das Reich, das sich selbst als von göttlicher Vorsehung getragen verstanden hatte, zerbrechen konnte, musste dann nicht auch die gesamte bisherige Geschichtsdeutung hinterfragt werden?
 
 ## **9. 439: Der Verlust Nordafrikas**
-
-[Geiserich: Vierzehn Tage lang plünderten die Vandalen Rom - WELT](https://images.openai.com/static-rsc-4/9H3Dq4FJ8iEqWsbiAQ1roePGG_DxEGWcUsAoIcqxgDc_ERHFZvGsu9Q-yfy6nMq1T5YfW0JyKQ4WevLpXZy0DEUOyBW73nRbpOTexwYUR2P6BEuNPieZeAIa_n3lnTWGKsnDKl0cEw96V3V-IOqM7o6V024aRr21agHlRc7oA-g?purpose=inline)
 
 Die Eroberung Karthagos durch die Vandalen im Jahr 439 war möglicherweise noch folgenreicher als die Plünderung Roms. Die Vandalen hatten sich von Spanien aus nach Nordafrika bewegt und dort ein eigenes Reich aufgebaut. Mit Karthago verloren die Westromer eine wirtschaftlich entscheidende Provinz. Die Folgen waren weitreichend:
 
@@ -235,8 +213,6 @@ Damit wurde aus der politischen Krise eine fiskalische Krise, die sich kaum noch
 Im Jahr 455 wurde Rom erneut geplündert, diesmal durch die Vandalen unter Geiserich. Der Verlust Nordafrikas und die Schwäche der kaiserlichen Regierung hatten die Stadt zunehmend schutzlos gemacht. Die politische Autorität des Kaisers war inzwischen weitgehend von den militärischen Machthabern abhängig. Kaiser kamen und gingen. Heermeister und regionale Kommandeure bestimmten zunehmend die tatsächlichen Entscheidungen. Die römische Staatlichkeit existierte noch, aber sie verlor ihre Substanz.
 
 ## **11. 476: Das Ende des weströmischen Kaisertums**
-
-[Rome Didn't Fall When You Think It Did](https://images.openai.com/static-rsc-4/DIImhYyU4edh39N6JytK2hm6jVcmyq1P8FXrSI37jcL7eUG7hjQWlwAu2v2WqoSPrznaF9h8RpyCjxFsW57w30D3hgfcUwnj-uqbwxNfVhjgvfKpe2LnI20MYQxZoILJAukoN7Pwzx2uCRv2oaYqIcPoikSWUUSBETixdFVILz0?purpose=inline)
 
 Im Jahr 476 setzte der germanische Heerführer Odoaker den letzten weströmischen Kaiser ab. Dieser hieß Romulus Augustulus. Sein Name war beinahe symbolisch: Romulus erinnerte an den legendären Gründer Roms, Augustus an den ersten Kaiser. Der junge Herrscher wurde abgesetzt und erhielt vermutlich ein Landgut als Altersversorgung.
 
@@ -268,15 +244,7 @@ Ein Händler musste neue Risiken kalkulieren. Eine Reise, die früher durch röm
 
 ## **13. Die Städte: Vom Zentrum des römischen Lebens zum regionalen Machtort**
 
-[Die Porta Nigra - Trierer Original](https://images.openai.com/static-rsc-4/bRB_pewtXFBZiQrxE8kDTRpX_J-xLVmHzVeWRPZH9lWMVVu5NCsBRUWE84cntGJTV8fYonYveFMMh8ZYgvAeaV_ZPcSvNG6yBtxtJB4DyNg1gT94CuMcbeHvqXtDnYj-GxXqWKJegtyD-UvFSU1PJMdFpiFZNoGnuoCaAQUUzN8?purpose=inline)
-
-[I Fori Imperiali dal Medioevo ad oggi | sovraintendenzaroma](https://images.openai.com/static-rsc-4/590wGkGYEycfjxcZrjYsKrlo6w0_i2uh6cKKUTdFShUOjNuiUXN23XAcmPAQp17t4nist2qAn5mIKl0Iv7Nysip84qYIz3WxE8GMgd7eyGm45QR40SeZSiCHCdcTB9sKabOLi-SK9FGxEUXYCAKncAJQHFpgoi4MkbKXHyjDqE8?purpose=inline)
-
-[Byzantine churches and mosaics | History of Architecture Class Notes](https://images.openai.com/static-rsc-4/ZFOJ5gF0aUy-edj56d1SEifFGxRRK-hs8jVwXt9Rb-huKigM7SuH6wnRnppfIbttji0x7El5Yv2i-FQpyYMCg7BVyVbwhzFrOTcvm29LkU-pUVbX0_I51dK9_ePm24wp2FFf8zvnupXLeSnfT6C0yVfwVW1rDThrfd09-J_U_fE?purpose=inline)
-
-[Ernst Klett Verlag -  Lehrwerk Online -  - Schulbücher, Lehrmaterialien und Lernmaterialien](https://images.openai.com/static-rsc-4/jeMg75rMDrf5XzJnMx3ZTKWQ4O7F1VNAsWytyEEfasiKYFR4j5l74iPJfyYT5ITiqp5u85hMKkTUCipB77MzHCKDQpg8JFqGkDivAYXY8hRKy4xezs3EhGljKcDMDkaM0dUutTWeL0zjP2TVN_5hTaF2-fh-9c4_nD5gSkMZROU?purpose=inline)
-
-12 Die römische Stadt war viel mehr als eine Ansammlung von Häusern. Sie war ein politisches und wirtschaftliches Organisationszentrum. Hier saßen die lokalen Verwaltungsorgane. Hier fanden Märkte statt. Hier wurden öffentliche Gebäude errichtet, Gerichte abgehalten, Steuern organisiert und religiöse Feste gefeiert. Eine typische römische Stadt verfügte über:
+Die römische Stadt war viel mehr als eine Ansammlung von Häusern. Sie war ein politisches und wirtschaftliches Organisationszentrum. Hier saßen die lokalen Verwaltungsorgane. Hier fanden Märkte statt. Hier wurden öffentliche Gebäude errichtet, Gerichte abgehalten, Steuern organisiert und religiöse Feste gefeiert. Eine typische römische Stadt verfügte über:
 
 - ein Forum als politisches und gesellschaftliches Zentrum;
 - Thermen und öffentliche Badeanlagen;
@@ -296,21 +264,15 @@ Die Folge war in vielen westlichen Regionen ein deutlicher Rückgang städtische
 
 ### **Das Beispiel Trier**
 
-[Radtour auf dem Maare-Mosel-Radweg | Radweg-Reisen](https://images.openai.com/static-rsc-4/evD8BoGb_pYOhgItHKQTCxBLMOP_dJwWWcEW5a8SWDECbsyb8Wa7jDW3jjnccJjZqI4tu7K2_g92Pl95t8ku7xj_NfqpqS03n1vXokUUiOVKPoBZoKSB3qqpH1gjXA7y3cxcobj_eZlJgQ42DyO_zdDMXmKEfWCx5Gwes2RAQLg?purpose=inline)
-
 Besonders interessant ist Trier. Trier war in der Spätantike eine bedeutende Kaiserresidenz. Die Stadt verfügte über gewaltige öffentliche Gebäude und eine umfangreiche Infrastruktur. Die Porta Nigra, die Kaiserthermen und die Basilika zeugen noch heute von ihrer einstigen Bedeutung. Als die römische Herrschaft verschwand, wurde Trier nicht einfach aufgegeben. Die Stadt blieb ein regionales Zentrum. Allerdings veränderten sich ihre Funktionen. Die Kirche gewann an Bedeutung, die Bevölkerung und die wirtschaftliche Aktivität entwickelten sich anders als in der römischen Blütezeit. Aus einer imperialen Verwaltungsmetropole wurde schrittweise eine mittelalterliche Stadt mit religiöser und regionaler Bedeutung.
 
 ### **Das Beispiel Rom**
-
-[Ancient rome, the forum seen from the east](https://images.openai.com/static-rsc-4/mb2lYD-UyBi5z60pgPl-1bMeoHOAsBH1UU_m5XmWuvt5DEkVqje44eH7yG5Ql0rD6cRXEGtLG9xIK8Fcteg74McEyeDi_X3F2xO5yTM9hzrqEMZEuVFa8TuuL_d-DdPxhgFReQMjxcCGogpkl5u3i8wn8HA0mSUNFQEj7YVMjJh7AFke6OfDny_FiKdAQNAK?purpose=inline)
 
 Rom selbst verlor einen großen Teil seiner antiken Bevölkerung. Die Stadt war zuvor eine Millionenmetropole gewesen. Ihre Versorgung hing von einem gewaltigen Logistiksystem ab, das Getreide aus Nordafrika und anderen Regionen heranführte. Als diese Strukturen zusammenbrachen, wurde die Versorgung schwieriger. Die Bevölkerung schrumpfte erheblich. Teile der antiken Stadt wurden aufgegeben oder nur noch eingeschränkt genutzt. Die großen öffentlichen Einrichtungen verloren ihre ursprüngliche Funktion. Die Thermen wurden nicht mehr in der bisherigen Weise betrieben, monumentale Gebäude verfielen, und manche Gebiete verwandelten sich in landwirtschaftlich genutzte Flächen. Doch Rom blieb ein besonderer Ort.
 
 Der Papst und die römische Kirche entwickelten sich zu wichtigen Machtzentren. Die Stadt verlor ihre Stellung als Hauptstadt eines Weltreiches, gewann aber eine neue Bedeutung als religiöses Zentrum des lateinischen Christentums. Das ist eine der bemerkenswertesten Wendungen der europäischen Geschichte: Eine Institution, die innerhalb des römischen Reiches entstanden war, überlebte dessen westlichen Untergang und wurde später zu einer der wichtigsten politischen und kulturellen Mächte Europas.
 
 ## **14. Der Zusammenbruch der Handelswege und der Verlust wirtschaftlicher Verflechtung**
-
-[Ancient Mariners: Sailing the Roman Mediterranean | TheCollector](https://images.openai.com/static-rsc-4/Aw1mGjYG_ChDprUtLW-IbRfwVEAAk2k-RN9PMM-ICzfHXMOLauVlJQo0X_FFwy8v8OLjmGoz54rndkh9nyTn9TJQ1jRqzFgabbPvXBXatWOYwsiHPwIppI6_nFkfM5SQb_rakcJGehUMb3rRz7SApbLj9CJk8VgtDsG4zukb4HE?purpose=inline)
 
 Eine der größten Errungenschaften Roms war die wirtschaftliche Integration des Mittelmeerraumes. Das Mittelmeer war gewissermaßen eine römische Binnenwirtschaft. Zwischen Spanien, Gallien, Italien, Nordafrika, Griechenland, Kleinasien und Ägypten existierten umfangreiche Handelsverbindungen. Schiffe transportierten Getreide, Wein, Olivenöl, Keramik, Metalle, Glas und Luxusgüter. Straßen verbanden die Städte mit den Häfen und den militärischen Zentren.
 
@@ -332,15 +294,7 @@ Das römische Münzwesen blieb teilweise erhalten. Allerdings veränderten sich 
 
 ## **15. Das Schicksal der römischen Infrastruktur**
 
-[Three-tiered aqueduct Pont du Gard and natural park](https://images.openai.com/static-rsc-4/iLGYyG1cwDZLSZpJ46_9ZTugLMwNP4WTHU7P3Ve0K-m5CJMGBDR_HyPffE-Ckz_pVWAl_rAg0N4-bPa47HaOemPLtGgx9NlUCnYUWD_0-wl3skHu-abY2WBayglOLAcUaR7iWbEKT25Qdq35avxdh4R9U07Wby4EIvbjNiEvZNVIoFymuCGevTJSjp3Bv9JP?purpose=inline)
-
-[Via Appia Antica - The Roman Appian Way in Rome](https://images.openai.com/static-rsc-4/jWEj9jmAViqIAP6kd0-Zq7vtyxFBOZPa-Fp6WmBetmgZ1_VWw5ddXeago-1cuH8pjys3mLrm8dV-LKma03ZicaSo3seUPG6sLtOq62H4swyJRy8ed6WA4mEeLH9UoGoRSPiYFDea2mkNYmjXgsjLSVMqz-qNr_QwzCMuUojB2-I?purpose=inline)
-
-[The Roman baths at The Sanctuary of Apollo at the Kourion World Heritage Archaeological site near Limassol (Lemesos), Cyprus](https://images.openai.com/static-rsc-4/LOMWjx0q1LK3HCNcUAUBlNZ2hz3RLkNeLMAPvLsjvXU4Ts1nqc7eYnDqVxn0ef5Bvb5jTLaDfylANbFpLVaaMC3FZgmXeeeOiFR-x23wx90bU4vLCAdeKsdRbs5pk1RONcB9H3_N9pCXSXldIiV5DeKPqFhsCk06uqmU72sobkd9j65pf3Wng8GovgC_6R5e?purpose=inline)
-
-[España tiene el puente romano mejor conservado del mundo, declarado Patrimonio de la Humanidad](https://images.openai.com/static-rsc-4/Qb_sdWgWPqtUXt8G1kihH2gIPXRmlCHrlILDd-67GAklNx3sXu1BCwyU7T82KknBb0NikAUyflWPNG4qqZ842ykTGXmQMmPqPvNHaOSPuj13xbpjwu_EzgR6xXVTIwLUEJsvtTAG4zu3fTZXsc7qPdwYP4JMAJG2uXVAB9h60lI?purpose=inline)
-
-10 Rom hatte ein Infrastrukturprogramm geschaffen, dessen Dimension für die damalige Welt außergewöhnlich war. Straßen, Brücken, Häfen, Wasserleitungen, Aquädukte, Kanäle, Thermen, öffentliche Gebäude und Befestigungen bildeten ein zusammenhängendes System. Doch Infrastruktur ist nicht allein eine technische Errungenschaft. Sie benötigt dauerhafte Organisation. Ein Aquädukt muss kontrolliert, repariert und gereinigt werden. Eine Straße muss instand gehalten werden. Eine Brücke muss regelmäßig überprüft werden. Ein Hafen benötigt Verwaltungs- und Sicherheitsstrukturen. Wenn die dafür verantwortlichen Institutionen verschwinden, wird aus einer technischen Errungenschaft allmählich ein Verfallsobjekt.
+Rom hatte ein Infrastrukturprogramm geschaffen, dessen Dimension für die damalige Welt außergewöhnlich war. Straßen, Brücken, Häfen, Wasserleitungen, Aquädukte, Kanäle, Thermen, öffentliche Gebäude und Befestigungen bildeten ein zusammenhängendes System. Doch Infrastruktur ist nicht allein eine technische Errungenschaft. Sie benötigt dauerhafte Organisation. Ein Aquädukt muss kontrolliert, repariert und gereinigt werden. Eine Straße muss instand gehalten werden. Eine Brücke muss regelmäßig überprüft werden. Ein Hafen benötigt Verwaltungs- und Sicherheitsstrukturen. Wenn die dafür verantwortlichen Institutionen verschwinden, wird aus einer technischen Errungenschaft allmählich ein Verfallsobjekt.
 
 ### **Die Wasserleitungen**
 
@@ -355,8 +309,6 @@ Das römische Straßennetz blieb eine der wichtigsten Grundlagen des mittelalter
 # **Teil IV – Wer füllte das Machtvakuum?**
 
 ## **16. Die Entstehung der germanischen Nachfolgereiche**
-
-[6.1.2 (The Germanic Kingdoms) | PPT](https://images.openai.com/static-rsc-4/umUQge3o7Bxt7HePnzK-T7vNl3wQkIgKlqqd8k9dEHgQh0uWCjCAihxMmraZcHS0IjJC5mccI-DTyAguYIIP-vDVBf1ZR2I2jLBG14kwR9YIX5707EiqylEMQpbz10CPtzpZzlDMG-DcInRcZC3gQ8qLUaBoIp59sbf4BsdCCo8?purpose=inline)
 
 Nach dem Ende der weströmischen Kaiserherrschaft entstand keine einheitliche neue Ordnung. Stattdessen bildeten sich auf dem Gebiet des ehemaligen Westreiches verschiedene Königreiche. Die wichtigsten waren:
 
@@ -376,29 +328,21 @@ Ein verbreitetes Bild lautet, dass germanische Stämme in die römische Welt ein
 
 ### **Die Westgoten**
 
-[Toledo VIIth. century :: Behance](https://images.openai.com/static-rsc-4/3ASw2ywYirZzZP0PH7BASgqvyYDeHEK2TXdlQ92tIHX8Dpa4KSVJ1_gJR2L9OEEhslphEixk5Q1cEIYJIYkOB4j-njNN6u7lA_aR7ifNqUb_KuSsEPp3NXQ8P2ncqbfGlDASISkEYVdVFZrdRo5zIUYr9axQUyVo6Wrny3fHc7w?purpose=inline)
-
 Die Westgoten waren zunächst Verbündete und Gegner Roms zugleich. Nach längeren Wanderungen und militärischen Konflikten etablierten sie sich in Südgallien. Später verlagerte sich ihr Schwerpunkt nach Spanien. Dort entstand ein bedeutendes Königreich mit Toledo als wichtigem politischen Zentrum. Die westgotischen Könige übernahmen zahlreiche römische Verwaltungs- und Rechtsvorstellungen. Im Laufe der Zeit wurden die Unterschiede zwischen der romanischen Bevölkerung und den gotischen Herrscherschichten geringer.
 
 Ein besonders wichtiger Schritt war die rechtliche Annäherung beider Bevölkerungsgruppen. Unter König Reccared nahm das westgotische Reich 589 auf dem Konzil von Toledo den katholischen Glauben an. Damit wurde die religiöse Einheit des Königreiches gestärkt. Das Westgotenreich bestand bis zur arabisch-berberischen Eroberung der Iberischen Halbinsel ab 711.
 
 ### **Die Vandalen**
 
-[Karthago - Die Ruinen einer Großmacht](https://images.openai.com/static-rsc-4/PKrG2COk96TGfbz_9HMLfH-qgxOt2hK7jOv6jRj5Iv5gDAbaWYAzzm75T0Qi71RjmbLhtCkxKuiB_lCdPJ6-Ro80PKPCnK8J8fHzoxm2-EzQEKg-hkl-2Tw0vjqQ8i2Bc9HybpM0Do16TvBEb-sjn6TOVYM39K00waMRM4mqMr0?purpose=inline)
-
 Die Vandalen waren für das weströmische Reich besonders folgenschwer, weil sie Nordafrika eroberten. Doch auch sie übernahmen römische Strukturen und nutzten die bestehenden landwirtschaftlichen und administrativen Ressourcen. Karthago blieb eine bedeutende Stadt. Das Vandalenreich war wirtschaftlich keineswegs unbedeutend. Seine Flotte und die Kontrolle über Teile des Mittelmeeres verliehen ihm beträchtliche Macht. Erst die oströmische Rückeroberung unter Justinian beendete 534 ihre Herrschaft.
 
 ### **Die Ostgoten und Theoderich**
-
-[File:Estimated image of Theodoric the Great in the Basilica of Sant'Apollinare Nuovo. Ravenna, Italy (cropped).jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/7BJBQPcjeOrKrpuKKcaQTa36Bmxz_1EJiZdzY5L-3gOUPl7YGSlDkZg7wkU9m7CaciDRjvDwDm_bKyUsE8TklE_18Nxvy5SBqUNcOZhwkDeG6m9chjmr2VlhRwxD0XNqgfYf7wQg2sCfG4gHxLHyTuxlf-CacgvgYy9mVveus0Y?purpose=inline)
 
 Eine besonders interessante Figur dieser Epoche war Theoderich der Große. Er war in Konstantinopel aufgewachsen und kannte die römische Kultur aus eigener Erfahrung. Nachdem er Odoaker besiegt hatte, etablierte er 493 seine Herrschaft über Italien. Sein Ziel war eine Verbindung der gotischen militärischen Herrschaft mit der römischen Verwaltungstradition. Er ließ die römische Bürokratie weitgehend weiterarbeiten, schützte öffentliche Gebäude und förderte die Infrastruktur.
 
 In Ravenna entstanden bedeutende Bauwerke, die heute zu den herausragenden Zeugnissen spätantiker und frühchristlicher Kunst gehören. Theoderich versuchte, eine politische Ordnung zu schaffen, in der die gotische Herrscherschicht und die römische Bevölkerung miteinander leben konnten. Nach seinem Tod zerbrach diese Stabilität jedoch zunehmend.
 
 ## **17. Die Franken: Das Reich, aus dem später Europa entstehen sollte**
-
-[5 Reasons Why the Medieval Church Was So Powerful | History Hit](https://images.openai.com/static-rsc-4/X2YeGT_BnKFAN6s0Ekuq78UapvG5Gtuz0PFdBQaUqsKGC8g7pA2CQJAB1-QiBAgLY2glwJjK9aYqSpE8fIipdEZhMMF0aUnre1CbPigyZ8vdzafgPji2EGQw6xMTHZKg8F7pGTkDSca6S-008-TpYkzalKgB3kFX7w0rELydC4g?purpose=inline)
 
 Die langfristig vielleicht bedeutendste Entwicklung war der Aufstieg der Franken. Unter Chlodwig I. entstand um die Wende vom fünften zum sechsten Jahrhundert ein mächtiges fränkisches Königreich. Chlodwig gelang es, verschiedene fränkische Gruppen zu vereinen und große Teile Galliens unter seine Kontrolle zu bringen. Er besiegte konkurrierende Herrscher, erweiterte sein Territorium und etablierte eine neue politische Ordnung. Seine wichtigste Entscheidung war jedoch religiöser Natur. Er nahm das katholische Christentum an. Das war politisch außerordentlich klug.
 
@@ -421,8 +365,6 @@ Bischöfe wurden zunehmend zu wichtigen politischen Akteuren. In manchen Städte
 
 ## **18. Byzanz überlebt**
 
-[Byzantine Empire: Was Spain the true heir to the Byzantine Empire? The story of a lost imperial claim | - The Times of India](https://images.openai.com/static-rsc-4/ELk_WzYQRhfrjlDIEbF9i0pakXMjPuizJ3wWk12MstKwkdE-EIqMvxL5dHd6NYyyg4527NqbYpTtLGyVte9Y8ogHxhJT7pK6avAfyKcu_CBZKTav6aVBlz3waKFZ_SoLZdgEackFd6YlwkGLPXF6q6lXwd5GbPRAEmxPJZMcHSc?purpose=inline)
-
 Während der Westen zerfiel, bestand das Oströmische Reich weiter. Es hatte mit Konstantinopel eine außergewöhnlich gut befestigte Hauptstadt, ein leistungsfähiges Steuersystem und wirtschaftlich bedeutende Provinzen. Die oströmischen Kaiser betrachteten sich weiterhin als römische Kaiser. Für sie war das römische Reich nicht untergegangen. Sie sahen sich vielmehr als die rechtmäßigen Herrscher der gesamten römischen Welt. Im Osten blieb deshalb vieles erhalten, was im Westen zunehmend verloren ging:
 
 - die kaiserliche Verwaltung;
@@ -435,8 +377,6 @@ Während der Westen zerfiel, bestand das Oströmische Reich weiter. Es hatte mit
 Das Reich war allerdings ebenfalls zahlreichen Herausforderungen ausgesetzt. Persische Kriege, innere Machtkämpfe und religiöse Konflikte belasteten die Ressourcen.
 
 ### **Justinian: Die letzte große römische Rückeroberung**
-
-[12 Powerful Roman Emperor Names Still Used Today | TheCollector](https://images.openai.com/static-rsc-4/kAdR_bqtE94uqoj1_V_0dndNd03cuO2DoZAjSMszS4FdD0Tnw_g_s0_d8I363jaPfyTHU-Zi59ntLl2Mna2iWJciJbJv187m_bEYMW88eV9bPaY1JZiAmCFpPGACp7whj4emAcSsCRKnWCwnpI6jZPobdlU7eId71GIslDh_MF0?purpose=inline)
 
 Unter Justinian I. erreichte das Oströmische Reich einen letzten großen Höhepunkt imperialer Expansion. Justinian verfolgte ein ehrgeiziges Ziel: die Wiederherstellung der römischen Reichseinheit. Seine Generäle Belisar und Narses führten Feldzüge gegen die Vandalen in Nordafrika und gegen die Ostgoten in Italien. 534 wurde das Vandalenreich erobert. In Italien dauerte der Krieg gegen die Ostgoten dagegen fast zwei Jahrzehnte und verwüstete weite Teile der Halbinsel.
 
@@ -452,8 +392,6 @@ Justinian zeigt uns, dass militärische Rückeroberung nicht dasselbe ist wie di
 
 ## **19. Das Leben zwischen dem sechsten und achten Jahrhundert**
 
-[Slavic Migrations into the Balkans | Book of World History](https://images.openai.com/static-rsc-4/VsQF6fHKI5O_8bBlp4LKaHiB3kU5pivLSevS4LMNRhcFaWB7VEgLQ-JZJlCfBGQIZIqLRzINtskzBAVGwqTRCOijwcgI4Nu2UjO2TloHdrZ6iCn710n3_NFjouNZGVlGIuYihPxEOChOb1SORStPKPVtqUBofdwFjYeZ8PP-OI8?purpose=inline)
-
 Wir befinden uns jetzt in einer Welt, die mit der römischen Kaiserzeit nur noch teilweise vergleichbar ist. Die politischen Verhältnisse haben sich verändert. Die Städte sind vielerorts kleiner. Die wirtschaftliche Organisation ist stärker regionalisiert. Die Gesellschaft ist stärker durch persönliche Abhängigkeiten und lokale Herrschaft geprägt. Aber das Leben ist nicht einfach stehen geblieben. Es entstanden neue Formen gesellschaftlicher Organisation, neue Kunst, neue Architektur, neue politische Institutionen und neue geistige Traditionen.
 
 ### **Die Landwirtschaft wird zum Zentrum des Lebens**
@@ -466,15 +404,11 @@ Ein wesentliches Element des mittelalterlichen Lebens wurde die Grundherrschaft.
 
 ### **Die neue Bedeutung der Klöster**
 
-[Wer war Benedikt von Nursia? - Frühmittelalter - Mittelalter | Kinderzeitmaschine](https://images.openai.com/static-rsc-4/2UAt5rv9Tr6ZeeHjrJ7PzqO7XCrWfWAgHS0X_ExsdjFZBCh20l3qGOBmx5exQNRTS83NSnHElKvOMWlpE0iPvLzjlm4TXlL_qUSrdqDUY1NjuGHtCu2FiK2H2TrDZuYGvrsa2SMPU7FHz3jRZRggzWNUOWUTcQEQUkQRgPsq0VE?purpose=inline)
-
 Eine der wichtigsten Institutionen des frühen Mittelalters war das Kloster. Klöster waren religiöse Gemeinschaften, aber sie waren zugleich wirtschaftliche, kulturelle und soziale Zentren. Sie verfügten über Landbesitz, organisierten Landwirtschaft, betrieben Handwerk und unterhielten Schulen.
 
 Besonders wichtig war ihre Rolle für die Überlieferung der Schriftkultur. In Klöstern wurden antike Texte abgeschrieben, kommentiert und bewahrt. Dazu gehörten Werke christlicher Autoren, aber auch Schriften antiker Philosophen und Historiker. Damit ist nicht gesagt, dass alle antiken Werke vollständig oder systematisch gerettet wurden. Viele gingen verloren. Aber ohne die mittelalterliche Schreib- und Bildungstradition wäre ein erheblicher Teil der antiken Literatur vermutlich nicht überliefert worden.
 
 ## **20. Was geschah mit Philosophie und Wissenschaft?**
-
-[Boethius. The Consolation of Philosphy. Summary](https://images.openai.com/static-rsc-4/fAC41JEPwiNKRci6xhxHguGnytKqsi7CArJHGqC09JSvUGswc6sHN1jKfLcVPUO_ucXUO1qVE0jXbhwkWXG043DKkbN2kudCwFuvNO30v0tYypdItUUkdgZNTot5E4_n9H89CtO32gTfW5S1Sxc2hiMjT8ULPbRoVfFNLvXO_jI?purpose=inline)
 
 Eines der aufschlussreichsten Kapitel dieser Geschichte betrifft Die antike Welt hatte eine gewaltige intellektuelle Tradition hervorgebracht. Platon, Aristoteles, Euklid, Archimedes, Galen, Cicero, Seneca und viele andere hatten Grundlagen geschaffen, auf denen die europäische Wissenschaft und Philosophie später aufbauen sollten. Doch mit dem Zerfall der weströmischen Strukturen veränderten sich die Voraussetzungen für wissenschaftliche Tätigkeit.
 
@@ -486,8 +420,6 @@ Die römische Bildung beruhte unter anderem auf städtischen Schulen, Rhetorikun
 
 Boethius gehört zu den wichtigsten Denkern dieser Übergangszeit.
 
-[Dialogue between Boethius and Philosophy, from 'Consolation de la Philosophie', translated by Jean de Meung](https://images.openai.com/static-rsc-4/RH-OeNVTQIyvq-6BSENqu2A0xcIninGMvGBwVl2DrGxeWC20qwFuU4-A7t9d7GCpIWbTxw-KMvbw3j1qK8-8B3usznqOLbDhbF0_nvG8A0_wIVJM3fStB0NNckcdRkKT3RK5B7mmW5HnCF4l9arRjgTKzGvkI3UEkkrIb69QQhk?purpose=inline)
-
 Er lebte von etwa 480 bis 524 und stammte aus einer bedeutenden römischen Senatorenfamilie. Sein Ziel war es, die griechische Philosophie für den lateinischen Westen zugänglich zu machen. Er übersetzte und kommentierte Werke des Aristoteles und verfasste eigene philosophische Schriften. Sein bekanntestes Werk ist *Der Trost der Philosophie*. Es entstand während seiner Gefangenschaft vor seiner Hinrichtung durch den Ostgotenkönig Theoderich.
 
 Boethius stellt darin eine zeitlose Frage: Was bleibt dem Menschen, wenn er alles verliert, was ihm bisher Sicherheit und Bedeutung gegeben hat? Macht, Reichtum, gesellschaftlicher Rang und Ruhm sind vergänglich. Wahres Glück kann deshalb nicht von äußeren Umständen abhängen. Das Werk wurde im Mittelalter zu einem der einflussreichsten philosophischen Texte. Boethius ist damit ein bemerkenswertes Symbol der Übergangszeit: ein römischer Aristokrat, der antikes Denken bewahrte und zugleich bereits in einer neuen politischen Welt lebte.
@@ -495,8 +427,6 @@ Boethius stellt darin eine zeitlose Frage: Was bleibt dem Menschen, wenn er alle
 ### **Isidor von Sevilla**
 
 Isidor von Sevilla war eine weitere Schlüsselfigur.
-
-[Isidore of Seville - OrthodoxWiki](https://images.openai.com/static-rsc-4/LILqSUNCvgRkRHKWwXDzFAwKtMqrBCi1qjZJr-k_FChgdr3DuJNoOABQbbDt9esvc5cQgUYm4PjWoNnNFOJksfMLPNVIBwT0MiEvouTdwQNPQgB7BroO3LCZAugOxi7OZDmhfesVPsSgAo-rmUr30PyjYDRX8rhS5rlntIrmRZ4?purpose=inline)
 
 Er lebte etwa von 560 bis 636 im Westgotenreich. Sein Hauptwerk, die *Etymologiae*, war eine umfassende Wissenssammlung. Isidor versuchte, das überlieferte Wissen seiner Zeit systematisch zusammenzutragen. Dazu gehörten:
 
@@ -515,8 +445,6 @@ Das Werk war keine moderne wissenschaftliche Enzyklopädie. Es enthielt auch Irr
 Die Bezeichnung Dunkles Zeitalter ist problematisch. Sie suggeriert, dass nach Rom eine lange Phase völliger geistiger Finsternis folgte. Das trifft nicht zu. Es gab einen deutlichen Rückgang bestimmter Bildungs- und Wissenschaftsstrukturen im lateinischen Westen. Gleichzeitig entstanden neue kulturelle Zentren. Die byzantinische Welt bewahrte griechische Bildungstraditionen. Im Osten wurden medizinische, mathematische und philosophische Werke weiterhin studiert. Auch in den Klöstern des Westens wurde Wissen gesammelt, kopiert und weitergegeben. Und im Laufe der folgenden Jahrhunderte sollte eine weitere große Entwicklung hinzukommen: die Entstehung einer hochentwickelten arabisch-islamischen Wissenschaftskultur.
 
 ## **21. Der Aufstieg des Islam verändert die gesamte Mittelmeerwelt**
-
-[Thunder out of Arabia - War History](https://images.openai.com/static-rsc-4/99tTDouTD3VT0EuUA7t8AFyWcj-5ULdYo3UWQt3suZkV5p1g_jLZmFRKTL7dq3IabCWwO2jlCRvq4UmKgPiOWsZ_a7GbtkvP6LNh7YIhUps5xtN8mgYoLDP_8xQOhe2VWlafqq0KmgzX8mEIRCjI9uEhiBexUabIhzCt6FEFu7U?purpose=inline)
 
 Eine Entwicklung, die man beim Übergang von Rom zum mittelalterlichen Europa nicht auslassen darf, ist die Entstehung des Islam. Im frühen siebten Jahrhundert entstand auf der Arabischen Halbinsel eine neue religiöse und politische Bewegung. Nach dem Tod Mohammeds 632 begannen die arabischen Eroberungen. Innerhalb weniger Jahrzehnte veränderte sich die politische Landkarte des Nahen Ostens und des Mittelmeerraumes grundlegend. Die arabischen Heere eroberten:
 
@@ -542,8 +470,6 @@ Für die Geschichte Europas ist das entscheidend. Die Entwicklung der mittelalte
 
 ## **22. Der Aufstieg der Karolinger**
 
-[‎Charles Martel Defeats the Muslims - Living History: Experiencing Great Events of the Ancient and Medieval Worlds (Series 1, Episode 20) - Apple TV (DE)](https://images.openai.com/static-rsc-4/3KC_lb0yfvvNGhOBAchwEUq54PDDILZ8zgSHZYoSZHekAZzIsMDTYq5_2liR4E0OypM3c5Mr6gXVhUsYCUIz34rcxWcN91jOlqBtsE-n0N3iu3dDuemUtNN0WGKrGJS2m2SlLu3TzC9rcc0cRjoCwD_fK6UrTjRewoSEnH6Kc5o?purpose=inline)
-
 Während das alte römische Reich längst verschwunden war, entwickelte sich im Westen eine neue politische Macht: das Frankenreich. Die Merowinger hatten ein großes Königreich geschaffen, doch im Laufe des siebten Jahrhunderts verloren die Könige zunehmend an tatsächlicher Macht. Immer bedeutender wurden die sogenannten Hausmeier. Ursprünglich waren sie für die Verwaltung des königlichen Haushalts zuständig, entwickelten sich aber zu den eigentlichen politischen und militärischen Machthabern. Eine besonders wichtige Familie waren die Karolinger.
 
 ### **Karl Martell und die militärische Konsolidierung**
@@ -554,23 +480,17 @@ Besonders bekannt wurde die Schlacht bei Tours und Poitiers im Jahr 732 gegen ei
 
 ### **Pippin der Jüngere und die neue Verbindung mit Rom**
 
-[Peinture Française du 19ème Siècle: Annointing of Pepin the Short (1837)](https://images.openai.com/static-rsc-4/L1hcSZ10aZCbksc850JXhyItOI6J9ck4Jg14nIBrdN6Ym9Rxfg_MJKXd9JXLeqfRa87ENQcp6PzztntwmL3ru1kkYqWiwHCgDJ1xAeCUpYp_RvGuIxsdEbpRGeLTEC77wuokacH0Q07zEwt3wbw_M3akHs0IU9ctweAAlHlDBKc?purpose=inline)
-
 Sein Sohn Pippin der Jüngere ging einen entscheidenden Schritt weiter. Im Jahr 751 setzte er den letzten merowingischen König ab und übernahm selbst die Königswürde. Das war ein bemerkenswerter Vorgang. Die Herrschaft wurde nicht mehr allein durch die Zugehörigkeit zu einer traditionellen Königsdynastie legitimiert. Pippin benötigte eine neue Form der Legitimation. Er suchte die Unterstützung des Papstes.
 
 754 wurde er von Papst Stephan II. gesalbt. Damit entstand eine enge Verbindung zwischen der fränkischen Monarchie und dem Papsttum. Diese Verbindung sollte die europäische Geschichte über Jahrhunderte prägen. Der König erhielt religiöse Legitimation. Der Papst erhielt militärischen Schutz. Die Kirche wurde dadurch zu einem wichtigen Partner der politischen Macht.
 
 ## **23. Karl der Große: Die Wiedergeburt des Kaisertums**
 
-[Who was Charlemagne, the Carolingian Emperor of Europe? | Live Science](https://images.openai.com/static-rsc-4/LCDn91RuY0hNL8BzVVW1JiL16488r6yYxiFm10mB7-YkyonTf23-p5nAHfXKVvbGiGt_WDIkX8onEeOs6PQjfZz-x8TEOXJGz6PnZgocl6Y4N4BFIP_9Kc2td3NoCx0bPy7wu83p7sXt9LtqYiJ7OBOnZQGFtirsN2tRrvG9bcY?purpose=inline)
-
 Mit Karl dem Großen erreichte das Frankenreich seinen Höhepunkt. Als er 768 die Herrschaft übernahm, war das Frankenreich bereits eine bedeutende Macht. Karl erweiterte es durch zahlreiche Feldzüge. Er unterwarf die Langobarden in Italien, führte Kriege gegen die Sachsen und erweiterte seine Herrschaft bis in Gebiete des heutigen Deutschland, Frankreichs, Italiens und Spaniens. Sein Reich wurde zu einer der größten politischen Einheiten Westeuropas seit dem Untergang des weströmischen Kaisertums.
 
 ### **Die Kaiserkrönung von 800**
 
 Am Weihnachtstag des Jahres 800 wurde Karl in Rom von Papst Leo III. zum Kaiser gekrönt.
-
-[Raphael Rooms, Rome, Italy - Gallery Review | Condé Nast Traveler](https://images.openai.com/static-rsc-4/09ThHEOxrOYTUxfviir4QHpoFyGRuF8M0DpO9XzSPv_ealCet5SMywR4hcaKGOr26MqZoeYPdldundB6yACj8gOPyAzh2_uwsje7lEAinjb84_GJd6_S6h8Fkpyql4Pq1sApkgnbR7_8gxaOJzTLAB83Qvdb7b7Ht1h1oSOwybs?purpose=inline)
 
 Damit geschah etwas von enormer symbolischer Bedeutung. Fast 324 Jahre nach dem Ende des weströmischen Kaisertums gab es wieder einen Kaiser im Westen. Die Krönung war eine bewusste Anknüpfung an die römische Tradition.
 
@@ -591,8 +511,6 @@ Die *missi dominici* sollten die Tätigkeit der lokalen Machthaber kontrollieren
 
 ### **Die karolingische Bildungsreform**
 
-[Alkuin, der beharrliche Mahner - 15 Jun 2023 - DAMALS - Readly](https://images.openai.com/static-rsc-4/Xp-QfdtK7QbLZXofva6pfO0feUNl93wWbnUIYH38mFxHYLRl4t4VH58v48SZujEgQOQoIOM-WwP7E1GyrP9o4VwFEbHrGd1gzUHn5sd0hG8xo3hvXHV4KkCv1XtEmrMnUFM0f6RDfVKB5kOBLIJscuueqMVu4iUlp6MMl2am-Jo?purpose=inline)
-
 Eine besonders bedeutende Leistung war die Förderung der Bildung. Karl erkannte, dass ein großes Reich nicht allein durch militärische Gewalt zusammengehalten werden konnte. Es brauchte Menschen, die lesen, schreiben, rechnen, Gesetze verstehen und Verwaltungsaufgaben übernehmen konnten. Deshalb förderte er Klosterschulen, Domschulen und die Ausbildung von Geistlichen. Eine zentrale Persönlichkeit war Alkuin von York. Er stammte aus England und wurde einer der wichtigsten geistigen Berater Karls. Die karolingische Bildungsreform hatte mehrere langfristige Auswirkungen:
 
 1. Die lateinische Schriftkultur wurde erneuert.
@@ -612,8 +530,6 @@ Nach Karls Tod 814 zeigte sich die Schwäche dieses Systems. Sein Sohn Ludwig de
 # **Teil VIII – Wie sah Europa um das Jahr 800 aus?**
 
 Wenn wir uns das Europa um 800 ansehen, erkennen wir eine Welt, die mit der des Jahres 200 kaum noch vergleichbar ist.
-
-[The Land between the Oceans: The Making of Modern Europe (Part Three) – The Past](https://images.openai.com/static-rsc-4/gmub-TIDhPYG-sCZjU0uxfA9jDvSjBPKZC1nw3YNqsc13GiA_LHCW0aLCbHkMOZJoZyYTXZgzUKOD7naQc2BfpFJ6wugzhmYDwVXJmXnstlT73kSLwq16nq7ns9SyjsQuPf9ccN2dQi_mYI-tje1Jx6Nw8a753B6do4FwnrpzXI?purpose=inline)
 
 Die politische Landkarte war grundlegend verändert. Im Westen existierte das Frankenreich als dominante Macht. In Italien konkurrierten fränkische, langobardische und byzantinische Interessen. Auf der Iberischen Halbinsel bestand al-Andalus. Im Osten existierte das Byzantinische Reich als Nachfolger des antiken Roms. Im Nahen Osten und in Nordafrika hatte sich das islamische Kalifat etabliert. Nördlich und östlich der fränkischen Herrschaft bestanden zahlreiche weitere Völker und politische Gemeinschaften. Die frühere römische Einheit war endgültig verschwunden. An ihre Stelle war eine multipolare Welt getreten.
 
@@ -771,15 +687,7 @@ Die neue europäische Welt entstand aus dem römischen Erbe und den Erfahrungen 
 
 # **Teil XI – Steht Europa heute vor einer ähnlichen Zeitenwende?**
 
-[Big Tech Alliance Criticizes EU Decisions on AI Training - CPO Magazine](https://images.openai.com/static-rsc-4/RinzoazkqdoutBqFz7pTQHqxWkSQ_ci-g2rnpHywHnBy5r2lHtaejXgsTaHIWDJnoCSb3Dvu9IGjTiIyCrTMAYqNFuUGcGrB4y8CRNNcM6dJe7uoXbtGBRw-kj7D-Yb0XvfCIbmAh0_ydzO01qpkJq7KJM92B6gcvYnUmFjYBzI?purpose=inline)
-
-[GERMANY-AUTOMOBILE-OPEL](https://images.openai.com/static-rsc-4/Udd_y4rYNHwgmmuHeY2pPHebL53Xfyjw-Fl0TN_BjGmUy_1gL59pdaFvy-1BEFSUbR0WnLR0RBJPj0K1pHyH-HgIAaHQn3D2N5wmb22ZRtOR4trj7JgMkZ1uMc47G0jkQARzPWGQLxnhJLp7V4bUEZaZyeIleY1ViAqHSh1ewv3XWuAAvL3UQLDJD74ACmVs?purpose=inline)
-
-[What are Europe's most concentrated industry sectors?  | Euronews](https://images.openai.com/static-rsc-4/HpHqHIdfR3Mvi_7doNOcHWLUJrMtrzAmwrdnXJ9HrCTPT6kQdItruJeIGzTVMC47PL5-5Baf-uDbX3PuuPmc3FMyZt4fZSQqY9CtMjwD3ylayID1U9exX_rplXEwq7yCazDKb5Mf6xRtSeyFZDDLOR4adFotAgQ6Dkm8yrHdWQI?purpose=inline)
-
-[Skyline of the Old Town and modern building behind in Tallinn, Eston](https://images.openai.com/static-rsc-4/UTwu3bklpk3ZWxGutcjX2-4NhmBWS7LIEnA6u4WIWOxVnH7d1daegMfb2cmKShpim1USDc_Zlqlxc25tDWJ46ENhuiUhpzDNqhMzXApWiPvSAWkPqPqFVCrKOcLa_b5eODh2aOETMlX6t5o87caMEf0elxCyN9KjyXY71715fE56bA1gWxgQucUcMQ1mAQd-?purpose=inline)
-
-9 Nun zu deiner eigentlichen Frage: Lässt sich aus dem Untergang Roms etwas über die gegenwärtige Entwicklung Europas ableiten? Ich halte diese Frage für berechtigt. Allerdings wäre es historisch unseriös, die heutige Europäische Union einfach mit dem weströmischen Reich gleichzusetzen.
+Nun zu deiner eigentlichen Frage: Lässt sich aus dem Untergang Roms etwas über die gegenwärtige Entwicklung Europas ableiten? Ich halte diese Frage für berechtigt. Allerdings wäre es historisch unseriös, die heutige Europäische Union einfach mit dem weströmischen Reich gleichzusetzen.
 
 Die Unterschiede sind erheblich. Das heutige Europa verfügt über demokratische Verfassungen, Nationalstaaten, moderne Wissenschaft, eine hochentwickelte Wirtschaft, internationale Institutionen und eine vollkommen andere technologische Grundlage. Rom war ein Imperium, die Europäische Union ist ein freiwilliger Zusammenschluss souveräner Staaten mit gemeinsamen Institutionen. Es gibt keine direkte historische Wiederholung. Aber es gibt strukturelle Parallelen, über die man nachdenken kann.
 
@@ -845,15 +753,7 @@ Wenn mehrere dieser Voraussetzungen gleichzeitig erodieren, können Krisen entst
 
 # **Schlussbetrachtung: Aus den Trümmern Roms entsteht Europa**
 
-[5 Major Changes Happening In Rome Tourists Visiting In 2026 Need To Know - AOL](https://images.openai.com/static-rsc-4/sL9Eeqjpe-xv25oZ_TZUovuYFOaTP4tLvtIZhkoqi4Muf6qc6ABQfMJnWoFYxpG03w98mfZEDwXE8j2rioKYUHGxtthj0b0NBG9DdrF69A6X9yZIq72q_v1BTQK01PA_PIBt4U5qGt2xA8D1A30nzrLaUcOC4Jlxmb77GVKn1Y4?purpose=inline)
-
-[How to spend a weekend in Ravenna, Italy | National Geographic](https://images.openai.com/static-rsc-4/DYkNHBtcLG4gWZujAf-sNZXeqi6VXFVFjsYXeRji7k9HTV9gHVl6lsDOO_1dBia-mV7hTfvjthmmlPj5rSHC57zrIeKspiTS10e90nl3gynDLnJBXfe0jzbfaTFfdU3ASNtz0qIltHw58C1lvmrSzHSdsBxOvZtTM_Li8grsoMo?purpose=inline)
-
-[Carolingian Art: The Cultural Revival of a Continent | TheCollector](https://images.openai.com/static-rsc-4/77-UBKZGADKLYbFTbfXOnf22HfNTrrAUsf0HmGdZfWtEmo4zqYgBdjXjHy3NmGkol2jUJhKZkJdW7IL7Ebe-hWvB2laD-msVm0lnRcM4qF6juYMx7qfy6tmdHb_LK3Ew94_17obGsvtxF9KWGMMl7DK9B8KICHT-1FoNQBp9GIc?purpose=inline)
-
-[Codex Amiatinus: eighth-century Anglo-Saxon Bible in Italy | Simanaitis Says](https://images.openai.com/static-rsc-4/IgVHAKN82u0Nu66Ec7U5NpeynC8K3EQbLd9YAfz-Bh3-0pI9trP6dBPwMIsECwifnAesWwBmeRazkHi_ezuPuKTO7SvhRMRURD57BcmKg4Mu8wHsnVDs87kDYt2fOLuk6ckC--2nFAHqsQGV8UCGLMj9tfZ0fHhmOL59P-Ty-lQ?purpose=inline)
-
-7 Als das weströmische Kaisertum 476 verschwand, war das nicht das Ende der europäischen Geschichte. Es war der Beginn einer neuen. Aus dem Zerfall des Imperiums entstanden neue Königreiche. Die germanischen Herrscher übernahmen römische Verwaltungs- und Rechtsvorstellungen. Die Kirche wurde zum wichtigsten Träger der überregionalen Kultur. Klöster bewahrten einen Teil des antiken Wissens. Die byzantinische Welt hielt die römische Staatstradition aufrecht. Später entwickelte sich in der islamischen Welt eine bedeutende Wissenschaftskultur, die wiederum das europäische Denken beeinflusste.
+Als das weströmische Kaisertum 476 verschwand, war das nicht das Ende der europäischen Geschichte. Es war der Beginn einer neuen. Aus dem Zerfall des Imperiums entstanden neue Königreiche. Die germanischen Herrscher übernahmen römische Verwaltungs- und Rechtsvorstellungen. Die Kirche wurde zum wichtigsten Träger der überregionalen Kultur. Klöster bewahrten einen Teil des antiken Wissens. Die byzantinische Welt hielt die römische Staatstradition aufrecht. Später entwickelte sich in der islamischen Welt eine bedeutende Wissenschaftskultur, die wiederum das europäische Denken beeinflusste.
 
 Aus diesen unterschiedlichen Traditionen entstand im Laufe der Jahrhunderte die europäische Zivilisation, die wir heute kennen. Das Europa des Jahres 800 war nicht das alte Rom. Es war aber auch keine vollständig neue Welt. Es war eine Zivilisation, die aus den Überresten einer untergegangenen Ordnung etwas Neues geschaffen hatte. Darin zeigt sich die besondere Bedeutung dieser Epoche.
 
@@ -865,31 +765,21 @@ Rom verlor sein westliches Kaisertum, aber es verlor nicht vollständig sein Erb
 
 Für eine vertiefte Beschäftigung mit dieser Epoche sind insbesondere folgende Werke interessant:
 
-[The Decline and Fall of the Roman Empire eBook by Edward Gibbon - EPUB | Rakuten Kobo United States](https://images.openai.com/static-rsc-4/4pEoerdTFWEu7dr8AniH1eDZYEoEXNEIGOCaFHoW2CkmBeomNfbVVBsvTaZ_tlnOa1LiAOHZPM2UNi1y0jWKpSl3UC04M8rLm6ei6Pr2COv5T9mB5podUIP6X8yXnh16K4Xr5uYaZ0lkcUX_sRZavbv2lpcZtv7cgLbDN3XkiO8?purpose=inline)
-
 **Edward Gibbon – The History of the Decline and Fall of the Roman Empire**
 
 Das große klassische Werk über den Untergang Roms. Bis heute bedeutend, auch wenn zahlreiche seiner Erklärungen inzwischen kritisch diskutiert werden.
-
-[The Fall of the Roman Empire: A New History of Rome and the Barbarians eBook de Peter Heather - EPUB | Rakuten Kobo Brasil](https://images.openai.com/static-rsc-4/GtzYB7S6qCIdGV118MdFzxt8MHA1ZnjTMyCBZnt-X_q4UlZcVvC-IRV83laXk1T69wYkIIpMgz_mWiNfWyJ9BQOHtMN0Dm4xE7oMFD_yStAG7Pl8MpFjkHeaxtI3H784Qb1_HATbwXLNXdu3PjhnSpkhpl3MiqxpbEICaDlClO0?purpose=inline)
 
 **Peter Heather – The Fall of the Roman Empire**
 
 Eine moderne Untersuchung der politischen, militärischen und äußeren Ursachen des Zusammenbruchs.
 
-[Framing the Early Middle Ages eBook by Chris Wickham - EPUB | Rakuten Kobo India](https://images.openai.com/static-rsc-4/KGmU6B9Kx-Tsyr98rmQ1rHyWboReJQqWl6nJd6Ywwt5ch-n8NhDqo17yIrKnk2iBk0BgiJaTf0Po0wwMOm9pgIlKmINuiUakPpUte5MGBU1Pq64opoeMsz_frZg9Od9P6VsE-YItdeuzuxz_ux0ErvPFH0uei4jk5y3QM_nYzno?purpose=inline)
-
 **Chris Wickham – Framing the Early Middle Ages**
 
 Besonders interessant für die wirtschaftlichen und gesellschaftlichen Veränderungen zwischen 400 und 800.
 
-[The fall of Rome : and the end of civilization | WorldCat.org](https://images.openai.com/static-rsc-4/K443XM3hJ1do9--0WBqDdrkYk6q8Mtw-ysVZyrALbUmhh6NenoE9dQ-2RjV7IqDrApSiciIrHobsFar7etXgO6PsIQ0P1nKByyICNPl4_ng53B3LfSI2EoCzkQ-W65rjn1r5cWTMEp7yzcnkCCl_8cnqutehjXVlMPxtHweb1jw?purpose=inline)
-
 **Bryan Ward-Perkins – The Fall of Rome and the End of Civilization**
 
 Besonders lesenswert, weil er die materiellen Folgen des Zusammenbruchs anhand archäologischer Befunde untersucht.
-
-[『Mahomet und Karl der Grosse』｜感想・レビュー - 読書メーター](https://images.openai.com/static-rsc-4/-XOq1vGHg-F9n733t6_fvKY9eBJly-m1Pn66gnJZcdbv1aD4KjSHueOLkFK5NDiyePnEfx42XxCjJ4RW1TcriXPd0JThwL1uMKrTIbs7PSXaTSdKv8F6vEBgHNzWD0Opbckt9vi6uIBgLnQHLSFFu6CiVdiNMxLEw_W3uKkm6Uk?purpose=inline)
 
 **Henri Pirenne – Mohammed und Karl der Große**
 
