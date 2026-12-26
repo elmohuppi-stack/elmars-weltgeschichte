@@ -529,7 +529,7 @@ Und die **Ordnung der Mächte**, die 1815 auf Abstimmung beruht hatte, war zu zw
 
 Das Jahrhundert war deshalb weder die gute alte Zeit, als die es nach 1918 vielen erschien, noch bloß die Vorgeschichte der Katastrophe. Es hat Verfassungen, Sozialversicherung, Volksschule, moderne Medizin und die Idee gleicher Rechte vorangebracht. Vieles davon überlebte die folgenden Jahrzehnte oder wurde nach ihnen wieder aufgegriffen.
 
-Als 1914 die Soldaten an die Front fuhren, glaubten viele, sie seien zu Weihnachten zurück. Sie fuhren in einen Krieg, der vier Jahre dauerte, vier Kaiserreiche zum Einsturz brachte und Europas Vorrang in der Welt erschütterte. Wie der Kontinent von dort in eine zweite, noch größere Katastrophe geriet, hat Ian Kershaw in *Höllensturz* erzählt. Den weiteren Bogen nimmt der geplante Artikel über [das kurze 20. Jahrhundert](/artikel/das-kurze-20-jahrhundert-1914-1991/) auf.
+Als 1914 die Soldaten an die Front fuhren, glaubten viele, sie seien zu Weihnachten zurück. Sie fuhren in einen Krieg, der vier Jahre dauerte, vier Kaiserreiche zum Einsturz brachte und Europas Vorrang in der Welt erschütterte. Wie der Kontinent von dort in eine zweite, noch größere Katastrophe geriet, hat Ian Kershaw in *Höllensturz* erzählt. Den weiteren Bogen nimmt der Artikel über [das kurze 20. Jahrhundert](/artikel/das-kurze-20-jahrhundert-1914-1991/) auf.
 
 ## Zeittafel
 
