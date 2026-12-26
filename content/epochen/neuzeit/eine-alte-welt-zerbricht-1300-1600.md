@@ -98,7 +98,7 @@ Die großen Umbrüche liefen nicht nur nebeneinander, sie verstärkten sich. Die
 
 # Entwurf
 
-Im Sommer 1348 sitzt in Siena ein Mann namens Agnolo di Tura und schreibt auf, was er nicht begreift. Die Menschen sterben so schnell, dass niemand sie mehr beerdigen will. Väter verlassen ihre Kinder, Frauen ihre Männer. Und dann der Satz, den man nie vergisst: Er habe seine fünf Kinder mit eigenen Händen begraben. In Siena, einer reichen Stadt, die eben dabei war, den größten Dom der Christenheit zu bauen, bleiben die Arbeiten liegen. Der Anbau steht noch heute als Gerippe aus weißem Marmor.
+Im Sommer 1348 sitzt in Siena ein Mann namens Agnolo di Tura und schreibt auf, was er nicht begreift. Die Menschen sterben so schnell, dass niemand sie mehr beerdigen will. Väter verlassen ihre Kinder, Frauen ihre Männer. Und dann der Satz, den man nie vergisst: Er habe seine fünf Kinder mit eigenen Händen begraben. In Siena, einer reichen Stadt, die eben dabei war, einen der größten Dome der Christenheit zu bauen, bleiben die Arbeiten liegen. Der Anbau steht noch heute als Gerippe aus weißem Marmor.
 
 Gut zweieinhalb Jahrhunderte später, am 17. Februar 1600, wird auf dem Campo de’ Fiori in Rom ein Mann verbrannt. Giordano Bruno, früher Mönch, lehrte, die Sterne seien Sonnen wie die unsere und das Weltall ohne Grenze. Man hat ihm vor allem Irrlehren in Glaubensfragen vorgeworfen, und er widerrief nicht. Dass er auf dem Weg zum Scheiterhaufen geknebelt wurde, berichtet ein Augenzeuge.
 
@@ -118,6 +118,8 @@ Das Klima wurde in diesen Jahrzehnten insgesamt unbeständiger. Die milde Phase 
 
 Auch die Wirtschaft stockte. Die großen Florentiner Banken der Bardi und Peruzzi brachen in den 1340er Jahren zusammen, unter anderem weil der englische König seine Kriegsschulden nicht bezahlte. Zwischen England und Frankreich hatte 1337 ein Krieg begonnen, von dem niemand ahnte, dass man ihn einst den Hundertjährigen nennen würde. Europa war gereizt, verschuldet und geschwächt, als aus dem Osten eine Krankheit kam.
 
+Die Krise traf nicht alle gleich. Wer Vorräte hatte, verdiente an den hohen Preisen. Klöster und Grundherren, die Korn horten konnten, verkauften es teuer, während Kleinbauern ihr Land verpfändeten. So verschärfte eine Hungersnot die Ungleichheit, die schon vorher bestanden hatte.
+
 ## Der große Tod
 
 1346 belagerte ein Heer der Goldenen Horde die genuesische Handelsstadt Caffa auf der Krim. Unter den Belagerern wütete eine Seuche. Ein Notar aus Piacenza, Gabriele de’ Mussi, schrieb, die Angreifer hätten Leichen mit Wurfmaschinen über die Mauern geschleudert. Ob er selbst dort war, ist zweifelhaft, und ob solche Würfe die Krankheit verbreiteten, wird bezweifelt. Sicher ist: Im Herbst 1347 legten Schiffe aus dem Schwarzen Meer in Messina an, und von den Häfen aus breitete sich die Pest aus, nach Genua, Marseille, Venedig, 1348 nach Florenz, Paris und England, 1349 nach Deutschland und Skandinavien.
@@ -134,6 +136,8 @@ Die Seuche kam wieder, etwa alle zehn bis zwanzig Jahre, über Jahrhunderte. Ven
 
 ![Holzschnitt: Ein König sitzt an gedeckter Tafel, während ein Gerippe ihm aus einem Krug einschenkt.](/bilder/alt-totentanz.jpg "Der Tod schenkt dem König ein. Holzschnitt aus Hans Holbeins Totentanz, entworfen um 1526, gedruckt 1538. | Bild: [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/365187), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
+Was eine solche Zeit mit den Überlebenden machte, lässt sich nur ahnen. Manche Chronisten klagen über Gier und Leichtsinn, andere berichten von Buße und frommen Stiftungen. Vermutlich gab es beides, oft in derselben Stadt. Sicher ist, dass der plötzliche Tod ohne Beichte und Segen für Gläubige eine besondere Schreckensvorstellung war.
+
 ## Teure Arbeit
 
 Wo so viele Menschen fehlten, war Land plötzlich reichlich und Arbeit knapp. In England erließ der König schon 1349 und 1351 Gesetze, die Löhne auf den Stand vor der Pest begrenzten und Landarbeitern verboten, den Herrn zu wechseln. Das Gesetz zeigt, was geschah. Wer überlebt hatte, verlangte mehr und zog dorthin, wo man mehr bot. In den Städten Englands und Italiens kauften Löhne um 1400 deutlich mehr als um 1340, man aß mehr Fleisch und trank mehr Bier.
@@ -143,6 +147,8 @@ Die Herren wehrten sich, und es krachte. 1358 erhoben sich in Nordfrankreich die
 Und doch löste sich in England und im Westen die Leibeigenschaft in den folgenden Generationen allmählich auf. Nicht weil die Aufstände gewonnen hätten, sondern weil sich Zwang gegen die Knappheit nicht durchsetzen ließ. In Polen, in Ostdeutschland, in Böhmen und Russland lief es umgekehrt: Dort verschärften Grundherren, die Getreide für den Export erzeugen wollten, seit dem 15. und 16. Jahrhundert die Bindung der Bauern. Dieselbe Krise führte zu entgegengesetzten Ergebnissen. Der Streit, warum, ist alt. Die einen betonen die Stärke der Bauerngemeinden, andere die Macht der Adligen gegenüber dem König, wieder andere den Handel. Eine einfache Formel gibt es nicht.
 
 Verändert hat sich auch der Besitz. Höfe wurden zusammengelegt, Felder in Weiden verwandelt, in England für Schafe, deren Wolle gutes Geld brachte. Der Humanist Thomas Morus klagte 1516, die Schafe fräßen nun Menschen.
+
+Auch die Kleiderordnungen verraten die neue Unruhe. Städte und Könige schrieben vor, wer Pelz, Seide oder bunte Farben tragen durfte. Offenbar kleideten sich Menschen so, wie es ihrem Stand nach damaliger Auffassung nicht zukam. Wer Geld verdient hatte, wollte es zeigen, und wer oben stand, wollte den Abstand bewahren.
 
 ## Ein Haushalt in der Stadt
 
@@ -162,6 +168,16 @@ Der Krieg veränderte die Staaten. Um Heere zu bezahlen, brauchte der König reg
 
 Auch Kastilien, Aragón und Neapel durchlebten in diesen Jahrzehnten Thronkriege, und in England stritten nach 1455 die Häuser Lancaster und York um die Krone. In Frankreich selbst führte der Herzog von Burgund beinahe einen eigenen Staat zwischen Dijon und Brügge, reich durch flämisches Tuch und berühmt für seine Hofkunst. 1477 fiel Karl der Kühne vor Nancy, und sein Erbe ging durch Heirat an die Habsburger. Aus diesem Heiratsvertrag entstanden Konflikte zwischen Frankreich und dem Haus Österreich, die über zwei Jahrhunderte anhielten.
 
+Und doch endete der Krieg nicht in einem großen Friedensschluss. Er lief aus, als die Franzosen 1453 Bordeaux zurückgewannen und England im eigenen Haus zu streiten begann. Erst viel später gab ein englischer König den Titel eines Königs von Frankreich auf, den seine Vorgänger stolz weitergeführt hatten, nämlich 1801.
+
+## Städte, Bünde, Bergbauern
+
+Neben Königen und Fürsten gab es Mächte, die in keine Ständeordnung passten. Im Norden hatte sich die Hanse gebildet, ein loser Bund von Kaufmannsstädten um Lübeck, der von Nowgorod bis London handelte. 1370 zwang er im Frieden von Stralsund den dänischen König, ihm weitreichende Rechte zu lassen. Ein Heer im üblichen Sinn besaß er nicht, aber er konnte den Handel sperren, und das tat weh.
+
+In den Alpen hatten sich Täler und Städte zur Eidgenossenschaft verbunden. Ihre Fußtruppen mit langen Spießen schlugen Ritterheere und wurden bald von halb Europa als Söldner angeworben. 1499 erreichten sie gegen den König Maximilian, dass sie praktisch eigene Wege gehen konnten. In Italien beherrschte Venedig eine Kette von Inseln und Häfen bis nach Kreta und Zypern, regiert von einem Rat alter Familien.
+
+Die Zukunft gehörte solchen Bünden meist nicht. Sie zeigen aber, dass um 1400 noch niemand sicher sein konnte, der große Fürstenstaat werde sich durchsetzen.
+
 ## Drei Päpste
 
 1309 hatte der Papst seinen Sitz nach Avignon verlegt, in Reichweite der französischen Krone. Siebzig Jahre blieb die Kurie dort, mit einer gut geölten Finanzverwaltung, die Abgaben aus ganz Europa einzog. Kritiker sprachen von der babylonischen Gefangenschaft. Als Gregor XI. 1377 nach Rom zurückkehrte und bald starb, wählten die Kardinäle unter dem Druck einer Menge, die einen Römer verlangte, einen Italiener. Wenige Monate später erklärten viele von ihnen, die Wahl sei erzwungen gewesen, und wählten einen zweiten, der wieder nach Avignon zog.
@@ -172,21 +188,25 @@ Erst ein großes Konzil in Konstanz, einberufen auf Druck des deutschen Königs 
 
 Die Spaltung hatte zudem gelehrt, dass ein Konzil über Päpsten stehen könne. Die Päpste nach 1417 bekämpften diesen Gedanken erfolgreich, aber sie waren nun italienische Fürsten, die um Land in Mittelitalien, um Geld und um Kunst rangen.
 
+Für die Gläubigen war die Spaltung mehr als ein Streit unter Würdenträgern. Wenn nur ein Papst der richtige war, dann waren die Priester, die der falsche eingesetzt hatte, womöglich keine. Wessen Sakramente galten dann? Die Unruhe, die daraus entstand, ließ sich auch durch die Wahl von 1417 nicht ganz beseitigen.
+
 ## Die Kanonen am Bosporus
 
 Im April 1453 standen vor den Landmauern Konstantinopels ein großes Heer und eine Waffe, wie sie die Stadt noch nicht gesehen hatte. Sultan Mehmed II., 21 Jahre alt, hatte sich von einem Geschützgießer namens Orban riesige Kanonen bauen lassen, die Steinkugeln von mehreren Zentnern warfen. Als eine Kette den Hafen am Goldenen Horn sperrte, ließ Mehmed Schiffe über Land auf Rollen dorthin ziehen. In der Stadt standen ein paar Tausend Verteidiger, unter ihnen Genuesen. Am 29. Mai brach die Verteidigung. Der letzte Kaiser, Konstantin XI., fiel im Kampf.
 
 Für Zeitgenossen im Westen war das ein Schock, weil es eine Linie beendete, die bis zu Augustus zurückreichte. Mehmed sah sich selbst als Erben der römischen Kaiser. Er machte die Stadt zur Hauptstadt, holte Griechen, Armenier und Juden zurück, verlieh ihren Gemeinschaften eigene Rechte und bestellte sich beim Venezianer Gentile Bellini ein Porträt.
 
-Die Osmanen waren um 1300 eine kleine Herrschaft in Anatolien gewesen. 1389 hatten sie auf dem Amselfeld gesiegt und den Balkan unterworfen, 1516 und 1517 eroberten sie Syrien und Ägypten, 1526 schlugen sie das ungarische Heer bei Mohács, 1529 standen sie vor Wien. Ihr Sultan Süleyman, der in Europa der Prächtige heißt, gebot über ein Reich, das an Ausdehnung, Einkünften und militärischer Organisation jedem christlichen Königreich überlegen war. Der französische König schloss sogar ein Bündnis mit ihm, gegen den Kaiser. Wer Europa in dieser Zeit verstehen will, muss die Osmanen mitdenken. Mehr dazu steht in [Islam und Europa](/artikel/islam-und-europa/).
+Die Osmanen waren um 1300 eine kleine Herrschaft in Anatolien gewesen. 1389 hatten sie auf dem Amselfeld gesiegt und danach Schritt für Schritt den Balkan unterworfen, 1516 und 1517 eroberten sie Syrien und Ägypten, 1526 schlugen sie das ungarische Heer bei Mohács, 1529 standen sie vor Wien. Ihr Sultan Süleyman, der in Europa der Prächtige heißt, gebot über ein Reich, das an Ausdehnung, Einkünften und militärischer Organisation jedem christlichen Königreich überlegen war. Der französische König schloss sogar ein Bündnis mit ihm, gegen den Kaiser. Wer Europa in dieser Zeit verstehen will, muss die Osmanen mitdenken. Mehr dazu steht in [Islam und Europa](/artikel/islam-und-europa/).
 
 Oft liest man, der Fall Konstantinopels habe den Handel mit Asien abgeschnitten und so die Entdeckungsfahrten ausgelöst. Das ist zu einfach. Die Venezianer handelten weiter, Gewürze kamen weiterhin über Alexandria. Die Portugiesen hatten ihre Fahrten längst begonnen. Wohl aber wuchs das Interesse, an den Zwischenhändlern vorbei zu kommen.
+
+Für die Menschen auf dem Balkan bedeutete die neue Herrschaft Tribut, Umsiedlungen und die Knabenlese, mit der christliche Jungen für den Dienst des Sultans genommen wurden. Sie bedeutete mancherorts auch geringere Abgaben als zuvor und eine Ordnung, die die orthodoxe Kirche bestehen ließ. Beides stand nebeneinander, und die Erinnerung daran ist bis heute umkämpft.
 
 ## Im Osten wachsen andere Mächte
 
 Wer nur nach Frankreich und Italien schaut, verpasst die Hälfte des Kontinents. Weiter östlich entstand aus der Heirat der polnischen Königin Jadwiga mit dem litauischen Großfürsten Jagiełło 1386 ein Doppelreich, das von der Ostsee fast bis ans Schwarze Meer reichte. Jagiełło ließ sich taufen, und mit ihm Litauen, der letzte große heidnische Staat Europas. 1410 besiegten Polen und Litauer bei Tannenberg den Deutschen Orden. Dieses Reich war erstaunlich vielfältig: Katholiken, Orthodoxe, Juden, Armenier, muslimische Tataren. 1573 versprach der polnische Adel in Warschau, niemanden wegen seiner Konfession zu verfolgen, während in Frankreich eben die Bartholomäusnacht geschehen war.
 
-Noch weiter im Osten stieg Moskau auf. Seine Fürsten hatten lange den Tribut für die Goldene Horde eingetrieben und sich dabei Vorrang verschafft. 1480 verweigerte Iwan III. endgültig die Unterwerfung. Er heiratete eine Nichte des letzten byzantinischen Kaisers und führte den Doppeladler im Siegel. Mönche formulierten die Idee, Moskau sei das dritte Rom. Sein Enkel Iwan IV., der den Beinamen der Schreckliche erhielt, nahm 1547 den Zarentitel an, eroberte Kasan und Astrachan an der Wolga und überzog die eigene Elite mit Terror. Als er 1584 starb, begann die Ausdehnung nach Sibirien. Zwischen Ostsee und Pazifik entstand ein Reich, das Europa von nun an nicht mehr übersehen konnte.
+Noch weiter im Osten stieg Moskau auf. Seine Fürsten hatten lange den Tribut für die Goldene Horde eingetrieben und sich dabei Vorrang verschafft. 1480 verweigerte Iwan III. endgültig die Unterwerfung. Er heiratete eine Nichte des letzten byzantinischen Kaisers und führte den Doppeladler im Siegel. Mönche formulierten die Idee, Moskau sei das dritte Rom. Sein Enkel Iwan IV., der den Beinamen der Schreckliche erhielt, nahm 1547 den Zarentitel an, eroberte Kasan und Astrachan an der Wolga und überzog die eigene Elite mit Terror. Kurz vor seinem Tod 1584 begann die Eroberung Sibiriens. Zwischen Ostsee und Pazifik entstand ein Reich, das Europa von nun an nicht mehr übersehen konnte.
 
 ## Die neue Wissenskultur
 
@@ -210,6 +230,8 @@ Innerhalb eines halben Jahrhunderts entstanden Druckereien in mehr als zweihunde
 
 Die Presse brachte nicht nur Wahrheit unter die Leute. Sie verbreitete auch Ablassbriefe in Massen, Kalender, Ritterromane, Gräuelnachrichten und Anleitungen zur Hexenjagd wie den Hexenhammer von 1486. Wer lesen konnte, war eine Minderheit, in Städten allerdings keine kleine. Flugschriften wurden vorgelesen, Holzschnitte brauchten keine Buchstaben. So erreichte ein Streit zwischen Theologen den Marktplatz.
 
+Für Gutenberg selbst lohnte sich die Erfindung wenig. Sein Geldgeber Johann Fust klagte ihn 1455 auf Rückzahlung und übernahm Teile der Werkstatt. Fust und sein Mitarbeiter Peter Schöffer druckten erfolgreich weiter. Schon früh zeigte sich, dass das neue Gewerbe viel Kapital brauchte, für Papier, Blei und Jahre, bis eine Auflage verkauft war.
+
 ## Juden, Muslime und die reine Gesellschaft
 
 Auf der Iberischen Halbinsel hatten Christen, Muslime und Juden jahrhundertelang nebeneinander gelebt. Seit dem späten 14. Jahrhundert änderte sich der Ton. 1391 überfielen Menschenmengen in Sevilla und vielen anderen Städten die Judenviertel, Zehntausende ließen sich aus Angst taufen. Aus diesen Neubekehrten, den Conversos, stiegen manche in hohe Ämter auf und zogen damit Neid und Verdacht auf sich. 1478 erlaubte der Papst den spanischen Königen eine eigene Inquisition, die prüfte, ob Getaufte heimlich jüdisch lebten. Bald galten Abstammungsnachweise: Wer jüdische oder muslimische Vorfahren hatte, sollte bestimmte Ämter nicht bekommen.
@@ -228,6 +250,8 @@ Der Genuese Kolumbus wollte nach Westen. Er glaubte, die Erde sei viel kleiner, 
 
 Zur selben Zeit hatte China eine ganz andere Geschichte mit dem Meer. Zwischen 1405 und 1433 hatte der Admiral Zheng He mit riesigen Flotten Südostasien, Indien, Arabien und Ostafrika besucht, mit Zehntausenden Mann. Dann stellte der Hof die Fahrten ein. Die Gründe werden diskutiert: Kosten, Bedrohungen an der nördlichen Landgrenze und der Widerstand der Beamten. Es war keine Niederlage, sondern eine Entscheidung. Europa dagegen bestand aus vielen Herrschern, und wenn einer ablehnte, fand ein Seefahrer beim nächsten Gehör. Kolumbus war in Portugal abgewiesen worden, bevor Spanien ihm Schiffe gab.
 
+Die Schiffe waren dabei das Ergebnis vieler Entlehnungen. Das dreieckige Segel kannte man aus dem Mittelmeer und dem Indischen Ozean, der Kompass kam aus China, die Tafeln für die Sonnenhöhe beruhten auf arabischer und jüdischer Gelehrsamkeit. Europa erfand die Fahrt über die Ozeane nicht aus dem Nichts.
+
 ## Eroberte Welten
 
 Hernán Cortés landete 1519 in Mexiko mit einigen Hundert Mann. Zwei Jahre später lag die Hauptstadt der Azteken, Tenochtitlan, in Trümmern. Sein Heer hatte aus Tausenden einheimischen Verbündeten bestanden, vor allem aus Tlaxcala, die die Azteken hassten. Und die Pocken waren eingezogen, gegen die niemand in Amerika Abwehr hatte. 1532 nahm Francisco Pizarro in Cajamarca den Inka-Herrscher Atahualpa gefangen, ließ sich eine Kammer voll Gold als Lösegeld bringen und ihn dann hinrichten. Auch hier hatten Seuchen und ein Bürgerkrieg den Boden bereitet.
@@ -241,6 +265,14 @@ Manche Europäer erschraken. Der Dominikaner Bartolomé de las Casas, der selbst
 In Amerika selbst begann aus den Trümmern etwas Neues, das niemand geplant hatte. Indigene Schreiber lernten das lateinische Alphabet und hielten in ihrer eigenen Sprache fest, was sie erlebt hatten. In den Anden klagten Dorfgemeinschaften vor spanischen Gerichten ihre Rechte ein. Christliche Heilige verschmolzen mit älteren Vorstellungen. Kinder von Europäern, Indigenen und verschleppten Afrikanern wuchsen auf, für die die neuen Herren komplizierte Rangordnungen erfanden. Wer nur von Eroberern und Opfern spricht, übersieht, wie viel diese Menschen aus eigener Kraft bewahrt und neu geschaffen haben.
 
 1545 entdeckte man in den Anden den Silberberg von Potosí. Zwangsarbeiter schufteten in den Stollen, das Silber ging nach Spanien und über Manila weiter nach China. Zum ersten Mal verband ein Metall alle bewohnten Kontinente. In Europa trugen die Silbermengen zu lang anhaltenden Preissteigerungen bei, wobei Historiker streiten, wie viel Bevölkerungswachstum und Münzverschlechterung beisteuerten. Aus Amerika kamen Kartoffel, Mais und Tomate, die später die Ernährung der halben Welt verändern sollten. Mehr zu diesen Kulturen erzählt [Amerika vor Kolumbus](/artikel/amerika-vor-kolumbus/).
+
+Auf den Inseln der Karibik war die ursprüngliche Bevölkerung schon nach wenigen Jahrzehnten fast verschwunden. Die Spanier holten deshalb früh versklavte Afrikaner, für Bergwerke und bald für Zucker. Was Portugal im Atlantik begonnen hatte, bekam damit ein neues, riesiges Ziel.
+
+## Fromm und unzufrieden
+
+Man stellt sich die Zeit vor der Reformation leicht als müde und gottfern vor. Das Gegenteil trifft eher zu. Selten haben Menschen so viel für ihr Seelenheil getan. Sie pilgerten nach Santiago, Aachen und Rom, stifteten Altäre und Messen, traten Bruderschaften bei, sammelten Reliquien. Kurfürst Friedrich von Sachsen besaß in Wittenberg eine der größten Sammlungen, deren Verehrung Ablässe versprach.
+
+Hinter dem Eifer stand Angst. Der Tod konnte jederzeit kommen, und was danach folgte, malten die Kirchen drastisch aus. Zugleich wuchs der Ärger über Priester, die ihre Gemeinde nicht kannten, über Bischöfe aus adligen Häusern, die mehrere Ämter häuften, und über Abgaben, die nach Rom flossen. Reformer gab es seit Generationen, in Florenz predigte Girolamo Savonarola gegen Luxus und Verderbnis, bis er 1498 hingerichtet wurde. In den Niederlanden übte eine Bewegung frommer Laien eine stille, innerliche Frömmigkeit. Die Frage war also nicht, ob die Kirche sich erneuern sollte, sondern wie und durch wen.
 
 ## Ein Mönch in Wittenberg
 
@@ -266,11 +298,15 @@ Im Reich endete der erste Religionskrieg mit dem Augsburger Religionsfrieden von
 
 Niemand wollte Toleranz als Grundsatz. Sie entstand, wo keine Seite die andere vernichten konnte. Einzelne dachten weiter. Sebastian Castellio, ein Gelehrter in Basel, protestierte, als 1553 in Calvins Genf der Arzt Michael Servet wegen seiner Lehre über die Dreieinigkeit verbrannt wurde. Einen Menschen töten, schrieb er, heiße nicht, eine Lehre verteidigen, sondern einen Menschen töten. Er blieb eine Stimme am Rand.
 
+Für gewöhnliche Menschen war der Konfessionswechsel oft keine Wahl. Mancher Ort in Deutschland wechselte mit seinem Landesherrn mehrmals die Lehre. Man musste lernen, dieselbe Kirche anders zu nutzen, ohne Heiligenbilder oder mit ihnen, mit Messe oder mit Predigt. Manche fügten sich, andere hielten heimlich am Alten fest, und viele verstanden den gelehrten Streit nur in groben Zügen.
+
 ## Hexen, Sterne, Körper
 
-Dieselbe Epoche, die die Antike las und Kontinente vermaß, verbrannte Frauen als Hexen. Die großen Verfolgungen lagen zwischen etwa 1560 und 1660, also keineswegs im finsteren Mittelalter. Insgesamt wurden nach heutigen Schätzungen rund 40.000 bis 60.000 Menschen hingerichtet, die meisten Frauen, besonders viele im Südwesten Deutschlands, in Lothringen und der Schweiz. Krieg, Missernten in der Kleinen Eiszeit, Streit im Dorf und Richter, die Geständnisse durch Folter erzwangen, wirkten zusammen.
+Dieselbe Epoche, die die Antike las und Kontinente vermaß, verbrannte Frauen als Hexen. Die großen Verfolgungen lagen zwischen etwa 1560 und 1660, also keineswegs im finsteren Mittelalter. Insgesamt wurden nach heutigen Schätzungen etwa 50.000 bis 60.000 Menschen hingerichtet, die meisten Frauen, besonders viele im Südwesten Deutschlands, in Lothringen und der Schweiz. Krieg, Missernten in der Kleinen Eiszeit, Streit im Dorf und Richter, die Geständnisse durch Folter erzwangen, wirkten zusammen.
 
 Zur selben Zeit veränderten Forscher den Blick auf die Welt. 1543 erschien das Werk des Domherrn Nikolaus Kopernikus, der die Sonne in die Mitte setzte. Im selben Jahr veröffentlichte der Arzt Andreas Vesalius ein großes Anatomiebuch nach eigenen Sektionen, das Fehler der antiken Autorität Galen aufdeckte. Tycho Brahe maß die Bahnen der Sterne mit nie gekannter Genauigkeit. Das waren noch keine Umstürze mit sofortiger Wirkung. Kopernikus überzeugte zunächst wenige. Aber die Haltung breitete sich aus, dass man die Natur selbst befragen müsse und nicht nur die Alten.
+
+Dass beides nebeneinander bestand, gehört zu den Merkwürdigkeiten der Zeit. Johannes Kepler, der die Bahnen der Planeten berechnete, musste um 1620 seine eigene Mutter gegen den Vorwurf der Hexerei verteidigen. Nach mehr als einem Jahr Haft kam sie frei. Der neue Blick auf den Himmel hatte das alte Misstrauen im Dorf noch lange nicht vertrieben.
 
 ## Die neuen Staaten
 
@@ -282,6 +318,8 @@ Die Könige Frankreichs, Englands und Spaniens verfügten um 1500 über Räte, K
 
 Karl V. erbte Spanien, die Niederlande, Teile Italiens, die österreichischen Länder und die Kaiserkrone, dazu die neuen Besitzungen in Amerika. Noch einmal schien eine universale Monarchie möglich. Sie scheiterte an Frankreich, den Osmanen und den Fürsten im Reich. 1556 dankte Karl ab und teilte das Erbe. Europa blieb ein Europa der Rivalen.
 
+Zur Staatsbildung gehörte auch das Recht. Fürsten beriefen studierte Juristen, das römische Recht drang in Gerichte ein, die bisher nach örtlichem Herkommen geurteilt hatten. 1495 verkündete der Reichstag in Worms einen Ewigen Landfrieden, der Fehden verbot und ein Reichskammergericht einsetzte. Es arbeitete langsam, manche Prozesse dauerten Jahrzehnte, aber der Gedanke, Streit vor Gericht statt mit dem Schwert zu entscheiden, hatte eine Form bekommen.
+
 ## Das Gewicht verschiebt sich
 
 Um 1300 lagen die Zentren der europäischen Wirtschaft in Norditalien und Flandern, das Mittelmeer war die wichtigste Straße. Um 1600 gewannen Atlantikhäfen an Bedeutung. Lissabon und Sevilla, dann Antwerpen und schließlich Amsterdam wurden Drehscheiben eines Handels, der Gewürze aus Asien, Zucker aus Brasilien, Getreide aus der Ostsee und Silber aus Amerika verband. Italien verarmte deshalb nicht plötzlich, Venedig handelte noch lange mit Gewinn. Aber der Schwerpunkt wanderte.
@@ -289,6 +327,8 @@ Um 1300 lagen die Zentren der europäischen Wirtschaft in Norditalien und Flande
 Die neue Verflechtung veränderte den Alltag, lange bevor sie die Machtverhältnisse umkrempelte. In Antwerpen handelte man Pfeffer und englisches Tuch, an der Börse wurden Kredite an Könige vermittelt, die Augsburger Fugger finanzierten die Kaiserwahl Karls V. und bekamen dafür Bergwerke. Amsterdam schickte Flotten in die Ostsee, um Getreide zu holen, das in den Niederlanden knapp war. Wer ein Brot kaufte, hing nun an Ernten in Polen und an Preisen, die sich mit dem Silber aus Peru bewegten. Die [Geschichte des Geldes](/artikel/geschichte-des-geldes/) zeigt, wie Kredit und Münze dabei neue Formen annahmen.
 
 War Europa nun der Welt überlegen? Um 1600 hätte das kaum jemand behauptet. China unter den Ming hatte mehr Menschen als ganz Europa, das Mogulreich in Indien war reich und mächtig, die Osmanen standen in Ungarn. Europäer beherrschten Küstenplätze in Asien und Afrika, aber keine der großen asiatischen Mächte. Der amerikanische Historiker Kenneth Pomeranz hat argumentiert, dass die wirtschaftliche Führung Englands gegenüber dem Jangtse-Delta erst um 1800 eindeutig wurde. Andere, etwa Stephen Broadberry, sehen den Nordwesten Europas schon früher auf einem eigenen Weg. Sicher ist: Die Grundlage des späteren Vorsprungs, Amerika, Flotten, konkurrierende Staaten, wurde in diesen Jahren gelegt, ohne dass er schon sichtbar war. Wie es weiterging, erzählt [Europa im Zeitalter der Imperien](/artikel/europa-zeitalter-der-imperien-1500-1700/).
+
+Auch innerhalb Europas verschoben sich die Gewichte. Die Fürsten im Osten lieferten Getreide und Holz und banden dafür ihre Bauern fester, während im Nordwesten Handel und Gewerbe wuchsen. Dass derselbe Weltmarkt die einen freier und die anderen unfreier machen konnte, gehört zu den wichtigsten Lehren dieser Jahrhunderte.
 
 ## Was zerbrach
 

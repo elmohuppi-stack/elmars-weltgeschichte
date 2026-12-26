@@ -63,7 +63,7 @@ Unter all den Stürmen wuchs ein Gebilde, das uns selbstverständlich vorkommt: 
 
 Kein Ereignis allein stürzte die alte Ordnung. Die Pest lockerte Abhängigkeiten, der Krieg stärkte die Könige, das Schisma schwächte die Päpste, die Presse verbreitete den Streit. Jede Antwort auf eine Not schuf die nächste. Bruno war kein Märtyrer der Naturforschung, aber ein Kind dieser Zeit: Alle Fragen standen offen, und die Mächtigen schlossen sie mit Gewalt.
 
-Wer mehr wissen will, kann nachlesen, [was die Steuerlisten von Florenz über Familien verraten](/artikel/eine-alte-welt-zerbricht-1300-1600/#kapitel-4) oder [warum China seine Flotten heimholte](/artikel/eine-alte-welt-zerbricht-1300-1600/#kapitel-12). Alles steht in [Eine alte Welt zerbricht](/artikel/eine-alte-welt-zerbricht-1300-1600/).
+Wer mehr wissen will, kann nachlesen, [was die Steuerlisten von Florenz über Familien verraten](/artikel/eine-alte-welt-zerbricht-1300-1600/#kapitel-4) oder [warum China seine Flotten heimholte](/artikel/eine-alte-welt-zerbricht-1300-1600/#kapitel-13). Alles steht in [Eine alte Welt zerbricht](/artikel/eine-alte-welt-zerbricht-1300-1600/).
 
 # Quellen und weiterführende Literatur
 
