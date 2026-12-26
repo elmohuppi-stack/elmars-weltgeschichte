@@ -245,7 +245,7 @@ Schließlich entscheidet der Zuschnitt. Wer die Antike mit dem Fall Westroms end
 
 Die Antwort auf die Leitfrage lautet deshalb: Menschen sehen den Kreislauf, weil er ihnen Ordnung gibt, weil er aus der Erfahrung des eigenen Lebens stammt und weil einzelne seiner Beobachtungen zutreffen. Dass er ein Gesetz sei, hat keiner der Denker gezeigt. Scipio vor dem brennenden Karthago hatte recht, dass auch Rom nicht ewig herrschen würde. Bis zur ersten Plünderung der Stadt durch ein fremdes Heer nach seiner Zeit vergingen allerdings mehr als fünfhundert Jahre, und das Reich im Osten bestand noch ein Jahrtausend länger.
 
-Was wirklich geschah, wenn Reiche endeten, erzählt der nächste Teil der Reihe. Was die heutige Forschung von Gesetzen hält, steht im Artikel [Gibt es Gesetze des Zerfalls?](/artikel/gesetze-des-zerfalls/).
+Was wirklich geschah, wenn Reiche endeten, erzählt der nächste Teil, [Wie Reiche enden](/artikel/wie-reiche-enden/). Was die heutige Forschung von Gesetzen hält, steht im Artikel [Gibt es Gesetze des Zerfalls?](/artikel/gesetze-des-zerfalls/).
 
 # Quellen und weiterführende Literatur
 
