@@ -1,8 +1,8 @@
 ---
-title: "Christentum, Protestantismus und der Aufstieg Europas – Wie der Glaube eine Weltzivilisation prägte"
+title: "Christentum, Protestantismus und der Aufstieg Europas"
 slug: "christentum-protestantismus-aufstieg-europas"
 status: veroeffentlicht
-summary: "Welche Rolle spielten Christentum und Protestantismus beim Aufstieg Europas? Ein Essay über Bildung, Wissenschaft, Wirtschaft, politische Konkurrenz und die Gewalt der kolonialen Expansion."
+summary: "1601 bestaunt Chinas Hof zwei europäische Uhren, 1842 diktieren britische Kanonenboote dem Reich einen Vertrag. Was hatte das Christentum damit zu tun, und was der Protestantismus?"
 topic: "christentum-europa"
 edition: "lang"
 topics: ["Christentum", "Protestantismus", "Europa", "Reformation", "Wissenschaft", "Wirtschaftsgeschichte", "Aufklärung", "Kolonialismus"]
@@ -18,871 +18,250 @@ zeit: "Vom Frühmittelalter bis zum Ersten Weltkrieg, 500–1914"
 fragen:
   - frage: "War das Christentum die Grundlage des europäischen Aufstiegs?"
     abschnitt: "War das Christentum die Grundlage"
-    antwort: "Der Essay sieht darin einen wesentlichen historischen Ausgangsrahmen, aber keine alleinige Ursache: Politische Zersplitterung, Wirtschaft, Geografie und Wissenschaft wirkten mit."
+    antwort: "Es war eine wichtige Grundlage für Bildung, Recht und Menschenbild, aber keine hinreichende Ursache. Politische Zersplitterung, Handel, Kohle, Wissenschaft und Gewalt gehören ebenso dazu."
   - frage: "Hat der Protestantismus den Kapitalismus hervorgebracht?"
     abschnitt: "Hat der Protestantismus den Kapitalismus"
-    antwort: "So einfach nicht. Max Webers These ist anregend, doch der Protestantismus war eher ein Beschleuniger als der Ursprung."
+    antwort: "Nein, Handel und Banken blühten lange vor Luther. Ob protestantische Arbeitsmoral oder Lesefähigkeit die Wirtschaft beschleunigten, ist umstritten."
   - frage: "Welche Schattenseiten hatte der Aufstieg Europas?"
-    abschnitt: "Christentum und Kolonialismus"
-    antwort: "Er beruhte auch auf Gewalt, Kolonialherrschaft und Ausbeutung, die teilweise religiös gerechtfertigt wurden."
+    abschnitt: "Kreuz und Kette"
+    antwort: "Eroberung, Sklavenhandel und Kolonialherrschaft. Christen rechtfertigten sie, und Christen klagten sie an."
 stationen:
   - jahr: 313
     wann: "313"
-    titel: "Das Christentum wird anerkannt"
-    text: "Unter Konstantin wird die verfolgte Religion rechtlich anerkannt."
+    titel: "Das Christentum wird erlaubt"
+    text: "Konstantin und Licinius gewähren den Christen Religionsfreiheit."
     abschnitt: "Das Erbe Roms"
   - jahr: 1250
     wann: "13. Jahrhundert"
     titel: "Glauben und Vernunft"
-    text: "Die Scholastik und Thomas von Aquin verbinden Theologie mit Aristoteles."
-    abschnitt: "Die Scholastik"
+    text: "An den Universitäten verbinden Gelehrte wie Thomas von Aquin Theologie mit Aristoteles."
+    abschnitt: "Universitäten"
   - jahr: 1517
     wann: "1517"
-    titel: "Luther und die Reformation"
-    text: "Eine Entwicklung beginnt, die Europa grundlegend verändert."
-    abschnitt: "Martin Luther"
+    titel: "Luthers Thesen"
+    text: "Aus einem Streit um den Ablass wird die Reformation."
+    abschnitt: "Ein Mönch"
   - jahr: 1618
     wann: "1618–1648"
     titel: "Der Dreißigjährige Krieg"
-    text: "Die zerstörerische Seite religiöser Konkurrenz verwüstet Mitteleuropa."
-    abschnitt: "Der Dreißigjährige Krieg"
+    text: "Glaubensstreit und Machtpolitik verwüsten Mitteleuropa."
+    abschnitt: "Krieg um die Wahrheit"
   - jahr: 1660
     wann: "1660"
     titel: "Die Royal Society"
-    text: "Gelehrte Gesellschaften geben der neuen Wissenschaft feste Formen."
-    abschnitt: "Die wissenschaftliche Revolution"
+    text: "Die neue Wissenschaft bekommt eine feste Gesellschaft."
+    abschnitt: "Die neue Wissenschaft"
   - jahr: 1789
     wann: "1776 und 1789"
     titel: "Rechte und Revolutionen"
-    text: "Die Aufklärung wird politisch wirksam."
-    abschnitt: "Die Aufklärung und die politischen Revolutionen"
+    text: "In Amerika und Frankreich werden Menschenrechte zum politischen Programm."
+    abschnitt: "Der Mut zum eigenen Verstand"
+  - jahr: 1842
+    wann: "1842"
+    titel: "Der Vertrag von Nanking"
+    text: "Britische Kriegsschiffe erzwingen Chinas Zugeständnisse."
+    abschnitt: "Warum nicht China"
 ---
 
 # Leitfrage
 
-Welche Rolle spielten Christentum und Protestantismus im europäischen Aufstieg, und wie wirkten religiöse Traditionen, politische Konkurrenz, wirtschaftliche Institutionen, Wissenschaft, Technologie und koloniale Gewalt zusammen?
+Warum stieg gerade Europa zur Weltmacht auf, und welchen Anteil hatten daran Christentum und Protestantismus?
 
 # Entwurf
 
-# **Christentum, Protestantismus und der Aufstieg Europas – Wie der Glaube eine Weltzivilisation prägte**
+Im Januar 1601 erreicht ein italienischer Jesuit Peking. Matteo Ricci hat Geschenke für den Kaiser dabei: Bilder der Muttergottes, ein kleines Tasteninstrument, eine Weltkarte und zwei Uhren, die von selbst die Stunden schlagen. Die Uhren machen Eindruck. Den Kaiser Wanli wird Ricci nie zu sehen bekommen, doch er darf bleiben, unter anderem weil jemand die Werke in Gang halten muss.
 
-*Eine Geschichte über Religion, Wissenschaft, Wirtschaft, Macht und die Entstehung der modernen Welt*
+![Gemälde: Ein bärtiger Mann mit hoher schwarzer Kappe und weitem dunklem Gewand, darunter eine lateinische Inschrift.](/bilder/christentum-ricci.jpg "Matteo Ricci in der Tracht eines chinesischen Gelehrten, gemalt 1610 von Emmanuel Pereira (Yu Wenhui), einem chinesischen Jesuitenbruder. | Bild: Il Gesù, Rom, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ricciportrait.jpg), gemeinfrei.")
 
-## **Einleitung: Warum ausgerechnet Europa?**
+Niemand in dieser Stadt wäre auf den Gedanken gekommen, dass der Gast aus einem überlegenen Weltteil stammt. China hat weit mehr Einwohner als ganz Europa, eine geschulte Beamtenschaft, Druckereien, Porzellan und Seide, nach denen sich Kaufleute rund um den Globus drängen. Ricci selbst lernt jahrelang die klassischen Schriften, um als Gelehrter ernst genommen zu werden.
 
-Zwischen dem Jahr 1000 und dem Beginn des 20. Jahrhunderts vollzog sich eine der bemerkenswertesten Entwicklungen der Menschheitsgeschichte: Europa, ein vergleichsweise kleiner und lange Zeit politisch zersplitterter Kontinent am westlichen Rand Eurasiens, stieg zur dominierenden Macht der Welt auf.
+Knapp zweihundertfünfzig Jahre später liegt vor Nanking eine britische Flotte. An Bord eines Kriegsschiffs unterzeichnen chinesische Unterhändler einen Vertrag, der Häfen öffnet und Hongkong an die Briten abtritt. Was ist dazwischen geschehen? Warum dampften 1842 europäische Schiffe den Jangtse hinauf und nicht chinesische die Themse?
 
-Um das Jahr 1000 war Europa in vielerlei Hinsicht keineswegs führend. Die islamische Welt verfügte über bedeutende wissenschaftliche Zentren, China besaß eine hochentwickelte Verwaltung, eine leistungsfähige Wirtschaft und zahlreiche technische Errungenschaften. Indien war ein Zentrum der Mathematik und des Handels. Die großen Handelsnetze Eurasiens verbanden Gesellschaften, deren wirtschaftliche und kulturelle Leistungen Europa teilweise weit voraus waren. Doch innerhalb der folgenden Jahrhunderte veränderte sich das Kräfteverhältnis grundlegend. Europa entwickelte:
+Eine alte Antwort lautet: wegen des Christentums, genauer wegen des Protestantismus. Die Antwort hat starke Argumente und große Löcher. Um beides zu sehen, muss man vierzehnhundert Jahre zurückgehen.
 
-- Die moderne experimentelle Naturwissenschaft.
-- Die wissenschaftliche Revolution und die Grundlagen der modernen Physik.
-- Den modernen Kapitalismus und leistungsfähige Finanzmärkte.
-- Die industrielle Revolution.
-- Eine beispiellose militärische und maritime Technologie.
-- Neue politische Ordnungen, Verfassungen und Vorstellungen individueller Rechte.
-- Eine Philosophie, die schließlich die Aufklärung, den Liberalismus und die moderne Demokratie hervorbrachte.
+## Das Erbe Roms: Eine Kirche überlebt das Reich
 
-Europäische Mächte kontrollierten schließlich große Teile der Erde. Europäische Sprachen, Rechtssysteme, Wissenschaften, politische Institutionen und wirtschaftliche Organisationsformen wurden weltweit prägend. Die entscheidende Frage lautet deshalb: **Warum geschah das gerade in Europa?**
+Im Jahr 313 verständigen sich die Kaiser Konstantin und Licinius in Mailand darauf, das Christentum wie andere Religionen zu erlauben. Eine eben noch verfolgte Gemeinschaft kann nun Kirchen bauen und Besitz haben. 380 erklärt Kaiser Theodosius den christlichen Glauben in seiner nizänischen Form zur verbindlichen Religion des Reiches.
 
-Eine mögliche Erklärung liegt im Christentum. Europa war über viele Jahrhunderte eine weitgehend christlich geprägte Zivilisation. Seine Universitäten, Bildungsinstitutionen, politischen Vorstellungen und kulturellen Werte entwickelten sich in einem christlichen Umfeld. Später veränderte die Reformation diese Welt tiefgreifend. Aber war das Christentum tatsächlich eine wesentliche Voraussetzung für den europäischen Aufstieg? Hat insbesondere der Protestantismus wirtschaftlichen Fortschritt, wissenschaftliche Neugier und technische Innovation begünstigt? Oder waren es vielmehr politische Konkurrenz, geografische Bedingungen, wirtschaftliche Interessen und institutionelle Entwicklungen? Die Antwort fällt differenzierter aus, als es religiöse und religionskritische Geschichtserzählungen oft nahelegen. Meine zentrale These lautet:
+Ein Jahrhundert später gibt es im Westen keinen Kaiser mehr. Die Kirche aber bleibt. Ihre Bischöfe sitzen in den alten Römerstädten, oft aus den Familien, die früher die Verwaltung stellten. Sie sprechen Latein, führen Verzeichnisse, halten Synoden ab und schreiben einander Briefe. Während Königreiche entstehen und vergehen, ist sie das einzige Netz, das von Irland bis Italien reicht.
 
-**Das Christentum war eine wichtige kulturelle und institutionelle Grundlage der europäischen Zivilisation. Es schuf bestimmte Voraussetzungen für die Entwicklung von Bildung, Wissenschaft, Recht und gesellschaftlicher Organisation. Der Protestantismus veränderte diese Voraussetzungen erheblich und begünstigte in bestimmten Regionen neue Formen von Bildung, wirtschaftlicher Disziplin und politischer Selbstorganisation. Aber weder das Christentum noch der Protestantismus allein erklären den Aufstieg Europas. Entscheidend war das Zusammenwirken religiöser Traditionen mit politischer Konkurrenz, wirtschaftlichen Institutionen, wissenschaftlicher Offenheit und technischer Entwicklung.**
-
-Um das zu verstehen, müssen wir weit zurückgehen.
-
-# **Teil I – Das Christentum und die Entstehung Europas**
-
-## **1. Das Erbe Roms und die Christianisierung Europas**
-
-Als das Weströmische Reich im 5. Jahrhundert zerfiel, verschwand seine politische Ordnung weitgehend. Seine kulturellen und institutionellen Grundlagen überlebten jedoch. Eine der wichtigsten Institutionen, die den Übergang von der Antike zum Mittelalter überbrückten, war die christliche Kirche. Das Christentum hatte sich bereits im Römischen Reich ausgebreitet. Im Jahr 313 wurde es durch die Mailänder Vereinbarung unter Konstantin rechtlich anerkannt. Unter Theodosius I. wurde das nizänische Christentum 380 zur maßgeblichen Reichsreligion. Damit begann eine Entwicklung, die für die spätere europäische Geschichte von kaum zu überschätzender Bedeutung war. Als die römische Zentralverwaltung im Westen verschwand, blieb die Kirche als überregionale Organisation bestehen. Sie verfügte über:
-
-- Eine gemeinsame religiöse Lehre.
-- Eine hierarchische Organisationsstruktur.
-- Eine gemeinsame Bildungssprache, das Latein.
-- Ein Netzwerk von Bischofssitzen.
-- Schriftkundige Geistliche.
-- Überregionale Kommunikations- und Verwaltungsstrukturen.
-
-Während politische Herrschaftsgebiete zerfielen und sich ständig veränderten, blieb die Kirche eine vergleichsweise stabile Institution. Dabei ging es um weit mehr als Religion. Es hatte enorme gesellschaftliche Folgen. Ein fränkischer König konnte kommen und gehen, ein lokaler Herrscher konnte sein Territorium verlieren, ein Reich konnte zerfallen. Die Kirche dagegen bewahrte eine übergreifende institutionelle Kontinuität. Sie wurde damit zu einem der wichtigsten Träger der europäischen Zivilisation.
-
-### **Die Kirche als Bewahrerin des antiken Wissens**
-
-Eine verbreitete Vorstellung lautet, dass das Mittelalter das antike Wissen vollständig verloren habe und erst die Renaissance dieses wiederentdeckte. Diese Darstellung greift zu kurz. Klöster und kirchliche Schulen bewahrten zahlreiche antike Texte, kopierten Handschriften und pflegten die lateinische Bildungstradition. Besonders wichtig waren die Benediktinerklöster, deren Regel von Benedikt von Nursia im 6. Jahrhundert geprägt wurde. Das Kloster war nicht nur ein Ort des Gebets, sondern auch:
+Zu diesem Netz gehören die Klöster. Benedikt von Nursia gibt seiner Gemeinschaft im 6. Jahrhundert eine Regel, die den Tag zwischen Gebet, Arbeit und Lesung teilt. Lesen setzt Bücher voraus, und Bücher müssen Blatt für Blatt abgeschrieben werden. In den Schreibstuben entstehen Bibeln und Gebetbücher, aber auch Abschriften von Vergil, Cicero und Seneca.
 
 ![Buchmalerei: Ein Mann sitzt an einem Schreibpult und schreibt, umgeben von aufgeschlagenen und gestapelten Büchern.](/bilder/christentum-schreiber-mielot.jpg "Der Schreiber und Übersetzer Jean Miélot bei der Arbeit, gemalt in der zweiten Hälfte des 15. Jahrhunderts. Er arbeitete am burgundischen Hof, nicht im Kloster; das Bild zeigt aber anschaulich, wie Bücher vor dem Druck entstanden. | Bild: Brüssel, Königliche Bibliothek, MS 9278, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jean_Mi%C3%A9lot,_Brussels.jpg), gemeinfrei.")
 
-- Eine landwirtschaftliche Produktionseinheit.
-- Ein Bildungszentrum.
-- Eine Bibliothek.
-- Eine Schreibwerkstatt.
-- Ein Ort der Verwaltung und Dokumentation.
-- Ein Zentrum handwerklicher und technischer Kenntnisse.
+Das Bild vom Kloster als Rettungsinsel der Antike braucht allerdings Abstriche. Sehr viele Werke gingen verloren, manches Pergament wurde abgeschabt und neu beschrieben. Byzanz und die islamische Welt bewahrten einen weit größeren Teil des griechischen Wissens. Dennoch hätte der lateinische Westen ohne seine Mönche und Domschulen kaum Menschen gehabt, die überhaupt schreiben konnten.
 
-Mönche kopierten Werke von Cicero, Vergil, Seneca und anderen antiken Autoren. Auch philosophische und naturkundliche Schriften wurden überliefert. Dabei darf man allerdings nicht idealisieren: Viele antike Werke gingen verloren, die Überlieferung war selektiv, und nicht jedes Kloster war ein bedeutendes wissenschaftliches Zentrum. Trotzdem wäre die europäische Geistesgeschichte ohne die mittelalterliche Klosterkultur kaum denkbar.
+Um 800 lässt Karl der Große Schulen an Klöstern und Domkirchen einrichten und fehlerhafte Texte verbessern. Die kleinen, klaren Buchstaben, die seine Schreiber verwenden, sind die Vorfahren der Schrift, die Sie gerade lesen. Mission und Herrschaft gingen dabei Hand in Hand: Den Sachsen ließ derselbe Karl die Taufe mit dem Schwert aufzwingen.
 
-### **Die christliche Vorstellung vom Menschen**
+## Jede Seele zählt: Ein Menschenbild mit Sprengkraft
 
-Noch bedeutender war möglicherweise eine Veränderung im Menschenbild. Das Christentum brachte mehrere Vorstellungen in die europäische Kultur ein, die langfristig große Wirkungen entfalten sollten:
+Die Kirche brachte noch etwas mit, das schwerer zu greifen ist: eine Vorstellung vom Menschen. Jeder ist Geschöpf Gottes, der Bauer wie der Kaiser. Jeder hat ein Gewissen und muss sich selbst verantworten. Und auch der Herrscher steht unter einem Gesetz, das er nicht gemacht hat.
 
-**1. Die Würde des Menschen**
+Mit Gleichheit im heutigen Sinn hatte das wenig zu tun. Die mittelalterliche Gesellschaft war streng gestuft, Leibeigenschaft galt als normal, und die Kirche besaß selbst Güter mit unfreien Bauern. Gleich waren die Menschen vor dem Richterstuhl Gottes, nicht vor dem des Grundherrn. Aber ein solcher Gedanke lässt sich später beim Wort nehmen. Wer behauptet, alle Seelen seien gleich viel wert, liefert Kritikern der Ordnung ein Argument.
 
-Jeder Mensch gilt als Geschöpf Gottes und besitzt eine besondere Würde. Diese Würde hängt nicht ausschließlich von Herkunft, Vermögen oder gesellschaftlichem Rang ab. Im mittelalterlichen Europa führte das keineswegs zu Gleichberechtigung. Die Gesellschaft blieb streng hierarchisch, und Sklaverei, Leibeigenschaft und extreme soziale Ungleichheit bestanden fort. Aber es existierte eine religiöse Vorstellung, aus der sich später Argumente für eine universelle Menschenwürde entwickeln ließen.
+Eine andere Wirkung war womöglich ganz unbeabsichtigt. Die westliche Kirche verbot über Jahrhunderte Ehen zwischen Verwandten, zeitweise bis in sehr entfernte Grade. Eine Forschergruppe um Jonathan Schulz und Joseph Henrich argumentierte 2019, dies habe die großen Sippenverbände aufgelöst. Wo die Kernfamilie vorherrsche, müssten Menschen eher mit Fremden kooperieren, in Städten, Zünften und Vereinen. Die Studie stützt sich auf statistische Zusammenhänge und ist umstritten. Sie zeigt aber, dass der Einfluss einer Religion an Stellen liegen kann, an die ihre Lehrer nie gedacht haben.
 
-**2. Die Bedeutung des Gewissens**
+## Universitäten: Wo der Zweifel Methode wurde
 
-Der Mensch ist nicht nur Teil einer gesellschaftlichen Ordnung. Er steht auch persönlich vor Gott und muss Verantwortung für sein Handeln übernehmen. Diese Vorstellung stärkte langfristig die Bedeutung des individuellen Gewissens.
-
-**3. Die Vorstellung einer moralischen Ordnung**
-
-Auch Könige und Kaiser waren nicht uneingeschränkt souverän. Sie standen grundsätzlich unter einem höheren göttlichen und moralischen Gesetz. Das hieß jedoch nicht, dass die Kirche politische Willkür verhindern konnte. Aber es entstand eine Vorstellung, dass weltliche Macht einer übergeordneten Ordnung unterliegt.
-
-**4. Die Gleichheit der Seelen**
-
-Vor Gott waren Kaiser und Bauer gleichermaßen Menschen. Auch diese Vorstellung führte nicht unmittelbar zu politischer Gleichheit. Sie enthielt aber einen Gedanken, der später für die Entwicklung universeller Rechte wichtig werden konnte. Daran wird sichtbar bereits eine interessante Besonderheit des Christentums: Es konnte gleichzeitig bestehende Herrschaftsordnungen stabilisieren und gedankliche Grundlagen liefern, aus denen sich diese Herrschaftsordnungen später kritisieren ließen.
-
-## **2. Die mittelalterliche Kirche als europäische Bildungsinstitution**
-
-Eine der bedeutendsten Leistungen des mittelalterlichen Christentums war die Entstehung des europäischen Universitätswesens. Die ersten Universitäten entstanden im Hochmittelalter, insbesondere ab dem 11. und 12. Jahrhundert. Zu den wichtigsten frühen Zentren gehörten:
-
-- Universität Bologna.
-- Universität Paris.
-- Universität Oxford.
-- Universität Cambridge.
-- Universität Salamanca.
-
-Diese Universitäten entstanden in einer christlichen Gesellschaft und waren eng mit kirchlichen Institutionen verbunden. Ihre Bedeutung für den späteren europäischen Aufstieg kann kaum überschätzt werden. Zum ersten Mal entwickelte sich in Europa ein überregional verbundenes System von Hochschulen, das:
-
-- Wissenschaftler aus verschiedenen Ländern zusammenführte.
-- Lehrpläne und akademische Abschlüsse etablierte.
-- Wissen systematisch weitergab.
-- Gelehrte Diskussionen institutionalisierte.
-- Eine eigene akademische Gemeinschaft schuf.
-
-Ein Student konnte beispielsweise in Paris studieren, nach Bologna wechseln und später in Oxford lehren. Latein ermöglichte dabei eine gemeinsame Wissenschaftssprache über politische Grenzen hinweg. Das war ein enormer Vorteil gegenüber einer Welt, in der wissenschaftliche Kommunikation häufig stärker an einzelne Höfe, Regionen oder religiöse Institutionen gebunden war.
+Um 1100 wachsen die Städte, und mit ihnen der Bedarf an Juristen, Ärzten und gebildeten Klerikern. In Bologna schließen sich Studenten des Rechts zusammen, in Paris Lehrer und Schüler der Theologie. Aus diesen Genossenschaften werden Universitäten, bald auch in Oxford, Cambridge und Salamanca. Sie haben eigene Rechte, vergeben Abschlüsse und lehren auf Latein, sodass ein Gelehrter von Krakau nach Paris wechseln kann.
 
 ![Buchmalerei: Ein Gelehrter trägt von einem hohen Katheder vor, die Studenten sitzen in Reihen, manche lesen mit, einer scheint zu schlafen.](/bilder/christentum-vorlesung-bologna.jpg "Vorlesung des Heinrich von Deutschland, gemalt von Laurentius de Voltolina in der zweiten Hälfte des 14. Jahrhunderts. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laurentius_de_Voltolina_001.jpg), gemeinfrei.")
 
-### **Die Scholastik: Glauben und Vernunft**
+Gelehrt wird durch Streit. Ein Magister stellt eine Frage, sammelt Gründe dafür und dagegen und entscheidet dann. Diese Methode heißt Scholastik. Ihr Lieblingsautor ist ein Heide: Aristoteles. Viele seiner Schriften erreichen den Westen erst jetzt, übersetzt aus dem Griechischen und aus dem Arabischen, zusammen mit den Kommentaren von Avicenna und Averroes. Ein guter Teil dessen, was Europas Gelehrte lernten, kam also aus der islamischen Welt.
 
-Besonders interessant ist die mittelalterliche Scholastik. Sie wird häufig als Beispiel für die Unterordnung der Vernunft unter den Glauben dargestellt. Das trifft teilweise zu, unterschätzt aber ihre intellektuelle Bedeutung. Scholastische Denker versuchten, religiöse Wahrheiten mit logischer Argumentation und philosophischen Methoden zu untersuchen.
+Thomas von Aquin, ein Dominikaner des 13. Jahrhunderts, will beides zusammenbringen. Wahrheit, so sein Gedanke, kann der Wahrheit nicht widersprechen: Was die Vernunft sicher erkennt, muss mit dem richtig verstandenen Glauben vereinbar sein. Damit erhält die Erforschung der Welt einen eigenen Platz. Er ist nicht unbegrenzt. 1277 verurteilt der Bischof von Paris eine lange Reihe von Lehrsätzen, die an der Universität kursieren. Die Kirche baute die Hörsäle und bestimmte zugleich, was darin nicht gelten durfte.
 
-Ein zentraler Vertreter war Thomas von Aquin (1225–1274). Er versuchte, die Philosophie des Aristoteles mit der christlichen Theologie zu verbinden. Seine Grundidee war bemerkenswert: Wahrheit kann nicht im Widerspruch zu Wahrheit stehen. Wenn die Vernunft etwas zuverlässig erkennt, kann es letztlich nicht im Widerspruch zu einer richtigen Erkenntnis des Glaubens stehen. Damit erhielt die rationale Untersuchung der Welt einen legitimen Platz innerhalb des christlichen Denkens. Das hieß jedoch nicht, dass die Kirche jede wissenschaftliche Erkenntnis akzeptierte. Aber es entstand eine intellektuelle Tradition, die systematische Argumentation, logische Schlussfolgerung und begriffliche Präzision hoch bewertete.
+## Keiner herrscht allein
 
-### **Die Wiederentdeckung des Aristoteles**
+Im Januar 1077 steht ein König im Schnee vor einer Burg in Norditalien, so erzählt es jedenfalls der Bericht seines Gegners. Heinrich IV. bittet in Canossa den Papst, den Kirchenbann aufzuheben. Die Szene gehört zu einem langen Ringen darum, wer Bischöfe einsetzen darf. Keine Seite gewinnt es ganz.
 
-Eine weitere wichtige Entwicklung war die Wiederaufnahme antiker Philosophie. Ein großer Teil der europäischen Aristoteles-Rezeption erfolgte über arabische und griechische Überlieferung. Gelehrte wie Avicenna und Averroes hatten Aristoteles intensiv untersucht und kommentiert. Über Übersetzungen aus dem Arabischen und Griechischen gelangten zahlreiche Werke wieder in den europäischen Wissenschaftsbetrieb. Europa verdankte einen erheblichen Teil seiner intellektuellen Entwicklung also nicht nur seiner eigenen Tradition, sondern auch der Vermittlungsleistung der islamischen Welt. Für die hier behandelte Frage ist das entscheidend: Der europäische Aufstieg entstand nicht in kultureller Isolation, sondern durch die Aufnahme, Weiterentwicklung und teilweise auch Überwindung fremder Wissensbestände.
+Gerade darin liegt ein europäisches Merkmal. Papst und Kaiser, Könige und Fürsten, Städte, Orden und Universitäten haben jeweils eigene Rechte und verteidigen sie. Wer mit einer Macht in Konflikt gerät, findet oft Schutz bei einer anderen. Kaufleute ziehen in die Stadt mit den besseren Bedingungen, Gelehrte an den Hof, der sie aufnimmt.
 
-# **Teil II – Die widersprüchliche Rolle der Kirche**
+Aus dem Streit erwächst auch Recht. Die Kirche entwickelt das kanonische Recht mit Prozessregeln, Berufungswegen und der Idee, dass eine Körperschaft wie eine Person handeln kann. Juristen verbinden es mit dem wiederentdeckten römischen Recht. Manche Historiker sehen hier die Wurzel des westlichen Rechtsstaats.
 
-## **3. War die Kirche ein Motor oder ein Hindernis des Fortschritts?**
+Die Zersplitterung hatte ihren Preis. Europa führte fast ununterbrochen Krieg, Zölle zerschnitten die Flüsse, und religiöse Abweichler wurden verbrannt. Niemand hatte diese Ordnung geplant. Aber keine Instanz konnte für den ganzen Kontinent ein Verbot durchsetzen. Wie viel das bedeutete, zeigt sich 1517.
 
-An dieser Stelle ist eine differenzierte Betrachtung nötig. Die christliche Kirche war keineswegs durchgehend wissenschaftsfeindlich. Sie stellte einen wesentlichen Teil der europäischen Bildungsinfrastruktur bereit. Gleichzeitig besaß sie eine enorme Autorität über das Denken und die gesellschaftliche Ordnung. Diese Doppelrolle prägte die europäische Geschichte. Auf der einen Seite förderte die Kirche:
+## Kaufleute, Kredit und ein gewagtes Zinsverbot
 
-- Bildung und Schriftlichkeit.
-- Universitäten und Schulen.
-- Philosophie und Theologie.
-- Überlieferung antiker Texte.
-- Systematische Diskussionen.
-- Naturphilosophische Untersuchungen.
+Während in Paris über Aristoteles gestritten wird, lernen italienische Kaufleute etwas ebenso Folgenreiches: Geschäfte zu führen, ohne selbst zu reisen. Ein Haus in Florenz hat Vertreter in Brügge, London und Avignon. Statt Säcke voll Silber über die Alpen zu schleppen, schickt man einen Wechsel, ein Stück Papier, das an einem anderen Ort in anderer Münze eingelöst wird. Die doppelte Buchführung zeigt auf einen Blick, ob sich eine Fahrt gelohnt hat. Venedig und Genua sichern ihre Schiffe durch Teilhaber und später durch Versicherungen.
 
-Auf der anderen Seite versuchte sie, bestimmte Grenzen des Denkens zu kontrollieren. Wissenschaftliche Aussagen, die als Widerspruch zur verbindlichen kirchlichen Lehre verstanden wurden, konnten gefährlich werden. Ein bekanntes Beispiel ist der Fall Galileo Galilei.
+Die Kirche verbot dabei den Zins auf Darlehen als Wucher. Gebremst hat das weniger, als man meinen könnte. Wer Geld gab, konnte sich am Risiko beteiligen, Wechselkurse nutzen oder eine Entschädigung für entgangenen Gewinn vereinbaren. Theologen stritten ernsthaft darüber, was noch erlaubt war, und mussten dafür die Wirtschaft verstehen. Die Medici, Bankiers auch der Päpste, wurden mit solchen Geschäften reich und stifteten Kirchen und Klöster.
 
-Galilei vertrat das heliozentrische Weltbild, nach dem die Erde um die Sonne kreist. Seine Auseinandersetzung mit der römischen Inquisition zeigte, dass wissenschaftliche Erkenntnisse mit religiöser Autorität kollidieren konnten. Allerdings war die Situation komplizierter als ein einfacher Konflikt zwischen Wissenschaft und Religion. Auch die wissenschaftliche Beweislage war zu Galileis Lebzeiten noch nicht vollständig. Und innerhalb der Kirche gab es durchaus Wissenschaftler, die astronomische Forschung betrieben. Entscheidend war: Die Kirche beanspruchte in bestimmten Fragen eine Deutungshoheit, die sie nicht ohne Weiteres aufgeben wollte. Das konnte die Entwicklung neuer Erkenntnisse behindern.
+Im Norden schlossen sich Städte zur Hanse zusammen und handelten von Nowgorod bis London. In vielen Städten regierte ein Rat aus Kaufleuten, der Märkte, Gerichte und Steuern selbst ordnete. Zünfte sicherten Qualität und Ausbildung, hielten aber auch Konkurrenten fern. Frei im heutigen Sinn war diese Stadtluft nicht. Doch es gab Orte, an denen ein Vertrag mehr zählte als die Laune eines Grundherrn, und von diesen Orten lagen viele dicht beieinander.
 
-### **Der entscheidende strukturelle Vorteil Europas: Es gab keine einzige allmächtige Autorität**
+## Ein Mönch gegen die Ordnung
 
-Ein besonders bemerkenswertes Merkmal des mittelalterlichen Europas war seine politische und religiöse Zersplitterung. Es gab zwar eine gemeinsame lateinisch-christliche Kultur, aber keine dauerhaft durchsetzbare zentrale politische Macht. Könige, Kaiser, Fürsten, Städte, Bischöfe, Päpste und Universitäten konkurrierten miteinander. Der Papst konnte nicht einfach jeden europäischen Herrscher kontrollieren. Der Kaiser konnte nicht die gesamte Kirche beherrschen. Städte entwickelten eigene Rechte, Universitäten verteidigten ihre Privilegien. Diese Machtverteilung hatte erhebliche Konsequenzen.
-
-Wenn ein Gelehrter an einem Ort Schwierigkeiten bekam, konnte er möglicherweise an einem anderen Ort arbeiten. Wenn ein Herrscher wirtschaftliche Entwicklung förderte, während ein anderer seine Untertanen durch hohe Abgaben belastete, konnten Kaufleute, Handwerker und Spezialisten ausweichen. Wenn ein Fürst eine Universität gründete, konnte er dadurch Prestige gewinnen und qualifizierte Menschen anziehen.
-
-Europa entwickelte auf diese Weise einen Wettbewerb zwischen politischen und institutionellen Zentren. Das ist eine der wichtigsten Erklärungen für seine spätere Innovationskraft. Allerdings war diese Konkurrenz nicht automatisch friedlich oder produktiv. Sie führte auch zu Kriegen, religiöser Verfolgung, Zerstörung und wirtschaftlicher Belastung. Doch sie verhinderte, dass eine einzige Macht dauerhaft sämtliche gesellschaftlichen Entwicklungen kontrollieren konnte.
-
-# **Teil III – Die Reformation: Eine Revolution des europäischen Denkens**
-
-## **4. Martin Luther und die Erschütterung der alten Ordnung**
-
-Im Jahr 1517 begann eine Entwicklung, die Europa grundlegend verändern sollte. Der Augustinermönch Martin Luther veröffentlichte seine 95 Thesen gegen den Ablasshandel. Was zunächst als innerkirchliche Reformdebatte begann, entwickelte sich zu einer fundamentalen Erschütterung der europäischen Gesellschaft. Die Reformation war weit mehr als eine religiöse Auseinandersetzung. Sie stellte die Autoritätsordnung des mittelalterlichen Europas infrage. Bis dahin hatte die katholische Kirche eine außergewöhnliche Stellung inne. Sie beanspruchte die maßgebliche Vermittlung zwischen Gott und Mensch, definierte verbindliche Glaubenslehren und verfügte über eine europaweite institutionelle Macht. Luther stellte diese Ordnung infrage. Seine wichtigsten theologischen Gedanken waren:
+Der Augustinermönch Martin Luther, Theologieprofessor in Wittenberg, wendet sich im Herbst 1517 gegen den Handel mit Ablässen, die Sündenstrafen verkürzen sollen. Seine 95 Thesen sind als Einladung zum gelehrten Streit gedacht. Binnen weniger Monate liest man sie in ganz Deutschland.
 
 ![Gemälde: Brustbild Martin Luthers mit schwarzer Kappe und schwarzem Gewand vor blaugrünem Grund.](/bilder/christentum-luther-cranach.jpg "Martin Luther 1528, gemalt von Lucas Cranach d. Ä. Solche Bildnisse wurden vielfach wiederholt und machten sein Gesicht bekannt. | Bild: Lucas Cranach d. Ä., Kunstsammlungen der Veste Coburg, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Martin_Luther,_1528_(Veste_Coburg).jpg), gemeinfrei.")
 
-- Die Rechtfertigung des Menschen erfolgt durch den Glauben und nicht durch den Erwerb religiöser Verdienste.
-- Die Bibel besitzt eine höhere Autorität als kirchliche Traditionen und päpstliche Entscheidungen.
-- Der einzelne Christ trägt persönliche Verantwortung für seinen Glauben.
-- Das Heil kann nicht durch kirchliche Leistungen oder finanzielle Zahlungen erworben werden.
+Bald geht es um mehr als den Ablass. Der Mensch werde allein durch den Glauben gerecht, lehrt Luther, nicht durch fromme Leistungen. Über dem Papst und den Konzilien stehe die Bibel. 1521 soll er auf dem Reichstag in Worms widerrufen und weigert sich: Sein Gewissen sei an Gottes Wort gebunden. Früher hätte dieser Weg auf dem Scheiterhaufen enden können. Aber der Kurfürst von Sachsen versteckt seinen Professor auf der Wartburg.
 
-Besonders folgenreich war die Vorstellung, dass der einzelne Gläubige selbst Zugang zur Heiligen Schrift haben sollte. Heute mag das selbstverständlich klingen. Im damaligen Europa war es eine tiefgreifende Veränderung.
+Luther wollte die Kirche reformieren, keine freie Gesellschaft gründen. Als die Bauern sich 1525 auf die christliche Freiheit beriefen, stellte er sich schroff auf die Seite der Fürsten. Gegen Andersgläubige konnte er maßlos sein, seine Schriften gegen die Juden gehören zum Schlimmsten, was er hinterlassen hat. Die Freiheit des Gewissens, die er für sich beanspruchte, gestand er anderen nicht ohne Weiteres zu. Dennoch war nun ein Satz in der Welt, den auch andere sprechen konnten.
 
-### **Die Aufwertung des Individuums**
+## Die Bibel und die Presse
 
-Der mittelalterliche Mensch lebte in einer stark hierarchischen Welt. Seine gesellschaftliche Stellung, sein religiöses Leben und seine wirtschaftlichen Möglichkeiten waren eng mit seiner Einbindung in traditionelle Institutionen verbunden. Die Reformation verschob einen Teil dieser Ordnung.
+Um 1450 hatte Johannes Gutenberg in Mainz den Druck mit beweglichen Metalllettern entwickelt. Die Reformation wird sein erstes großes Massenereignis. Flugschriften sind kurz, deutsch, billig und oft bebildert. 1522 erscheint Luthers Übersetzung des Neuen Testaments, 1534 die ganze Bibel.
 
-Der Mensch sollte sich persönlich mit seinem Glauben auseinandersetzen. Er sollte die Bibel lesen, sie verstehen und sein Verhältnis zu Gott selbst verantworten. Das war keine Erfindung der Reformation. Bereits die mittelalterliche Mystik, die spätmittelalterliche Frömmigkeit und verschiedene Reformbewegungen hatten die persönliche Beziehung zu Gott betont. Aber die Reformation machte daraus ein breites gesellschaftliches Programm. Daraus ergaben sich langfristig mehrere wichtige Folgen.
+Wer selbst in der Schrift lesen soll, muss lesen können. Luther forderte die Ratsherren auf, Schulen zu errichten, auch für Mädchen. Die Wirklichkeit folgte langsam, und vielerorts blieb es beim Auswendiglernen des Katechismus. Über Jahrhunderte aber wurden protestantische Gebiete Nordeuropas zu den Ländern, in denen besonders viele Menschen lesen konnten.
 
-**Erstens: Lesen wurde zu einer religiösen Aufgabe.**
+Die Ökonomen Sascha Becker und Ludger Wößmann haben daraus 2009 eine These gemacht. In den preußischen Kreisen des 19. Jahrhunderts waren protestantische Gegenden wohlhabender, und den Unterschied erklärten sie großenteils mit der höheren Lesefähigkeit. Andere Forscher bezweifeln, dass die Daten diesen Schluss tragen.
 
-Wer die Bibel selbst verstehen sollte, musste lesen können.
+Die katholische Seite blieb nicht stehen. Das Konzil von Trient ordnete zwischen 1545 und 1563 die Lehre und die Ausbildung der Priester neu. Die Jesuiten, Riccis Orden, überzogen Europa mit angesehenen Schulen. Die Konkurrenz um die Seelen wurde auch zu einer Konkurrenz um die Köpfe.
 
-**Zweitens: Bildung erhielt eine neue gesellschaftliche Bedeutung.**
+## Krieg um die Wahrheit
 
-Nicht nur Priester und Gelehrte sollten gebildet sein. Auch gewöhnliche Menschen sollten Zugang zu religiösen Texten erhalten.
+Zunächst brachte die Spaltung vor allem Gewalt. In Frankreich wurden 1572 in der Bartholomäusnacht und den Wochen danach Tausende Protestanten ermordet. Im Reich sollte der Augsburger Religionsfriede von 1555 Ruhe schaffen: Der Landesherr bestimmte das Bekenntnis, wer nicht folgen wollte, durfte auswandern.
 
-**Drittens: Religiöse Autorität wurde pluralisiert.**
+1618 bricht der Streit erneut aus, und dreißig Jahre lang verbindet sich der Glaube mit den Interessen von Dynastien und Großmächten. Das katholische Frankreich unterstützt das protestantische Schweden. Ganze Landstriche verlieren durch Krieg, Hunger und Seuchen einen großen Teil ihrer Bewohner. Der Westfälische Friede von 1648 beendet den Krieg, ohne die Glaubensfrage zu entscheiden. Er regelt nur, wie man nebeneinander leben kann.
 
-Die katholische Kirche verlor ihr Monopol auf die Auslegung des Christentums in großen Teilen Europas.
+Toleranz war damit noch lange nicht erreicht. Aber die Hoffnung, eine Seite werde die andere besiegen, war erschöpft. Verfolgte zogen dorthin, wo man sie brauchte: französische Hugenotten nach Brandenburg und England, Juden aus Portugal nach Amsterdam. Sie brachten Handwerk, Kapital und Verbindungen mit.
 
-**Viertens: Der Einzelne erhielt eine neue Stellung gegenüber institutioneller Autorität.**
+Der wichtigste dieser Flüchtlingsströme zeigt beides. 1685 hebt Ludwig XIV. das Edikt von Nantes auf, das den Protestanten Frankreichs eine begrenzte Duldung gesichert hatte. Rund 200.000 von ihnen verlassen trotz Verbots das Land. Der Verlust des einen Staates wird zum Gewinn seiner Nachbarn. In einem einheitlich regierten Europa hätten diese Menschen nirgends hingehen können.
 
-Es wäre jedoch falsch, daraus unmittelbar eine moderne liberale Individualgesellschaft abzuleiten. Luther unterstützte durchaus weltliche Obrigkeiten und lehnte manche Formen politischer Auflehnung entschieden ab. Sein Individualismus war zunächst religiöser, nicht politischer Natur. Trotzdem veränderte die Reformation die geistigen Voraussetzungen Europas.
+## Hat der Protestantismus den Kapitalismus hervorgebracht?
 
-## **5. Die Bibel, die Druckerpresse und die Entstehung einer lesenden Gesellschaft**
+1904 und 1905 veröffentlicht der Soziologe Max Weber einen Aufsatz, der bis heute Streit auslöst: „Die protestantische Ethik und der Geist des Kapitalismus“. Ihn beschäftigt eine seltsame Haltung. Warum arbeitet jemand rastlos, häuft Gewinn an und gönnt sich davon fast nichts?
 
-Die Reformation fiel in eine Zeit, in der eine andere technische Erfindung bereits begonnen hatte, Europa zu verändern: der Buchdruck mit beweglichen Metalllettern. Johannes Gutenberg hatte um die Mitte des 15. Jahrhunderts in Mainz ein Verfahren entwickelt, mit dem sich Bücher wesentlich effizienter vervielfältigen ließen. Diese Erfindung war eine der wichtigsten technischen Voraussetzungen für die Verbreitung der Reformation.
+Webers Antwort führt zum Calvinismus. Nach dessen Lehre hat Gott vorab bestimmt, wer gerettet wird, und kein gutes Werk kann daran etwas ändern. Für die Gläubigen, so Weber, war diese Ungewissheit kaum auszuhalten. Sie suchten Zeichen der Erwählung in einer streng geordneten Lebensführung. Der Beruf wurde zur Pflicht vor Gott, Verschwendung zur Sünde. Was übrig blieb, floss zurück ins Geschäft.
 
-Vor dem Buchdruck mussten Bücher aufwendig von Hand abgeschrieben werden. Sie waren teuer, selten und häufig nur in Klöstern, Universitäten und wohlhabenden Haushalten vorhanden. Der Buchdruck veränderte diese Situation. Luthers Schriften konnten innerhalb kurzer Zeit in großen Auflagen verbreitet werden. Seine Bibelübersetzung machte die Heilige Schrift einem breiteren deutschsprachigen Publikum zugänglich. Die Verbindung zwischen Reformation und Buchdruck war außerordentlich wirksam:
+Weber behauptete nicht, die Reformation habe den Kapitalismus erschaffen. Das wäre auch leicht zu widerlegen. Venedig, Genua und Florenz kannten Wechsel, Kredit, Versicherung und doppelte Buchführung lange vor Luther, und sie waren katholisch. Die reichen Städte Flanderns ebenso.
 
-1. Die Reformation erzeugte eine enorme Nachfrage nach religiösen Texten.
-2. Die Druckereien konnten diese Nachfrage bedienen.
-3. Die Texte verbreiteten religiöse und politische Ideen über große Entfernungen.
-4. Die Leser wurden zunehmend an gedruckte Informationen gewöhnt.
-5. Die Zahl der Menschen, die lesen und sich mit Texten auseinandersetzen konnten, wuchs langfristig.
+Ob Webers engere These stimmt, lässt sich prüfen. Der Wirtschaftshistoriker Davide Cantoni hat das Wachstum von 272 deutschen Städten zwischen 1300 und 1900 verglichen. Protestantische und katholische Städte entwickelten sich praktisch gleich. Das widerlegt keine Deutung religiöser Mentalitäten in allen Fällen, aber einen allgemeinen Vorsprung der Protestanten findet man dort nicht. Weber hat eine kluge Frage gestellt. Als Erklärung für Europas Reichtum reicht seine Antwort nicht.
 
-Der Buchdruck war dabei keineswegs ausschließlich ein protestantisches Instrument. Auch katholische Institutionen nutzten ihn intensiv. Aber die Reformation beschleunigte die Verbreitung von Druckwerken erheblich.
+## Die neue Wissenschaft
 
-### **Bildung als Voraussetzung für wirtschaftlichen und wissenschaftlichen Fortschritt**
+1543 erscheint das Buch, in dem der Domherr Nikolaus Kopernikus die Sonne in die Mitte setzt. Kepler findet die Gesetze der Planetenbahnen, Galilei richtet sein Fernrohr auf den Jupiter, Newton verbindet 1687 den fallenden Apfel und den Mond in einer einzigen Theorie. Alle vier waren gläubig. Für Kepler und Newton war die Ordnung der Natur die Handschrift ihres Schöpfers.
 
-Hier entsteht eine Verbindung, die für unseren gesamten Artikel wichtig ist. Eine Gesellschaft, in der viele Menschen lesen können, besitzt grundsätzlich bessere Voraussetzungen für:
+Die Idee einer vernünftig eingerichteten Welt, deren Gesetze der Mensch entziffern kann, hat christliche und griechische Wurzeln. Sie konnte Forschung rechtfertigen. Sie verhinderte aber nicht, dass die römische Inquisition Galilei 1633 zum Abschwören zwang und unter Hausarrest stellte. Auch Protestanten hatten anfangs ihre Mühe mit einer bewegten Erde.
 
-- Die Verbreitung technischer Kenntnisse.
-- Die Vermittlung mathematischer und naturwissenschaftlicher Grundlagen.
-- Die Dokumentation von Produktionsverfahren.
-- Die Ausbildung qualifizierter Verwaltungsmitarbeiter.
-- Die Verbreitung neuer wirtschaftlicher Methoden.
-- Die Diskussion politischer und philosophischer Ideen.
+Neu war vor allem die Art zu arbeiten. Man experimentierte, beschrieb den Versuch so, dass andere ihn wiederholen konnten, und stritt öffentlich über das Ergebnis. 1660 gründen Gelehrte in London die Royal Society, 1666 entsteht in Paris eine Akademie der Wissenschaften. Briefe und Zeitschriften verbinden Forscher über Grenzen und Bekenntnisse hinweg.
 
-Der Zusammenhang ist nicht automatisch. Lesen allein erzeugt weder wissenschaftliche Erkenntnis noch Wohlstand. Aber eine breite Lesefähigkeit verbessert die Möglichkeiten, Wissen gesellschaftlich zu verbreiten und über Generationen weiterzugeben. In protestantischen Gebieten wurde die allgemeine Bibellektüre zu einem wichtigen Argument für die Förderung von Schulen. Auch katholische Gebiete entwickelten ein leistungsfähiges Bildungswesen. Besonders die Jesuiten gründeten zahlreiche Schulen und Hochschulen und leisteten einen erheblichen Beitrag zur europäischen Bildung. Die Reformation führte also nicht dazu, dass nur Protestanten gebildet wurden. Sie erhöhte aber den religiösen und politischen Druck, Bildung breiter zugänglich zu machen.
+War der Protestantismus dabei der Motor? Der Soziologe Robert Merton hat das für das puritanische England vertreten. Gegen eine einfache Regel spricht, dass Kopernikus, Galilei und Descartes Katholiken waren und dass Jesuiten zu den fleißigsten Astronomen gehörten. Mit solcher Astronomie empfahlen sie sich sogar in Peking. Entscheidender dürfte gewesen sein, dass ein in Rom verbotener Gedanke in Leiden gedruckt werden konnte. Genau dort erschien 1638 Galileis letztes großes Werk.
 
-## **6. Die Reformation und die Entstehung religiöser Konkurrenz**
+## Amsterdam, London und das Meer
 
-Eine der tiefgreifendsten Folgen der Reformation war die Auflösung der religiösen Einheit Westeuropas. Es entstanden verschiedene protestantische Richtungen:
-
-- Lutheraner.
-- Reformierte und Calvinisten.
-- Anglikaner.
-- Später weitere reformatorische Bewegungen.
-
-Die katholische Kirche reagierte mit einer umfassenden Erneuerungsbewegung, der katholischen Reform beziehungsweise Gegenreformation. Das Konzil von Trient (1545–1563) reformierte zentrale Bereiche der katholischen Kirche. Missstände wurden bekämpft, die Ausbildung der Priester verbessert und die kirchliche Lehre präzisiert. Der Jesuitenorden wurde zu einem wichtigen Träger dieser Erneuerung. Damit entstand in Europa eine Situation, die langfristig erhebliche Auswirkungen hatte: Zwei große christliche Konfessionen und zahlreiche kleinere Bewegungen konkurrierten miteinander um Gläubige, politische Unterstützung und kulturellen Einfluss. Das führte zu gewaltsamen Konflikten, aber auch zu einer neuen Dynamik.
-
-Herrscher konnten nun zwischen verschiedenen Konfessionen wählen oder die konfessionelle Konkurrenz politisch nutzen. Gelehrte und religiöse Minderheiten konnten unter bestimmten Umständen in andere Territorien ausweichen. Ein Beispiel ist die Niederländische Republik, die sich zu einem wichtigen Zufluchtsort für religiöse Minderheiten, Drucker, Kaufleute und Gelehrte entwickelte.
-
-### **Der Dreißigjährige Krieg: Die zerstörerische Seite religiöser Konkurrenz**
-
-Die religiöse Spaltung führte zunächst keineswegs automatisch zu mehr Freiheit. Der Dreißigjährige Krieg (1618–1648) verwüstete weite Teile Mitteleuropas. Religiöse Konflikte verbanden sich mit dynastischen Machtinteressen, territorialen Ambitionen und den geopolitischen Rivalitäten europäischer Großmächte. Der Krieg zeigte, wie gefährlich es werden konnte, wenn politische Herrschaft und religiöse Einheit miteinander verschmolzen. Der Westfälische Frieden von 1648 schuf eine neue europäische Ordnung. Er stärkte die territoriale Eigenständigkeit der Reichsstände und veränderte die politischen Rahmenbedingungen des Heiligen Römischen Reiches.
-
-Die religiöse Einheit Europas war endgültig verloren. Langfristig entwickelte sich daraus eine politische Realität, in der verschiedene Konfessionen und Staaten nebeneinander existierten. Die Vorstellung, dass eine einzige religiöse Autorität die gesamte europäische Gesellschaft verbindlich ordnen könne, verlor zunehmend ihre Grundlage. Das war ein wichtiger Schritt in Richtung der späteren europäischen Staatenordnung.
-
-# **Teil IV – Protestantismus und Wirtschaft: Die berühmte These von Max Weber**
-
-## **7. Hat der Protestantismus den Kapitalismus hervorgebracht?**
-
-Wer den wirtschaftlichen Einfluss des Protestantismus untersucht, kommt kaum an Max Weber vorbei, einem der bekanntesten Soziologen der Geschichte. In seinem 1904/1905 veröffentlichten Werk *Die protestantische Ethik und der Geist des Kapitalismus* entwickelte Weber eine einflussreiche These. Seine Überlegung war, dass bestimmte protestantische Glaubensvorstellungen eine Lebenshaltung begünstigten, die besonders gut zur Entwicklung des modernen Kapitalismus passte. Dabei ging es ihm nicht darum, dass Protestanten grundsätzlich reicher oder geschäftstüchtiger seien. Er untersuchte vielmehr, wie religiöse Vorstellungen das Verhalten von Menschen beeinflussen können.
-
-### **Die Berufung: Arbeit als religiöse Pflicht**
-
-Im mittelalterlichen Christentum existierte eine gewisse Unterscheidung zwischen dem gewöhnlichen weltlichen Leben und dem besonderen religiösen Leben. Mönche, Priester und Ordensleute galten häufig als Menschen, die sich in besonderer Weise dem religiösen Ideal verschrieben hatten. Die Reformation veränderte diese Bewertung. Vor allem in der calvinistischen und puritanischen Tradition gewann die Vorstellung einer weltlichen Berufung an Bedeutung.
-
-Ein Mensch konnte Gott nicht nur durch Gebet und Klosterleben dienen, sondern auch durch gewissenhafte Arbeit in seinem gewöhnlichen Beruf. Der Handwerker, der Kaufmann, der Landwirt und der Beamte konnten ihre Tätigkeit als eine von Gott gestellte Aufgabe verstehen. Das hatte eine interessante Konsequenz: Arbeit erhielt eine religiöse Würde. Sie war nicht mehr nur eine Notwendigkeit des Lebens, sondern konnte als Ausdruck moralischer Verantwortung verstanden werden.
-
-### **Disziplin, Sparsamkeit und planvolles Handeln**
-
-Weber identifizierte mehrere Verhaltensweisen, die er mit der protestantischen Ethik verband:
-
-- Regelmäßige und disziplinierte Arbeit.
-- Persönliche Verantwortung.
-- Sparsamkeit.
-- Zurückhaltung gegenüber Luxus.
-- Langfristige Planung.
-- Gewissenhafte Erfüllung beruflicher Pflichten.
-- Systematische Organisation des Alltags.
-
-Besonders wichtig war dabei die Verbindung zwischen Arbeit und Konsum. Wenn Menschen viel arbeiteten, aber ihren Wohlstand nicht unmittelbar für Luxus ausgaben, konnten sie Kapital ansammeln und investieren. Aus einem religiös motivierten Lebensstil konnte dadurch eine wirtschaftlich produktive Verhaltensweise entstehen. Weber interessierte sich besonders für den Calvinismus.
-
-### **Die Prädestinationslehre und ihre psychologische Wirkung**
-
-Der Calvinismus vertritt eine besonders ausgeprägte Lehre von der Vorherbestimmung. Nach dieser Vorstellung hat Gott bereits entschieden, welche Menschen gerettet werden. Der Mensch kann sein Heil nicht durch gute Werke erwerben. Das erzeugte bei manchen Gläubigen eine existenzielle Unsicherheit: Gehören sie zu den Erwählten? Weber argumentierte, dass eine disziplinierte und erfolgreiche Lebensführung für manche Gläubige zu einem psychologischen Zeichen ihrer Erwählung werden konnte. Sie konnten ihr Leben dadurch als eine systematische Bewährung gestalten. Das hieß jedoch nicht, dass wirtschaftlicher Erfolg nach calvinistischer Lehre automatisch Gottes Gunst bewies. Weber beschrieb eine bestimmte historische psychologische Wirkung dieser religiösen Vorstellungen.
-
-### **Warum diese These interessant ist**
-
-Weber stellte eine Verbindung her, die weit über den Protestantismus hinausreicht. Er zeigte, dass wirtschaftliche Entwicklung nicht ausschließlich von Kapital, Technik und Rohstoffen abhängt. Auch kulturelle Vorstellungen, Werte und gesellschaftliche Verhaltensnormen können wirtschaftliche Folgen haben. Eine Gesellschaft, in der Zuverlässigkeit, langfristige Planung, Bildung, Sparsamkeit und systematisches Arbeiten hoch bewertet werden, kann unter bestimmten Bedingungen wirtschaftliche Vorteile entwickeln. Darin liegt eine wichtige Erkenntnis.
-
-### **Aber hatte Weber tatsächlich recht?**
-
-Die historische Forschung hat seine These erheblich differenziert. Es gibt keine überzeugende Grundlage für die Behauptung, dass der Protestantismus den Kapitalismus hervorgebracht habe. Kapitalistische Wirtschaftsformen existierten bereits vor der Reformation. Italienische Handelsstädte wie Venedig, Genua und Florenz entwickelten im Spätmittelalter hochkomplexe Finanz- und Handelssysteme. Es gab:
-
-- Wechselgeschäfte.
-- Internationale Kreditbeziehungen.
-- Buchführungssysteme.
-- Banken.
-- Versicherungen.
-- Handelsgesellschaften.
-- Große internationale Handelsnetzwerke.
-
-Diese Entwicklungen fanden in überwiegend katholischen Gesellschaften statt. Auch die frühen kapitalistischen Handels- und Finanzstrukturen Europas waren keineswegs ausschließlich protestantisch geprägt. Empirische Untersuchungen zur wirtschaftlichen Entwicklung deutscher Städte haben zudem keinen allgemeinen Wachstumsvorsprung protestantischer Städte nachweisen können. Eine Untersuchung von 272 Städten im Heiligen Römischen Reich fand beispielsweise keinen statistisch belastbaren eigenständigen Wachstumseffekt des Protestantismus. Daraus folgt allerdings nicht, dass religiöse Werte wirtschaftlich bedeutungslos waren. Es bedeutet vielmehr, dass man zwischen einer allgemeinen wirtschaftlichen Entwicklung und den besonderen kulturellen Einflüssen einzelner Konfessionen unterscheiden muss.
-
-**Mein Urteil:** Weber hatte eine wichtige kulturelle Wechselwirkung erkannt, aber seine These sollte nicht als einfache Ursache-Wirkungs-Erklärung für den europäischen Kapitalismus verstanden werden.
-
-# **Teil V – Warum Europa wissenschaftlich so erfolgreich wurde**
-
-## **8. Das christliche Weltbild und die Entstehung der Naturwissenschaft**
-
-Jetzt kommen wir zu einer besonders interessanten Frage: Warum entwickelte sich gerade in Europa die moderne Naturwissenschaft? Warum entstanden hier die wissenschaftliche Methode, die klassische Physik, die moderne Chemie und später die Grundlagen der industriellen Technologie? Eine mögliche Antwort liegt tatsächlich teilweise in der christlichen Weltanschauung. Allerdings ist der Zusammenhang nicht so offensichtlich, wie man zunächst vermuten könnte.
-
-### **Die Vorstellung einer rationalen Schöpfung**
-
-Das Christentum vertritt die Vorstellung, dass die Welt von einem vernünftigen Schöpfer geschaffen wurde. Die Natur ist demnach kein völlig chaotisches oder willkürliches Gebilde, sondern Teil einer göttlichen Ordnung. Diese Vorstellung konnte eine bestimmte Haltung zur Natur begünstigen: Wenn die Welt rational geschaffen wurde, sollte sie auch rational untersuchbar sein. Wenn die Natur bestimmten Regeln folgt, kann der Mensch versuchen, diese Regeln zu erkennen.
-
-Die Natur wird damit zu einem Gegenstand systematischer Untersuchung. Diese Idee war nicht ausschließlich christlich. Auch die griechische Philosophie hatte die Natur als geordnetes Ganzes betrachtet. In anderen Zivilisationen existierten ebenfalls hochentwickelte mathematische und naturkundliche Traditionen. Aber die christliche Vorstellung einer gesetzmäßig geordneten Schöpfung konnte die systematische Naturforschung in Europa intellektuell legitimieren.
-
-### **Die Naturgesetze**
-
-Ein besonders wichtiger Gedanke war die Vorstellung, dass die Natur festen Gesetzen folgt. Diese Vorstellung wurde in der europäischen Wissenschaft immer stärker ausgearbeitet. Man konnte versuchen, Naturphänomene mathematisch zu beschreiben, ihre Gesetzmäßigkeiten zu erkennen und ihre Abläufe vorherzusagen. Das war ein grundlegender Schritt hin zur modernen Physik. Die Idee eines göttlichen Gesetzgebers und einer geordneten Schöpfung spielte bei mehreren Naturphilosophen eine wichtige Rolle.
-
-Der englische Philosoph Francis Bacon betonte die Bedeutung systematischer Beobachtung und experimenteller Untersuchung. Isaac Newton betrachtete seine Naturforschung ebenfalls innerhalb eines religiösen Weltbildes. Newton war persönlich ein tief religiöser Denker, auch wenn seine theologischen Positionen von der kirchlichen Orthodoxie abwichen. Für ihn war die Entdeckung der Naturgesetze auch eine Erkenntnis über die Ordnung der göttlichen Schöpfung.
-
-### **Der Mensch als Forscher der Natur**
-
-Ein weiterer Aspekt war die Vorstellung, dass der Mensch eine besondere Stellung innerhalb der Schöpfung besitzt. Er verfügt über Vernunft und soll die Welt verstehen und gestalten. Diese Vorstellung konnte die Erforschung und technische Nutzung der Natur legitimieren. Der Mensch durfte die Natur nicht nur betrachten, sondern auch untersuchen, messen und verändern. Das wurde langfristig zu einer wichtigen kulturellen Voraussetzung der europäischen Technikentwicklung. Allerdings war die christliche Naturphilosophie nicht einheitlich. Es gab auch religiöse Vorstellungen, die vor einer zu starken Beherrschung der Natur warnten.
-
-### **Die wissenschaftliche Revolution**
-
-Zwischen dem 16. und 18. Jahrhundert entwickelte sich in Europa eine neue Form der Naturwissenschaft. Wichtige Persönlichkeiten waren:
-
-| Wissenschaftler     | Bedeutung                               |
-| ------------------- | --------------------------------------- |
-| Nikolaus Kopernikus | Heliozentrisches Weltbild               |
-| Johannes Kepler     | Planetengesetze                         |
-| Galileo Galilei     | Experimentelle Physik und Astronomie    |
-| Francis Bacon       | Empirische Forschungsmethodik           |
-| René Descartes      | Rationalismus und analytische Geometrie |
-| Isaac Newton        | Klassische Mechanik und Gravitation     |
-| Robert Boyle        | Experimentelle Chemie und Gasgesetze    |
-
-Entscheidend war nicht nur, dass einzelne geniale Persönlichkeiten auftraten. Entscheidend war, dass sich eine neue wissenschaftliche Kultur entwickelte. Wissenschaftler begannen:
-
-- Ergebnisse systematisch zu dokumentieren.
-- Experimente zu wiederholen.
-- Theorien mathematisch zu formulieren.
-- Erkenntnisse öffentlich zu diskutieren.
-- Widersprüche zwischen Theorie und Beobachtung ernst zu nehmen.
-- Auf den Erkenntnissen anderer Forscher aufzubauen.
-
-Wissenschaft wurde zunehmend zu einem kollektiven, institutionell organisierten Prozess.
-
-### **Eine wichtige Einschränkung**
-
-Die wissenschaftliche Revolution war keine einfache Folge der Reformation. Sie entstand auf Grundlagen, die bereits im mittelalterlichen katholischen Europa gelegt worden waren. Mittelalterliche Universitäten, scholastische Naturphilosophie und mathematische Traditionen waren wichtige Voraussetzungen. Auch katholische Wissenschaftler leisteten entscheidende Beiträge. Die Jesuiten waren beispielsweise in Mathematik, Astronomie und Naturwissenschaften sehr aktiv. Die historische Forschung betont deshalb zunehmend, dass Wissenschaft und Christentum nicht einfach als Gegensätze verstanden werden können. Ihre Beziehungen bestanden sowohl aus Zusammenarbeit als auch aus Konflikten.
-
-## **9. Warum die europäische Wissenschaft eine besondere Dynamik entwickelte**
-
-Hier müssen wir über die Religion hinausgehen. Ein besonders prägendes Merkmal Europas war die Verbindung von Universitäten, Druckereien, wissenschaftlichen Gesellschaften und politischer Konkurrenz. In anderen Zivilisationen gab es ebenfalls große Gelehrte und wissenschaftliche Traditionen. Aber Europa entwickelte zunehmend ein dichtes Netz voneinander unabhängiger Institutionen. Ein Forscher konnte in einem Land arbeiten, seine Erkenntnisse in einer anderen Sprache veröffentlichen und mit Gelehrten in mehreren weiteren Ländern diskutieren. Die Gründung wissenschaftlicher Gesellschaften verstärkte diese Entwicklung. Beispiele sind:
-
-- Die Royal Society in London (1660).
-- Die Académie des sciences in Paris (1666).
-- Die Preußische Akademie der Wissenschaften (1700).
-
-Diese Institutionen schufen eine neue Form der Wissensproduktion. Wissenschaftliche Erkenntnisse wurden zunehmend unabhängig von einzelnen Personen oder kirchlichen Autoritäten überprüfbar. Das war eine entscheidende Voraussetzung für den späteren technischen und industriellen Aufstieg.
-
-# **Teil VI – Die wirtschaftlichen Grundlagen des europäischen Aufstiegs**
-
-## **10. Die europäischen Städte und die Entstehung einer neuen Wirtschaftsordnung**
-
-Oft wird der Beginn des europäischen Aufstiegs erst bei der Reformation oder der industriellen Revolution angesetzt. Das greift zu kurz. Tatsächlich waren viele seiner wirtschaftlichen Grundlagen wesentlich älter. Bereits im Hochmittelalter entstanden in Europa wirtschaftlich dynamische Städte. Besonders wichtig waren die italienischen Handelsstädte. Venedig, Genua und Florenz entwickelten weitreichende Handelsverbindungen, komplexe Finanzgeschäfte und leistungsfähige kaufmännische Institutionen. Auch die Städte der Hanse im Norden Europas wurden zu wichtigen Handelszentren. Die Stadtgesellschaft unterschied sich in mancher Hinsicht von der traditionellen feudalen Gesellschaft. Kaufleute, Handwerker und Bankiers entwickelten eigene Interessen und konnten unter bestimmten Bedingungen politische Macht gewinnen.
-
-### **Die Entstehung selbstständiger Städte**
-
-Viele europäische Städte verfügten über besondere Rechte und Privilegien. Sie konnten eigene Verwaltungen unterhalten, Märkte organisieren, Steuern erheben und teilweise eigene Gesetze anwenden. Das schuf Räume wirtschaftlicher Eigenständigkeit. Ein Kaufmann musste nicht ausschließlich von der Gunst eines lokalen Grundherrn abhängig sein. Er konnte sich auf städtische Rechtsordnungen, Handelsgerichte und vertragliche Vereinbarungen stützen. Damit entstand eine wichtige Voraussetzung für die Entwicklung moderner Wirtschaftsformen.
-
-### **Die Finanzrevolution**
-
-Europäische Kaufleute und Bankiers entwickelten zunehmend komplexe Finanzinstrumente. Besonders bedeutend waren:
-
-- Wechsel und internationale Zahlungsanweisungen.
-- Kreditgeschäfte.
-- Doppelte Buchführung.
-- Versicherungen.
-- Aktiengesellschaften.
-- Staatliche Anleihen.
-- Börsen und organisierte Kapitalmärkte.
-
-Die italienischen Bankiersfamilien, insbesondere die Medici, spielten eine wichtige Rolle in der Entwicklung des europäischen Finanzwesens. Später wurden Amsterdam und London zu bedeutenden Finanzzentren. Die Niederländische Ostindien-Kompanie, gegründet 1602, war ein wichtiger Schritt in der Entwicklung des modernen Aktiengesellschaftswesens. Sie konnte Kapital vieler Investoren bündeln und damit Handels- und Militäroperationen in globalem Maßstab finanzieren. Daran wird sichtbar eine Verbindung zur protestantischen Welt, aber auch eine wichtige Einschränkung: Die Entwicklung des modernen Finanzkapitalismus fand nicht ausschließlich in protestantischen Gesellschaften statt. Sie baute wesentlich auf älteren italienischen und anderen europäischen Handels- und Finanztraditionen auf.
-
-## **11. Die politische Zersplitterung Europas als Innovationsmotor**
-
-Ein besonders interessanter Erklärungsansatz betrifft die politische Struktur Europas. Während andere große Reiche teilweise über lange Zeiträume relativ zentralisiert waren, blieb Europa in zahlreiche konkurrierende Herrschaftsgebiete aufgeteilt. Das hatte wirtschaftliche Nachteile, aber auch einen entscheidenden Vorteil. Politische Konkurrenz erzeugte Wettbewerb. Wenn ein Herrscher Kaufleute unterdrückte, konnten diese möglicherweise in ein anderes Gebiet ausweichen.
-
-Wenn eine Stadt bessere Handelsbedingungen bot, konnte sie Unternehmen und Arbeitskräfte anziehen. Wenn ein Fürst Wissenschaftler und Techniker förderte, konnte er sich gegenüber anderen Herrschern einen Vorteil verschaffen. Das galt auch für die Entwicklung militärischer Technologien. Die Konkurrenz europäischer Staaten und Städte begünstigte also eine Art institutionellen Wettbewerb.
-
-Wirtschaftshistorische Untersuchungen sehen in der Verbindung von politischer Fragmentierung, selbstverwalteten Städten und parlamentarischen Institutionen einen wichtigen Faktor für die europäische Wirtschaftsentwicklung. Allerdings war diese Konkurrenz nicht automatisch vorteilhaft. Europa litt über Jahrhunderte unter Kriegen, Zollgrenzen, territorialen Streitigkeiten und zerstörerischen Konflikten. Die entscheidende Besonderheit war vielmehr, dass die politische Zersplitterung zugleich Räume schuf, in denen unterschiedliche institutionelle und wirtschaftliche Lösungen ausprobiert werden konnten.
-
-## **12. Der Atlantikhandel und der Beginn der globalen europäischen Expansion**
-
-Mit den portugiesischen und spanischen Entdeckungsfahrten begann ab dem späten 15. Jahrhundert eine neue Phase der Weltgeschichte. Die europäischen Mächte erschlossen zunehmend direkte Seewege nach Afrika, Asien und Amerika. Die Entdeckung Amerikas durch die Expedition des Kolumbus 1492 war ein Wendepunkt. Portugal etablierte Handelsstützpunkte entlang der afrikanischen Küsten und im Indischen Ozean. Spanien eroberte große Gebiete in Mittel- und Südamerika. Später folgten die Niederlande, England und Frankreich. Diese Expansion beruhte auf mehreren Faktoren:
-
-- Verbesserter Navigationstechnik.
-- Fortschritten im Schiffbau.
-- Artillerie und militärischer Organisation.
-- Kapitalbeschaffung.
-- Staatlicher Unterstützung.
-- Handelsgesellschaften.
-- Konkurrenz zwischen europäischen Mächten.
-
-Der Atlantikhandel veränderte die europäische Wirtschaft tiefgreifend. Edelmetalle aus Amerika, neue Handelswaren, koloniale Agrarprodukte und der transozeanische Handel schufen enorme wirtschaftliche Möglichkeiten. Allerdings darf man diese Entwicklung nicht als bloßen Erfolgsgeschichte europäischer Unternehmungslust darstellen. Die europäische Expansion war in erheblichem Umfang von Gewalt, Eroberung, Enteignung und Ausbeutung geprägt. Besonders die Versklavung afrikanischer Menschen und der transatlantische Sklavenhandel wurden zu tragenden Bestandteilen der kolonialen Wirtschaft. Die europäischen Mächte profitierten von der Zerstörung indigener Gesellschaften, von Zwangsarbeit und von der Kontrolle globaler Handelswege.
-
-### **Der Zusammenhang mit den politischen Institutionen**
-
-Ein wichtiger wirtschaftshistorischer Erklärungsansatz besagt, dass der Atlantikhandel besonders dort langfristige wirtschaftliche Veränderungen begünstigte, wo Kaufleute bereits über gewisse politische Einflussmöglichkeiten verfügten. In England und den Niederlanden konnten wirtschaftlich starke Gruppen politische Institutionen beeinflussen und die Macht der Monarchie begrenzen. Das stärkte unter bestimmten Bedingungen Eigentumsrechte, Investitionsmöglichkeiten und den Zugang zu Kapital.
-
-Eine einflussreiche Untersuchung von Daron Acemoglu, Simon Johnson und James Robinson beschreibt genau diesen Zusammenhang zwischen Atlantikhandel, kolonialer Expansion und institutioneller Veränderung. Für die Ausgangsfrage ist das wichtig: Nicht der Protestantismus allein machte Europa wirtschaftlich erfolgreich. Die Kombination aus Handelsmöglichkeiten, politischen Institutionen, Kapitalbildung und internationaler Konkurrenz war wesentlich.
-
-# **Teil VII – Protestantismus, Wissenschaft und wirtschaftliche Dynamik im Norden Europas**
-
-## **13. Warum wurden England und die Niederlande zu führenden Mächten?**
-
-Wenn man die europäische Geschichte zwischen 1600 und 1800 betrachtet, fällt eine Verschiebung des wirtschaftlichen und wissenschaftlichen Schwerpunkts auf. Während im Mittelalter vor allem italienische Städte wichtige wirtschaftliche Zentren gewesen waren, gewannen nun die Niederlande und England zunehmend an Bedeutung. Beide Länder waren stark protestantisch geprägt. Die Niederländische Republik entwickelte sich im 17. Jahrhundert zu einer der führenden Handels- und Finanzmächte der Welt.
-
-Amsterdam wurde zu einem Zentrum des internationalen Handels, der Finanzwirtschaft und des Buchdrucks. England entwickelte sich im 17. und 18. Jahrhundert zu einer führenden Seemacht und schließlich zum Ausgangspunkt der industriellen Revolution. Daher liegt die Frage nahe, nach dem Zusammenhang zwischen Protestantismus und dieser Entwicklung zu fragen.
+Um 1670 drängen sich im Hof der Amsterdamer Börse Männer in dunklen Mänteln und breiten Hüten. Hier werden Getreide, Pfeffer und Heringe gehandelt, aber auch Anteile an der 1602 gegründeten Ostindien-Kompanie. Tausende Anleger teilen sich das Risiko von Flotten, die ein Einzelner nie hätte ausrüsten können.
 
 ![Gemälde: Ein von Arkaden umgebener Innenhof voller Kaufleute in dunkler Kleidung mit breiten Hüten.](/bilder/christentum-boerse-amsterdam.jpg "Der Hof der Amsterdamer Börse um 1670, gemalt von Job Berckheyde. Hier trafen sich die Kaufleute, um Waren und Anteile zu handeln. | Bild: Museum Boijmans Van Beuningen, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Berckheyde,_Job_Adriaensz.%E2%80%94Binnenplaats_van_de_Oude_Beurs_te_Amsterdam_na_1668%E2%80%94c.1670%E2%80%94Museum_Boijmans_Van_Beuningen%E2%80%941043_(OK)%E2%80%94WD_item_Q19924911.jpg), gemeinfrei.")
 
-### **Die Niederlande: Handel, Toleranz und Unternehmertum**
+Die reformierte Republik der Niederlande ist im 17. Jahrhundert außergewöhnlich reich, offen für Flüchtlinge und in Grenzen duldsam. Danach übernimmt England die Führung. 1688 wechselt dort die Krone, und das Parlament setzt durch, dass ohne seine Zustimmung keine Steuern erhoben werden. Gläubiger leihen einem solchen Staat bereitwilliger Geld. Die 1694 gegründete Bank of England hilft dabei. Mit dem Geld baut man Kriegsschiffe.
 
-Die niederländische Republik war politisch und religiös vergleichsweise vielfältig. Obwohl die reformierte Kirche eine privilegierte Stellung besaß, existierten auch katholische Gemeinden, jüdische Gemeinschaften und andere religiöse Minderheiten. Die tatsächliche Toleranz war begrenzt und regional unterschiedlich. Dennoch entwickelte sich ein Umfeld, das für Kaufleute, Drucker und Gelehrte attraktiv war. Die Niederlande verfügten über:
+Denn der Aufstieg war auch ein militärischer. Die Konkurrenz der Staaten trieb Kanonenguss, Schiffbau, Festungen und Finanzverwaltung voran. Wer zurückfiel, verlor Land oder Handel. Mit Theologie hatte das wenig zu tun: Katholische und protestantische Mächte bauten dieselben Geschütze und richteten sie aufeinander. Neu war auch die Ausdauer. Ein Staat mit sicheren Steuern und gutem Kredit konnte einen Krieg über Jahre durchhalten, selbst wenn die erste Flotte verloren ging. Überlegen waren die Europäer deshalb lange nur zur See und an den Küsten. In den großen Reichen Asiens blieben sie bis ins 18. Jahrhundert vor allem Händler, die um Erlaubnis bitten mussten.
 
-- Leistungsfähige Handelsgesellschaften.
-- Einen entwickelten Finanzmarkt.
-- Hochentwickelte Schiffbautechnik.
-- Eine vergleichsweise offene Druck- und Publikationslandschaft.
-- Städtische Selbstverwaltung.
-- Internationale Handelsnetzwerke.
+Seit den Fahrten der Portugiesen und seit 1492 reichte dieser Wettstreit um den ganzen Erdball. Die Ökonomen Daron Acemoglu, Simon Johnson und James Robinson haben 2005 argumentiert, der Atlantikhandel habe gerade dort dauerhaften Fortschritt angestoßen, wo die Krone Kaufleute nicht beliebig ausnehmen konnte, also in England und den Niederlanden. Diese Kaufleute gewannen Geld und damit Gewicht, um noch bessere Regeln durchzusetzen. Woher ein großer Teil des Geldes stammte, gehört in die Rechnung.
 
-Diese Faktoren ergänzten sich. Religiöse Vielfalt und die Möglichkeit, in bestimmten Grenzen unterschiedliche Überzeugungen zu vertreten, konnten die Attraktivität des Landes für wirtschaftlich und intellektuell aktive Menschen erhöhen.
+## Kreuz und Kette
 
-### **England: Der Weg zur industriellen Revolution**
+Die Eroberer Amerikas führten das Kreuz mit sich. Päpste hatten Spanien und Portugal Rechte über neu erreichte Länder zugesprochen, verbunden mit dem Auftrag zur Mission. Es folgten die Zerstörung der Reiche der Azteken und Inka, Zwangsarbeit und ein Massensterben, das vor allem eingeschleppte Krankheiten verursachten.
 
-England durchlief im 17. Jahrhundert eine tiefgreifende politische Entwicklung. Der Konflikt zwischen König und Parlament, der Bürgerkrieg, die Hinrichtung Karls I. und die Glorious Revolution von 1688 veränderten die politische Ordnung. Mit der Bill of Rights von 1689 wurden bestimmte Rechte des Parlaments gegenüber der Krone gestärkt. Das schuf wichtige institutionelle Voraussetzungen für eine politische Ordnung, in der die Monarchie stärker begrenzt war. Gleichzeitig entwickelten sich:
+Widerspruch kam aus der Kirche selbst. Der Dominikaner Bartolomé de las Casas klagte jahrzehntelang die Verbrechen an den Einheimischen an. In Salamanca bestritt Francisco de Vitoria, dass Glaube oder Papst den Spaniern das Land anderer Völker schenken könnten. 1537 erklärte Papst Paul III., die Indigenen dürften nicht versklavt werden. Durchgesetzt wurde davon wenig. Las Casas hatte zeitweise selbst vorgeschlagen, afrikanische Sklaven zu holen, und das später bereut.
 
-- Leistungsfähige Kapitalmärkte.
-- Eine vergleichsweise dynamische Landwirtschaft.
-- Ein wachsendes Handels- und Kolonialreich.
-- Eine starke industrielle Unternehmerklasse.
-- Wissenschaftliche und technische Netzwerke.
-
-Diese Entwicklungen führten schließlich zur industriellen Revolution.
-
-### **War der Protestantismus dafür verantwortlich?**
-
-Er war ein Bestandteil dieser gesellschaftlichen Entwicklung. Die protestantische Kultur konnte Bildung, persönliche Verantwortung, Disziplin und wirtschaftliche Aktivität begünstigen. Aber die politischen und wirtschaftlichen Institutionen waren ebenso wichtig. Auch die katholischen Regionen Europas entwickelten bedeutende Wissenschaften, Manufakturen und Finanzsysteme. Und England und die Niederlande profitierten nicht nur von religiösen Faktoren, sondern auch von ihrer geografischen Lage, ihren Handelsverbindungen, ihrer politischen Entwicklung und ihren kolonialen Möglichkeiten. Eine wichtige Unterscheidung lautet deshalb:
-
-**Der Protestantismus kann bestimmte kulturelle Voraussetzungen wirtschaftlicher Entwicklung gestärkt haben. Die tatsächliche wirtschaftliche Dynamik entstand jedoch aus dem Zusammenwirken dieser Kultur mit konkreten politischen und wirtschaftlichen Institutionen.**
-
-# **Teil VIII – Der militärische Aufstieg Europas**
-
-## **14. Warum wurde Europa militärisch so überlegen?**
-
-Der europäische Aufstieg war nicht nur eine Geschichte von Philosophie, Wissenschaft und wirtschaftlichem Wohlstand. Er war ebenso eine Geschichte militärischer Macht. Zwischen dem 15. und 19. Jahrhundert entwickelten europäische Staaten militärische Fähigkeiten, mit denen sie schließlich große Teile der Welt unterwerfen oder politisch dominieren konnten. Wie kam es dazu? Hier spielen Religion und Protestantismus eine deutlich geringere Rolle als bei Bildung und bestimmten kulturellen Entwicklungen. Die wichtigsten Ursachen lagen in der politischen Konkurrenz, der Finanzierung von Kriegen, technischen Innovationen und der Organisation staatlicher Macht.
-
-### **Die permanente Konkurrenz europäischer Staaten**
-
-Europa war ein Kontinent konkurrierender Staaten. Frankreich, England, Spanien, Portugal, die Niederlande, Österreich, Preußen, Russland und zahlreiche kleinere Mächte mussten ständig mit ihren Nachbarn rechnen. Ein militärischer oder technischer Vorsprung eines Staates konnte das politische Gleichgewicht verändern. Das erzeugte einen permanenten Innovationsdruck. Wer bessere Kanonen entwickelte, konnte Festungen zerstören. Wer leistungsfähigere Schiffe baute, konnte Handelswege kontrollieren. Wer seine Armeen effizienter organisierte, konnte seine Nachbarn besiegen. Diese Konkurrenz begünstigte die Weiterentwicklung von:
-
-- Feuerwaffen und Artillerie.
-- Schiffbau und Navigation.
-- Militärischer Logistik.
-- Befestigungsanlagen.
-- Professionellen Offizierskorps.
-- Militärischer Verwaltung.
-- Staatlicher Finanzierungsfähigkeit.
-
-Es entstand eine Art militärischer Wettbewerb, der die technische Entwicklung beschleunigte.
-
-### **Die Finanzierbarkeit des Krieges**
-
-Ein moderner Krieg kostet enorme Summen. Man braucht Soldaten, Waffen, Munition, Schiffe, Transportkapazitäten, Verpflegung und Verwaltung. Hier hatte Europa einen wichtigen institutionellen Vorteil. Insbesondere die Niederlande und England entwickelten leistungsfähige Finanzsysteme, mit denen sich Staaten dauerhaft finanzieren konnten. Staatliche Anleihen, Steuersysteme, Banken und Kapitalmärkte ermöglichten die Mobilisierung großer finanzieller Ressourcen. England entwickelte im 18. Jahrhundert ein besonders leistungsfähiges System der Staatsfinanzierung. Das bedeutete, dass es nicht nur eine Armee aufstellen, sondern auch über lange Zeiträume Kriege finanzieren konnte. Die militärische Macht wurde dadurch zunehmend zu einer Funktion wirtschaftlicher und finanzieller Leistungsfähigkeit.
-
-### **Die europäische Kriegskultur**
-
-Ein weiterer Faktor war die enorme Häufigkeit militärischer Konflikte. Europäische Staaten führten über Jahrhunderte hinweg zahlreiche Kriege gegeneinander. Das führte zu einer kontinuierlichen Weiterentwicklung militärischer Organisation. Europäische Armeen wurden zunehmend professioneller, ihre Logistik systematischer und ihre Waffentechnik leistungsfähiger. Das war keineswegs ein moralischer Fortschritt. Die europäische Kriegsgeschichte war von enormer Gewalt geprägt. Aber sie erzeugte militärische Fähigkeiten, die später auch außerhalb Europas eingesetzt werden konnten.
-
-## **15. Die maritime Revolution und die Eroberung der Weltmeere**
-
-Die maritime Entwicklung war vielleicht der wichtigste militärische Faktor für den globalen Aufstieg Europas. Europäische Staaten lernten, große Flotten über weite Entfernungen zu unterhalten. Sie entwickelten:
-
-- Hochseetaugliche Schiffe.
-- Präzisere Navigationsinstrumente.
-- Verbesserte Seekarten.
-- Leistungsfähige Schiffsgeschütze.
-- Globale Versorgungssysteme.
-- Dauerhafte Flottenstützpunkte.
-
-Besonders Portugal und Spanien eröffneten im 15. und 16. Jahrhundert neue Seewege. Später übernahmen die Niederlande, England und Frankreich die Führung. Die europäische Überlegenheit war allerdings regional und zeitlich unterschiedlich. Im Indischen Ozean und in Ostasien trafen europäische Seemächte zunächst auf etablierte Handels- und Militärsysteme. Sie konnten diese nicht überall sofort dominieren. Langfristig aber gelang es ihnen, strategische Handelswege und wichtige Küstenregionen zu kontrollieren. Das hatte eine enorme wirtschaftliche Wirkung. Wer die Meere kontrollierte, konnte:
-
-- Handelsströme beeinflussen.
-- Kolonien versorgen.
-- Rohstoffe transportieren.
-- Konkurrenten blockieren.
-- Militärische Macht über große Entfernungen projizieren.
-
-Die europäische maritime Expansion war deshalb nicht nur ein militärischer, sondern auch ein wirtschaftlicher und politischer Durchbruch.
-
-### **Der entscheidende Zusammenhang**
-
-Die Entwicklung der europäischen Seemacht war nicht primär eine Folge christlicher Überzeugungen. Sie entstand aus einer Kombination von wirtschaftlichen Interessen, staatlicher Konkurrenz, technischem Fortschritt und der Fähigkeit, Kapital zu mobilisieren. Die Religion spielte allerdings eine wichtige Rolle bei der politischen Rechtfertigung der Expansion. Missionierung, die Verbreitung des Christentums und die Vorstellung einer religiösen Zivilisierungsaufgabe wurden häufig als Begründungen für Eroberung und Kolonialherrschaft verwendet. Dabei standen religiöse Motive oft neben sehr weltlichen Interessen: Gold, Gewürze, Handelsmonopole, Land und geopolitische Macht.
-
-# **Teil IX – Das Christentum, die Philosophie und die Entstehung der Aufklärung**
-
-## **16. Wie entwickelte sich aus der christlichen Geisteswelt die europäische Aufklärung?**
-
-Eine der interessantesten historischen Entwicklungen ist, dass die europäische Aufklärung ausgerechnet in einer Zivilisation entstand, deren geistige und institutionelle Grundlagen über Jahrhunderte vom Christentum geprägt worden waren. Die Aufklärung entwickelte sich im 17. und 18. Jahrhundert. Sie stellte zunehmend die Frage, ob menschliche Vernunft in der Lage sei, die Welt ohne die verbindliche Autorität traditioneller religiöser und politischer Institutionen zu verstehen. Das war eine tiefgreifende Veränderung.
-
-Die mittelalterliche Geisteswelt war stark von der Vorstellung geprägt, dass die grundlegenden Wahrheiten über Gott, Mensch und Welt bereits offenbart und durch die Kirche überliefert worden seien. Die Aufklärung stellte dagegen die menschliche Vernunft und die eigenständige Prüfung von Behauptungen in den Mittelpunkt. Aber sie entstand nicht aus dem Nichts.
-
-### **Der Einfluss der christlichen Tradition**
-
-Mehrere Ideen der Aufklärung hatten Vorläufer im christlichen Denken:
-
-**Die Vorstellung der Menschenwürde**
-
-Die Idee, dass jeder Mensch unabhängig von seiner gesellschaftlichen Stellung eine besondere Würde besitzt, hatte wichtige Wurzeln in der jüdisch-christlichen Tradition. Die Aufklärung entwickelte daraus zunehmend universelle politische und rechtliche Ansprüche.
-
-**Die Begrenzung weltlicher Macht**
-
-Die Vorstellung, dass auch Könige einer höheren moralischen Ordnung unterliegen, war im Christentum lange vorhanden. Die Aufklärung entwickelte daraus Vorstellungen von Verfassungen, Gewaltenteilung und Rechtsstaatlichkeit.
-
-**Das Gewissen und die persönliche Verantwortung**
-
-Die christliche Betonung des persönlichen Gewissens konnte später zu Vorstellungen individueller Freiheit und Gewissensfreiheit beitragen.
-
-**Die Bedeutung von Vernunft**
-
-Bereits mittelalterliche Theologen hatten versucht, Glauben und Vernunft miteinander zu verbinden. Die Aufklärung radikalisierte den Anspruch, dass menschliche Vernunft eigenständig urteilen können müsse.
-
-### **Die Aufklärung als Emanzipation von religiöser Autorität**
-
-Gleichzeitig war die Aufklärung eine Bewegung, die die traditionelle kirchliche Autorität zunehmend infrage stellte. Besonders deutlich wurde das bei:
-
-- Voltaire.
-- Denis Diderot.
-- Jean-Jacques Rousseau.
-- John Locke.
-- David Hume.
-- Immanuel Kant.
-
-Diese Denker entwickelten unterschiedliche Vorstellungen von Vernunft, Freiheit, Religion, Staat und Gesellschaft. Besonders wichtig war die Vorstellung, dass Menschen politische Institutionen nicht einfach deshalb akzeptieren müssen, weil sie traditionell bestehen oder religiös legitimiert werden. Sie können nach ihrer Vernünftigkeit und ihrem Nutzen beurteilt werden.
-
-### **John Locke und die individuelle Freiheit**
-
-John Locke entwickelte Vorstellungen von natürlichen Rechten, die für den modernen Liberalismus grundlegend wurden. Leben, Freiheit und Eigentum sollten nicht einfach vom Willen eines Herrschers abhängen. Politische Herrschaft bedurfte einer Legitimation durch die Regierten. Locke war selbst stark vom christlichen Denken geprägt. Seine politische Philosophie entstand nicht in einem religionsfreien Umfeld. Er vertrat zugleich eine vergleichsweise weitreichende Toleranz, deren historische Grenzen man berücksichtigen muss.
-
-### **Kant und die Selbstständigkeit des Denkens**
-
-Immanuel Kant formulierte 1784 in seinem Aufsatz *Beantwortung der Frage: Was ist Aufklärung?* eine berühmte Definition: Aufklärung bedeutet, dass der Mensch den Mut besitzt, sich seines eigenen Verstandes zu bedienen. Das ist eine bemerkenswerte Entwicklung. Der Mensch sollte nicht mehr ausschließlich auf die Autorität von Kirche, Staat oder Tradition vertrauen. Er sollte selbst prüfen, argumentieren und urteilen.
-
-Daran wird sichtbar eine langfristige Entwicklung, die teilweise aus der religiösen Betonung des individuellen Gewissens hervorging, sich aber schließlich auch gegen religiöse Autoritätsansprüche wenden konnte. Das ist eine der großen historischen Paradoxien des Christentums in Europa: Eine Religion, die über Jahrhunderte eine starke institutionelle Autorität aufgebaut hatte, trug zugleich zur Entwicklung von Bildungs- und Denkformen bei, die diese Autorität später infrage stellten.
-
-## **17. Die Entstehung des modernen Rechtsstaates und der Menschenrechte**
-
-Die europäische Entwicklung moderner politischer Institutionen ist ebenfalls eng mit der christlichen Geschichte verbunden, aber keineswegs ausschließlich aus ihr abzuleiten. Die Grundlagen des europäischen Rechts waren vielfältig:
-
-- Das römische Recht.
-- Das germanische Gewohnheitsrecht.
-- Das mittelalterliche kanonische Recht.
-- Die städtischen Rechtsordnungen.
-- Die Naturrechtsphilosophie.
-- Die politische Philosophie der Aufklärung.
-
-Besonders das kanonische Recht, also das Recht der Kirche, hatte großen Einfluss auf die Entwicklung europäischer Rechtsinstitutionen. Die Kirche benötigte Verfahren zur Regelung von:
-
-- Ehe und Familie.
-- Eigentum und Erbschaft.
-- Vertragsbeziehungen.
-- Kirchlicher Verwaltung.
-- Zuständigkeiten und Gerichtsbarkeit.
-
-Daraus entwickelte sich eine umfangreiche juristische Tradition. Die mittelalterlichen Juristen beschäftigten sich mit Fragen, die später auch für die weltliche Rechtsentwicklung wichtig wurden.
-
-### **Das Naturrecht**
-
-Ein besonders wichtiger Gedanke war die Vorstellung eines Rechts, das nicht allein durch den jeweiligen Herrscher geschaffen wird. Es sollte eine übergeordnete Ordnung geben, die für alle Menschen gilt. Christliche Naturrechtstheologen entwickelten solche Vorstellungen weiter. Besonders wichtig war die spanische Spätscholastik des 16. Jahrhunderts. Denker wie Francisco de Vitoria und Francisco Suárez beschäftigten sich mit Fragen der politischen Legitimität, der Rechte indigener Völker und der Grenzen staatlicher Gewalt. Ihre Positionen waren keineswegs durchgehend egalitär, aber sie entwickelten Argumente, die auch die europäische Kolonialherrschaft kritisch beurteilen konnten.
-
-### **Die Aufklärung und die politischen Revolutionen**
-
-Im 18. Jahrhundert wurden diese Ideen zunehmend politisch wirksam. Die amerikanische Unabhängigkeitserklärung von 1776 und die Französische Revolution von 1789 markierten entscheidende Wendepunkte. Die Vorstellung, dass Menschen bestimmte unveräußerliche Rechte besitzen, wurde zu einem Grundprinzip moderner politischer Ordnung.
-
-Die Erklärung der Menschen- und Bürgerrechte von 1789 formulierte universelle Ansprüche auf Freiheit und Gleichheit vor dem Gesetz. Das Christentum hatte zur Entwicklung einiger dieser Vorstellungen beigetragen. Aber die modernen Menschenrechte entstanden nicht einfach durch die Übertragung christlicher Dogmen in die Politik. Sie entwickelten sich aus einer langen Verbindung von christlicher Theologie, römischem Recht, Naturrechtsphilosophie, Aufklärung und revolutionären politischen Bewegungen.
-
-# **Teil X – Warum Europa den Rest der Welt überholen konnte**
-
-## **18. Die große Divergenz: Warum entwickelte sich Europa anders als China, Indien und die islamische Welt?**
-
-Wir müssen nun eine besonders wichtige Frage stellen. Wenn das Christentum tatsächlich so bedeutend für den europäischen Aufstieg war, warum entwickelten sich andere hochentwickelte Zivilisationen nicht auf ähnliche Weise? China verfügte über eine lange Tradition staatlicher Verwaltung, technischer Innovation und wissenschaftlicher Leistungen. Die islamische Welt hatte über Jahrhunderte bedeutende wissenschaftliche und philosophische Zentren hervorgebracht. Indien verfügte über hochentwickelte Mathematik, Handelssysteme und eine lange Tradition handwerklicher Produktion.
-
-Warum begann ausgerechnet in Europa die industrielle Revolution? Die Wirtschaftshistoriker bezeichnen die langfristige wirtschaftliche Auseinanderentwicklung zwischen Europa und anderen Weltregionen als *Great Divergence*, also große Divergenz. Die Ursachen sind umstritten. Es gibt mehrere wichtige Erklärungsansätze.
-
-### **1. Politische Fragmentierung**
-
-Europa war in viele Staaten aufgeteilt. Das bedeutete, dass politische Macht nicht dauerhaft in einer einzigen zentralen Institution konzentriert war. Diese Konkurrenz konnte Innovation fördern, weil Staaten und Städte um Kapital, Menschen, Wissen und militärische Vorteile konkurrierten. In großen zentralisierten Reichen konnte eine politische Entscheidung dagegen unter Umständen weite Teile des Landes betreffen. Es wäre jedoch falsch, China oder andere Reiche als vollkommen innovationsfeindlich darzustellen. Auch dort gab es Wettbewerb, regionale Eigenständigkeit und bedeutende wirtschaftliche Dynamik.
-
-### **2. Die Entwicklung selbstständiger Städte**
-
-Europäische Städte entwickelten teilweise besondere Rechte und weitreichende Selbstverwaltungsstrukturen. Das stärkte die Stellung von Kaufleuten und Handwerkern. In manchen Regionen konnten wirtschaftlich aktive Gruppen politische Entscheidungen beeinflussen und dadurch bessere Bedingungen für Handel und Investitionen schaffen.
-
-### **3. Die geografische Lage und der Zugang zum Atlantik**
-
-Der Atlantik eröffnete den europäischen Mächten neue Möglichkeiten. Die Verbindung zu Amerika, Afrika und Asien veränderte den Welthandel. Besonders England und die Niederlande profitierten von ihrer Lage und ihren Handelsnetzwerken.
-
-### **4. Kohle und Energie**
-
-Die industrielle Revolution wäre ohne die Nutzung fossiler Energie kaum in dieser Form möglich gewesen. England verfügte über große Kohlevorkommen, die teilweise in wirtschaftlich günstiger Lage zu Industrie- und Handelszentren lagen. Kohle ermöglichte eine Energieversorgung, die nicht mehr ausschließlich von Holz, Wasser, Wind und Muskelkraft abhängig war. Die Dampfmaschine verwandelte diese Energie in mechanische Arbeit. Damit begann eine völlig neue Phase der menschlichen Produktivität.
-
-### **5. Wissenschaft und technische Anwendung**
-
-Europa entwickelte ein besonders leistungsfähiges System zur Verbindung wissenschaftlicher Erkenntnisse mit praktischen Anwendungen. Mathematiker, Physiker, Ingenieure, Handwerker und Unternehmer konnten zunehmend zusammenarbeiten. Die wissenschaftliche Revolution schuf neue Erkenntnisse über Naturgesetze. Die industrielle Revolution verwandelte diese Erkenntnisse in Maschinen, Produktionsverfahren und wirtschaftliche Anwendungen.
-
-### **6. Globale Handelsnetze und koloniale Ausbeutung**
-
-Die europäische Expansion brachte enorme wirtschaftliche Vorteile. Europa konnte Rohstoffe, Edelmetalle und landwirtschaftliche Produkte aus anderen Weltregionen beziehen. Kolonien dienten als Absatzmärkte und Produktionsgebiete. Der Sklavenhandel und die Ausbeutung kolonialer Ressourcen spielten eine bedeutende Rolle. Allerdings ist die These, dass die industrielle Revolution ausschließlich oder hauptsächlich durch koloniale Ausbeutung finanziert wurde, historisch nicht ausreichend. Die europäische Industrialisierung beruhte auch auf inneren Entwicklungen: Kapitalbildung, technischen Innovationen, Arbeitsproduktivität, Energieversorgung und institutionellen Veränderungen.
-
-### **7. Die wissenschaftliche Kultur**
-
-Europa entwickelte ein überregionales wissenschaftliches Netzwerk. Neue Erkenntnisse wurden veröffentlicht, diskutiert, kritisiert und weiterentwickelt. Das machte es möglich, dass wissenschaftlicher Fortschritt zunehmend kumulativ wurde. Eine Generation musste nicht jedes Wissen neu entdecken. Sie konnte auf den Erkenntnissen ihrer Vorgänger aufbauen. Das war möglicherweise einer der entscheidendsten langfristigen Vorteile Europas.
-
-### **Eine wichtige historische Einschränkung**
-
-Es gibt keinen vollständigen wissenschaftlichen Konsens darüber, wann genau Europa gegenüber den führenden asiatischen Regionen wirtschaftlich überlegen wurde. Einige Forscher sehen wesentliche Unterschiede bereits vor der industriellen Revolution. Andere betonen, dass wichtige Teile Chinas und Indiens bis ins 18. Jahrhundert über ein sehr hohes wirtschaftliches und handwerkliches Entwicklungsniveau verfügten. Die sogenannte große Divergenz war deshalb kein plötzliches Ereignis, sondern ein regional und zeitlich unterschiedlich verlaufender Prozess.
-
-# **Teil XI – Die dunkle Seite der christlich geprägten europäischen Expansion**
-
-## **19. Christentum und Kolonialismus: Zivilisierungsanspruch und Gewalt**
-
-Eine ernsthafte Betrachtung des europäischen Aufstiegs darf seine zerstörerischen Seiten nicht ausblenden. Die europäischen Mächte verstanden ihre Expansion häufig auch als religiöse und zivilisatorische Mission. Sie wollten das Christentum verbreiten und betrachteten ihre eigene Kultur oft als überlegen. Das konnte mit einer Vorstellung verbunden sein, andere Gesellschaften seien rückständig und müssten von europäischen Mächten beherrscht werden. Die Folgen waren teilweise katastrophal. Die Eroberung Amerikas führte zur Zerstörung großer indigener Reiche und Gesellschaften. Europäische Kolonialmächte errichteten Herrschaftssysteme, die auf wirtschaftlicher Ausbeutung und politischer Unterwerfung beruhten. Der transatlantische Sklavenhandel verschleppte Millionen Menschen aus Afrika.
+Vom 16. bis ins 19. Jahrhundert wurden rund zwölfeinhalb Millionen Menschen auf Sklavenschiffe verschleppt, nach der Schätzung der Datenbank Slave Voyages. Beteiligt waren katholische Portugiesen und Franzosen ebenso wie protestantische Engländer und Niederländer. Mancher Kapitän ließ an Bord beten.
 
 ![Technische Zeichnung eines Schiffs in Längs- und Querschnitten: Auf den Decks liegen dicht an dicht Hunderte kleine Menschenfiguren.](/bilder/christentum-sklavenschiff-brookes.jpg "Der Plan des britischen Sklavenschiffs „Brookes“ zeigt, wie eng Menschen unter Deck gepfercht wurden. Gegner des Sklavenhandels, viele von ihnen aus religiöser Überzeugung, verbreiteten ihn als Anklage; hier aus Thomas Clarksons Werk von 1808. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drawing_of_the_slave_ship_%27Brookes%27._(IA_dr_drawing-of-the-slave-ship-brookes-10927014).jpg), gemeinfrei.")
 
-### **War das Christentum eine Rechtfertigung der Kolonialherrschaft?**
+Gegen diesen Handel erhoben sich wiederum Christen. Quäker und evangelikale Protestanten gehörten in England zu den Trägern der ersten großen Menschenrechtskampagne, neben ihnen standen befreite Afrikaner wie Olaudah Equiano. Der Widerstand der Versklavten selbst, vor allem die Revolution auf Haiti, zwang die Mächte ebenso zum Umdenken. 1807 verbot Großbritannien den Sklavenhandel. Die Religion lieferte also beiden Seiten Worte. Entschieden haben oft Interessen: Land, Silber, Zucker und Macht.
 
-Ja, häufig. Missionare und kirchliche Institutionen waren an der europäischen Expansion beteiligt. Religiöse Vorstellungen wurden verwendet, um Eroberungen zu legitimieren. Allerdings gab es auch christliche Stimmen, die diese Entwicklung kritisierten. Besonders bekannt ist der Dominikaner Bartolomé de las Casas. Er setzte sich gegen die Misshandlung und Versklavung der indigenen Bevölkerung Amerikas ein. Auch innerhalb der katholischen Theologie entwickelte sich eine Debatte über die Rechte indigener Menschen. Daran wird sichtbar erneut die innere Widersprüchlichkeit des Christentums. Es konnte sowohl als ideologische Rechtfertigung imperialer Herrschaft dienen als auch Argumente gegen Unterdrückung hervorbringen.
+## Der Mut zum eigenen Verstand
 
-### **Die europäischen Mächte waren nicht einfach Vertreter christlicher Werte**
+„Habe Mut, dich deines eigenen Verstandes zu bedienen!“ So fasst Immanuel Kant 1784 den Wahlspruch der Aufklärung zusammen. Gemeint ist auch: ohne Vormund, sei er Fürst oder Pfarrer.
 
-Ihre Politik wurde in erster Linie von Machtinteressen bestimmt. Katholische und protestantische Staaten führten Kriege gegeneinander, konkurrierten um Kolonien und unterstützten Sklavenhandel und Ausbeutung. Die religiöse Zugehörigkeit verhinderte diese Konflikte nicht. Daran zeigt sich, dass man zwischen christlicher Lehre und dem tatsächlichen Verhalten christlich geprägter Gesellschaften unterscheiden muss. Ein historisch seriöses Urteil darf weder die positiven kulturellen Einflüsse des Christentums leugnen noch seine institutionelle Beteiligung an Unterdrückung und Gewalt verschweigen.
+Die Aufklärung wandte sich oft scharf gegen die Kirchen. Voltaire verspottete sie, David Hume bezweifelte die Wunder. Zugleich stand sie auf älteren Schultern. John Locke begründete Rechte auf Leben, Freiheit und Besitz damit, dass Menschen das Werk Gottes sind. Kants protestantisch geprägtes Ernstnehmen des Gewissens klingt bis in seine Moralphilosophie nach. Die antiken Philosophen, die Naturrechtler und die Entdeckung fremder Kulturen wirkten ebenso mit.
 
-# **Teil XII – War der Protestantismus also entscheidend?**
+1776 erklären die amerikanischen Kolonien, alle Menschen seien gleich geschaffen und von ihrem Schöpfer mit unveräußerlichen Rechten ausgestattet. Viele der Unterzeichner halten Sklaven. 1789 verkündet Frankreich die Menschen- und Bürgerrechte, und bald gerät die Revolution in offenen Kampf mit der Kirche. Rom verwarf die neuen Freiheiten noch lange.
 
-## **20. Ein Vergleich der katholischen und protestantischen Welt**
+Die modernen Menschenrechte sind deshalb weder bloß verweltlichtes Christentum noch sein Gegenteil. Sie entstanden aus religiösen Gedanken, römischem Recht, Philosophie und politischem Kampf, teilweise mit den Kirchen und oft gegen sie.
 
-Um die Bedeutung des Protestantismus besser einzuordnen, lohnt sich ein Blick auf die verschiedenen europäischen Regionen.
+## Warum nicht China?
 
-| Bereich                        | Katholisch geprägte Regionen             | Protestantisch geprägte Regionen                          |
-| ------------------------------ | ---------------------------------------- | --------------------------------------------------------- |
-| Mittelalterliche Universitäten | Früh und stark entwickelt                | Noch nicht eigenständig vorhanden                         |
-| Renaissance                    | Italien als Zentrum                      | Spätere Aufnahme und eigene Ausprägungen                  |
-| Buchdruck                      | Intensiv genutzt                         | Intensiv genutzt, besonders für reformatorische Schriften |
-| Naturwissenschaft              | Bedeutende Beiträge                      | Bedeutende Beiträge                                       |
-| Wirtschaft                     | Frühe Finanz- und Handelszentren         | Später wichtige Handels- und Finanzzentren                |
-| Bildung                        | Kloster-, Kathedral- und Jesuitenschulen | Starke Betonung der Bibellektüre und Schulbildung         |
-| Politische Ordnung             | Unterschiedliche Entwicklungen           | Unterschiedliche Entwicklungen                            |
-| Kolonialismus                  | Spanien, Portugal, Frankreich            | Niederlande, England                                      |
+Zurück zu den Uhren. Wenn Christentum und Reformation Europa so stark gemacht hätten, müsste man den Vorsprung früh sehen. Der Historiker Kenneth Pomeranz hat im Jahr 2000 das Gegenteil vertreten. In seinem Buch über die „große Divergenz“ stellt er dem reichsten Teil Chinas, dem Jangtsedelta, England gegenüber. Bis weit ins 18. Jahrhundert, so sein Befund, lebten die Menschen dort ähnlich gut, mit ebenso regen Märkten.
 
-Dieser Vergleich zeigt etwas Wichtiges: Der europäische Aufstieg war kein ausschließlich protestantisches Projekt. Italien war bereits vor der Reformation ein Zentrum wirtschaftlicher und kultureller Innovation. Die katholischen Gebiete Europas brachten bedeutende Wissenschaftler, Künstler, Architekten und Philosophen hervor. Die Renaissance entstand in Italien, nicht in einem protestantischen Land. Die wissenschaftliche Revolution wurde von katholischen und protestantischen Gelehrten gleichermaßen getragen. Auch die Gegenreformation brachte bedeutende Bildungs- und Wissenschaftsinstitutionen hervor.
+Was England dann heraushob, waren nach Pomeranz vor allem zwei Glücksfälle. Seine Kohle lag günstig zu den Städten und Werkstätten. Und Amerika lieferte Baumwolle und Zucker von Feldern, die man zu Hause nicht hatte, bearbeitet von Versklavten. Mit der Dampfmaschine, von James Watt 1769 entscheidend verbessert, ließ sich die Kohle in Bewegung verwandeln. Muskeln, Wind und Holz setzten der Wirtschaft nun keine so enge Grenze mehr.
 
-### **Was hat der Protestantismus tatsächlich verändert?**
+Viele Forscher halten dagegen. Sie sehen Europa schon früher im Vorteil: bei Löhnen in Nordwesteuropa, bei Druck und Lesefähigkeit, bei Institutionen, die Eigentum schützten, oder bei einer Kultur, in der Gelehrte und Handwerker voneinander lernten. Der Streit ist offen. Einig ist man sich darin, dass es kein einzelner Schalter war.
 
-Ich würde seine Bedeutung in vier Bereichen sehen.
+China selbst war keine erstarrte Welt. Es hatte Jahrhunderte vor Europa den Druck, das Schießpulver und den Kompass hervorgebracht. Es hatte aber auch keinen Nachbarn auf Augenhöhe, der ein Wettrüsten zur See erzwungen hätte. Das Reich beschloss, seine Kräfte anderswo einzusetzen, und über lange Zeit war das vernünftig. 1842 war es das nicht mehr.
 
-**1. Bildung und Lesefähigkeit**
+![Kolorierter Stich: In einer niedrigen Schiffskajüte sitzen chinesische Beamte und britische Vertreter an einem Tisch, ringsum stehen Dutzende Offiziere in Uniform.](/bilder/christentum-vertrag-nanking.jpg "Unterzeichnung des Vertrags von Nanking am 29. August 1842 an Bord eines britischen Kriegsschiffs. Stich von John Burnet nach John Platt, 1846, aus britischer Sicht. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Signing_of_the_Treaty_of_Nanking.jpg), gemeinfrei.")
 
-Die Forderung nach persönlicher Bibellektüre verstärkte den gesellschaftlichen Stellenwert des Lesens und der Schulbildung.
+## Die anderen großen Welten
 
-**2. Religiöse Individualisierung**
+Wer nur auf Europa schaut, hält leicht alles für besonders, was es dort gab. Um das Jahr 1000 hätte ein Beobachter eher auf Bagdad, Córdoba oder Kairo gesetzt. In arabischer Sprache arbeiteten Mathematiker, Ärzte und Astronomen, Muslime, Christen und Juden. Al-Chwarizmi gab der Algebra ihren Namen, Ibn al-Haitham untersuchte das Licht durch Versuche. Auch dort galt ein Gott als Schöpfer einer geordneten Welt. Die Idee allein kann also den Unterschied nicht erklären.
 
-Der einzelne Gläubige erhielt eine neue Bedeutung als eigenständig verantwortliches Subjekt seines Glaubens.
+Warum sich die Gewichte verschoben, ist unter Fachleuten umstritten. Genannt werden die Mongolenstürme, veränderte Handelswege, das Verhältnis zwischen Gelehrten, Stiftungen und Herrschern oder der späte Druck in arabischer Schrift. Die ältere Erzählung von einem plötzlichen Niedergang nach dem 12. Jahrhundert gilt inzwischen als zu grob: Astronomen forschten auch danach auf hohem Niveau, und die Osmanen waren bis ins 17. Jahrhundert eine Großmacht, die Wien belagern konnte.
 
-**3. Religiöser Pluralismus**
+Indien wiederum hatte das Stellenwertsystem mit der Null hervorgebracht, auf dem jede europäische Rechnung beruhte. Seine Baumwollstoffe waren im 17. Jahrhundert so begehrt, dass England ihre Einfuhr beschränkte. Die eigene Textilindustrie, mit der die Industrialisierung begann, ahmte zuerst nach, was Handwerker am Ganges und in Gujarat längst konnten.
 
-Die konfessionelle Spaltung zerstörte das religiöse Monopol der römischen Kirche in großen Teilen Europas.
+Europa hat also viel geliehen: Zahlen, Papier, Philosophie, Techniken. Auffällig ist eher, wie gierig es sich das Fremde aneignete und in seine Konkurrenzkämpfe einspeiste. Ob das an seinem Glauben lag, an seiner Zersplitterung oder daran, dass es lange der Ärmere war, lässt sich nicht sauber trennen.
 
-**4. Berufsethik und Lebensführung**
+## War das Christentum die Grundlage?
 
-Bestimmte protestantische Strömungen förderten eine religiöse Bewertung weltlicher Arbeit, Disziplin und persönlicher Verantwortung. Diese Entwicklungen konnten langfristig wirtschaftliche und kulturelle Wirkungen entfalten. Aber es wäre falsch, den Protestantismus als notwendige Voraussetzung für die Entstehung moderner Wissenschaft oder kapitalistischer Wirtschaft zu betrachten.
+Als Grundlage lässt sich das Christentum durchaus bezeichnen, als Ursache allein nicht. Die lateinische Kirche trug Schrift und Bildung durch das frühe Mittelalter. Sie schuf den Rahmen der ersten Universitäten, prägte das Recht und brachte ein Menschenbild mit, auf das sich spätere Forderungen berufen konnten. Ein Europa ohne sie wäre ein anderes gewesen. Ob es schlechter oder besser dagestanden hätte, kann niemand wissen.
 
-# **Teil XIII – Die eigentliche Erklärung: Ein europäisches Innovationssystem entsteht**
+Der Protestantismus hat manches beschleunigt: das Lesen, die Vielfalt der Bekenntnisse, den Widerspruch gegen geistliche Autorität, vielleicht auch eine strenge Arbeitsmoral. Erfunden hat er weder den Handel noch die Universität noch die Wissenschaft. Italien und nicht Wittenberg war um 1500 das Zentrum der neuen Kultur.
 
-## **21. Warum gerade die Kombination entscheidend war**
+Gegen die reine Glaubensgeschichte spricht vor allem die Zeit. Das Christentum war tausend Jahre lang da, ohne dass Europa den Rest der Welt überflügelte. Christliche Reiche wie Byzanz oder Äthiopien gingen andere Wege. Erst im Zusammenspiel mit konkurrierenden Staaten, freien Städten, Kapital, Kanonen, Kolonien, Kohle und einer Wissenschaft, die sich selbst korrigierte, entstand jene Dynamik, die 1842 vor Nanking lag.
 
-Wenn wir die bisherigen Entwicklungen zusammenführen, wird eine bemerkenswerte Struktur sichtbar. Der europäische Aufstieg war nicht das Ergebnis einer einzelnen Erfindung, Religion oder politischen Entscheidung. Er beruhte darauf, dass sich mehrere Entwicklungen gegenseitig verstärkten. Man könnte von einem europäischen Innovationssystem sprechen.
+Am auffälligsten ist eine Ironie. Europas Christen bauten Universitäten, in denen später die Autorität der Kirche geprüft wurde. Sie stritten so erbittert um die Wahrheit, dass am Ende Regeln für das Nebeneinander nötig wurden. Was Europa stark machte, lag weniger in der Einigkeit seines Glaubens als darin, dass niemand den Streit endgültig beenden konnte.
 
-**Die sechs miteinander verbundenen Entwicklungskräfte**
+Ricci kam mit Uhren nach Peking, um von Gott zu sprechen. Seine Gastgeber interessierten sich mehr für die Uhren.
 
-**1. Christliche Kultur**
+# Quellen und weiterführende Literatur
 
-Universitäten, Bildungsinstitutionen, Schriftlichkeit, Naturrecht, Menschenwürde und moralische Ordnung.
+- Max Weber, *Die protestantische Ethik und der Geist des Kapitalismus*, 1904/1905.
+- Davide Cantoni, [The Economic Effects of the Protestant Reformation: Testing the Weber Hypothesis in the German Lands](https://epub.ub.uni-muenchen.de/14811/1/Cantoni_2013_The_Economic_Effects_of_the_Protestant_Reformation.pdf), 2015 (hier die Arbeitsfassung von 2013).
+- Sascha Becker und Ludger Wößmann, [Was Weber Wrong? A Human Capital Theory of Protestant Economic History](https://www.diw.de/de/diw_01.c.763684.de/s_5368.html), 2009.
+- Jonathan Schulz u. a., [The Church, intensive kinship, and global psychological variation](https://www.hks.harvard.edu/centers/cid/publications/church-intensive-kinship-and-global-psychological-variation), *Science* 2019.
+- Daron Acemoglu, Simon Johnson und James Robinson, [The Rise of Europe: Atlantic Trade, Institutional Change, and Economic Growth](https://ideas.repec.org/a/aea/aecrev/v95y2005i3p546-579.html), 2005.
+- Kenneth Pomeranz, *The Great Divergence*, 2000.
+- Steven Shapin, *The Scientific Revolution*, 1996.
+- *Slave Voyages*, Datenbank zum transatlantischen Sklavenhandel.
 
-**2. Politische Zersplitterung**
+Die übrigen Daten und Ereignisse geben allgemeines historisches Wissen wieder und wurden nicht einzeln geprüft.
 
-Konkurrenz zwischen Staaten, Städten, Fürsten, Kirchen und Universitäten. Keine dauerhaft allmächtige Zentralinstanz.
+# Prüfpunkte
 
-**3. Religiöse Reformation**
-
-Neue Bildungsimpulse, Bibellektüre, Konfessionsvielfalt und Infragestellung traditioneller Autoritäten.
-
-**4. Wirtschaftliche Entwicklung**
-
-Städte, Handel, Banken, Kapitalmärkte, Unternehmertum und internationale Handelsnetze.
-
-**5. Wissenschaftliche Revolution**
-
-Experiment, Mathematik, Beobachtung, Naturgesetze, wissenschaftliche Gesellschaften und kumulative Wissensentwicklung.
-
-**6. Industrielle und militärische Revolution**
-
-Maschinen, fossile Energie, moderne Waffen, Flotten, staatliche Finanzsysteme und globale Machtprojektion.
-
-**Das Ergebnis:**
-
-Europa entwickelte eine sich selbst verstärkende Dynamik aus Wissen, Kapital, Technologie, politischer Konkurrenz und militärischer Macht. Das Entscheidende war, dass diese Faktoren nicht unabhängig voneinander wirkten. Wissenschaftliche Erkenntnisse ermöglichten neue technische Entwicklungen. Technische Entwicklungen erhöhten die wirtschaftliche Produktivität. Wirtschaftlicher Wohlstand ermöglichte größere Investitionen in Wissenschaft und Bildung. Die politische Konkurrenz sorgte dafür, dass Staaten um technologische und wirtschaftliche Vorteile kämpften. Die militärische Macht schützte Handelsinteressen und ermöglichte weitere Expansion. Die Expansion wiederum lieferte Ressourcen, Kapital und neue Märkte. Es entstand ein sich selbst verstärkender Kreislauf.
-
-## **22. Der vielleicht wichtigste Faktor: Europa entwickelte die Fähigkeit zur systematischen Selbstkorrektur**
-
-Hier möchte ich einen Gedanken hervorheben, der mir für das Verständnis der europäischen Sonderentwicklung besonders wichtig erscheint. Die eigentliche Stärke Europas war möglicherweise nicht, dass seine Menschen grundsätzlich intelligenter oder kreativer waren als Menschen anderer Zivilisationen. Das waren sie nicht. China, Indien, die islamische Welt und andere Kulturräume hatten über Jahrhunderte außergewöhnliche Leistungen hervorgebracht. Die Besonderheit Europas könnte vielmehr darin bestanden haben, dass es zunehmend institutionelle Strukturen entwickelte, in denen bestehende Erkenntnisse und Ordnungen dauerhaft infrage gestellt und verbessert werden konnten. Das betraf verschiedene Bereiche.
-
-**In der Wissenschaft:**
-
-Eine etablierte Theorie konnte durch ein Experiment widerlegt werden. Eine neue Theorie konnte sich durchsetzen, wenn sie bessere Erklärungen lieferte.
-
-**In der Wirtschaft:**
-
-Ein Unternehmen konnte durch einen Konkurrenten verdrängt werden. Neue Produktionsverfahren konnten alte ersetzen.
-
-**In der Politik:**
-
-Ein Herrscher konnte seine Macht verlieren. Parlamente und andere Institutionen konnten politische Entscheidungen begrenzen.
-
-**In der Religion:**
-
-Die Reformation zeigte, dass eine über Jahrhunderte bestehende religiöse Ordnung aufgebrochen werden konnte.
-
-**In der Philosophie:**
-
-Traditionelle Wahrheiten konnten einer rationalen Prüfung unterzogen werden. Natürlich funktionierte das nicht immer. Europa kannte Zensur, Inquisition, religiöse Verfolgung, autoritäre Herrschaft und die Unterdrückung unbequemer Erkenntnisse. Aber die Existenz konkurrierender Institutionen schuf immer wieder Ausweichmöglichkeiten. Ein besonders wichtiger Aspekt war dabei die Möglichkeit, dass ein einzelner Herrscher oder eine einzelne Institution nicht dauerhaft sämtliche geistigen und wirtschaftlichen Aktivitäten des Kontinents kontrollieren konnte. Das war möglicherweise ein wesentlicher struktureller Vorteil Europas.
-
-# **Teil XIV – Eine historische Gesamtbetrachtung von 500 bis 1900**
-
-## **23. Die entscheidenden Etappen**
-
-Die folgende Übersicht zeigt, wie sich die verschiedenen Faktoren zeitlich entwickelt haben.
-
-1. **500–1000: Die Christianisierung Europas**
-
-   Die Kirche wird zur wichtigsten überregionalen Institution nach dem Zerfall des Weströmischen Reiches. Klöster bewahren Wissen und tragen zur Entwicklung europäischer Bildung bei.
-2. **1000–1300: Die Wiedergeburt der Städte und Universitäten**
-
-   Handel, Städte, Rechtssysteme und Universitäten entwickeln sich. Antike Philosophie wird über griechische und arabische Vermittlung neu aufgenommen.
-3. **1300–1500: Renaissance und wirtschaftliche Expansion**
-
-   Italienische Städte werden zu Zentren von Handel, Finanzwesen, Kunst und Wissenschaft. Der Buchdruck entsteht. Humanismus und Renaissance verändern das europäische Denken.
-4. **1500–1650: Reformation und globale Expansion**
-
-   Die religiöse Einheit Europas zerbricht. Die europäischen Mächte beginnen, globale Handelsnetze und Kolonialreiche aufzubauen. Die wissenschaftliche Revolution nimmt Gestalt an.
-5. **1650–1750: Wissenschaft, Finanzwesen und politische Neuordnung**
-
-   Die Niederlande und England gewinnen an Bedeutung. Wissenschaftliche Gesellschaften entstehen. Kapitalmärkte und staatliche Finanzsysteme entwickeln sich weiter.
-6. **1750–1850: Aufklärung und industrielle Revolution**
-
-   Die mechanische Produktion, die Dampfmaschine und die Nutzung fossiler Energie verändern die Wirtschaft. Neue politische und philosophische Vorstellungen prägen die Gesellschaft.
-7. **1850–1914: Die europäische Weltmachtstellung**
-
-   Europa dominiert große Teile des Welthandels, der Industrie, der Wissenschaft und der globalen Politik. Die europäische Kolonialherrschaft erreicht ihre größte territoriale Ausdehnung.
-
-# **Teil XV – Mein abschließendes Urteil**
-
-## **24. War das Christentum die Grundlage des europäischen Aufstiegs?**
-
-Ich würde die Frage in mehrere Teile zerlegen.
-
-### **A. Ohne das Christentum hätte Europa eine andere Entwicklung genommen**
-
-Das halte ich für ziemlich sicher. Das Christentum prägte über mehr als ein Jahrtausend die europäische Gesellschaft. Es schuf ein überregionales institutionelles Netzwerk, bewahrte und vermittelte Wissen, entwickelte Bildungsinstitutionen und beeinflusste die europäische Philosophie, das Recht und das Menschenbild. Die mittelalterlichen Universitäten wären ohne den christlichen institutionellen Rahmen in dieser Form wahrscheinlich nicht entstanden.
-
-Auch die Vorstellung einer rational geordneten Schöpfung und die Verbindung von Glaube und Vernunft waren wichtige Bestandteile der europäischen Geistesgeschichte. Das Christentum war also nicht lediglich eine Religion, die zufällig in Europa dominierte. Es war ein wesentlicher Bestandteil der Entstehung der europäischen Zivilisation.
-
-### **B. Der Protestantismus war ein wichtiger Beschleuniger, aber nicht der Ursprung**
-
-Die Reformation hatte tiefgreifende Folgen. Sie verstärkte die Bedeutung persönlicher Bildung, förderte die Verbreitung religiöser Texte und veränderte die europäische Autoritätsordnung. Bestimmte protestantische Strömungen entwickelten zudem eine Lebens- und Berufsethik, die gut mit den Anforderungen einer modernen Wirtschaftsordnung vereinbar war. Aber der Kapitalismus, die Universitäten, die Renaissance und viele wissenschaftliche Grundlagen waren bereits vor Luther entstanden. Es gibt auch keinen überzeugenden Nachweis, dass protestantische Gesellschaften generell wirtschaftlich erfolgreicher waren als katholische.
-
-### **C. Die politische Zersplitterung Europas war wahrscheinlich mindestens ebenso wichtig**
-
-Diesen Faktor würde ich besonders hoch gewichten. Europa besaß eine ungewöhnliche politische Struktur. Es gab keine dauerhaft erfolgreiche Zentralmacht, die den gesamten Kontinent kontrollieren konnte. Stattdessen konkurrierten Staaten, Städte, Fürsten, Kirchen und Universitäten. Das war oft zerstörerisch, schuf aber auch Freiräume und institutionellen Wettbewerb. Die Möglichkeit, den Herrschaftsbereich zu wechseln, an einer anderen Universität zu arbeiten oder neue wirtschaftliche Zentren aufzubauen, war ein wichtiger Vorteil.
-
-### **D. Die wissenschaftliche Methode war der entscheidende langfristige Durchbruch**
-
-Wenn ich einen einzelnen Faktor auswählen müsste, der Europas langfristige Überlegenheit am stärksten erklärt, wäre es die Entwicklung einer systematischen, institutionell organisierten Wissenschaftskultur. Europa entwickelte eine Methode, mit der Wissen kontinuierlich erweitert, überprüft und praktisch angewendet werden konnte. Das führte schließlich zur industriellen Revolution. Die Kombination aus Mathematik, experimenteller Forschung, Ingenieurwesen und Kapital machte eine Entwicklung möglich, die weit über die bisherigen technischen Möglichkeiten der Menschheit hinausging.
-
-### **E. Der globale Aufstieg beruhte auch auf Gewalt und Ausbeutung**
-
-Man darf nicht vergessen, dass die europäische Weltmachtstellung nicht allein aus wissenschaftlicher und wirtschaftlicher Überlegenheit entstand. Kolonialismus, Sklavenhandel, militärische Gewalt, Enteignung und die Kontrolle globaler Handelswege waren ebenfalls zentrale Bestandteile. Eine ausgewogene Erklärung muss beides berücksichtigen: Europas außergewöhnliche kulturelle, wissenschaftliche und institutionelle Leistungen und die zerstörerischen Seiten seiner Expansion.
-
-## **25. Eine letzte, vielleicht besonders interessante Überlegung: Das Christentum schuf teilweise die Voraussetzungen für seine eigene Überwindung**
-
-Hier liegt für mich eine der faszinierendsten Entwicklungen der europäischen Geschichte. Das Christentum prägte eine Gesellschaft, in der Bildung, Schriftlichkeit, philosophische Argumentation und die Suche nach einer rationalen Ordnung einen hohen Stellenwert erhielten. Die Kirche schuf Universitäten, in denen schließlich auch Ideen entwickelt wurden, die kirchliche Autorität infrage stellten.
-
-Die Reformation betonte das persönliche Gewissen und den individuellen Zugang zur Heiligen Schrift. Die Aufklärung entwickelte daraus unter anderem den Anspruch, dass jeder Mensch seinen Verstand selbstständig gebrauchen sollte. Die Naturwissenschaft begann, Naturphänomene unabhängig von theologischen Erklärungen zu untersuchen. Die politische Philosophie entwickelte Vorstellungen von Freiheit, Gleichheit und Rechten, die nicht mehr von der Zustimmung einer religiösen Institution abhängig waren.
-
-Schließlich entstand in Europa eine zunehmend säkulare Gesellschaft. Das bedeutet nicht, dass die Aufklärung eine zwangsläufige Folge des Christentums war. Ihre Entwicklung verdankte sich ebenso der antiken Philosophie, dem arabischen und jüdischen Wissenstransfer und vielen eigenständigen intellektuellen Bewegungen. Aber die europäische Entwicklung zeigt eine bemerkenswerte Kontinuität: Eine Zivilisation kann Institutionen und Denkweisen hervorbringen, die sich später von ihren ursprünglichen Voraussetzungen lösen und diese sogar kritisieren. Das Christentum war über Jahrhunderte eine zentrale Grundlage europäischer Identität. Die moderne europäische Gesellschaft entwickelte sich schließlich teilweise durch die Überwindung seiner institutionellen und politischen Deutungshoheit. Man könnte deshalb sagen:
-
-**Das Christentum half, die geistigen und institutionellen Voraussetzungen einer Zivilisation zu schaffen, deren spätere Entwicklung zunehmend von wissenschaftlicher Rationalität, individueller Freiheit und weltlicher politischer Ordnung geprägt wurde.**
-
-Das ist keine einfache Erfolgsgeschichte des Christentums. Es ist eine Geschichte tiefgreifender Wechselwirkungen, Widersprüche und historischer Transformationen. Und genau darin liegt möglicherweise die eigentliche Besonderheit Europas.
-
-# **Weiterführende Literatur und historische Forschung**
-
-Wer diese Zusammenhänge vertiefen möchte, sollte nicht nur religiöse oder philosophische Geschichtsdarstellungen lesen, sondern auch Wirtschaftsgeschichte, Wissenschaftsgeschichte und politische Ideengeschichte miteinander verbinden.
-
-**Die protestantische Ethik und der Geist des Kapitalismus – Max Weber**
-
-Der Klassiker zur Frage, wie religiöse Vorstellungen wirtschaftliches Verhalten beeinflussen können. Unbedingt lesen, auch wenn man Webers These kritisch beurteilt.
-
-**The Rise of the Western World – Douglass North und Robert Thomas**
-
-Eine institutionenökonomische Erklärung des europäischen Aufstiegs. Besonders interessant für die Rolle von Eigentumsrechten, Märkten und politischen Institutionen.
-
-**The Great Divergence – Kenneth Pomeranz**
-
-Eine wichtige Gegenposition zu einfachen Erzählungen über die europäische Überlegenheit. Untersucht die wirtschaftlichen Unterschiede zwischen Europa und China.
-
-**The Wealth and Poverty of Nations – David Landes**
-
-Eine umfassende Untersuchung kultureller, technischer und wirtschaftlicher Ursachen der europäischen Industrialisierung.
-
-**The Scientific Revolution – Steven Shapin**
-
-Eine kritische Einführung in die Entstehung der modernen Naturwissenschaft und die gesellschaftlichen Bedingungen wissenschaftlicher Erkenntnis.
-
-Weitere wissenschaftliche Perspektiven:
-
-- [The History of Science and Theology](https://www.saet.ac.uk/Christianity/TheHistoryofScienceandTheology) – ein ausführlicher Überblick über die Wechselwirkungen von Christentum und Naturwissenschaft.
-- [The Rise of Europe: Atlantic Trade, Institutional Change, and Economic Growth](https://ideas.repec.org/a/aea/aecrev/v95y2005i3p546-579.html) – eine wirtschaftshistorische Untersuchung zum Einfluss des Atlantikhandels.
-- [Political Institutions, Economic Liberty, and the Great Divergence](https://www.cambridge.org/core/journals/journal-of-economic-history/article/political-institutions-economic-liberty-and-the-great-divergence/BF095246D91A9729C1A575B9A6706C95) – zur Rolle politischer Fragmentierung und selbstverwalteter Städte.
-- [The Economic Effects of the Protestant Reformation](https://onlinelibrary.wiley.com/doi/abs/10.1111/jeea.12117) – eine empirische Untersuchung der Weber-These.
-
-## **Schlussgedanke**
-
-Im großen Zusammenhang ergibt sich für mich folgendes Bild der europäischen Geschichte:
-
-Europa war zunächst eine christlich geprägte, politisch zersplitterte Zivilisation, die ihre antiken Grundlagen bewahrte, fremdes Wissen aufnahm und eigene Bildungsinstitutionen entwickelte.
-
-Aus dieser Welt entstanden die Renaissance, die Reformation und die wissenschaftliche Revolution. Daraus entwickelten sich neue wirtschaftliche und politische Institutionen. Die industrielle Revolution verwandelte schließlich die wirtschaftlichen und militärischen Möglichkeiten Europas und führte zu seiner globalen Dominanz.
-
-Das Christentum war dabei ein wesentlicher historischer Ausgangspunkt, aber nicht die alleinige Ursache.
-
-Die entscheidende europäische Leistung bestand letztlich darin, ein System hervorzubringen, das Wissen, Kritik, Wettbewerb, Kapital und technische Innovation immer stärker miteinander verband.
-
-Und vielleicht ist das die wichtigste Erkenntnis: **Nicht der Glaube allein machte Europa mächtig, sondern eine historische Entwicklung, in der religiöse Traditionen, ihre Reformen und schließlich auch ihre Kritik eine außergewöhnlich produktive, wenn auch keineswegs friedliche Zivilisation entstehen ließen.**
+- Die Aussagen zu Cantoni, Becker und Wößmann, Schulz u. a. und Riccis Ankunft beruhen auf Suchauszügen, nicht auf den vollständigen Originalen.
+- Die Zahl der Verschleppten (rund 12,5 Millionen) ist die gängige Schätzung der Datenbank, hier nicht neu abgerufen.
+- Orthodoxe und orientalische Kirchen kommen nur am Rand vor.
