@@ -8,7 +8,7 @@ topics: [Menschheit, Evolution, Homo sapiens, Neandertaler, Migration]
 themen: ["Mensch & Wanderung", "Natur & Ernährung"]
 art: "Längsschnitt"
 region: ["Welt"]
-updated: "2026-12-25"
+updated: "2026-12-26"
 erschienen: 2026-12-25
 
 fragen:
@@ -148,6 +148,8 @@ Wenn man eine Menschenart nennen müsste, die die spätere weltweite Ausbreitung
 
 Ein bekanntes Beispiel ist der sogenannte Turkana Boy aus Kenia, ein ungefähr 1,6 Millionen Jahre altes Skelett eines jugendlichen Homo erectus beziehungsweise Homo ergaster. Sein Körperbau lässt erkennen, dass diese Menschen bereits ausgezeichnet für die Fortbewegung am Boden geeignet waren. Sie konnten vermutlich weite Strecken zurücklegen und verschiedene Landschaften nutzen. Die Entstehung dieser Körperform war möglicherweise eine wichtige Voraussetzung für die erste große Ausbreitung aus Afrika.
 
+![Fast vollständiges Skelett eines Jugendlichen mit langen Beinen, aufrecht in einer Glasvitrine.](/bilder/ausbreitung-turkana-boy.jpg "Der Turkana Boy, ausgestellt im American Museum of Natural History in New York. Lange Beine und schmaler Bau ähneln schon sehr unserem eigenen Körper. | Foto: Claire Houck, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Turkana_Boy.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/deed.de), verkleinert.")
+
 ### 4.3 Die ersten Menschen verlassen Afrika
 
 Die ältesten gut belegten Funde außerhalb Afrikas stammen aus Georgien. In Dmanisi wurden mehrere menschliche Schädel und Skelette entdeckt, die ungefähr 1,8 Millionen Jahre alt sind. Diese Funde sind besonders interessant, weil sie zeigen, dass die ersten Auswanderer keineswegs zwingend große, hoch entwickelte Gehirne besitzen mussten. Einige Dmanisi-Individuen hatten Gehirnvolumina von nur etwa 600 bis 750 Kubikzentimetern. Das ist deutlich weniger als bei heutigen Menschen. Trotzdem hatten diese Populationen Afrika verlassen und sich im Kaukasus etabliert.
@@ -207,6 +209,8 @@ Während Homo erectus weite Teile Asiens besiedelte, entwickelten sich in Afrika
 Homo heidelbergensis ist eine der wichtigsten, aber auch umstrittensten Bezeichnungen der menschlichen Evolution. Der Name geht auf einen Unterkiefer zurück, der 1907 bei Mauer nahe Heidelberg gefunden wurde. Das Fossil ist ungefähr 600.000 Jahre alt. Diese Menschen hatten ein deutlich größeres Gehirn als Homo erectus und besaßen bereits zahlreiche Merkmale, die an spätere Neandertaler und Homo sapiens erinnern. Sie waren kräftig gebaut und vermutlich sehr leistungsfähige Jäger.
 
 Besonders interessant sind die Holzspeere von Schöningen in Deutschland. Sie sind ungefähr 300.000 Jahre alt und zeigen, dass Menschen bereits damals komplexe Jagdwaffen herstellten. Das ist nicht einfach nur ein Beleg für die Herstellung von Werkzeugen. Es zeigt auch, dass diese Menschen wahrscheinlich planen, zusammenarbeiten und ihre Jagdstrategien koordinieren konnten.
+
+![Ein langer, dunkel verfärbter Holzspeer liegt in der Grabung auf einem freigelegten Erdsockel, daneben ein Maßstab und ein Schild.](/bilder/ausbreitung-schoeningen-speer.jpg "Speer VII aus Schöningen, so wie er 1997 im Sediment lag. Holz aus dieser Zeit bleibt nur selten erhalten. | Foto: P. Pfarr, Niedersächsisches Landesamt für Denkmalpflege, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sch%C3%B6ningen_Speer_VII_im_Sediment_1997_%C2%A9_P._Pfarr_NLD.jpg), [CC BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de/deed.de), verkleinert.")
 
 ### Warum ist Homo heidelbergensis so wichtig?
 
@@ -320,6 +324,8 @@ Im Jahr 2003 machten Forscher auf der indonesischen Insel Flores eine sensatione
 
 Wegen ihrer geringen Körpergröße wurden sie in der Öffentlichkeit als „Hobbits“ bezeichnet. Das klingt zunächst nach einer primitiven Seitenlinie. Doch die Realität ist komplizierter. Die Fossilien zeigen eine eigenständige Kombination anatomischer Merkmale. Die bekannten Funde stammen aus einer Höhle namens Liang Bua. Die ursprüngliche Datierung der bedeutendsten Fossilien wurde später korrigiert. Die bekannte Menschenform existierte wahrscheinlich ungefähr zwischen 100.000 und 50.000 Jahren vor heute.
 
+![Schädel mit fliehender Stirn, großen Augenhöhlen und Unterkiefer ohne ausgeprägtes Kinn, vor weißem Hintergrund.](/bilder/ausbreitung-floresiensis.jpg "Schädel eines Homo floresiensis, ausgestellt im geologischen Museum in Lausanne. | Foto: Rama, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Homo_Florensiensis-MGL_95216-P5030051-white.jpg), [CC BY-SA 3.0 FR](https://creativecommons.org/licenses/by-sa/3.0/fr/deed.de), verkleinert.")
+
 ### Warum waren diese Menschen so klein?
 
 Eine mögliche Erklärung ist der sogenannte Inselzwergwuchs. Auf Inseln können sich größere Tierarten über viele Generationen zu kleineren Formen entwickeln. Das liegt unter anderem daran, dass Nahrung und Lebensraum begrenzt sind und kleinere Körper weniger Energie benötigen. Auch Elefanten entwickelten auf bestimmten Inseln zwergenhafte Formen. Es wird angenommen, dass Homo floresiensis von einer größeren frühen Menschenform abstammte, möglicherweise von Homo erectus oder einer verwandten Population. Allerdings ist die genaue Abstammung noch nicht geklärt.
@@ -384,6 +390,8 @@ Warum sind dann die meisten heutigen Menschen außerhalb Afrikas genetisch auf e
 ### 8.2 Die große Auswanderung vor ungefähr 70.000 bis 50.000 Jahren
 
 Die entscheidende Auswanderungsphase fand wahrscheinlich vor etwa 70.000 bis 50.000 Jahren statt. Aus einer oder mehreren eng miteinander verbundenen afrikanischen Populationen entwickelten sich Gruppen, deren Nachkommen sich über weite Teile der Erde ausbreiteten. Die heute außerhalb Afrikas lebenden Populationen stammen zum überwiegenden Teil von dieser Expansion ab. Wie genau verlief diese Wanderung? Hier existieren zwei wichtige geografische Möglichkeiten.
+
+![Weltkarte mit elf nummerierten Fundorten von Marokko über Georgien, Sibirien, China, Indonesien und Australien bis nach Nord- und Südamerika. Eine gestrichelte Linie führt von Ostafrika nach Europa, Asien, Australien und über die Beringstraße bis Südamerika.](/bilder/ausbreitung-karte-fundorte.svg "Wichtige Fundorte aus diesem Artikel. Die gestrichelten Wege zeigen nur die ungefähre Richtung der Ausbreitung; wie die Menschen wirklich zogen, ist vielerorts offen. Die Küsten sind die heutigen. | Eigene Karte. Küsten: [Natural Earth](https://www.naturalearthdata.com/).")
 
 **Route 1: Über den Sinai und die Levante**
 
@@ -517,6 +525,8 @@ Dieses Alter ist heute umstritten. 2026 kam ein Forscherteam zu dem Ergebnis, di
 ### 12.4 Die Fußabdrücke von White Sands
 
 Eine besonders interessante Entdeckung erfolgte in New Mexico. In White Sands wurden fossile menschliche Fußabdrücke entdeckt, deren Alter zunächst auf ungefähr 21.000 bis 23.000 Jahre geschätzt wurde. Diese Datierung wurde zunächst kontrovers diskutiert, weil die Forscher pflanzliches Material aus den Sedimentschichten untersuchten. Spätere Untersuchungen mit weiteren Datierungsmethoden stützten die wesentlich ältere zeitliche Einordnung. Sollten diese Funde dauerhaft bestätigt bleiben, bedeutet das, dass Menschen bereits während des Höhepunkts der letzten Eiszeit in Nordamerika lebten. Das würde die bisherige Chronologie erheblich verändern.
+
+![Mehrere deutlich erkennbare menschliche Fußabdrücke mit Zehen in hellem, verfestigtem Schlamm.](/bilder/ausbreitung-white-sands.jpg "Fossile Fußabdrücke im White-Sands-Nationalpark. Umstritten war nicht, dass hier Menschen gingen, sondern wann. | Foto: [US Geological Survey](https://www.usgs.gov/media/images/footprints-found-white-sands-national-park), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Human_fossil_tracks_at_White_Sands_New_Mexico.jpg), gemeinfrei.")
 
 ### 12.5 Welche Wege führten nach Amerika?
 
