@@ -74,11 +74,6 @@ const daten = liste.map((e) => ({
     </div>
     <p class="leer" id="nichts" hidden>Dazu gibt es noch keinen Artikel.</p>
 
-    <a class="rubrikhinweis" href="/religionen/">
-      <span><strong>Neu: Religionen</strong>Wie Glauben entstand, sich ordnete und spaltete. Erste Reihe: das Christentum.</span>
-      <b>Zur Rubrik →</b>
-    </a>
-
     <ul class="kacheln" data-ansicht="karten">
       {liste.map((e) => (
         <li class="kachel" data-id={e.id} data-farbe={e.farbe} data-geplant={e.fertig ? undefined : ''} hidden={!e.fertig}>

@@ -6,13 +6,12 @@ interface Props { title?: string; description?: string; epoche?: string; reiter?
 const { title, epoche, reiter, breit, description = 'Erzählerische Essays über Menschheitsgeschichte, Ideen und historische Deutungen.' } = Astro.props;
 const wege = [
   { href: '/', text: 'Übersicht' },
-  { href: '/religionen/', text: 'Religionen', neu: true },
+  { href: '/religionen/', text: 'Religionen' },
   { href: '/zeitachse/', text: 'Zeitachse' },
   { href: '/fragen/', text: 'Fragen' },
-  { href: '/verzeichnis/', text: 'Verzeichnis' },
   { href: '/schlagworte/', text: 'Schlagworte' },
-  { href: '/suche/', text: 'Suche' },
 ];
+const aktuell = (href: string) => Astro.url.pathname.startsWith(href) && (href !== '/' || Astro.url.pathname === '/') ? 'page' : undefined;
 ---
 <!doctype html>
 <html lang="de">
@@ -22,19 +21,65 @@ const wege = [
     <title>{title ? `${title} – Elmars Weltgeschichte` : 'Elmars Weltgeschichte'}</title>
     <meta name="description" content={description} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {/* Vor dem ersten Zeichnen, damit beim Laden nichts in der falschen Farbe aufblitzt. */}
+    <script is:inline>
+      try {
+        const thema = localStorage.getItem('thema');
+        if (thema === 'light' || thema === 'dark') document.documentElement.dataset.thema = thema;
+      } catch {}
+    </script>
   </head>
   <body data-epoche={epoche}>
     <a class="sprung" href="#inhalt">Zum Inhalt</a>
     <header class:list={['kopf', { breit }]}>
       <a class="name" href="/">Elmars Weltgeschichte</a>
       <nav aria-label="Weitere Wege">
-        {wege.map((w) => <a href={w.href} aria-current={Astro.url.pathname.startsWith(w.href) && (w.href !== '/' || Astro.url.pathname === '/') ? 'page' : undefined}>{w.text}{w.neu && <span class="neu">neu</span>}</a>)}
+        {wege.map((w) => <a href={w.href} aria-current={aktuell(w.href)}>{w.text}</a>)}
       </nav>
+      <div class="werkzeuge">
+        <a class="symbol" href="/suche/" aria-label="Suche" title="Suche" aria-current={aktuell('/suche/')}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.8-3.8" /></svg>
+        </a>
+        <button type="button" class="symbol" id="thema">
+          <svg class="mond" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" /></svg>
+          <svg class="sonne" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" /><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" /></svg>
+        </button>
+      </div>
     </header>
     <main id="inhalt" data-reiter={reiter}><slot /></main>
     <footer class="fuss">
       <a href="https://elmarhepp.de/impressum">Impressum</a>
       <a href="https://elmarhepp.de/datenschutz">Datenschutz</a>
     </footer>
+    <script>
+      const wurzel = document.documentElement;
+      const knopf = document.querySelector<HTMLButtonElement>('#thema')!;
+      const system = matchMedia('(prefers-color-scheme: dark)');
+      const gemerkt = () => { try { return localStorage.getItem('thema'); } catch { return null; } };
+      const dunkel = () => (wurzel.dataset.thema ? wurzel.dataset.thema === 'dark' : system.matches);
+
+      function zeigen(wahl = gemerkt()) {
+        if (wahl === 'light' || wahl === 'dark') wurzel.dataset.thema = wahl;
+        else delete wurzel.dataset.thema;
+        const text = dunkel() ? 'Zur hellen Darstellung wechseln' : 'Zur dunklen Darstellung wechseln';
+        knopf.setAttribute('aria-label', text);
+        knopf.title = text;
+      }
+      knopf.addEventListener('click', () => {
+        const neu = dunkel() ? 'light' : 'dark';
+        // Entspricht die Wahl der Systemeinstellung, folgt die Seite wieder dem System.
+        const wahl = neu === (system.matches ? 'dark' : 'light') ? null : neu;
+        try { wahl ? localStorage.setItem('thema', wahl) : localStorage.removeItem('thema'); } catch {}
+        zeigen(wahl);
+      });
+      system.addEventListener('change', () => zeigen());
+      addEventListener('pageshow', () => zeigen());
+      addEventListener('storage', () => zeigen());
+      zeigen();
+
+      // Alles, was unter dem festen Kopf kleben oder dorthin springen soll, braucht seine Höhe.
+      const kopf = document.querySelector<HTMLElement>('.kopf')!;
+      new ResizeObserver(() => wurzel.style.setProperty('--kopfhoehe', `${kopf.offsetHeight}px`)).observe(kopf);
+    </script>
   </body>
 </html>

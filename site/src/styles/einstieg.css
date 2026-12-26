@@ -46,9 +46,7 @@ main[data-reiter] ~ .fuss { margin-top: 0; }
 .stand > button { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
 .stand .haken { margin-left: auto; }
 
-/* Hinweis auf die Rubrik und Marke an Reihenartikeln */
-.rubrikhinweis { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1.25rem; background: #5b2a5e; color: #fff; text-decoration: none; border-radius: 6px; padding: 1rem 1.25rem; margin-bottom: .9rem; }
-.rubrikhinweis strong { display: block; font-stretch: 80%; font-size: 1.35rem; }
+/* Marke an Reihenartikeln */
 .reihenmarke { position: relative; z-index: 1; align-self: flex-start; font-size: .75rem; font-weight: 700; color: light-dark(#5b2a5e, #cf9fd2); text-decoration: none; }
 
 /* Karten */
@@ -104,7 +102,7 @@ main[data-reiter] ~ .fuss { margin-top: 0; }
 
 /* Zeitachse: immer dunkel */
 .zeitseite { color: #e4e8ea; color-scheme: dark; padding-block: 0 2.5rem; }
-.buehne { position: sticky; top: 0; z-index: 5; background: var(--flaeche); padding-block: .75rem .25rem; }
+.buehne { position: sticky; top: var(--kopfhoehe); z-index: 5; background: var(--flaeche); padding-block: .75rem .25rem; }
 .station { background: var(--pigment); color: #fff; padding: .8rem 1.25rem; display: flex; flex-wrap: wrap; gap: .4rem 2rem; align-items: center; min-height: 7.5rem; }
 .station > div { min-width: 0; }
 .station > div:first-child { flex: 1 1 16rem; }

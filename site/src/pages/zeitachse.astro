@@ -123,9 +123,10 @@ const stufen = [
       if (!zeile) return;
       const buehne = document.querySelector<HTMLElement>('.buehne')!;
       const klebt = getComputedStyle(buehne).position === 'sticky';
-      const oben = klebt ? buehne.offsetHeight : 0;
+      const kopf = document.querySelector<HTMLElement>('.kopf')!.offsetHeight;
+      const oben = kopf + (klebt ? buehne.offsetHeight : 0);
       const r = zeile.getBoundingClientRect();
-      if (r.top >= (klebt ? buehne.getBoundingClientRect().bottom : 0) && r.bottom <= innerHeight) return;
+      if (r.top >= (klebt ? buehne.getBoundingClientRect().bottom : kopf) && r.bottom <= innerHeight) return;
       const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
       scrollBy({ top: r.top - oben - Math.max(8, (innerHeight - oben - r.height) / 2), behavior: ruhig ? 'auto' : 'smooth' });
     }
