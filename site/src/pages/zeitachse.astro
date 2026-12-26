@@ -15,13 +15,14 @@ const stufen = [
 <Base title="Zeitachse" description="Von den ersten Menschen bis heute: Stationen und Artikel auf einer Zeitachse." reiter="zeit">
   <h1 class="sprung">Zeitachse</h1>
   <div class="innen zeitseite">
+    <div class="buehne">
     <div class="stationen" aria-live="polite">
       {punkte.map((p) => (
         <section class="station" data-farbe={p.farbe} data-vor={jahreHer(p.jahr)} data-artikel={p.artikel}>
           <div><p class="wann">{p.wann}</p><h2>{p.titel}</h2></div>
           <div>
             <p class="kurztext">{p.text}</p>
-            <p class="knoepfe"><a class="knopf" href={p.href}>Weiterlesen</a> <span>{p.artikelTitel}</span></p>
+            <p class="quelle"><a href={p.href}>Weiterlesen</a> <span>{p.artikelTitel}</span></p>
           </div>
         </section>
       ))}
@@ -34,6 +35,7 @@ const stufen = [
         <button type="button" id="spaeter" aria-label="Später">›</button>
       </div>
     )}
+    </div>
 
     <div class="spurkopf">
       <h2>Alle Artikel in der Zeit</h2>
@@ -71,6 +73,7 @@ const stufen = [
       const jetzt = punkte[nr];
       punkte.forEach((p, i) => (p.hidden = i !== nr));
       for (const s of spuren) {
+        s.toggleAttribute('data-aktiv', s.dataset.artikel === jetzt?.dataset.artikel);
         s.hidden = s.hasAttribute('data-geplant') && !geplante.checked;
         const a = Math.max(pos(Number(s.dataset.von)), 0), b = pos(Number(s.dataset.bis));
         const balken = s.querySelector<HTMLElement>('.balken')!;
@@ -97,6 +100,20 @@ const stufen = [
       const vor = Number(punkte[nr].dataset.vor);
       while (stufe > 0 && vor > Number(stufen[stufe].dataset.stufe)) stufe--;
       zeigen();
+      mitfahren();
+    }
+
+    // Die Zeile des gewählten Artikels bleibt unter Karte und Regler sichtbar.
+    function mitfahren() {
+      const zeile = spuren.find((s) => s.hasAttribute('data-aktiv'));
+      if (!zeile) return;
+      const buehne = document.querySelector<HTMLElement>('.buehne')!;
+      const klebt = getComputedStyle(buehne).position === 'sticky';
+      const oben = klebt ? buehne.offsetHeight : 0;
+      const r = zeile.getBoundingClientRect();
+      if (r.top >= (klebt ? buehne.getBoundingClientRect().bottom : 0) && r.bottom <= innerHeight) return;
+      const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      scrollBy({ top: r.top - oben - Math.max(8, (innerHeight - oben - r.height) / 2), behavior: ruhig ? 'auto' : 'smooth' });
     }
 
     document.querySelector('#frueher')?.addEventListener('click', () => geh(nr - 1));

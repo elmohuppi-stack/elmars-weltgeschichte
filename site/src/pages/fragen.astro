@@ -1,23 +1,61 @@
 ---
 import Base from '../layouts/Base.astro';
-import { fragen } from '../lib/einstieg';
+import { eintraege, fragen } from '../lib/einstieg';
+import { EPOCHEN, REGIONEN, THEMEN } from '../lib/struktur';
 
-const alle = await fragen();
-const artikel = [...new Map(alle.map((q) => [q.artikel, q.artikelTitel]))];
+const artikelDaten = new Map((await eintraege()).map((e) => [e.id, e]));
+const alle = (await fragen()).map((q, nr) => ({ ...q, nr, a: artikelDaten.get(q.artikel)! }));
+const artikel = [...new Map(alle.map((q) => [q.artikel, q.artikelTitel]))].sort((a, b) => a[1].localeCompare(b[1], 'de'));
+const gruppen = ([
+  ['themen', 'Thema', THEMEN],
+  ['epochen', 'Epoche', EPOCHEN.map((e) => e.titel)],
+  ['regionen', 'Region', REGIONEN],
+] as const).map(([id, name, werte]) => ({ id, name, werte: werte.filter((w) => alle.some((q) => (q.a[id] as string[]).includes(w))) }));
 ---
 <Base title="Fragen" description="Mit einer Frage in die Geschichte einsteigen: kurze Antworten und der Weg ins passende Kapitel." reiter="fragen">
   <h1 class="sprung">Fragen</h1>
   <div class="innen fragenseite">
-    <input type="search" id="fragen-suche" aria-label="Fragen durchsuchen" placeholder="Zum Beispiel Woche, Feuer oder Rom" autocomplete="off" />
-    {artikel.length > 1 && (
-      <div class="wahl" role="group" aria-label="Nach Artikel filtern">
-        <button type="button" data-filter="" aria-pressed="true">Alle Fragen</button>
-        {artikel.map(([id, titel]) => <button type="button" data-filter={id} aria-pressed="false">{titel}</button>)}
+    <div class="leiste">
+      <input type="search" id="fragen-suche" aria-label="Fragen durchsuchen" placeholder="Zum Beispiel Woche, Feuer oder Rom" autocomplete="off" />
+      <select id="sort" aria-label="Sortierung">
+        <option value="misch">Bunt gemischt</option>
+        <option value="zeit">Nach Zeit</option>
+        <option value="neu">Neueste zuerst</option>
+        <option value="artikel">Nach Artikel</option>
+        <option value="az">Frage A bis Z</option>
+      </select>
+      <button type="button" class="fknopf" id="fknopf" aria-controls="filter" aria-expanded="false">Filter ▾</button>
+    </div>
+
+    <div class="filterfeld" id="filter" hidden>
+      {gruppen.map((g) => (
+        <div class="gruppe" role="group" aria-label={g.name}>
+          <span>{g.name}</span>
+          <div class="chips">
+            {g.werte.map((w) => <button type="button" data-gruppe={g.id} data-wert={w} aria-pressed="false">{w} <small></small></button>)}
+          </div>
+        </div>
+      ))}
+      <div class="gruppe">
+        <span>Artikel</span>
+        <select id="artikel" aria-label="Artikel">
+          <option value="">Alle Artikel</option>
+          {artikel.map(([id, titel]) => <option value={id}>{titel}</option>)}
+        </select>
       </div>
-    )}
+    </div>
+
+    <div class="stand">
+      <p id="zahl" role="status"></p>
+      <span class="chips" id="aktiv"></span>
+      <button type="button" id="leeren" hidden>Filter zurücksetzen</button>
+    </div>
+
     <div class="karten">
       {alle.map((q) => (
-        <details data-farbe={q.farbe} data-artikel={q.artikel} data-suche={`${q.frage} ${q.antwort}`.toLowerCase()}>
+        <details data-farbe={q.farbe} data-artikel={q.artikel} data-suche={`${q.frage} ${q.antwort}`.toLowerCase()}
+          data-themen={q.a.themen.join('|')} data-epochen={q.a.epochen.join('|')} data-regionen={q.a.regionen.join('|')}
+          data-nr={q.nr} data-zeit={q.a.von ?? 99999} data-neu={q.a.neu} data-titel={q.artikelTitel} data-frage={q.frage}>
           <summary>{q.frage}</summary>
           <p class="antwort">{q.antwort}</p>
           <a href={q.href}>Weiterlesen: {q.artikelTitel}{q.nummer && `, Kapitel ${q.nummer}`}</a>
@@ -29,28 +67,108 @@ const artikel = [...new Map(alle.map((q) => [q.artikel, q.artikelTitel]))];
   </div>
 
   <script>
-    const karten = [...document.querySelectorAll<HTMLElement>('.karten details')];
-    const knoepfe = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')];
-    const suche = document.querySelector<HTMLInputElement>('#fragen-suche')!;
-    const mehr = document.querySelector<HTMLButtonElement>('#mehr')!;
-    let filter = '';
+    type Gruppe = 'themen' | 'epochen' | 'regionen';
+    const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!;
+    const $$ = <T extends HTMLElement = HTMLElement>(s: string) => [...document.querySelectorAll<T>(s)];
+    const karten = $$('.karten details');
+    const chips = $$<HTMLButtonElement>('#filter [data-gruppe]');
+    const suche = $<HTMLInputElement>('#fragen-suche');
+    const sortierung = $<HTMLSelectElement>('#sort');
+    const artikel = $<HTMLSelectElement>('#artikel');
+    const mehr = $<HTMLButtonElement>('#mehr');
+
+    const stand = JSON.parse(sessionStorage.getItem('fragen') ?? '{}');
+    const wahl: Record<Gruppe, Set<string>> = { themen: new Set(stand.themen), epochen: new Set(stand.epochen), regionen: new Set(stand.regionen) };
+    let offen: boolean = stand.offen ?? false;
     let grenze = 24;
+    suche.value = stand.q ?? '';
+    sortierung.value = stand.sort ?? 'misch';
+    artikel.value = stand.artikel ?? '';
+
+    function passt(k: HTMLElement, ohne?: Gruppe) {
+      if (artikel.value && k.dataset.artikel !== artikel.value) return false;
+      if (!suche.value.toLowerCase().split(/\s+/).filter(Boolean).every((w) => k.dataset.suche!.includes(w))) return false;
+      return (Object.keys(wahl) as Gruppe[]).every((g) => g === ohne || !wahl[g].size || k.dataset[g]!.split('|').some((w) => wahl[g].has(w)));
+    }
+
+    function vergleich(a: HTMLElement, b: HTMLElement) {
+      const x = a.dataset, y = b.dataset;
+      const erst = {
+        misch: 0,
+        zeit: Number(x.zeit) - Number(y.zeit) || x.titel!.localeCompare(y.titel!, 'de'),
+        neu: Number(y.neu) - Number(x.neu),
+        artikel: x.titel!.localeCompare(y.titel!, 'de'),
+        az: x.frage!.localeCompare(y.frage!, 'de'),
+      }[sortierung.value]!;
+      return erst || Number(x.nr) - Number(y.nr);
+    }
 
     function zeigen() {
-      const worte = suche.value.toLowerCase().split(/\s+/).filter(Boolean);
       let n = 0;
-      for (const k of karten) {
-        const passt = (!filter || k.dataset.artikel === filter) && worte.every((w) => k.dataset.suche!.includes(w));
-        if (passt) n++;
-        k.hidden = !passt || n > grenze;
+      const sortiert = [...karten].sort(vergleich);
+      for (const k of sortiert) {
+        const ok = passt(k);
+        if (ok) n++;
+        k.hidden = !ok || n > grenze;
       }
+      $('.karten').append(...sortiert);
       mehr.hidden = n <= grenze;
-      document.querySelector<HTMLElement>('#nichts')!.hidden = n > 0;
-      knoepfe.forEach((k) => k.setAttribute('aria-pressed', String(k.dataset.filter === filter)));
+      $('#nichts').hidden = n > 0;
+
+      for (const k of chips) {
+        const g = k.dataset.gruppe as Gruppe;
+        const zahl = karten.filter((q) => passt(q, g) && q.dataset[g]!.split('|').includes(k.dataset.wert!)).length;
+        const an = wahl[g].has(k.dataset.wert!);
+        k.querySelector('small')!.textContent = String(zahl);
+        k.setAttribute('aria-pressed', String(an));
+        k.disabled = !zahl && !an;
+      }
+
+      const marken = (Object.keys(wahl) as Gruppe[]).flatMap((g) => [...wahl[g]].map((w) => ({ g, w, text: w })));
+      const anzahl = marken.length + (artikel.value ? 1 : 0);
+      $('#filter').hidden = !offen;
+      $('#fknopf').textContent = `Filter${anzahl ? ` (${anzahl})` : ''} ${offen ? '▴' : '▾'}`;
+      $('#fknopf').setAttribute('aria-expanded', String(offen));
+      // Eingeklappt bleibt sichtbar, was gerade filtert.
+      const sichtbar: { g: string; w: string; text: string }[] = artikel.value ? [...marken, { g: 'artikel', w: artikel.value, text: artikel.selectedOptions[0].text }] : marken;
+      $('#aktiv').replaceChildren(...(offen ? [] : sichtbar).map(({ g, w, text }) => {
+        const k = document.createElement('button');
+        k.type = 'button';
+        k.dataset.gruppe = g;
+        k.dataset.wert = w;
+        k.textContent = `${text} ×`;
+        k.setAttribute('aria-label', `Filter ${text} entfernen`);
+        return k;
+      }));
+      $('#leeren').hidden = !anzahl && !suche.value;
+      $('#zahl').textContent = n === 1 ? '1 Frage' : `${n} Fragen`;
+
+      sessionStorage.setItem('fragen', JSON.stringify({
+        themen: [...wahl.themen], epochen: [...wahl.epochen], regionen: [...wahl.regionen],
+        offen, q: suche.value, sort: sortierung.value, artikel: artikel.value,
+      }));
     }
-    knoepfe.forEach((k) => k.addEventListener('click', () => { filter = k.dataset.filter!; grenze = 24; zeigen(); }));
-    suche.addEventListener('input', () => { grenze = 24; zeigen(); });
-    mehr.addEventListener('click', () => { grenze += 24; zeigen(); });
+
+    const neu = () => { grenze = 24; zeigen(); };
+    $('.fragenseite').addEventListener('click', (e) => {
+      const k = (e.target as Element).closest<HTMLElement>('button');
+      if (!k) return;
+      const d = k.dataset;
+      if (d.gruppe === 'artikel') artikel.value = '';
+      else if (d.gruppe) {
+        const menge = wahl[d.gruppe as Gruppe];
+        if (!menge.delete(d.wert!)) menge.add(d.wert!);
+      } else if (k.id === 'fknopf') return (offen = !offen), zeigen();
+      else if (k.id === 'mehr') return (grenze += 24), zeigen();
+      else if (k.id === 'leeren') {
+        Object.values(wahl).forEach((m) => m.clear());
+        artikel.value = suche.value = '';
+      }
+      neu();
+    });
+    suche.addEventListener('input', neu);
+    sortierung.addEventListener('change', neu);
+    artikel.addEventListener('change', neu);
     zeigen();
   </script>
 </Base>
