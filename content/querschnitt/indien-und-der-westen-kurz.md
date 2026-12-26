@@ -37,6 +37,8 @@ Heute rollen Millionen ihre Yogamatte aus. Alt ist das Wort, alt sind die Übung
 
 Verachtung gab es freilich auch. Der Philosoph Hegel sah in Indien ein Land ohne wirkliche Geschichte, britische Beamte lernten aus Büchern, seine Kultur sei roh. Schwärmer und Verächter hatten etwas gemeinsam: Beide sahen ein Land außerhalb der Zeit. Dabei hat es sich ständig verändert, gestritten und von anderen gelernt, wie die ganze Reihe zeigt.
 
+Heute leben Millionen Menschen indischer Herkunft im Westen, als Ärztinnen, Ingenieure und Pflegekräfte. Wer etwas über Indien wissen will, kann nun die Kollegin fragen. Er wird eher von Familie, Beruf und Cricket hören als von Erlösung. Auch um das Yoga wird gestritten: Gehört es zu einer Religion, oder gehört es allen?
+
 ## Spiegel und Fenster
 
 Der Westen suchte meist, was ihm gerade fehlte. Indien war ein Spiegel, und Inder haben an dem Bild kräftig mitgemalt. Ein Fenster war es trotzdem, denn die Gedanken sind echt. Nur sieht man durch dieses Fenster nicht die Weberin, den Latrinenreiniger oder den Spötter, die im selben Haus wohnen. Schopenhauers Buch enthielt eine Übersetzung einer Übersetzung. Man liest Indien selten ohne Vermittler.

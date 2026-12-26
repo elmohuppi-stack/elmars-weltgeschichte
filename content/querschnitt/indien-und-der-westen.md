@@ -59,6 +59,10 @@ In seinen letzten Jahrzehnten hatte ein mürrischer Philosoph in Frankfurt am Ma
 
 Schopenhauer war nie in Indien und konnte kein Sanskrit. Und doch fand er dort etwas, das ihm Europa nicht gab. Er war nicht der Erste und bei weitem nicht der Letzte. Wer heute in einer deutschen Kleinstadt eine Yogamatte ausrollt, steht am Ende derselben langen Geschichte.
 
+Dass Indien so viele Wünsche auf sich zog, liegt auch an der Entfernung. Zwischen Europa und dem Subkontinent lagen Monate zur See, und fast niemand, der schwärmte, hatte das Land gesehen. Was man wusste, stammte aus wenigen Berichten und noch weniger Texten. Aus solchen Bruchstücken lässt sich fast alles bauen. Ein Volk von Philosophen oder ein Volk von Sklaven, ein Paradies oder ein Irrenhaus: Jede dieser Deutungen fand ihre Belege.
+
+Die Inder selbst hatten lange wenig Interesse, sich Europa zu erklären. Das änderte sich, als Europa zur Herrschaft wurde. Von da an musste jeder, der die eigene Kultur verteidigen wollte, in der Sprache der Kritiker antworten. Manches, was heute als ureigene indische Selbstbeschreibung gilt, etwa die eine große „Spiritualität“, ist in diesem Gespräch geformt worden.
+
 ## Ein altes Staunen
 
 Schon Alexanders Begleiter berichteten von nackten Weisen, die nichts begehrten. Im Mittelalter träumte man in Europa von den Schätzen und Wundern Indiens, und als Vasco da Gama 1498 ankam, suchte er Gewürze und Christen. Missionare studierten später die Sprachen, um zu bekehren. Indien war Reichtum, Wunderland und Heidentum in einem.
@@ -99,6 +103,8 @@ Ihnen zur Seite stand eine andere Gestalt, der Tempelpriester Ramakrishna in Kal
 
 Trotzdem hatte die Bewegung Folgen. Sie machte Wörter wie Karma und Reinkarnation im Westen geläufig. In Indien ermutigte sie gebildete Menschen, ihr Erbe mit Stolz zu sehen; die Theosophin Annie Besant wurde sogar Präsidentin des Nationalkongresses. Auch Rudolf Steiner kam aus diesem Kreis, bevor er seine Anthroposophie gründete.
 
+Man darf sich fragen, warum gerade die Theosophie und die Vorträge aus Indien damals so viel Gehör fanden. Darwin hatte die Schöpfungsgeschichte erschüttert, die Bibelkritik die heiligen Texte zu historischen Dokumenten gemacht, und die Fabriken hatten das alte Leben umgewälzt. Viele wollten nicht in eine Kirche zurück und doch nicht bei der bloßen Materie stehen bleiben. Eine Lehre, die Entwicklung über viele Leben versprach und sich auf Erfahrung statt auf Dogma berief, kam wie gerufen. Sie klang wissenschaftlich und religiös zugleich.
+
 ## Ein Mönch in Chicago
 
 Im September 1893 trat auf dem Weltparlament der Religionen in Chicago ein dreißigjähriger Inder in ockerfarbenem Gewand und Turban auf. Swami Vivekananda begann mit den Worten „Schwestern und Brüder Amerikas“, und der Saal erhob sich zum Beifall.
@@ -123,6 +129,10 @@ Nach dem Zweiten Weltkrieg waren es zuerst Dichter, die sich auf den Weg machten
 
 Daneben gab es eine nüchternere Verbindung. Die Bundesrepublik half beim Bau des Stahlwerks in Rourkela und bei der Gründung einer technischen Hochschule in Madras. Die DDR pflegte eigene Beziehungen. Während die einen am Ganges die Erleuchtung suchten, stellten Ingenieure am Hochofen fest, dass es Indien vor allem um Arbeit, Stahl und Ausbildung ging.
 
+Auch in Frankreich und England gab es eine stillere Wirkung. Der Schriftsteller Romain Rolland schrieb Biografien über Gandhi, Ramakrishna und Vivekananda, die in viele Sprachen übersetzt wurden. In England feierte der Dichter W. B. Yeats die Verse Tagores. Aldous Huxley verbreitete die Idee einer „ewigen Philosophie“, die allen Religionen zugrunde liege, und stützte sich dabei stark auf den Vedanta. Von solchen Büchern führte ein direkter Weg zur Gegenkultur der sechziger Jahre.
+
+Die Kehrseite dieser Verehrung war Herablassung gegenüber dem wirklichen Land. Als 1927 die Amerikanerin Katherine Mayo in ihrem Buch „Mother India“ Kinderehe, Schmutz und Elend anprangerte, um die Briten zu rechtfertigen, gab es einen Sturm der Empörung. Gandhi nannte das Werk den Bericht eines Kanalinspektors, riet aber den Indern, die berechtigten Vorwürfe ernst zu nehmen.
+
 ## Rishikesh
 
 Im Februar 1968 bezogen John Lennon, Paul McCartney, George Harrison und Ringo Starr mit ihren Partnerinnen ein Lager in Rishikesh, wo der Ganges aus den Bergen tritt. Ihr Lehrer war Maharishi Mahesh Yogi, der eine einfache Meditation mit einem persönlichen Wort, einem Mantra, lehrte. Harrison hatte schon bei Ravi Shankar Sitar studiert und die indische Musik in die Popwelt geholt.
@@ -142,6 +152,10 @@ Heute üben weltweit sehr viele Millionen Menschen Yoga, und die Vereinten Natio
 Das stimmt nur halb. „Yoga“ bedeutet in den alten Texten vor allem Sammlung des Geistes; das berühmte Lehrbuch des Patanjali sagt über Körperstellungen fast nur, sie sollten fest und bequem sein, gemeint ist der Sitz zur Meditation. Körperübungen entwickelte später das Hatha-Yoga. Die fließenden Folgen heutiger Studios entstanden weitgehend im 20. Jahrhundert, etwa in Mysore um den Lehrer Krishnamacharya, auch im Austausch mit europäischer Gymnastik. Der Religionswissenschaftler Mark Singleton hat das gezeigt, seine Deutung wird diskutiert.
 
 Ähnlich ging es der Meditation. Aus buddhistischer Übung wurde die „Achtsamkeit“, die in Kliniken gegen Stress eingesetzt wird und in Firmen die Leistung heben soll. Ihr Ziel war einmal, das Verlangen zu überwinden, von dem der zweite Teil, [Buddha und Ashoka](/artikel/buddha-und-ashoka/), erzählt.
+
+Kritiker nennen manches davon Aneignung: Ein jahrtausendealtes Erbe werde seines Zusammenhangs beraubt, verpackt und teuer verkauft, während die Herkunft unsichtbar bleibe. Einige hinduistische Organisationen fordern, Yoga wieder als Teil ihrer Religion anzuerkennen. Andere in Indien und im Westen halten dagegen, Körperübung und Versenkung gehörten niemandem, und gerade die indischen Lehrer selbst hätten sie weltweit angeboten. Kirchen haben ihrerseits gefragt, ob Christen Yoga üben dürfen. Dass über eine Gymnastikmatte so gestritten werden kann, zeigt, wie viel Bedeutung an ihr hängt.
+
+Wer in Deutschland einen Yogakurs besucht, bekommt von all dem vielleicht nur ein gemurmeltes „Om“ und den Gruß mit zusammengelegten Händen mit. Beides ist in Indien alltäglich, der Gruß ohne jede Weihe. Was hier feierlich wirkt, sagt man dort auch dem Briefträger.
 
 ## Die neuen Inder im Westen
 
