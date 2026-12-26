@@ -27,6 +27,8 @@ Gandhi, Anwalt aus Gujarat, hatte in Südafrika erlebt, was Hautfarbe bedeutet. 
 
 1930 marschierte er 24 Tage zum Meer und hob einen Klumpen Salz auf. Das war verboten, denn der Staat hielt das Monopol. Jeder Bauer verstand die Geste. Zehntausende gingen ins Gefängnis, und die Welt sah, wie wehrlose Menschen niedergeknüppelt wurden.
 
+Die Methode hatte Grenzen. Als 1922 eine Menge eine Polizeiwache anzündete, brach Gandhi die Kampagne ab, und das Bündnis mit den Muslimen, das sie getragen hatte, zerfiel. Zwischen den großen Aktionen ließ er spinnen, Schulen gründen und Latrinen reinigen. Nehru träumte von Fabriken, Bose stellte im Krieg mit japanischer Hilfe eine Armee auf.
+
 ## Zwei Nationen
 
 Nicht alle folgten ihm. Ambedkar stritt für die Unberührbaren, andere setzten auf Gewalt. Und Jinnah, Führer der Muslimliga, fürchtete, Muslime würden in einem Hindu-Mehrheitsstaat machtlos. 1940 forderte die Liga eigene Staaten. Während die Kongressführer im Krieg in Haft saßen, wuchs ihr Gewicht. 1943 starben in Bengalen rund drei Millionen Menschen am Hunger und seinen Folgen.
@@ -36,6 +38,8 @@ Nicht alle folgten ihm. Ambedkar stritt für die Unberührbaren, andere setzten 
 1947 wollte das erschöpfte Britannien rasch hinaus. Ein Jurist, der Indien nie gesehen hatte, bekam etwa fünf Wochen, um die Grenze zu ziehen. Sie wurde erst nach der Unabhängigkeit bekannt. Mehr als zehn Millionen Menschen flohen. Züge kamen an, in denen nur Tote saßen. Wie viele starben, weiß niemand; die Schätzungen reichen von einigen Hunderttausend bis zu zwei Millionen.
 
 Gandhi fastete gegen die Gewalt. Am 30. Januar 1948 erschoss ihn ein Hindu-Nationalist, dem er zu nachgiebig gegen Muslime war.
+
+Aufhalten konnte die Gewalt kaum jemand. Die Armee wurde selbst geteilt, die neuen Regierungen waren wenige Tage alt, Gerüchte liefen den Flüchtlingen voraus. Frauen wurden verschleppt, Züge überfallen. Manche Nachbarn mordeten, andere versteckten die Bedrohten. Der Schriftsteller Saadat Hasan Manto erzählte von einem Mann, der sich weder nach Indien noch nach Pakistan verlegen lassen will und auf dem Streifen dazwischen liegen bleibt.
 
 ## Gewaltlos und blutig
 

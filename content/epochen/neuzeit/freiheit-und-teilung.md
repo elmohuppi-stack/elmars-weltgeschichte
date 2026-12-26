@@ -73,6 +73,10 @@ Mohandas Gandhi, 1869 in Gujarat in einer Kaufmannsfamilie geboren, hatte in Lon
 
 1915 kehrte er zurück, schon bekannt. Er legte den Anzug ab, trug das Tuch der Bauern und reiste dritter Klasse durch das Land, um es kennenzulernen. Der Dichter Rabindranath Tagore gab ihm den Ehrennamen Mahatma, große Seele. Aus der vornehmen Versammlung des Kongresses, von der der vorige Teil, [Unter britischer Herrschaft](/artikel/britisch-indien/), erzählt, machte Gandhi in wenigen Jahren eine Massenbewegung.
 
+Gandhis erste Aktionen in Indien waren klein und örtlich. 1917 reiste er nach Champaran in Bihar, wo britische Pflanzer die Bauern zwangen, auf einem Teil ihres Landes Indigo anzubauen. Als die Behörden ihn ausweisen wollten, weigerte er sich und erklärte vor Gericht, er nehme die Strafe an. Die Verwaltung wusste nicht, was sie mit einem solchen Angeklagten tun sollte, ließ das Verfahren fallen und setzte eine Untersuchung ein, an der er selbst teilnahm. Die Zwangsordnung wurde abgeschafft. Im folgenden Jahr führte er in Gujarat einen Streik von Textilarbeitern in Ahmedabad und eine Steuerverweigerung von Bauern. An diesen Fällen lernte er, was seine Methode brauchte: einen klaren, jedem einsichtigen Missstand, geschulte Freiwillige und die Bereitschaft zum Vergleich.
+
+Sein Ashram bei Ahmedabad war die Schule dafür. Dort lebten Menschen verschiedener Herkunft, spannen, beteten aus mehreren Religionen und reinigten selbst die Latrinen. Als Gandhi eine Familie von Unberührbaren aufnahm, blieben die Spenden aus, und selbst in seinem eigenen Haus gab es Streit. Seine Frau Kasturba, die ihn seit ihrer Kinderheirat begleitete, hat manches davon widerwillig mitgetragen und später selbst Haft auf sich genommen, in der sie 1944 starb.
+
 ## Festhalten an der Wahrheit
 
 Seine Methode nannte er „Satyagraha“, Festhalten an der Wahrheit. Wer Unrecht erfährt, verweigert offen den Gehorsam, ohne Gewalt, und nimmt Schläge und Gefängnis auf sich. Der Gegner soll nicht vernichtet, sondern beschämt und gewonnen werden. Gandhi schöpfte aus vielen Quellen: der Gewaltlosigkeit der Jainas in seiner Heimat, der Bhagavad Gita, der Bergpredigt, Tolstoi und dem Essay Henry David Thoreaus über den zivilen Ungehorsam.
@@ -87,6 +91,12 @@ Im Ersten Weltkrieg hatten mehr als eine Million Inder für das Empire gedient. 
 
 Ein Teil der britischen Öffentlichkeit feierte Dyer als Retter. Für viele Inder war damit das Vertrauen zerbrochen. 1920 rief Gandhi zur Nichtzusammenarbeit auf: Titel zurückgeben, Schulen und Gerichte meiden, englisches Tuch verbrennen. Als 1922 eine Menge in dem Dorf Chauri Chaura eine Polizeiwache anzündete und mehr als zwanzig Polizisten starben, brach er die Kampagne ab. Viele Mitstreiter waren fassungslos. Er ging ins Gefängnis.
 
+Zwischen den großen Kampagnen lagen Jahre, in denen scheinbar nichts geschah. Gandhi nannte das aufbauende Arbeit: Spinnen, Schulen, Hygiene in den Dörfern, Kampf gegen die Unberührbarkeit, Verständigung zwischen den Religionen. Der Kongress gewann in dieser Zeit die Gestalt einer Volkspartei mit Millionen Mitgliedern, Beiträgen und Ortsgruppen.
+
+Die Religionen aber rückten auseinander. In der Zeit der Nichtzusammenarbeit hatten Hindus und Muslime gemeinsam gehandelt; Gandhi hatte die Kampagne der Muslime für den Erhalt des osmanischen Kalifats unterstützt. Als Atatürk das Kalifat selbst abschaffte und Gandhi die Bewegung abbrach, zerfiel das Bündnis. In den zwanziger Jahren häuften sich Unruhen, oft entzündet an Musik vor einer Moschee oder am Schlachten einer Kuh.
+
+1929 erklärte der Kongress unter dem Vorsitz des jungen Nehru die volle Unabhängigkeit zum Ziel. Die Herrschaft über ein Land mit dem Rang von Kanada oder Australien, die man früher erbeten hatte, genügte nicht mehr. Nun brauchte man eine Aktion, die diesen Anspruch für jeden sichtbar machte. Viele Führer hielten Gandhis Einfall mit dem Salz zunächst für lächerlich.
+
 ## Eine Handvoll Salz
 
 Im März 1930 brach Gandhi, sechzig Jahre alt, mit 78 Gefährten zu Fuß aus seinem Ashram bei Ahmedabad auf. Nach gut 380 Kilometern und 24 Tagen erreichte er bei Dandi das Meer, bückte sich und hob einen Klumpen Salz auf. Damit hatte er das Gesetz gebrochen, denn Salz zu gewinnen war Monopol des Staates, der darauf eine Steuer erhob.
@@ -94,6 +104,10 @@ Im März 1930 brach Gandhi, sechzig Jahre alt, mit 78 Gefährten zu Fuß aus sei
 Die Geste verstand jeder Bauer. Überall begannen Menschen Salz zu sieden. Bis zu sechzigtausend wurden verhaftet. Als Freiwillige auf ein Salzwerk zugingen und Reihe um Reihe mit Stöcken niedergeschlagen wurden, ohne sich zu wehren, ging der Bericht eines amerikanischen Reporters um die Welt. Frauen traten in großer Zahl in die Bewegung ein.
 
 Die Unabhängigkeit brachte der Marsch nicht sofort. Gandhi verhandelte 1931 mit dem Vizekönig und fuhr nach London, wo ihn Winston Churchill zuvor einen halbnackten Fakir genannt hatte. Er kam mit leeren Händen zurück. Aber die Frage war nicht mehr, ob Indien sich regieren würde, sondern wann und wie.
+
+Die Briten antworteten mit einer Mischung aus Härte und Zugeständnissen. 1935 gaben sie den Provinzen weitgehende Selbstregierung unter einem Wahlrecht, das freilich nur eine Minderheit umfasste. Die Zentrale blieb in ihrer Hand, und getrennte Wählerschaften für Religionsgruppen wurden beibehalten. Der Kongress nannte das Gesetz eine Sklaverei in neuer Form und trat dennoch zur Wahl an. So übten indische Politiker das Regieren, und Teile dieses Gesetzes wanderten später in die Verfassung der Republik.
+
+In den Regierungsjahren zeigte sich, wie dünn die Brücke zur Muslimliga war. In den Vereinigten Provinzen lehnte der Kongress eine Koalition ab, die nicht auf seinen Bedingungen beruhte. Die Liga sammelte nun Beschwerden: über Schulbücher, über Lieder mit hinduistischen Bildern, über die Besetzung von Ämtern. Manches war übertrieben, die Stimmung aber war echt, und Jinnah verstand es, sie zu nutzen.
 
 ## Die anderen Führer
 
@@ -107,11 +121,19 @@ Muhammad Ali Jinnah, ein kühler, eleganter Anwalt, war lange ein Vorkämpfer de
 
 1940 forderte die Muslimliga in Lahore eigenständige Staaten in den Gebieten mit muslimischer Mehrheit. Die Begründung: Hindus und Muslime seien zwei Nationen. Ob Jinnah wirklich die volle Trennung wollte oder ein Faustpfand für einen lockeren Bund, ist unter Historikern umstritten. Auch auf hinduistischer Seite dachten Organisationen Indien als Land der Hindus.
 
+Die Forderung von Lahore blieb absichtlich unscharf. Von „Pakistan“ stand im Beschluss nichts, der Name stammte von Studenten in Cambridge und war aus Buchstaben der nordwestlichen Regionen gebildet, zugleich bedeutet er „Land der Reinen“. Der Dichter und Philosoph Muhammad Iqbal hatte schon 1930 von einem muslimischen Staat im Nordwesten gesprochen. Unklar war, was mit den vielen Millionen Muslimen geschehen sollte, die mitten in Indien lebten und niemals in einem solchen Staat wohnen würden. Gerade dort fand die Liga viele ihrer eifrigsten Anhänger.
+
+Es gab auch Muslime, die widersprachen. Der Gelehrte Abul Kalam Azad war während des Krieges Präsident des Kongresses, und im Nordwesten führte Abdul Ghaffar Khan eine gewaltlose Bewegung unter den Paschtunen, deren Anhänger rote Hemden trugen. Beide sahen in der Teilung ein Unglück für die Muslime selbst.
+
 ## Krieg und Hunger
 
 1939 erklärte der Vizekönig Indien für kriegführend, ohne einen Inder zu fragen. Die Kongressregierungen traten zurück. 1942 forderte Gandhi die Briten auf: „Verlasst Indien.“ Die gesamte Führung wurde eingesperrt und blieb es bis fast zum Kriegsende. Die Liga blieb in Freiheit und gewann an Gewicht. Mehr als zwei Millionen Inder dienten im Krieg als Freiwillige.
 
 1943 verhungerten in Bengalen und starben an den folgenden Seuchen rund drei Millionen Menschen. Die Ernte war nicht außergewöhnlich schlecht; Inflation, Kriegswirtschaft, Hortung, der Verlust des Reisimports aus Birma und das Versagen der Behörden wirkten zusammen. Churchills Kabinett lehnte Hilfslieferungen lange ab. Wie weit seine Verachtung für Inder entscheidend war, wird heftig debattiert.
+
+Im Krieg hatte Britannien Indien Schulden angehäuft statt umgekehrt: Lieferungen und Truppen wurden mit Guthaben in London verrechnet. Die wirtschaftliche Bindung, die das Halten der Kolonie lohnend gemacht hatte, war zerbrochen. Vor Gericht standen nun Offiziere der Armee, die Bose aufgestellt hatte; Bose selbst war 1945 bei einem Flugzeugabsturz umgekommen. Die Prozesse im Roten Fort lösten eine Welle der Sympathie aus, quer durch die Religionen. Kein britischer Beamter konnte mehr sicher sein, dass indische Soldaten im Ernstfall gehorchen würden.
+
+Die Wahlen von 1946 aber zeigten die Spaltung in Zahlen. Die Liga gewann fast alle für Muslime reservierten Sitze. Damit war Jinnah nicht mehr zu übergehen.
 
 ## Die letzten Monate
 
@@ -124,6 +146,10 @@ Der neue Vizekönig Louis Mountbatten setzte auf Tempo. Im Juni 1947 wurde die T
 Pakistan, in zwei Teilen weit voneinander, wurde am 14. August unabhängig, Indien am 15. Die Fürstenstaaten mussten sich für eine Seite entscheiden. Die meisten taten es unter Druck rasch; in Kaschmir, dessen Hindu-Herrscher ein mehrheitlich muslimisches Volk regierte, begann noch 1947 der erste Krieg, und der Streit dauert an.
 
 In Delhi feierte man. Im Punjab wussten viele Menschen an jenem Tag nicht, in welchem Land ihr Dorf lag.
+
+Warum gelang es niemandem, die Gewalt aufzuhalten? Die Armee wurde in jenen Wochen selbst nach Religionen aufgeteilt. Britische Truppen sollten sich nach dem Willen Londons heraushalten. Eine eigens aufgestellte Grenztruppe war für die Aufgabe viel zu klein. In vielen Dörfern gab es kriegserfahrene entlassene Soldaten mit Waffen. Gerüchte über Gräuel auf der anderen Seite eilten den Flüchtlingen voraus und riefen neue Gräuel hervor. Und die neuen Regierungen waren wenige Tage alt.
+
+Die Gewalt war dabei oft organisiert. Trupps zogen mit Listen durch die Viertel, um Häuser der anderen zu finden. Wer Land oder Läden begehrte, nutzte die Gelegenheit. Der Schriftsteller Saadat Hasan Manto, der von Bombay nach Lahore ging, hat in knappen Erzählungen festgehalten, wie gewöhnliche Menschen zu Mördern wurden. In seiner bekanntesten weigert sich der Insasse einer Irrenanstalt, sich nach Indien oder Pakistan verlegen zu lassen, und bleibt auf dem Streifen dazwischen liegen.
 
 ## Die Züge
 
