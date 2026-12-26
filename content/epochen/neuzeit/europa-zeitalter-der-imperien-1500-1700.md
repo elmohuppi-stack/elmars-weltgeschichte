@@ -93,11 +93,11 @@ Jeder Griff nach der Vorherrschaft rief Gegenbündnisse hervor. Gerade diese Riv
 
 # Entwurf
 
-Im Juni 1519 sitzen in Frankfurt sieben Kurfürsten beisammen, um einen Kaiser zu wählen. Zwei Kandidaten haben sich beworben, der König von Frankreich und ein neunzehnjähriger Habsburger, der seit Kurzem König von Spanien ist. Beide zahlen. Die Augsburger Fugger stellen dem jungen Karl den größten Teil eines Betrags von rund 850.000 Gulden bereit. Das Geld wirkt, und am 28. Juni wählen die Fürsten Karl. Wer so viel schuldet, hat eine Schuld, die ein Leben lang nachwirkt.
+Im Juni 1519 sitzen in Frankfurt sieben Kurfürsten beisammen, um einen Kaiser zu wählen. Zwei Kandidaten haben sich beworben, der König von Frankreich und ein neunzehnjähriger Habsburger, der seit Kurzem König von Spanien ist. Beide zahlen. Die Augsburger Fugger stellen dem jungen Karl den größten Teil eines Betrags von rund 850.000 Gulden bereit. Das Geld wirkt, und am 28. Juni wählen die Fürsten Karl. Die Rechnung dafür wird den neuen Kaiser sein Leben lang begleiten.
 
 Fast 130 Jahre später, im Herbst 1648, warten in zwei westfälischen Städten Gesandte aus ganz Europa. Seit Jahren haben sie in Münster und Osnabrück verhandelt, über Titel, Sitzordnungen und am Ende über Frieden. Draußen auf dem Land liegen Dörfer leer, in denen der Krieg dreißig Jahre lang gehaust hat. Als die Verträge unterzeichnet werden, ist von der Idee, ein Herrscher könne die Christenheit führen, wenig übrig.
 
-Zwischen diesen beiden Szenen liegt die Antwort auf eine Frage, die man an keinem einzelnen Ereignis ablesen kann. Um 1500 schien es durchaus möglich, dass ein Haus Europa beherrschen würde. Spanien hatte eben die halbe Neue Welt gewonnen, die Habsburger erbten Land um Land, und im Südosten baute der Sultan ein Reich, das an Kraft jedem christlichen Staat überlegen war. Um 1700 gab es stattdessen Frankreich, England, die Niederlande, Österreich, Spanien, Schweden, Russland, die Osmanen, die sich gegenseitig belauerten.
+Zwischen diesen beiden Szenen liegt die Antwort auf eine Frage, die man an keinem einzelnen Ereignis ablesen kann. Um 1500 schien es durchaus möglich, dass ein Haus Europa beherrschen würde. Spanien hatte eben begonnen, sich eine Neue Welt zu unterwerfen, die Habsburger erbten Land um Land, und im Südosten baute der Sultan ein Reich, das an Kraft jedem christlichen Staat überlegen war. Um 1700 gab es stattdessen Frankreich, England, die Niederlande, Österreich, Spanien, Schweden, Russland, die Osmanen, die sich gegenseitig belauerten.
 
 Wie es dazu kam, erzählt dieser Artikel. Er fragt auch, wer den Preis zahlte. Und er lässt Streitfragen der Forschung offen, wo sie offen sind.
 
@@ -113,6 +113,18 @@ Die Wirklichkeit war mühsam. Seine Länder lagen verstreut und hatten eigene Re
 
 Die Protestanten im Reich wollte Karl zuerst durch ein Konzil, dann mit Waffen zur Einheit bringen. 1547 besiegte er den Bund protestantischer Fürsten bei Mühlberg. Fünf Jahre später wandten sich seine eigenen Verbündeten gegen ihn, und er floh über die Alpen. 1555 erkannte sein Bruder Ferdinand im Augsburger Religionsfrieden an, was nicht zu ändern war. Ein Jahr später dankte Karl ab, teilte das Erbe zwischen Sohn und Bruder und zog sich neben ein spanisches Kloster zurück. Er soll dort Uhren gesammelt und sich geärgert haben, dass sie nicht gleich gingen. Wenn er nicht einmal zwei Uhren auf denselben Schlag bringen könne, soll er gesagt haben, wie habe er dann Menschen auf einen Glauben bringen wollen. Die Anekdote ist zu schön, um sicher zu sein.
 
+Dazu kam, dass Karl ständig unterwegs sein musste. Er reiste zu Pferd und in der Sänfte zwischen Spanien, Italien, Deutschland und den Niederlanden, ließ sich anderswo von Angehörigen vertreten und wartete wochenlang auf Briefe. In seiner Abschiedsrede in Brüssel zählte er 1555 seine Reisen auf, gestützt auf einen Diener, weil ihn die Gicht plagte. Ein Reich, das nur zusammenhielt, wenn sein Herrscher persönlich erschien, war an die Grenze seiner Größe gekommen.
+
+## Ein Mönch stellt Fragen
+
+Während Karl um die Kaiserwürde warb, war in Sachsen längst ein Streit im Gang, den er zunächst für eine Sache unter Mönchen halten konnte. 1517 hatte Martin Luther, Professor in Wittenberg, fünfundneunzig Thesen gegen den Handel mit Ablässen verfasst, jenen Briefen, die gegen Geld den Nachlass von Strafen im Jenseits versprachen. Ob er sie wirklich an die Kirchentür genagelt hat, ist unsicher. Verbreitet haben sie sich jedenfalls, und zwar mit einer Geschwindigkeit, die ohne die Druckpresse undenkbar gewesen wäre. Flugschriften mit Holzschnitten erreichten auch Menschen, die kaum lesen konnten, weil jemand sie ihnen vorlas.
+
+1521 stand der Mönch in Worms vor dem jungen Kaiser und weigerte sich zu widerrufen, wenn man ihn nicht mit der Schrift oder mit klaren Gründen überzeuge. Karl erklärte ihn für vogelfrei. Kurfürst Friedrich von Sachsen ließ ihn auf die Wartburg bringen, wo Luther in wenigen Wochen das Neue Testament ins Deutsche übersetzte. 1524 und 1525 erhoben sich Bauern in Süd- und Mitteldeutschland und beriefen sich auf die Freiheit eines Christenmenschen. Luther stellte sich gegen sie, und die Fürsten schlugen den Aufstand nieder, mit Zehntausenden Toten.
+
+Die Bewegung blieb nicht bei Wittenberg. In Zürich predigte Ulrich Zwingli, in Genf baute Johannes Calvin eine Gemeinde mit strenger Zucht auf, deren Anhänger nach Frankreich, in die Niederlande, nach Schottland und Ungarn wirkten. England löste sich unter Heinrich VIII. von Rom, zunächst weil der Papst seine Ehe nicht auflösen wollte. Auch die alte Kirche erneuerte sich. Das Konzil von Trient, das seit 1545 mit Unterbrechungen bis 1563 tagte, klärte die Lehre, verlangte ausgebildete Priester und stellte sich den Gegnern. Der neue Orden der Jesuiten gründete Schulen und schickte Missionare bis nach Japan und Brasilien.
+
+Aus einer Christenheit wurden so mehrere, die einander für Irrende oder für Werkzeuge des Teufels hielten. Für die Politik hieß das: Ein Untertan mit anderem Glauben als sein Fürst galt schnell als Verräter. Aus diesem Misstrauen kamen viele der Kriege, von denen dieser Artikel erzählt.
+
 ## Italien, das Schlachtfeld der anderen
 
 Die ersten großen Kriege dieser Zeit wurden auf italienischem Boden geführt. 1494 war der französische König mit einem Heer und moderner Artillerie über die Alpen gezogen, um seine Ansprüche auf Neapel durchzusetzen. Die reichen italienischen Staaten, Mailand, Venedig, Florenz, der Kirchenstaat und Neapel, hatten sich jahrzehntelang mit gemieteten Feldherrn gegenseitig belauert. Gegen die Heere großer Königreiche konnten sie nicht bestehen. Machiavelli, der diese Demütigung als Beamter in Florenz erlebte, zog daraus seinen Schluss: Wer sich nicht selbst verteidigen kann, verliert seine Freiheit.
@@ -121,17 +133,31 @@ Frankreich und Spanien kämpften dort sechzig Jahre lang immer wieder um die Vor
 
 Die Lehre daraus reichte weiter. Ein kleiner Staat mit Geld und Kultur genügte nicht mehr. Wer überleben wollte, brauchte Größe, dauerhafte Steuern oder mächtige Verbündete.
 
+Ganz verloren war Italien damit nicht. Venedig blieb bis 1797 eine selbstständige Republik mit Flotte, Glasbläsern und Druckern. Der Kirchenstaat behauptete sich, Savoyen wurde an den Alpenpässen zu einem Staat, mit dem die Großen rechnen mussten. Die Italiener lieferten Europa weiter Festungsbauer, Bankiers, Komponisten und Feldherrn. Sie dienten nur häufig fremden Herren.
+
 ## Der Sultan an der Donau
 
 Während Karl gegen Frankreich kämpfte, stand im Südosten eine Macht, die ihm ebenbürtig war. Sultan Süleyman regierte von 1520 bis 1566. 1521 nahm er Belgrad, 1526 vernichtete er bei Mohács das ungarische Heer, der junge König ertrank auf der Flucht. 1529 erschien er vor Wien, kam aber spät im Jahr, ohne schwere Geschütze, und zog vor dem Winter wieder ab. Ungarn blieb für anderthalb Jahrhunderte geteilt.
 
 ![Kalligrafisches Zeichen mit großen Schlaufen und drei senkrechten Schäften in Blau und Gold auf hellem Grund.](/bilder/imp-tughra.jpg "Die Tughra, das kunstvolle Herrscherzeichen Sultan Süleymans, um 1555. Sie stand am Kopf seiner Erlasse. | Bild: [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/449534), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
-Die Osmanen waren keine fremde Macht am Rand, sondern Teil des europäischen Staatensystems. Frankreich verhandelte mit ihnen, seine Flotte überwinterte 1543 in einem gemeinsamen Feldzug in Toulon. Protestantische Fürsten profitierten davon, dass der Kaiser an der Donau gebunden war. Ohne den Sultan wäre die Reformation vermutlich anders verlaufen.
+Die Osmanen waren keine fremde Macht am Rand, sondern Teil des europäischen Staatensystems. Frankreich verhandelte mit ihnen, und 1543 überwinterte nach einem gemeinsamen Feldzug die osmanische Flotte im französischen Toulon. Protestantische Fürsten profitierten davon, dass der Kaiser an der Donau gebunden war. Ohne den Sultan wäre die Reformation vermutlich anders verlaufen.
 
 Ihr Reich war anders gebaut als die christlichen Königreiche. Es gab keinen Erbadel, der dem Sultan die Stirn bieten konnte. Die besten Soldaten, die Janitscharen, und viele hohe Beamte kamen aus der sogenannten Knabenlese: Christliche Jungen vom Balkan wurden ihren Familien genommen, bekehrt und für den Dienst ausgebildet. Für die Familien war das ein schwerer Verlust, für manchen Jungen der Weg an die Spitze des Staates. Die Großwesire Süleymans stammten häufig aus dieser Schicht. Zugleich durften Christen und Juden in eigenen Gemeinschaften mit eigenen Richtern leben, gegen eine besondere Steuer. Europäische Reisende bewunderten die Disziplin und fürchteten sie.
 
 Im Mittelmeer rangen die Flotten. 1565 hielten die Johanniter auf Malta einer Belagerung stand, 1571 besiegte bei Lepanto eine Liga aus Spanien, Venedig und dem Papst die osmanische Flotte. In Europa läuteten die Glocken. Doch schon zwei Jahre später hatten die Osmanen eine neue Flotte, und Venedig trat Zypern ab. Lepanto war ein seelischer Sieg mehr als eine Wende. Die eigentliche Grenze verschob sich danach lange kaum. Wie sich das Verhältnis zwischen beiden Welten insgesamt entwickelte, erzählt [Islam und Europa](/artikel/islam-und-europa/).
+
+Süleyman trug im Westen den Beinamen der Prächtige, im eigenen Land den des Gesetzgebers. Er ließ das Recht ordnen und seinen Baumeister Sinan Moscheen errichten, die bis heute die Silhouette Istanbuls prägen. Die Stadt war eine der größten der Welt. Zugleich kämpfte das Reich im Osten gegen die schiitischen Safawiden in Persien, und auch dieser Krieg verschaffte dem Westen manche Atempause.
+
+## Die Eroberung Amerikas
+
+Im November 1519, wenige Monate nach der Kaiserwahl, zog ein spanischer Abenteurer namens Hernán Cortés in die aztekische Hauptstadt Tenochtitlan ein, eine Stadt auf einem See, größer als fast jede Stadt Spaniens. Zwei Jahre später lag sie in Trümmern. Erobert hatten sie nicht ein paar Hundert Spanier allein, sondern mit ihnen Zehntausende Krieger von Völkern, die unter den Azteken gelitten hatten, allen voran die Tlaxcalteken. Eine Frau, die man Malinche oder Doña Marina nennt, übersetzte und erklärte dem Fremden die Verhältnisse. Und die Pocken, die die Europäer mitbrachten, töteten auch den neuen Herrscher.
+
+Ein Jahrzehnt später nahm Francisco Pizarro im Hochland der Anden den Inka Atahualpa gefangen, ließ sich für dessen Freiheit einen Raum voll Gold geben und ihn dann doch hinrichten. Das Reich war gerade durch einen Bruderkrieg geschwächt. Der Widerstand dauerte noch Jahrzehnte.
+
+Das Schlimmste kam ohne Schwert. Gegen Pocken, Masern und andere Seuchen hatten die Menschen Amerikas keine erworbene Abwehr. Zusammen mit Krieg, Zwangsarbeit und Hunger ließen sie die Bevölkerung in weiten Gebieten um den größten Teil zusammenbrechen. Die Zahlen für die Zeit davor sind umstritten, das Ausmaß der Katastrophe ist es nicht.
+
+In Spanien selbst gab es Widerspruch. Der Dominikaner Bartolomé de las Casas, anfangs selbst Besitzer indigener Arbeiter, klagte die Grausamkeiten an. 1550 und 1551 ließ Karl in Valladolid darüber streiten, ob die Indianer vernünftige Menschen mit eigenen Rechten seien oder von Natur zu Dienern bestimmt. Gesetze zu ihrem Schutz gab es, durchgesetzt wurden sie schlecht. Und Las Casas hatte eine Zeit lang selbst vorgeschlagen, statt ihrer Afrikaner einzuführen, was er später bereute.
 
 ## Silber und Schulden
 
@@ -161,6 +187,8 @@ Frankreich, die volkreichste Monarchie Westeuropas, drohte in der zweiten Hälft
 
 Fünf Jahre später gab er den Hugenotten im Edikt von Nantes begrenzte Rechte. 1610 wurde auch er ermordet. Seinen Nachfolger leitete bald Kardinal Richelieu, der zwei Ziele verfolgte: im Inneren die Macht der Krone gegen Adel und Hugenotten durchsetzen, außen die Umklammerung durch die Habsburger brechen. Er ließ 1628 die protestantische Festung La Rochelle nach langer Belagerung aushungern, nahm den Hugenotten ihre militärischen Sonderrechte und ließ ihnen den Gottesdienst. Danach unterstützte er protestantische Mächte im Reich. Für ihn zählte die Staatsräson mehr als die Konfession.
 
+Die schlimmste einzelne Nacht dieser Kriege war die Bartholomäusnacht im August 1572. Zur Hochzeit Heinrichs von Navarra waren viele protestantische Adlige nach Paris gekommen. Nach einem missglückten Anschlag auf ihren Führer Coligny beschlossen der Hof und seine Berater, ihnen zuvorzukommen. Aus der gezielten Tötung wurde ein Gemetzel, das sich auf andere Städte ausbreitete und mehrere Tausend Menschen das Leben kostete. Wer genau den Befehl gab, ist bis heute nicht völlig geklärt.
+
 ## Ein Fenstersturz
 
 Am 23. Mai 1618 drangen protestantische Adlige in die Prager Burg ein und warfen zwei kaiserliche Statthalter und einen Schreiber aus dem Fenster. Alle drei überlebten, die Katholiken sprachen von einem Wunder, die Protestanten von einem Misthaufen. Der Anlass war der Streit um Kirchenrechte, die der Kaiser den böhmischen Ständen zugesichert hatte. Als die Stände 1619 einen protestantischen Fürsten, Friedrich von der Pfalz, zum König wählten, war aus einem Verfassungsstreit ein Krieg geworden. 1620 wurde das böhmische Heer am Weißen Berg bei Prag geschlagen, Friedrich floh, seine Regierung hatte einen Winter gedauert.
@@ -181,6 +209,8 @@ Die Kriegsführung selbst beschleunigte das Elend. Feldherren erhoben in besetzt
 
 Für viele Menschen war der Krieg das einzige Leben, das sie kannten. Wer 1618 geboren wurde, war bei Kriegsende dreißig. Hans Heberle, ein Schuhmacher aus der Umgebung von Ulm, führte ein Tagebuch, das er sein Zeytregister nannte. Er zählt darin auf, wie oft er mit Familie und Vieh in die Stadt fliehen musste, Dutzende Male.
 
+Frauen und Kinder gehörten zum Heer. Im Tross zogen Ehefrauen, Händlerinnen, Knechte und Dirnen mit, oft mehr Menschen als Kämpfende. Sie kochten, wuschen, pflegten Verwundete und verkauften, was erbeutet war. Für manche war das Heer der einzige Ort, an dem es noch etwas zu essen gab, und so nährte der Krieg sich selbst.
+
 ## Osnabrück und Münster
 
 Seit 1644 verhandelten in Westfalen über hundert Gesandtschaften. Frankreich und die katholischen Mächte in Münster, Schweden und die protestantischen in Osnabrück. Allein der Streit, wer zuerst durch welche Tür treten dürfe, kostete Monate. Derweil wurde weiter gekämpft, denn jeder Sieg verbesserte die Position am Tisch.
@@ -190,6 +220,16 @@ Die Verträge von 1648 brachten Gebietsgewinne für Frankreich im Elsass und fü
 In vielen Lehrbüchern der Politikwissenschaft heißt es, 1648 sei die moderne Ordnung souveräner, gleicher Staaten entstanden, das Westfälische System. Der Politikwissenschaftler Andreas Osiander und viele Historiker haben das bestritten. Von Souveränität im heutigen Sinn steht in den Texten wenig, das Reich blieb ein Gebilde mit geteilter Herrschaft, und der Gedanke gleicher Staaten setzte sich erst viel später durch. Der Mythos ist freilich so wirksam, weil er eine wahre Tendenz trifft: Nach 1648 konnte kein Papst und kein Kaiser mehr ernsthaft beanspruchen, über allen zu stehen. Der Papst protestierte gegen die Verträge, niemand kümmerte sich darum.
 
 Und die Friedensschlüsse beendeten nicht den Krieg in Europa. Frankreich und Spanien kämpften noch elf Jahre weiter.
+
+Unterzeichnet wurde am 24. Oktober 1648. Die Nachricht musste erst durch das Land getragen werden, in manchen Gegenden schoss man noch, als in anderen schon die Glocken läuteten. Auch der Abzug der Truppen kostete Zeit und Geld, denn die Söldner wollten bezahlt sein, bevor sie gingen. Darüber wurde in Nürnberg weiter verhandelt, bis 1650.
+
+## Die Angst vor den Hexen
+
+In diesen Jahrzehnten der Kriege und Missernten erreichte auch eine andere Gewalt ihren Höhepunkt. Zwischen dem 15. und dem 18. Jahrhundert wurden in Europa nach heutigen Schätzungen etwa 50.000 bis 60.000 Menschen wegen Hexerei hingerichtet, ungefähr die Hälfte davon im Heiligen Römischen Reich. Die alte Zahl von Millionen ist längst widerlegt. Die meisten Opfer waren Frauen, aber keineswegs alle.
+
+Oft begann es im Dorf: Ein Kind erkrankte, eine Kuh gab keine Milch, ein Hagel zerschlug das Korn, und man suchte jemanden, der es angerichtet hatte. Gelehrte hatten dazu die Lehre vom Pakt mit dem Teufel und vom nächtlichen Hexensabbat geliefert. Wurde unter der Folter nach Mitschuldigen gefragt, nannte die Gequälte Namen, und aus einem Prozess wurden Hunderte. Besonders schlimm traf es um 1630 die Gebiete der Fürstbischöfe von Würzburg und Bamberg.
+
+Verbrannt wurde unter katholischen wie unter protestantischen Obrigkeiten. Auffällig wenig brannten die Scheiterhaufen dagegen dort, wo die spanische und die römische Inquisition zuständig waren, so hart diese gegen Ketzer vorging. Kritik kam von innen. Der Jesuit Friedrich Spee, der Verurteilte als Beichtvater begleitet haben soll, schrieb 1631 ohne seinen Namen ein Buch gegen die Folter. Er halte es für möglich, dass man mit solchen Mitteln jeden zum Geständnis bringe, auch die Richter selbst.
 
 ## Die teure Kunst des Krieges
 
@@ -213,6 +253,8 @@ Die Republik, die folgte, hielt nur elf Jahre. 1660 kehrte die Monarchie zurück
 
 Cromwell selbst regierte seit 1653 als Lordprotektor beinahe wie ein König, auf die Armee gestützt. Aus dieser Zeit stammt ein Misstrauen gegen stehende Heere, das die englische Politik lange prägte. Die Debatten dieser Jahre brachten auch radikale Stimmen hervor, die Leveller, die für die Männer ein breites Wahlrecht und Gewissensfreiheit forderten, und die Diggers, die gemeinsames Land besetzten. Sie wurden niedergehalten, ihre Gedanken blieben.
 
+In Irland hinterließ Cromwell eine Erinnerung, die bis heute schmerzt. 1649 ließ er nach der Einnahme von Drogheda und Wexford Besatzungen und auch Zivilisten töten. Danach wurde in großem Umfang Land katholischer Eigentümer an Protestanten übertragen. Die Gräben, die damals gezogen wurden, haben die Geschichte der Insel für Jahrhunderte geprägt.
+
 ## Der Sonnenkönig
 
 Ludwig XIV. wurde 1643 als Vierjähriger König. Als Kind erlebte er die Aufstände der Fronde, bei denen die Menge in sein Schlafzimmer drang, um sich zu vergewissern, dass er noch da war. Das vergaß er nie. Ab 1661 regierte er selbst, ohne ersten Minister. Er zog den Hochadel an seinen Hof nach Versailles, wo man darum wetteiferte, ihm beim Anziehen das Hemd reichen zu dürfen. Sein Minister Colbert förderte Manufakturen, Kanäle und eine Flotte, um Gold und Silber ins Land zu ziehen. Man nennt diese Wirtschaftslehre Merkantilismus.
@@ -229,15 +271,19 @@ Außenpolitisch griff Ludwig mehrfach nach der Vorherrschaft, in den spanischen 
 
 Weiter östlich und nördlich ging es um die Ostsee. Schweden, mit kaum mehr als einer Million Einwohnern, wurde dank seines Heeres, seines Kupfers und Eisens eine Großmacht, die bis Norddeutschland und Livland reichte. Polen-Litauen, um 1600 einer der größten Staaten Europas, erlebte um die Mitte des Jahrhunderts Kosakenaufstände, russische und schwedische Einfälle, die man die Sintflut nannte. Die Verluste an Menschen waren verheerend. Seine Verfassung, die einem einzigen Abgeordneten erlaubte, den Reichstag zu blockieren, machte Reformen fast unmöglich.
 
-In Russland regierte seit den 1690er Jahren Peter der Große. Er reiste 1697 inkognito nach Westen, arbeitete in niederländischen und englischen Werften und kehrte entschlossen zurück, sein Land umzubauen, mit Zwang: Bärte wurden besteuert, Adlige zum Dienst verpflichtet. 1703 gründete er auf erobertem Sumpfland Sankt Petersburg, gebaut von Zwangsarbeitern, von denen viele starben. Russland war nun eine europäische Macht.
+In Russland regierte seit den 1690er Jahren allein Peter der Große. Er reiste 1697 inkognito nach Westen, arbeitete in niederländischen und englischen Werften und kehrte entschlossen zurück, sein Land umzubauen, mit Zwang: Bärte wurden besteuert, Adlige zum Dienst verpflichtet. 1703 gründete er auf erobertem Sumpfland Sankt Petersburg, gebaut von Zwangsarbeitern, von denen viele starben. Russland war nun eine europäische Macht.
+
+Polen-Litauen verdient dabei mehr als den Hinweis auf seine Schwäche. Lange war es ein Land, in dem Katholiken, Orthodoxe, Protestanten und Juden nebeneinander lebten und der Adel 1573 sich gegenseitig Religionsfrieden zusicherte. Sein König wurde gewählt, und der Adel bestimmte mit, in einem Maß, von dem Franzosen nur träumen konnten. Die Freiheit galt freilich dem Adel, nicht den Bauern. Und als 1648 die Kosaken unter Bohdan Chmelnyzkyj aufstanden, wurden auch die jüdischen Gemeinden der Ukraine Opfer furchtbarer Massaker.
 
 ## Die Reiche über See
 
 Dieselben Staaten, die sich in Europa bekämpften, stritten über den Meeren. Spanien und Portugal hatten die Welt unter sich aufteilen wollen, Niederländer, Engländer und Franzosen hielten sich nicht daran. Portugal verlor viele Stützpunkte in Asien an die Niederländer. Engländer siedelten seit 1607 in Virginia, Franzosen in Kanada. In der Karibik entstanden auf Barbados, Jamaika und den französischen Inseln Zuckerplantagen, die unfassbar viel Geld brachten und Menschen verschlangen.
 
-Die Arbeit dafür leisteten verschleppte Afrikaner. Bis 1700 wurden nach der Schätzung der großen Datenbank zum Sklavenhandel, [Slave Voyages](https://www.slavevoyages.org/assessment/estimates), bereits weit über eine Million Menschen über den Atlantik gebracht, der größere Teil des Handels lag noch in der Zukunft. Viele starben auf der Überfahrt, viele in den ersten Jahren auf den Plantagen. Der französische Code Noir von 1685 erklärte versklavte Menschen zu beweglicher Habe und regelte zugleich ihre Bestrafung. In Afrika verschob der Handel Macht zu denen, die Gefangene liefern konnten, und entzog Regionen junge Menschen.
+Die Arbeit dafür leisteten verschleppte Afrikaner. Bis 1700 wurden nach der Schätzung der großen Datenbank zum Sklavenhandel, [Slave Voyages](https://www.slavevoyages.org/assessment/estimates), bereits rund zwei Millionen Menschen auf Schiffe über den Atlantik gezwungen, der größere Teil des Handels lag noch in der Zukunft. Viele starben auf der Überfahrt, viele in den ersten Jahren auf den Plantagen. Der französische Code Noir von 1685 erklärte versklavte Menschen zu beweglicher Habe und regelte zugleich ihre Bestrafung. In Afrika verschob der Handel Macht zu denen, die Gefangene liefern konnten, und entzog Regionen junge Menschen.
 
 Europa gewann aus diesen Reichen Silber, Zucker, Tabak und Gewürze. Aber in Asien blieben die Europäer Gäste an den Rändern. Das Mogulreich, die Safawiden in Persien, China unter den neuen Qing-Herrschern waren weit mächtiger als jede europäische Handelsgesellschaft. Japan beschränkte den Westhandel seit den 1630er Jahren auf eine winzige künstliche Insel vor Nagasaki, wie die [Geschichte Japans](/artikel/japan/) erzählt.
+
+Auch in Asien entschieden oft die Einheimischen, wer handeln durfte. In Japan kamen portugiesische Kaufleute und Missionare in den 1540er Jahren an, gewannen viele Christen und wurden später vertrieben, die Christen verfolgt. In China arbeiteten Jesuiten wie Matteo Ricci als Gelehrte am Hof, lernten die Sprache und brachten Karten und Uhren mit. Sie kamen als Lernende und Bittende, und als solche wurden sie empfangen.
 
 ## Wer die Rechnung zahlte
 
@@ -249,17 +295,31 @@ Für Frauen änderte sich wenig an der rechtlichen Unterordnung, viel aber an de
 
 Zugleich breitete sich der Buchdruck weiter aus, erste Zeitungen erschienen, in Straßburg und Wolfenbüttel seit den ersten Jahren des Jahrhunderts. Wer lesen konnte, erfuhr von Schlachten, die Hunderte Kilometer entfernt stattfanden. Die Kriege wurden zum ersten Mal zu einem öffentlichen Gespräch.
 
+Die Juden Europas lebten in dieser Zeit zwischen Schutz und Vertreibung. Viele Städte ließen sie nicht wohnen, anderswo mussten sie in abgeschlossenen Vierteln leben, wie seit 1516 im Ghetto von Venedig, das dem Wort seinen Namen gab. Zugleich brauchten Fürsten jüdische Geldgeber und Heereslieferanten. Sicherheit, die vom Nutzen abhing, konnte jederzeit enden.
+
 ## Die neue Art zu wissen
 
 In diese Zeit fällt auch ein Umbruch des Denkens. 1610 richtete Galileo Galilei sein Fernrohr auf den Jupiter und sah vier Monde, die nicht um die Erde kreisten. 1633 zwang die Inquisition den alten Mann, der Lehre von der bewegten Erde abzuschwören. 1687 veröffentlichte Isaac Newton seine Gesetze der Bewegung und der Schwerkraft. Ein Apfel und ein Planet gehorchten nun denselben Regeln.
 
 Die neuen Gelehrten schlossen sich in Gesellschaften zusammen, der Royal Society in London, der Akademie in Paris. Sie druckten Zeitschriften und prüften Behauptungen durch Versuche. Herrscher förderten sie, weil Astronomie der Navigation half und Mathematik der Artillerie. Freilich glaubte auch Newton an Alchemie und verbrachte Jahre mit biblischen Prophezeiungen. Wissenschaft und Glaube waren noch kein Gegensatz. Was sich änderte, war das Zutrauen, die Welt aus Regeln berechnen zu können.
 
+Die neue Art zu fragen machte vor dem Staat nicht Halt. Der Engländer Thomas Hobbes, der den Bürgerkrieg aus dem französischen Exil verfolgte, erklärte 1651 im Leviathan, ohne eine starke Gewalt lebe der Mensch in einem Krieg aller gegen alle. John Locke antwortete Jahrzehnte später, Herrschaft beruhe auf Zustimmung und dürfe Leben, Freiheit und Eigentum nicht antasten. Aus den Erfahrungen der Kriege wurden Theorien, über die noch die Revolutionäre des 18. Jahrhunderts stritten.
+
+## Pracht und Überzeugung
+
+Wer heute durch Rom, Prag oder Wien geht, sieht die Spuren jener Zeit nicht zuerst in Schlachtfeldern, sondern in Kuppeln und Fassaden. Die Kunst, die man später Barock nannte, wollte überwältigen. In Rom vollendete man den Petersdom, und Bernini legte davor einen Platz an, dessen Säulenreihen wie Arme die Gläubigen umfangen. Caravaggio malte Heilige mit schmutzigen Füßen, so nah, dass man meint, neben ihnen zu knien. Die alte Kirche antwortete den Reformatoren auch mit Bildern.
+
+Fürsten lernten dieselbe Sprache. Versailles wurde zum Muster, dem Schlösser in halb Europa folgten, oft auf Kosten von Untertanen, die sie bezahlten. In den protestantischen Niederlanden entstand eine andere Kunst, kleinere Bilder für Bürgerhäuser. In Spanien malte Velázquez den König ohne Schmeichelei und die Zwerge seines Hofes mit Würde.
+
+Die Zeit, die so viel zerstörte, brachte auch Shakespeare hervor, der in London für ein Publikum aus allen Ständen über Macht, Mord und Zweifel schrieb, und Monteverdi, der der jungen Oper ihre Form gab. In den lutherischen Kirchen Sachsens und Thüringens wuchs eine Musik heran, aus der 1685 Johann Sebastian Bach kam.
+
 ## Wien, noch einmal
 
 Im Sommer 1683 standen die Osmanen wieder vor Wien, unter Großwesir Kara Mustafa, mit weit über 100.000 Mann. Kaiser Leopold floh. Die Stadt hielt zwei Monate, obwohl die Belagerer Minen unter die Bastionen trieben. Am 12. September stieg vom Kahlenberg ein Entsatzheer herab, Truppen des Kaisers, Bayern, Sachsen und die Kavallerie des polnischen Königs Johann Sobieski. Die Belagerung brach zusammen. Kara Mustafa wurde auf Befehl des Sultans erdrosselt.
 
 Diesmal hatte die Niederlage Folgen. In den folgenden Jahren eroberten die Habsburger fast ganz Ungarn, und im Frieden von Karlowitz 1699 musste das Osmanische Reich erstmals in großem Umfang Land an christliche Mächte abtreten. Österreich wurde zu einer Großmacht an der Donau.
+
+Für die Menschen in Ungarn bedeutete die Rückeroberung nicht nur Befreiung. Der Krieg verwüstete das Land erneut, die neuen Herren zogen Steuern ein und verlangten in vielen Orten die Rückkehr zum Katholizismus. In den entvölkerten Gebieten wurden Siedler angesiedelt, Deutsche, Serben, Rumänen und andere. So entstand die Völkermischung an der mittleren Donau, die noch das 20. Jahrhundert beschäftigen sollte.
 
 ## Was blieb
 
@@ -288,6 +348,9 @@ Ein Weltreich war Europa nicht geworden. Es war ein Kreis von Staaten, die alle 
 
 **Welt und Alltag**
 
+- Thomas Kaufmann: Geschichte der Reformation. Frankfurt am Main 2009.
+- Wolfgang Behringer: Hexen. Glaube, Verfolgung, Vermarktung. München 1998.
+- Rita Voltmer: [Hexenverfolgungen](https://www.dhm.de/archiv/ausstellungen/hexenwahn/aufsaetze/01.htm), Deutsches Historisches Museum.
 - Jan Peters (Hg.): Peter Hagendorf. Tagebuch eines Söldners aus dem Dreißigjährigen Krieg. Göttingen 2012.
 - Anne Goldgar: Tulipmania. Chicago 2007.
 - Trans-Atlantic Slave Trade Database: [Schätzungen](https://www.slavevoyages.org/assessment/estimates)
@@ -295,6 +358,7 @@ Ein Weltreich war Europa nicht geworden. Es war ein Kreis von Staaten, die alle 
 # Prüfpunkte
 
 - Recherche online nur punktuell; Daten und viele Zahlen aus Fachwissen.
+- Hinrichtungen wegen Hexerei und Sklavenzahlen per Suche auf Größenordnung geprüft; die neuen Literaturangaben (Kaufmann, Behringer) aus Fachwissen.
 - Kosten der Kaiserwahl (rund 850.000 Gulden), Heeresstärken, Opferzahlen und Magdeburg sind Näherungen.
 - Die Uhren-Anekdote ist unbelegt und so gekennzeichnet.
 - Roberts 1955: Vortrag, gedruckt 1956.

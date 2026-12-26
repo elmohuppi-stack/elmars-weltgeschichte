@@ -61,7 +61,7 @@ Mitten in den Kriegen richtete Galileo Galilei sein Fernrohr auf den Jupiter und
 
 Jeder Aufstieg rief Gegenbündnisse hervor. Das Meer schützte England, die Weite Russland, der Glaubensstreit verhinderte eine Autorität über allen. Und die Heere kosteten mehr als die Silberflotten brachten. So entstand ein Kreis von Rivalen, die alle gern ein Weltreich gewesen wären. Er trieb Steuern, Parlamente und Wissenschaft voran, und er kostete unzählige Menschen Leben und Freiheit.
 
-Wie [ein Söldner den Krieg erlebte](/artikel/europa-zeitalter-der-imperien-1500-1700/#kapitel-8) und [warum die Niederlande so reich wurden](/artikel/europa-zeitalter-der-imperien-1500-1700/#kapitel-5), steht im langen Artikel: [Europa im Zeitalter der Imperien](/artikel/europa-zeitalter-der-imperien-1500-1700/).
+Wie [ein Söldner den Krieg erlebte](/artikel/europa-zeitalter-der-imperien-1500-1700/#kapitel-10) und [warum die Niederlande so reich wurden](/artikel/europa-zeitalter-der-imperien-1500-1700/#kapitel-7), steht im langen Artikel: [Europa im Zeitalter der Imperien](/artikel/europa-zeitalter-der-imperien-1500-1700/).
 
 # Quellen und weiterführende Literatur
 
