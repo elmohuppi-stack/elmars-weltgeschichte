@@ -65,6 +65,12 @@ Im Winter 1951 auf 1952 ging ein Land zur Wahl, in dem die meisten Menschen nich
 
 Viele Beobachter im Westen hielten das für ein Experiment ohne Aussicht. Armut, Kasten, Religionshass, über ein Dutzend große Sprachen: Wie sollte daraus eine stabile Demokratie werden? Sie wurde es. Die Frage ist heute eine andere: welche Art von Demokratie.
 
+Bevor die neue Ordnung stehen konnte, musste das Land überhaupt zusammengesetzt werden. Neben den Provinzen, die London direkt regiert hatte, gab es mehr als fünfhundert Fürstenstaaten, manche so groß wie europäische Länder, andere kaum mehr als ein paar Dörfer. Der Innenminister Vallabhbhai Patel und sein Beamter V. P. Menon reisten, verhandelten, versprachen Renten und drohten. Fast alle Fürsten unterschrieben innerhalb weniger Monate. Wo einer zögerte, half man nach: Junagadh wurde besetzt, in Hyderabad, wo ein muslimischer Herrscher über eine Hindumehrheit gebot, marschierte 1948 die Armee ein, mit vielen Opfern unter der Bevölkerung.
+
+Gleichzeitig mussten Millionen Flüchtlinge aus Pakistan untergebracht werden. Sie lebten in Lagern, in Kasernen, auf Bahnsteigen. Viele bauten sich in Delhi oder Bombay eine neue Existenz auf und blieben ihr Leben lang gezeichnet. Dass in diesem Durcheinander binnen drei Jahren eine Verfassung ausgearbeitet, Punkt für Punkt beraten und beschlossen wurde, ist eine Leistung, die man leicht übersieht.
+
+Die Gründer stritten dabei über Grundfragen. Sollte das Dorf mit seinem Rat die Grundlage des Staates sein, wie Gandhi es gewünscht hatte? Ambedkar hielt das Dorf für eine Brutstätte der Engstirnigkeit und setzte durch, dass der einzelne Bürger im Mittelpunkt steht. Sollte die Zentrale stark sein? Nach der Teilung fürchtete man den Zerfall und gab ihr das Recht, Landesregierungen abzusetzen. Dieses Werkzeug wurde später oft gegen politische Gegner benutzt.
+
 ## Eine kühne Verfassung
 
 Die Verfassung, die am 26. Januar 1950 in Kraft trat, ist eine der längsten der Welt. Unter Leitung Ambedkars entstand ein parlamentarisches System nach britischem Muster, mit starken Grundrechten nach amerikanischem Vorbild, einem Obersten Gericht und einem Bundesstaat mit kräftiger Zentrale. Die Unberührbarkeit wurde abgeschafft, das Wahlrecht galt von Anfang an für alle Erwachsenen.
@@ -72,6 +78,12 @@ Die Verfassung, die am 26. Januar 1950 in Kraft trat, ist eine der längsten der
 Der Staat verstand sich als säkular, was in Indien weniger Trennung von Religion bedeutet als gleichen Abstand zu allen. So blieb das Familienrecht für Muslime und andere nach ihren Traditionen geregelt, während das der Hindus reformiert wurde, gegen heftigen Widerstand. Daraus wurde ein Dauerstreit.
 
 Nehru regierte siebzehn Jahre. Er baute Stahlwerke, Staudämme, Forschungsinstitute und die technischen Hochschulen, deren Absolventen später in aller Welt gefragt waren. Die Wirtschaft wurde geplant und abgeschottet. Die Grundschulen blieben dagegen vernachlässigt, ein Versäumnis mit langen Folgen.
+
+Außenpolitisch suchte Nehru einen eigenen Weg. Indien wollte im Kalten Krieg weder zum Westen noch zum Ostblock gehören und wurde zu einem Wortführer der blockfreien Staaten. In der Praxis rückte es später nah an die Sowjetunion, die Waffen und Stahlwerke lieferte, während die Vereinigten Staaten Pakistan unterstützten. Bis heute legt Delhi Wert darauf, sich nicht festlegen zu lassen: Es kauft russisches Öl, übt mit amerikanischen Schiffen und streitet mit China, mit dem es zugleich viel Handel treibt.
+
+Auf dem Land war das drängendste Problem der Hunger. In den sechziger Jahren war Indien auf Getreidelieferungen aus Amerika angewiesen. Dann kamen neue Weizen- und Reissorten, Kunstdünger und Brunnenpumpen, vor allem im Punjab und in Haryana. Diese Grüne Revolution machte das Land bei Getreide zum Selbstversorger und später zum Ausfuhrland. Ihr Preis zeigt sich heute in sinkendem Grundwasser, ausgelaugten Böden und verschuldeten Bauern.
+
+Noch immer arbeitet ein sehr großer Teil der Menschen in der Landwirtschaft. Wie viel politisches Gewicht sie haben, zeigte sich 2020 und 2021, als Bauern monatelang vor den Toren Delhis lagerten, um gegen neue Vermarktungsgesetze zu protestieren. Die Regierung, die selten nachgibt, nahm die Gesetze zurück.
 
 ## Ein Land aus vielen Ländern
 
@@ -89,11 +101,19 @@ Mit Pakistan führte Indien Kriege 1947, 1965, 1971 und 1999. Kaschmir ist getei
 
 Seit 1974 und offen seit 1998 ist Indien Atommacht, Pakistan ebenso. Im Frühjahr 2025 antwortete Indien auf einen Anschlag auf Touristen in Pahalgam mit Luftschlägen in Pakistan und setzte den Vertrag über das Induswasser aus. Nach wenigen Tagen wurde ein Waffenstillstand vereinbart.
 
+Die Nachbarschaft endet nicht bei den großen Gegnern. Sri Lanka erlebte einen langen Bürgerkrieg zwischen Singhalesen und Tamilen, in den Indien mit Truppen eingriff; ein Attentäter der tamilischen Rebellen tötete 1991 den früheren Premierminister Rajiv Gandhi. Nepal ist eng mit Indien verflochten und wehrt sich regelmäßig gegen dessen Bevormundung. In Myanmar, auf den Malediven und in Bangladesch konkurriert Delhi mit Peking um Einfluss.
+
+Für die Menschen auf dem Subkontinent ist diese Nachbarschaft oft schmerzlich, weil Grenzen durch Sprachen und Familien laufen. Ein Bengale in Kalkutta und einer in Dhaka lesen denselben Dichter, ihre Nationalhymnen stammen beide von Tagore. Menschen aus Lahore und Amritsar, keine fünfzig Kilometer voneinander entfernt, verstehen sich mühelos und brauchen doch ein Visum, das schwer zu bekommen ist. Die Teilung ist in diesem Sinn nie ganz zu Ende gegangen.
+
 ## Der Notstand
 
 Indira Gandhi, Nehrus Tochter und nicht mit dem Mahatma verwandt, gewann 1971 mit der Parole, die Armut zu beseitigen. Als ein Gericht 1975 ihre Wahl für ungültig erklärte und die Proteste wuchsen, ließ sie den Notstand ausrufen. Zehntausende Gegner kamen in Haft, die Presse wurde zensiert, Elendsviertel wurden niedergewalzt, Männer unter Druck sterilisiert.
 
 1977 setzte sie überraschend Wahlen an und verlor. Das gehört zu den merkwürdigsten Augenblicken der indischen Geschichte: Eine Autokratin ließ abstimmen, und die Wähler, viele arm und ohne Schulbildung, schickten sie fort. Drei Jahre später wählten sie sie wieder, weil ihre Gegner zerstritten waren.
+
+Nach Indira Gandhis Tod übernahm ihr Sohn Rajiv, ein früherer Pilot, mit der größten Mehrheit, die je eine Partei errungen hatte. Er versprach Computer und Modernisierung, verstrickte sich aber in einen Korruptionsskandal um Waffenkäufe und verlor 1989. Damit endete die Zeit, in der der Kongress fast selbstverständlich regierte. Es folgten Jahre der Koalitionen, in denen regionale Parteien und Vertreter niedriger Kasten an Macht gewannen. Politologen sprachen von einer stillen Revolution: Menschen, deren Großeltern nicht am Tisch der Mächtigen hatten sitzen dürfen, wurden Ministerpräsidenten großer Bundesstaaten.
+
+Eine von ihnen war Mayawati, Tochter einer Dalit-Familie, Lehrerin, die mehrmals Uttar Pradesh regierte, einen Staat mit mehr Einwohnern als jedes europäische Land. Sie ließ Parks mit Statuen Ambedkars und ihrer selbst errichten. Ihre Gegner nannten das Verschwendung, ihre Anhänger ein Zeichen, dass dieses Land nun auch ihnen gehört.
 
 ## Die Öffnung
 
@@ -102,6 +122,10 @@ Indira Gandhi, Nehrus Tochter und nicht mit dem Mahatma verwandt, gewann 1971 mi
 Indien wurde zur Werkstatt für Software und Dienstleistungen, Bangalore zum Begriff, ein digitales Zahlungssystem erreichte den Straßenhändler. Nach Schätzungen für 2026 ist es [die sechstgrößte Volkswirtschaft](https://statisticsoftheworld.com/blog/india-gdp-rank-2026-explained), nach Kaufkraft die drittgrößte, und seit 2023 das bevölkerungsreichste Land. Pro Kopf bleibt es arm.
 
 Die extreme Armut ist stark gesunken, nach Zahlen der [Weltbank](https://www.businesstoday.in/amp/latest/economy/story/world-bank-indias-extreme-poverty-drops-to-23-employment-growth-outpaces-working-age-population-473528-2025-04-24) von gut einem Viertel 2011 auf wenige Prozent; die Vergleichbarkeit der Erhebungen ist allerdings umstritten. Zugleich ist der Reichtum an der Spitze enorm, viele Arbeitsplätze sind ungesichert, und gerade junge Menschen mit Abschluss finden oft keine Stelle. Die Luft der Städte im Norden gehört zur schmutzigsten der Welt.
+
+Die Öffnung veränderte auch den Alltag. Wer in den achtziger Jahren ein Telefon wollte, wartete oft Jahre. Heute besitzen Hunderte Millionen ein Smartphone, und mobile Daten sind billiger als fast überall. Die Regierung hat fast jedem Einwohner eine Nummer mit Fingerabdruck und Irisbild gegeben, die Aadhaar. Daran hängen Bankkonto, Lebensmittelzuteilung und Zahlungen des Staates. Das hat Zwischenhändlern das Abzweigen erschwert. Zugleich sind Menschen leer ausgegangen, deren Finger das Lesegerät nicht erkannte, und Kritiker warnen vor einem Staat, der zu viel über seine Bürger weiß.
+
+Der Aufschwung verteilt sich ungleich, auch nach Regionen. Die Bundesstaaten im Süden und Westen sind wohlhabender, gebildeter und haben weniger Kinder als die bevölkerungsreichen Staaten im Norden. Das hat politische Sprengkraft. Werden die Parlamentssitze künftig nach der Bevölkerung neu verteilt, verliert der Süden an Gewicht, gerade weil er die Geburtenrate früh gesenkt hat.
 
 ## Hindutva
 
@@ -112,6 +136,8 @@ Den Durchbruch brachte der Streit um eine Moschee in Ayodhya, die nach Überzeug
 2014 gewann die BJP unter Modi die absolute Mehrheit, 2019 erneut. 2024 kam sie nur auf 240 Sitze und regiert seither mit Partnern, denselben Kurs verfolgend. 2024 weihte Modi in Ayodhya den neuen Rama-Tempel ein. 2026 gewann die Partei erstmals die Wahl in [Westbengalen](https://en.wikipedia.org/wiki/2026_West_Bengal_Legislative_Assembly_election), während im Süden andere Kräfte vorn liegen.
 
 Für ihre Anhänger steht Modi, Sohn eines Teeverkäufers, für Selbstbewusstsein nach Jahrhunderten der Fremdherrschaft, für Sozialleistungen, Straßen und eine saubere Regierung. Rund 200 Millionen Muslime sehen sich dagegen zunehmend an den Rand gedrängt, durch Gesetze, Abrisse und Gewalt selbsternannter Kuhschützer.
+
+Um zu verstehen, warum die BJP gewinnt, reicht der Blick auf die Religion nicht. Die Partei hat eine Organisation, die bis in einzelne Wahlbezirke reicht, viel Geld und einen Führer, den viele für unbestechlich halten. Sie hat Toiletten, Gasanschlüsse, Häuser und Getreide verteilt und jede Gabe mit Modis Bild versehen. Und sie hat Kasten gewonnen, die früher andere wählten, indem sie ihnen sagte: Ihr seid zuerst Hindus. Die Opposition hat dem lange wenig entgegengesetzt, zerstritten und im Fall des Kongresses an eine Familie gebunden.
 
 ## Ist es noch eine Demokratie?
 

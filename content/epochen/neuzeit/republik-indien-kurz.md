@@ -27,6 +27,8 @@ Die Verfassung von 1950 gab allen Erwachsenen das Wahlrecht und schaffte die Unb
 
 1975 setzte Indira Gandhi die Grundrechte aus, ließ Gegner verhaften und die Presse zensieren. Zwei Jahre später ließ sie wählen und verlor. Die armen Wähler schickten sie fort.
 
+Zuvor hatte das Land über fünfhundert Fürstenstaaten eingegliedert, Millionen Flüchtlinge aufgenommen und mit den Nachbarn mehrere Kriege geführt, aus deren einem 1971 Bangladesch hervorging. Die Grüne Revolution mit neuem Saatgut befreite Indien von der Abhängigkeit von Getreidehilfen. Und nach den langen Jahren der Kongressherrschaft rückten regionale Parteien und Vertreter niedriger Kasten an die Macht.
+
 ## Aufstieg
 
 In einer Zahlungskrise öffnete Indien 1991 seine Wirtschaft. Seither wurde es zur Werkstatt für Software, zur sechstgrößten Volkswirtschaft und zum bevölkerungsreichsten Land. Die extreme Armut sank stark. Pro Kopf bleibt Indien dennoch arm, viele junge Menschen finden keine feste Arbeit.
@@ -36,6 +38,8 @@ In einer Zahlungskrise öffnete Indien 1991 seine Wirtschaft. Seither wurde es z
 Die Hindutva-Bewegung versteht Indien als Nation der Hindu-Kultur. Ihre Partei BJP regiert seit 2014 unter Narendra Modi, seit 2024 mit Partnern. Anhänger sehen neues Selbstbewusstsein, Straßen und Sozialleistungen. Viele der rund 200 Millionen Muslime sehen sich an den Rand gedrängt.
 
 Gewählt wird weiterhin mit hoher Beteiligung, und Regierungen verlieren Wahlen. Doch mehrere internationale Beobachter halten Presse, Gerichte und Opposition für deutlich geschwächt. Die Regierung widerspricht. Die Macht kann noch abgewählt werden, aber der Wettbewerb ist ungleicher geworden.
+
+Die Gegensätze verlaufen auch zwischen den Regionen. Der Süden ist wohlhabender und hat weniger Kinder als der Norden. Würden die Parlamentssitze nach der Bevölkerung neu verteilt, verlöre er an Gewicht. Und im Nachbarland Pakistan, mit dem Indien eine Sprache und viele Familien teilt, sieht man das Geschehen mit Misstrauen. Beide Staaten besitzen Atomwaffen.
 
 ## Die Wette läuft
 
