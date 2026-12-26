@@ -8,7 +8,7 @@ topics: [Vorgeschichte, Landwirtschaft, Sesshaftigkeit, Zivilisation, Städte]
 themen: ["Mensch & Wanderung", "Natur & Ernährung", "Herrschaft & Staat"]
 art: "Längsschnitt"
 region: ["Welt"]
-updated: "2026-12-25"
+updated: "2026-12-26"
 erschienen: 2026-12-25
 
 fragen:
@@ -487,6 +487,8 @@ Zwischen ungefähr 10.000 und 7.000 v. Chr. entwickelte sich im Nahen Osten eine
 
 Jericho gehört zu den bedeutendsten Fundorten dieser frühen Epoche. Die frühesten bedeutenden Siedlungsschichten stammen aus dem 10. Jahrtausend v. Chr. Besonders berühmt ist ein steinerner Turm, der ungefähr 8.000 v. Chr. errichtet wurde, sowie eine steinerne Mauer. Der Turm ist ungefähr acht Meter hoch erhalten beziehungsweise rekonstruierbar. Die Konstruktion war für die damalige Zeit technisch bemerkenswert. Warum wurde sie gebaut? Hier gibt es unterschiedliche Interpretationen:
 
+![Tiefer Grabungsschnitt in hellem Erdreich, darin ein runder, aus Steinen gemauerter Turmstumpf.](/bilder/zivilisationen-jericho-turm.jpg "Der steinzeitliche Turm in der Grabung von Tell es-Sultan, dem alten Jericho. Die Tiefe des Schnitts zeigt, wie viel sich in den Jahrtausenden danach darüber angehäuft hat. | Foto: Deror_avi, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jericho_Neolitic_Tower_P1190752.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
+
 - Als Verteidigungsanlage.
 - Als Schutz vor Überschwemmungen.
 - Als gemeinschaftliches Monument.
@@ -509,6 +511,8 @@ Eine eindeutige Antwort gibt es nicht. Interessant ist außerdem, dass Jericho b
 ### 8.3 Wie sah der Alltag aus?
 
 Stellen wir uns eine Familie in Çatalhöyük vor. Das Haus bestand aus einem oder mehreren Räumen. Darin wurde gekocht, geschlafen, gearbeitet und Nahrung verarbeitet. Getreide wurde gemahlen, Speisen wurden zubereitet, Werkzeuge repariert und Kleidung hergestellt. Die Dächer dienten als Verkehrsflächen zwischen den Häusern. Menschen bewegten sich also teilweise über die Dächer der Siedlung. Einige Räume waren besonders sorgfältig gestaltet und enthielten symbolische Gegenstände oder Tierhörner. Die Häuser waren zugleich Wohnraum, Wirtschaftsraum und möglicherweise Orte familiärer Rituale.
+
+![Nachgebauter Wohnraum mit weiß verputzten Wänden, Leiter zum Dach, Ofen, Stierköpfen an der Wand und einer Bestattung im Boden.](/bilder/zivilisationen-catalhoeyuek-raum.jpg "Rekonstruierter Raum aus Çatalhöyük im Museum für anatolische Zivilisationen in Ankara: Die Leiter führt zur Dachöffnung, unter dem Fußboden liegt eine Bestattung. | Foto: Dosseman, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Museum_of_Anatolian_Civilizations_%C3%87atalh%C3%B6y%C3%BCk_reconstructed_room_in_2011_03.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 ### 8.4 Gab es bereits soziale Klassen?
 
@@ -601,6 +605,8 @@ Anschließend erreichten die Bauern Mitteleuropa.
 ### 10.2 Die Bandkeramik: Die ersten großen Bauernkulturen Mitteleuropas
 
 Eine der bedeutendsten frühen bäuerlichen Kulturen Europas war die Linienbandkeramik, kurz LBK. Sie entwickelte sich ungefähr zwischen 5.500 und 4.900 v. Chr. Ihr Verbreitungsgebiet umfasste große Teile des heutigen Mitteleuropas, darunter Süddeutschland, Österreich, Tschechien, die Slowakei und Teile Frankreichs. Besonders charakteristisch waren die langen Wohnhäuser. Diese konnten mehrere Dutzend Meter lang sein und bestanden aus Holzpfosten, Flechtwerk und Lehm. Die Menschen betrieben Ackerbau und Viehzucht. Wichtige Nutzpflanzen waren:
+
+![Zwei Modelle eines sehr langen Hauses: oben mit Schindeldach, unten das offene Gerüst aus Holzpfosten.](/bilder/zivilisationen-bandkeramik-haus.jpg "Modell eines Langhauses der Linienbandkeramik, mit Dach und als Pfostengerüst. Erhalten sind von solchen Häusern vor allem die Pfostenspuren im Boden; der Aufbau darüber ist rekonstruiert. | Modellfotos: Einsamer Schütze, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LBK_house_1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 - Einkorn.
 - Emmer.
@@ -770,6 +776,8 @@ Uruk gilt als eines der überzeugendsten Beispiele für die Entstehung einer wir
 ### 12.5 Die Entstehung der Schrift
 
 Die Schrift entstand in Mesopotamien zunächst nicht, um Geschichten oder philosophische Gedanken aufzuschreiben. Sie entwickelte sich vor allem aus dem Bedürfnis, wirtschaftliche Vorgänge festzuhalten. Die Verwaltung musste wissen:
+
+![Kleine Tontafel, durch Linien in Felder geteilt, mit runden und halbrunden Eindrücken und eingeritzten Zeichen.](/bilder/zivilisationen-tontafel-gerste.jpg "Sumerische Verwaltungstafel aus der Zeit um 3100 v. Chr.: Sie verbucht die Ausgabe von Gerste und Emmer. Die runden Eindrücke sind Zahlen. | Bild: [The Metropolitan Museum of Art](https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_administrative_account_concerning_the_distribution_of_barley_and_emmer_MET_DP297601.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 - Wie viel Getreide wurde eingelagert?
 - Wie viele Tiere gehörten zu einem Tempel?
