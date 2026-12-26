@@ -64,11 +64,34 @@ export const REIHEN: Reihe[] = [
     ],
     wirkung: ['islam-und-europa', 'handel-und-macht', 'die-welt-vor-dem-westen-1200-1500'],
   },
+  {
+    slug: 'judentum', titel: 'Judentum', leittitel: 'Ein Volk und sein Buch',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wie ein Volk es selbst blieb, als sich fast alles änderte, worauf es stand: Land, Tempel, Sprache, Lebensweise.',
+    gruppen: [
+      { titel: 'Ursprünge', teile: [
+        { topic: 'israel-und-juda', titel: 'Israel und Juda', zeit: 'um 1200–586 v. Chr.', text: 'Kanaan, Königreiche, Propheten und was die Archäologie dazu sagt.' },
+        { topic: 'exil-und-zweiter-tempel', titel: 'Exil, Tora, zweiter Tempel', zeit: '586–63 v. Chr.', text: 'Babylon, Perser, Griechen und die Makkabäer.' },
+        { topic: 'judentum-glaube', titel: 'Glauben und leben', zeit: 'Grundlagen', text: 'Bund, Tora, Sabbat, Feste und die Richtungen heute.' },
+      ] },
+      { titel: 'Ohne Tempel, ohne Staat', teile: [
+        { topic: 'rabbinen-und-talmud', titel: 'Die Rabbinen', zeit: '66–600', text: 'Zerstörung des Tempels, Mischna, Synagoge und Talmud.' },
+        { topic: 'juden-in-der-islamischen-welt', titel: 'Unter dem Halbmond', zeit: '600–1800', text: 'Bagdad, al-Andalus, Kairo und das Osmanische Reich.' },
+        { topic: 'juden-im-christlichen-europa', titel: 'Unter dem Kreuz', zeit: '800–1750', text: 'Gemeinden am Rhein, Vertreibungen und Polen-Litauen.' },
+      ] },
+      { titel: 'Moderne', teile: [
+        { topic: 'emanzipation-und-antisemitismus', titel: 'Bürger und Fremde', zeit: '1650–1933', text: 'Aufklärung, Gleichstellung, Antisemitismus und Amerika.' },
+        { topic: 'schoa', titel: 'Die Schoa', zeit: '1933–1945', text: 'Entrechtung, Massenmord, Widerstand und Überleben.' },
+        { topic: 'zionismus-und-staatsgruendung', titel: 'Zionismus und Staatsgründung', zeit: '1880–1949', text: 'Eine umstrittene Idee, das Mandat, Israel und die Nakba.' },
+        { topic: 'israel-und-diaspora', titel: 'Israel und die Diaspora', zeit: '1949 – heute', text: 'Staat, Konflikt und die Gemeinschaften in aller Welt.' },
+      ] },
+    ],
+    wirkung: ['christentum-eigene-religion', 'islam-und-europa', 'das-kurze-20-jahrhundert-1914-1991'],
+  },
 ];
 
 /** Angekündigt ohne Termin. */
 export const SPAETER = [
-  { titel: 'Judentum', text: 'Von den Anfängen bis heute' },
   { titel: 'Buddhismus', text: 'Von Indien nach Ostasien' },
   { titel: 'Hinduismus', text: 'Viele Wege, ein Name' },
 ];

@@ -49,3 +49,11 @@ Der Build muss fehlerfrei laufen. Kann er nicht laufen, das im Pull Request sage
 4. Den Pull Request nie selbst mergen und kein Auto-Merge einschalten.
 
 Auf Elmars Mac gilt, was Elmar in der Sitzung sagt.
+
+### Parallele Sitzungen auf dem Mac: eigener Worktree
+
+Auf dem Mac laufen oft mehrere Sitzungen gleichzeitig. Jede Sitzung, die Dateien ändert, arbeitet deshalb in einem eigenen Worktree unter `.claude/worktrees/<thema>` (in Claude Code: `EnterWorktree`), nicht im Hauptordner. Das ist Elmars Wunsch und braucht keine Rückfrage.
+
+- Zu Beginn den Stand von `origin/main` holen und in `site/` einmal `npm ci` ausführen.
+- Nur eigene Dateien committen. Soll direkt veröffentlicht werden: `git fetch && git rebase origin/main && git push origin HEAD:main`. Ob gepusht wird, entscheidet weiterhin Elmar.
+- Änderungen nicht uncommittet liegen lassen, ohne es zu sagen: Sie sind im Hauptordner nicht zu sehen.
