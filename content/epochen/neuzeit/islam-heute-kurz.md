@@ -20,7 +20,7 @@ updated: 2026-12-26
 
 Jakarta, Freitagmittag. In der größten Moschee der Stadt rollen sich die Reihen der Betenden auf. Gegenüber steht die Kathedrale, deren Parkplatz bei hohen Festen den Muslimen offensteht. In Kabul, Berlin und Dakar sprechen zur gleichen Zeit andere dieselben arabischen Verse. Afghanische Mädchen sind von den höheren Schulen ausgeschlossen, indonesische Frauen stehen an der Spitze von Universitäten.
 
-![Weiter Gebetssaal mit hohen Säulen, rotem Teppich und einer großen Kuppel.](/bilder/islam-heute-jakarta.jpg "Gebetssaal der Istiqlal-Moschee in Jakarta, der größten Moschee Südostasiens. | Foto: Aisha Tanduk, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Istiqlal_Mosque_Jakarta_prayer_hall_interior_view_04.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
+![Hohe Säulen aus Metallstäben tragen eine grüne Kuppel mit Schriftband, ringsum mehrere Emporen.](/bilder/islam-heute-jakarta.jpg "Gebetssaal der Istiqlal-Moschee in Jakarta, der größten Moschee Südostasiens. | Foto: Aisha Tanduk, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Istiqlal_Mosque_Jakarta_prayer_hall_interior_view_04.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 Warum spielt derselbe Glaube so verschiedene Rollen?
 

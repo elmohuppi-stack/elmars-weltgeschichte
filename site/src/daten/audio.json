@@ -69,6 +69,43 @@
       271
     ]
   },
+  "china": {
+    "datei": "china.f9fec9b5.mp3",
+    "sekunden": 3615,
+    "text": "813f8add22d2",
+    "stimme": "ryan",
+    "kapitel": [
+      5.4,
+      145.2,
+      213.1,
+      403.8,
+      613.7,
+      844.9,
+      1067.9,
+      1291.2,
+      1527.9,
+      1705.3,
+      2004.2,
+      2311.2,
+      2609.3,
+      2853.7,
+      3134.9,
+      3303.7,
+      3531.5
+    ]
+  },
+  "china-kurz": {
+    "datei": "china-kurz.3bf5156a.mp3",
+    "sekunden": 360,
+    "text": "32602c3aafd3",
+    "stimme": "ryan",
+    "kapitel": [
+      47.1,
+      112.4,
+      202.7,
+      272.2
+    ]
+  },
   "christentum-europa-kurz": {
     "datei": "christentum-europa-kurz.14013975.mp3",
     "sekunden": 342,
@@ -126,6 +163,219 @@
       1711.2,
       1746.7,
       1750.6
+    ]
+  },
+  "geschichte-der-arbeit": {
+    "datei": "geschichte-der-arbeit.a71333fd.mp3",
+    "sekunden": 1700,
+    "text": "3dc2d3b0aa47",
+    "stimme": "ryan",
+    "kapitel": [
+      4.2,
+      113.8,
+      263.2,
+      361.9,
+      461.3,
+      577.6,
+      715.3,
+      801.9,
+      898.7,
+      982.1,
+      1072.8,
+      1133.8,
+      1222,
+      1348.2,
+      1428.1,
+      1499.6,
+      1595
+    ]
+  },
+  "geschichte-der-arbeit-kurz": {
+    "datei": "geschichte-der-arbeit-kurz.52d0bab1.mp3",
+    "sekunden": 316,
+    "text": "9919dd79a590",
+    "stimme": "ryan",
+    "kapitel": [
+      54.1,
+      115.3,
+      197.9,
+      258.9
+    ]
+  },
+  "geschichte-der-kindheit": {
+    "datei": "geschichte-der-kindheit.80e1472e.mp3",
+    "sekunden": 2029,
+    "text": "716ba15de1c7",
+    "stimme": "ryan",
+    "kapitel": [
+      71,
+      166.4,
+      268.8,
+      333.8,
+      423.5,
+      494.7,
+      586.3,
+      680.5,
+      772.9,
+      853.3,
+      913.3,
+      974.7,
+      1059.9,
+      1114.2,
+      1190.1,
+      1244.6,
+      1347.3,
+      1431.4,
+      1508,
+      1594.9,
+      1665.8,
+      1746,
+      1813.9,
+      1886.1,
+      1949.3
+    ]
+  },
+  "geschichte-der-kindheit-kurz": {
+    "datei": "geschichte-der-kindheit-kurz.bef33553.mp3",
+    "sekunden": 343,
+    "text": "112694e28c83",
+    "stimme": "ryan",
+    "kapitel": [
+      44.3,
+      103.5,
+      186.7,
+      219.5,
+      266.1,
+      321
+    ]
+  },
+  "geschichte-der-lebensmittelversorgung": {
+    "datei": "geschichte-der-lebensmittelversorgung.b9a93244.mp3",
+    "sekunden": 1664,
+    "text": "ac7cce203ecc",
+    "stimme": "ryan",
+    "kapitel": [
+      67.4,
+      152,
+      243.4,
+      343.1,
+      422.5,
+      498.4,
+      587.8,
+      655.5,
+      755.8,
+      860.4,
+      959.5,
+      1049.7,
+      1119.2,
+      1250.4,
+      1330.3,
+      1439,
+      1505.9,
+      1577.4
+    ]
+  },
+  "geschichte-der-lebensmittelversorgung-kurz": {
+    "datei": "geschichte-der-lebensmittelversorgung-kurz.32fd0f68.mp3",
+    "sekunden": 296,
+    "text": "881da728e72b",
+    "stimme": "ryan",
+    "kapitel": [
+      34.2,
+      81.3,
+      122.1,
+      197.2,
+      234.4,
+      275.5
+    ]
+  },
+  "geschichte-des-geldes": {
+    "datei": "geschichte-des-geldes.f2eed79e.mp3",
+    "sekunden": 1812,
+    "text": "c9ce4a531566",
+    "stimme": "ryan",
+    "kapitel": [
+      58.3,
+      139.9,
+      228.1,
+      298.4,
+      392.8,
+      457.1,
+      517,
+      597.6,
+      679.7,
+      738.5,
+      809,
+      869.6,
+      914.2,
+      988.6,
+      1051.2,
+      1098.1,
+      1173.8,
+      1230.9,
+      1318.3,
+      1386.2,
+      1446.6,
+      1516.3,
+      1592.8,
+      1662.8,
+      1743.4
+    ]
+  },
+  "geschichte-des-geldes-kurz": {
+    "datei": "geschichte-des-geldes-kurz.eb28313a.mp3",
+    "sekunden": 284,
+    "text": "74535a3925e4",
+    "stimme": "ryan",
+    "kapitel": [
+      31.4,
+      65.8,
+      96.7,
+      130.2,
+      203.3,
+      266.2
+    ]
+  },
+  "geschichte-des-rechnens": {
+    "datei": "geschichte-des-rechnens.a3167249.mp3",
+    "sekunden": 1344,
+    "text": "37a42598bff4",
+    "stimme": "ryan",
+    "kapitel": [
+      58.6,
+      144.8,
+      215.3,
+      273.7,
+      333.8,
+      399,
+      455.3,
+      530.9,
+      610.8,
+      684.7,
+      747.9,
+      823.6,
+      895.5,
+      969,
+      1023.5,
+      1070.2,
+      1125.2,
+      1189.2,
+      1237.2,
+      1286
+    ]
+  },
+  "geschichte-des-rechnens-kurz": {
+    "datei": "geschichte-des-rechnens-kurz.1eb2121d.mp3",
+    "sekunden": 261,
+    "text": "c2abe29d6d6a",
+    "stimme": "ryan",
+    "kapitel": [
+      32.1,
+      75.4,
+      112.6,
+      162.8,
+      200.4,
+      238.8
     ]
   },
   "japan": {

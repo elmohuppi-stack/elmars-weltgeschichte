@@ -80,7 +80,7 @@ Warum spielt dieselbe Religion in verschiedenen Ländern so verschiedene Rollen?
 
 Freitagmittag in Jakarta. Die große Unabhängigkeitsmoschee füllt sich, draußen parken Motorroller in langen Reihen. Gegenüber steht die katholische Kathedrale, deren Parkplatz bei großen Festen den Betern der Moschee offensteht. Zur selben Stunde, einige Zeitzonen weiter westlich, beten Menschen in einem Hinterhof in Berlin, in einer prachtvollen Moschee am Bosporus, in Kabul, in Dakar. Sie sprechen dieselben arabischen Verse und verbeugen sich in dieselbe Richtung.
 
-![Weiter Gebetssaal mit hohen Säulen, rotem Teppich und einer großen Kuppel.](/bilder/islam-heute-jakarta.jpg "Gebetssaal der Istiqlal-Moschee in Jakarta, der größten Moschee Südostasiens. | Foto: Aisha Tanduk, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Istiqlal_Mosque_Jakarta_prayer_hall_interior_view_04.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
+![Hohe Säulen aus Metallstäben tragen eine grüne Kuppel mit Schriftband, ringsum mehrere Emporen.](/bilder/islam-heute-jakarta.jpg "Gebetssaal der Istiqlal-Moschee in Jakarta, der größten Moschee Südostasiens. | Foto: Aisha Tanduk, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Istiqlal_Mosque_Jakarta_prayer_hall_interior_view_04.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 Sonst verbindet sie oft wenig. In Kabul dürfen Mädchen keine weiterführende Schule besuchen, in Jakarta leiten Frauen Universitäten. In Iran herrscht ein Gelehrter, in Saudi-Arabien ein König, in Senegal ein gewählter Präsident in einem Land, in dem Bruderschaften den Glauben prägen. Alle berufen sich auf den Islam, oder wollen es ausdrücklich nicht.
 
