@@ -5,6 +5,8 @@ status: veroeffentlicht
 summary: "Wie Rechentechniken und Werkzeuge vom Zählen mit Gegenständen bis zu Computern entstanden."
 topic: "geschichte-des-rechnens"
 topics: [Rechnen, Mathematik, Rechenwerkzeuge, Computer, Technik]
+themen: ["Technik & Wissen", "Wirtschaft & Handel"]
+art: "Längsschnitt"
 region: ["Welt"]
 updated: "2026-12-25"
 erschienen: 2026-12-25

@@ -5,6 +5,8 @@ status: idee
 summary: "Wie Europa zwischen 1815 und 1914 den Höhepunkt seiner Macht erreichte und zugleich in die Krise geriet."
 topic: "das-lange-19-jahrhundert-1815-1914"
 topics: ["Europa", "Industrialisierung", "Nationalismus", "Imperialismus", "Arbeiterbewegung", "Bündnissysteme"]
+themen: ["Herrschaft & Staat", "Wirtschaft & Handel", "Arbeit & Alltag"]
+art: "Epoche & Ereignis"
 von: 1815
 bis: 1914
 region: ["Europa", "Afrika", "Asien"]

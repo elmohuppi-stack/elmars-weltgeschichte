@@ -43,3 +43,7 @@ export const FARBEN = ['ocker', 'rot', 'gruen', 'blau', 'grau'] as const;
 export const BEREICHSFARBE: Record<string, (typeof FARBEN)[number]> = { 'vor-und-fruehgeschichte': 'ocker', antike: 'rot', mittelalter: 'gruen', neuzeit: 'blau', querschnitte: 'grau' };
 
 export const REGIONEN = ['Welt', 'Europa', 'Vorderer Orient', 'Asien', 'Afrika', 'Amerika', 'Ozeanien'] as const;
+
+/** Feste Filter der Startseite. `topics` im Artikel bleiben freie Schlagworte. */
+export const THEMEN = ['Herrschaft & Staat', 'Krieg & Gewalt', 'Freiheit & Recht', 'Wirtschaft & Handel', 'Arbeit & Alltag', 'Technik & Wissen', 'Glaube & Denken', 'Mensch & Wanderung', 'Natur & Ernährung'] as const;
+export const ARTEN = ['Epoche & Ereignis', 'Land & Kultur', 'Längsschnitt'] as const;

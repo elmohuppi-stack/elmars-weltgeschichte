@@ -3,7 +3,7 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { adresse } from './lib/adresse';
-import { FARBEN, REGIONEN } from './lib/struktur';
+import { ARTEN, FARBEN, REGIONEN, THEMEN } from './lib/struktur';
 
 /** Leere Felder aus der Vorlage ("" oder ohne Wert) gelten als nicht gesetzt. */
 const optional = <T extends z.ZodType>(typ: T) => z.preprocess((wert) => (wert === '' || wert === null ? undefined : wert), typ.optional());
@@ -33,6 +33,8 @@ const artikel = defineCollection({
     related: optional(z.array(z.string())),
     summary: z.string().default(''),
     topics: z.array(z.string()).default([]),
+    themen: z.array(z.enum(THEMEN)).default([]),
+    art: optional(z.enum(ARTEN)),
     von: jahr,
     bis: jahr,
     region: optional(z.array(z.enum(REGIONEN))),
@@ -44,7 +46,8 @@ const artikel = defineCollection({
     // Reiter „Fragen“ und „Zeitachse“; `abschnitt` ist ein Stück einer Überschrift des Artikels
     fragen: optional(z.array(z.object({ frage: z.string().min(1), antwort: z.string().min(1), abschnitt: z.string().min(1) }))),
     stationen: optional(z.array(z.object({ jahr: z.number().int().refine((j) => j !== 0, 'Ein Jahr 0 gibt es nicht'), wann: z.string().min(1), titel: z.string().min(1), text: z.string().min(1), abschnitt: z.string().min(1) }))),
-  }).refine((d) => d.von === undefined || d.bis === undefined || d.von <= d.bis, '`von` liegt nach `bis`'),
+  }).refine((d) => d.von === undefined || d.bis === undefined || d.von <= d.bis, '`von` liegt nach `bis`')
+    .refine((d) => d.status !== 'veroeffentlicht' || (d.themen.length > 0 && d.art !== undefined), 'Veröffentlichte Artikel brauchen `themen` und `art`'),
 });
 
 export const collections = { artikel };

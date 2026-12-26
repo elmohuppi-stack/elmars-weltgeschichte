@@ -5,6 +5,8 @@ status: veroeffentlicht
 summary: "Wie sich Alltag, Arbeit, Bildung und Vorstellungen von Kindheit im Lauf der Geschichte wandelten."
 topic: "geschichte-der-kindheit"
 topics: [Kindheit, Familie, Bildung, Arbeit, Gesellschaft]
+themen: ["Arbeit & Alltag", "Freiheit & Recht"]
+art: "Längsschnitt"
 region: ["Welt"]
 updated: "2026-12-25"
 erschienen: 2026-12-25

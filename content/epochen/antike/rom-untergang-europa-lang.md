@@ -6,6 +6,8 @@ summary: "Wie das weströmische Reich zerfiel und zwischen 200 und 800 aus römi
 topic: "rom-untergang-europa"
 edition: "lang"
 topics: ["Rom", "Spätantike", "Völkerwanderung", "Frühmittelalter", "Europa", "Christentum", "Byzanz", "Karl der Große"]
+themen: ["Herrschaft & Staat", "Glaube & Denken", "Mensch & Wanderung"]
+art: "Epoche & Ereignis"
 von: 200
 bis: 800
 region: ["Europa", "Afrika", "Asien"]

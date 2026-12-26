@@ -5,6 +5,8 @@ status: veroeffentlicht
 summary: "Wie China entstand, immer wieder zusammenfand und zur Großmacht zurückkehrte – von den ersten Siedlungen bis zu Xi Jinping."
 topic: "china"
 topics: [China, Kaiserreich, Staat, Wirtschaft, Technik, Kommunismus]
+themen: ["Herrschaft & Staat", "Wirtschaft & Handel", "Technik & Wissen"]
+art: "Land & Kultur"
 region: ["Asien"]
 updated: "2026-12-25"
 erschienen: 2026-12-25T20:11:47+01:00

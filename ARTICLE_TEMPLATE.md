@@ -7,6 +7,8 @@ topic: ""
 edition: ""
 perspective: ""
 topics: []
+themen: []
+art: ""
 von:
 bis:
 region: []

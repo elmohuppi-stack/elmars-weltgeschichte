@@ -5,6 +5,8 @@ status: veroeffentlicht
 summary: "Warum Rom so folgenreich wurde: von Reichsbildung und Infrastruktur bis zu Recht, Bürgerstatus und lateinischer Sprache."
 epoch: ["Antike"]
 topics: ["Rom", "Recht", "Bürgerrecht", "Städtebau", "Infrastruktur", "Latein"]
+themen: ["Herrschaft & Staat", "Freiheit & Recht", "Technik & Wissen"]
+art: "Land & Kultur"
 topic: "rom"
 von: -753
 bis: 476

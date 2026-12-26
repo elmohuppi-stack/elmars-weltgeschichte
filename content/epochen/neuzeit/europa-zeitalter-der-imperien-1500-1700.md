@@ -5,6 +5,8 @@ status: idee
 summary: "Wie zwischen 1500 und 1700 aus Glaubenskriegen und dynastischer Konkurrenz das europäische Staatensystem entstand."
 topic: "europa-zeitalter-der-imperien-1500-1700"
 topics: ["Europa", "Staat", "Religionskriege", "Dreißigjähriger Krieg", "Osmanisches Reich", "Diplomatie", "Kolonialismus"]
+themen: ["Herrschaft & Staat", "Krieg & Gewalt", "Glaube & Denken"]
+art: "Epoche & Ereignis"
 von: 1500
 bis: 1700
 region: ["Europa", "Vorderer Orient"]

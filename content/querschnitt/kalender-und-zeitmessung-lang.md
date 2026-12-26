@@ -7,6 +7,8 @@ topic: "kalender-und-zeitmessung"
 edition: "lang"
 perspective: "Weltgeschichte der Kalender und Zeitmessung"
 topics: ["Kalender", "Astronomie", "Zeitmessung", "Babylonien", "Ägypten", "Rom", "Zeitzonen", "Atomuhren"]
+themen: ["Technik & Wissen", "Glaube & Denken"]
+art: "Längsschnitt"
 region: ["Welt"]
 created: "2026-12-25"
 updated: "2026-12-25"

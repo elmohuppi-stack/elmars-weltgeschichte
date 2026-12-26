@@ -5,6 +5,8 @@ status: veroeffentlicht
 summary: "Wie Menschen vom eigenen Anbau und lokalen Märkten zu Geschäften und globalen Versorgungssystemen gelangten."
 topic: "geschichte-der-lebensmittelversorgung"
 topics: [Lebensmittel, Landwirtschaft, Märkte, Handel, Alltag]
+themen: ["Natur & Ernährung", "Arbeit & Alltag", "Wirtschaft & Handel"]
+art: "Längsschnitt"
 region: ["Welt"]
 updated: "2026-12-25"
 erschienen: 2026-12-25

@@ -5,6 +5,8 @@ status: veroeffentlicht
 summary: "Städte, Schriften, Kanäle und Imperien, fast ohne Kontakt zur Alten Welt entstanden: wie Menschen Nord-, Mittel- und Südamerika besiedelten und warum sie so verschiedene Wege gingen."
 topic: "amerika-vor-kolumbus"
 topics: [Amerika, Migration, Landwirtschaft, Staat, Schrift, Vorgeschichte]
+themen: ["Mensch & Wanderung", "Herrschaft & Staat", "Natur & Ernährung"]
+art: "Land & Kultur"
 region: ["Amerika"]
 related: ["ende-der-eiszeit", "ausbreitung-des-menschen", "vom-fruehen-menschen-zu-zivilisationen"]
 created: "2026-12-25"

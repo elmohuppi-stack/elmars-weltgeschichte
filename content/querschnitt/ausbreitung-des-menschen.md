@@ -5,6 +5,8 @@ status: veroeffentlicht
 summary: "Drei Millionen Jahre Evolution, Wanderungen und Begegnungen verschiedener Menschenarten."
 topic: "ausbreitung-des-menschen"
 topics: [Menschheit, Evolution, Homo sapiens, Neandertaler, Migration]
+themen: ["Mensch & Wanderung", "Natur & Ernährung"]
+art: "Längsschnitt"
 region: ["Welt"]
 updated: "2026-12-25"
 erschienen: 2026-12-25

@@ -6,6 +6,8 @@ summary: "Wie Italiens Stadtstaaten, wachsender Wohlstand und kulturelle Konkurr
 topic: "renaissance"
 edition: "lang"
 topics: [Renaissance, Italien, Humanismus, Stadtstaaten]
+themen: ["Glaube & Denken", "Technik & Wissen", "Wirtschaft & Handel"]
+art: "Epoche & Ereignis"
 von: 1300
 bis: 1600
 region: [Europa]

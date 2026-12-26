@@ -5,6 +5,8 @@ status: veroeffentlicht
 summary: "Wie Geld, Märkte, Banken und Währungen entstanden und das Vertrauen in wirtschaftliche Beziehungen prägten."
 topic: "geschichte-des-geldes"
 topics: [Geld, Handel, Wirtschaft, Banken, Währungen]
+themen: ["Wirtschaft & Handel", "Technik & Wissen"]
+art: "Längsschnitt"
 region: ["Welt"]
 updated: "2026-12-25"
 erschienen: 2026-12-25

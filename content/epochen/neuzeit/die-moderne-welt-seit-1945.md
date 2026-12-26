@@ -5,6 +5,8 @@ status: idee
 summary: "Wie aus den Trümmern des Zweiten Weltkriegs die heutige Weltordnung entstand und was sie verändert."
 topic: "die-moderne-welt-seit-1945"
 topics: ["Globalisierung", "Kalter Krieg", "Wirtschaftsgeschichte", "Europäische Union", "Digitalisierung", "China", "Gegenwart"]
+themen: ["Herrschaft & Staat", "Wirtschaft & Handel", "Technik & Wissen"]
+art: "Epoche & Ereignis"
 von: 1945
 bis: 2026
 region: ["Welt"]

@@ -5,6 +5,8 @@ status: veroeffentlicht
 summary: "Eine Geschichte von Freiheit, Expansion, Gewalt, Erfindungsgeist und Macht: wie aus dreizehn Kolonien eine Weltmacht wurde und warum sie heute so sehr mit sich selbst ringt."
 topic: "usa"
 topics: [USA, Amerika, Revolution, Sklaverei, Wirtschaftsgeschichte, Technik, Demokratie]
+themen: ["Herrschaft & Staat", "Freiheit & Recht", "Wirtschaft & Handel"]
+art: "Land & Kultur"
 region: ["Amerika"]
 related: ["amerikanischer-buergerkrieg", "amerika-vor-kolumbus"]
 created: "2026-12-25"

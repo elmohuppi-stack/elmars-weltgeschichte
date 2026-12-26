@@ -5,6 +5,8 @@ status: idee
 summary: "Wie zwischen 800 und 1300 ein zusammenhängender europäischer Kultur- und Wirtschaftsraum entstand."
 topic: "das-werden-europas-800-1300"
 topics: ["Europa", "Mittelalter", "Kirche", "Kaisertum", "Städte", "Handel", "Kreuzzüge"]
+themen: ["Herrschaft & Staat", "Glaube & Denken", "Wirtschaft & Handel"]
+art: "Epoche & Ereignis"
 von: 800
 bis: 1300
 region: ["Europa", "Vorderer Orient"]

@@ -5,6 +5,8 @@ status: veroeffentlicht
 summary: "Wie aus mobilen Gruppen sesshafte Gemeinschaften, Bauern, Städte und frühe Staaten wurden."
 topic: "vom-fruehen-menschen-zu-zivilisationen"
 topics: [Vorgeschichte, Landwirtschaft, Sesshaftigkeit, Zivilisation, Städte]
+themen: ["Mensch & Wanderung", "Natur & Ernährung", "Herrschaft & Staat"]
+art: "Längsschnitt"
 region: ["Welt"]
 updated: "2026-12-25"
 erschienen: 2026-12-25

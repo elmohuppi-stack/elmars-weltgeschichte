@@ -5,6 +5,8 @@ status: idee
 summary: "Wie zwischen 1450 und 1750 die erste globale Wirtschafts- und Handelsordnung entstand."
 topic: "eine-welt-wird-verbunden-1450-1750"
 topics: ["Globalisierung", "Handel", "Kolonialismus", "Sklaverei", "Silber", "Imperien"]
+themen: ["Wirtschaft & Handel", "Herrschaft & Staat", "Freiheit & Recht"]
+art: "Epoche & Ereignis"
 von: 1450
 bis: 1750
 region: ["Welt"]

@@ -2,12 +2,12 @@
 import '@fontsource-variable/archivo/wdth.css';
 import '@fontsource-variable/literata/opsz.css';
 import '../styles/global.css';
-import Reiter, { REITER, type ReiterId } from '../komponenten/Reiter.astro';
-interface Props { title?: string; description?: string; epoche?: string; reiter?: ReiterId }
-const { title, epoche, reiter, description = 'Erzählerische Essays über Menschheitsgeschichte, Ideen und historische Deutungen.' } = Astro.props;
+interface Props { title?: string; description?: string; epoche?: string; reiter?: 'zeit' | 'fragen'; breit?: boolean }
+const { title, epoche, reiter, breit, description = 'Erzählerische Essays über Menschheitsgeschichte, Ideen und historische Deutungen.' } = Astro.props;
 const wege = [
-  // Auf den drei Startseiten übernehmen das die großen Reiter.
-  ...(reiter ? [] : REITER.map((r) => ({ href: r.href, text: r.name }))),
+  { href: '/', text: 'Übersicht' },
+  { href: '/zeitachse/', text: 'Zeitachse' },
+  { href: '/fragen/', text: 'Fragen' },
   { href: '/verzeichnis/', text: 'Verzeichnis' },
   { href: '/schlagworte/', text: 'Schlagworte' },
   { href: '/suche/', text: 'Suche' },
@@ -24,13 +24,12 @@ const wege = [
   </head>
   <body data-epoche={epoche}>
     <a class="sprung" href="#inhalt">Zum Inhalt</a>
-    <header class:list={['kopf', { breit: reiter }]}>
+    <header class:list={['kopf', { breit }]}>
       <a class="name" href="/">Elmars Weltgeschichte</a>
       <nav aria-label="Weitere Wege">
         {wege.map((w) => <a href={w.href} aria-current={Astro.url.pathname === w.href ? 'page' : undefined}>{w.text}</a>)}
       </nav>
     </header>
-    {reiter && <Reiter aktiv={reiter} />}
     <main id="inhalt" data-reiter={reiter}><slot /></main>
     <footer class="fuss">
       <a href="https://elmarhepp.de/impressum">Impressum</a>

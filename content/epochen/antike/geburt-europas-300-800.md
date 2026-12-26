@@ -5,6 +5,8 @@ status: idee
 summary: "Wie zwischen 300 und 800 aus dem römischen Raum eine vielfältige europäische Staatenwelt entstand."
 topic: "geburt-europas-300-800"
 topics: ["Europa", "Rom", "Spätantike", "Völkerwanderung", "Byzanz", "Islam", "Christentum"]
+themen: ["Herrschaft & Staat", "Glaube & Denken", "Mensch & Wanderung"]
+art: "Epoche & Ereignis"
 von: 300
 bis: 800
 region: ["Europa", "Vorderer Orient", "Afrika"]

@@ -5,6 +5,8 @@ status: idee
 summary: "Wie zwischen 1700 und 1815 aus Monarchien und Ständeordnungen das Europa moderner Staaten und Ideologien wurde."
 topic: "geburt-des-modernen-europa-1700-1815"
 topics: ["Europa", "Aufklärung", "Französische Revolution", "Napoleon", "Staat", "Revolution"]
+themen: ["Herrschaft & Staat", "Freiheit & Recht", "Glaube & Denken"]
+art: "Epoche & Ereignis"
 von: 1700
 bis: 1815
 region: ["Europa", "Amerika"]

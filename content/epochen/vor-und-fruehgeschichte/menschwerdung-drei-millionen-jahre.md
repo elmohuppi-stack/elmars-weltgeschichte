@@ -6,6 +6,8 @@ summary: "Eine ausführliche Reise durch sieben Millionen Jahre Menschheitsgesch
 topic: "menschwerdung"
 edition: "lang"
 topics: ["Evolution", "Menschwerdung", "Fossilien", "Werkzeuge", "Homo sapiens", "Neandertaler"]
+themen: ["Mensch & Wanderung", "Technik & Wissen"]
+art: "Längsschnitt"
 von: -7000000
 bis: -3200
 region: ["Welt"]

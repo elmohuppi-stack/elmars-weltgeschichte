@@ -5,6 +5,8 @@ status: veroeffentlicht
 summary: "Wie Krieg, Macht und militärische Organisation Staaten, Technik und Gesellschaft beeinflussten."
 topic: "militaer-und-zivilisation"
 topics: [Militär, Krieg, Staat, Technik, Macht]
+themen: ["Krieg & Gewalt", "Herrschaft & Staat", "Technik & Wissen"]
+art: "Längsschnitt"
 region: ["Welt"]
 updated: "2026-12-25"
 erschienen: 2026-12-25

@@ -5,6 +5,8 @@ status: idee
 summary: "Wie die Welt zwischen 1200 und 1500 aussah, bevor Europa zur dominierenden Macht aufstieg."
 topic: "die-welt-vor-dem-westen-1200-1500"
 topics: ["Mongolen", "China", "Islam", "Handel", "Seidenstraße", "Mali", "Pest"]
+themen: ["Wirtschaft & Handel", "Herrschaft & Staat", "Glaube & Denken"]
+art: "Epoche & Ereignis"
 von: 1200
 bis: 1500
 region: ["Welt"]

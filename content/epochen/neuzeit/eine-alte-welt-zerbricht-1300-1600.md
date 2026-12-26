@@ -5,6 +5,8 @@ status: idee
 summary: "Wie zwischen 1300 und 1600 die mittelalterliche Ordnung zerfiel und Europa sich mit der Welt verband."
 topic: "eine-alte-welt-zerbricht-1300-1600"
 topics: ["Europa", "Renaissance", "Reformation", "Pest", "Humanismus", "Buchdruck", "Kolonialismus"]
+themen: ["Glaube & Denken", "Herrschaft & Staat", "Natur & Ernährung"]
+art: "Epoche & Ereignis"
 von: 1300
 bis: 1600
 region: ["Europa", "Vorderer Orient", "Afrika", "Asien", "Amerika"]

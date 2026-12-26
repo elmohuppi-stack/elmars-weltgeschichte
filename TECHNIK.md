@@ -36,6 +36,8 @@ summary: "Ein bis zwei Sätze für Übersichten und Suchmaschinen."
 topic: "rom"
 edition: "kurz"
 topics: ["Rom", "Recht"]
+themen: ["Herrschaft & Staat", "Freiheit & Recht"]
+art: "Land & Kultur"
 von: -753
 bis: 476
 region: ["Europa"]
@@ -77,6 +79,8 @@ Die Website ordnet alles in vier Ebenen: **Epoche → Abschnitt → Thema → Ar
 | `slug` | empfohlen | Adresse `/artikel/<slug>/`; ohne Angabe Ordner- und Dateiname (`rom/kurz.md` → `rom-kurz`); nur a–z, 0–9 und `-`, im ganzen Projekt eindeutig, nach Veröffentlichung nicht mehr ändern |
 | `summary` | empfohlen | Kurzbeschreibung |
 | `topics` | empfohlen | Liste von Schlagworten; erzeugt Schlagwortseiten und verwandte Themen. Vorhandene Schreibweisen wiederverwenden |
+| `themen` | beim Veröffentlichen | 2–3 feste Filter der Startseite: `Herrschaft & Staat`, `Krieg & Gewalt`, `Freiheit & Recht`, `Wirtschaft & Handel`, `Arbeit & Alltag`, `Technik & Wissen`, `Glaube & Denken`, `Mensch & Wanderung`, `Natur & Ernährung` |
+| `art` | beim Veröffentlichen | genau `Epoche & Ereignis`, `Land & Kultur` oder `Längsschnitt` |
 | `topic` | nein | gemeinsame ID einer Themenfamilie; verknüpft ihre Fassungen und Perspektiven |
 | `edition` | nein | genau `kurz` oder `lang` |
 | `perspective` | nein | Blickwinkel; der Artikel erscheint auf der Themenseite unter „Perspektiven“ |
@@ -84,15 +88,15 @@ Die Website ordnet alles in vier Ebenen: **Epoche → Abschnitt → Thema → Ar
 | `region` | empfohlen | Liste aus `Welt`, `Europa`, `Vorderer Orient`, `Asien`, `Afrika`, `Amerika`, `Ozeanien` |
 | `related` | nein | Liste von `slug`s oder `topic`-IDs, die unter „Verwandte Themen“ zuerst stehen |
 | `updated` | empfohlen | Datum `JJJJ-MM-TT` der letzten Änderung |
-| `erschienen` | beim Veröffentlichen | Zeitpunkt wie `2026-12-25T10:21:22+01:00`; ordnet „Neueste“ im Lesetisch (ohne Angabe gilt `updated`) |
+| `erschienen` | beim Veröffentlichen | Zeitpunkt wie `2026-12-25T10:21:22+01:00`; ordnet „Neueste zuerst“ auf der Startseite (ohne Angabe gilt `updated`) |
 | `farbe` | nein | `ocker`, `rot`, `gruen`, `blau` oder `grau`; ohne Angabe die Farbe der Epoche |
 | `zeit` | nein | Text statt der Jahreszahlen, etwa `Von den ersten Bauern bis zur Atomuhr` |
-| `fragen` | empfohlen | Karten im Reiter „Fragen“: Liste aus `frage`, `abschnitt`, `antwort` |
+| `fragen` | empfohlen | Karten auf der Seite „Fragen“: Liste aus `frage`, `abschnitt`, `antwort` |
 | `stationen` | empfohlen | Punkte am Regler der Zeitachse: Liste aus `jahr`, `wann`, `titel`, `abschnitt`, `text` |
 
-### Startseite: Lesetisch, Zeitachse, Fragen
+### Startseite, Zeitachse, Fragen
 
-Die drei Reiter (`/`, `/zeitachse/`, `/fragen/`) entstehen aus den Metadaten. Damit ein Artikel dort gut erscheint:
+Die Startseite zeigt alle Artikel als Karten, Liste oder Lesetisch, filterbar nach `themen`, Epoche (berechnet aus `von`/`bis`), `region` und `art`. Zeitachse (`/zeitachse/`) und Fragen (`/fragen/`) entstehen ebenfalls aus den Metadaten. Damit ein Artikel dort gut erscheint:
 
 ```yaml
 erschienen: 2026-12-25T10:21:22+01:00
@@ -114,7 +118,7 @@ stationen:
 
 Leere optionale Felder sind erlaubt und gelten als nicht gesetzt. Andere Felder werden ignoriert.
 
-Der Build bricht mit einer Meldung ab bei doppeltem `slug`, unbekanntem Status, Ordner oder Region und wenn `von` nach `bis` liegt.
+Der Build bricht mit einer Meldung ab bei doppeltem `slug`, unbekanntem Status, Ordner, Region, Thema oder Art, fehlenden `themen`/`art` bei veröffentlichten Artikeln und wenn `von` nach `bis` liegt.
 
 ### Was auf der Website erscheint
 

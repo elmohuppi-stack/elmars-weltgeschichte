@@ -5,6 +5,8 @@ status: veroeffentlicht
 summary: "Ein Essay über Ursachen, Verlauf und Folgen des amerikanischen Bürgerkriegs sowie über Wirtschaftsordnung, politische Macht und die internationale Bedeutung der Union."
 epoch: ["19. Jahrhundert"]
 topics: ["USA", "Bürgerkrieg", "Sklaverei", "Emanzipation", "Wirtschaftsgeschichte", "Reconstruction"]
+themen: ["Krieg & Gewalt", "Freiheit & Recht", "Wirtschaft & Handel"]
+art: "Epoche & Ereignis"
 topic: "amerikanischer-buergerkrieg"
 von: 1861
 bis: 1865

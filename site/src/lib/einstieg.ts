@@ -1,7 +1,7 @@
-/** Daten für die drei Reiter der Startseite: Lesetisch, Zeitachse, Fragen. */
+/** Daten für Startseite, Zeitachse und Fragen. */
 import aufnahmen from '../daten/audio.json';
 import { alleFamilien, artikelLink, istFertig, zeitraum, type Artikel, type Familie } from './artikel';
-import { BEREICHSFARBE } from './struktur';
+import { BEREICHSFARBE, EPOCHEN } from './struktur';
 import { lesetext } from './text';
 
 const HEUTE = new Date().getFullYear();
@@ -23,6 +23,24 @@ export interface Eintrag {
   id: string; titel: string; text: string; link: string; zeit: string; farbe: string; fertig: boolean; status: string;
   minuten?: number; hoerminuten?: number; kapitel: { nr?: string; titel: string; href: string }[];
   neu: number; von?: number; bis?: number; suchtext: string;
+  themen: string[]; epochen: string[]; regionen: string[]; arten: string[];
+}
+
+const GRENZEN = [-Infinity, -3000, 500, 1500, Infinity];
+/** Jede Epoche, die die Zeitspanne berührt; ohne Jahre gilt der Ordner. */
+function epochen(von: number | undefined, bis: number | undefined, f: Familie): string[] {
+  if (von === undefined) return EPOCHEN.filter((e) => e === f.bereich).map((e) => e.titel);
+  return EPOCHEN.filter((_, i) => von < GRENZEN[i + 1] && (bis ?? von) > GRENZEN[i]).map((e) => e.titel);
+}
+
+function filter(f: Familie, artikel: Artikel[], von?: number, bis?: number) {
+  const alle = (werte: string[]) => [...new Set(werte)];
+  return {
+    themen: alle(artikel.flatMap((a) => a.data.themen)),
+    epochen: epochen(von, bis, f),
+    regionen: alle(artikel.flatMap((a) => a.data.region ?? [])),
+    arten: alle(artikel.flatMap((a) => a.data.art ?? [])),
+  };
 }
 
 /** Jeder erschienene Artikel einzeln, dazu je ein Eintrag für Themen, von denen noch nichts erschienen ist. */
@@ -31,7 +49,8 @@ export async function eintraege(): Promise<Eintrag[]> {
     const erschienen = f.artikel.filter(istFertig);
     if (!erschienen.length) {
       return [{ id: f.id, titel: f.titel, text: f.text, link: f.link, zeit: zeitraum(f) || f.bereich.zeitraum, farbe: farbe(f, f.artikel[0]), fertig: false,
-        status: f.status, kapitel: [], neu: 0, von: f.von, bis: f.bis, suchtext: [f.titel, f.text, ...f.schlagworte].join(' ').toLowerCase() }];
+        status: f.status, kapitel: [], neu: 0, von: f.von, bis: f.bis, ...filter(f, f.artikel, f.von, f.bis),
+        suchtext: [f.titel, f.text, ...f.schlagworte, ...f.regionen, ...f.artikel.flatMap((a) => a.data.themen)].join(' ').toLowerCase() }];
     }
     return erschienen.map((a) => {
       const { kapitel, minuten, anker } = lesetext(a);
@@ -46,7 +65,8 @@ export async function eintraege(): Promise<Eintrag[]> {
         id: a.id, titel: a.data.title, text: a.data.summary, link: artikelLink(a), zeit: a.data.zeit ?? zeitraum(a.data), farbe: farbe(f, a),
         fertig: true, status: '', minuten, hoerminuten: audio && Math.max(1, Math.round(audio.sekunden / 60)), kapitel: inhalt,
         neu: (a.data.erschienen ?? a.data.updated)?.getTime() ?? 0, von: a.data.von, bis: a.data.bis ?? a.data.von,
-        suchtext: [a.data.title, a.data.summary, ...a.data.topics, ...anker.map((k) => ohneTags(k.titel))].join(' ').toLowerCase(),
+        ...filter(f, [a], a.data.von, a.data.bis),
+        suchtext: [a.data.title, a.data.summary, ...a.data.topics, ...a.data.themen, ...(a.data.region ?? []), ...anker.map((k) => ohneTags(k.titel))].join(' ').toLowerCase(),
       };
     });
   });

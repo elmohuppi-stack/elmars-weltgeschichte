@@ -5,6 +5,8 @@ status: idee
 summary: "Wie Europa zwischen 1914 und 1991 seine Vormachtstellung verlor und eine neue Weltordnung entstand."
 topic: "das-kurze-20-jahrhundert-1914-1991"
 topics: ["Weltkriege", "Revolution", "Kalter Krieg", "Dekolonisierung", "Faschismus", "Kommunismus", "Holocaust"]
+themen: ["Krieg & Gewalt", "Herrschaft & Staat", "Freiheit & Recht"]
+art: "Epoche & Ereignis"
 von: 1914
 bis: 1991
 region: ["Welt"]

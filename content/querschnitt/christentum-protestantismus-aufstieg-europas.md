@@ -6,6 +6,8 @@ summary: "Welche Rolle spielten Christentum und Protestantismus beim Aufstieg Eu
 topic: "christentum-europa"
 edition: "lang"
 topics: ["Christentum", "Protestantismus", "Europa", "Reformation", "Wissenschaft", "Wirtschaftsgeschichte", "Aufklärung", "Kolonialismus"]
+themen: ["Glaube & Denken", "Wirtschaft & Handel", "Technik & Wissen"]
+art: "Längsschnitt"
 von: 500
 bis: 1914
 region: ["Europa", "Welt"]

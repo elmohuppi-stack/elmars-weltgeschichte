@@ -5,6 +5,8 @@ status: idee
 summary: "Warum sich zwischen 1750 und 1914 die globalen Machtverhältnisse zugunsten der westlichen Industriestaaten verschoben."
 topic: "der-westen-erobert-die-welt-1750-1914"
 topics: ["Industrialisierung", "Imperialismus", "Kolonialismus", "Globalisierung", "Modernisierung", "Sklaverei"]
+themen: ["Herrschaft & Staat", "Wirtschaft & Handel", "Technik & Wissen"]
+art: "Epoche & Ereignis"
 von: 1750
 bis: 1914
 region: ["Welt"]

@@ -5,6 +5,8 @@ status: veroeffentlicht
 summary: "Wie sich Arbeit, Lebensbedingungen und gesellschaftliches Ansehen von der Antike bis zur Gegenwart verändert haben."
 topic: "geschichte-der-arbeit"
 topics: [Arbeit, Berufe, Landwirtschaft, Handwerk, Handel, Industrialisierung]
+themen: ["Arbeit & Alltag", "Wirtschaft & Handel"]
+art: "Längsschnitt"
 region: ["Welt"]
 updated: "2026-12-25"
 erschienen: 2026-12-25

@@ -5,6 +5,8 @@ status: veroeffentlicht
 summary: "Wie griechische Philosophie, Wissenschaft und politische Theorie entstanden und über Rom, das Christentum, die arabische Welt und die Renaissance Europa prägten."
 epoch: ["Antike"]
 topics: ["Griechenland", "Philosophie", "Wissenschaft", "Medizin", "Demokratie"]
+themen: ["Glaube & Denken", "Technik & Wissen", "Freiheit & Recht"]
+art: "Land & Kultur"
 topic: "griechenland"
 von: -800
 bis: -146

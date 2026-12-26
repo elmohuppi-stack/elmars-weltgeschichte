@@ -5,6 +5,8 @@ status: veroeffentlicht
 summary: "Vom Kaiserreich der Samurai zur Industriemacht, vom Krieg zum Wirtschaftswunder und zu den Herausforderungen der Gegenwart: wie Japan sich mehrmals neu erfand."
 topic: "japan"
 topics: [Japan, Samurai, Modernisierung, Imperialismus, Wirtschaftsgeschichte, Technik, Demografie]
+themen: ["Herrschaft & Staat", "Wirtschaft & Handel", "Technik & Wissen"]
+art: "Land & Kultur"
 region: ["Asien"]
 related: ["china"]
 created: "2026-12-25"

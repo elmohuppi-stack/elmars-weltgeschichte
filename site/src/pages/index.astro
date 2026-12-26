@@ -1,102 +1,250 @@
 ---
 import Base from '../layouts/Base.astro';
-import { eintraege } from '../lib/einstieg';
+import { eintraege, type Eintrag } from '../lib/einstieg';
+import { ARTEN, EPOCHEN, REGIONEN, THEMEN } from '../lib/struktur';
 
 const liste = await eintraege();
-const zeile = (e: (typeof liste)[number]) =>
-  e.fertig ? `${e.minuten} Min. lesen${e.hoerminuten ? `, ${e.hoerminuten} Min. hören` : ''}` : e.status || 'In Planung';
+const gruppen = ([
+  ['themen', 'Thema', THEMEN],
+  ['epochen', 'Epoche', EPOCHEN.map((e) => e.titel)],
+  ['regionen', 'Region', REGIONEN],
+  ['arten', 'Art', ARTEN],
+] as const).map(([id, name, werte]) => ({ id, name, werte: werte.filter((w) => liste.some((e) => (e[id] as string[]).includes(w))) }));
+
+/** „Japan: Vom … zur Weltmacht“ wird zu Titel und Untertitel. */
+const teile = (titel: string) => titel.match(/^(.*?)(?::| [–-]) (.*)$/)?.slice(1) ?? [titel, ''];
+const dauer = (e: Eintrag) => (e.fertig ? `${e.minuten} Min.` : e.status || 'In Planung');
+/** Zeitleiste logarithmisch, damit die letzten Jahrtausende Platz bekommen. */
+const heute = new Date().getFullYear();
+const ort = (jahr: number) => {
+  const wert = (j: number) => Math.log10(heute - j + 100);
+  const [a, b] = [wert(-7_000_000), wert(heute)];
+  return Math.max(0, Math.min(100, (100 * (a - wert(jahr))) / (a - b)));
+};
+const spanne = (e: Eintrag) => (e.von === undefined ? undefined : `left:${ort(e.von)}%;width:${ort(e.bis ?? e.von) - ort(e.von)}%`);
+
+const daten = liste.map((e) => ({
+  id: e.id, fertig: e.fertig, suche: e.suchtext, themen: e.themen, epochen: e.epochen, regionen: e.regionen, arten: e.arten,
+  neu: e.neu, zeit: e.von ?? 99999, az: e.titel, kurz: e.minuten ?? 99999,
+}));
 ---
-<Base reiter="lesen">
-  <h1 class="sprung">Lesetisch: alle Artikel</h1>
-  <div class="tisch">
-    <div class="regal">
-      <input type="search" id="tisch-suche" aria-label="Artikel und Kapitel durchsuchen" placeholder="Artikel und Kapitel durchsuchen" autocomplete="off" />
-      <div class="wahl" role="group" aria-label="Sortierung">
-        <button type="button" data-ordnung="neu" aria-pressed="true">Neueste</button>
-        <button type="button" data-ordnung="alt" aria-pressed="false">Zeitlich</button>
-        <button type="button" data-ordnung="kurz" aria-pressed="false">Kürzeste</button>
+<Base breit>
+  <div class="uebersicht">
+    <h1 class="sprung">Übersicht: alle Artikel</h1>
+    <div class="leiste">
+      <input type="search" id="q" aria-label="Artikel durchsuchen" placeholder="Titel, Thema, Kapitel, Stichwort …" autocomplete="off" />
+      <select id="sort" aria-label="Sortierung">
+        <option value="neu">Neueste zuerst</option>
+        <option value="zeit">Nach Zeit</option>
+        <option value="az">A bis Z</option>
+        <option value="kurz">Kürzeste zuerst</option>
+      </select>
+      <button type="button" class="fknopf" id="fknopf" aria-controls="filter" aria-expanded="false">Filter ▾</button>
+      <div class="ansicht" role="group" aria-label="Ansicht">
+        <button type="button" data-sicht="karten" aria-pressed="true">Karten</button>
+        <button type="button" data-sicht="liste" aria-pressed="false">Liste</button>
+        <button type="button" data-sicht="tisch" aria-pressed="false">Lesetisch</button>
       </div>
-      <ul>
-        {liste.map((e, i) => (
-          <li data-id={e.id} data-geplant={e.fertig ? undefined : ''} hidden={!e.fertig}
-            data-neu={i} data-alt={e.von ?? 99999} data-kurz={e.minuten ?? 99999} data-suche={e.suchtext}>
-            <a href={e.link} data-farbe={e.farbe} aria-current={i === 0 ? 'true' : undefined}>
-              <span class="marke" aria-hidden="true" />
-              <span><b>{e.titel}</b><small>{zeile(e)}</small></span>
-            </a>
+    </div>
+
+    <div class="filterfeld" id="filter" hidden>
+      {gruppen.map((g) => (
+        <div class="gruppe" role="group" aria-label={g.name}>
+          <span>{g.name}</span>
+          <div class="chips">
+            {g.werte.map((w) => <button type="button" data-gruppe={g.id} data-wert={w} aria-pressed="false">{w} <small></small></button>)}
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <div class="stand">
+      <p id="zahl" role="status"></p>
+      <span class="chips" id="aktiv"></span>
+      <button type="button" id="leeren" hidden>Filter zurücksetzen</button>
+      <label class="haken"><input type="checkbox" id="geplante" /> Geplante Artikel zeigen</label>
+    </div>
+    <p class="leer" id="nichts" hidden>Dazu gibt es noch keinen Artikel.</p>
+
+    <ul class="kacheln" data-ansicht="karten">
+      {liste.map((e) => (
+        <li class="kachel" data-id={e.id} data-farbe={e.farbe} data-geplant={e.fertig ? undefined : ''} hidden={!e.fertig}>
+          <h2><a href={e.link}>{teile(e.titel)[0]}<span class="unter">{teile(e.titel)[1]}</span></a></h2>
+          <p>{e.text}</p>
+          <div class="marken">{e.themen.map((t) => <button type="button" data-gruppe="themen" data-wert={t}>{t}</button>)}</div>
+          <p class="angaben"><span>{e.zeit}</span><span>{dauer(e)}</span></p>
+          {spanne(e) && <span class="spanne" aria-hidden="true"><i style={spanne(e)} /></span>}
+        </li>
+      ))}
+    </ul>
+
+    <div class="tabelle" data-ansicht="liste" hidden>
+      <table>
+        <thead>
+          <tr>
+            <th><button type="button" data-spalte="az">Titel</button></th>
+            <th><button type="button" data-spalte="zeit">Zeitraum</button></th>
+            <th class="weg"></th>
+            <th class="weg">Themen</th>
+            <th><button type="button" data-spalte="kurz">Dauer</button></th>
+          </tr>
+        </thead>
+        <tbody>
+          {liste.map((e) => (
+            <tr data-id={e.id} data-farbe={e.farbe} hidden={!e.fertig}>
+              <td><a href={e.link}>{teile(e.titel)[0]}<span class="unter">{teile(e.titel)[1]}</span></a></td>
+              <td>{e.zeit}</td>
+              <td class="weg">{spanne(e) && <span class="spanne" aria-hidden="true"><i style={spanne(e)} /></span>}</td>
+              <td class="weg"><div class="marken">{e.themen.map((t) => <button type="button" data-gruppe="themen" data-wert={t}>{t}</button>)}</div></td>
+              <td>{dauer(e)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="tisch" data-ansicht="tisch" hidden>
+      <ul class="regal">
+        {liste.map((e) => (
+          <li data-id={e.id} data-farbe={e.farbe} hidden={!e.fertig}>
+            <a href={e.link}>{teile(e.titel)[0]} <small>· {dauer(e)}</small></a>
           </li>
         ))}
       </ul>
-      <p class="leer" id="nichts" hidden>Dazu gibt es noch keinen Artikel.</p>
-      <label class="haken"><input type="checkbox" id="geplante" /> Geplante Artikel zeigen</label>
-    </div>
-
-    <div class="vorschau">
-      {liste.map((e, i) => (
-        <section data-vorschau={e.id} data-farbe={e.farbe} hidden={i !== 0}>
-          <div class="blatt">
-            <p class="wann">{e.zeit}</p>
-            <h2>{e.titel}</h2>
-            {e.text && <p class="kurztext">{e.text}</p>}
+      <div class="vorschau">
+        {liste.map((e) => (
+          <section data-vorschau={e.id} data-farbe={e.farbe} hidden>
+            <small>{e.zeit}</small>
+            <h2>{teile(e.titel)[0]}<span class="unter">{teile(e.titel)[1]}</span></h2>
+            <p>{e.text}</p>
             <p class="knoepfe">
-              {e.fertig
-                ? <a class="knopf" href={e.link}>Lesen, {e.minuten} Min.</a>
-                : <a class="knopf" href={e.link}>Worum soll es gehen?</a>}
+              <a class="knopf" href={e.link}>{e.fertig ? `Lesen, ${e.minuten} Min.` : 'Worum soll es gehen?'}</a>
               {e.hoerminuten && <a class="knopf zweit" href={`${e.link}#anhoeren`}>▶ Hören, {e.hoerminuten} Min.</a>}
               {!e.fertig && <span>Noch nicht erschienen.</span>}
             </p>
-          </div>
-          {e.kapitel.length > 0 && (
-            <div class="inhalt">
-              <h3>Direkt ins Kapitel</h3>
-              <ol>
-                {e.kapitel.map((k) => <li><a href={k.href}><span>{k.nr}</span><span set:html={k.titel} /></a></li>)}
-              </ol>
-            </div>
-          )}
-        </section>
-      ))}
+            {e.kapitel.length > 0 && <ol>{e.kapitel.map((k) => <li><span>{k.nr}</span><a href={k.href} set:html={k.titel} /></li>)}</ol>}
+          </section>
+        ))}
+      </div>
     </div>
   </div>
 
+  <script type="application/json" id="daten" set:html={JSON.stringify(daten).replaceAll('<', '\\u003c')} />
   <script>
-    const regal = document.querySelector<HTMLElement>('.regal')!;
-    const liste = regal.querySelector('ul')!;
-    const zeilen = [...liste.children] as HTMLElement[];
-    const suche = document.querySelector<HTMLInputElement>('#tisch-suche')!;
-    const geplante = document.querySelector<HTMLInputElement>('#geplante')!;
-    const knoepfe = [...regal.querySelectorAll<HTMLButtonElement>('[data-ordnung]')];
-    const stand = JSON.parse(sessionStorage.getItem('tisch') ?? '{}');
-    let ordnung: string = stand.ordnung ?? 'neu';
-    let wahl: string = stand.wahl ?? zeilen[0]?.dataset.id ?? '';
+    type Gruppe = 'themen' | 'epochen' | 'regionen' | 'arten';
+    type Sortierung = 'neu' | 'zeit' | 'az' | 'kurz';
+    type Artikel = Record<Gruppe, string[]> & { id: string; fertig: boolean; suche: string; neu: number; zeit: number; az: string; kurz: number };
+
+    const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!;
+    const $$ = <T extends HTMLElement = HTMLElement>(s: string) => [...document.querySelectorAll<T>(s)];
+    const artikel: Artikel[] = JSON.parse($('#daten').textContent!);
+    const suche = $<HTMLInputElement>('#q');
+    const sortierung = $<HTMLSelectElement>('#sort');
+    const geplante = $<HTMLInputElement>('#geplante');
+    const chips = $$<HTMLButtonElement>('#filter [data-gruppe]');
+
+    // Filter gelten für den Besuch, die Ansicht merkt sich der Browser dauerhaft.
+    const stand = JSON.parse(sessionStorage.getItem('uebersicht') ?? '{}');
+    const wahl: Record<Gruppe, Set<string>> = { themen: new Set(stand.themen), epochen: new Set(stand.epochen), regionen: new Set(stand.regionen), arten: new Set(stand.arten) };
+    let sicht = localStorage.getItem('ansicht') ?? 'karten';
+    let offen: boolean = stand.offen ?? false;
+    let umgekehrt: boolean = stand.umgekehrt ?? false;
+    let gewaehlt: string = stand.gewaehlt ?? '';
+    suche.value = stand.q ?? '';
+    sortierung.value = stand.sort ?? 'neu';
     geplante.checked = !!stand.geplante;
 
-    function zeigen() {
-      const worte = suche.value.toLowerCase().split(/\s+/).filter(Boolean);
-      for (const z of zeilen) z.hidden = (z.hasAttribute('data-geplant') && !geplante.checked) || !worte.every((w) => z.dataset.suche!.includes(w));
-      liste.append(...zeilen.sort((a, b) => Number(a.dataset[ordnung]) - Number(b.dataset[ordnung]) || Number(a.dataset.neu) - Number(b.dataset.neu)));
-      knoepfe.forEach((k) => k.setAttribute('aria-pressed', String(k.dataset.ordnung === ordnung)));
-      const sichtbar = zeilen.filter((z) => !z.hidden);
-      document.querySelector<HTMLElement>('#nichts')!.hidden = sichtbar.length > 0;
-      const offen = (sichtbar.find((z) => z.dataset.id === wahl) ?? sichtbar[0])?.dataset.id;
-      for (const z of zeilen) z.firstElementChild!.toggleAttribute('aria-current', z.dataset.id === offen);
-      // Bleibt nichts übrig, steht die letzte Vorschau weiter da.
-      if (offen) document.querySelectorAll<HTMLElement>('[data-vorschau]').forEach((v) => (v.hidden = v.dataset.vorschau !== offen));
-      sessionStorage.setItem('tisch', JSON.stringify({ ordnung, wahl, geplante: geplante.checked }));
+    function passt(a: Artikel, ohne?: Gruppe) {
+      if (!a.fertig && !geplante.checked) return false;
+      if (!suche.value.toLowerCase().split(/\s+/).filter(Boolean).every((w) => a.suche.includes(w))) return false;
+      return (Object.keys(wahl) as Gruppe[]).every((g) => g === ohne || !wahl[g].size || a[g].some((w) => wahl[g].has(w)));
     }
 
-    liste.addEventListener('click', (e) => {
-      const z = (e.target as Element).closest('li');
-      // Mit Zusatztaste öffnet der Link wie gewohnt den Artikel.
-      if (!z || e.metaKey || e.ctrlKey || e.shiftKey) return;
-      e.preventDefault();
-      wahl = z.dataset.id!;
+    function zeigen() {
+      const s = sortierung.value as Sortierung;
+      const treffer = artikel.filter((a) => passt(a));
+      treffer.sort((a, b) => (s === 'az' ? a.az.localeCompare(b.az, 'de') : s === 'neu' ? b.neu - a.neu : a[s] - b[s]) || a.az.localeCompare(b.az, 'de'));
+      if (umgekehrt) treffer.reverse();
+      const ids = treffer.map((a) => a.id);
+      if (!ids.includes(gewaehlt)) gewaehlt = ids[0] ?? '';
+
+      for (const behaelter of $$('.kacheln, .tabelle tbody, .regal')) {
+        const zeilen = [...behaelter.children] as HTMLElement[];
+        for (const z of zeilen) z.hidden = !ids.includes(z.dataset.id!);
+        behaelter.append(...zeilen.sort((a, b) => ids.indexOf(a.dataset.id!) - ids.indexOf(b.dataset.id!)));
+      }
+      for (const a of $$('.regal a')) a.toggleAttribute('aria-current', a.parentElement!.dataset.id === gewaehlt);
+      for (const v of $$('[data-vorschau]')) v.hidden = v.dataset.vorschau !== gewaehlt;
+      for (const a of $$('[data-ansicht]')) a.hidden = a.dataset.ansicht !== sicht || !ids.length;
+      for (const k of $$('[data-sicht]')) k.setAttribute('aria-pressed', String(k.dataset.sicht === sicht));
+      for (const k of $$('[data-spalte]')) {
+        const th = k.parentElement!;
+        if (k.dataset.spalte === s) th.setAttribute('aria-sort', umgekehrt ? 'descending' : 'ascending');
+        else th.removeAttribute('aria-sort');
+      }
+
+      // Die Zahl am Filter zeigt, was ein Klick zusammen mit den anderen Gruppen ergäbe.
+      for (const k of chips) {
+        const g = k.dataset.gruppe as Gruppe;
+        const n = artikel.filter((a) => passt(a, g) && a[g].includes(k.dataset.wert!)).length;
+        const an = wahl[g].has(k.dataset.wert!);
+        k.querySelector('small')!.textContent = String(n);
+        k.setAttribute('aria-pressed', String(an));
+        k.disabled = !n && !an;
+      }
+
+      const marken = (Object.keys(wahl) as Gruppe[]).flatMap((g) => [...wahl[g]].map((w) => ({ g, w })));
+      $('#filter').hidden = !offen;
+      $('#fknopf').textContent = `Filter${marken.length ? ` (${marken.length})` : ''} ${offen ? '▴' : '▾'}`;
+      $('#fknopf').setAttribute('aria-expanded', String(offen));
+      $('#aktiv').replaceChildren(...(offen ? [] : marken).map(({ g, w }) => {
+        const k = document.createElement('button');
+        k.type = 'button';
+        k.dataset.gruppe = g;
+        k.dataset.wert = w;
+        k.textContent = `${w} ×`;
+        k.setAttribute('aria-label', `Filter ${w} entfernen`);
+        return k;
+      }));
+      $('#leeren').hidden = !marken.length && !suche.value;
+      $('#zahl').textContent = `${ids.length} Artikel`;
+      $('#nichts').hidden = ids.length > 0;
+
+      sessionStorage.setItem('uebersicht', JSON.stringify({
+        themen: [...wahl.themen], epochen: [...wahl.epochen], regionen: [...wahl.regionen], arten: [...wahl.arten],
+        offen, umgekehrt, gewaehlt, q: suche.value, sort: s, geplante: geplante.checked,
+      }));
+    }
+
+    $('.uebersicht').addEventListener('click', (e) => {
+      const k = (e.target as Element).closest<HTMLElement>('button, .regal a');
+      if (!k) return;
+      const d = k.dataset;
+      if (d.gruppe) {
+        const menge = wahl[d.gruppe as Gruppe];
+        if (!menge.delete(d.wert!)) menge.add(d.wert!);
+      } else if (d.sicht) {
+        sicht = d.sicht;
+        localStorage.setItem('ansicht', sicht);
+      } else if (d.spalte) {
+        umgekehrt = sortierung.value === d.spalte && !umgekehrt;
+        sortierung.value = d.spalte;
+      } else if (k.id === 'fknopf') offen = !offen;
+      else if (k.id === 'leeren') {
+        Object.values(wahl).forEach((m) => m.clear());
+        suche.value = '';
+      } else {
+        // Lesetisch: erst Vorschau, mit Zusatztaste öffnet der Link wie gewohnt.
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        gewaehlt = k.parentElement!.dataset.id!;
+        if (matchMedia('(max-width: 52rem)').matches) requestAnimationFrame(() => $('.vorschau').scrollIntoView({ behavior: 'smooth' }));
+      }
       zeigen();
-      if (matchMedia('(max-width: 52rem)').matches) document.querySelector('.vorschau')!.scrollIntoView({ behavior: 'smooth' });
     });
-    knoepfe.forEach((k) => k.addEventListener('click', () => { ordnung = k.dataset.ordnung!; zeigen(); }));
     suche.addEventListener('input', zeigen);
     geplante.addEventListener('change', zeigen);
+    sortierung.addEventListener('change', () => { umgekehrt = false; zeigen(); });
     zeigen();
     addEventListener('pageshow', zeigen);
   </script>
