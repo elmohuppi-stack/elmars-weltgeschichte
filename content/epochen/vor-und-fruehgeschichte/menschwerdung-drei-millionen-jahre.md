@@ -13,7 +13,7 @@ bis: -3200
 region: ["Welt"]
 related: []
 created: "2026-12-25"
-updated: "2026-12-25"
+updated: "2026-12-26"
 erschienen: 2026-12-25T10:11:03+01:00
 fragen:
   - frage: "Wer erfand die Steinwerkzeuge?"
@@ -162,6 +162,8 @@ Lucy war etwa 1,05 Meter groß. Ihr Gehirn war klein, ihr Gesicht vorspringend, 
 
 Eine weitere sensationelle Entdeckung sind die Fußspuren von Laetoli in Tansania. Sie sind ungefähr 3,6 Millionen Jahre alt und zeigen mehrere Individuen, die über vulkanische Asche gelaufen sind. Die Abdrücke dokumentieren eine Fortbewegung auf zwei Beinen. Die Fußspuren sind deshalb so wertvoll, weil sie nicht erst nachträglich aus Knochen interpretiert werden müssen. Wir sehen unmittelbar die Spuren einer Bewegung. Allerdings bleibt auch hier die Frage, wie genau diese Wesen gingen. Ihr Gang war vermutlich nicht in allen Einzelheiten mit unserem heutigen Gang vergleichbar.
 
+![Abguss eines unvollständigen Skeletts auf einem Metallständer: Teile von Schädel, Rippen, Armen, Becken und einem Bein, die fehlenden Knochen sind durch Draht angedeutet.](/bilder/menschwerdung-lucy.jpg "Lucy als Abguss. Erhalten ist nur ein Teil des Skeletts, doch Becken und Oberschenkel genügen, um auf den aufrechten Gang zu schließen. | Foto: Rama, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cast_of_the_skeleton_of_Lucy_at_MHNG-IMG_1481-white.jpg), [CC BY-SA 3.0 FR](https://creativecommons.org/licenses/by-sa/3.0/fr/deed.de), verkleinert.")
+
 ### **Wie lebte Lucy?**
 
 Das ist eine der Fragen, die uns besonders interessieren sollten. Lucy war weder eine Schimpansin noch eine kleine Frau. Sie war eine Vertreterin einer eigenständigen Menschenart mit einer Mischung aus alten und neuen Eigenschaften. Sie konnte auf dem Boden gehen, aber vermutlich auch gut klettern. Sie ernährte sich wahrscheinlich überwiegend von pflanzlicher Nahrung, ergänzt durch andere Nahrungsquellen. Ihr Lebensraum bestand aus einem Mosaik verschiedener Landschaften.
@@ -239,6 +241,8 @@ Sein Gehirnvolumen variierte im Laufe der Evolution und lag grob zwischen 600 un
 
 Vor ungefähr 1,8 Millionen Jahren finden wir Homo-Fossilien außerhalb Afrikas. Besonders spektakulär sind die Funde von Dmanisi in Georgien. Dort wurden mehrere Schädel und Skelette entdeckt, die ungefähr 1,8 Millionen Jahre alt sind. Sie zeigen eine erstaunliche Vielfalt. Manche Individuen hatten relativ kleine Gehirne, andere deutlich größere. Die Unterschiede sind so ausgeprägt, dass sich die Frage stellt, ob wir es mit einer einzigen Population oder mit mehreren unterschiedlichen Formen zu tun haben.
 
+![Museumsvitrine mit einem fossilen Schädel samt Unterkiefer und einigen Knochen, angeordnet vor dem Umriss eines menschlichen Oberkörpers.](/bilder/menschwerdung-dmanisi.jpg "Schädel D4500 mit dem Unterkiefer D2600 aus Dmanisi, ausgestellt im Georgischen Nationalmuseum: ein kräftiges Gesicht vor einem kleinen Hirnschädel. | Foto: Kober, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dmanisi_hominin_skull_D4500_and_mandible_D2600._National_Museum_of_Georgia.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 Besonders bekannt ist ein Schädel eines alten Individuums, dem fast alle Zähne fehlten. Trotzdem überlebte es noch eine längere Zeit. Das wird häufig als Hinweis auf soziale Fürsorge interpretiert. Ganz sicher lässt sich daraus aber nicht ableiten, wie die Gruppe tatsächlich mit dem alten Individuum umging. Möglicherweise konnte es auch mit zerkleinerter Nahrung überleben. Dmanisi zeigt uns jedenfalls, dass frühe Menschen bereits erstaunlich früh Afrika verließen. Und sie mussten keineswegs schon über ein riesiges Gehirn oder hochentwickelte Werkzeuge verfügen, um das zu schaffen.
 
 ### **Der rätselhafte Homo erectus**
@@ -263,6 +267,8 @@ Eine Gruppe, die abends gemeinsam um ein Feuer sitzt, hat andere Möglichkeiten 
 ### **Die Werkzeuge werden raffinierter**
 
 Homo erectus wird häufig mit der Acheuléen-Kultur verbunden. Besonders charakteristisch sind die Faustkeile. Das sind beidseitig bearbeitete Steingeräte, die oft eine erstaunlich regelmäßige Form besitzen. Sie sind nicht nur einfache abgeschlagene Steine, sondern Produkte einer planvollen Bearbeitung. Die Acheuléen-Technologie existierte über mehr als eine Million Jahre. Das ist bemerkenswert. Es zeigt, dass sich eine einmal entwickelte Technik über gewaltige Zeiträume halten konnte.
+
+![Ein ovaler, beidseitig behauener Faustkeil aus hellem Feuerstein vor schwarzem Hintergrund, mit einem alten Sammlungsetikett.](/bilder/menschwerdung-faustkeil.jpg "Faustkeil aus Saint-Acheul in Nordfrankreich, dem Fundort, nach dem das Acheuléen benannt ist. Er wird auf 500.000 bis 300.000 Jahre datiert, stammt also aus einer späten Phase. Wer ihn schlug, ist nicht bekannt. | Foto: Didier Descouens, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Biface_de_St_Acheul_MHNT.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 Manche Faustkeile sehen einander über große geografische Entfernungen erstaunlich ähnlich. Ob das auf gemeinsame Traditionen, ähnliche praktische Anforderungen oder bestimmte kognitive Fähigkeiten zurückzuführen ist, wird diskutiert. Es gibt übrigens keinen Grund anzunehmen, dass jeder Homo erectus diese Werkzeuge verwendete. In Teilen Asiens finden wir über lange Zeiträume auch andere, einfachere Werkzeugtraditionen.
 
@@ -332,6 +338,8 @@ Die ersten drei Aussagen beschreiben grob die geografischen Entwicklungsschwerpu
 ## **10. Homo sapiens – die Entstehung unserer eigenen Art**
 
 Vor ungefähr 300.000 Jahren tauchen in Afrika Fossilien auf, die bereits Homo sapiens zugeordnet werden. Besonders wichtig sind die Funde von Jebel Irhoud in Marokko. Sie sind ungefähr 300.000 Jahre alt und zeigen eine Kombination moderner und ursprünglicher Merkmale. Das Gesicht wirkt bereits erstaunlich modern. Der Hirnschädel dagegen besitzt noch nicht vollständig die typische rundliche Form des heutigen Menschen. Das ist eine wichtige Beobachtung: Die charakteristischen Merkmale unserer Art entwickelten sich nicht gleichzeitig.
+
+![Abguss eines Schädels mit flachem, langgestrecktem Hirnschädel, kräftigen Überaugenwülsten und einem breiten Gesicht.](/bilder/menschwerdung-jebel-irhoud.jpg "Abguss des Schädels Jebel Irhoud 1 aus Marokko im National Museum of Natural History in Washington. Der Hirnschädel ist noch nicht so rund wie bei heutigen Menschen. | Foto: Jonathan Chen, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jebel_Irhoud-1_NMNH.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 Homo sapiens entstand nicht in einem einzigen evolutionären Augenblick. Die moderne Anatomie bildete sich schrittweise heraus. Die Smithsonian Institution datiert die Existenz unserer Art ebenfalls auf ungefähr 300.000 Jahre vor heute.
 
@@ -425,6 +433,8 @@ Vor etwa 40.000 Jahren finden wir in Europa beeindruckende Kunstwerke. Die Höhl
 ### **Musik und die Geburt der Kunst**
 
 In der Schwäbischen Alb wurden mehrere der ältesten bekannten Musikinstrumente entdeckt. Besonders berühmt ist die Flöte aus dem Geißenklösterle. Sie ist ungefähr 40.000 Jahre alt. Auch die Venusfigurinen dieser Zeit sind bemerkenswert. Die Venus vom Hohle Fels, eine kleine Elfenbeinfigur aus Süddeutschland, ist ungefähr 40.000 Jahre alt und gehört zu den ältesten bekannten figürlichen Darstellungen des Menschen.
+
+![Kleine Frauenfigur aus Elfenbein mit großen Brüsten, breiten Hüften und winzigem Kopfansatz.](/bilder/menschwerdung-venus-hohle-fels.jpg "Die Venus vom Hohle Fels, ausgestellt im Urgeschichtlichen Museum Blaubeuren. Anstelle eines Kopfes hat sie eine kleine Öse; wozu die Figur diente, ist unbekannt. | Foto: Catatine, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venus_of_Hohle_Fels_URMU.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 Was bewegte Menschen dazu, solche Figuren herzustellen? War es Religion? Fruchtbarkeit? Ästhetik? Eine Form der Identität? Oder hatten diese Gegenstände eine ganz andere Funktion? Wir können nur Vermutungen anstellen. Aber eines lässt sich sagen: Der Mensch begann, seine Welt nicht nur praktisch zu bearbeiten, sondern sie auch mit Bedeutungen zu versehen. Und das könnte sehr viel älter sein als die großen Höhlenmalereien Europas.
 
