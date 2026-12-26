@@ -39,6 +39,8 @@ Die Briten bauten eines der größten Bahnnetze der Welt, nach eigenen Interesse
 
 Zwischen Herrschern und Beherrschten lag ein tiefer Graben aus eigenen Vierteln und Clubs ohne Zutritt für Inder. Schulen erreichten nur wenige; am Ende der Kolonialzeit konnten weniger als zwanzig von hundert Menschen lesen.
 
+Auch Britannien veränderte sich. Tee wurde zum Nationalgetränk, Wörter wie Pyjama und Shampoo wanderten ins Englische, und viele Familien lebten vom Dienst in Indien. Seuchen wie die Grippe von 1918 töteten dort Millionen.
+
 ## Die eigenen Waffen
 
 Englische Schulen sollten brave Gehilfen erziehen. Heraus kamen Juristen und Journalisten, die fragten, warum Freiheit und Recht nur für Engländer gelten. 1885 gründeten sie den Nationalkongress. Die Briten hatten durch Inder regiert, und Inder, die ihre Sprache gelernt hatten, begannen, sie damit herauszufordern.

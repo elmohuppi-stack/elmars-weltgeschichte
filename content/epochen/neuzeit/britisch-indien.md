@@ -65,6 +65,10 @@ Am 23. Juni 1757 regnete es bei dem Dorf Plassey in Bengalen. Auf der einen Seit
 
 Clives Auftraggeber war keine Regierung. Es war eine Aktiengesellschaft mit Sitz in London, die Pfeffer und Stoffe handelte. Hundert Jahre später regierte die britische Krone ein Land mit über zweihundert Millionen Menschen. Wie war das möglich, und was bedeutete es für Indien?
 
+Die Gesellschaft war eine eigentümliche Einrichtung. Aktionäre wählten Direktoren, die von London aus Anweisungen gaben, die Monate unterwegs waren. Die Männer vor Ort handelten deshalb oft auf eigene Faust und stellten die Zentrale vor vollendete Tatsachen. Ein Krieg, den die Direktoren nie gewollt hätten, war längst gewonnen oder verloren, wenn ihr Verbot eintraf. Stellen in Indien wurden unter Verwandten und Freunden vergeben, sehr viele Schotten fanden dort ihr Auskommen.
+
+Auch die Gegner der Briten in Europa spielten mit. Im 18. Jahrhundert führten Franzosen und Briten ihre Kriege bis nach Südindien, jeder mit indischen Verbündeten. Der französische Gouverneur Dupleix hatte als Erster vorgeführt, wie man mit wenigen gedrillten Truppen Thronfolger einsetzen konnte. Die Briten lernten von ihm und hatten die stärkere Flotte.
+
 ## Eine Firma mit Armee
 
 Die Ostindien-Kompanie wurde 1600 gegründet. Lange war sie ein Händler unter vielen, geduldet von den Moguln, die von den Fremden Silber für ihre Waren bekamen. Die Kompanie unterhielt Stützpunkte, aus denen Madras, Bombay und Kalkutta wurden. Als das Mogulreich nach 1707 zerfiel, von dem der sechste Teil, [Sultane und Moguln](/artikel/moguln-in-indien/), erzählt, begannen Briten und Franzosen, in den Kämpfen der Nachfolger mitzumischen.
@@ -99,11 +103,15 @@ Die Steuerordnungen hatten Folgen bis ins einzelne Haus. In vielen Gegenden verl
 
 Besonders verhasst war der Indigo. Pflanzer zwangen Bauern in Bengalen mit Vorschüssen und Schlägern, den Farbstoff statt Reis anzubauen. 1859 weigerten sich ganze Dörfer. Ein bengalisches Theaterstück machte den Aufstand berühmt, seine englische Übersetzung brachte den Verleger, einen Missionar, ins Gefängnis. Danach ging der erzwungene Anbau dort zurück.
 
+Wie sah das für ein Dorf aus? Der Mann der Kompanie, der die Steuer festsetzte, kannte oft die Sprache kaum und war auf einheimische Schreiber angewiesen. Diese hatten ihre eigenen Interessen. Wer Einfluss hatte, ließ sein Land niedrig einschätzen, wer keinen hatte, zahlte mehr. Vermessungen und Grundbücher schufen eine Genauigkeit auf dem Papier, die es vorher nicht gegeben hatte. Was früher ein Bündel von Nutzungsrechten war, die mehrere Familien an demselben Feld besaßen, wurde nun einem Eigentümer zugeschrieben. Die anderen verloren, was nirgends aufgeschrieben war. Auch die Wälder wurden später zum Staatsbesitz erklärt, und Völker, die dort gesammelt und gerodet hatten, galten plötzlich als Eindringlinge.
+
 ## Die Weber
 
 Um 1700 war indisches Baumwolltuch ein Welterfolg. Europäische Weber fürchteten die Konkurrenz so sehr, dass England die Einfuhr bedruckter Stoffe verbot. Hundert Jahre später hatte sich das Bild gedreht. Die Maschinen in Lancashire spannen und webten billiger, britische Waren kamen fast zollfrei nach Indien, indische nach Britannien aber nicht.
 
 Städte wie Dhaka, berühmt für hauchfeinen Musselin, verloren einen großen Teil ihrer Bewohner. Die oft erzählte Geschichte, man habe den Webern die Daumen abgehackt, ist nicht belegt. Gegen die Fabrik brauchte es solche Gewalt nicht. Indiens Anteil an der gewerblichen Produktion der Welt sank im 18. und 19. Jahrhundert drastisch, nach gängigen Schätzungen von rund einem Viertel auf wenige Prozent. Ein großer Teil davon erklärt sich allerdings dadurch, dass Europa und Amerika so schnell wuchsen.
+
+Der Kampf gegen grausame Bräuche diente den Herren auch als Rechtfertigung. Ein Volk, das seine Witwen verbrenne, hieß es, brauche Vormundschaft. Die Verbrennungen waren wirklich, sie betrafen freilich eine kleine Minderheit, vor allem in bestimmten Gegenden und Schichten. Ebenso berühmt wurde der Feldzug gegen die „Thugs“, Räuberbanden, die Reisende erdrosselten. Ob es sich um eine religiöse Geheimsekte handelte, wie die Beamten glaubten, ist heute sehr umstritten. Später erklärte ein Gesetz ganze Gemeinschaften zu „kriminellen Stämmen“, deren Mitglieder sich bei der Polizei melden mussten, allein wegen ihrer Geburt.
 
 ## Wissen und Reform
 
@@ -143,6 +151,8 @@ Die Hungersnot von 1876 bis 1878 kostete nach Schätzungen mehr als fünf Millio
 
 Der Historiker Mike Davis hat daraus den Vorwurf der politisch gemachten Katastrophe entwickelt. Andere verweisen darauf, dass Hungersnöte auch vor den Briten furchtbar waren und dass später Hilfsordnungen Wirkung zeigten. Der Ökonom Amartya Sen hat allgemein argumentiert, Hunger entstehe selten allein aus Mangel, sondern daraus, dass Menschen sich Nahrung nicht leisten können, und dass Demokratien mit freier Presse große Hungersnöte verhindern.
 
+Der Krieg gegen den Hunger wurde schließlich geregelt. Nach den großen Katastrophen arbeitete eine Kommission Hilfsordnungen aus, die festlegten, wann öffentliche Arbeiten beginnen und Steuern ausgesetzt werden. Sie wirkten, wo man sie rechtzeitig anwandte, und versagten, wo man sparte oder wo, wie 1943, die Behörden die Lage nicht wahrhaben wollten. Auch Seuchen forderten ungeheure Opfer. Die Pest, die 1896 Bombay erreichte, und die Grippe von 1918 töteten Millionen, die Grippe in Indien mehr als in jedem anderen Land. Die Zwangsmaßnahmen gegen die Pest, mit Hausdurchsuchungen und Untersuchungen durch Soldaten, lösten Empörung und sogar ein Attentat aus.
+
 ## Schienen
 
 Ab 1853 fuhren Züge. Um 1900 besaß Indien eines der größten Eisenbahnnetze der Erde. Die Bahnen verbanden Häfen mit dem Hinterland, brachten Baumwolle hinaus und britische Waren hinein, und sie konnten Truppen rasch verlegen. Private britische Gesellschaften erhielten eine staatlich garantierte Rendite, bezahlt notfalls aus indischen Steuern. Lokomotiven kamen meist aus Britannien, die gut bezahlten Stellen gingen an Europäer.
@@ -164,6 +174,8 @@ Neben den Juristen regten sich andere. Reformer gründeten Gesellschaften, die d
 Die englische Bildung brachte hervor, was ihre Erfinder nicht vorgesehen hatten: Juristen, Lehrer und Journalisten, die die Briten an ihren eigenen Grundsätzen maßen. Wenn Freiheit, Recht und Vertretung für Engländer gelten, warum nicht für Inder? 1885 gründeten sie den Indischen Nationalkongress, anfangs eine höfliche Versammlung, die um mehr Mitsprache bat.
 
 Als die Regierung 1905 Bengalen teilte, wurde daraus Widerstand: Boykott britischer Waren, Freudenfeuer aus englischem Tuch, auch Bomben. 1906 entstand die Muslimliga, weil viele Muslime fürchteten, in einer Mehrheitsherrschaft unterzugehen. 1911 wurde die Teilung zurückgenommen. Wie aus diesen Anfängen die Unabhängigkeit und eine zweite, furchtbare Teilung wurden, erzählt der nächste Teil, [Gandhi und die Teilung](/artikel/freiheit-und-teilung/).
+
+Auch Britannien wurde durch Indien ein anderes Land. Aus der Sprache der Herrschaft wanderten Wörter wie Pyjama, Shampoo, Veranda und Dschungel ins Englische und von dort ins Deutsche. Tee mit Zucker wurde zum Nationalgetränk. Familien lebten über Generationen vom Dienst in Indien, und die Vorstellung, zum Herrschen über andere bestimmt zu sein, saß tief. Der Dichter Rudyard Kipling, in Bombay geboren, gab ihr die Verse und kannte das Land doch besser als die meisten, die sie nachsprachen.
 
 ## Wenige und viele
 
