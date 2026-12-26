@@ -23,7 +23,7 @@ export async function getStaticPaths() {
 const { a, f, auch, davor, danach } = Astro.props;
 const lesbar = istLesbar(a);
 const { html, kapitel, minuten } = lesetext(a);
-const audio = (aufnahmen as Record<string, { datei: string; sekunden: number; text: string }>)[a.id];
+const audio = (aufnahmen as Record<string, { datei: string; sekunden: number; text: string; kapitel?: number[] }>)[a.id];
 const veraltet = audio && audio.text !== textKennung(a.data.title, a.body ?? '');
 const eigeneSeite = f.link.startsWith('/thema/');
 ---
@@ -39,17 +39,7 @@ const eigeneSeite = f.link.startsWith('/thema/');
       {a.data.summary && <p class="vorspann">{a.data.summary}</p>}
       <span hidden data-pagefind-filter="epoche">{f.bereich.titel}</span>
 
-      {lesbar && audio && (
-        <figure data-pagefind-ignore id="anhoeren">
-          <audio controls preload="none" src={`/audio/${audio.datei}`}></audio>
-          <figcaption>
-            Anhören, {Math.max(1, Math.round(audio.sekunden / 60))} Min., gelesen von einer KI-Stimme.
-            {veraltet && ' Der Text wurde seit der Aufnahme geändert.'}
-          </figcaption>
-        </figure>
-      )}
-
-      {lesbar && !audio && <Vorlesen />}
+      {lesbar && <Vorlesen aufnahme={audio} veraltet={veraltet} />}
 
       {lesbar ? <div class="text" set:html={html} /> : (
         <div class="hinweis">

@@ -151,45 +151,26 @@ Läuft der Build ohne Fehler durch, klappt er in der Regel auch auf dem Server. 
 
 ## Vorlesen und Vertonung
 
-**Die Vertonung mit KI-Stimme ist seit dem 25.12.2026 aus Kostengründen ausgesetzt.** Vorhandene Aufnahmen bleiben online. Artikel ohne Aufnahme liest der Browser der Leser vor, kostenlos und ohne Zutun: den ganzen Artikel oder ab einem Kapitel (`site/src/komponenten/Vorlesen.astro`, Aussprache aus `site/aussprache.json`).
+Artikel mit Aufnahme spielen eine KI-Stimme ab, die übrigen liest die Stimme des Geräts vor. In beiden Fällen lässt sich ab jedem Kapitel beginnen; die Steuerung bleibt am unteren Rand sichtbar (`site/src/komponenten/Vorlesen.astro`).
 
-Die folgende Anleitung gilt nur, wenn Elmar ausdrücklich eine neue Aufnahme beauftragt. Die KI-Stimme ist „Charon“ (Gemini-TTS). Ausgeführt wird das auf Elmars Rechner, nicht beim Deploy:
-
-```bash
-cd site && npm run vertonen
-```
-
-1. Das Skript sucht veröffentlichte Artikel ohne aktuelle Aufnahme. `-- --plan` zeigt sie nur an.
-2. Jeder Abschnitt wird gesprochen, automatisch mitgeschrieben und mit dem Text verglichen. Fehlt etwas, wird er wiederholt; gelingt das nicht, entsteht keine Aufnahme.
-3. Die MP3 wandert auf den Server nach `/var/www/weltgeschichte-audio`, nicht ins Git.
-4. Der Eintrag in `site/src/daten/audio.json` muss committet und gepusht werden, dann erscheint der Player. Die Datei nie von Hand ändern.
-
-### Ablauf für KI-Assistenten
-
-Das geht nur mit Terminalzugriff auf Elmars Mac, nicht in einem reinen Chat im Browser. Nötig sind Netzwerkzugriff, Node ab 22.18, `ffmpeg`, `rsync`, die Google-Anmeldung und der SSH-Zugang `elmarhepp`. Voraussetzungen prüfen:
+Die Stimme ist „Ryan“ von Qwen3-TTS (0.6B). Sie wird ohne laufende Kosten auf Elmars Server erzeugt, in einem Container, der nur für die Aufträge läuft (höchstens 4 Kerne und 8 GB RAM). Gestartet wird auf Elmars Rechner, nicht beim Deploy, und nur auf seinen Auftrag:
 
 ```bash
-gcloud auth application-default print-access-token >/dev/null && echo "Google ok"
-ssh -o BatchMode=yes -o ConnectTimeout=10 elmarhepp true && echo "Server ok"
+cd site && npm run vertonen -- --plan     # was fehlt
+cd site && npm run vertonen               # alles Fehlende beauftragen (oder: -- <slug>)
+cd site && npm run vertonen -- --holen    # fertige Aufnahmen eintragen, Stand anzeigen
 ```
 
-Nach Elmars Auftrag, einen Artikel zu vertonen:
+1. Beauftragt werden veröffentlichte Artikel ohne aktuelle Aufnahme. Ein Artikel braucht grob eine bis zwei Stunden; der Server rechnet auch weiter, wenn der Rechner aus ist. Nach einem Neustart des Servers `npm run vertonen` erneut ausführen.
+2. Der Text wird in Stücken gesprochen, mit Whisper mitgeschrieben und verglichen (`site/scripts/tts/arbeiter.py`). Gelingt ein Stück nach mehreren Versuchen nicht, entsteht keine Aufnahme; `--holen` zeigt die Meldung. Die Prüfgrenzen nicht lockern.
+3. Die MP3 liegt in `/var/www/weltgeschichte-audio`, nicht im Git. Modelle und fertige Stücke liegen in `/srv/weltgeschichte-tts`; bei geänderten Artikeln werden nur die betroffenen Stücke neu gesprochen.
+4. `--holen` trägt die Aufnahmen in `site/src/daten/audio.json` ein (nie von Hand ändern). Nach `npm run build` committen und pushen, dann erscheint der Player.
 
-1. Der Artikel ist freigegeben und steht auf `status: veroeffentlicht`.
-2. `cd site && npm ci`, falls `site/node_modules` fehlt.
-3. `npm run vertonen -- --plan` ausführen und Elmar die Liste zeigen.
-4. `npm run vertonen -- <slug>` ausführen. Eine Zeile mit `✓` heißt: gesprochen, geprüft und hochgeladen. Bei `✗` die Meldung weitergeben, die Prüfgrenzen im Skript nicht lockern.
-5. `npm run build` muss fehlerfrei laufen.
-6. Den Artikel und `site/src/daten/audio.json` committen und pushen.
-7. Nach dem Deploy prüfen, ob der Player auf der Artikelseite die Aufnahme abspielt.
+Nötig sind Node ab 22.18, `rsync` und der SSH-Zugang `elmarhepp`.
 
-Fehlt die Google-Anmeldung, führt Elmar `gcloud auth application-default login` selbst aus.
+### Was gesprochen wird
 
-### Regeln der Vertonung
-
-Ändert sich ein Artikel, werden nur die betroffenen Abschnitte neu gesprochen. Bis dahin weist der Player auf den geänderten Text hin. Eine Probe ohne Veröffentlichung: `npm run vertonen -- --lokal <slug>`.
-
-Vorgelesen werden Titel, Überschriften, Absätze, Listen und Zitate. Tabellen, Bilder, Fußnotenzeichen wie `[1]` und die Quellen bleiben stumm. Wichtiges aus Tabellen gehört deshalb auch in den Text. Abkürzungen und schwierige Namen stehen mit ihrer Aussprache in `site/aussprache.json`.
+Titel, Überschriften, Absätze, Listen und Zitate. Tabellen, Bilder, Fußnotenzeichen wie `[1]` und die Quellen bleiben stumm. Wichtiges aus Tabellen gehört deshalb auch in den Text. Abkürzungen und schwierige Namen stehen mit ihrer Aussprache in `site/aussprache.json`; Zahlen ab 100 schreibt `site/src/lib/zahlen.ts` für die Aufnahme aus.
 
 ## Deployment
 
@@ -214,6 +195,6 @@ Danach auf dem Mac zuerst `git pull` ausführen.
 - Für Artikel nur Dateien unter `content/` ändern, Bilder unter `site/public/bilder/`.
 - `status: veroeffentlicht` nur setzen, wenn Elmar den Text freigegeben hat. In einem Pull Request ist Elmars Merge die Freigabe (siehe [AGENTS.md](AGENTS.md)).
 - Keine Quellen erfinden. Unsichere Angaben unter `# Prüfpunkte` vermerken.
-- `npm run vertonen` nur auf ausdrücklichen Auftrag ausführen, es kostet Geld.
+- `npm run vertonen` nur auf ausdrücklichen Auftrag ausführen, es belegt den Server für Stunden.
 - `Dockerfile`, `docker-compose.yml`, `deploy/` und `.github/` nur auf ausdrücklichen Auftrag ändern.
 - Keine Passwörter, Schlüssel oder privaten Daten in das Repository schreiben.

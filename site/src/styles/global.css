@@ -105,10 +105,15 @@ table { border-collapse: collapse; font: 1rem/1.4 var(--schau); }
 th, td { text-align: left; vertical-align: top; padding: .5rem 1rem .5rem 0; border-bottom: 1px solid var(--linie); }
 .hinweis { background: var(--band); color: #fff; padding: 1.2rem 1.5rem; margin: 2rem 0; font-size: 1.1rem; }
 .hinweis p { margin: .4rem 0; }
-figure { margin: 1.75rem 0; } audio { width: 100%; } figcaption { color: var(--leise); font-size: .92rem; }
+figure { margin: 1.75rem 0; } figcaption { color: var(--leise); font-size: .92rem; }
 .vorlesen p { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.75rem 0 0; }
 .vorlesen .hinweistext { margin: .5rem 0 1.75rem; color: var(--leise); font-size: .92rem; }
 .vorlesen button { font: 650 1rem/1.5 var(--schau); color: var(--text); background: var(--grund); border: 1px solid var(--leise); border-radius: 4px; padding: .5rem 1rem; cursor: pointer; }
+.leiste { position: fixed; inset: auto 0 0 0; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .4rem .75rem; padding: .6rem .75rem calc(.6rem + env(safe-area-inset-bottom)); background: var(--grund); border-top: 2px solid var(--akzent); }
+.leiste[hidden] { display: none; }
+.leiste [data-vorlesen="kapitel"] { flex: 1 0 100%; text-align: center; color: var(--leise); font-size: .85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.leiste audio { flex: 1 1 14rem; max-width: 34rem; height: 2.5rem; }
+.mit-leiste { padding-bottom: 8rem; }
 .ab-hier { font: 600 .92rem/1.5 var(--schau); color: var(--akzent); background: none; border: 0; padding: .4rem 0; cursor: pointer; }
 .ab-hier:hover { text-decoration: underline; }
 .wird-gelesen { background: color-mix(in srgb, var(--akzent) 18%, transparent); box-shadow: 0 0 0 .35rem color-mix(in srgb, var(--akzent) 18%, transparent); }

@@ -1,13 +1,22 @@
 ---
-// Kostenlose Vorlesefunktion des Browsers für Artikel ohne fertige Aufnahme.
+// Aufnahme mit der KI-Stimme, sonst die kostenlose Vorlesefunktion des Browsers. Beide mit Leiste am unteren Rand.
+interface Props { aufnahme?: { datei: string; sekunden: number; kapitel?: number[] }; veraltet?: boolean }
+const { aufnahme, veraltet } = Astro.props;
 ---
-<div class="vorlesen" data-pagefind-ignore hidden>
-  <p>
-    <button type="button" data-vorlesen="alles">▶ Ganzen Artikel vorlesen</button>
-    <button type="button" data-vorlesen="halt" hidden>Pause</button>
-    <button type="button" data-vorlesen="ende" hidden>Beenden</button>
+<div class="vorlesen" id={aufnahme && 'anhoeren'} data-pagefind-ignore data-kapitel={aufnahme && JSON.stringify(aufnahme.kapitel ?? [])} hidden={!aufnahme}>
+  <p><button type="button" data-vorlesen="alles">{aufnahme ? '▶ Ganzen Artikel anhören' : '▶ Ganzen Artikel vorlesen'}</button></p>
+  <p class="hinweistext" role="status">
+    {aufnahme
+      ? `${Math.max(1, Math.round(aufnahme.sekunden / 60))} Min., gelesen von einer KI-Stimme.${veraltet ? ' Der Text wurde seit der Aufnahme geändert.' : ''}`
+      : 'Gelesen von der Stimme deines Geräts. Bei jeder Kapitelüberschrift kannst du auch erst dort beginnen.'}
   </p>
-  <p class="hinweistext" role="status">Gelesen von der Stimme deines Geräts. Bei jeder Kapitelüberschrift kannst du auch erst dort beginnen.</p>
+  <div class="leiste" role="group" aria-label="Vorlesen steuern" hidden>
+    <span data-vorlesen="kapitel"></span>
+    {aufnahme
+      ? <audio controls preload="none" src={`/audio/${aufnahme.datei}`}></audio>
+      : <button type="button" data-vorlesen="halt">Pause</button>}
+    <button type="button" data-vorlesen="ende">Beenden</button>
+  </div>
 </div>
 
 <script>
@@ -15,10 +24,42 @@
 
   const box = document.querySelector<HTMLElement>('.vorlesen');
   const text = document.querySelector<HTMLElement>('.text');
-  if (box && text && 'speechSynthesis' in window) {
+  const element = <T extends HTMLElement>(n: string) => box!.querySelector<T>(`[data-vorlesen="${n}"]`)!;
+  // Kapitel, die vorgelesen werden; die Quellen am Ende bleiben stumm (wie in lib/sprechtext.ts).
+  const ueberschriften = [...(text?.querySelectorAll<HTMLElement>('h2') ?? [])]
+    .filter((h) => !/^(Quellen|Literatur|Anmerkungen|Weiterführende)/i.test(h.textContent!.trim()));
+  const namen = ueberschriften.map((h) => h.textContent!.trim());
+
+  function leiste(offen: boolean) {
+    box!.querySelector<HTMLElement>('.leiste')!.hidden = !offen;
+    document.body.classList.toggle('mit-leiste', offen);
+  }
+  function knopf(nach: HTMLElement, beschriftung: string, tu: () => void) {
+    const k = Object.assign(document.createElement('button'), { type: 'button', className: 'ab-hier', textContent: beschriftung });
+    k.addEventListener('click', tu);
+    nach.after(k);
+  }
+
+  if (box && text && box.dataset.kapitel !== undefined) {
+    const audio = box.querySelector('audio')!;
+    const marken: number[] = JSON.parse(box.dataset.kapitel);
+    const spiele = (ab: number) => {
+      leiste(true);
+      // Vor dem ersten Laden nimmt der Browser die Stelle entgegen und springt dorthin, sobald er kann.
+      audio.currentTime = ab;
+      audio.play().catch(() => {});
+    };
+    element('alles').addEventListener('click', () => spiele(0));
+    element('ende').addEventListener('click', () => { audio.pause(); audio.currentTime = 0; leiste(false); });
+    audio.addEventListener('timeupdate', () => {
+      const nr = marken.findLastIndex((m) => m <= audio.currentTime + 0.5);
+      element('kapitel').textContent = namen[nr] ?? '';
+    });
+    // Ältere Aufnahmen kennen ihre Kapitel nicht.
+    if (marken.length === ueberschriften.length) ueberschriften.forEach((h, i) => knopf(h, '▶ Ab hier anhören', () => spiele(marken[i])));
+  } else if (box && text && 'speechSynthesis' in window) {
     const sprecher = window.speechSynthesis;
-    const knopf = (n: string) => box.querySelector<HTMLButtonElement>(`[data-vorlesen="${n}"]`)!;
-    const [alles, halt, ende] = [knopf('alles'), knopf('halt'), knopf('ende')];
+    const [alles, halt, ende] = [element('alles'), element('halt'), element('ende')];
     const hinweis = box.querySelector<HTMLElement>('.hinweistext')!;
     const erklaerung = hinweis.textContent!;
 
@@ -56,7 +97,7 @@
     }
 
     function zustand(z: 'still' | 'laeuft' | 'pause') {
-      halt.hidden = ende.hidden = z === 'still';
+      leiste(z !== 'still');
       halt.textContent = z === 'pause' ? '▶ Weiter' : 'Pause';
     }
 
@@ -80,6 +121,7 @@
       };
       ansage.onerror = () => { if (nr === lauf) scheitern(); };
       markiere(teil.el);
+      element('kapitel').textContent = namen[[...start.values()].findLastIndex((ab) => ab <= stelle)] ?? '';
       sprecher.speak(ansage);
     }
 
@@ -110,9 +152,7 @@
       box!.hidden = false;
       for (const [titel, ab] of start) {
         if (ab === 0) continue; // dafür gibt es den Knopf ganz oben
-        const k = Object.assign(document.createElement('button'), { type: 'button', className: 'ab-hier', textContent: '▶ Ab hier vorlesen' });
-        k.addEventListener('click', () => lies(ab));
-        titel.after(k);
+        knopf(titel, '▶ Ab hier vorlesen', () => lies(ab));
       }
     }
     bereit();

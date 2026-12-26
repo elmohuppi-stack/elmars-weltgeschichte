@@ -1,0 +1,131 @@
+"""Spricht die Aufträge in /w/auftraege nacheinander (Qwen3-TTS, Stimme Ryan) und prüft jedes Stück mit Whisper.
+
+Läuft im Container auf dem Server, gestartet von scripts/vertonen.mjs.
+Ergebnis: MP3 in /audio und Eintrag in /w/fertig, bei Fehlern eine Meldung in /w/fehler.
+"""
+import glob, hashlib, json, os, re, subprocess, wave
+
+from faster_whisper import WhisperModel
+from huggingface_hub import snapshot_download
+
+MODELL = "/w/m/0.6B-CustomVoice"
+RATE = 24000
+VERSUCHE = 5
+MIN_TREUE = 0.9
+MAX_LUECKE = 5  # Wörter am Stück
+
+for o in ("auftraege", "fertig", "fehler", "lager", "m"):
+    os.makedirs(f"/w/{o}", exist_ok=True)
+snapshot_download("Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice", local_dir=MODELL)
+pruefer = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8", cpu_threads=4, download_root="/w/m/whisper")
+
+
+def worte(s):
+    return re.findall(r"[^\W\d_]+", s.lower())
+
+
+def abgleich(soll, ist):
+    """Anteil gemeinsamer Wörter in Reihenfolge und längste Folge fehlender oder fremder Wörter."""
+    a, b = worte(soll), worte(ist)
+    n, m = len(a), len(b)
+    if not n:
+        return 1, m
+    t = [[0] * (m + 1) for _ in range(n + 1)]
+    for i in range(n - 1, -1, -1):
+        for j in range(m - 1, -1, -1):
+            t[i][j] = t[i + 1][j + 1] + 1 if a[i] == b[j] else max(t[i + 1][j], t[i][j + 1])
+    i = j = vi = vj = luecke = 0
+    while i < n and j < m:
+        if a[i] == b[j]:
+            luecke = max(luecke, i - vi, j - vj)
+            i, j = i + 1, j + 1
+            vi, vj = i, j
+        elif t[i + 1][j] >= t[i][j + 1]:
+            i += 1
+        else:
+            j += 1
+    return 2 * t[0][0] / (n + m), max(luecke, n - vi, m - vj)
+
+
+def fehlende_zahlen(soll, ist):
+    ziffern = lambda s: re.findall(r"\d{3,}", re.sub(r"(?<=\d)[.\s](?=\d{3})", "", s))
+    gehoert = ziffern(ist)
+    return [z for z in ziffern(soll) if z not in gehoert]
+
+
+def spreche(t):
+    """Gibt die WAV-Datei eines geprüften Stücks zurück; fertige Stücke kommen aus dem Lager."""
+    datei = f"/w/lager/{hashlib.sha256(t['text'].encode()).hexdigest()[:20]}.wav"
+    if os.path.exists(datei):
+        return datei
+    bestes, meldung = None, ""
+    for versuch in range(VERSUCHE):
+        probe = f"{datei}.{versuch}.wav"
+        lauf = subprocess.run(["/opt/qwen/qwen_tts", "-d", MODELL, "-s", "ryan", "-l", "German", "--int8", "-j", "4",
+                               "--seed", str(42 + versuch), "--text", t["text"], "-o", probe],
+                              capture_output=True, text=True)
+        if lauf.returncode:
+            meldung = lauf.stderr[-300:]
+            continue
+        segmente, _ = pruefer.transcribe(probe, language="de", beam_size=5, condition_on_previous_text=False)
+        ist = " ".join(s.text.strip() for s in segmente)
+        ist = re.sub(r"\s*Untertitel\w*( \w+){0,4},? *\d{0,4}\.?$", "", ist)  # Whisper erfindet das bei Stille
+        treue, luecke = abgleich(t["soll"], ist)
+        kurz = len(worte(t["soll"])) < 20 and luecke <= 2  # ein fremder Name kippt sonst die Quote
+        if (treue >= MIN_TREUE or kurz) and luecke <= MAX_LUECKE:
+            rang = (len(fehlende_zahlen(t["soll"], ist)), -treue)
+            if bestes is None or rang < bestes[0]:
+                bestes = (rang, probe)
+            if not rang[0]:
+                break
+        else:
+            meldung = f"{round(treue * 100)} % Übereinstimmung, {luecke} Wörter am Stück anders\n Soll: {t['soll'][:200]}\n Ist:  {ist[:200]}"
+            print("  verworfen:", meldung, flush=True)
+    if bestes:
+        os.replace(bestes[1], datei)
+    for rest in glob.glob(f"{datei}.*.wav"):
+        os.remove(rest)
+    if not bestes:
+        raise RuntimeError(f"Stück nicht sauber vertont: {meldung}")
+    return datei
+
+
+def vertone(a):
+    pcm, kapitel, nummer = b"", [], 0
+    for i, t in enumerate(a["teile"]):
+        with wave.open(spreche(t)) as w:
+            ton = w.readframes(w.getnframes())
+        if t["kapitel"] != nummer:
+            nummer = t["kapitel"]
+            kapitel.append(round(len(pcm) / 2 / RATE, 1))
+        pcm += ton + bytes(int(t["pause"] * RATE) * 2)
+        print(f"  {a['slug']} {i + 1}/{len(a['teile'])}", flush=True)
+    name = f"{a['slug']}.{hashlib.sha256(pcm).hexdigest()[:8]}.mp3"
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "s16le", "-ar", str(RATE), "-ac", "1", "-i", "pipe:0",
+                    "-af", "loudnorm=I=-18:TP=-2:LRA=11", "-ar", str(RATE), "-codec:a", "libmp3lame", "-b:a", "64k",
+                    "-metadata", f"title={a['titel']}", "-metadata", "artist=Elmars Weltgeschichte (KI-Stimme)",
+                    f"/audio/{name}"], input=pcm, check=True)
+    os.chmod(f"/audio/{name}", 0o644)  # nginx im Container der Website muss die Datei lesen dürfen
+    return {"datei": name, "sekunden": round(len(pcm) / 2 / RATE), "text": a["kennung"], "stimme": "ryan", "kapitel": kapitel}
+
+
+# Nach jedem Artikel neu nachsehen: Währenddessen können Aufträge dazukommen.
+while offen := sorted(glob.glob("/w/auftraege/*.json"), key=os.path.getmtime):
+    pfad = offen[0]
+    with open(pfad) as f:
+        stand = f.read()
+    a = json.loads(stand)
+    print("beginne", a["slug"], flush=True)
+    try:
+        eintrag = vertone(a)
+        with open(f"/w/fertig/{a['slug']}.json", "w") as f:
+            json.dump(eintrag, f)
+        print("✓", a["slug"], eintrag["datei"], flush=True)
+    except Exception as e:
+        with open(f"/w/fehler/{a['slug']}.txt", "w") as f:
+            f.write(str(e))
+        print("✗", a["slug"], e, flush=True)
+    with open(pfad) as f:
+        if f.read() == stand:  # nicht löschen, wenn inzwischen eine neue Fassung kam
+            os.remove(pfad)
+print("Alle Aufträge erledigt.", flush=True)
