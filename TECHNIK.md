@@ -89,6 +89,8 @@ Zwei Artikel mit gleichem `topic`, `edition: "kurz"` und `edition: "lang"` (und 
 
 Reihen über Kulturräume, zuerst Indien. Sie stehen als `KULTUREN` in derselben Datei `site/src/lib/religionen.ts` und funktionieren wie die Religionsreihen, unter `/kulturen/`. Ein `topic` gehört nur zu einer Reihe.
 
+Ebenso funktionieren die Rubriken „Kulturen“ (`KULTUREN`) und „Geschichte denken“ (`DENKEN`, Seiten unter `/geschichte-denken/`).
+
 ### Metadaten
 
 | Feld | Pflicht | Bedeutung |

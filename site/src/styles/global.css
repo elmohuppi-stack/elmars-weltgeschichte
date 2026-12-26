@@ -19,6 +19,7 @@
 [data-epoche="neuzeit"] { --band: #1d456f; --akzent: light-dark(#1d456f, #8dbbe8); }
 [data-epoche="religionen"] { --band: #5b2a5e; --akzent: light-dark(#5b2a5e, #cf9fd2); }
 [data-epoche="kulturen"] { --band: #0f5661; --akzent: light-dark(#0f5661, #79c6d1); }
+[data-epoche="geschichte-denken"] { --band: #3b444a; --akzent: light-dark(#3b444a, #b4bfc6); }
 
 :root[data-thema="light"] { color-scheme: light; }
 :root[data-thema="dark"] { color-scheme: dark; }

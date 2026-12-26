@@ -1,5 +1,5 @@
 /**
- * Rubriken „Religionen“ und „Kulturen“: Reihen als Leseweg. Die Artikel liegen weiter in ihrer
+ * Rubriken „Religionen“, „Kulturen“ und „Geschichte denken“: Reihen als Leseweg. Die Artikel liegen weiter in ihrer
  * Epoche oder unter content/querschnitt/; zur Reihe gehören sie über ihre `topic`-ID.
  */
 import { alleFamilien, artikelLink, istFertig, istKurzfassung, type Artikel } from './artikel';
@@ -125,12 +125,33 @@ export const KULTUREN: Reihe[] = [
   },
 ];
 
+export const DENKEN: Reihe[] = [
+  {
+    slug: 'zivilisationen', titel: 'Gehen Zivilisationen unter?', leittitel: 'Eine alte Idee auf dem Prüfstand',
+    wirkungTitel: 'Die Fälle zum Nachlesen',
+    text: 'Folgen Reiche und Kulturen wiederkehrenden Mustern, und was folgt daraus für unsere Gegenwart?',
+    gruppen: [
+      { titel: 'Die Idee und die Fälle', teile: [
+        { topic: 'die-idee-vom-untergang', titel: 'Die Idee vom Untergang', zeit: '150 v. Chr. – heute', text: 'Von Polybios über Ibn Chaldun zu Spengler und Toynbee.' },
+        { topic: 'wie-reiche-enden', titel: 'Wie Reiche enden', zeit: '476 – 1922', text: 'Rom, Byzanz, Bagdad, die Maya, China und die Osmanen.' },
+      ] },
+      { titel: 'Die Probe und die Gegenwart', teile: [
+        { topic: 'gesetze-des-zerfalls', titel: 'Gibt es Gesetze des Zerfalls?', zeit: 'Forschung', text: 'Tainter, Turchin, Institutionen, Datenreihen und Poppers Einwand.' },
+        { topic: 'westen-im-niedergang', titel: 'Ist der Westen im Niedergang?', zeit: '1793 – heute', text: 'Eine Ausnahme, viele Abgesänge und die Verschiebung nach Asien.' },
+        { topic: 'was-diesmal-anders-ist', titel: 'Was diesmal anders ist', zeit: '1800 – heute', text: 'Industrie, Atomwaffen, Klima und die Frage, ob man gegensteuern kann.' },
+      ] },
+    ],
+    wirkung: ['rom-untergang-europa-lang', 'china', 'osmanen-safawiden-moguln', 'der-westen-erobert-die-welt-1750-1914', 'die-moderne-welt-seit-1945'],
+  },
+];
+
 export const RUBRIKEN = {
   religionen: { slug: 'religionen', titel: 'Religionen', farbe: 'violett', reihen: REIHEN },
   kulturen: { slug: 'kulturen', titel: 'Kulturen', farbe: 'petrol', reihen: KULTUREN },
+  denken: { slug: 'geschichte-denken', titel: 'Geschichte denken', farbe: 'grau', reihen: DENKEN },
 };
-const ALLE = [...REIHEN, ...KULTUREN];
-export const rubrik = (r: Reihe) => (KULTUREN.includes(r) ? RUBRIKEN.kulturen : RUBRIKEN.religionen);
+const ALLE = [...REIHEN, ...KULTUREN, ...DENKEN];
+export const rubrik = (r: Reihe) => (DENKEN.includes(r) ? RUBRIKEN.denken : KULTUREN.includes(r) ? RUBRIKEN.kulturen : RUBRIKEN.religionen);
 
 export const teile = (r: Reihe) => r.gruppen.flatMap((g) => g.teile);
 
