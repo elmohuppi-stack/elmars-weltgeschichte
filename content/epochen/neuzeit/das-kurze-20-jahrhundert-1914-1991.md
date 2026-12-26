@@ -126,6 +126,8 @@ Wie verlor Europa innerhalb weniger Jahrzehnte seine jahrhundertelange globale V
 
 Am Vormittag des 28. Juni 1914 fährt ein offener Wagen durch Sarajevo. Darin sitzen Franz Ferdinand, der Thronfolger Österreich-Ungarns, und seine Frau Sophie. Ein erster Anschlag ist an diesem Morgen bereits gescheitert. Dann biegt der Wagen falsch ab, hält an, um zu wenden, und steht für einen Augenblick vor dem neunzehnjährigen Gavrilo Princip. Zwei Schüsse fallen.
 
+![Farbige Zeichnung: Ein Mann mit Pistole schießt auf ein Paar in einem offenen Wagen.](/bilder/jahrhundert-sarajevo.jpg "Das Attentat von Sarajevo, wie es eine italienische Illustrierte im Juli 1914 zeichnete. | Bild: Achille Beltrame, La Domenica del Corriere, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo-cropped.jpg), gemeinfrei.")
+
 Siebenundsiebzig Jahre später, am Abend des 25. Dezember 1991, wird über dem Kreml in Moskau die rote Fahne mit Hammer und Sichel eingeholt. Michail Gorbatschow hat wenige Minuten zuvor im Fernsehen seinen Rücktritt erklärt. Der Staat, dessen Präsident er war, hört auf zu bestehen, und er endet ohne Krieg mit der Außenwelt und ohne dass jemand die Hauptstadt erobert hätte.
 
 Zwischen diesen beiden Szenen liegen zwei Weltkriege, eine Weltwirtschaftskrise, Revolutionen in Russland und China, der Völkermord an den europäischen Juden, die Atombombe, das Ende der Kolonialreiche, ein jahrzehntelanges Wettrüsten, die Mondlandung und eine Vervielfachung der Weltbevölkerung. Noch nie hatten Menschen einander in solcher Zahl getötet. Noch nie lebten so viele so lange, so gesund und so gut ausgebildet wie am Ende dieser Zeit. Beides gehört zum selben Jahrhundert, und wer nur eines davon erzählt, erzählt es falsch.
@@ -140,11 +142,11 @@ Kalender kennen keine Epochen. Das 20. Jahrhundert begann nach dem Kalender 1901
 
 Hobsbawm teilte es in drei Abschnitte: ein Zeitalter der Katastrophen bis 1945, ein „Goldenes Zeitalter“ des Wirtschaftswachstums bis in die frühen 1970er-Jahre und danach Jahrzehnte neuer Krisen. Diese Gliederung hat sich als äußerst brauchbar erwiesen.
 
-Sie ist trotzdem eine Entscheidung und keine Naturtatsache. Sie stellt den Konflikt zwischen Kapitalismus und Kommunismus in die Mitte, den die Russische Revolution eröffnet und das Ende der Sowjetunion beschließt. Wer das Jahrhundert von Peking aus betrachtet, könnte andere Schnitte wählen, etwa den Sturz des Kaisertums 1911/12 oder den Beginn der Reformen 1978. Aus der Sicht vieler Afrikaner ist die Unabhängigkeit um 1960 wichtiger als 1989. Und wer nach Klima, Energie oder Bevölkerung fragt, findet den tiefsten Einschnitt eher um 1950, als Verbrauch und Emissionen steil zu steigen begannen. Dieser Artikel übernimmt Hobsbawms Rahmen, behält aber im Kopf, dass er andere Geschichten nur teilweise fasst.
+Sie ist trotzdem eine Entscheidung und keine Naturtatsache. Sie stellt den Konflikt zwischen Kapitalismus und Kommunismus in die Mitte, den die Russische Revolution eröffnet und das Ende der Sowjetunion beschließt. Wer das Jahrhundert von Peking aus betrachtet, könnte andere Schnitte wählen, etwa den Sturz des Kaisertums 1911 und 1912 oder den Beginn der Reformen 1978. Aus der Sicht vieler Afrikaner ist die Unabhängigkeit um 1960 wichtiger als 1989. Und wer nach Klima, Energie oder Bevölkerung fragt, findet den tiefsten Einschnitt eher um 1950, als Verbrauch und Emissionen steil zu steigen begannen. Dieser Artikel übernimmt Hobsbawms Rahmen, behält aber im Kopf, dass er andere Geschichten nur teilweise fasst.
 
 Eine zweite Warnung gilt dem Ende. Wer 1914 erzählt, weiß, dass 1945 und 1991 kommen. Die Menschen wussten es nicht. 1928 hielten viele den Frieden für gesichert, 1941 konnte Hitler als der wahrscheinliche Sieger erscheinen, 1960 glaubten nüchterne Ökonomen, die sowjetische Wirtschaft werde die amerikanische einholen, und 1985 rechnete fast niemand damit, dass es die Sowjetunion sechs Jahre später nicht mehr geben würde.
 
-## 1. Die Welt von 1914
+## Die Welt von 1914
 
 ### Europa auf dem Gipfel
 
@@ -162,7 +164,7 @@ China dagegen war geschwächt, von ausländischen Sonderrechten durchlöchert un
 
 ### Die Reiche der Mitte und des Ostens
 
-Vier große Monarchien beherrschten Mittel- und Osteuropa sowie den Vorderen Orient: das Deutsche Reich, Österreich-Ungarn, das Russische Reich und das Osmanische Reich. Sie waren sehr verschieden. Deutschland war eine der modernsten Industrienationen mit Massenparteien und allgemeinem Männerwahlrecht zum Reichstag. Österreich-Ungarn vereinte elf große Sprachgruppen unter einem Herrscher. Russland wuchs wirtschaftlich rasch, blieb aber eine Autokratie mit armer Bauernmehrheit. Das Osmanische Reich hatte in den Balkankriegen 1912/13 fast alle europäischen Besitzungen verloren.
+Vier große Monarchien beherrschten Mittel- und Osteuropa sowie den Vorderen Orient: das Deutsche Reich, Österreich-Ungarn, das Russische Reich und das Osmanische Reich. Sie waren sehr verschieden. Deutschland war eine der modernsten Industrienationen mit Massenparteien und allgemeinem Männerwahlrecht zum Reichstag. Österreich-Ungarn vereinte elf große Sprachgruppen unter einem Herrscher. Russland wuchs wirtschaftlich rasch, blieb aber eine Autokratie mit armer Bauernmehrheit. Das Osmanische Reich hatte in den Balkankriegen von 1912 und 1913 fast alle europäischen Besitzungen verloren.
 
 Keines dieser Reiche war 1914 zum Untergang verurteilt. Alle hatten ernste Probleme, aber auch Verwaltung, Heere, Anhänger und Reformpläne. Zehn Jahre später existierte keines mehr in seiner alten Form. Dazwischen lag der Krieg.
 
@@ -172,11 +174,13 @@ Die meisten Menschen der Welt waren 1914 Bauern. In Indien, China, Russland und 
 
 Die Lebenserwartung bei der Geburt lag selbst in reichen Ländern bei etwa fünfzig Jahren, in vielen Gegenden weit darunter, vor allem weil so viele Kinder starben. Eine Wohnung mit Strom war ein Zeichen des Wohlstands. Frauen durften fast nirgends wählen; zu den Ausnahmen gehörten Neuseeland, Australien, Finnland und Norwegen. Diese Ausgangslage muss man sich merken, um zu ermessen, wie sehr sich die Welt bis 1991 verändern sollte.
 
-## 2. Der große Krieg
+## Der große Krieg
 
 ### Von Sarajevo in den Weltkrieg
 
 Auf das Attentat folgten fünf Wochen Diplomatie, Ultimaten und Mobilmachungen. Wien stellte Serbien, unterstützt von Berlin, am 23. Juli ein Ultimatum, das kaum vollständig anzunehmen war, und erklärte am 28. Juli den Krieg. Russland mobilisierte, Deutschland erklärte Russland und Frankreich den Krieg und marschierte durch das neutrale Belgien, worauf Großbritannien eingriff. Anfang August stand fast ganz Europa unter Waffen.
+
+![Schwarzweißfoto: Soldaten in einem Schützengraben, einer hält Wache, andere schlafen.](/bilder/jahrhundert-somme.jpg "Britische Soldaten in einem Graben an der Somme, 1916. | Foto: Ernest Brooks, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cheshire_Regiment_trench_Somme_1916.jpg), gemeinfrei.")
 
 Über die Verantwortung wird seit über hundert Jahren gestritten. Fritz Fischer sah in den 1960er-Jahren den entscheidenden Antrieb im deutschen Griff nach der Vormacht. Christopher Clark hat in *Die Schlafwandler* die Entscheidungen in Belgrad, Wien, Sankt Petersburg, Paris und London stärker mitgewichtet. Viele Fachleute sehen weiterhin den größten Anteil in Wien und Berlin. Weitgehend einig ist man sich, dass der Krieg nicht zwangsläufig war: Frühere Krisen waren beigelegt worden, und im Juli 1914 trafen einzelne Menschen Entscheidungen, die auch anders hätten ausfallen können.
 
@@ -200,7 +204,7 @@ In Ostafrika führten deutsche und alliierte Truppen einen Bewegungskrieg, desse
 
 Der Krieg reichte bis in die Küchen. Regierungen lenkten Rohstoffe, rationierten Lebensmittel, zensierten Zeitungen und lenkten Arbeitskräfte. Sie nahmen riesige Anleihen auf, und Großbritannien und Frankreich verschuldeten sich bei den Vereinigten Staaten, die damit vom Schuldner zum wichtigsten Gläubiger der Welt wurden. Frauen arbeiteten in Munitionsfabriken, als Schaffnerinnen und in Büros, auf den Höfen ersetzten sie die eingezogenen Männer.
 
-Die britische Seeblockade schnitt Deutschland und Österreich-Ungarn von Einfuhren ab. Der „Steckrübenwinter“ 1916/17 wurde zum Sinnbild des Hungers; an Unterernährung und ihren Folgen starben Hunderttausende. Deutschland antwortete mit dem uneingeschränkten U-Boot-Krieg, der auch neutrale Schiffe traf.
+Die britische Seeblockade schnitt Deutschland und Österreich-Ungarn von Einfuhren ab. Der „Steckrübenwinter“ von 1916 auf 1917 wurde zum Sinnbild des Hungers; an Unterernährung und ihren Folgen starben Hunderttausende. Deutschland antwortete mit dem uneingeschränkten U-Boot-Krieg, der auch neutrale Schiffe traf.
 
 ### Der Völkermord an den Armeniern
 
@@ -220,7 +224,7 @@ Im Frühjahr 1918 versuchte die deutsche Führung mit einer letzten großen Offe
 
 Rund neun bis zehn Millionen Soldaten waren tot, dazu Millionen Zivilisten. Und das Sterben ging weiter: Die Influenza von 1918 bis 1920, fälschlich „Spanische Grippe“ genannt, tötete nach Schätzungen zwischen 20 und 50 Millionen Menschen, womöglich mehr, besonders viele davon in Indien. Truppentransporte und hungergeschwächte Bevölkerungen halfen ihr, sich um die Welt zu verbreiten.
 
-## 3. Revolution in Russland
+## Revolution in Russland
 
 ### Vom Zaren zu Lenin
 
@@ -232,7 +236,7 @@ Ob das ein Volksaufstand oder ein Staatsstreich war, ist seither umstritten. Die
 
 ### Bürgerkrieg und Sowjetunion
 
-Der Friede von Brest-Litowsk im März 1918 kostete Russland Polen, das Baltikum, Finnland und die Ukraine. Dann versank das Land in einem Bürgerkrieg zwischen „Roten“, „Weißen“, Bauernheeren und Nationalbewegungen, in den auch britische, französische, japanische und amerikanische Truppen eingriffen. Beide Seiten verübten Massaker. Die Bolschewiki gründeten die Tscheka als politische Polizei, ließen die Zarenfamilie erschießen und erklärten den „roten Terror“ zum Mittel der Politik. Kämpfe, Seuchen und die Hungersnot von 1921/22 kosteten Millionen Menschen das Leben.
+Der Friede von Brest-Litowsk im März 1918 kostete Russland Polen, das Baltikum, Finnland und die Ukraine. Dann versank das Land in einem Bürgerkrieg zwischen „Roten“, „Weißen“, Bauernheeren und Nationalbewegungen, in den auch britische, französische, japanische und amerikanische Truppen eingriffen. Beide Seiten verübten Massaker. Die Bolschewiki gründeten die Tscheka als politische Polizei, ließen die Zarenfamilie erschießen und erklärten den „roten Terror“ zum Mittel der Politik. Kämpfe, Seuchen und die Hungersnot von 1921 und 1922 kosteten Millionen Menschen das Leben.
 
 Die Roten siegten, weil sie das dicht besiedelte Zentrum hielten, unter Leo Trotzki eine disziplinierte Armee aufbauten und weil ihre Gegner zerstritten waren. Danach lenkte Lenin ein: Die „Neue Ökonomische Politik“ erlaubte Bauern und kleinen Händlern wieder Märkte. Ende 1922 entstand die Union der Sozialistischen Sowjetrepubliken. Sie war formal ein Bund von Nationen mit eigenen Republiken und Sprachen, tatsächlich hielt die Kommunistische Partei alles zusammen. Diese Bauweise sollte fast siebzig Jahre tragen und 1991 die Bruchlinien vorzeichnen.
 
@@ -242,7 +246,7 @@ Die Bolschewiki verstanden ihre Revolution als Anfang einer Weltrevolution. 1919
 
 Für das Bürgertum in Europa und Amerika wurde der Kommunismus zum Schreckbild. Die Angst vor ihm sollte in den folgenden Jahrzehnten viele Menschen dazu bringen, Gewalt von rechts hinzunehmen.
 
-## 4. Das Ende der Imperien und ein überforderter Friede
+## Das Ende der Imperien und ein überforderter Friede
 
 ### Warum fielen mehrere Reiche gleichzeitig?
 
@@ -298,13 +302,13 @@ Japan, eine der Siegermächte, hatte in Paris beantragt, die Gleichheit der Rass
 
 Dennoch war etwas Neues entstanden. Der Völkerbund in Genf war die erste dauerhafte Organisation, die den Frieden weltweit sichern sollte. Er vermittelte in kleineren Konflikten, half Flüchtlingen, bekämpfte Seuchen, Sklaverei und Drogenhandel und schuf Verfahren, auf die später die Vereinten Nationen aufbauten. Sein Grundproblem war, dass er keine eigene Macht besaß. Der US-Senat lehnte den Beitritt ab, Deutschland kam erst 1926 hinzu, die Sowjetunion 1934.
 
-## 5. Die Zwanzigerjahre: Eine Ordnung auf Pump
+## Die Zwanzigerjahre: Eine Ordnung auf Pump
 
 ### Amerika wird zur Vormacht wider Willen
 
 Aus dem Krieg gingen die Vereinigten Staaten als größter Gläubiger, größter Produzent und eine der stärksten Seemächte hervor. New York begann London als Finanzzentrum abzulösen. Zugleich zogen sich die Amerikaner politisch zurück: kein Völkerbund, keine Bündnisse, hohe Zölle und seit 1924 strenge Einwanderungsquoten, die Menschen aus Südost- und Osteuropa stark benachteiligten und Asiaten weitgehend ausschlossen.
 
-Ganz abseits standen sie freilich nicht. 1921/22 begrenzte die Konferenz von Washington die Schlachtflotten der Großmächte und suchte das Gleichgewicht im Pazifik zu ordnen. Und als Deutschland die Reparationen nicht mehr zahlte, waren es amerikanische Experten und Kredite, die einen Ausweg fanden. Der Historiker Adam Tooze hat in *Sintflut* gezeigt, wie sehr die Ordnung dieser Jahre um die amerikanische Macht kreiste, auch wenn diese sich nicht festlegen wollte.
+Ganz abseits standen sie freilich nicht. Um die Jahreswende 1921 auf 1922 begrenzte die Konferenz von Washington die Schlachtflotten der Großmächte und suchte das Gleichgewicht im Pazifik zu ordnen. Und als Deutschland die Reparationen nicht mehr zahlte, waren es amerikanische Experten und Kredite, die einen Ausweg fanden. Der Historiker Adam Tooze hat in *Sintflut* gezeigt, wie sehr die Ordnung dieser Jahre um die amerikanische Macht kreiste, auch wenn diese sich nicht festlegen wollte.
 
 ### Von der Ruhr nach Locarno
 
@@ -336,11 +340,13 @@ Das erste faschistische Regime entstand in einem Siegerstaat. Italien hatte schw
 
 Der Faschismus versprach nationale Größe, Ordnung und die Überwindung des Klassenkampfes in einer „Volksgemeinschaft“. Er feierte Jugend, Tat und Gewalt. Konservative Eliten glaubten, ihn benutzen zu können. Dieses Muster sollte sich wiederholen.
 
-## 6. Die Weltwirtschaftskrise
+## Die Weltwirtschaftskrise
 
 ### Der Absturz
 
 Im Oktober 1929 brachen an der New Yorker Börse die Kurse ein. Der Krach allein erklärt die folgende Katastrophe nicht. Schon zuvor litten die Bauern in aller Welt unter sinkenden Preisen, und viele Banken standen auf schwachen Füßen. Nun zogen amerikanische Geldgeber ihre Kredite ab, Banken brachen zusammen, die Nachfrage fiel, Betriebe entließen Arbeiter, die dann noch weniger kauften.
+
+![Schwarzweißfoto: Eine abgezehrte Frau stützt das Kinn in die Hand, zwei Kinder lehnen sich an sie.](/bilder/jahrhundert-mutter.jpg "Eine Wanderarbeiterin mit ihren Kindern in Kalifornien, 1936. Das Bild wurde zum Gesicht der Krise. | Foto: Dorothea Lange, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg), gemeinfrei.")
 
 Die Regierungen machten vieles schlimmer. Die Bindung an das Gold hinderte Notenbanken daran, ausreichend Geld bereitzustellen, Regierungen kürzten Ausgaben und Löhne, und das amerikanische Zollgesetz von 1930 löste eine Kette von Gegenmaßnahmen aus. Der Welthandel schrumpfte dramatisch; dem Wert nach verlor er bis 1933 rund zwei Drittel. In den USA war etwa jeder Vierte arbeitslos, in Deutschland zählten die Statistiken 1932 rund sechs Millionen Erwerbslose.
 
@@ -356,7 +362,7 @@ Großbritannien löste 1931 das Pfund vom Gold und suchte Schutz im Handel mit d
 
 Die Sowjetunion schien von der Krise unberührt und zog Bewunderer an, die nicht sahen oder nicht sehen wollten, was dort geschah. Und in Deutschland gewann eine Partei Massenzulauf, die versprach, mit allem aufzuräumen.
 
-## 7. Diktaturen und die Krise der Demokratie
+## Diktaturen und die Krise der Demokratie
 
 ### Der Aufstieg Hitlers
 
@@ -378,7 +384,7 @@ Die Ideologie dahinter war ein rassistischer Antisemitismus, der „den Juden“
 
 In der Sowjetunion hatte sich nach Lenins Tod 1924 Josef Stalin gegen Trotzki und alle übrigen Rivalen durchgesetzt. Von 1928 an erzwang er eine zweite Revolution. Fünfjahrespläne sollten in einem Jahrzehnt nachholen, wofür andere ein Jahrhundert gebraucht hatten. Stahlwerke, Staudämme und neue Städte entstanden; die Industrieproduktion wuchs gewaltig.
 
-Den Preis zahlten vor allem die Bauern. Die Zwangskollektivierung nahm ihnen Land und Vieh. Als „Kulaken“ Gebrandmarkte wurden erschossen oder deportiert. Die Ernten brachen ein, der Staat presste dennoch Getreide heraus. In der Hungersnot von 1932/33 starben mehrere Millionen Menschen, die meisten in der Ukraine und in Kasachstan. Die Ukraine nennt die Tragödie Holodomor, Tötung durch Hunger, und wertet sie als Völkermord; viele Staaten haben sich dem angeschlossen. In der Forschung ist umstritten, ob Stalin die Ukrainer als Nation vernichten oder mit dem Hunger den Widerstand der Bauern und der ukrainischen Nationalbewegung brechen wollte. Dass seine Politik den Tod von Millionen wissentlich in Kauf nahm und verschärfte, ist gut belegt.
+Den Preis zahlten vor allem die Bauern. Die Zwangskollektivierung nahm ihnen Land und Vieh. Als „Kulaken“ Gebrandmarkte wurden erschossen oder deportiert. Die Ernten brachen ein, der Staat presste dennoch Getreide heraus. In der Hungersnot von 1932 und 1933 starben mehrere Millionen Menschen, die meisten in der Ukraine und in Kasachstan. Die Ukraine nennt die Tragödie Holodomor, Tötung durch Hunger, und wertet sie als Völkermord; viele Staaten haben sich dem angeschlossen. In der Forschung ist umstritten, ob Stalin die Ukrainer als Nation vernichten oder mit dem Hunger den Widerstand der Bauern und der ukrainischen Nationalbewegung brechen wollte. Dass seine Politik den Tod von Millionen wissentlich in Kauf nahm und verschärfte, ist gut belegt.
 
 1936 begann der Große Terror. In Schauprozessen gestanden alte Revolutionäre unter Folter und Erpressung absurde Verbrechen. Allein 1937 und 1938 wurden rund 700 000 Menschen erschossen, darunter ein großer Teil der Parteiführung und des Offizierskorps, vor allem aber gewöhnliche Bürger und Angehörige nationaler Minderheiten. Millionen durchliefen in diesen Jahrzehnten die Lager des Gulag.
 
@@ -392,7 +398,7 @@ Nationalsozialismus und Stalinismus werden oft unter dem Begriff des Totalitaris
 
 Demokratie überlebte vor allem dort, wo sie älter war oder wo Parteien über die Lager hinweg zusammenarbeiteten: in Großbritannien, Frankreich, den Niederlanden, Belgien, der Schweiz, Skandinavien und der Tschechoslowakei. Der Historiker Mark Mazower hat in *Der dunkle Kontinent* betont, dass der Sieg der liberalen Demokratie in diesem Jahrhundert keineswegs vorgezeichnet war. Faschismus und Kommunismus waren ernsthafte Angebote, denen viele kluge Menschen folgten.
 
-## 8. Der Weg in den zweiten Krieg
+## Der Weg in den zweiten Krieg
 
 ### Japan greift aus
 
@@ -416,7 +422,7 @@ Diese „Appeasement“-Politik gilt seither als Inbegriff der Schwäche. Ihre G
 
 Am 23. August 1939 unterzeichneten die Außenminister Ribbentrop und Molotow in Moskau einen Nichtangriffspakt. Ein geheimes Zusatzprotokoll teilte Osteuropa in Einflussgebiete. Die Welt war fassungslos, Kommunisten in aller Welt stürzten in Verwirrung. Hitler hatte den Rücken frei.
 
-## 9. Der Zweite Weltkrieg
+## Der Zweite Weltkrieg
 
 ### Der Krieg in Europa
 
@@ -428,7 +434,7 @@ Im Frühjahr 1940 eroberte die Wehrmacht Dänemark, Norwegen, die Niederlande, B
 
 Am 22. Juni 1941 überfiel Deutschland die Sowjetunion. Dies war von Anfang an ein anderer Krieg. Die Führung plante, Millionen verhungern zu lassen, um das Heer und Deutschland aus den besetzten Gebieten zu ernähren; politische Funktionäre der Roten Armee sollten erschossen werden, und Verbrechen an Zivilisten wurden weitgehend straffrei gestellt. Von den sowjetischen Soldaten in deutscher Gefangenschaft starben rund drei Millionen an Hunger, Kälte, Seuchen und Erschießungen. Leningrad wurde fast 900 Tage eingeschlossen; mehrere Hunderttausend Einwohner, nach verbreiteten Schätzungen etwa eine Million, starben.
 
-Die ersten Monate brachten der Wehrmacht ungeheure Erfolge, doch im Dezember 1941 wurde sie vor Moskau aufgehalten. Die Sowjetunion hatte Fabriken hinter den Ural verlegt, mobilisierte immer neue Armeen und erhielt umfangreiche Lieferungen aus den USA und Großbritannien. Im Winter 1942/43 wurde die 6. Armee in Stalingrad vernichtet, im Sommer 1943 scheiterte bei Kursk die letzte große deutsche Offensive im Osten.
+Die ersten Monate brachten der Wehrmacht ungeheure Erfolge, doch im Dezember 1941 wurde sie vor Moskau aufgehalten. Die Sowjetunion hatte Fabriken hinter den Ural verlegt, mobilisierte immer neue Armeen und erhielt umfangreiche Lieferungen aus den USA und Großbritannien. Im Winter von 1942 auf 1943 wurde die 6. Armee in Stalingrad vernichtet, im Sommer 1943 scheiterte bei Kursk die letzte große deutsche Offensive im Osten.
 
 Der Krieg gegen Deutschland wurde zum größten Teil an dieser Front entschieden. Dort starben auch die meisten deutschen Soldaten. Die Sowjetunion verlor nach den gängigen Schätzungen etwa 27 Millionen Menschen, Soldaten und Zivilisten.
 
@@ -450,7 +456,7 @@ Der Krieg zehrte die Regierung Chiang Kai-sheks aus: Inflation, Korruption und Z
 
 Auch dieser Krieg wurde mit den Ressourcen der Imperien geführt. Die indische Armee wuchs auf rund zweieinhalb Millionen Freiwillige, die größte Freiwilligenarmee der Geschichte. Afrikaner kämpften in Nordafrika, Italien und Burma; Soldaten aus den französischen Kolonien stellten einen großen Teil der Truppen, die 1944 Südfrankreich befreiten. Rohstoffe wurden oft mit Zwang beschafft.
 
-In Bengalen verhungerten 1943/44 rund drei Millionen Menschen oder starben an den Krankheiten, die dem Hunger folgten. Ursachen waren Ernteschäden, der Verlust der Reiseinfuhren aus Burma, Kriegsinflation, Hortung und eine Politik, die Heer und Industrie bevorzugte und Hilfe zu spät und zu knapp leistete. Wie groß Churchills persönlicher Anteil war, wird heftig diskutiert (zur längeren Geschichte von Hunger und Versorgung siehe die [Geschichte der Lebensmittelversorgung](/artikel/geschichte-der-lebensmittelversorgung/)).
+In Bengalen verhungerten 1943 und 1944 rund drei Millionen Menschen oder starben an den Krankheiten, die dem Hunger folgten. Ursachen waren Ernteschäden, der Verlust der Reiseinfuhren aus Burma, Kriegsinflation, Hortung und eine Politik, die Heer und Industrie bevorzugte und Hilfe zu spät und zu knapp leistete. Wie groß Churchills persönlicher Anteil war, wird heftig diskutiert (zur längeren Geschichte von Hunger und Versorgung siehe die [Geschichte der Lebensmittelversorgung](/artikel/geschichte-der-lebensmittelversorgung/)).
 
 Die Kongresspartei forderte 1942 mit der Kampagne „Quit India“ den sofortigen Abzug der Briten und wurde unterdrückt. Subhas Chandra Bose stellte an der Seite Japans eine indische Nationalarmee auf. In Indonesien und Burma arbeiteten Nationalisten zeitweise mit den Japanern zusammen; in Vietnam, Malaya und den Philippinen entstanden Widerstandsbewegungen, häufig unter kommunistischer Führung. Alle lernten dasselbe: Die alten Herren waren besiegbar, und wer Waffen hatte, konnte Bedingungen stellen.
 
@@ -462,7 +468,7 @@ Der Krieg wurde auch in den Fabriken gewonnen. Die Vereinigten Staaten bauten Sc
 
 Der Luftkrieg traf die Städte. Nach deutschen Angriffen auf Warschau, Rotterdam, London und Coventry legten britische und amerikanische Bomber deutsche Städte in Schutt; in Hamburg 1943 und Dresden 1945 starben jeweils Zehntausende. Die Brandbombenangriffe auf Tokio im März 1945 töteten in einer einzigen Nacht etwa 100 000 Menschen. Die Grenze zwischen Front und Heimat war verschwunden.
 
-## 10. Der Holocaust und andere Massenverbrechen
+## Der Holocaust und andere Massenverbrechen
 
 ### Von der Entrechtung zum Mord
 
@@ -486,11 +492,13 @@ Es gab Gegenwehr. Im Warschauer Ghetto erhoben sich 1943 junge Frauen und Männe
 
 Der Holocaust stellt die Frage nach dem 19. Jahrhundert neu, das an Fortschritt durch Bildung und Wissenschaft geglaubt hatte. Er geschah in und durch eine der gebildetsten Gesellschaften der Welt, mit moderner Verwaltung, Eisenbahn und Chemie. Zivilisation im technischen Sinn schützt nicht vor Barbarei.
 
-## 11. 1945: Trümmer, Bombe, neue Ordnung
+## 1945: Trümmer, Bombe, neue Ordnung
 
 ### Das Ende in Europa
 
 1944 landeten die Westmächte in der Normandie, die Rote Armee zerschlug eine ganze deutsche Heeresgruppe und stieß bis an die Weichsel vor. Das Attentat auf Hitler am 20. Juli scheiterte. Die letzten Kriegsmonate waren die verlustreichsten: Das Regime kämpfte weiter, trieb Häftlinge auf Todesmärsche und ließ eigene Deserteure aufhängen. Am 30. April 1945 nahm sich Hitler in Berlin das Leben, am 8. Mai trat die bedingungslose Kapitulation in Kraft. Für die Verfolgten und Besetzten war es die Befreiung, für viele Deutsche zunächst vor allem Niederlage und Zusammenbruch.
+
+![Foto: Drei ältere Männer sitzen nebeneinander, dahinter stehen Offiziere.](/bilder/jahrhundert-jalta.jpg "Churchill, Roosevelt und Stalin in Jalta, Februar 1945. | Foto: US Army Signal Corps, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yalta_summit_1945_with_Churchill,_Roosevelt,_Stalin.jpg), gemeinfrei.")
 
 ### Die Atombombe
 
@@ -518,7 +526,7 @@ Im Juni 1945 wurde in San Francisco die Charta der Vereinten Nationen unterzeich
 
 Schon 1944 hatte die Konferenz von Bretton Woods eine neue Währungsordnung entworfen: feste, aber anpassbare Wechselkurse, der Dollar an Gold gebunden, dazu der Internationale Währungsfonds und die Weltbank. Die Lehre aus den 1930er-Jahren lautete, dass Zusammenbruch des Handels und Währungskriege den politischen Extremismus nähren. 1947 folgte das Zollabkommen GATT. Die wirtschaftliche Führung war nun eindeutig amerikanisch.
 
-## 12. Der Kalte Krieg beginnt
+## Der Kalte Krieg beginnt
 
 ### Zwei Sieger
 
@@ -548,7 +556,7 @@ Nach Stalins Tod 1953 schien Bewegung möglich. Im Juni 1953 erhoben sich Arbeit
 
 Der Westen protestierte und griff nicht ein. Die Teilung wurde hingenommen, weil die Alternative ein Atomkrieg gewesen wäre. Auch im Westen hatte die Freiheit Grenzen: In Spanien und Portugal regierten Diktaturen, Griechenland erlebte 1967 bis 1974 eine Militärherrschaft, und in den USA verfolgte die Ära McCarthy tatsächliche und vermeintliche Kommunisten.
 
-## 13. Asien wird neu geordnet
+## Asien wird neu geordnet
 
 ### Indien: Freiheit und Teilung
 
@@ -576,7 +584,7 @@ Rund drei Millionen Menschen oder mehr waren tot, das Land war verwüstet. Weltp
 
 Unter amerikanischer Besatzung erhielt Japan eine Verfassung, die dem Krieg als Mittel der Politik abschwor, dazu Bodenreform, Frauenwahlrecht und Gewerkschaften. Gestützt auf den Schutz der USA, niedrige Rüstungsausgaben, hohe Sparquoten, gut ausgebildete Arbeitskräfte und eine lenkende Wirtschaftsbürokratie stieg das Land in gut zwei Jahrzehnten zu einer der größten Industriemächte der Welt auf. Die Auseinandersetzung mit den Kriegsverbrechen blieb ein Streit, der die Beziehungen zu China und Korea belastet (ausführlich in der [Geschichte Japans](/artikel/japan/)).
 
-## 14. Das Ende der Kolonialreiche
+## Das Ende der Kolonialreiche
 
 ### Eine Welle
 
@@ -616,7 +624,7 @@ Die neuen Staaten erbten Grenzen, die Europäer gezogen hatten, Volkswirtschafte
 
 1961 gründeten Tito, Nehru, Nasser und andere in Belgrad die Bewegung der Blockfreien. Sie wollten sich keinem der beiden Lager anschließen. Die Praxis war oft weniger neutral, viele Mitglieder neigten zur einen oder anderen Seite. Dennoch veränderte die „Dritte Welt“, wie man damals sagte, die Tagesordnung. In den 1970er-Jahren forderte sie in den Vereinten Nationen eine „Neue Weltwirtschaftsordnung“ mit gerechteren Rohstoffpreisen und Zugang zu Technik. Durchsetzen konnte sie wenig.
 
-## 15. Gleichgewicht des Schreckens und Stellvertreterkriege
+## Gleichgewicht des Schreckens und Stellvertreterkriege
 
 ### Die Logik der Bombe
 
@@ -642,11 +650,11 @@ Im Nachbarland Kambodscha errichteten die Roten Khmer unter Pol Pot nach 1975 ei
 
 Lateinamerika galt den USA als eigener Hinterhof. 1954 half die CIA, die gewählte Regierung Guatemalas zu stürzen, 1964 begrüßte Washington den Militärputsch in Brasilien, 1965 landeten US-Truppen in der Dominikanischen Republik. 1973 stürzte das chilenische Militär den sozialistischen Präsidenten Salvador Allende, dessen Regierung die USA zuvor wirtschaftlich und verdeckt bekämpft hatten. Unter Augusto Pinochet und in den Militärdiktaturen Argentiniens und Uruguays wurden Zehntausende gefoltert, ermordet oder zum „Verschwinden“ gebracht. In Mittelamerika tobten noch in den 1980er-Jahren Bürgerkriege.
 
-Ähnlich brutal waren andere Schauplätze. In Indonesien wurden 1965/66 nach einem angeblichen kommunistischen Putschversuch vermutlich eine halbe Million Menschen oder mehr ermordet, mit Billigung westlicher Regierungen. In Angola standen sich nach 1975 Parteien gegenüber, die von Kuba und der Sowjetunion beziehungsweise von den USA und Südafrika unterstützt wurden. Am Horn von Afrika wechselten die Großmächte sogar ihre Verbündeten.
+Ähnlich brutal waren andere Schauplätze. In Indonesien wurden 1965 und 1966 nach einem angeblichen kommunistischen Putschversuch vermutlich eine halbe Million Menschen oder mehr ermordet, mit Billigung westlicher Regierungen. In Angola standen sich nach 1975 Parteien gegenüber, die von Kuba und der Sowjetunion beziehungsweise von den USA und Südafrika unterstützt wurden. Am Horn von Afrika wechselten die Großmächte sogar ihre Verbündeten.
 
 Der Begriff „Stellvertreterkrieg“ ist dabei mit Vorsicht zu benutzen. Die meisten dieser Konflikte hatten örtliche Ursachen: Landfragen, nationale Befreiung, ethnische und religiöse Gegensätze, Kämpfe um die Macht. Die Konfliktparteien waren keine Marionetten, oft benutzten sie die Großmächte ebenso wie umgekehrt. Aber Waffen und Geld von außen machten die Kriege länger und tödlicher.
 
-## 16. Das Goldene Zeitalter und der Wandel der Gesellschaft
+## Das Goldene Zeitalter und der Wandel der Gesellschaft
 
 ### Der große Boom
 
@@ -660,7 +668,7 @@ Auch die sozialistischen Länder wuchsen in diesen Jahren kräftig, bauten Wohnu
 
 Von rund 2,5 Milliarden im Jahr 1950 stieg die Weltbevölkerung auf etwa 5,4 Milliarden 1991. Ursache war vor allem, dass weniger Menschen früh starben: Impfungen, Antibiotika, sauberes Wasser, Insektenbekämpfung und bessere Ernährung ließen die Lebenserwartung weltweit von unter fünfzig auf gut sechzig Jahre steigen. 1980 erklärte die Weltgesundheitsorganisation die Pocken für ausgerottet, ein Erfolg, an dem beide Blöcke mitgewirkt hatten.
 
-Die befürchtete allgemeine Hungerkatastrophe blieb aus. Die „Grüne Revolution“ mit neuen Getreidesorten, Dünger und Bewässerung vervielfachte die Erträge in Mexiko, Indien und anderen Ländern. Hunger gab es weiter, etwa in Bangladesch 1974 oder in Äthiopien 1984/85, doch er war meist mit Krieg, Armut und politischem Versagen verbunden.
+Die befürchtete allgemeine Hungerkatastrophe blieb aus. Die „Grüne Revolution“ mit neuen Getreidesorten, Dünger und Bewässerung vervielfachte die Erträge in Mexiko, Indien und anderen Ländern. Hunger gab es weiter, etwa in Bangladesch 1974 oder in Äthiopien 1984 und 1985, doch er war meist mit Krieg, Armut und politischem Versagen verbunden.
 
 ### Vom Dorf in die Stadt
 
@@ -690,7 +698,7 @@ Auch die großen weltlichen Ideologien verloren an Kraft. Der Glaube an eine pla
 
 1962 warnte Rachel Carson in *Der stumme Frühling* vor den Folgen der Pflanzenschutzgifte. 1972 erschien der Bericht *Die Grenzen des Wachstums* an den Club of Rome, und in Stockholm tagte die erste Umweltkonferenz der Vereinten Nationen. Verschmutzte Flüsse, saurer Regen, das Ozonloch, der Unfall im Kernkraftwerk Tschernobyl 1986 und das Austrocknen des Aralsees zeigten, dass Kapitalismus wie Sozialismus die Natur schwer belasteten. 1988 wurde der Weltklimarat gegründet. Die Frage, wie viel die Erde aushält, gehörte nicht zum Kalten Krieg und sollte ihn überdauern.
 
-## 17. Europa sucht eine neue Rolle
+## Europa sucht eine neue Rolle
 
 ### Aus Feinden werden Partner
 
@@ -706,7 +714,7 @@ Der Kontinent, der 1914 die Welt beherrscht hatte, fand damit eine neue Rolle. E
 
 Zu diesem anderen Europa gehörte auch eine neue Art, sich zu erinnern. Erst allmählich, verstärkt seit den 1960er-Jahren, rückte der Holocaust ins Zentrum des öffentlichen Gedächtnisses. 1970 kniete Bundeskanzler Willy Brandt vor dem Denkmal für die Helden des Warschauer Ghettos. 1985 nannte Bundespräsident Richard von Weizsäcker den 8. Mai einen Tag der Befreiung. Die Auseinandersetzung mit den Verbrechen in den Kolonien begann in den meisten Ländern noch später.
 
-## 18. Krisen und Umbrüche der 1970er und 1980er Jahre
+## Krisen und Umbrüche der 1970er und 1980er Jahre
 
 ### Öl, Dollar, Inflation
 
@@ -734,11 +742,13 @@ Ende der 1970er-Jahre verhärtete sich das Klima erneut. Die NATO beschloss 1979
 
 Im August 1980 streikten die Werftarbeiter in Danzig und erzwangen die erste unabhängige Gewerkschaft im Ostblock. Solidarność unter Lech Wałęsa zählte bald rund zehn Millionen Mitglieder. Im Dezember 1981 verhängte General Jaruzelski das Kriegsrecht, die Gewerkschaft wurde verboten. Sie überlebte im Untergrund, gestützt von der katholischen Kirche, und blieb ein Zeichen dafür, dass die Partei die Gesellschaft nicht mehr erreichte.
 
-## 19. 1989 bis 1991: Der Zusammenbruch
+## 1989 bis 1991: Der Zusammenbruch
 
 ### Eine erstarrte Supermacht
 
 Die Sowjetunion der frühen 1980er-Jahre war noch immer eine gewaltige Militärmacht. Ihre Wirtschaft aber wuchs kaum noch. Die Planwirtschaft konnte Stahl und Panzer in Mengen erzeugen, mit Computern, Konsumgütern und Landwirtschaft tat sie sich schwer. Getreide musste importiert werden, der Rüstungsaufwand verschlang einen sehr großen Teil der Wirtschaftsleistung, und der Verfall des Ölpreises 1986 riss ein Loch in die Staatskasse. Alte, kranke Führer folgten rasch aufeinander.
+
+![Foto: Viele Menschen stehen auf einer bunt beschriebenen Mauer vor dem Brandenburger Tor.](/bilder/jahrhundert-mauer.jpg "Auf der Berliner Mauer vor dem Brandenburger Tor, November 1989. | Foto: unbekannt, Reproduktion Lear 21, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg), CC BY-SA 3.0.")
 
 ### Gorbatschow
 
@@ -802,56 +812,6 @@ Nichts von dem, was geschah, war unausweichlich. Zu fast jedem Zeitpunkt gab es 
 
 Als 1991 die rote Fahne über dem Kreml eingeholt wurde, war die Ordnung des kurzen Jahrhunderts zu Ende. Ihre offenen Fragen blieben: die Grenzen in Osteuropa und im Nahen Osten, die Kluft zwischen Arm und Reich, der Aufstieg Asiens, die Atomwaffen und das Klima. Wie es von hier aus weiterging, mit Wirtschaft, Technik und Gesellschaft, soll der geplante Artikel über [die moderne Welt seit 1945](/artikel/die-moderne-welt-seit-1945/) verfolgen.
 
-## Zeittafel
-
-- **1911/12:** Sturz der Qing-Dynastie, Republik China
-- **1914:** Attentat von Sarajevo, Beginn des Ersten Weltkriegs
-- **1915/16:** Völkermord an den Armeniern
-- **1917:** Revolutionen in Russland, Kriegseintritt der USA
-- **1918:** Ende des Ersten Weltkriegs
-- **1919:** Friedenskonferenz in Paris; Amritsar, 4.-Mai-Bewegung
-- **1922:** Gründung der Sowjetunion, Mussolinis Marsch auf Rom
-- **1923:** Vertrag von Lausanne, Republik Türkei, Inflation in Deutschland
-- **1928:** Beginn des ersten Fünfjahresplans
-- **1929:** Beginn der Weltwirtschaftskrise
-- **1931:** Japan besetzt die Mandschurei
-- **1932/33:** Hungersnot in der Sowjetunion
-- **1933:** Hitler Reichskanzler, New Deal
-- **1935/36:** Italien erobert Äthiopien
-- **1936–1939:** Spanischer Bürgerkrieg
-- **1937:** offener Krieg zwischen Japan und China, Massaker von Nanjing
-- **1937/38:** Großer Terror in der Sowjetunion
-- **1938:** Münchner Abkommen, Novemberpogrome
-- **1939:** Hitler-Stalin-Pakt, Überfall auf Polen
-- **1941:** Angriff auf die Sowjetunion und auf Pearl Harbor
-- **1941–1945:** Höhepunkt des Holocaust
-- **1942/43:** Midway und Stalingrad
-- **1945:** Kriegsende, Atombomben, Vereinte Nationen
-- **1947:** Unabhängigkeit und Teilung Indiens, Truman-Doktrin
-- **1948:** Staat Israel, Berlin-Blockade, Menschenrechtserklärung
-- **1949:** NATO, zwei deutsche Staaten, Volksrepublik China
-- **1950–1953:** Koreakrieg
-- **1954:** Dien Bien Phu, Beginn des Algerienkriegs
-- **1955:** Konferenz von Bandung
-- **1956:** Ungarnaufstand, Suezkrise
-- **1957:** Römische Verträge, Unabhängigkeit Ghanas
-- **1958–1962:** „Großer Sprung nach vorn“ und Hungersnot
-- **1960:** „Jahr Afrikas“
-- **1961:** Berliner Mauer, Bewegung der Blockfreien
-- **1962:** Kubakrise, Unabhängigkeit Algeriens
-- **1965–1973:** amerikanischer Krieg in Vietnam mit Bodentruppen
-- **1966:** Beginn der Kulturrevolution
-- **1968:** Prager Frühling, Protestbewegungen
-- **1973:** Putsch in Chile, erste Ölkrise
-- **1975:** Ende des Vietnamkriegs, Schlussakte von Helsinki
-- **1978:** Beginn der Reformen in China
-- **1979:** Islamische Revolution im Iran, sowjetischer Einmarsch in Afghanistan
-- **1980:** Gründung der Solidarność
-- **1985:** Gorbatschow wird Generalsekretär
-- **1989:** Fall der Berliner Mauer, Umbrüche in Mitteleuropa, Niederschlagung der Proteste in Peking
-- **1990:** deutsche Einheit
-- **1991:** Ende der Sowjetunion
-
 # Quellen und weiterführende Literatur
 
 **Gesamtdarstellungen**
@@ -889,4 +849,3 @@ Die Daten und Ereignisse im Text geben überwiegend Handbuchwissen wieder und wu
 - Opferzahlen sind durchweg Schätzungen mit großer Spanne, besonders Influenza, Armenier, Holodomor, Bengalen, Teilung Indiens, Großer Sprung.
 - Kaum behandelt: Kunst, Literatur und Sport; Ozeanien; Kanada; der Sudan, Nigeria (Biafra) und weitere Kriege in Afrika.
 - Karten (Europa 1914, 1920 und 1949, Dekolonisation) fehlen bisher.
-- Eine Kurzfassung fehlt noch.
