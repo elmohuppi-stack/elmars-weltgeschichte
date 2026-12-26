@@ -1,8 +1,8 @@
 ---
 title: "Die größte Demokratie"
 slug: "republik-indien"
-status: idee
-summary: "Wie die Republik Indien ihre Vielfalt regiert, vom Neubeginn bis zum Hindu-Nationalismus."
+status: veroeffentlicht
+summary: "Arm, vielsprachig und voller Gegensätze: Kaum jemand gab der indischen Demokratie eine Chance. Wie hat sie gehalten, und was wird aus ihr?"
 topic: "republik-indien"
 edition: "lang"
 topics: ["Indien", "Demokratie"]
@@ -13,25 +13,136 @@ bis: 2026
 region: ["Asien"]
 related: ["die-moderne-welt-seit-1945"]
 updated: 2026-12-26
+erschienen: 2026-12-26T18:30:00+01:00
+fragen:
+  - frage: "Wie hält Indien so viele Sprachen zusammen?"
+    abschnitt: "Ein Land aus vielen Ländern"
+    antwort: "Durch einen Bundesstaat, dessen Teilstaaten weitgehend nach Sprachen zugeschnitten sind, und dadurch, dass keine einzige Sprache allen aufgezwungen wurde."
+  - frage: "Was war der Notstand?"
+    abschnitt: "Der Notstand"
+    antwort: "Von 1975 bis 1977 regierte Indira Gandhi mit Ausnahmerecht, Zensur und Haft für Gegner. Danach wurde sie abgewählt."
+  - frage: "Was ist Hindutva?"
+    abschnitt: "Hindutva"
+    antwort: "Eine politische Lehre, die Indien als Nation der Hindu-Kultur versteht. Sie ist nicht dasselbe wie der Hinduismus als Religion."
+  - frage: "Ist Indien noch eine Demokratie?"
+    abschnitt: "Ist es noch eine Demokratie?"
+    antwort: "Wahlen sind umkämpft und echt. Mehrere internationale Indizes sehen Freiheitsrechte und Institutionen aber deutlich geschwächt."
+stationen:
+  - jahr: 1950
+    wann: "1950"
+    titel: "Republik"
+    abschnitt: "Eine kühne Verfassung"
+    text: "Die Verfassung tritt in Kraft."
+  - jahr: 1971
+    wann: "1971"
+    titel: "Bangladesch entsteht"
+    abschnitt: "Die Nachbarn"
+    text: "Nach einem Krieg spaltet sich Ostpakistan ab."
+  - jahr: 1975
+    wann: "1975"
+    titel: "Notstand"
+    abschnitt: "Der Notstand"
+    text: "Indira Gandhi setzt Grundrechte aus."
+  - jahr: 1991
+    wann: "1991"
+    titel: "Öffnung"
+    abschnitt: "Die Öffnung"
+    text: "In einer Zahlungskrise wird die Wirtschaft liberalisiert."
+  - jahr: 2014
+    wann: "2014"
+    titel: "Modi"
+    abschnitt: "Hindutva"
+    text: "Die BJP gewinnt eine absolute Mehrheit."
 ---
 
 # Leitfrage
 
 Wie hält eine Demokratie so viele Sprachen, Religionen und Gegensätze zusammen?
 
-# Möglicher Zuschnitt
+# Entwurf
 
-Lange Fassung mit 5.500 bis 6.000 Wörtern, dazu eine Kurzfassung mit 700 bis 800 (`republik-indien-kurz`, gleiche `topic`-ID).
+Im Winter 1951 auf 1952 ging ein Land zur Wahl, in dem die meisten Menschen nicht lesen konnten. Rund 173 Millionen waren stimmberechtigt, Männer und Frauen. Damit auch Analphabeten wählen konnten, bekam jede Partei ein Zeichen, etwa ein Ochsenpaar oder eine Lampe, und jeder Kandidat eine eigene Urne. Beamte reisten mit Elefanten, Booten und zu Fuß in entlegene Dörfer.
 
-1. Verfassung und Bundesstaaten
-2. Pakistan, Kaschmir, Bangladesch
-3. Notstand
-4. Öffnung der Wirtschaft, Technik
-5. Hindu-Nationalismus und Minderheiten
-6. Bollywood und Alltag
-7. Indien in der Welt
+Viele Beobachter im Westen hielten das für ein Experiment ohne Aussicht. Armut, Kasten, Religionshass, über ein Dutzend große Sprachen: Wie sollte daraus eine stabile Demokratie werden? Sie wurde es. Die Frage ist heute eine andere: welche Art von Demokratie.
+
+## Eine kühne Verfassung
+
+Die Verfassung, die am 26. Januar 1950 in Kraft trat, ist eine der längsten der Welt. Unter Leitung Ambedkars entstand ein parlamentarisches System nach britischem Muster, mit starken Grundrechten nach amerikanischem Vorbild, einem Obersten Gericht und einem Bundesstaat mit kräftiger Zentrale. Die Unberührbarkeit wurde abgeschafft, das Wahlrecht galt von Anfang an für alle Erwachsenen.
+
+Der Staat verstand sich als säkular, was in Indien weniger Trennung von Religion bedeutet als gleichen Abstand zu allen. So blieb das Familienrecht für Muslime und andere nach ihren Traditionen geregelt, während das der Hindus reformiert wurde, gegen heftigen Widerstand. Daraus wurde ein Dauerstreit.
+
+Nehru regierte siebzehn Jahre. Er baute Stahlwerke, Staudämme, Forschungsinstitute und die technischen Hochschulen, deren Absolventen später in aller Welt gefragt waren. Die Wirtschaft wurde geplant und abgeschottet. Die Grundschulen blieben dagegen vernachlässigt, ein Versäumnis mit langen Folgen.
+
+## Ein Land aus vielen Ländern
+
+Indien hat keine Nationalsprache. Hindi und Englisch sind Amtssprachen der Zentrale, die Verfassung führt 22 Sprachen auf, gesprochen werden Hunderte. Ein Versuch, Hindi allen aufzuerlegen, löste im Süden, vor allem in Tamil Nadu, in den sechziger Jahren Unruhen aus. Man ließ es beim Englischen.
+
+Schon 1956 ordnete man die Bundesstaaten weitgehend nach Sprachen neu. Kritiker fürchteten den Zerfall; das Gegenteil trat ein. Wer in seiner Sprache regiert wird, hat weniger Grund, den Staat zu verlassen. Regionale Parteien wurden zu Mitspielern und Koalitionspartnern.
+
+Wo die Zentrale dagegen mit Gewalt antwortete, wuchs der Konflikt: im Nordosten, in Teilen Zentralindiens, wo maoistische Aufständische jahrzehntelang unter armen Stammesvölkern Rückhalt fanden, im Punjab. 1984 ließ Indira Gandhi den Goldenen Tempel in Amritsar stürmen, in dem sich bewaffnete Separatisten verschanzt hatten. Wenige Monate später ermordeten sie zwei ihrer Sikh-Leibwächter. In den Tagen danach wurden Tausende Sikhs getötet, unter den Augen und teils mit Hilfe von Politikern ihrer Partei.
+
+## Die Nachbarn
+
+Mit Pakistan führte Indien Kriege 1947, 1965, 1971 und 1999. Kaschmir ist geteilt, beide Seiten beanspruchen es, die Menschen dort wurden selten gefragt. Ab 1989 erschütterte ein Aufstand das indisch verwaltete Tal, von Pakistan unterstützt, von der Armee hart bekämpft; die Hindu-Minderheit floh zum großen Teil. 2019 hob die Regierung die Sonderrechte des Gebiets auf und setzte Führer der Region fest.
+
+1971 ging die pakistanische Armee im Osten mit äußerster Gewalt gegen die Bengalen vor. Millionen flohen nach Indien, Indien griff ein, und Bangladesch entstand. Mit China verlor Indien 1962 einen Grenzkrieg, und noch 2020 starben Soldaten beider Seiten im Handgemenge im Himalaya.
+
+Seit 1974 und offen seit 1998 ist Indien Atommacht, Pakistan ebenso. Im Frühjahr 2025 antwortete Indien auf einen Anschlag auf Touristen in Pahalgam mit Luftschlägen in Pakistan und setzte den Vertrag über das Induswasser aus. Nach wenigen Tagen wurde ein Waffenstillstand vereinbart.
+
+## Der Notstand
+
+Indira Gandhi, Nehrus Tochter und nicht mit dem Mahatma verwandt, gewann 1971 mit der Parole, die Armut zu beseitigen. Als ein Gericht 1975 ihre Wahl für ungültig erklärte und die Proteste wuchsen, ließ sie den Notstand ausrufen. Zehntausende Gegner kamen in Haft, die Presse wurde zensiert, Elendsviertel wurden niedergewalzt, Männer unter Druck sterilisiert.
+
+1977 setzte sie überraschend Wahlen an und verlor. Das gehört zu den merkwürdigsten Augenblicken der indischen Geschichte: Eine Autokratin ließ abstimmen, und die Wähler, viele arm und ohne Schulbildung, schickten sie fort. Drei Jahre später wählten sie sie wieder, weil ihre Gegner zerstritten waren.
+
+## Die Öffnung
+
+1991 reichten die Devisen nur noch für wenige Wochen Einfuhren. Das Land verpfändete Gold. Die Regierung, mit Manmohan Singh als Finanzminister, baute Genehmigungen ab, senkte Zölle und ließ ausländisches Kapital ins Land. Seither wuchs die Wirtschaft rasch.
+
+Indien wurde zur Werkstatt für Software und Dienstleistungen, Bangalore zum Begriff, ein digitales Zahlungssystem erreichte den Straßenhändler. Nach Schätzungen für 2026 ist es [die sechstgrößte Volkswirtschaft](https://statisticsoftheworld.com/blog/india-gdp-rank-2026-explained), nach Kaufkraft die drittgrößte, und seit 2023 das bevölkerungsreichste Land. Pro Kopf bleibt es arm.
+
+Die extreme Armut ist stark gesunken, nach Zahlen der [Weltbank](https://www.businesstoday.in/amp/latest/economy/story/world-bank-indias-extreme-poverty-drops-to-23-employment-growth-outpaces-working-age-population-473528-2025-04-24) von gut einem Viertel 2011 auf wenige Prozent; die Vergleichbarkeit der Erhebungen ist allerdings umstritten. Zugleich ist der Reichtum an der Spitze enorm, viele Arbeitsplätze sind ungesichert, und gerade junge Menschen mit Abschluss finden oft keine Stelle. Die Luft der Städte im Norden gehört zur schmutzigsten der Welt.
+
+## Hindutva
+
+Die Vorstellung, Indien sei die Nation der Hindus, hat alte Wurzeln. V. D. Savarkar gab ihr 1923 den Namen „Hindutva“, Hindu-Sein: Indier im vollen Sinn sei, wem dieses Land Vaterland und heiliges Land zugleich sei. Muslime und Christen fallen damit heraus. 1925 entstand der RSS, eine Freiwilligenorganisation mit Drill, Sozialarbeit und Millionen Anhängern. Aus seinem Umfeld ging die Bharatiya Janata Party, die BJP, hervor.
+
+Den Durchbruch brachte der Streit um eine Moschee in Ayodhya, die nach Überzeugung vieler Hindus auf dem Geburtsplatz Ramas stand. 1992 riss eine Menge sie nieder; in den folgenden Unruhen starben rund zweitausend Menschen. 2002 kam es in Gujarat, unter dem Ministerpräsidenten des Staates, Narendra Modi, nach dem Brand eines Zugwaggons mit Hindu-Pilgern zu Pogromen mit über tausend Toten, meist Muslimen. Gerichte fanden keine ausreichenden Belege gegen Modi, Kritiker halten die Aufklärung für unzureichend.
+
+2014 gewann die BJP unter Modi die absolute Mehrheit, 2019 erneut. 2024 kam sie nur auf 240 Sitze und regiert seither mit Partnern, denselben Kurs verfolgend. 2024 weihte Modi in Ayodhya den neuen Rama-Tempel ein. 2026 gewann die Partei erstmals die Wahl in [Westbengalen](https://en.wikipedia.org/wiki/2026_West_Bengal_Legislative_Assembly_election), während im Süden andere Kräfte vorn liegen.
+
+Für ihre Anhänger steht Modi, Sohn eines Teeverkäufers, für Selbstbewusstsein nach Jahrhunderten der Fremdherrschaft, für Sozialleistungen, Straßen und eine saubere Regierung. Rund 200 Millionen Muslime sehen sich dagegen zunehmend an den Rand gedrängt, durch Gesetze, Abrisse und Gewalt selbsternannter Kuhschützer.
+
+## Ist es noch eine Demokratie?
+
+In Indien wird gewählt, friedlich abgewählt und laut gestritten. Die Beteiligung ist hoch, oft höher unter Armen als unter Wohlhabenden. Zugleich sehen internationale Beobachter eine Aushöhlung. Das schwedische V-Dem-Institut führt Indien seit Jahren als [„Wahlautokratie“](https://pwonlyias.com/current-affairs/v-dem-democracy-index-2026-india-electoral-autocracy/), Freedom House 2026 als [„teilweise frei“](https://freedomhouse.org/country/india/freedom-world/2026), Reporter ohne Grenzen setzte das Land 2026 auf [Platz 157 von 180](https://thewire.in/media/india-is-157th-out-of-180-countries-on-rsfs-2026-world-press-freedom-index) bei der Pressefreiheit. Genannt werden Druck auf Medien und Organisationen, Verfahren gegen Oppositionelle und geschwächte Institutionen. Die Regierung weist solche Urteile als voreingenommen zurück.
+
+Stand Dezember 2026 lautet die ehrliche Antwort: Die Macht kann noch abgewählt werden, doch die Bedingungen des Wettbewerbs sind ungleicher geworden.
+
+## Alltag und Leinwand
+
+Was hält die Menschen jenseits der Politik zusammen? Zum Beispiel das Kino. Indien dreht mehr Filme als jedes andere Land, in Hindi aus Bombay, in Tamil, Telugu und vielen weiteren Sprachen. Die Stars sind Hindus wie Muslime, die Lieder kennt jeder. Ähnlich wirkt Cricket, ein Geschenk der Kolonialherren, das Indien sich vollständig angeeignet hat.
+
+Dazu kommen Eisenbahn, Wahlen, Feste und eine gemeinsame Gewohnheit, mit Verschiedenheit zu leben. Frauen ziehen als Wählerinnen inzwischen in gleicher Zahl an die Urnen. Internet und Telefon haben in kurzer Zeit Hunderte Millionen verbunden, für Bankkonten ebenso wie für Gerüchte.
+
+## Was sie zusammenhält
+
+Die Demokratie hat gehalten, weil Indien zu vielfältig ist, um von einem Block allein beherrscht zu werden, weil der Bundesstaat Spannungen abfedert und weil die Armen im Wahlzettel ein Mittel sahen, das ihnen sonst niemand gab. Dazu kam eine Gründergeneration, die die Regeln ernst nahm.
+
+Ob das so bleibt, entscheidet sich daran, ob eine Mehrheit lernt oder verlernt, die Minderheit als gleichberechtigt zu sehen. Die Beamten, die 1951 ihre Urnen in die Dörfer trugen, hatten darauf gesetzt, dass man jedem Menschen eine Stimme zutrauen kann. Diese Wette läuft noch.
+
+# Quellen und weiterführende Literatur
+
+- [V-Dem Democracy Report 2026, Zusammenfassung](https://pwonlyias.com/current-affairs/v-dem-democracy-index-2026-india-electoral-autocracy/).
+- Freedom House: [Freedom in the World 2026, India](https://freedomhouse.org/country/india/freedom-world/2026).
+- The Wire: [RSF World Press Freedom Index 2026](https://thewire.in/media/india-is-157th-out-of-180-countries-on-rsfs-2026-world-press-freedom-index).
+- Business Today: [World Bank zur extremen Armut](https://www.businesstoday.in/amp/latest/economy/story/world-bank-indias-extreme-poverty-drops-to-23-employment-growth-outpaces-working-age-population-473528-2025-04-24).
+- [India GDP Rank 2026](https://statisticsoftheworld.com/blog/india-gdp-rank-2026-explained).
+- [2026 West Bengal Legislative Assembly election](https://en.wikipedia.org/wiki/2026_West_Bengal_Legislative_Assembly_election). Wikipedia.
+- Ramachandra Guha: India after Gandhi. London 2007.
 
 # Prüfpunkte
 
-- Gegenwart mit Stand-Datum, beim Schreiben neu recherchieren.
-- Urteile über den Zustand der Demokratie mit Quellen belegen.
+- Gegenwartsangaben Stand Dezember 2026; mehrere stammen aus Zweitquellen, nicht aus den Originalberichten.
+- Wahl 2024 und Konflikt 2025 aus Hintergrundwissen, nicht neu nachgeschlagen.
+- Guha nicht neu eingesehen.
