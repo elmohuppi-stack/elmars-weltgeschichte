@@ -24,6 +24,8 @@ Vor rund 14.000 Jahren setzte jemand in einem Tal im Norden des heutigen Israel 
 
 Lange dachte man, zuerst sei der Ackerbau gekommen und dann das feste Haus. Die Natufier, so nennen Fachleute diese Menschen, zeigen, dass es auch umgekehrt ging.
 
+Überhaupt waren die Menschen vor dem Ackerbau alles andere als unbeholfen. Sie nähten Kleidung, knüpften Netze, malten in Höhlen und kannten ihre Pflanzen und Tiere genau. Den Hund hatten sie längst an ihrer Seite. Wenn sie Bauern wurden, dann nicht aus Dummheit und auch nicht, weil ihnen endlich ein Licht aufgegangen wäre.
+
 ## Ohne Plan zum Bauern
 
 Als die letzte Kaltzeit endete, boten manche Gegenden reichlich Nahrung. Am üppigsten war der Fruchtbare Halbmond, jener Bogen von der Levante bis zum Zagrosgebirge. Dort wuchsen die Vorfahren von Weizen und Gerste, dort lebten wilde Schafe und Ziegen.
@@ -34,11 +36,15 @@ Warum man sich darauf einließ, ist umstritten. Vielleicht trieb das Klima, viel
 
 ![Tiefer Grabungsschnitt in hellem Erdreich, darin ein runder, aus Steinen gemauerter Turmstumpf.](/bilder/zivilisationen-jericho-turm.jpg "Der steinzeitliche Turm in der Grabung von Tell es-Sultan, dem alten Jericho. Die Tiefe des Schnitts zeigt, wie viel sich in den Jahrtausenden danach darüber angehäuft hat. | Foto: Deror_avi, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jericho_Neolitic_Tower_P1190752.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
 
+Mit den Pflanzen kamen die Tiere. Schafe und Ziegen ließen sich noch am leichtesten hüten, später folgten Rinder und Schweine. In Jericho stand schon sehr früh ein steinerner Turm, dessen Zweck bis heute niemand sicher kennt. In Çatalhöyük in Anatolien drängten sich die Häuser so dicht, dass man über die Dächer ging, durch eine Luke einstieg und die Toten unter dem Fußboden bestattete.
+
 ## Ein schlechter Tausch?
 
 Die ersten Bauern mussten schuften. Ihre Kost war eintöniger, ihre Zähne litten, und in engen Siedlungen mit Vieh nebenan hatten Krankheiten leichtes Spiel. Ein Jäger in guter Gegend konnte angenehmer leben.
 
 Doch Felder ernähren auf gleicher Fläche viel mehr Menschen. Mehr Menschen brauchten wieder mehr Felder, und so wurde der Rückweg immer schwerer. Auch an anderen Orten der Erde begannen Gesellschaften unabhängig davon zu pflanzen: in China Reis und Hirse, in Mittelamerika Mais, in den Anden Kartoffeln. Nach Europa kamen die neuen Bauern aus Anatolien und vermischten sich mit den Alteingesessenen.
+
+Mit der Sesshaftigkeit wurde anderes wichtig. Wem gehört das Feld? Wer erbt die Herde? Wer darf an den Speicher? Vorräte kann man teilen, man kann sie aber auch horten, bewachen und rauben. Die Ungleichheit kam nicht über Nacht und nicht überall gleich, doch sie hatte nun etwas, woran sie wachsen konnte.
 
 ## Die Stadt und das erste Schriftstück
 
