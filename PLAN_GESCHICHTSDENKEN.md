@@ -1,6 +1,16 @@
 # Plan: Reihe „Gehen Zivilisationen unter?“
 
-Stand 26. Dezember 2026. Zuschnitt auf fünf Teile entschieden, Inhaltsplan noch nicht freigegeben. Angelegt ist noch nichts.
+Stand 26. Dezember 2026. Plan freigegeben, alle fünf Teile lang und kurz bebildert veröffentlicht (Rubrik „Geschichte denken“).
+
+| Teil | Slug | lang | kurz |
+|---|---|---|---|
+| 1 | die-idee-vom-untergang | 4.771 | 724 |
+| 2 | wie-reiche-enden | 4.660 | 701 |
+| 3 | gesetze-des-zerfalls | 5.151 | 869 |
+| 4 | westen-im-niedergang | 4.747 | 689 |
+| 5 | was-diesmal-anders-ist | 4.148 | 697 |
+
+Offen: Vertonung (nur auf Auftrag); Literatur meist nicht an der Quelle geprüft (siehe Prüfpunkte je Artikel).
 
 ## 1. Rahmen
 
