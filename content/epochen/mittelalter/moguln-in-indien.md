@@ -92,6 +92,10 @@ Die Sultane des 14. Jahrhunderts versuchten erstaunlich viel. Ala-ud-din Khalji 
 
 Sein Nachfolger Firuz Shah baute Kanäle und Städte, erhob die Kopfsteuer nun auch von Brahmanen und ließ zugleich die alten Säulen Ashokas nach Delhi schaffen, ohne ihre Schrift lesen zu können. So standen die Worte des buddhistischen Kaisers stumm vor dem Palast eines Sultans.
 
+Eine der erstaunlichsten Gestalten dieser Zeit war eine Frau. Raziya, Tochter des Sultans Iltutmish, bestieg 1236 den Thron von Delhi, weil ihr Vater sie für fähiger hielt als seine Söhne. Sie ritt unverschleiert auf einem Elefanten durch die Stadt, trug Männerkleidung und führte das Heer. Die türkischen Großen ertrugen das keine vier Jahre. 1240 wurde sie gestürzt und getötet. Ein Chronist schrieb, sie habe alle Tugenden eines Königs besessen und nur den Fehler, nicht als Mann geboren zu sein.
+
+Die Sultane wehrten auch etwas ab, was man leicht vergisst. Im 13. und 14. Jahrhundert standen die Mongolen mehrfach vor Delhi. Während Bagdad, Zentralasien und große Teile Chinas unter ihnen litten, blieb Nordindien weitgehend verschont. Gelehrte und Handwerker, die aus den verwüsteten Städten flohen, fanden hier Zuflucht und machten Delhi zu einem Mittelpunkt persischer Bildung. 1398 traf es die Stadt dennoch: Timur plünderte sie und ließ die Menschen massenweise töten. Das Sultanat erholte sich davon nie ganz.
+
 ## Sufis, Sänger und die Sikhs
 
 Was die Menschen im Alltag zusammenbrachte, waren weniger die Sultane als die Heiligen. Sufis, die Mystiker des Islam, gründeten Niederlassungen, speisten Arme und hörten Musik, in der die Sehnsucht nach Gott besungen wird. Der bekannteste, Nizamuddin in Delhi, hielt Abstand vom Hof. Bis heute besuchen Hindus und Muslime sein Grab und die Schreine anderer Heiliger.
@@ -111,6 +115,8 @@ Wenn Muslime so lange herrschten, warum wurde Indien nicht muslimisch, wie es Ä
 Zwang kam vor, besonders im Krieg und gegenüber Gefangenen. Er erklärt aber nicht, wo der Islam wirklich Mehrheiten gewann. Das geschah vor allem im fernen Ostbengalen und im Westpunjab, nicht rund um Delhi und Agra, wo die Macht saß. Der Historiker Richard Eaton hat gezeigt, dass in Bengalen muslimische Pioniere, oft mit dem Ruf der Heiligkeit, Wald rodeten und die Menschen dort mit dem Reisbau zugleich die neue Religion annahmen, über Generationen. Andere Forschende betonen stärker den sozialen Druck und die Lage niedriger Gruppen. Eine einzige Ursache gibt es nicht.
 
 Auch die Tempel sind ein heikles Kapitel. Sie wurden zerstört, daran gibt es keinen Zweifel. Eaton argumentiert, getroffen worden seien vor allem Tempel, die mit besiegten Königen verbunden waren, ein Schlag gegen deren Herrschaft, und [nicht wahllos alle](https://thediplomat.com/2024/01/richard-eaton-on-the-desecration-of-hindu-temples-in-india). Kritiker halten die Zahlen für viel zu niedrig und die Deutung für beschönigend. Auch Hindukönige hatten gelegentlich Götterbilder ihrer Gegner verschleppt.
+
+Auch der Süden gehört in diese Geschichte. Vijayanagara, die „Stadt des Sieges“, war um 1500 eine der größten Städte der Welt. Portugiesische Händler beschrieben Märkte voller Edelsteine, gewaltige Wasserleitungen und Feste, bei denen der König Heere vorbeiziehen ließ. 1565 wurde er von einem Bündnis der Sultanate des Dekkan geschlagen, die Stadt monatelang geplündert. Ihre Ruinen bei Hampi ziehen heute Reisende an. In anderen Gegenden hielten die Rajputen, stolze Kriegerfamilien der westlichen Wüsten und Hügel, ihre Burgen und ihre Lieder, auch wenn viele später in den Dienst der Moguln traten.
 
 ## Babur
 
@@ -146,6 +152,10 @@ Dieselben Jahre brachten eine furchtbare Hungersnot im Westen des Landes. Europ�
 
 Der Thronkampf von 1657 bis 1659 zeigt die Schwäche des Systems. Es gab keine feste Erbfolge. Jeder Prinz regierte eine Provinz mit eigenem Heer und wusste, dass nach dem Tod des Vaters nur einer überleben würde. Als Shah Jahan schwer erkrankte, rückten alle vier Söhne los. Dara, der Liebling des Vaters, war gelehrt und im Feld unerfahren. Er verlor, floh, wurde verraten, in Lumpen auf einem schmutzigen Elefanten durch Delhi geführt und dann getötet. Der französische Arzt Bernier sah den Zug und beschrieb, wie die Menge weinte.
 
+Zum Bild des Reiches gehören die Frauen des Hofes, die weit mehr waren als Schmuck eines Harems. Die Prinzessinnen verfügten über eigene Einkünfte, ließen Gärten, Brunnen und Märkte bauen und schickten Schiffe in den Handel. Jahanara, Shah Jahans älteste Tochter, führte nach dem Tod der Mutter den Hofhaushalt, schrieb über die Sufis und begleitete den gefangenen Vater bis zu seinem Tod. Babur hinterließ eine Tochter, Gulbadan, die auf Wunsch Akbars ihre Erinnerungen niederschrieb, eine seltene weibliche Stimme dieser Zeit.
+
+Die Malerei der Höfe zeigt, was die Herrscher sehen wollten. In winzigen Bildern auf Papier verbanden sich persische Linie, indische Farbe und europäische Perspektive, die man von Stichen der Jesuiten kannte. Unter Akbar arbeiteten große Werkstätten, in denen Hindus und Muslime gemeinsam an einem Blatt malten, der eine die Zeichnung, der andere die Farben, ein dritter die Gesichter.
+
 ## Aurangzeb
 
 Aurangzeb hatte dafür seine Brüder besiegt und den Ältesten, Dara Shikoh, hinrichten lassen. Dara hatte die Upanishaden ins Persische übersetzen lassen; über eine lateinische Fassung kamen sie später nach Europa. Der sechste Sohn gegen den ersten: Gern wird daraus der Kampf von Frömmigkeit gegen Offenheit gemacht. Es war zuerst ein Kampf um den Thron, wie ihn die Dynastie regelmäßig führte.
@@ -167,6 +177,8 @@ Warum zerfiel das Reich? Man hat es lange mit Aurangzebs Eifer erklärt. Heute n
 Nach seinem Tod 1707 folgten Thronkämpfe und schwache Herrscher. Statthalter machten sich in Bengalen, Hyderabad und Awadh selbstständig. Die Marathen weiteten ihre Macht über große Teile Indiens aus. 1739 plünderte der persische Herrscher Nadir Schah Delhi und nahm den Pfauenthron mit.
 
 Arm war Indien damit nicht geworden. Die Regionen blühten vielerorts, Bengalen lieferte Stoffe in die ganze Welt. Europäische Handelsgesellschaften saßen längst in ihren Stützpunkten an den Küsten. In der Zerstückelung sahen sie ihre Gelegenheit. 1757 schlug ein Angestellter der britischen Ostindien-Kompanie bei Plassey den Herrscher von Bengalen. Davon erzählt der nächste Teil, [Unter britischer Herrschaft](/artikel/britisch-indien/).
+
+Das Ende kam langsam. Die Kaiser nach Aurangzeb wurden von Ministern ein- und abgesetzt, die Statthalter in Bengalen, Hyderabad und Awadh regierten faktisch selbstständig und überwiesen, was ihnen beliebte. 1739 marschierte der persische Herrscher Nadir Shah nach Delhi, ließ nach einem Aufruhr die Bevölkerung niedermetzeln und schleppte den Pfauenthron fort. Der Titel des Moguls blieb dennoch so angesehen, dass selbst die Briten lange in seinem Namen Münzen prägten.
 
 ## Beides
 

@@ -35,6 +35,8 @@ Die Sultane versuchten viel, vom festgesetzten Brotpreis bis zum Kupfergeld, das
 
 Unter seinem Enkel Shah Jahan entstand das Taj Mahal, Grabmal für eine Frau, die bei der Geburt ihres vierzehnten Kindes starb. Zur selben Zeit hungerten die Menschen im Westen des Landes.
 
+Eine Frau hatte schon 1236 in Delhi regiert, Raziya, bis die Großen sie stürzten. Unter den Moguln führten Prinzessinnen Geschäfte und bauten Gärten, und in den Malerwerkstätten arbeiteten Hindus und Muslime am selben Blatt. Im Süden stand bis 1565 die Stadt Vijayanagara, eine der größten der Welt.
+
 ## Die Härte
 
 Shah Jahans Sohn Aurangzeb sperrte den Vater ein und ließ den Bruder töten. Er führte die Sondersteuer wieder ein und ließ bedeutende Tempel abreißen, beschäftigte aber zugleich viele Hindus in hohen Rängen. Heute ist sein Name in Indien eine politische Waffe. Sein langer Krieg gegen die Marathen erschöpfte das Reich, das nach 1707 zerfiel. In die Lücke stießen die Briten.
