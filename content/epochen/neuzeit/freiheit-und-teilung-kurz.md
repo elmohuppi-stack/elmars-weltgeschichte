@@ -41,6 +41,8 @@ Aufhalten konnte die Gewalt kaum jemand. Die Armee wurde selbst geteilt, die neu
 
 Gandhi fastete gegen die Gewalt. Am 30. Januar 1948 erschoss ihn ein Hindu-Nationalist, dem er zu nachgiebig gegen Muslime war.
 
+Geteilt wurde alles, von der Staatskasse bis zu den Schreibmaschinen. Jinnah, schwer krank, erklärte, Religion sei nicht Sache des Staates; über diesen Satz streitet Pakistan bis heute. Verschleppte Frauen wurden noch Jahre später gesucht und oft zurückgebracht, ohne dass man sie fragte.
+
 ## Gewaltlos und blutig
 
 Gegen die Briten war der Kampf weitgehend gewaltlos. Zwischen den Indern war er es nicht. Religiös aufgeladene Massenpolitik, Furcht vor der Mehrheit und ein überhasteter Abzug ergaben eine Lage, die niemand mehr beherrschte. Indien erinnert die Teilung als Wunde, Pakistan als Geburt.

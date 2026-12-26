@@ -85,6 +85,10 @@ Das war keine Passivität. Es verlangte Disziplin und Mut, und es war politisch 
 
 Gandhi verband damit ein Programm für das Leben. Jeder sollte spinnen, um von englischem Tuch frei zu werden; das Spinnrad wurde zum Zeichen der Bewegung. Er lebte enthaltsam, erprobte Diäten und Keuschheit auf Weisen, die schon seine Vertrauten befremdeten, darunter das Schlafen neben jungen Frauen im hohen Alter. Heilig wie weltfremd, listig wie eigensinnig: Er war all das.
 
+Warum folgten ihm so viele, die von Tolstoi oder Thoreau nie gehört hatten? Gandhi sprach in Bildern, die jeder kannte. Er nannte die ersehnte Ordnung die Herrschaft Ramas, des gerechten Königs aus dem Epos. Er fastete und schwieg an festen Tagen wie ein frommer Mann. Bauern pilgerten, nur um ihn zu sehen, und erzählten sich Wunder über ihn. Gerade diese religiöse Sprache, die Hindus begeisterte, machte viele Muslime und auch nüchterne Geister wie Jinnah misstrauisch. Was die Bewegung stark machte, trug den Keim der Entfremdung schon in sich.
+
+Er konnte auch hart sein. Von seinen Anhängern verlangte er, Schläge hinzunehmen, ohne die Hand zu heben, und von sich selbst und seiner Familie Verzicht, der seine Söhne zum Teil verbitterte. Seinen Methoden traute er mehr zu als sie leisten konnten: Im Zweiten Weltkrieg riet er auch den von Hitler Bedrohten zum gewaltlosen Widerstand, ein Rat, den der Philosoph Martin Buber in einem offenen Brief mit Entsetzen zurückwies.
+
 ## Der Garten in Amritsar
 
 Im Ersten Weltkrieg hatten mehr als eine Million Inder für das Empire gedient. Man erwartete Selbstverwaltung als Dank. Stattdessen verlängerte London Ausnahmegesetze. Am 13. April 1919 versammelten sich Tausende in Amritsar in einem von Mauern umschlossenen Platz, dem Jallianwala Bagh, trotz eines Verbots. General Reginald Dyer ließ ohne Warnung schießen, bis die Munition fast verbraucht war. Nach amtlicher Zählung starben 379 Menschen, indische Untersuchungen kamen auf weit mehr.
@@ -108,6 +112,8 @@ Die Unabhängigkeit brachte der Marsch nicht sofort. Gandhi verhandelte 1931 mit
 Die Briten antworteten mit einer Mischung aus Härte und Zugeständnissen. 1935 gaben sie den Provinzen weitgehende Selbstregierung unter einem Wahlrecht, das freilich nur eine Minderheit umfasste. Die Zentrale blieb in ihrer Hand, und getrennte Wählerschaften für Religionsgruppen wurden beibehalten. Der Kongress nannte das Gesetz eine Sklaverei in neuer Form und trat dennoch zur Wahl an. So übten indische Politiker das Regieren, und Teile dieses Gesetzes wanderten später in die Verfassung der Republik.
 
 In den Regierungsjahren zeigte sich, wie dünn die Brücke zur Muslimliga war. In den Vereinigten Provinzen lehnte der Kongress eine Koalition ab, die nicht auf seinen Bedingungen beruhte. Die Liga sammelte nun Beschwerden: über Schulbücher, über Lieder mit hinduistischen Bildern, über die Besetzung von Ämtern. Manches war übertrieben, die Stimmung aber war echt, und Jinnah verstand es, sie zu nutzen.
+
+Und warum gaben die Briten nicht einfach nach oder schlugen die Bewegung nieder? Beides war schwierig. Ein offenes Blutbad wie in Amritsar ließ sich vor dem eigenen Parlament kaum wiederholen. Nachgeben aber hieß, den wichtigsten Besitz des Empire preiszugeben, der Truppen stellte und Märkte bot. So wechselten Verhaftungswellen und Verhandlungen. Politiker wie Churchill kämpften erbittert gegen jedes Zugeständnis, während andere einsahen, dass man ein Land dieser Größe auf Dauer nicht gegen seine Bevölkerung regieren konnte.
 
 ## Die anderen Führer
 
@@ -141,6 +147,10 @@ Die Wahlen von 1946 aber zeigten die Spaltung in Zahlen. Die Liga gewann fast al
 
 Der neue Vizekönig Louis Mountbatten setzte auf Tempo. Im Juni 1947 wurde die Teilung beschlossen, die Übergabe auf August vorgezogen. Die Grenze durch Punjab und Bengalen zog ein britischer Jurist, Cyril Radcliffe, der Indien nie zuvor betreten hatte. Er bekam etwa fünf Wochen. Die Linie wurde erst zwei Tage nach der Unabhängigkeit veröffentlicht.
 
+In den Monaten vor der Übergabe wurde verhandelt wie bei einer Erbteilung. Kommissionen teilten die Armee, die Staatskasse, die Beamten, sogar Schreibmaschinen und Bücher in den Amtsstuben. Jeder Offizier und jeder Angestellte musste wählen, welchem Staat er dienen wollte. Pakistan begann mit sehr wenig: ohne fertige Hauptstadt, mit einem kleinen Anteil an Industrie und Verwaltung und einem Ostteil, der vom Westen durch mehr als tausend Kilometer indisches Gebiet getrennt war. Jinnah, der erste Generalgouverneur, war schwer lungenkrank, was er geheim hielt. Er starb ein gutes Jahr später.
+
+In seiner Rede vor der pakistanischen Versammlung hatte er am 11. August erklärt, die Bürger seien frei, in ihre Tempel, Moscheen oder andere Gebetsstätten zu gehen, die Religion sei nicht Sache des Staates. Um die Auslegung dieser Sätze streitet Pakistan bis heute.
+
 ## Mitternacht
 
 Pakistan, in zwei Teilen weit voneinander, wurde am 14. August unabhängig, Indien am 15. Die Fürstenstaaten mussten sich für eine Seite entscheiden. Die meisten taten es unter Druck rasch; in Kaschmir, dessen Hindu-Herrscher ein mehrheitlich muslimisches Volk regierte, begann noch 1947 der erste Krieg, und der Streit dauert an.
@@ -158,6 +168,8 @@ Nun setzte sich eine Lawine in Bewegung. Muslime zogen nach Westen und Osten, Hi
 Vertrieben wurden je nach Schätzung mehr als zehn bis achtzehn Millionen Menschen. Die Zahl der Toten ist nicht zu ermitteln, die Angaben reichen [von einigen Hunderttausend bis zu zwei Millionen](https://news.harvard.edu/gazette/story/2018/04/harvard-scholars-take-fresh-look-at-the-partition-of-british-india-which-killed-millions). Es gibt auch die anderen Geschichten: Nachbarn, die Nachbarn versteckten, Fremde, die Kinder retteten.
 
 In Indien erinnert man die Teilung als Verstümmelung der Nation, in Pakistan als Geburt und Rettung. Beide Erinnerungen haben ihre Toten.
+
+Noch Jahre später wurde gesucht. Die Regierungen beider Länder vereinbarten, verschleppte Frauen zurückzubringen. Zehntausende wurden aufgespürt und überstellt, oft ohne gefragt zu werden. Manche hatten inzwischen Kinder und wollten bleiben, andere wurden von ihren Familien nicht mehr aufgenommen. Über diese Schicksale wurde lange geschwiegen. Erst Jahrzehnte später begannen Historikerinnen wie Urvashi Butalia, die Überlebenden zu befragen, und fanden in vielen Häusern eine Geschichte, die noch nie erzählt worden war.
 
 ## Die Schüsse
 
