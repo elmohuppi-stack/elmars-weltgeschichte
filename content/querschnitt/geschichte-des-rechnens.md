@@ -89,6 +89,12 @@ In den Anden führten die Inka ihre Verwaltung mit Knotenschnüren, den Quipus. 
 
 Und überall dienten die Finger als erstes Werkzeug. Im Mittelalter gab es ausgefeilte Fingerzeichen, mit denen man Zahlen bis weit in die Tausende darstellte, etwa beim Feilschen oder beim Berechnen des Ostertermins.
 
+## Stäbchen auf der Matte
+
+In China legte man schon in der Zeit der Streitenden Reiche kurze Stäbchen aus Bambus oder Holz auf eine Matte. Ihre Anordnung in Feldern ergab ein Stellenwertsystem zur Basis zehn, eine leere Lücke stand für das, was wir heute Null nennen. Rote und schwarze Stäbe konnten sogar Guthaben und Schulden unterscheiden.
+
+Die „Neun Kapitel über die Kunst des Rechnens“, ein Lehrbuch aus der Han-Zeit, zeigen, was damit möglich war: Felder vermessen, Steuern gerecht verteilen, Deiche berechnen und Gleichungen mit mehreren Unbekannten lösen. Die Beamten, die so rechneten, kamen dabei ohne jede Formel in unserem Sinne aus. Sie folgten eingeübten Schritten, die man Zeile für Zeile auslegte.
+
 ## Das Rechenbrett der Griechen
 
 Das Rechenbrett ist im Grunde eine ebene Fläche mit Linien. Jede Linie steht für eine Größenordnung: Einer, Zehner, Hunderter. Man legt Steine darauf und schiebt sie beim Addieren zusammen. Liegen zehn auf einer Linie, nimmt man sie weg und legt einen auf die nächste.
@@ -139,6 +145,12 @@ Folgenreicher waren die Logarithmen, die er 1614 veröffentlichte. Sie ordnen je
 
 Kurz darauf übertrug der Engländer William Oughtred die Idee auf zwei Lineale, die man gegeneinander verschiebt. Der Rechenschieber lieferte in Sekunden ein Ergebnis auf etwa drei Stellen genau. Addieren konnte er nicht, und wo das Komma stand, musste man selbst im Kopf behalten. Gerade das zwang zum Überschlagen. Brücken, Flugzeuge und die Raketen der Mondfahrt wurden mit seiner Hilfe entworfen.
 
+## Rechnen auf See und am Himmel
+
+Kaum jemand brauchte Zahlen so dringend wie Seefahrer. Wer auf offenem Meer die Sonne oder den Polarstern anpeilte, gewann einen Winkel. Um daraus den Ort zu machen, brauchte er gedruckte Tafeln, die Astronomen in monatelanger Arbeit berechnet hatten. Ein einziger Druckfehler konnte ein Schiff auf ein Riff führen.
+
+Besonders schwer war die geografische Länge. Man löste das Problem im 18. Jahrhundert auf zwei Wegen: mit John Harrisons genauer Schiffsuhr und mit Tafeln der Mondstellungen. Der britische Nautische Almanach, seit 1767 jährlich erschienen, wurde von Rechnern im ganzen Land erarbeitet, die ihre Ergebnisse per Post schickten. Zwei berechneten dasselbe, ein dritter verglich. Schon damals wusste man, dass Rechnen Kontrolle braucht.
+
 ## Schickards Rechenuhr
 
 1623 berichtete der Tübinger Gelehrte Wilhelm Schickard seinem Freund Johannes Kepler, er habe eine Maschine gebaut, die selbsttätig addiere und subtrahiere und beim Multiplizieren helfe. Ein Exemplar für Kepler verbrannte, bevor es fertig war. Erhalten sind nur Skizzen, nach denen man das Gerät im 20. Jahrhundert nachbaute.
@@ -184,6 +196,12 @@ In den USA wurde 1945 der ENIAC fertig, ein Gerät mit rund 18000 Röhren, das g
 ![Schwarzweißfoto: Ein Saal mit Schaltschränken voller Kabel und Drehknöpfe, ein Mann und eine Frau arbeiten daran.](/bilder/rechnen-eniac.jpg "Glen Beck und Betty Snyder programmieren den ENIAC im Forschungslabor der US-Armee. | Foto: US Army, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eniac.jpg), gemeinfrei.")
 
 Der nächste Schritt war, das Programm selbst im Speicher abzulegen, wie die Zahlen. 1948 lief in Manchester ein erster kleiner Rechner dieser Art. Von da an ließ sich eine Maschine durch bloßes Einlesen neuer Befehle für jede Aufgabe verwenden. Der Transistor und später die integrierte Schaltung machten sie kleiner, billiger und zuverlässiger.
+
+## Vom Transistor zum Chip
+
+1947 entstand in den Bell-Laboratorien der erste Transistor, ein Schalter ohne glühenden Draht. Er war klein, sparsam und hielt viel länger als eine Röhre. Ende der 1950er Jahre lernte man, viele Transistoren samt Leitungen auf ein einziges Plättchen Silizium zu bringen. 1971 stellte Intel einen ganzen Prozessor auf einem Chip vor.
+
+Der Firmengründer Gordon Moore hatte schon 1965 beobachtet, dass sich die Zahl der Bauteile auf einem Chip in regelmäßigen Abständen verdoppelte. Als „Mooresches Gesetz“ traf diese Faustregel erstaunlich lange zu. Sie war kein Naturgesetz, sondern das Ergebnis riesiger Anstrengungen, doch sie bedeutete: Jede Rechnung wurde Jahr für Jahr billiger, bis man sie verschwenden konnte.
 
 ## Der Taschenrechner
 

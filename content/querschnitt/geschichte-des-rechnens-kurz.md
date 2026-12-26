@@ -37,6 +37,12 @@ Europa zögerte. In Florenz durften Geldwechsler die neuen Ziffern zeitweise nic
 
 ![Holzschnitt: Eine Frauengestalt steht zwischen einem Mann, der mit Ziffern schreibt, und einem, der Marken auf Linien legt.](/bilder/rechnen-reisch.jpg "Die Arithmetik zwischen zwei Rechnern, aus Gregor Reischs Lehrbuch „Margarita philosophica“, hier in der Ausgabe von 1508. Links rechnet einer mit Ziffern, rechts einer auf Linien. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gregor_Reisch,_Margarita_Philosophica,_1508_(1230x1615).png), gemeinfrei.")
 
+## Wer rechnen konnte, hatte Macht
+
+Rechnen war lange ein Beruf. Ägyptische Schreiber bestimmten, was ein Bauer abzugeben hatte. In China legten Beamte Stäbchen auf Matten und verteilten so Steuern und Frondienste. In den Handelsstädten Italiens erfanden Kaufleute die doppelte Buchführung, in der jeder Vorgang zweimal auftaucht. Gehen die beiden Seiten nicht auf, steckt irgendwo ein Fehler.
+
+In deutschen Städten lehrten Rechenmeister gegen Geld, was heute jedes Grundschulkind lernt. Und auf See hing das Leben an Zahlenkolonnen: Wer seinen Ort bestimmen wollte, brauchte gedruckte Tafeln, an denen Rechner monatelang gesessen hatten. Ein Druckfehler konnte ein Schiff auf ein Riff führen.
+
 ## Zahnräder
 
 Dann kamen die Abkürzungen. Napiers Logarithmen verwandelten Malnehmen in Addieren, und auf dem Rechenschieber wurden noch Raketen zum Mond entworfen. Schickard, Pascal und Leibniz bauten Rechenmaschinen, doch die Mechanik ihrer Zeit war zu ungenau.
@@ -53,10 +59,10 @@ Im Zweiten Weltkrieg entstanden die ersten großen Rechner mit Relais und Röhre
 
 ![Schwarzweißfoto: Ein Saal mit Schaltschränken voller Kabel und Drehknöpfe, ein Mann und eine Frau arbeiten daran.](/bilder/rechnen-eniac.jpg "Glen Beck und Betty Snyder programmieren den ENIAC im Forschungslabor der US-Armee. | Foto: US Army, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eniac.jpg), gemeinfrei.")
 
-In den 1970er Jahren passte der Rechner in die Hosentasche, und der Rechenschieber verschwand. 1979 machte ein Programm namens VisiCalc den Computer zur Tabelle, in der sich alles von selbst neu rechnet.
+In den 1970er Jahren passte der Rechner in die Hosentasche. Der Rechenschieber verschwand. 1979 machte ein Programm namens VisiCalc den Computer zur Tabelle, in der sich alles von selbst neu rechnet.
 
 Heute rechnet das Telefon, ohne dass wir eine Zahl sehen. Abgenommen hat es uns das Addieren. Nicht abgenommen hat es uns die Frage, ob das Ergebnis überhaupt stimmen kann.
 
 ## Weiterlesen
 
-Warum eine Zunft die neuen Ziffern für gefährlich hielt und was Rechenmeister dagegen setzten, erzählt der lange Artikel unter [Abakisten gegen Algoristen](/artikel/geschichte-des-rechnens/#kapitel-8). Und wer wissen will, warum ausgerechnet arbeitslose Friseure Logarithmen berechneten, liest über das [Rechnen als Fabrikarbeit](/artikel/geschichte-des-rechnens/#kapitel-11).
+Warum eine Zunft die neuen Ziffern für gefährlich hielt und was Rechenmeister dagegen setzten, erzählt der lange Artikel unter [Abakisten gegen Algoristen](/artikel/geschichte-des-rechnens/#kapitel-8). Und wer wissen will, warum ausgerechnet arbeitslose Friseure Logarithmen berechneten, liest über das [Rechnen als Fabrikarbeit](/artikel/geschichte-des-rechnens/#kapitel-12).
