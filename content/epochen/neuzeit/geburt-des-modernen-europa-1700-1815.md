@@ -111,6 +111,8 @@ Die Mächte waren neu sortiert. Frankreich war das volkreichste Königreich West
 
 Und dann kam Lissabon. Prediger sahen in dem Beben eine Strafe Gottes. Voltaire, der berühmteste Schriftsteller der Zeit, schrieb ein bitteres Gedicht gegen den Optimismus, alles sei in der besten aller möglichen Welten zum Guten eingerichtet. Rousseau widersprach ihm: Nicht Gott, die Menschen hätten viele Stockwerke in engen Straßen gebaut. Kant untersuchte die Ursachen des Bebens mit natürlichen Erklärungen. Der portugiesische Minister, der spätere Marquis de Pombal, ließ die Unterstadt nach einem Raster wieder aufbauen, mit Häusern, die Erschütterungen besser widerstehen sollten. Gott wurde nicht abgeschafft. Aber immer mehr Menschen suchten die Ursache eines Unglücks auch in der Natur und in menschlichen Entscheidungen.
 
+Ganz starr war diese Ordnung nicht. Reiche Kaufleute kauften Ämter und damit Adelstitel, verarmte Adlige heirateten Bürgertöchter. Wer aufstieg, wollte aber meist in den höheren Stand hinein, nicht die Stände abschaffen. Dass Unterschiede von Geburt her ungerecht sein könnten, war eine Frage, die erst allmählich laut gestellt wurde.
+
 ## Ein Jahr auf dem Dorf
 
 Die meisten Menschen dieser Zeit haben keine Zeile über die Aufklärung gelesen. Ihr Kalender war der des Ackers. Im März wurde gepflügt, im Sommer geschnitten und gebunden, im Herbst gedroschen, was oft bis in den Winter dauerte. Kinder hüteten Gänse und Kühe, sobald sie laufen konnten. Frauen spannen an den langen Abenden, und in vielen Gegenden, etwa in Schlesien, Westfalen oder Flandern, lebte eine Familie halb vom Feld und halb vom Webstuhl. Ein Händler brachte Garn oder Flachs, holte die Leinwand ab und bestimmte den Preis. Historiker haben dafür den sperrigen Namen Protoindustrialisierung geprägt.
@@ -136,6 +138,8 @@ London hatte um 1800 fast eine Million Einwohner, Paris über eine halbe Million
 Der Schriftsteller Louis-Sébastien Mercier hat in den 1780er Jahren Paris beschrieben, wie man es sieht, wenn man zu Fuß geht: Wasserträger auf den Treppen, Kutschen, die Fußgänger bespritzen, Händler, die ihre Waren ausrufen, Bettler an den Kirchentüren. Ein paar Ecken weiter lagen die Stadtpaläste des Adels. Die Nähe von Glanz und Elend war jedem sichtbar.
 
 Die Obrigkeit versuchte zu ordnen. Sie ließ Straßen beleuchten, Häuser nummerieren, Friedhöfe an den Rand verlegen und Bettler in Arbeitshäuser sperren. Eine Polizei im heutigen Sinn entstand erst allmählich. In London zogen 1780 Menschenmengen tagelang plündernd durch die Straßen, weil ein Gesetz den Katholiken Erleichterungen gebracht hatte. Aufruhr gehörte zum städtischen Leben, lange bevor es eine Revolution gab. Neu war 1789 nicht, dass die Menge auf die Straße ging, sondern dass sie dabei im Namen der Nation handelte.
+
+Für Frauen war die Stadt Chance und Gefahr zugleich. Als Magd konnte man Geld zurücklegen und eine Mitgift sparen. Wer die Stellung verlor, krank oder schwanger wurde, stand schnell ohne Dach da. In den Findelhäusern von Paris und London wurden jedes Jahr Tausende Kinder abgegeben, von denen viele früh starben.
 
 ## Kaffee, Zeitung, Enzyklopädie
 
@@ -167,6 +171,8 @@ James Cook befuhr zwischen 1768 und 1779 den Pazifik, kartierte Küsten und brac
 
 Die Revolution übertrug den Geist des Messens auf den Alltag. Bisher hatte fast jede Stadt ihre eigene Elle und ihr eigenes Pfund. Nun sollte ein Meter gelten, abgeleitet aus dem Erdumfang, also aus der Natur und nicht aus dem Fuß eines Königs. Zwei Astronomen vermaßen dafür jahrelang die Strecke zwischen Dünkirchen und Barcelona, mitten im Krieg. Das neue Maß setzte sich nur langsam durch. Die Bauern auf den Märkten rechneten noch lange in den alten Einheiten.
 
+Nicht nur Gelehrte maßen. Staaten zählten Häuser und Einwohner, legten Kataster an und schickten Landvermesser übers Land. Wer wusste, wie viel Boden und wie viele Menschen es gab, konnte Steuern und Soldaten besser verlangen. Die neuen Zahlen halfen Reformern, Hungersnöte vorherzusehen, und Ministern, die Kassen zu füllen.
+
 ## Gott in unruhiger Zeit
 
 Man stellt sich das 18. Jahrhundert gern als Zeitalter des Zweifels vor. Die meisten Europäer erlebten es als fromm. In Deutschland sammelten Pietisten Gleichgesinnte zum Bibellesen und gründeten in Halle Waisenhäuser und Schulen. In England zog der Prediger John Wesley Tausende unter freiem Himmel an, aus seiner Bewegung entstand der Methodismus. Unter Juden Osteuropas breitete sich der Chassidismus aus, eine Bewegung der Freude und der charismatischen Lehrer. Und in den katholischen Ländern wurden weiterhin Wallfahrten begangen und Barockkirchen gebaut.
@@ -187,7 +193,7 @@ In Deutschland, das kein gemeinsames Zentrum hatte, wurde die Sprache selbst zur
 
 Großbritannien wurde in diesem Jahrhundert zur führenden Seemacht, und das hatte mit einer unromantischen Erfindung zu tun: einem verlässlichen Staatskredit. Seit 1694 gab es die Bank von England, das Parlament garantierte die Zinsen mit Steuern, vor allem auf Bier, Salz und andere Waren. Wer der Krone lieh, bekam sein Geld. Deshalb konnte London zu niedrigen Zinsen riesige Summen für Kriege aufbringen. Frankreich, mit größerer Bevölkerung, musste mehr zahlen und geriet häufiger in Not.
 
-Die Flotte schützte den Handel, und der Handel bezahlte die Flotte. Schiffe aus Bristol und Liverpool brachten Waffen und Stoffe nach Westafrika, verschleppte Menschen in die Karibik und nach Nordamerika, Zucker, Tabak und Baumwolle zurück. Britische Schiffe verschleppten im 18. Jahrhundert mehrere Millionen Afrikaner. Liverpool wurde zum größten Sklavenhafen Europas. Teile der britischen Oberschicht verdankten ihr Vermögen Plantagen. Wie viel dieser Handel zum Aufstieg der Wirtschaft beitrug, ist umstritten. Der Historiker Eric Williams sah darin 1944 einen Motor der Industrialisierung, viele Wirtschaftshistoriker rechnen den Beitrag geringer, aber nicht als null.
+Die Flotte schützte den Handel, und der Handel bezahlte die Flotte. Schiffe aus Bristol und Liverpool brachten Waffen und Stoffe nach Westafrika, verschleppte Menschen in die Karibik und nach Nordamerika, Zucker, Tabak und Baumwolle zurück. Britische Schiffe verschleppten im 18. Jahrhundert weit über zwei Millionen Afrikaner. Liverpool wurde zum größten Sklavenhafen Europas. Teile der britischen Oberschicht verdankten ihr Vermögen Plantagen. Wie viel dieser Handel zum Aufstieg der Wirtschaft beitrug, ist umstritten. Der Historiker Eric Williams sah darin 1944 einen Motor der Industrialisierung, viele Wirtschaftshistoriker rechnen den Beitrag geringer, aber nicht als null.
 
 Auch die Landwirtschaft änderte sich. Gemeindeland wurde eingehegt, also eingezäunt und an Einzelne vergeben, neue Fruchtfolgen mit Klee und Rüben nährten mehr Vieh und Boden. Die Ernten reichten für eine wachsende Bevölkerung, aber für manche Kleinbauern bedeutete die Einhegung das Ende ihrer Unabhängigkeit.
 
@@ -208,6 +214,8 @@ In Europa ging es um Schlesien, das der preußische König Friedrich II. 1740 Ö
 In Übersee siegte Großbritannien. 1759 fiel Quebec. In Indien hatte die Ostindienkompanie bereits 1757 bei Plassey gesiegt, weniger durch große Schlacht als durch Bestechung im feindlichen Lager. 1763 verlor Frankreich Kanada und die meisten Ansprüche in Indien. Die Kompanie, eine Handelsgesellschaft mit eigener Armee, wurde bald Herrscherin über Bengalen. Die Hungersnot von 1770 tötete dort Millionen, während die Steuern weiter eingetrieben wurden.
 
 Der Sieg hatte einen Haken. Die Schulden waren riesig, und London wollte die Kolonien in Nordamerika zur Kasse bitten. Frankreich sann auf Revanche.
+
+In Nordamerika waren auch die indigenen Völker Partei. Viele hielten sich an die Franzosen, die als Händler weniger Land beanspruchten als die britischen Siedler. Nach dem Sieg Londons erhoben sich mehrere Völker unter dem Ottawa Pontiac. Die Krone verbot 1763 Siedlungen jenseits der Berge, was die Kolonisten erbitterte. Auch daraus wuchs der Konflikt, der bald folgte.
 
 ## Herrscher mit Vernunft
 
@@ -297,6 +305,8 @@ Zur selben Zeit führte die Republik die allgemeine Aushebung ein. 1793 wurden a
 
 Im Juli 1794 stürzten Robespierres Gegner ihn selbst, aus Furcht, die Nächsten zu sein. War der Terror Folge der Lage oder der Idee, das Volk sei eins und jeder Gegner ein Feind? Furet und andere suchten die Wurzel in der politischen Kultur, andere in Krieg und Bürgerkrieg. Die Wahrheit hat wohl beides.
 
+Wie es in diesen Monaten war, lässt sich an Kleinigkeiten ablesen. Man trug die Kokarde, um nicht aufzufallen, und sprach leise über Preise. Eine Denunziation konnte genügen, um verhaftet zu werden, und wer einmal im Verdacht stand, fand schwer Fürsprecher. Freiheit und Angst lagen nun dicht beieinander.
+
 ## Die Freiheit, die man nicht meinte
 
 Auf der französischen Karibikinsel Saint-Domingue lebten um 1790 etwa eine halbe Million versklavte Menschen, die Zucker und Kaffee für Europa erzeugten, dazu eine kleine weiße Oberschicht und freie Menschen gemischter Herkunft. Die Sterblichkeit auf den Plantagen war so hoch, dass ständig neue Gefangene aus Afrika gebracht wurden. Im August 1791 erhoben sich die Versklavten im Norden. Sie brannten Plantagen nieder, und es wurde auf beiden Seiten grausam getötet. Was sie aus den Nachrichten über Freiheit und Rechte machten, war eine eigene Deutung, zu der auch afrikanische Erfahrungen und religiöse Bindungen gehörten.
@@ -317,6 +327,8 @@ In Spanien, wo er 1808 seinen Bruder auf den Thron setzte, stieß er auf einen W
 
 ![Radierung: Menschen kauern und knien in einer Höhle, von rechts ragen Gewehrläufe ins Bild](/bilder/geburt-goya.jpg "Francisco de Goya, »No se puede mirar« (Man kann nicht hinsehen), Blatt 26 der »Schrecken des Krieges«, entstanden ab 1810. | [Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/361851), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de)")
 
+Er regierte mit Gesetzen und Plebisziten, aber auch mit Zensur und Geheimpolizei. Zeitungen wurden bis auf wenige verboten, Gegner überwacht oder verbannt. Für viele Franzosen wog die Ruhe nach den Jahren des Umsturzes dennoch schwer. Sie hatten eine Republik verloren und ihre neu erworbenen Äcker behalten.
+
 ## Der neue Grundriss
 
 Was Napoleon eroberte, ordnete er neu. 1803 wurden im Reich geistliche Fürstentümer aufgehoben und fast alle Reichsstädte ihren Nachbarn zugeschlagen. 1806 schlossen sich süd- und westdeutsche Staaten zum Rheinbund zusammen, und am 6. August legte Franz II. die Krone des Heiligen Römischen Reiches nieder. Damit endete nach Jahrhunderten eine Ordnung, deren Anfänge auf Karl den Großen und Otto zurückgeführt wurden. In Deutschland schrumpfte die Zahl der Herrschaften von Hunderten auf einige Dutzend.
@@ -324,6 +336,8 @@ Was Napoleon eroberte, ordnete er neu. 1803 wurden im Reich geistliche Fürstent
 1804 erschien der Code civil, das Gesetzbuch mit gleichem Recht für alle Männer vor dem Gesetz, geschütztem Eigentum, Zivilehe und freier Berufswahl. Er band Frauen allerdings eng an den Ehemann. Er galt in Teilen Deutschlands, in Italien, den Niederlanden und Polen, und prägt bis heute Rechtsordnungen in vielen Ländern. Französische Präfekten führten Register, Maße und Steuern ein. Feudalabgaben fielen vielerorts, mit Entschädigungen, die die Befreiung für Bauern oft langsam machten.
 
 Die Besiegten reformierten, um bestehen zu können. Nach der Niederlage von 1806 befreiten preußische Minister wie Stein und Hardenberg die Bauern von der Erbuntertänigkeit, gaben Städten Selbstverwaltung, öffneten Gewerbe und führten die Juden 1812 weitgehend in die Staatsbürgerschaft. Die Heeresreformer Scharnhorst und Gneisenau bereiteten eine allgemeine Wehrpflicht vor, die 1813 und 1814 kam. Wilhelm von Humboldt baute Schulen und die Universität Berlin auf. In anderen Gegenden, in Russland, Großbritannien oder im osmanischen Südosten, kamen diese Reformen kaum oder gar nicht an.
+
+Der Umbau hatte Sieger und Verlierer. Viele Fürsten in Süddeutschland gewannen Land und Titel, etwa Bayern und Württemberg, die Könige wurden. Klöster verschwanden, ihr Besitz ging an den Staat, Bibliotheken wurden zerstreut. Für die Menschen änderte sich der Landesherr, manchmal auch das Maß, die Münze und das Gericht, innerhalb weniger Jahre mehrfach.
 
 ## Leben in der Zeit der Kriege
 
@@ -348,6 +362,8 @@ Man nennt die Zeit danach Restauration. Sie stellte Throne wieder her, aber nich
 Die Leitfrage lautete, wie aus der Ständeordnung eine Welt wurde, in der Herrschaft sich rechtfertigen muss. Keine Ursache erklärt es. Die Aufklärung gab Worte, Schulden öffneten die Tür, Brotpreise trieben Menschen auf die Straße, Krieg machte aus Reformen Notwendigkeiten, Maschinen begannen die Arbeit umzuwälzen. Die neuen Rechte galten zunächst für Männer mit Besitz, nicht für Frauen, Versklavte oder Kolonisierte. Aber sie waren nun formuliert, und wer ausgeschlossen war, konnte sich auf sie berufen. Darin liegt vielleicht das Wichtigste, das aus diesem Jahrhundert kam.
 
 Wie das 19. Jahrhundert mit diesem Erbe umging, erzählt [Das lange 19. Jahrhundert](/artikel/das-lange-19-jahrhundert-1815-1914/).
+
+Frauen sucht man unter den Unterzeichnern vergebens. Und doch führten sie in Wien Salons, in denen Diplomaten Nachrichten tauschten, und Gräfinnen und Bürgerfrauen verhandelten im Hintergrund mit. Das Neue an dieser Epoche, die Frage, wer mitreden darf, war auf dem Kongress so ungelöst wie anderswo.
 
 # Quellen und weiterführende Literatur
 
