@@ -30,6 +30,58 @@
       282.2
     ]
   },
+  "ausbreitung-des-menschen": {
+    "datei": "ausbreitung-des-menschen.c10ea2bb.mp3",
+    "sekunden": 2019,
+    "text": "97d2284dd6e1",
+    "stimme": "ryan",
+    "kapitel": [
+      4.3,
+      99,
+      164.1,
+      315.6,
+      464.3,
+      595.8,
+      700.5,
+      818.2,
+      919.6,
+      1082.1,
+      1181.2,
+      1317.4,
+      1425.6,
+      1510,
+      1627.7,
+      1755,
+      1903.7,
+      1957.4
+    ]
+  },
+  "ausbreitung-des-menschen-kurz": {
+    "datei": "ausbreitung-des-menschen-kurz.9ca859c9.mp3",
+    "sekunden": 351,
+    "text": "6932ef54d140",
+    "stimme": "ryan",
+    "kapitel": [
+      37.4,
+      96.2,
+      137.5,
+      208.9,
+      271
+    ]
+  },
+  "christentum-europa-kurz": {
+    "datei": "christentum-europa-kurz.14013975.mp3",
+    "sekunden": 342,
+    "text": "33601126d4a1",
+    "stimme": "ryan",
+    "kapitel": [
+      48.5,
+      102.5,
+      166.6,
+      213.3,
+      261.2
+    ]
+  },
   "ende-der-eiszeit": {
     "datei": "ende-der-eiszeit.0125740d.mp3",
     "sekunden": 1823,
