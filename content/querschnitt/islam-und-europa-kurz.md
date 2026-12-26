@@ -32,6 +32,12 @@ Bald gab es nicht mehr ein Reich, sondern viele. In Bagdad übersetzten Gelehrte
 
 ![Foto: Ein dämmriger Saal mit vielen Säulen und doppelten, rot und weiß gestreiften Bögen.](/bilder/islam-cordoba.jpg "Die Große Moschee von Córdoba, heute Kathedrale. Begonnen im 8. Jahrhundert, mehrfach erweitert. | Foto: Steven J. Dunlop, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mosque_of_Cordoba_Spain.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
 
+## Glanz und Zerfall
+
+Die neuen Herrscher stritten früh untereinander. Wer Nachfolger des Propheten sein durfte, spaltet Sunniten und Schiiten bis heute. 750 stürzte eine Revolution die Umayyaden, und die Abbasiden verlegten das Zentrum in den Irak. Nur ein Umayyade entkam nach Spanien und gründete dort eine eigene Herrschaft.
+
+Aus dem Reich wurde eine Welt: eine gemeinsame Sprache der Gelehrten, weite Handelswege, Städte, die größer waren als alles im lateinischen Westen. Politisch aber zerfiel sie in viele Staaten. Seit dem 11. Jahrhundert gaben türkische Krieger aus der Steppe den Ton an. 1071 schlugen die Seldschuken bei Manzikert den byzantinischen Kaiser, und Anatolien begann, türkisch zu werden.
+
 ## Kreuz, Halbmond und viele Fronten
 
 1099 nahmen Kreuzfahrer Jerusalem in einem Blutbad, möglich auch, weil ihre Gegner zerstritten waren. Saladin holte die Stadt 1187 zurück. 1204 plünderte ein Kreuzzug das christliche Konstantinopel.
@@ -55,6 +61,12 @@ Im 16. Jahrhundert standen drei mächtige Reiche nebeneinander: die Osmanen, die
 1683 scheiterte die zweite Belagerung Wiens. Von da an ging es rückwärts. Europas Staaten hatten in ständiger Konkurrenz Steuern, Heere und Flotten ausgebaut, sie verfügten über die Ozeane und später über Fabriken. 1798 landete Bonaparte in Ägypten. Am Ende des Ersten Weltkriegs zerfiel das Osmanische Reich, 1924 wurde das Kalifat abgeschafft.
 
 Danach kamen Unabhängigkeit, neue Grenzen und neue Kriege. Wer die Geschichte überblickt, sieht keinen ewigen Sieger. Um 700 stand Europa in der Defensive, um 1100 griff es an, um 1500 rückten die Osmanen vor, um 1900 herrschte Europa fast überall.
+
+## Nach den Reichen
+
+Der Wettstreit war damit nicht zu Ende, er nahm neue Formen an. Briten und Franzosen zogen im Nahen Osten Grenzen, die bis heute umkämpft sind. Die Türkei, Ägypten, Iran und Saudi-Arabien suchten ganz verschiedene Wege zwischen Religion, Nation und Moderne. 1979 veränderten die Revolution in Iran und der sowjetische Einmarsch in Afghanistan die Lage erneut.
+
+Bei alldem lohnt ein zweiter Blick. Zwischen den Schlachten lagen lange Zeiten des Handels und des Austauschs. Arabische Übersetzungen nährten Europas Universitäten, und die Suche nach einem Weg an den muslimischen Zwischenhändlern vorbei trieb die Seefahrer auf die Ozeane.
 
 ## Weiterlesen
 
