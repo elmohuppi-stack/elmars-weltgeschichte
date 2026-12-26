@@ -123,6 +123,24 @@ export const KULTUREN: Reihe[] = [
     ],
     wirkung: ['geschichte-des-rechnens', 'die-moderne-welt-seit-1945', 'der-westen-erobert-die-welt-1750-1914'],
   },
+  {
+    slug: 'deutschland', titel: 'Deutschland', leittitel: 'Viele Länder, viele Antworten',
+    wirkungTitel: 'Der weitere europäische Rahmen',
+    text: 'Was dieses Deutschland sein sollte, wer das jeweils anders sah und wie man heute darüber urteilen kann.',
+    gruppen: [
+      { titel: 'Das alte Reich', teile: [
+        { topic: 'deutschland-reich-im-mittelalter', titel: 'Ein Reich, bevor es Deutschland gab', zeit: '800–1495', text: 'Kaiser, Päpste, Fürsten und Städte, aber kein Königsstaat.' },
+        { topic: 'deutschland-glaube-und-krieg', titel: 'Ein Reich, zwei Bekenntnisse', zeit: '1495–1648', text: 'Reformation, Bauernkrieg, Dreißigjähriger Krieg und der Frieden von 1648.' },
+        { topic: 'deutschland-viele-staaten', titel: 'Viele Staaten, eine Sprache', zeit: '1648–1815', text: 'Preußen und Österreich, Aufklärung, Napoleon und das Ende des Reiches.' },
+      ] },
+      { titel: 'Nation und Gegenwart', teile: [
+        { topic: 'deutschland-einheit-und-freiheit', titel: 'Einheit und Freiheit', zeit: '1815–1914', text: 'Vormärz, 1848, Bismarck, 1871 und das Kaiserreich.' },
+        { topic: 'deutschland-1914-1945', titel: 'Krieg, Demokratie, Verbrechen', zeit: '1914–1945', text: 'Weltkrieg, Weimar, Diktatur und Holocaust.' },
+        { topic: 'deutschland-seit-1945', titel: 'Zwei Staaten, dann einer', zeit: '1945 – heute', text: 'Besatzung, Bundesrepublik, DDR, 1989 und die Zeit danach.' },
+      ] },
+    ],
+    wirkung: ['das-werden-europas-800-1300', 'das-lange-19-jahrhundert-1815-1914', 'die-moderne-welt-seit-1945'],
+  },
 ];
 
 export const DENKEN: Reihe[] = [
