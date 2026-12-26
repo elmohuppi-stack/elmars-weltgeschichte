@@ -13,9 +13,15 @@ In `content/` nachsehen, ob es das Thema schon gibt. Eine vorhandene Datei mit `
 
 ## Artikel schreiben
 
+Nach `.claude/skills/artikel-schreiben/SKILL.md` vorgehen (in Claude Code der Skill `artikel-schreiben`): Recherche, Dramaturgie, Erzählweise, Überarbeitung und Prüfskript. Das Wichtigste:
+
 - Auf Deutsch, erzählend und anschaulich; Gesichertes, Vermutetes und Umstrittenes auseinanderhalten.
 - Quellen recherchieren und nur nennen, was wirklich gefunden und geprüft wurde. Nichts erfinden. Ist die Recherche nicht möglich, das im Pull Request deutlich sagen und offene Belege unter `# Prüfpunkte` vermerken.
 - Alle Metadaten ausfüllen, auch `fragen` und `stationen`.
+
+## Artikel prüfen und verbessern
+
+Nach `.claude/skills/artikel-ueberarbeiten/SKILL.md` vorgehen (in Claude Code der Skill `artikel-ueberarbeiten`). Jeder Artikel muss sich gut lesen und gut vorlesen lassen.
 
 ## Bilder, Karten und Schemata
 
