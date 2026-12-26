@@ -4,13 +4,14 @@ slug: "usa"
 status: veroeffentlicht
 summary: "Eine Geschichte von Freiheit, Expansion, Gewalt, Erfindungsgeist und Macht: wie aus dreizehn Kolonien eine Weltmacht wurde und warum sie heute so sehr mit sich selbst ringt."
 topic: "usa"
+edition: "lang"
 topics: [USA, Amerika, Revolution, Sklaverei, Wirtschaftsgeschichte, Technik, Demokratie]
 themen: ["Herrschaft & Staat", "Freiheit & Recht", "Wirtschaft & Handel"]
 art: "Land & Kultur"
 region: ["Amerika"]
 related: ["amerikanischer-buergerkrieg", "amerika-vor-kolumbus"]
 created: "2026-12-25"
-updated: "2026-12-25"
+updated: "2026-12-26"
 erschienen: 2026-12-25T22:20:39+01:00
 farbe: "blau"
 von: 1492
@@ -96,21 +97,11 @@ Daraus entstand eine Nation, die sich nicht nur als Staat verstand, sondern als 
 
 Dieses Versprechen war von Anfang an widersprüchlich. Die Revolutionäre sprachen von Freiheit, und viele von ihnen hielten Menschen als Sklaven. Sie lehnten sich gegen Fremdherrschaft auf und verdrängten die indigene Bevölkerung. Sie verkündeten die Gleichheit aller Menschen und schlossen Frauen, Versklavte und große Teile der übrigen Bevölkerung von politischen Rechten aus. Gerade diese Widersprüche sind entscheidend. Sie verschwanden nicht mit der Staatsgründung, sondern begleiteten das Land durch seine gesamte Geschichte und prägen seine Konflikte bis heute.
 
-Um die Vereinigten Staaten zu verstehen, müssen wir deshalb mehrere Geschichten zugleich erzählen:
-
-- die europäische Kolonisierung und die Konkurrenz der europäischen Mächte,
-- das Entstehen einer eigenständigen amerikanischen Gesellschaft,
-- die Revolution und die Gründung einer ungewöhnlichen Republik,
-- die territoriale Expansion und die Verdrängung der indigenen Bevölkerung,
-- den Aufstieg zur Wirtschafts- und Industriemacht,
-- den Bürgerkrieg und die ungelöste Frage nach Freiheit, Gleichheit und Rassismus,
-- den Weg zur Weltmacht und schließlich zur führenden Supermacht,
-- eine außergewöhnlich einflussreiche Wissenschafts-, Technologie- und Kulturindustrie
-- und die wachsende gesellschaftliche und politische Spaltung.
+Um die Vereinigten Staaten zu verstehen, müssen wir deshalb mehrere Geschichten zugleich erzählen. Dazu gehören die europäische Eroberung und der Wettstreit der Mächte, das Werden einer eigenen Gesellschaft, die Revolution und eine ungewöhnliche Republik. Dazu gehören die Ausdehnung nach Westen und die Verdrängung der indigenen Völker, der Aufstieg zur Industriemacht, der Bürgerkrieg und die offene Frage nach Freiheit und Gleichheit. Und schließlich der Weg zur Supermacht, eine enorm einflussreiche Wissenschaft und Kultur und eine wachsende Spaltung.
 
 Eine Vorbemerkung ist wichtig. Die Geschichte der USA ist nicht nur eine Erfolgsgeschichte. Ebenso wenig lässt sie sich auf Imperialismus, Kapitalismus, Rassismus und militärische Macht reduzieren. Wer nur eine dieser Perspektiven betrachtet, verpasst einen wesentlichen Teil der Erklärung.
 
-## 1. Amerika vor den Vereinigten Staaten
+## Amerika vor den Vereinigten Staaten
 
 ### Kein unbewohnter Kontinent
 
@@ -118,14 +109,7 @@ Als Christoph Kolumbus 1492 in der Karibik ankam, betrat er keinen menschenleere
 
 Auch Nordamerika war keineswegs ein rückständiger, einheitlicher Raum umherziehender Jäger und Sammler. Es gab sesshafte Ackerbaugesellschaften, große Handelsnetze, befestigte Siedlungen, politische Bündnisse und komplexe religiöse Systeme. Im Mississippi-Tal und im Südosten entstanden bedeutende städtische Zentren. Cahokia, nahe dem heutigen St. Louis, gehörte zwischen etwa 1050 und 1350 zu den größten Siedlungen nördlich von Mexiko.
 
-Die indigene Bevölkerung war politisch und kulturell äußerst vielfältig. Zu den bedeutenden Gesellschaften gehörten:
-
-- die Irokesen oder Haudenosaunee im Nordosten, eine politische Konföderation mehrerer Nationen,
-- die Powhatan im heutigen Virginia,
-- die Cherokee im Südosten,
-- die Choctaw und Chickasaw in den heutigen Staaten Mississippi und Alabama,
-- die Pueblo-Gesellschaften im Südwesten
-- und die vielen Völker der Great Plains, deren Lebensweise sich durch das von Europäern eingeführte Pferd grundlegend verändern sollte.
+Die indigene Bevölkerung war politisch und kulturell äußerst vielfältig. Zu den bedeutenden Gesellschaften gehörten. Im Nordosten lebten die Haudenosaunee, auch Irokesen genannt, verbunden in einem politischen Bund mehrerer Nationen, im heutigen Virginia die Powhatan, im Südosten die Cherokee, in den Gegenden des heutigen Mississippi und Alabama die Choctaw und Chickasaw. Im Südwesten gab es die Gesellschaften der Pueblos, und auf den großen Ebenen lebten viele Völker, deren Leben sich durch das von Europäern eingeführte Pferd von Grund auf verändern sollte.
 
 Die europäischen Kolonisten kamen also in eine Welt mit eigenen Ordnungen, Territorien, Handelsbeziehungen und Konflikten. Ihre Expansion war nicht einfach die Besiedlung eines neuen Landes. Sie war die schrittweise Eroberung und Umgestaltung einer Welt, die es bereits gab.
 
@@ -151,19 +135,11 @@ England begann vergleichsweise spät mit der dauerhaften Kolonisierung Nordameri
 
 Ein weiteres wichtiges Ereignis war die Ankunft der sogenannten Pilgerväter in Plymouth, Massachusetts, im Jahr 1620. Sie waren überwiegend religiöse Separatisten, die sich von der anglikanischen Kirche getrennt hatten und ihren Glauben nach eigenen Vorstellungen leben wollten. Hier entstand ein Motiv, das die amerikanische Geschichte bis heute begleitet: die Vorstellung, man könne eine neue Gesellschaft aufbauen, die besser, freier oder moralisch überlegen sei als die alte Welt. Die Pilgerväter waren allerdings weder die einzigen noch die typischen frühen Kolonisten. Die englischen Kolonien waren von Anfang an religiös, wirtschaftlich und gesellschaftlich vielfältig.
 
-## 2. Die englischen Kolonien: Vielfalt und wachsendes Selbstbewusstsein
+## Die englischen Kolonien: Vielfalt und wachsendes Selbstbewusstsein
 
 ### Europas Mächte konkurrieren um Nordamerika
 
-Im 17. und 18. Jahrhundert wurde Nordamerika zu einem Schauplatz europäischer Großmachtpolitik. Die wichtigsten Konkurrenten waren:
-
-| Macht | Wichtigste Gebiete | Interessen |
-| --- | --- | --- |
-| Spanien | Florida, Südwesten | Landwirtschaft, Mission, Kontrolle |
-| Frankreich | Kanada, Mississippi-Tal | Pelze und Handel, strategische Kontrolle |
-| England | Atlantikküste | Landwirtschaft, Handel, Besiedlung |
-| Niederlande | Hudson-Tal | Handel und Schifffahrt |
-| Schweden | Delaware-Tal | Handel und Siedlungen |
+Im 17. und 18. Jahrhundert wurde Nordamerika zu einem Schauplatz europäischer Großmachtpolitik. Die wichtigsten Konkurrenten waren. Spanien saß in Florida und im Südwesten, wo es um Landwirtschaft, Mission und Herrschaft ging. Frankreich hielt Kanada und das Tal des Mississippi und lebte dort vor allem vom Pelzhandel. England besiedelte die Atlantikküste mit Farmen und Handelsstädten. Die Niederländer trieben am Hudson Handel und Schifffahrt, die Schweden gründeten am Delaware kleine Siedlungen.
 
 Die Niederländer gründeten zum Beispiel Neu-Amsterdam auf der Insel Manhattan. 1664 nahmen die Engländer die Siedlung ein und nannten sie New York. Das kleine Beispiel zeigt, wie wenig selbstverständlich die spätere Landkarte Amerikas zunächst war.
 
@@ -177,11 +153,13 @@ Dazu kam eine bemerkenswerte wirtschaftliche Entwicklung. Im 18. Jahrhundert wuc
 
 Das ist ein wichtiger Punkt. Die amerikanische Revolution war nicht einfach ein Aufstand armer Siedler gegen eine unterdrückende Monarchie. Viele ihrer Anführer waren wohlhabende Kaufleute, Plantagenbesitzer, Anwälte und Grundbesitzer. Sie hatten viel zu verlieren und wollten vor allem ihre politischen und wirtschaftlichen Spielräume verteidigen.
 
-## 3. Die Revolution: Wie aus Untertanen Amerikaner wurden
+## Die Revolution: Wie aus Untertanen Amerikaner wurden
 
 ### Der Siebenjährige Krieg verschiebt die Macht
 
 Um die Revolution zu verstehen, muss man zuerst einen Krieg betrachten, der in Europa oft als europäische Episode behandelt wird: den Siebenjährigen Krieg von 1756 bis 1763. In Nordamerika begann er schon 1754. Großbritannien und Frankreich kämpften um das Ohio-Tal und die Gebiete im Westen. Auf beiden Seiten standen indigene Verbündete, die keineswegs nur Helfer europäischer Mächte waren, sondern eigene territoriale und politische Ziele verfolgten. Der Konflikt weitete sich zu einem weltweiten Krieg aus, der Europa, Indien, die Karibik und andere Regionen erfasste.
+
+![Gemälde: In einem Saal legen fünf Männer einem Vorsitzenden ein Schriftstück vor, viele andere sitzen dabei.](/bilder/usa-erklaerung.jpg "Der Entwurf der Unabhängigkeitserklärung wird dem Kongress vorgelegt, gemalt Jahrzehnte später. | Gemälde: John Trumbull, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg), gemeinfrei.")
 
 Großbritannien siegte und verdrängte Frankreich weitgehend aus Nordamerika. Im Frieden von Paris 1763 erhielt es Kanada und die französischen Gebiete östlich des Mississippi. Spanien musste Florida abtreten. Damit war Großbritannien die beherrschende Kolonialmacht auf dem Kontinent.
 
@@ -217,7 +195,7 @@ Die Entscheidung fiel 1781 bei Yorktown. Französische und amerikanische Truppen
 
 Die Revolution wird oft als rein amerikanischer Freiheitskampf erzählt. Tatsächlich war sie auch ein Ergebnis europäischer Machtpolitik. Ohne französische Hilfe hätten die Vereinigten Staaten den Krieg womöglich nicht gewonnen. Die Amerikaner nutzten die Rivalität der Europäer, um sich von einer europäischen Großmacht zu lösen. Darin liegt eine bemerkenswerte Ironie: Die erste große erfolgreiche Revolution gegen eine Kolonialherrschaft wurde wesentlich durch die Waffenhilfe einer anderen Kolonialmacht möglich.
 
-## 4. Eine Republik wird erfunden
+## Eine Republik wird erfunden
 
 ### Ein schwacher Anfang
 
@@ -245,7 +223,7 @@ Besonders aufschlussreich ist der Streit zwischen Hamilton und Jefferson. Hamilt
 
 Aus diesen Auseinandersetzungen gingen die ersten politischen Parteien hervor. Die USA waren also keineswegs von Anfang an geeint. Parteienstreit und tiefe ideologische Gegensätze gehörten schon zur Gründungszeit.
 
-## 5. Der Weg nach Westen: Von der Küste zum Kontinent
+## Der Weg nach Westen: Von der Küste zum Kontinent
 
 ### Der Louisiana Purchase
 
@@ -269,19 +247,7 @@ In den 1830er Jahren wurde die Politik gegenüber den indigenen Nationen besonde
 
 ### Kauf, Vertrag und Krieg
 
-Das Staatsgebiet wuchs in mehreren Etappen:
-
-| Jahr | Gebiet | Erwerb |
-| --- | --- | --- |
-| 1783 | Gebiete bis zum Mississippi | Frieden mit Großbritannien |
-| 1803 | Louisiana | Kauf von Frankreich |
-| 1819 | Florida | Vertrag mit Spanien |
-| 1845 | Texas | Beitritt zur Union |
-| 1846 | Oregon-Gebiet | Vertrag mit Großbritannien |
-| 1848 | Kalifornien und Südwesten | Krieg gegen Mexiko |
-| 1853 | Südliches Arizona und New Mexico | Gadsden-Kauf |
-| 1867 | Alaska | Kauf von Russland |
-| 1898 | Hawaii | Annexion |
+Das Staatsgebiet wuchs in mehreren Etappen. 1783 reichte das Land nach dem Frieden mit Großbritannien bis zum Mississippi. 1803 kaufte es von Frankreich das riesige Louisiana, 1819 kam durch einen Vertrag mit Spanien Florida hinzu. 1845 trat Texas der Union bei, 1846 wurde das Oregon-Gebiet vertraglich geteilt, und 1848 brachte der Krieg gegen Mexiko Kalifornien und den Südwesten. Es folgten 1853 ein Landkauf im Süden des heutigen Arizona und New Mexico, 1867 der Kauf Alaskas von Russland und 1898 die Annexion Hawaiis.
 
 Besonders folgenreich war der Krieg gegen Mexiko von 1846 bis 1848. Texas hatte sich 1836 von Mexiko losgesagt und war 1845 den USA beigetreten. Mexiko sah darin eine Provokation, zumal beide Staaten auch über den Grenzverlauf stritten. Der Krieg endete mit einer vollständigen Niederlage Mexikos. Im Vertrag von Guadalupe Hidalgo musste es 1848 ein riesiges Gebiet abtreten, darunter große Teile der heutigen Staaten Kalifornien, Nevada, Utah, Arizona und New Mexico. Damit hatten die Vereinigten Staaten ihre kontinentale Ausdehnung weitgehend erreicht.
 
@@ -297,50 +263,15 @@ Die Expansion war nicht nur Sache des Staates. Millionen Menschen zogen im 19. J
 
 Noch folgenreicher war der Eisenbahnbau. 1869 wurde die erste Bahnverbindung quer über den Kontinent fertiggestellt. Nun ließ er sich viel schneller durchqueren, und Waren, Menschen und Rohstoffe konnten in bisher unbekannten Mengen befördert werden. Was Kanäle und Eisenbahnen für die Industrialisierung Europas bedeuteten, bedeutete die Eisenbahn auch für die USA. Sie schuf einen nationalen Markt.
 
-## 6. Von 13 zu 50 Staaten
+## Von 13 zu 50 Staaten
 
 Wie wurden aus den 13 Gründungsstaaten die heutigen 50? Gebiet zu erwerben war das eine, daraus gleichberechtigte Bundesstaaten zu machen das andere. Der zweite Vorgang zog sich über fast zwei Jahrhunderte hin.
 
-Die 13 ursprünglichen Staaten waren, in der Reihenfolge, in der sie die Verfassung annahmen: Delaware, Pennsylvania, New Jersey, Georgia, Connecticut, Massachusetts, Maryland, South Carolina, New Hampshire, Virginia, New York, North Carolina und Rhode Island. Danach kamen nach und nach 37 weitere hinzu:
+Die 13 ursprünglichen Staaten waren, in der Reihenfolge, in der sie die Verfassung annahmen: Delaware, Pennsylvania, New Jersey, Georgia, Connecticut, Massachusetts, Maryland, South Carolina, New Hampshire, Virginia, New York, North Carolina und Rhode Island. Danach kamen nach und nach 37 weitere hinzu. Zuerst kamen Vermont, das sich eine Zeit lang selbst regiert hatte, und Kentucky und Tennessee jenseits der Berge. Ohio entstand 1803 im Nordwestterritorium. Zwischen 1812 und 1821 folgten Louisiana, Indiana, Mississippi, Illinois, Alabama, Maine und Missouri, das eine Krise um die Sklaverei auslöste. Bis 1860 wuchs die Union über Arkansas, Michigan, Florida, Texas, Iowa und Wisconsin bis an den Pazifik, wo der Goldrausch Kalifornien groß machte und wenig später Oregon folgte; auch Minnesota kam dazu. Im Umkreis des Bürgerkriegs traten Kansas, West Virginia, Nevada und Nebraska bei. Colorado folgte 1876, um 1890 gleich eine ganze Reihe im Nordwesten von North Dakota bis Wyoming, dann Utah, Oklahoma und 1912 New Mexico und Arizona. Die letzten waren 1959 Alaska und Hawaii.
 
-| Jahr | Staat | Historischer Hintergrund |
-| --- | --- | --- |
-| 1791 | Vermont | Ehemals eigenständige Republik |
-| 1792 | Kentucky | Abspaltung von Virginia |
-| 1796 | Tennessee | Westliche Siedlungsgebiete |
-| 1803 | Ohio | Nordwestterritorium |
-| 1812 | Louisiana | Gebiet des Louisiana Purchase |
-| 1816 | Indiana | Expansion nach Westen |
-| 1817 | Mississippi | Plantagenwirtschaft im Süden |
-| 1818 | Illinois | Ausbau des Mittleren Westens |
-| 1819 | Alabama | Plantagenwirtschaft im Süden |
-| 1820 | Maine | Abtrennung von Massachusetts |
-| 1821 | Missouri | Missouri-Kompromiss |
-| 1836 | Arkansas | Expansion nach Südwesten |
-| 1837 | Michigan | Gebiet der Großen Seen |
-| 1845 | Florida und Texas | Ehemals spanisches Gebiet und ehemalige Republik Texas |
-| 1846 | Iowa | Landwirtschaftliche Expansion |
-| 1848 | Wisconsin | Große Seen |
-| 1850 | Kalifornien | Goldrausch |
-| 1858 | Minnesota | Besiedlung im Nordwesten |
-| 1859 | Oregon | Pazifikküste |
-| 1861 | Kansas | Konflikt um die Sklaverei |
-| 1863 | West Virginia | Abspaltung von Virginia im Bürgerkrieg |
-| 1864 | Nevada | Silberbergbau |
-| 1867 | Nebraska | Great Plains |
-| 1876 | Colorado | Bergbau in den Rocky Mountains |
-| 1889 | North Dakota und South Dakota | Besiedlung der Great Plains |
-| 1889 | Montana | Bergbau und Landwirtschaft |
-| 1889 | Washington | Pazifischer Nordwesten |
-| 1890 | Idaho und Wyoming | Westliche Territorien |
-| 1896 | Utah | Ehemaliges Mormonen-Territorium |
-| 1907 | Oklahoma | Ehemaliges Indianerterritorium |
-| 1912 | New Mexico und Arizona | Südwestliche Territorien |
-| 1959 | Alaska und Hawaii | Die beiden letzten Bundesstaaten |
+Damit war die heutige Zahl von 50 erreicht.
 
-Mit Alaska und Hawaii war 1959 die heutige Zahl von 50 erreicht.
-
-## 7. Sklaverei, Bürgerkrieg und unvollendete Freiheit
+## Sklaverei, Bürgerkrieg und unvollendete Freiheit
 
 Wer diesen Konflikt genauer verfolgen will, findet ihn ausführlich im Artikel [Der amerikanische Bürgerkrieg](/artikel/amerikanischer-buergerkrieg/).
 
@@ -388,11 +319,13 @@ Doch die weißen Eliten des Südens wehrten sich. Rassistische Gewaltorganisatio
 
 Der Bürgerkrieg hatte die Sklaverei beendet, aber nicht den Rassismus. Hier liegt ein wichtiger Schlüssel zum heutigen Amerika: Dieser Krieg ist kein abgeschlossenes Kapitel. Seine politischen und gesellschaftlichen Folgen reichen bis in die Gegenwart.
 
-## 8. Die Industriemacht: Wie Amerika an Europa vorbeizog
+## Die Industriemacht: Wie Amerika an Europa vorbeizog
 
 ### Fünf Vorteile
 
 Nach dem Bürgerkrieg begann eine außergewöhnliche wirtschaftliche Entwicklung. Die USA besaßen mehrere Vorteile, die in dieser Kombination kaum ein anderes Land hatte.
+
+![Schwarzweißfoto: Ein Arbeiter zieht mit einem großen Schraubenschlüssel eine Mutter an einer Maschine fest.](/bilder/usa-mechaniker.jpg "Mechaniker an einer Dampfpumpe, um 1920. | Foto: Lewis Hine, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lewis_Hine_Power_house_mechanic_working_on_steam_pump.jpg), gemeinfrei.")
 
 Erstens verfügten sie über ein riesiges zusammenhängendes Gebiet mit weiten Ackerflächen, Wäldern, Kohle, Eisenerz, Erdöl und anderen Rohstoffen. Zweitens hatten sie einen großen Binnenmarkt. Die Eisenbahn verband die Regionen, und die Unternehmen konnten immer größere Mengen absetzen. Drittens wuchs die Bevölkerung rasch, weil Millionen Einwanderer aus Europa und später auch aus Asien kamen. Viertens war die Wirtschaftsstruktur vergleichsweise jung. Während in Europa vielerorts noch Reste feudaler Besitzverhältnisse, ständische Vorrechte und alte Einrichtungen bremsten, konnten amerikanische Firmen in vielen Bereichen neue Produktionsmethoden einführen. Und fünftens entstand eine starke Unternehmerkultur. Investitionen, technische Experimente, Expansion und die Bereitschaft zu großen Risiken wurden zu Kennzeichen der amerikanischen Wirtschaft.
 
@@ -418,11 +351,13 @@ Um 1900 hatten die Vereinigten Staaten Großbritannien als führende Industriewi
 
 Der Vergleich mit Europa ist aufschlussreich. Die USA waren nicht in jeder Wissenschaft und Technik überlegen. In vielen Bereichen der Chemie, Physik, Elektrotechnik und Ingenieurkunst blieben Deutschland, Großbritannien und Frankreich führend. Aber die Amerikaner waren außergewöhnlich gut darin, Erfindungen zu vermarkten und in große industrielle Systeme zu übersetzen. Eine neue Idee blieb nicht unbedingt im Labor. Sie konnte rasch zu einem Unternehmen, einer Fabrik, einem Produkt und schließlich zu einem Massenmarkt werden. Diese Fähigkeit sollte später für die amerikanische Technologieführerschaft entscheidend werden.
 
-## 9. Auf dem Weg zur Weltmacht: 1898 bis 1939
+## Auf dem Weg zur Weltmacht: 1898 bis 1939
 
 ### Der Krieg von 1898: Amerika wird imperial
 
 Bis zum Ende des 19. Jahrhunderts hatten die USA vor allem innerhalb Nordamerikas expandiert. 1898 änderte sich das. Im Krieg gegen Spanien siegten sie und erhielten die Kontrolle über Puerto Rico, Guam und die Philippinen. Kuba wurde zwar formal unabhängig, geriet aber unter starken amerikanischen Einfluss. Im selben Jahr annektierten die USA auch Hawaii. Damit besaßen sie erstmals größere Gebiete in Übersee und begannen, eine weltweite Marine- und Außenpolitik zu betreiben.
+
+![Schwarzweißfoto: Frauen und Kinder mit Koffern und Bündeln gehen über einen Holzsteg, dahinter ein großes Gebäude.](/bilder/usa-ellis.jpg "Ankunft auf Ellis Island vor New York, 1902. | Foto: unbekannt, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ellis_island_1902.jpg), gemeinfrei.")
 
 Hier zeigt sich ein Widerspruch, der die amerikanische Geschichte bis heute begleitet. Die USA waren aus einem Unabhängigkeitskrieg gegen ein europäisches Imperium hervorgegangen. Nun begannen sie selbst, andere Länder zu beherrschen und ihre Macht über den eigenen Kontinent hinaus auszudehnen.
 
@@ -448,7 +383,7 @@ Die 1920er Jahre brachten einen außergewöhnlichen Wohlstand. Autos, Radios, K�
 
 Der New Deal veränderte die Rolle des Staates dauerhaft. Die Vorstellung, der Staat habe nur für Sicherheit, Eigentum und Verteidigung zu sorgen, wurde deutlich erweitert. Die Bundesregierung übernahm nun zunehmend Verantwortung für wirtschaftliche Stabilität und soziale Absicherung. Wie viel der New Deal selbst zur Überwindung der Krise beitrug, ist allerdings umstritten. Den endgültigen Aufschwung brachte wesentlich die Mobilisierung für den Zweiten Weltkrieg.
 
-## 10. Der Zweite Weltkrieg: Der Aufstieg zur Supermacht
+## Der Zweite Weltkrieg: Der Aufstieg zur Supermacht
 
 ### Pearl Harbor
 
@@ -466,11 +401,13 @@ Ein besonders folgenreiches Vorhaben war das Manhattan-Projekt. Unter amerikanis
 
 Im August 1945 warfen die USA Atombomben auf Hiroshima und Nagasaki, und Japan kapitulierte kurz darauf. Über diese Entscheidung wird bis heute gestritten. Die traditionelle amerikanische Rechtfertigung lautet, die Bomben hätten den Krieg beendet und eine verlustreiche Invasion Japans überflüssig gemacht. Kritiker halten dagegen, Japans militärische Lage sei bereits aussichtslos gewesen und man hätte die Kapitulation auf anderem Wege erreichen können. Wieder andere betonen, wie wichtig der sowjetische Kriegseintritt gegen Japan im August 1945 war. Die Debatte ist komplex, eine allgemein anerkannte Antwort gibt es nicht. Fest steht: Die USA waren 1945 die erste Atommacht und besaßen eine Waffe, die die internationale Politik dauerhaft verändern sollte.
 
-## 11. Der Kalte Krieg: Amerika führt den Westen
+## Der Kalte Krieg: Amerika führt den Westen
 
 ### Zwei Supermächte, zwei Gesellschaftsmodelle
 
 Nach 1945 entstand eine neue Weltordnung mit zwei großen Machtzentren, den Vereinigten Staaten und der Sowjetunion. Die USA standen für parlamentarische Demokratie, privaten Kapitalismus und Marktwirtschaft. Die Sowjetunion stand für die Einparteienherrschaft der Kommunisten, für staatliche Planwirtschaft und ein Bündnis sozialistischer Staaten. Ihr Konflikt war nicht nur militärisch. Es war ein Ringen um politische, wirtschaftliche und kulturelle Einflusszonen, und im westlichen Lager übernahmen die USA die Führung.
+
+![Schwarzweißfoto: Männer in Anzügen gehen untergehakt vor einer Menge mit Schildern.](/bilder/usa-marsch.jpg "Der Marsch auf Washington für Arbeit und Freiheit, August 1963. | Foto: Rowland Scherman, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1963_march_on_washington.jpg), gemeinfrei.")
 
 1947 verkündete Präsident Harry Truman die nach ihm benannte Doktrin. 1948 wurde der Marshallplan beschlossen, mit dem die USA den Wiederaufbau Westeuropas durch umfangreiche Geld- und Sachleistungen unterstützten. Dafür gab es mehrere Gründe. Es ging um humanitäre und wirtschaftliche Stabilisierung und um die Wiederbelebung des europäischen Handels, aber auch darum, kommunistische Bewegungen einzudämmen, einen westlich orientierten Wirtschaftsraum zu sichern und ein neues Machtvakuum in Europa zu verhindern. Der Marshallplan war deshalb Wiederaufbauhilfe und geopolitisches Instrument zugleich.
 
@@ -488,11 +425,13 @@ Während die USA in der Welt für Freiheit und Demokratie warben, herrschte im e
 
 1964 wurde der Civil Rights Act verabschiedet, 1965 folgte der Voting Rights Act. Damit fielen wesentliche rechtliche Grundlagen der Rassentrennung und der Diskriminierung. Man kann darin eine zweite große Verfassungsrevolution sehen. Das Land musste sein Gründungsversprechen neu auslegen und auf einen viel größeren Teil seiner Bevölkerung ausdehnen. Die rassistischen Konflikte verschwanden damit allerdings nicht. Die Folgen historischer Benachteiligung, wirtschaftlicher Ungleichheit, räumlicher Trennung und ungleicher Bildungschancen wirken bis heute nach.
 
-## 12. Wissenschaft und Technik: Die Innovationsmacht
+## Wissenschaft und Technik: Die Innovationsmacht
 
 ### Der Kalte Krieg als Beschleuniger
 
 In Europa wird oft unterschätzt, welch enorme Rolle der amerikanische Staat bei der Finanzierung von Wissenschaft und Technik spielte. Der Kalte Krieg war eben nicht nur ein militärischer Wettbewerb. Er war auch ein Wettlauf um Computer und Halbleiter, um Raumfahrt, Luftfahrt und Telekommunikation, um Materialforschung, Kerntechnik und Medizin. Die Bundesregierung steckte Milliarden in Universitäten, Forschungseinrichtungen und private Firmen.
+
+![Foto: Ein Astronaut im weißen Anzug steht auf grauem Staub, im Visier spiegelt sich die Landefähre.](/bilder/usa-mond.jpg "Buzz Aldrin auf dem Mond, Juli 1969. | Foto: Neil Armstrong, NASA, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg), gemeinfrei.")
 
 In diesem Umfeld entstanden wichtige Grundlagen der modernen Welt: der Transistor und die moderne Mikroelektronik, Digitalrechner, Satellitentechnik, das Internet, das aus dem ARPANET hervorging, das Satellitennavigationssystem GPS sowie neue Verfahren in Medizin und Biotechnologie. 1969 landeten amerikanische Astronauten auf dem Mond. Das war nicht nur ein wissenschaftlicher Triumph, sondern auch ein Beweis industrieller und organisatorischer Leistungsfähigkeit.
 
@@ -532,7 +471,7 @@ Die USA besitzen besonders große und liquide Kapitalmärkte. Unternehmen könne
 
 Diese Kombination ist außergewöhnlich. Sie erklärt, warum amerikanische Unternehmen bei Computern, Software, Internet und Künstlicher Intelligenz so dominant werden konnten. Unabhängig von der internationalen Arbeitsteilung ist diese Stärke allerdings nicht. Gerade bei Elektronik und Halbleitern findet ein erheblicher Teil der Fertigung in Asien statt. Die USA beherrschen häufig die besonders wertvollen Bereiche: Software, Entwurf, Plattformen, geistiges Eigentum und Kapital. Das ist eine andere Form der Dominanz als die industrielle Vormacht des 19. Jahrhunderts.
 
-## 13. Die Kulturmacht: Wie Amerika die Welt unterhielt
+## Die Kulturmacht: Wie Amerika die Welt unterhielt
 
 Die amerikanische Vormachtstellung beschränkt sich nicht auf Wirtschaft und Technik. Kein anderes Land hat eine vergleichbare globale Unterhaltungsindustrie hervorgebracht. Hollywood, Jazz, Blues, Rock, Pop, Hip-Hop, Broadway, Fernsehserien und später Videospiele haben die Weltkultur tiefgreifend verändert. Wie konnte das geschehen?
 
@@ -552,7 +491,7 @@ In den 1950er Jahren entstand der Rock ’n’ Roll, geprägt von Elvis Presley,
 
 Dafür gab es handfeste Gründe: eine große englischsprachige Bevölkerung, ein riesiger Binnenmarkt, eine professionelle Film-, Musik- und Fernsehindustrie, hohe Budgets, internationale Vertriebsnetze, die weltweite Verbreitung des Englischen und eine Gesellschaft mit sehr verschiedenen kulturellen Einflüssen. Die amerikanische Kultur war eben nicht bloß europäische Kultur in neuer Verpackung. Sie entstand, wo sich die Traditionen europäischer Einwanderer mit afroamerikanischen, lateinamerikanischen, indigenen und später asiatisch-amerikanischen Einflüssen verbanden. Das macht sie bis heute so vielfältig und so exportfähig.
 
-## 14. Die einzige Supermacht: Von 1989 bis heute
+## Die einzige Supermacht: Von 1989 bis heute
 
 ### Das Ende der Sowjetunion
 
@@ -588,7 +527,7 @@ Trump veränderte die Republikanische Partei grundlegend. Er stellte alte Positi
 
 Der Streit zwischen Republikanern und Demokraten ist heute mehr als der übliche Kampf um Steuern, Soziales oder Außenpolitik. Er dreht sich zunehmend darum, was die amerikanische Nation überhaupt sein soll.
 
-## 15. Die Vereinigten Staaten heute
+## Die Vereinigten Staaten heute
 
 ### Die wirtschaftliche Stellung
 
@@ -624,7 +563,7 @@ Die dritte Erklärung sind die Medien. Früher sahen und lasen große Teile der 
 
 ### Ein Stimmungsbild zum 250. Geburtstag
 
-Zum 250. Jahrestag der Unabhängigkeit 2026 zeichnete das [Pew Research Center](https://www.pewresearch.org/2026/06/12/on-the-countrys-250th-anniversary-the-american-people-are-in-a-sour-mood/) ein bemerkenswert zwiespältiges Bild. Viele Amerikaner beurteilen die Lage ihres Landes kritisch. Gleichzeitig haben sich ihre Erwartungen für die ferne Zukunft gegenüber 2023 aufgehellt. Im April 2026 rechneten 43 Prozent damit, dass die Wirtschaft 2050 stärker sein werde als heute (2023: 32 Prozent). 33 Prozent erwarteten, dass das Land dann weniger gespalten sein werde (2023: 21 Prozent). Die Zuversichtlichen sind damit in beiden Fragen weiterhin in der Minderheit. Einheitlich pessimistisch ist die Gesellschaft also nicht, aber sehr unsicher, welchen Weg ihr Land einschlagen wird.
+Zum 250. Jahrestag der Unabhängigkeit 2026 zeichnete das [Pew Research Center](https://www.pewresearch.org/2026/06/12/on-the-countrys-250th-anniversary-the-american-people-are-in-a-sour-mood/) ein bemerkenswert zwiespältiges Bild. Viele Amerikaner beurteilen die Lage ihres Landes kritisch. Gleichzeitig haben sich ihre Erwartungen für die ferne Zukunft gegenüber 2023 aufgehellt. Im April 2026 rechneten 43 Prozent damit, dass die Wirtschaft 2050 stärker sein werde als heute (2023 waren es 32 Prozent). 33 Prozent erwarteten, dass das Land dann weniger gespalten sein werde (2023 waren es 21 Prozent). Die Zuversichtlichen sind damit in beiden Fragen weiterhin in der Minderheit. Einheitlich pessimistisch ist die Gesellschaft also nicht, aber sehr unsicher, welchen Weg ihr Land einschlagen wird.
 
 ### Die globale Militärmacht
 
@@ -638,7 +577,7 @@ Die wichtigste strategische Herausforderung der USA ist heute China. Die Sowjetu
 
 Es wäre falsch, diesen Wettbewerb als Kampf zwischen einem erfinderischen Amerika und einem kopierenden China zu beschreiben. China ist längst selbst ein bedeutender Innovationsstandort. Die entscheidende Frage lautet deshalb nicht, ob die USA ihre frühere Überlegenheit einfach behalten. Sie lautet, ob sie auch in einer Welt mit mehreren Machtzentren eine führende Innovations- und Ordnungsmacht bleiben können. Mehr zur anderen Seite dieses Wettbewerbs steht im Artikel [China: Eine Geschichte für europäische Leser](/artikel/china/).
 
-## 16. Bewundert und kritisiert
+## Bewundert und kritisiert
 
 ### Die Faszination
 
@@ -656,7 +595,7 @@ Ebenso gut begründet ist die Kritik. Die USA haben in ihrer Geschichte die indi
 
 Die amerikanische Außenpolitik gilt deshalb vielen als widersprüchlich. Die USA berufen sich auf universelle Werte wie Freiheit und Demokratie und verfolgen zugleich nationale Interessen, die diesen Werten mitunter zuwiderlaufen. Das ist kein rein amerikanisches Phänomen. Auch die europäischen Kolonialmächte haben ihre Geschichte mit ähnlichen Widersprüchen geschrieben. Der Abstand zwischen Freiheitsversprechen und politischem Handeln fällt bei den USA aber besonders auf, weil sie selbst so nachdrücklich mit diesen Idealen argumentieren.
 
-## 17. Was Europäer häufig falsch verstehen
+## Was Europäer häufig falsch verstehen
 
 Einige in Europa verbreitete Vorstellungen verdienen eine Korrektur oder zumindest eine genauere Betrachtung.
 
@@ -700,17 +639,15 @@ Diese Widersprüche machen die USA so schwer verständlich. Vielleicht liegt dar
 
 Deshalb sollte man Amerika nicht nur an seinen Präsidenten, seinen Kriegen oder seinen aktuellen Konflikten messen. Man muss auch verstehen, welche historischen, geografischen, wirtschaftlichen und gesellschaftlichen Voraussetzungen dieses Land zu einer der einflussreichsten Gesellschaften der modernen Welt gemacht haben.
 
-# Quellen und weiterführende Literatur
+# Quellen
 
-Wer tiefer einsteigen möchte, findet drei lohnende Zugänge:
+- [Library of Congress](https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/): Quellen und eine chronologische Darstellung der amerikanischen Geschichte.
+- George C. Herring: *From Colony to Superpower. U.S. Foreign Relations since 1776*. Oxford University Press 2008.
+- [Cambridge History of the Age of Atlantic Revolutions](https://www.cambridge.org/core/books/abs/cambridge-history-of-the-age-of-atlantic-revolutions/revolution-in-british-america-general-overview/7E543FA9013991116A75C8D6B433964C): Die amerikanische Revolution im Zusammenhang der atlantischen Umbrüche.
+- [Congressional Research Service](https://www.everycrsreport.com/files/20180627_R44283_0c2dff7156c90e0b4c0abea7ba1835a3ed2eb4e2.html): Zum Anteil der USA an den weltweiten Forschungsausgaben.
+- [Pew Research Center](https://www.pewresearch.org/2026/06/12/on-the-countrys-250th-anniversary-the-american-people-are-in-a-sour-mood/): Befragung zum 250. Jahrestag der Unabhängigkeit.
 
-- **Politische Geschichte in Dokumenten:** Die [Library of Congress](https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/) bietet Quellen und eine chronologische Darstellung der amerikanischen Entwicklung.
-- **Aufstieg zur Weltmacht:** George C. Herring, „From Colony to Superpower. U.S. Foreign Relations since 1776“ (Oxford University Press, 2008), verfolgt, wie aus einer ehemaligen Kolonie eine globale Ordnungsmacht wurde.
-- **Die Revolution im atlantischen Zusammenhang:** Die [Cambridge History of the Age of Atlantic Revolutions](https://www.cambridge.org/core/books/abs/cambridge-history-of-the-age-of-atlantic-revolutions/revolution-in-british-america-general-overview/7E543FA9013991116A75C8D6B433964C) zeigt, dass die amerikanische Revolution Teil eines umfassenden Umbruchs rund um den Atlantik war.
-
-Im Text verlinkt sind außerdem die Belege zum Anteil der USA an den weltweiten Forschungsausgaben und zur Pew-Befragung von 2026. Die übrigen Daten und Ereignisse geben allgemeines historisches Wissen wieder und wurden nicht einzeln geprüft.
-
-Eine lohnende Anschlussfrage bleibt: **Warum wurde Europa nach 1945 trotz seiner wissenschaftlichen und industriellen Tradition kein vergleichbarer Technologie- und Wirtschaftsraum wie die USA?** An ihr ließen sich die Unterschiede beider Entwicklungen noch einmal sehr deutlich machen.
+Die übrigen Daten und Ereignisse geben allgemeines historisches Wissen wieder und wurden nicht einzeln geprüft.
 
 # Prüfpunkte
 
