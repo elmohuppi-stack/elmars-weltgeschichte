@@ -8,7 +8,7 @@ topics: [China, Kaiserreich, Staat, Wirtschaft, Technik, Kommunismus]
 themen: ["Herrschaft & Staat", "Wirtschaft & Handel", "Technik & Wissen"]
 art: "Land & Kultur"
 region: ["Asien"]
-updated: "2026-12-25"
+updated: "2026-12-26"
 erschienen: 2026-12-25T20:11:47+01:00
 farbe: "rot"
 
@@ -135,6 +135,8 @@ Die Überlieferung nennt als erste Dynastie die Xia. Viele chinesische Archäolo
 
 Festen Boden betreten Historiker mit den Shang. Ihre Könige ließen Fragen an die Ahnen in Rinderknochen und Schildkrötenpanzer ritzen: Wird die Ernte gut? Soll man in den Krieg ziehen? Wird die Geburt der Königin glücklich verlaufen? Die Knochen wurden erhitzt, und aus den Rissen las man die Antwort. Diese Inschriften, ab etwa 1250 v. Chr., sind die ältesten gesicherten Zeugnisse chinesischer Schrift.
 
+![Ein langer, bräunlicher Tierknochen in einer Vitrine, in den Spalten von Schriftzeichen eingeritzt sind.](/bilder/china-orakelknochen.jpg "Ein beschriftetes Schulterblatt der Shang-Zeit, ausgestellt im Museum der chinesischen Schrift in Anyang, wo die letzte Hauptstadt der Shang lag. | Foto: Gary Todd, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ancient_Chinese_Writing_on_Ox_Scapula,_Shang_Dynasty_Oracle_Bone,_Yinxu.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de), verkleinert.")
+
 Man sollte sich die Shang nicht zu friedlich vorstellen. Sie führten Kriege und opferten ihren Ahnen Menschen in großer Zahl. Eine ihrer Heerführerinnen war Fu Hao, Gemahlin des Königs Wu Ding, deren Grab 1976 unversehrt entdeckt wurde.
 
 Die Schrift war das wichtigste Erbe dieser Zeit. Sie gibt vor allem Bedeutungen wieder und nur ungenau den Klang. Menschen, deren gesprochene Sprachen sich so stark unterscheiden wie Deutsch und Schwedisch, konnten dadurch dieselben Texte lesen. Europas Alphabet hielt die Landessprachen fest und half, sie voneinander zu trennen. Chinas Schrift hielt das Reich zusammen.
@@ -166,6 +168,8 @@ Eine alte Redensart beschreibt das spätere Kaiserreich treffend: außen konfuzi
 221 v. Chr. besiegte der Staat Qin den letzten seiner Rivalen. Sein König nannte sich fortan Qin Shihuang, Erster Erhabener Kaiser. Qin war im rauen Westen groß geworden und hatte die legalistischen Reformen am härtesten durchgesetzt.
 
 In nur elf Jahren schuf der Kaiser die Grundform des chinesischen Staates. Er teilte das Land in Bezirke, die von versetzbaren Beamten statt von erblichen Fürsten geleitet wurden. Er vereinheitlichte Schrift, Maße, Münzen und sogar die Spurbreite der Wagen. Straßen und Grenzwälle entstanden, dazu ein Grab mit Tausenden Kriegern aus Terrakotta.
+
+![Lebensgroße Tonfiguren von Soldaten in Panzern, hinter ihnen Pferde aus Ton.](/bilder/china-terrakotta.jpg "Krieger aus Grube 1 beim Grab des Ersten Kaisers bei Xi’an. Die Farben, mit denen die Figuren einst bemalt waren, sind fast ganz verloren. | Foto: Gary Lee Todd, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Army,_Pit_1_06.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de), verkleinert.")
 
 Der Preis war hoch. Hunderttausende leisteten Zwangsarbeit, unliebsame Bücher wurden verbrannt. Dass der Kaiser Gelehrte lebendig begraben ließ, berichten spätere Quellen, die ihm feindlich gesinnt waren. Drei Jahre nach seinem Tod 210 v. Chr. erhob sich das Land, und die Dynastie verschwand. Ihr Bauplan blieb. Von den Qin leitet sich vermutlich auch unser Wort „China“ ab.
 
@@ -213,6 +217,8 @@ Li Bai und Du Fu schrieben Gedichte, die chinesische Schulkinder heute auswendig
 
 Wer im Jahr 1100 die reichste und technisch beweglichste Gesellschaft der Erde gesucht hätte, wäre in Kaifeng gelandet. Während in Europa die ersten Kreuzfahrer nach Jerusalem zogen, gab es in der Hauptstadt der Song Restaurants mit Speisekarten, Theaterviertel, Nachtmärkte und eine Feuerwehr.
 
+![Ausschnitt einer Querrolle: Eine hölzerne Bogenbrücke voller Menschen spannt sich über einen Fluss mit Booten, davor Dächer und belebte Straßen.](/bilder/china-qingming-bruecke.jpg "„Flussaufwärts am Qingming-Fest“ von Zhang Zeduan, gemalt in der späten Zeit der Nördlichen Song. Die Rolle wird meist auf Kaifeng bezogen, ob sie die Hauptstadt wirklichkeitsgetreu zeigt, ist umstritten. | Bild: Zhang Zeduan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg), gemeinfrei, verkleinert.")
+
 Wirtschaftshistoriker um Stephen Broadberry kommen zu dem Ergebnis, dass China unter den Nördlichen Song [beim Lebensstandard weltweit führte, um 1300 aber hinter Italien zurückfiel](https://www.economics.ox.ac.uk/node/1463816). Solche Schätzungen sind unsicher, der Befund eines außergewöhnlichen Wohlstands ist es kaum.
 
 ### Was den Aufschwung trug
@@ -250,6 +256,8 @@ Sein Sohn Yongle verlegte die Hauptstadt endgültig nach Peking und baute die Ve
 Zwischen 1405 und 1433 führte der muslimische Eunuch Zheng He sieben Expeditionen bis Indien, Arabien und Ostafrika. An Bord der größten Fahrten waren mehr als 27.000 Menschen. Die drei Schiffe des Kolumbus hatten 1492 rund 90 Mann Besatzung.
 
 Warum entdeckte China dann nicht Amerika? Weil es nichts suchte. Zheng He fuhr auf bekannten Handelsrouten und sollte Glanz verbreiten, Gesandte holen und Herrscher in die Ordnung des Kaisers einbinden. Ganz friedlich ging es dabei nicht zu. Auf Sumatra und Ceylon griff er militärisch ein und brachte einen ceylonesischen Fürsten als Gefangenen nach Nanjing.
+
+![Hochformatiges Seidenbild: Ein Mann führt eine Giraffe am Zügel, darüber steht ein langer Text in chinesischer Schrift.](/bilder/china-tributgiraffe.jpg "1414 brachten Gesandte aus Bengalen dem Kaiser eine Giraffe, ein Tier, wie es die Fahrten jener Jahre an den Hof führten. Das Bild wird Shen Du zugeschrieben; das Museum in Philadelphia hält es eher für ein späteres Werk. | Bild: Philadelphia Museum of Art, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tribute_Giraffe_with_Attendant.jpg), gemeinfrei, verkleinert.")
 
 Die Fahrten kosteten viel und brachten wenig ein. Im Norden wuchs die mongolische Gefahr erneut, 1449 geriet sogar ein Kaiser in Gefangenschaft. Peking beendete die Expeditionen und steckte das Geld in die Landesverteidigung. Der größte Teil der Großen Mauer, die Touristen heute sehen, stammt aus der Ming-Zeit. Aus damaliger Sicht war das eine nüchterne Entscheidung. Europas Seefahrer dagegen kamen aus armen, konkurrierenden Staaten am Rand der bekannten Welt und suchten den Weg zu genau den Gütern, die China schon besaß.
 
@@ -363,6 +371,8 @@ Das faire Urteil lautet also: China war ein Landimperium wie Russland oder das O
 Europa trank chinesischen Tee und hatte wenig, was China kaufen wollte. Britische Händler fanden schließlich eine Ware, die sich von selbst verkaufte: Opium aus Indien. Als der Beamte Lin Zexu 1839 in Kanton mehr als tausend Tonnen davon vernichten ließ, schickte London Kriegsschiffe.
 
 China verlor den Ersten Opiumkrieg (1839–1842) und musste Hongkong abtreten, fünf Häfen öffnen und Entschädigung zahlen. Im Zweiten (1856–1860) plünderten britische und französische Truppen den Alten Sommerpalast bei Peking und brannten ihn nieder. Seine Ruinen besuchen bis heute Schulklassen. Russland ließ sich 1858 und 1860 riesige Gebiete nördlich des Amur und am Pazifik übertragen, darunter das Gelände des heutigen Wladiwostok.
+
+![Farbdruck eines Seegefechts: Eine chinesische Dschunke explodiert in einer Rauchsäule, rechts im Hintergrund ein Dampfschiff, vorn Ruderboote.](/bilder/china-opiumkrieg-nemesis.jpg "Der eiserne Dampfer „Nemesis“ zerstört am 7. Januar 1841 chinesische Kriegsdschunken bei Kanton. Der britische Maler Edward Duncan veröffentlichte die Szene 1843, sie zeigt die Sicht der Sieger. | Bild: Edward Duncan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Destroying_Chinese_war_junks,_by_E._Duncan_(1843).jpg), gemeinfrei.")
 
 ### Der vergessene Bürgerkrieg
 
