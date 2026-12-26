@@ -26,6 +26,8 @@ Vor gut drei Millionen Jahren lebte in Ostafrika eine kleine Frau, kaum mehr als
 
 Lucy verrät etwas, das lange überraschte: Erst kam der aufrechte Gang, viel später das große Gehirn. Und schon vor ihr hatte sich unsere Linie von der der Schimpansen getrennt, irgendwann vor sechs bis acht Millionen Jahren. Wie der letzte gemeinsame Vorfahr aussah, weiß niemand.
 
+Woher wissen wir das überhaupt? Aus Zähnen, Kieferstücken, selten aus halben Skeletten, die in alten Seeufern und Höhlen liegen. Seit einigen Jahren kommt das Erbgut dazu, das sich aus manchen Knochen noch gewinnen lässt. Jeder neue Fund kann das Bild verschieben.
+
 ## Ein Busch, keine Leiter
 
 Früher zeichnete man die Entwicklung als Reihe, vom gebückten Affen zum aufrechten Menschen. So war es nicht. Es gab viele Formen nebeneinander, manche mit gewaltigen Kiefern, manche zierlich, und viele von ihnen waren nicht unsere Vorfahren.
@@ -36,6 +38,8 @@ Dann trat Homo erectus auf, mit langen Beinen und einem Körper für weite Wege.
 
 ![Museumsvitrine mit einem fossilen Schädel samt Unterkiefer und einigen Knochen, angeordnet vor dem Umriss eines menschlichen Oberkörpers.](/bilder/menschwerdung-dmanisi.jpg "Schädel D4500 mit dem Unterkiefer D2600 aus Dmanisi, ausgestellt im Georgischen Nationalmuseum: ein kräftiges Gesicht vor einem kleinen Hirnschädel. | Foto: Kober, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dmanisi_hominin_skull_D4500_and_mandible_D2600._National_Museum_of_Georgia.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
+Und das Feuer? Man stellt sich gern einen Augenblick vor, in dem jemand zum ersten Mal Funken schlug. Wahrscheinlich war es ein langer Weg, vom Aufsuchen eines Brandes über das Hüten der Glut bis zum Entzünden. Wie weit Homo erectus darauf gekommen war, ist offen.
+
 ## Wir waren nicht allein
 
 In Europa und Westasien lebten die Neandertaler, kräftig gebaut, an die Kälte angepasst, mit großem Gehirn. Weiter östlich lebten die Denisovaner, die man zuerst nur aus ihrem Erbgut kannte, gewonnen aus einem winzigen Stück Knochen.
@@ -45,6 +49,8 @@ Unsere eigene Art entstand in Afrika, vor rund 300.000 Jahren, wohl nicht an ein
 ![Kleine Frauenfigur aus Elfenbein mit großen Brüsten, breiten Hüften und winzigem Kopfansatz.](/bilder/menschwerdung-venus-hohle-fels.jpg "Die Venus vom Hohle Fels, ausgestellt im Urgeschichtlichen Museum Blaubeuren. Anstelle eines Kopfes hat sie eine kleine Öse; wozu die Figur diente, ist unbekannt. | Foto: Catatine, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venus_of_Hohle_Fels_URMU.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 Am Ende blieben nur wir. Waren wir klüger, besser vernetzt, zahlreicher, oder hatten wir schlicht Glück? Die Forschung streitet darüber. Aber wir schnitzten Figuren und Flöten, gaben Wissen weiter und begannen, sehr viel später, Felder zu bestellen.
+
+Mit dem Ackerbau beschleunigte sich alles. Er machte das Leben zunächst nicht leichter, aber er ernährte mehr Menschen auf demselben Boden. Von den ersten aufrechten Schritten bis zum ersten Feld sind es Millionen Jahre, vom ersten Feld bis zu uns nur etwa zwölftausend.
 
 ## Weiterlesen
 
