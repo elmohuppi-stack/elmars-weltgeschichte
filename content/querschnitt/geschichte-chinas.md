@@ -4,6 +4,7 @@ slug: "china"
 status: veroeffentlicht
 summary: "Wie China entstand, immer wieder zusammenfand und zur Großmacht zurückkehrte – von den ersten Siedlungen bis zu Xi Jinping."
 topic: "china"
+edition: "lang"
 topics: [China, Kaiserreich, Staat, Wirtschaft, Technik, Kommunismus]
 themen: ["Herrschaft & Staat", "Wirtschaft & Handel", "Technik & Wissen"]
 art: "Land & Kultur"
@@ -84,7 +85,11 @@ stationen:
     abschnitt: "Deng Xiaoping"
 ---
 
-*Von den Reisfeldern und Orakelknochen bis zu Xi Jinping: wie ein Reich immer wieder zusammenfand*
+# Leitfrage
+
+Wie fand China immer wieder zur Einheit zurück, und wie viel davon wirkt heute fort?
+
+# Entwurf
 
 ## Einleitung: Ein Kaiser, der nichts brauchte
 
@@ -92,36 +97,17 @@ Als der britische Gesandte George Macartney 1793 am Hof des Kaisers Qianlong ers
 
 In Europa erzählt man diese Szene gern als Beispiel für chinesische Verblendung. Knapp fünfzig Jahre später schossen britische Kanonenboote den Weg nach China frei. Aus der Sicht des Kaisers war die Antwort dennoch vernünftig. Er regierte rund 300 Millionen Menschen, etwa ein Drittel der Menschheit, in einem der größten Reiche der Geschichte. Seine Beamten wurden durch Prüfungen ausgewählt, und die Texte, die sie dafür lernten, waren zum Teil älter als das Römische Reich.
 
-Von dieser Geschichte wissen die meisten Europäer wenig: die Große Mauer, Konfuzius, Marco Polo, Mao, dann die Fabriken. Dazwischen klaffen Jahrhunderte. Dieser Artikel füllt die Lücken und geht dabei vier Fragen nach:
-
-- Wie entstand eine Zivilisation, die über lange Zeit zu den technisch und administrativ fortgeschrittensten der Welt gehörte?
-- Stimmt es, dass China kaum je Eroberer war?
-- Wie passen Maos Kommunismus und Dengs Marktreformen in diese lange Geschichte?
-- Wie viel altes China steckt im heutigen?
+Von dieser Geschichte wissen die meisten Europäer wenig: die Große Mauer, Konfuzius, Marco Polo, Mao, dann die Fabriken. Dazwischen klaffen Jahrhunderte. Dieser Artikel füllt die Lücken. Er fragt, wie eine Zivilisation entstand, die lange zu den fortgeschrittensten der Welt gehörte, und ob China wirklich kaum je Eroberer war. Er fragt auch, wie Maos Kommunismus und Dengs Marktreformen in diese lange Geschichte passen und wie viel altes China im heutigen steckt.
 
 Vorab ein Gedanke, der vieles erleichtert. Wer China mit Frankreich oder Deutschland vergleicht, vergleicht falsch. Passender ist ein Gedankenspiel: Das Römische Reich wäre nach jedem Zusammenbruch neu gegründet worden, bis heute. Von Portugal bis Rumänien würde dieselbe Schrift gelesen, und jeder Politiker in Rom müsste sich an Augustus messen lassen. Europa hat die Einheit des Römischen Reichs verloren und nie zurückgewonnen. China hat sie mehrfach verloren und immer wieder hergestellt. Warum das gelang, ist der rote Faden dieser Geschichte.
 
-## Die Epochen auf einen Blick
+## Ein Gerüst aus Dynastien
 
-Die Dynastien ordnen die chinesische Geschichte so wie Antike, Mittelalter und Neuzeit die europäische. Die rechte Spalte zeigt, was gleichzeitig in Europa geschah.
+So wie Europäer in Antike, Mittelalter und Neuzeit denken, ordnen Chinesen ihre Vergangenheit nach Herrscherhäusern. Ganz am Anfang stehen die Shang, gleichzeitig mit Mykene, und die lange Zeit der Zhou, in der Konfuzius lebt, während in Griechenland die Philosophie beginnt. Die Qin einen das Reich, als Rom gegen Karthago kämpft. Die Han regieren parallel zur römischen Republik und Kaiserzeit.
 
-| Epoche | Zeit | China | Gleichzeitig in Europa |
-| --- | --- | --- | --- |
-| Jungsteinzeit | ab ca. 8000 v. Chr. | Hirse im Norden, Reis im Süden, erste große Siedlungen | Ackerbau breitet sich ab ca. 7000 v. Chr. aus |
-| Shang | ca. 1600–1046 v. Chr. | Bronze, Orakelknochen, älteste gesicherte Schrift | Mykene, Ende der Bronzezeit |
-| Zhou | 1046–256 v. Chr. | Mandat des Himmels, Konfuzius, Streitende Reiche | Homer, Athen, Aufstieg Roms |
-| Qin | 221–206 v. Chr. | Erste Reichseinigung | Punische Kriege |
-| Han | 202 v. Chr.–220 n. Chr. | Beamtenstaat, Seidenstraße, Papier | Römische Republik und Kaiserzeit |
-| Zeit der Teilung | 220–589 | Drei Reiche, Steppenvölker, Buddhismus | Untergang Westroms |
-| Sui und Tang | 581–907 | Kaiserkanal, Beamtenprüfung, Weltstadt Chang’an | Merowinger, Karl der Große |
-| Song | 960–1279 | Buchdruck, Papiergeld, Kompass, Schießpulver | Kreuzzüge, gotische Kathedralen |
-| Yuan (Mongolen) | 1271–1368 | Fremdherrschaft, eurasischer Handel | Marco Polo, Pest |
-| Ming | 1368–1644 | Flotten Zheng Hes, Große Mauer, Silberhandel | Renaissance, Reformation |
-| Qing (Mandschu) | 1644–1912 | Größte Ausdehnung, dann Niedergang | Aufklärung, Industrialisierung, Kolonialreiche |
-| Republik | 1912–1949 | Kriegsherren, japanische Invasion, Bürgerkrieg | Zwei Weltkriege |
-| Volksrepublik | seit 1949 | Mao, Deng, Aufstieg zur Großmacht | Kalter Krieg, Europäische Union |
+Nach Jahrhunderten der Teilung folgen die Tang, ungefähr zur Zeit Karls des Großen, und die Song in den Jahrhunderten der Kreuzzüge. Dann herrschen die Mongolen als Dynastie Yuan. Die Ming fallen mit Renaissance und Reformation zusammen, die Qing mit Aufklärung und Industrialisierung. 1912 endet das Kaisertum. Es folgen die Republik und seit 1949 die Volksrepublik. Mehr muss man sich zunächst nicht merken: Die Namen erklären sich unterwegs.
 
-## 1. Die Anfänge: Hirse, Reis und Orakelknochen
+## Die Anfänge: Hirse, Reis und Orakelknochen
 
 China begann an zwei Flüssen. Am Gelben Fluss im trockenen Norden bauten Menschen vor rund 10.000 Jahren Hirse an, am Jangtse im feuchten Süden Reis. Dieser Gegensatz prägt das Land bis heute, in der Küche ebenso wie im Klima und in den Dialekten.
 
@@ -141,7 +127,7 @@ Man sollte sich die Shang nicht zu friedlich vorstellen. Sie führten Kriege und
 
 Die Schrift war das wichtigste Erbe dieser Zeit. Sie gibt vor allem Bedeutungen wieder und nur ungenau den Klang. Menschen, deren gesprochene Sprachen sich so stark unterscheiden wie Deutsch und Schwedisch, konnten dadurch dieselben Texte lesen. Europas Alphabet hielt die Landessprachen fest und half, sie voneinander zu trennen. Chinas Schrift hielt das Reich zusammen.
 
-## 2. Die Zhou-Zeit: Der Himmel vergibt die Macht auf Abruf
+## Die Zhou-Zeit: Der Himmel vergibt die Macht auf Abruf
 
 Um 1046 v. Chr. stürzten die Zhou, Vasallen aus dem Westen, den letzten Shang-König. Sie mussten erklären, warum dieser Umsturz kein Verbrechen war, und fanden eine Antwort, die drei Jahrtausende überdauerte. Der Himmel verleiht einem Herrscher das Mandat zu regieren. Regiert er schlecht, entzieht der Himmel es ihm wieder. Hungersnöte, Überschwemmungen und Aufstände gelten als Zeichen dafür.
 
@@ -157,13 +143,15 @@ Wer überleben wollte, musste besser verwalten als der Nachbar. Die Staaten zäh
 
 Die Not machte erfinderisch, auch im Denken. Gelehrte zogen von Hof zu Hof und boten Rat an. Drei Richtungen prägten China dauerhaft:
 
-- **Konfuzius** (551–479 v. Chr.) lehrte, dass Ordnung aus Anstand entsteht. Jeder erfüllt seine Rolle als Vater, Sohn, Herrscher oder Untertan, und der Höhere schuldet dem Niederen Fürsorge. Adel ist eine Frage der Bildung und des Charakters.
-- **Der Daoismus**, verbunden mit den Namen Laozi und Zhuangzi, misstraute all diesen Regeln. Wer klug ist, folgt dem natürlichen Lauf der Dinge. Der beste Herrscher ist der, den man kaum bemerkt.
-- **Die Legalisten** hielten Moral für Träumerei. Menschen folgen Lohn und Strafe, also braucht der Staat klare Gesetze, harte Strafen und eine Verwaltung, die ohne tugendhafte Personen funktioniert.
+Konfuzius, der von 551 bis 479 v. Chr. lebte, lehrte, dass Ordnung aus Anstand entsteht. Jeder erfüllt seine Rolle als Vater, Sohn, Herrscher oder Untertan, und der Höhere schuldet dem Niederen Fürsorge. Adel ist eine Frage der Bildung und des Charakters.
+
+Die Daoisten, verbunden mit den Namen Laozi und Zhuangzi, misstrauten all diesen Regeln. Wer klug ist, folgt dem natürlichen Lauf der Dinge. Der beste Herrscher ist der, den man kaum bemerkt.
+
+Die Legalisten wiederum hielten Moral für Träumerei. Menschen folgen Lohn und Strafe, also braucht der Staat klare Gesetze, harte Strafen und eine Verwaltung, die ohne tugendhafte Personen funktioniert.
 
 Eine alte Redensart beschreibt das spätere Kaiserreich treffend: außen konfuzianisch, innen legalistisch. Man sprach von Güte und verließ sich auf Steuerlisten und Strafrecht. Dieses Doppelgesicht zeigt der chinesische Staat bis heute.
 
-## 3. Qin und Han: Die Erfindung des Einheitsreichs
+## Qin und Han: Die Erfindung des Einheitsreichs
 
 221 v. Chr. besiegte der Staat Qin den letzten seiner Rivalen. Sein König nannte sich fortan Qin Shihuang, Erster Erhabener Kaiser. Qin war im rauen Westen groß geworden und hatte die legalistischen Reformen am härtesten durchgesetzt.
 
@@ -177,7 +165,7 @@ Der Preis war hoch. Hunderttausende leisteten Zwangsarbeit, unliebsame Bücher w
 
 Aus dem Bürgerkrieg ging Liu Bang als Sieger hervor, ein kleiner Dorfbeamter bäuerlicher Herkunft. Seine Dynastie, die Han, regierte mit einer kurzen Unterbrechung vier Jahrhunderte. Nach ihr nennt sich die Mehrheit der Chinesen noch heute Han.
 
-Die Han milderten die Härte der Qin und behielten deren Apparat. Kaiser Wu (reg. 141–87 v. Chr.) machte die konfuzianischen Klassiker zur Grundlage der Beamtenbildung und gründete eine kaiserliche Akademie. Eine Volkszählung aus dem Jahr 2 n. Chr. verzeichnete knapp 60 Millionen Menschen. Das entsprach etwa der Größe des Römischen Reichs, von dem man nur vage Gerüchte kannte.
+Die Han milderten die Härte der Qin und behielten deren Apparat. Kaiser Wu, der von 141 bis 87 v. Chr. regierte, machte die konfuzianischen Klassiker zur Grundlage der Beamtenbildung und gründete eine kaiserliche Akademie. Eine Volkszählung aus dem Jahr 2 n. Chr. verzeichnete knapp 60 Millionen Menschen. Das entsprach etwa der Größe des Römischen Reichs, von dem man nur vage Gerüchte kannte.
 
 Im Jahr 81 v. Chr. kam es am Hof zu einem Streitgespräch, das erstaunlich modern klingt. Darf der Staat das Geschäft mit Salz und Eisen an sich ziehen, um die Grenzverteidigung zu bezahlen? Die Beamten verwiesen auf Sicherheit und stabile Preise. Die Gelehrten warnten, der Staat dürfe dem Volk nicht den Gewinn wegnehmen. Die Protokolle, bekannt als „Debatte über Salz und Eisen“, zeigen, wie alt in China die Frage nach Staat und Markt ist. Sie wird uns bei Deng Xiaoping wieder begegnen.
 
@@ -189,7 +177,7 @@ In dieser Zeit schrieb Sima Qian das Geschichtswerk, das zum Vorbild aller spät
 
 Am Ende scheiterten die Han an Problemen, die wiederkehren sollten. Großgrundbesitzer entzogen ihr Land der Steuer, verarmte Bauern folgten religiösen Aufrührern, Generäle machten sich selbstständig. 220 dankte der letzte Kaiser ab.
 
-## 4. Zerfall, Buddhismus und die Weltstadt der Tang
+## Zerfall, Buddhismus und die Weltstadt der Tang
 
 Auf die Han folgten mehr als dreieinhalb Jahrhunderte, in denen China fast durchgehend geteilt war. Im Norden herrschten Dynastien aus der Steppe, im Süden Flüchtlinge aus der alten Elite. Hier trennen sich die Wege Chinas und Europas. Im Westen zerfiel das Römische Reich zur selben Zeit und kehrte nie zurück.
 
@@ -207,13 +195,13 @@ Das ist ein wichtiges Gegenbild zum Klischee vom abgeschotteten China. Buddhismu
 
 ### Chang’an, die Stadt der Welt
 
-Die Tang (618–907) gelten vielen Chinesen als goldenes Zeitalter. Ihre Hauptstadt Chang’an, das heutige Xi’an, hatte wohl rund eine Million Einwohner. Dort lebten Perser, Sogdier, Araber, Koreaner und Japaner. Es gab Tempel der Zoroastrier und Kirchen ostsyrischer Christen, deren Ankunft eine Steinstele von 781 bezeugt. Japan und Korea übernahmen Schrift, Rechtsordnung und Stadtplanung.
+Die Tang, die von 618 bis 907 herrschten, gelten vielen Chinesen als goldenes Zeitalter. Ihre Hauptstadt Chang’an, das heutige Xi’an, hatte wohl rund eine Million Einwohner. Dort lebten Perser, Sogdier, Araber, Koreaner und Japaner. Es gab Tempel der Zoroastrier und Kirchen ostsyrischer Christen, deren Ankunft eine Steinstele von 781 bezeugt. Japan und Korea übernahmen Schrift, Rechtsordnung und Stadtplanung.
 
-Li Bai und Du Fu schrieben Gedichte, die chinesische Schulkinder heute auswendig lernen. Mit Wu Zetian (reg. 690–705) bestieg eine Frau als einzige in der chinesischen Geschichte selbst den Kaiserthron. Sie förderte die Beamtenprüfung, auch um den alten Adel zu schwächen.
+Li Bai und Du Fu schrieben Gedichte, die chinesische Schulkinder heute auswendig lernen. Mit Wu Zetian, Kaiserin von 690 bis 705, bestieg eine Frau als einzige in der chinesischen Geschichte selbst den Kaiserthron. Sie förderte die Beamtenprüfung, auch um den alten Adel zu schwächen.
 
 755 rebellierte der General An Lushan, Sohn eines Sogdiers und einer Türkin. Der Bürgerkrieg dauerte acht Jahre, kostete unzählige Menschen das Leben und brach die Macht der Zentrale. Die Offenheit wich Misstrauen, und 845 ließ der Kaiser Tausende buddhistische Klöster schließen. Auch dieses Pendeln zwischen Öffnung und Abschluss wird sich wiederholen.
 
-## 5. Die Song: Eine Moderne vor der Moderne
+## Die Song: Eine Moderne vor der Moderne
 
 Wer im Jahr 1100 die reichste und technisch beweglichste Gesellschaft der Erde gesucht hätte, wäre in Kaifeng gelandet. Während in Europa die ersten Kreuzfahrer nach Jerusalem zogen, gab es in der Hauptstadt der Song Restaurants mit Speisekarten, Theaterviertel, Nachtmärkte und eine Feuerwehr.
 
@@ -231,7 +219,7 @@ Um 1040 druckte Bi Sheng mit beweglichen Lettern aus gebranntem Ton, vierhundert
 
 ### Herrschaft der Geprüften
 
-Unter den Song wurde die Beamtenprüfung zum wichtigsten Weg nach oben. Söhne aus wohlhabenden Familien hatten weiterhin die besten Aussichten, Frauen waren ausgeschlossen. Dennoch trat an die Stelle des Geburtsadels eine Schicht von Gelehrten, die ihren Rang durch Bildung rechtfertigen musste. Zhu Xi (1130–1200) gab ihr mit dem Neokonfuzianismus ihre Weltanschauung.
+Unter den Song wurde die Beamtenprüfung zum wichtigsten Weg nach oben. Söhne aus wohlhabenden Familien hatten weiterhin die besten Aussichten, Frauen waren ausgeschlossen. Dennoch trat an die Stelle des Geburtsadels eine Schicht von Gelehrten, die ihren Rang durch Bildung rechtfertigen musste. Der Gelehrte Zhu Xi gab ihr im 12. Jahrhundert mit dem Neokonfuzianismus ihre Weltanschauung.
 
 Die Epoche hatte auch dunkle Seiten. In der Oberschicht verbreitete sich das Einbinden der Füße, mit dem Mädchen lebenslang verkrüppelt wurden. Der Brauch hielt sich bis ins 20. Jahrhundert.
 
@@ -239,7 +227,7 @@ Die Epoche hatte auch dunkle Seiten. In der Oberschicht verbreitete sich das Ein
 
 Die Song hatten aus der An-Lushan-Rebellion gelernt und hielten ihre Generäle kurz. Militärisch blieben sie schwach und zahlten den Nachbarn im Norden Tribut in Silber und Seide. 1127 eroberten die Jurchen aus der Mandschurei Kaifeng und verschleppten den Kaiser. Der Hof floh nach Süden und machte Hangzhou zur Hauptstadt. Diese verstümmelte Dynastie hielt weitere 150 Jahre durch und baute die erste ständige Kriegsflotte Chinas auf. Dann kamen die Mongolen.
 
-## 6. Mongolen und Ming: Eroberung und Neubeginn
+## Mongolen und Ming: Eroberung und Neubeginn
 
 1279 regierte zum ersten Mal ein Nichtchinese über ganz China. Kublai Khan, Enkel Dschingis Khans, hatte seiner Dynastie schon 1271 den chinesischen Namen Yuan gegeben und Peking zur Hauptstadt gemacht. Die Eroberung war verheerend, besonders im Norden.
 
@@ -267,7 +255,7 @@ Der private Handel blühte trotz mancher Verbote. Silber aus Japan und den spani
 
 Im 17. Jahrhundert trafen Kälte, Missernten, Seuchen und leere Kassen zusammen. 1644 nahm ein Rebellenheer Peking ein, und der letzte Ming-Kaiser erhängte sich auf dem Hügel hinter seinem Palast. Ein General öffnete den Mandschu das Tor in der Mauer, damit sie halfen. Sie blieben 268 Jahre.
 
-## 7. Die Qing: Größe unter fremden Kaisern
+## Die Qing: Größe unter fremden Kaisern
 
 Die Mandschu, ein Volk aus dem Nordosten, stellten nur einen winzigen Teil der Bevölkerung. Ihre Eroberung kostete Millionen Menschen das Leben. Chinesische Männer mussten sich zum Zeichen der Unterwerfung die Stirn rasieren und einen Zopf tragen. Was Europäer später für typisch chinesisch hielten, war ein Unterwerfungszeichen.
 
@@ -285,32 +273,19 @@ Warum begann die Industrialisierung in England und nicht am Jangtse? Darüber st
 
 Hinzu kommt ein politischer Unterschied. Europas Staaten bekriegten sich ständig und zahlten jeden Preis für bessere Kanonen, Schiffe und Finanzen. Die Qing hatten nach 1760 keinen ebenbürtigen Gegner mehr. Lange war das ein Glück. Als die britische Flotte kam, wurde es zum Verhängnis.
 
-## 8. Warum China so erfolgreich war
+## Warum China so erfolgreich war
 
 Eine einzelne Ursache gibt es nicht. Sechs Bedingungen verstärkten sich gegenseitig, und zusammen ergaben sie über viele Jahrhunderte einen Vorsprung.
 
-1. **Ertragreicher Boden.** Reis ernährt pro Fläche mehr Menschen als Weizen. Eine dichte Bevölkerung bedeutete mehr Handwerker, mehr Käufer und mehr kluge Köpfe.
-2. **Ein riesiger Binnenmarkt.** Flüsse und Kanäle machten Transport billig. In Friedenszeiten konnten Waren und Ideen über Entfernungen reisen, für die man in Europa ein Dutzend Zollgrenzen überquerte.
-3. **Eine Verwaltung, die Wissen verbreitete.** Beamte wurden regelmäßig versetzt und nahmen erprobte Verfahren mit. Der Staat druckte Handbücher zu Ackerbau, Medizin und Rechtspflege.
-4. **Bildung als Aufstiegsweg.** Familien investierten in das Lernen ihrer Söhne, weil es Rang und Einkommen versprach.
-5. **Eine Schrift und ein Kanon.** Wissen ging bei Dynastiewechseln seltener verloren, weil jede neue Dynastie die Archive der alten übernahm und deren Geschichte schrieb.
-6. **Aufnahmefähigkeit.** Fremde Eroberer, Religionen und Pflanzen wurden integriert.
+Am Anfang stand ertragreicher Boden. Reis ernährt pro Fläche mehr Menschen als Weizen, und eine dichte Bevölkerung bedeutete mehr Handwerker, mehr Käufer und mehr kluge Köpfe. Flüsse und Kanäle machten den Transport billig. In Friedenszeiten reisten Waren und Ideen über Entfernungen, für die man in Europa ein Dutzend Zollgrenzen überquerte.
+
+Die Verwaltung verbreitete Wissen. Beamte wurden regelmäßig versetzt und nahmen erprobte Verfahren mit, und der Staat druckte Handbücher zu Ackerbau, Medizin und Rechtspflege. Bildung war ein Aufstiegsweg, darum investierten Familien in das Lernen ihrer Söhne. Eine gemeinsame Schrift und ein Kanon alter Texte sorgten dafür, dass bei Dynastiewechseln weniger verloren ging: Jede neue Dynastie übernahm die Archive der alten und schrieb deren Geschichte. Schließlich nahm China vieles auf, fremde Eroberer, Religionen und Pflanzen.
 
 ### Technik: Der lange Vorsprung
 
-Der britische Biochemiker Joseph Needham widmete sein halbes Leben der Frage, was China früher kannte als Europa. Manche Erfindungen wanderten nach Westen, andere wurden in Europa unabhängig gemacht. Die Jahreszahlen sind Näherungen.
+Der britische Biochemiker Joseph Needham widmete sein halbes Leben der Frage, was China früher kannte als Europa. Die Antwort ist lang. Gusseisen gab es dort schon im 5. Jahrhundert v. Chr., in Europa erst im Spätmittelalter. Papier entstand rund tausend Jahre, bevor es Europa erreichte. Porzellan brannte man seit etwa dem 7. Jahrhundert, in Meißen erst um 1710.
 
-| Errungenschaft | China | Europa |
-| --- | --- | --- |
-| Gusseisen | 5. Jh. v. Chr. | Spätmittelalter |
-| Papier | 2.–1. Jh. v. Chr. | 11.–12. Jh. |
-| Porzellan | ca. 7. Jh. | ca. 1710 |
-| Holztafeldruck | 7.–8. Jh. | um 1400 |
-| Schießpulver | 9. Jh. | 13. Jh. |
-| Staatliches Papiergeld | 1024 | 1661 |
-| Bewegliche Lettern | um 1040 | um 1450 |
-| Magnetkompass zur Navigation | um 1100 | Ende 12. Jh. |
-| Pockenimpfung mit Pockenmaterial | spätestens 16. Jh. | 1721 |
+Holztafeldruck, Schießpulver und staatliches Papiergeld kamen ebenfalls früher. Bei den beweglichen Lettern betrug der Abstand rund vier Jahrhunderte. Der Kompass diente chinesischen Seeleuten um 1100, europäischen wenig später. Manche dieser Erfindungen wanderten nach Westen, andere wurden in Europa unabhängig gemacht.
 
 ### Staatswesen: Regieren als Beruf
 
@@ -330,19 +305,15 @@ Gegen Pocken übertrug man Schorf leicht Erkrankter auf Gesunde. Das war riskant
 
 Im Zentrum stand die Familie, die Lebende und Ahnen umfasste. Clans unterhielten Schulen, versorgten Witwen und schlichteten Streit. So konnte ein kleiner Beamtenapparat ein riesiges Land regieren. Der Einzelne fand darin Schutz und verlor Freiheit. Für Frauen galt das besonders, denn sie waren nacheinander Vater, Ehemann und Sohn untergeordnet.
 
-## 9. War China wirklich nie ein Eroberer?
+## War China wirklich nie ein Eroberer?
 
 Doch, mehrfach. Das Bild vom friedlichen Riesen enthält einen wahren Kern und verdeckt viel. Ein Blick auf die Landkarte genügt: Das China der Shang war ein Fleck am Gelben Fluss. Das heutige umfasst 9,6 Millionen Quadratkilometer. So groß wird ein Land nicht ohne Eroberungen.
 
 ### Phasen der Expansion
 
-| Zeit | Was geschah |
-| --- | --- |
-| Qin und Han | Vorstoß nach Südchina, Eroberung Nordvietnams (111 v. Chr.) und Nordkoreas (108 v. Chr.), Feldzüge nach Zentralasien. Nordvietnam blieb mit Unterbrechungen rund tausend Jahre unter chinesischer Herrschaft. |
-| Sui und Tang | Kriege gegen Goguryeo, Vorherrschaft im Tarimbecken, Schutzgebiete bis Zentralasien. 751 Niederlage gegen ein arabisches Heer am Talas. |
-| Yuan | Mongolische Invasionen in Japan, Vietnam, Birma und Java, meist gescheitert. |
-| Ming | Besetzung Vietnams 1407–1427, Ausdehnung in den Südwesten. |
-| Qing | Taiwan 1683, Mongolei 1691, Tibet ab 1720, Xinjiang bis 1759. |
+Schon die Qin und Han stießen nach Südchina vor, eroberten 111 v. Chr. Nordvietnam und wenig später den Norden Koreas und führten Feldzüge nach Zentralasien. Nordvietnam blieb mit Unterbrechungen rund tausend Jahre unter chinesischer Herrschaft. Die Sui und Tang kämpften gegen das koreanische Goguryeo und beherrschten das Tarimbecken, bis 751 ein arabisches Heer sie am Fluss Talas schlug.
+
+Die mongolischen Yuan griffen Japan, Vietnam, Birma und Java an, meist ohne Erfolg. Die Ming besetzten Vietnam von 1407 bis 1427 und dehnten sich im Südwesten aus. Am weitesten gingen die Qing: Sie nahmen 1683 Taiwan, gewannen bis 1691 die Mongolei, ab 1720 Tibet und bis 1759 das Gebiet des heutigen Xinjiang.
 
 Das dunkelste Kapitel ist wenig bekannt. In den 1750er Jahren vernichteten die Qing das Volk der Dsungaren im heutigen Nordwesten. Durch Krieg, Seuchen und gezielte Tötung starben Schätzungen zufolge [70 bis 80 Prozent von ihnen](https://en.wikipedia.com/wiki/Zunghar_Genocide). Viele Historiker sprechen von Völkermord. Der Historiker Peter Perdue hat gezeigt, wie sehr [das heutige China auf diesen Eroberungen beruht](https://search.worldcat.org/oclc/432663642). Zeitgleich drang Russland von Westen her nach Zentralasien vor.
 
@@ -352,11 +323,9 @@ Hinzu kam eine leise Expansion über zwei Jahrtausende. Han-chinesische Bauern w
 
 China gründete keine Kolonien in Übersee, versklavte keine fernen Völker für Plantagen und eroberte weder Japan noch dauerhaft Korea. Dafür gibt es handfeste Gründe:
 
-- **Die Gefahr kam aus dem Norden.** Heer und Geld wurden gegen Reitervölker gebraucht. Ferne Abenteuer schwächten die Grenze, an der es um das Überleben ging.
-- **Die Geografie setzte Grenzen.** Hochgebirge, Wüsten, Dschungel und Meer umgeben das Ackerland. Jenseits davon ließ sich mit Reisbauern kaum Steuer eintreiben.
-- **Es lockte wenig.** Europäer segelten los, um an Gewürze, Seide und Silber zu kommen. China stellte die begehrtesten Güter selbst her.
-- **Eroberung war im Inneren umstritten.** Konfuzianische Beamte rechneten Kaisern vor, dass Kriege Steuern kosten und Bauern ruinieren.
-- **Vorrang war billiger zu haben.** Dafür gab es das Tributsystem.
+Die Gefahr kam aus dem Norden. Heer und Geld wurden gegen Reitervölker gebraucht, und ferne Abenteuer hätten die Grenze geschwächt, an der es um das Überleben ging. Außerdem setzte die Geografie Grenzen: Hochgebirge, Wüsten, Dschungel und Meer umgeben das Ackerland, und jenseits davon ließ sich mit Reisbauern kaum Steuer eintreiben.
+
+Es lockte auch wenig. Europäer segelten los, um an Gewürze, Seide und Silber zu kommen, China stellte die begehrtesten Güter selbst her. Im Inneren war Eroberung zudem umstritten, denn konfuzianische Beamte rechneten Kaisern vor, dass Kriege Steuern kosten und Bauern ruinieren. Und Vorrang ließ sich billiger haben, durch das Tributsystem.
 
 ### Oben und unten statt innen und außen
 
@@ -366,17 +335,17 @@ Wie friedlich diese Ordnung war, ist umstritten. Der Politologe David Kang beton
 
 Das faire Urteil lautet also: China war ein Landimperium wie Russland oder das Osmanische Reich. Es dehnte sich aus, wenn es stark war, und befestigte seine Grenzen, wenn es schwach war. Vom europäischen Kolonialismus unterschied es sich darin, dass es Vorrang in der Nachbarschaft suchte und keine Weltherrschaft über die Meere.
 
-## 10. Der Absturz: Das Jahrhundert der Demütigung
+## Der Absturz: Das Jahrhundert der Demütigung
 
 Europa trank chinesischen Tee und hatte wenig, was China kaufen wollte. Britische Händler fanden schließlich eine Ware, die sich von selbst verkaufte: Opium aus Indien. Als der Beamte Lin Zexu 1839 in Kanton mehr als tausend Tonnen davon vernichten ließ, schickte London Kriegsschiffe.
 
-China verlor den Ersten Opiumkrieg (1839–1842) und musste Hongkong abtreten, fünf Häfen öffnen und Entschädigung zahlen. Im Zweiten (1856–1860) plünderten britische und französische Truppen den Alten Sommerpalast bei Peking und brannten ihn nieder. Seine Ruinen besuchen bis heute Schulklassen. Russland ließ sich 1858 und 1860 riesige Gebiete nördlich des Amur und am Pazifik übertragen, darunter das Gelände des heutigen Wladiwostok.
+China verlor 1842 den Ersten Opiumkrieg und musste Hongkong abtreten, fünf Häfen öffnen und Entschädigung zahlen. Im Zweiten Opiumkrieg plünderten 1860 britische und französische Truppen den Alten Sommerpalast bei Peking und brannten ihn nieder. Seine Ruinen besuchen bis heute Schulklassen. Russland ließ sich 1858 und 1860 riesige Gebiete nördlich des Amur und am Pazifik übertragen, darunter das Gelände des heutigen Wladiwostok.
 
 ![Farbdruck eines Seegefechts: Eine chinesische Dschunke explodiert in einer Rauchsäule, rechts im Hintergrund ein Dampfschiff, vorn Ruderboote.](/bilder/china-opiumkrieg-nemesis.jpg "Der eiserne Dampfer „Nemesis“ zerstört am 7. Januar 1841 chinesische Kriegsdschunken bei Kanton. Der britische Maler Edward Duncan veröffentlichte die Szene 1843, sie zeigt die Sicht der Sieger. | Bild: Edward Duncan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Destroying_Chinese_war_junks,_by_E._Duncan_(1843).jpg), gemeinfrei.")
 
 ### Der vergessene Bürgerkrieg
 
-Schlimmer als alle fremden Heere traf China der Aufstand der Taiping (1850–1864). Hong Xiuquan war mehrfach durch die Beamtenprüfung gefallen, las christliche Traktate und hielt sich für den jüngeren Bruder Jesu. Sein „Himmlisches Reich“ mit der Hauptstadt Nanjing versprach gleiches Land für alle. Als es niedergeworfen wurde, waren [nach gängiger Schätzung 20 Millionen Menschen tot](https://daily.jstor.org/taiping-chinas-nineteenth-century-civil-war), möglicherweise mehr. Das ist die Größenordnung des Ersten Weltkriegs, doch in Europa kennt diesen Krieg kaum jemand.
+Schlimmer als alle fremden Heere traf China der Aufstand der Taiping, der von 1850 bis 1864 dauerte. Hong Xiuquan war mehrfach durch die Beamtenprüfung gefallen, las christliche Traktate und hielt sich für den jüngeren Bruder Jesu. Sein „Himmlisches Reich“ mit der Hauptstadt Nanjing versprach gleiches Land für alle. Als es niedergeworfen wurde, waren [nach gängiger Schätzung 20 Millionen Menschen tot](https://daily.jstor.org/taiping-chinas-nineteenth-century-civil-war), möglicherweise mehr. Das ist die Größenordnung des Ersten Weltkriegs, doch in Europa kennt diesen Krieg kaum jemand.
 
 ### Reform, zu spät
 
@@ -390,7 +359,7 @@ Die europäischen Mächte steckten nun Einflusszonen ab. Das Deutsche Reich bese
 
 1919 sprachen die Sieger von Versailles die deutschen Rechte in Shandong Japan zu, obwohl China auf ihrer Seite gestanden hatte. Studenten protestierten am 4. Mai in Peking. Aus der Empörung wuchs eine geistige Bewegung, die Wissenschaft und Demokratie forderte und Konfuzius für die Schwäche des Landes verantwortlich machte. In diesem Klima entstand 1921 die Kommunistische Partei.
 
-Die Nationalpartei Chiang Kai-sheks einte das Land 1928 teilweise und bekämpfte die Kommunisten. Diese entkamen 1934/35 auf dem Langen Marsch in den Nordwesten. Mao Zedong stieg dabei zum Anführer auf.
+Die Nationalpartei Chiang Kai-sheks einte das Land 1928 teilweise und bekämpfte die Kommunisten. Diese entkamen ab Herbst 1934 auf dem Langen Marsch in den Nordwesten. Mao Zedong stieg dabei zum Anführer auf.
 
 ### Krieg gegen Japan
 
@@ -398,7 +367,7 @@ Japan besetzte 1931 die Mandschurei und begann 1937 den umfassenden Krieg. In Na
 
 Nach Japans Kapitulation flammte der Bürgerkrieg wieder auf. Chiangs Regierung verspielte durch Korruption und Inflation ihren Rückhalt, während die Kommunisten den Bauern Land versprachen. 1949 floh Chiang nach Taiwan. Am 1. Oktober rief Mao in Peking die Volksrepublik aus.
 
-## 11. Mao: Bruch mit allem Alten
+## Mao: Bruch mit allem Alten
 
 Mao Zedong wollte das alte China zerstören und regierte in mancher Hinsicht wie ein Dynastiegründer. Zum ersten Mal seit einem Jahrhundert stand das Festland unter einer Regierung, die Steuern eintrieb, Grenzen sicherte und bis ins letzte Dorf reichte.
 
@@ -426,7 +395,7 @@ Neu waren der Klassenkampf, die Partei nach sowjetischem Vorbild und die Reichwe
 
 Außenpolitisch endete die Zeit mit einer Wende. Nach dem Bruch mit Moskau empfing Mao 1972 den amerikanischen Präsidenten Nixon. Damit war eine Tür geöffnet, durch die sein Nachfolger gehen sollte.
 
-## 12. Deng Xiaoping: Der Markt kehrt zurück
+## Deng Xiaoping: Der Markt kehrt zurück
 
 Mao starb im September 1976. Zwei Jahre später setzte sich Deng Xiaoping durch, ein kleiner, zäher Revolutionsveteran, der in Frankreich gearbeitet hatte und unter Mao mehrmals entmachtet worden war. Sein Sohn war in der Kulturrevolution aus einem Fenster gestürzt und querschnittsgelähmt geblieben.
 
@@ -460,7 +429,7 @@ Historisch wirkt das vertrauter, als es das Wort „Einführung des Kapitalismus
 
 Auch das Verhältnis von Macht und Geld folgt einem alten Muster. Kaufleute durften im Kaiserreich reich werden, eine eigenständige politische Kraft durften sie nicht sein. Die Debatte über Salz und Eisen hätte Deng sofort verstanden.
 
-## 13. China heute: Rückkehr und Gegenwind
+## China heute: Rückkehr und Gegenwind
 
 China ist wieder da, wo es sich historisch sieht: unter den führenden Mächten der Welt. Seine Wirtschaftsleistung überschritt 2025 erstmals 140 Billionen Yuan, umgerechnet [gut 20 Billionen Dollar](https://www.chinadaily.com.cn/a/202603/02/WS69a4c8bda310d6866eb3afb1.html). In Dollar gerechnet ist nur die der USA größer, nach Kaufkraft liegt China vorn. Nach [amtlichen Angaben](https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html) flossen 2,8 Prozent davon in Forschung und Entwicklung, und die Fabriken bauten 16,5 Millionen Fahrzeuge mit Elektro- oder ähnlichem Antrieb.
 
@@ -476,18 +445,15 @@ Die größte Herausforderung liegt im Inneren. Die Bevölkerung [schrumpfte 2025
 
 Nach außen tritt China selbstbewusster auf. Im Südchinesischen Meer hat es Riffe zu Stützpunkten ausgebaut und beansprucht Gewässer, die auch seine Nachbarn für sich reklamieren. Taiwan betrachtet Peking als Teil Chinas und schließt [Gewalt nicht aus](https://wtaq.com/2026/12/06/taiwan-expects-even-greater-chinese-pressure-in-xi-jinpings-fourth-term/). Die Insel regiert sich selbst, ist eine Demokratie und wurde nie von der Volksrepublik beherrscht. Hier überlagern sich Geschichte und Gegenwart am gefährlichsten.
 
-## 14. Wie viel altes China steckt im neuen?
+## Wie viel altes China steckt im neuen?
 
 Viel, allerdings gefiltert. Die Volksrepublik ist Erbin des Kaiserreichs, der europäischen Moderne und der sowjetischen Partei zugleich. Wer nur eines davon sieht, versteht sie falsch.
 
 ### Was geblieben ist
 
-- **Der Einheitsstaat.** Die Volksrepublik beansprucht im Wesentlichen die Grenzen der Qing, ohne die Äußere Mongolei. Teilung gilt als Unglück und Einheit als Normalzustand. Das erklärt die Härte gegenüber jeder Form von Abspaltung.
-- **Legitimität durch Leistung.** Die Partei wird nicht frei gewählt. Sie rechtfertigt sich mit Wohlstand, Ordnung und nationaler Stärke, was an das Mandat des Himmels erinnert. Darum fürchtet sie Wirtschaftskrisen und Katastrophen besonders.
-- **Aufstieg durch Prüfung.** Rund 13 Millionen junge Menschen schreiben jedes Jahr die Hochschulprüfung Gaokao. Auch der Staatsdienst wählt über Prüfungen aus. Der Druck auf Kinder und Eltern wäre einem Kandidaten der Song-Zeit bekannt vorgekommen.
-- **Der Staat als Baumeister.** Von den Deichen Yus über den Kaiserkanal führt eine Linie zum Drei-Schluchten-Damm und zum größten Hochgeschwindigkeitsnetz der Welt.
-- **Die Familie als Sicherheitsnetz.** Kinder sind gesetzlich verpflichtet, für alte Eltern zu sorgen.
-- **Geschichte als Richterin.** Jede Dynastie schrieb die Geschichte ihrer Vorgängerin. Die Partei legt ebenfalls amtlich fest, wie die Vergangenheit zu deuten ist, zuletzt in einer Resolution von 2021.
+Geblieben ist zunächst der Einheitsstaat. Die Volksrepublik beansprucht im Wesentlichen die Grenzen der Qing, ohne die Äußere Mongolei. Teilung gilt als Unglück und Einheit als Normalzustand, was die Härte gegenüber jeder Abspaltung erklärt. Geblieben ist auch die Legitimität durch Leistung. Die Partei wird nicht frei gewählt, sie rechtfertigt sich mit Wohlstand, Ordnung und Stärke. Das erinnert an das Mandat des Himmels, und darum fürchtet sie Wirtschaftskrisen und Katastrophen besonders.
+
+Rund 13 Millionen junge Menschen schreiben jedes Jahr die Hochschulprüfung Gaokao, und auch der Staatsdienst wählt über Prüfungen aus. Der Druck auf Kinder und Eltern wäre einem Kandidaten der Song-Zeit bekannt vorgekommen. Von den Deichen Yus über den Kaiserkanal führt eine Linie zum Drei-Schluchten-Damm und zum größten Hochgeschwindigkeitsnetz der Welt. Kinder sind noch immer gesetzlich verpflichtet, für alte Eltern zu sorgen. Und wie jede Dynastie die Geschichte ihrer Vorgängerin schrieb, legt die Partei amtlich fest, wie die Vergangenheit zu deuten ist, zuletzt in einer Resolution von 2021.
 
 ### Was neu ist
 
@@ -505,7 +471,7 @@ In dieses Bild fügt sich die Gegenwart erstaunlich gut. Auf das Chaos zwischen 
 
 Ein Muster ist aber keine Vorhersage. Keine Dynastie war so mit der Welt verflochten, keine regierte eine alternde Stadtgesellschaft, und keine hatte Atomwaffen.
 
-## 15. Was europäische Leser mitnehmen können
+## Was europäische Leser mitnehmen können
 
 Für Europa sind die zwei Jahrhunderte westlicher Vorherrschaft der Normalzustand, und Chinas Aufstieg wirkt wie eine Störung. Aus chinesischer Sicht war dieser Zeitraum eine Ausnahme, verbunden mit Erniedrigung und Massensterben. Wenn Xi von der „großen Wiedergeburt der chinesischen Nation“ spricht, meint er eine Rückkehr.
 
@@ -513,15 +479,20 @@ Diese Sicht zu kennen heißt nicht, sie zu übernehmen. Die Erzählung vom stets
 
 Vielleicht hilft am Ende der Blick auf die lange Dauer. China hat Fremdherrschaft, Bürgerkriege und Hungersnöte überstanden und sich danach jedes Mal neu zusammengesetzt, nie ganz so wie zuvor. Seine Stärke lag in den Phasen, in denen es Talente aufsteigen ließ, Kritik ertrug und Fremdes aufnahm. Ob das heutige China diese Lektion aus seiner eigenen Geschichte zieht, ist offen.
 
-## Quellen und weiterführende Literatur
+# Quellen und weiterführende Literatur
 
 Verlinkt sind die Stellen, die für diesen Artikel nachgeschlagen wurden: aktuelle Daten, Opferzahlen und strittige Deutungen. Direkt geöffnet wurde davon nur die amtliche Statistik für 2025, die übrigen Angaben stützen sich auf Suchauszüge der verlinkten Seiten. Die unverlinkten Daten und Ereignisse geben allgemeines historisches Wissen wieder und wurden nicht einzeln geprüft. Angaben aus älteren Epochen, besonders Bevölkerungs- und Opferzahlen, sind Schätzungen.
 
 Zum Weiterlesen eignen sich:
 
-- **Kai Vogelsang, „Geschichte Chinas“**: umfassende deutsche Gesamtdarstellung, die das Bild vom ewigen, einheitlichen China infrage stellt.
-- **Klaus Mühlhahn, „Geschichte des modernen China“**: von der Qing-Dynastie bis zur Gegenwart.
-- **Peter C. Perdue, „China Marches West“**: das Standardwerk zur Eroberung Zentralasiens durch die Qing.
-- **Kenneth Pomeranz, „The Great Divergence“**: zur Frage, warum die Industrialisierung in Europa begann.
-- **Yang Jisheng, „Grabstein – Mùbēi“**: die Hungersnot von 1958 bis 1962 aus chinesischer Sicht.
-- **David C. Kang, „East Asia Before the West“**: die These von der friedlichen Tributordnung, am besten zusammen mit ihren Kritikern zu lesen.
+- *Kai Vogelsang, „Geschichte Chinas“*: umfassende deutsche Gesamtdarstellung, die das Bild vom ewigen, einheitlichen China infrage stellt.
+- *Klaus Mühlhahn, „Geschichte des modernen China“*: von der Qing-Dynastie bis zur Gegenwart.
+- *Peter C. Perdue, „China Marches West“*: das Standardwerk zur Eroberung Zentralasiens durch die Qing.
+- *Kenneth Pomeranz, „The Great Divergence“*: zur Frage, warum die Industrialisierung in Europa begann.
+- *Yang Jisheng, „Grabstein – Mùbēi“*: die Hungersnot von 1958 bis 1962 aus chinesischer Sicht.
+- *David C. Kang, „East Asia Before the West“*: die These von der friedlichen Tributordnung, am besten zusammen mit ihren Kritikern zu lesen.
+
+# Prüfpunkte
+
+- Außer der amtlichen Statistik für 2025 beruhen die verlinkten Angaben auf Suchauszügen.
+- Einige Belege (Wikipedia-Seiten zu Dsungaren und Großem Sprung) sollten durch Fachliteratur ersetzt werden.
