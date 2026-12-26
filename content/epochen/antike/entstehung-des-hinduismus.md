@@ -88,6 +88,10 @@ Vieles davon war wohl älter und lebte in Dörfern und bei Menschen, deren Bräu
 
 Die Tiere traten dabei allmählich zurück. Die Schonung der Lebewesen, die Buddhisten und Jainas vertreten hatten, wurde auch für viele Brahmanen zum Ideal, und die Kuh, einst bei Festen durchaus geschlachtet, rückte nach und nach in den Rang des Unantastbaren. Wann und wie das geschah, ist heute ein politisch aufgeladener Streit, weil sich im Indien der Gegenwart an der Kuh Gewalt entzündet.
 
+Mit der Verehrung wuchs eine neue Art von Büchern, die Puranas, „alte Erzählungen“. Sie berichten von der Erschaffung und dem Untergang der Welt, von den Taten der Götter, von Königsgeschlechtern und von heiligen Orten. Anders als der Veda durften auch Frauen und niedrige Stände sie hören. Vorgetragen wurden sie in Tempelhöfen und auf Dorfplätzen, ausgeschmückt und auf den Ort zugeschnitten. In ihnen hat jeder Fluss seine Geschichte und jeder Berg seinen Besuch eines Gottes. Der Ganges etwa stürzt vom Himmel, und Shiva fängt ihn in seinem Haar auf, damit er die Erde nicht zerschlägt.
+
+So wurde das ganze Land zu einer heiligen Landschaft. Man pilgert zu Quellen im Himalaya, zu den Stufen von Benares, wo viele zu sterben wünschen, um aus dem Kreislauf frei zu werden, und zur Südspitze am Meer. Alle zwölf Jahre versammeln sich beim großen Fest am Zusammenfluss von Ganges und Yamuna viele Millionen Menschen zum Bad. Wer diese Wege ging, erfuhr das Land als zusammengehörig, lange bevor es einen gemeinsamen Staat gab.
+
 ## Die neuen Götter
 
 Drei Gestalten treten hervor. Vishnu ist der Erhalter. Wenn die Ordnung in der Welt zerfällt, steigt er herab und nimmt Gestalt an, als Fisch, Schildkröte oder Eber, als der Königssohn Rama oder als Krishna. Diese Herabkünfte heißen „avatara“; unser Wort Avatar kommt daher. Spätere Listen zählen auch den Buddha dazu, was man als Umarmung oder als Vereinnahmung lesen kann.
@@ -116,6 +120,10 @@ Rama gilt als Muster des gerechten Herrschers, Sita als Muster der treuen Frau. 
 
 Denn es gibt nicht das eine Ramayana. Neben der Sanskritfassung, die dem Dichter Valmiki zugeschrieben wird, stehen Neudichtungen in Tamil, Hindi, Bengali und vielen weiteren Sprachen, dazu buddhistische und jainistische Fassungen. Der Literaturwissenschaftler A. K. Ramanujan hat sie in einem berühmten Aufsatz gesammelt betrachtet und von dreihundert Ramayanas gesprochen. Jeden Herbst werden die Geschichten aufgeführt und am Fest der Lichter erinnert. Als das Staatsfernsehen sie in den achtziger Jahren als Serie sendete, standen Straßen still.
 
+Daneben entstand eine Strömung, die Tantra heißt. Ihre Texte lehren geheime Silben, Zeichnungen und Riten, die den Übenden selbst mit der Gottheit eins werden lassen. Sie braucht eine Weihe durch einen Lehrer. Manche Gruppen brachen dabei bewusst die Regeln der Reinheit, mit Fleisch, Wein und auf Verbrennungsplätzen. Vieles davon ist in gemilderter Form in den gewöhnlichen Tempeldienst eingegangen und auch in den Buddhismus, besonders in den tibetischen. Was der Westen heute unter „Tantra“ verkauft, hat damit wenig zu tun.
+
+Zum Leben eines Hindus gehören ferner die Schwellenfeiern: Geburt, erster Reis, erster Haarschnitt, Weihe, Hochzeit und Verbrennung. Und die Lehrbücher kennen vier Lebensziele, die einander ergänzen: die rechte Ordnung, den Wohlstand, die Lust und schließlich die Befreiung. Dass Besitz und Genuss ausdrücklich dazugehören, passt schlecht zu dem Bild, Indien habe nur das Jenseits im Sinn gehabt.
+
 ## Viele Götter, ein Göttliches
 
 Ist das Vielgötterei? Die Frage kommt aus einem Denken, für das die Zahl der Götter das Entscheidende ist. Schon ein vedischer Vers sagt: Das Wahre ist eines, die Weisen nennen es vielfach. Viele Hindus verstehen ihre Gottheiten als Gestalten eines einzigen Göttlichen, das man je nach Neigung anders verehrt. Man wählt eine „ishta devata“, die Gottheit des eigenen Herzens.
@@ -133,6 +141,10 @@ Der Grundgedanke ist überall ähnlich. Im Innersten liegt eine enge, dunkle Kam
 In Ellora schlugen Steinmetzen im achten Jahrhundert den Kailasa-Tempel von oben nach unten aus einem einzigen Felsen, ein ganzes Bauwerk mit Hallen, Säulen und lebensgroßen Elefanten. In Khajuraho stehen Tempel, deren Figuren auch die körperliche Liebe zeigen, was Besucher seit der Kolonialzeit verwirrt hat. Und in Thanjavur ließ der Chola-König Rajaraja einen Turm von rund sechzig Metern errichten, 1010 geweiht.
 
 Solche Tempel waren auch Wirtschaftsbetriebe. Inschriften in Thanjavur verzeichnen Ländereien, Goldschätze, Schafherden für die Butter der Lampen und Hunderte Tänzerinnen, Musiker und Bedienstete. Wer einen Tempel baute, zeigte, dass der Gott und der König in diesem Land zusammengehören. Nicht alle durften hinein: Menschen, die als unrein galten, blieben draußen, vielerorts bis ins 20. Jahrhundert.
+
+Wer ein Bild im Tempel sieht, begegnet einer Kunst mit eigener Sprache. Die Götter haben viele Arme, weil eine Gestalt zugleich mehrere Kräfte zeigen soll. Jeder trägt seine Zeichen: Vishnu Diskus und Muschel, Shiva den Dreizack und ein drittes Auge, Sarasvati die Laute. Jede Gottheit hat ein Reittier, Shiva den Stier, die Göttin den Löwen, Ganesha ausgerechnet eine Maus. Wer diese Zeichen kennt, liest eine Tempelwand wie ein Buch. Die Bronzen der Chola-Zeit, besonders der tanzende Shiva im Flammenkreis, gehören zu den großen Werken der Weltkunst. Man goss sie, um sie bei Festen durch die Straßen zu tragen, bekleidet und mit Blumen behängt.
+
+Auch Tanz war Teil des Gottesdienstes. Frauen, die dem Tempel geweiht waren, bewahrten ihn über Jahrhunderte. Unter britischem Einfluss und durch indische Reformer geriet ihr Stand in Verruf, und im 20. Jahrhundert wurde ihre Kunst, gereinigt und neu benannt, als klassischer Tanz auf die Bühne gebracht.
 
 ## Lieder statt Opfer
 
@@ -158,6 +170,10 @@ Was geschah? Es gibt nicht die eine Ursache. Könige wandten sich zunehmend Vish
 
 Um 1200 zerstörten Truppen aus dem Nordwesten die großen Klöster in Bihar. Das traf einen bereits geschwächten Orden an seiner empfindlichsten Stelle. Mönche flohen nach Nepal und Tibet. Im Land seines Ursprungs verschwand der Buddhismus weitgehend, während er von Sri Lanka bis Japan weiterlebte. Erst im 20. Jahrhundert kehrte er zurück, als Hunderttausende Dalits zu ihm übertraten. Davon erzählt der vierte Teil.
 
+Die Religion, die so wuchs, war auch ein politisches Werkzeug. Ein König, der eine neue Dynastie begründete, ließ sich von Brahmanen weihen, erhielt einen Stammbaum, der auf Sonne oder Mond zurückführte, und schenkte dafür Land und ganze Dörfer. Diese Schenkungen sind auf Tausenden Kupferplatten und Steinen festgehalten. Mit den Brahmanen kamen Sanskrit, Kalender und Rechtsvorstellungen in abgelegene Gegenden, und dort übernahm man die örtlichen Gottheiten in das größere System. So breitete sich die Ordnung aus, Dorf für Dorf, meist ohne Kampf, wenn auch nicht immer zum Vorteil derer, die vorher das Land genutzt hatten.
+
+Besonders anschaulich ist Puri an der Ostküste. Dort verehrt man Jagannath, den „Herrn der Welt“, in einer Gestalt aus Holz mit großen runden Augen, die an keine klassische Götterfigur erinnert und vermutlich auf einen Stammeskult zurückgeht. Er gilt heute als Form Vishnus. Beim jährlichen Fest zieht man ihn auf riesigen Wagen durch die Stadt; aus dem Namen haben die Engländer ihr Wort für eine alles zermalmende Kraft gemacht, „juggernaut“.
+
 ## Indien jenseits des Meeres
 
 Ohne Heere und ohne Missionskirche wanderten indische Götter übers Meer. Händler segelten mit dem Monsun nach Südostasien, Brahmanen und Mönche folgten. Die Herrscher dort fanden an diesen Gästen, was sie brauchen konnten: eine Schrift, die Sprache Sanskrit für Urkunden, Riten, die einen Häuptling zum Gottkönig erhoben, und die großen Geschichten.
@@ -165,6 +181,10 @@ Ohne Heere und ohne Missionskirche wanderten indische Götter übers Meer. Händ
 In Kambodscha ließ König Suryavarman II. im zwölften Jahrhundert Angkor Wat errichten, für Vishnu, mit fünf Türmen als Weltenberg und langen Reliefs, die Szenen aus Ramayana und Mahabharata zeigen. In Java entstanden die Tempel von Prambanan und der buddhistische Borobudur. Auf Bali lebt eine eigene Form des Hinduismus bis heute. Thailands Könige heißen noch immer Rama, und im muslimischen Indonesien spielt das Schattentheater Geschichten aus den indischen Epen.
 
 Früher sprach man von der „Indisierung“, als hätten Inder Kolonien gegründet. Heute betont die Forschung, dass die Menschen Südostasiens auswählten und umformten. Ihre Tempel gleichen keinem in Indien.
+
+Offen bleibt, wie weit gebildete Lehre und gelebte Frömmigkeit zusammenfielen. Die meisten Menschen konnten nicht lesen und kannten weder Shankara noch Ramanuja. Sie brachten einer Göttin des Ortes Speise, damit das Kind gesund werde, hängten Tücher an einen Baum, riefen in der Not einen Heiligen an, mitunter auch das Grab eines Muslims. Die großen Texte sagen, was Gelehrte dachten. Was Millionen taten, lässt sich nur aus Splittern erschließen, aus Inschriften, Figuren, Liedern und aus den Klagen der Priester über falsche Bräuche.
+
+Gerade diese Schicht hat die Religion lebendig gehalten. Als später fremde Herrscher Tempel zerstörten, ging der Kult an kleinen Schreinen und in den Häusern weiter. Eine Religion, die kein Zentrum hat, lässt sich schwer im Zentrum treffen.
 
 ## Ein Baum mit vielen Stämmen
 

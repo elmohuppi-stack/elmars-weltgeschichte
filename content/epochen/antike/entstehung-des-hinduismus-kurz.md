@@ -39,11 +39,13 @@ Aus kleinen Kultkammern wurden Berge aus Stein. Im Süden zogen Dichterinnen und
 
 Indische Götter reisten auch übers Meer. In Kambodscha entstand mit Angkor Wat ein gewaltiger Tempel für Vishnu. Und der Buddhismus, lange eine Großmacht in Indien, verlor dort seinen Halt und lebte vor allem anderswo weiter.
 
+Erzählbücher, die auch Frauen und niedrige Stände hören durften, machten jeden Fluss und Berg zu einem heiligen Ort. Pilger erfuhren so ein zusammengehöriges Land, lange bevor es einen Staat dafür gab. Die Bildsprache der Tempel mit vielen Armen, Zeichen und Reittieren ließ sich lesen wie ein Buch. Und die Lehrbücher nannten neben der Befreiung ausdrücklich Wohlstand und Lust als Lebensziele. Könige nutzten die Religion, um ihre Herrschaft weihen zu lassen, und mit ihren Landschenkungen wanderte die Ordnung in neue Gegenden.
+
 ## Aufnehmen statt ausschließen
 
 Der Hinduismus wuchs, indem er einverleibte, was Menschen verehrten, unter dem losen Dach der alten Veden. Selbst sein Name ist spät und meinte zuerst nur die Leute jenseits des Indus. Die Weite im Glauben ging freilich mit Enge im Leben einher: Manche durften die Tempel nicht betreten. Heliodoros fand keine Tür vor, die ihm jemand hätte schließen können. Andere standen vor sehr hohen.
 
-Was Krishna dem verzweifelten Krieger wirklich sagt, erzählt das Kapitel [Gespräch zwischen den Heeren](/artikel/entstehung-des-hinduismus/#kapitel-4). Und warum der Buddhismus aus seinem Ursprungsland fast verschwand, steht im Kapitel [Der Buddhismus zieht sich zurück](/artikel/entstehung-des-hinduismus/#kapitel-11). Alles ausführlich in [Götter, Epen, Tempel](/artikel/entstehung-des-hinduismus/).
+Was Krishna dem verzweifelten Krieger wirklich sagt, erzählt das Kapitel [Gespräch zwischen den Heeren](/artikel/entstehung-des-hinduismus/#kapitel-4). Und warum der Buddhismus aus seinem Ursprungsland fast verschwand, steht im Kapitel [Der Buddhismus zieht sich zurück](/artikel/entstehung-des-hinduismus/#kapitel-10). Alles ausführlich in [Götter, Epen, Tempel](/artikel/entstehung-des-hinduismus/).
 
 # Quellen und weiterführende Literatur
 
