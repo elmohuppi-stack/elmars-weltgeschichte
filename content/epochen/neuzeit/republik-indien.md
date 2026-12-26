@@ -93,6 +93,10 @@ Schon 1956 ordnete man die Bundesstaaten weitgehend nach Sprachen neu. Kritiker 
 
 Wo die Zentrale dagegen mit Gewalt antwortete, wuchs der Konflikt: im Nordosten, in Teilen Zentralindiens, wo maoistische Aufständische jahrzehntelang unter armen Stammesvölkern Rückhalt fanden, im Punjab. 1984 ließ Indira Gandhi den Goldenen Tempel in Amritsar stürmen, in dem sich bewaffnete Separatisten verschanzt hatten. Wenige Monate später ermordeten sie zwei ihrer Sikh-Leibwächter. In den Tagen danach wurden Tausende Sikhs getötet, unter den Augen und teils mit Hilfe von Politikern ihrer Partei.
 
+Nicht überall genügten Sprachgrenzen. Im Nordosten, der nur durch einen schmalen Korridor mit dem übrigen Land verbunden ist, leben Völker, die sich nie als Inder verstanden hatten. In Nagaland begann der Aufstand schon in den fünfziger Jahren. Die Armee erhielt dort und später anderswo ein Sondergesetz, das Soldaten weitreichende Vollmachten und Schutz vor Strafverfolgung gibt. Menschenrechtler klagen es seit Jahrzehnten an. In Manipur brachen 2023 schwere Kämpfe zwischen den Volksgruppen der Meitei und der Kuki aus, mit Toten und Zehntausenden Vertriebenen, und die Zentralregierung reagierte spät.
+
+Die Vielfalt ist also kein Selbstläufer. Sie gelingt dort am besten, wo eine Gruppe ihre Anliegen über Wahlen durchsetzen kann, und am schlechtesten, wo sie sich als dauerhafte Minderheit ohne Gehör erlebt.
+
 ## Die Nachbarn
 
 Mit Pakistan führte Indien Kriege 1947, 1965, 1971 und 1999. Kaschmir ist geteilt, beide Seiten beanspruchen es, die Menschen dort wurden selten gefragt. Ab 1989 erschütterte ein Aufstand das indisch verwaltete Tal, von Pakistan unterstützt, von der Armee hart bekämpft; die Hindu-Minderheit floh zum großen Teil. 2019 hob die Regierung die Sonderrechte des Gebiets auf und setzte Führer der Region fest.
@@ -114,6 +118,10 @@ Indira Gandhi, Nehrus Tochter und nicht mit dem Mahatma verwandt, gewann 1971 mi
 Nach Indira Gandhis Tod übernahm ihr Sohn Rajiv, ein früherer Pilot, mit der größten Mehrheit, die je eine Partei errungen hatte. Er versprach Computer und Modernisierung, verstrickte sich aber in einen Korruptionsskandal um Waffenkäufe und verlor 1989. Damit endete die Zeit, in der der Kongress fast selbstverständlich regierte. Es folgten Jahre der Koalitionen, in denen regionale Parteien und Vertreter niedriger Kasten an Macht gewannen. Politologen sprachen von einer stillen Revolution: Menschen, deren Großeltern nicht am Tisch der Mächtigen hatten sitzen dürfen, wurden Ministerpräsidenten großer Bundesstaaten.
 
 Eine von ihnen war Mayawati, Tochter einer Dalit-Familie, Lehrerin, die mehrmals Uttar Pradesh regierte, einen Staat mit mehr Einwohnern als jedes europäische Land. Sie ließ Parks mit Statuen Ambedkars und ihrer selbst errichten. Ihre Gegner nannten das Verschwendung, ihre Anhänger ein Zeichen, dass dieses Land nun auch ihnen gehört.
+
+Die Gerichte sind in diesem System ein eigener Akteur. Das Oberste Gericht hat 1973 entschieden, dass das Parlament die Verfassung zwar ändern, aber ihre Grundstruktur nicht zerstören darf, eine Lehre, die viel Beachtung fand. Jeder Bürger kann sich an das Gericht wenden, manchmal genügt ein Brief, und Richter haben so für Häftlinge, Zwangsarbeiter und saubere Luft entschieden. Zugleich sind die Gerichte hoffnungslos überlastet, Millionen Verfahren warten, manche über Jahrzehnte. Und in den letzten Jahren wird gefragt, ob die oberste Instanz der Regierung noch genug Widerstand leistet.
+
+Ein weiteres Gegengewicht ist die Wahlkommission, die über Jahrzehnte hohes Ansehen genoss, weil sie Wahlen mit Hunderten Millionen Teilnehmern geordnet durchführte, heute mit elektronischen Wahlmaschinen. Auch über ihre Unabhängigkeit und über die Pflege der Wählerlisten wird inzwischen heftig gestritten.
 
 ## Die Öffnung
 
@@ -145,11 +153,17 @@ In Indien wird gewählt, friedlich abgewählt und laut gestritten. Die Beteiligu
 
 Stand Dezember 2026 lautet die ehrliche Antwort: Die Macht kann noch abgewählt werden, doch die Bedingungen des Wettbewerbs sind ungleicher geworden.
 
+Im Alltag der Städte zeigt sich die neue Zeit widersprüchlich. In Bangalore arbeiten Ingenieurinnen für Firmen in aller Welt, und vor den Glastürmen stehen die Hütten derer, die sie gebaut haben. Die großen Städte haben in wenigen Jahren Untergrundbahnen bekommen und ersticken dennoch im Verkehr. Im Sommer erreichen Hitzewellen Werte, bei denen Arbeit im Freien lebensgefährlich wird. Der Klimawandel trifft ein Land, dessen Landwirtschaft vom Monsun abhängt und dessen große Flüsse aus den Gletschern des Himalaya gespeist werden, besonders hart. Gleichzeitig baut Indien Solaranlagen in großem Umfang und verbrennt weiter viel Kohle. Pro Kopf stößt es weit weniger aus als Europa, und darauf beruft es sich in den Verhandlungen.
+
+Auch die Familien erleben den Wandel. Junge Menschen verabreden sich über Telefon und Netz, über Kastengrenzen hinweg, und geraten damit manchmal in Lebensgefahr, wenn Verwandte die „Ehre“ verletzt sehen. Andere finden ihren Partner über Heiratsportale, die nach Kaste sortieren. Das Neue hebt das Alte nicht einfach auf.
+
 ## Alltag und Leinwand
 
 Was hält die Menschen jenseits der Politik zusammen? Zum Beispiel das Kino. Indien dreht mehr Filme als jedes andere Land, in Hindi aus Bombay, in Tamil, Telugu und vielen weiteren Sprachen. Die Stars sind Hindus wie Muslime, die Lieder kennt jeder. Ähnlich wirkt Cricket, ein Geschenk der Kolonialherren, das Indien sich vollständig angeeignet hat.
 
 Dazu kommen Eisenbahn, Wahlen, Feste und eine gemeinsame Gewohnheit, mit Verschiedenheit zu leben. Frauen ziehen als Wählerinnen inzwischen in gleicher Zahl an die Urnen. Internet und Telefon haben in kurzer Zeit Hunderte Millionen verbunden, für Bankkonten ebenso wie für Gerüchte.
+
+Von außen wird Indien gern mit China verglichen. Beide waren 1950 arm, China ist heute viel reicher. Manche folgern, die Demokratie habe Indien gebremst. Dagegen spricht, dass Indien keine Hungerkatastrophe wie die nach Maos Großem Sprung erlebt hat, weil eine freie Presse und eine Opposition Alarm schlagen konnten. Dafür spricht, dass Schulen und Gesundheit lange vernachlässigt wurden, ohne dass Wahlen das erzwangen. Demokratie verhindert offenbar die plötzliche Katastrophe leichter als das stille Elend.
 
 ## Was sie zusammenhält
 

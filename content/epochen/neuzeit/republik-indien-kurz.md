@@ -41,6 +41,8 @@ Gewählt wird weiterhin mit hoher Beteiligung, und Regierungen verlieren Wahlen.
 
 Die Gegensätze verlaufen auch zwischen den Regionen. Der Süden ist wohlhabender und hat weniger Kinder als der Norden. Würden die Parlamentssitze nach der Bevölkerung neu verteilt, verlöre er an Gewicht. Und im Nachbarland Pakistan, mit dem Indien eine Sprache und viele Familien teilt, sieht man das Geschehen mit Misstrauen. Beide Staaten besitzen Atomwaffen.
 
+Nicht überall hielt das Band. In Nagaland, Kaschmir und zuletzt in Manipur kam es zu langen oder blutigen Konflikten. Starke Gegengewichte waren das Oberste Gericht und die Wahlkommission; über beider Unabhängigkeit wird heute gestritten. Dazu kommen Hitze, Wasser und Klimawandel als neue Prüfungen.
+
 ## Die Wette läuft
 
 Die Demokratie hielt, weil das Land zu vielfältig für eine einzige Herrschaft ist und weil die Ärmsten im Wahlzettel ihre Stimme fanden. Die Beamten von 1951 hatten darauf gesetzt, dass man jedem Menschen eine Stimme zutrauen kann. Diese Wette ist noch offen.
