@@ -47,7 +47,7 @@ Anderswo gingen die Dinge eigene Wege. Indien blieb trotz Armut und Vielfalt ein
 
 ## Die brüchige Ordnung
 
-2022 griff Russland die Ukraine in großem Maßstab an. Die USA und China streiten um Zölle, Chips und Taiwan. Nun ist die Frage offen, ob die Globalisierung endet oder nur anders wird. Zugleich erwärmt sich die Erde, weil fast alles auf Kohle, Öl und Gas gebaut war.
+2022 griff Russland die Ukraine in großem Maßstab an. Die USA und China streiten um Zölle, Chips und Taiwan. Nun ist die Frage offen, ob die Globalisierung endet oder nur anders wird. 2026 griffen die USA und Israel Iran an, die Ölroute durch die Straße von Hormus wurde zum Schlachtfeld, und die Preise sprangen. Zugleich erwärmt sich die Erde, weil fast alles auf Kohle, Öl und Gas gebaut war.
 
 ## Und doch
 
