@@ -130,6 +130,8 @@ Beide Seiten wollten zeigen, dass ihr System das bessere sei. Die Sowjetunion sc
 
 Am deutlichsten sah man die Teilung in Berlin. 1948 sperrte die Sowjetunion die Zufahrten zu den Westsektoren, fast ein Jahr lang versorgten amerikanische und britische Flugzeuge die Stadt aus der Luft. 1953 schlugen sowjetische Panzer den Aufstand vom 17. Juni nieder, 1956 die Revolution in Ungarn. Seit August 1961 stand mitten durch Berlin eine Mauer. Wer sie überwinden wollte, riskierte sein Leben.
 
+Korea zeigt, wie lange ein solcher Krieg nachwirken kann. Im Juni 1950 griff der Norden den Süden an, amerikanisch geführte Truppen unter der Flagge der Vereinten Nationen drängten ihn zurück, dann griff China ein. 1953 endete der Kampf fast dort, wo er begonnen hatte, mit einem Waffenstillstand. Ein Friedensvertrag fehlt bis heute. Zahllose Familien wurden durch die Grenze getrennt und sahen sich nie wieder.
+
 ## Leben mit der Bombe
 
 Die Jahrzehnte nach 1945 waren auch Jahrzehnte der Angst. In amerikanischen Schulen übten Kinder, sich unter die Tische zu ducken, in beiden deutschen Staaten lagen Pläne für den Ernstfall in den Schubladen. Die USA, die Sowjetunion, Großbritannien, Frankreich und China bauten Arsenale auf, die die Menschheit mehrfach auslöschen konnten. Atomtests vergifteten Inseln im Pazifik und Steppen in Kasachstan, deren Bewohner an den Folgen litten.
@@ -179,6 +181,8 @@ Aus sechs wurden mit der Zeit 27 Mitglieder, mit dem Austritt Großbritanniens 2
 Die Union hat den Frieden zwischen ihren Mitgliedern gefestigt, wie viel sie allein dazu beigetragen hat, lässt sich schwer messen, denn auch NATO und Wohlstand spielten mit. Kritiker beklagen die Ferne zu den Bürgern, die Eurokrise nach 2010 zeigte, wie schwierig eine gemeinsame Währung ohne gemeinsame Haushaltspolitik ist. Und die Frage, wie weit Einwanderung und Asyl gemeinsam geregelt werden sollen, spaltet bis heute.
 
 Wie tief die Veränderung reicht, merkt man an den Grenzen. Seit dem Schengener Abkommen, 1985 unterzeichnet und zehn Jahre später erstmals angewendet, fährt man zwischen vielen Ländern, ohne den Pass zu zeigen. Studierende gehen mit dem Programm Erasmus seit 1987 für ein Semester ins Ausland. Die Osterweiterung von 2004 nahm auf einen Schlag zehn Staaten auf, die meisten hatten fünfzehn Jahre zuvor noch hinter dem Eisernen Vorhang gelegen.
+
+Umstritten blieb, wem diese Union gehört. 2005 lehnten die Wähler in Frankreich und den Niederlanden den Entwurf einer europäischen Verfassung ab. Vieles daraus kam mit dem Vertrag von Lissabon dennoch, was manche als notwendige Reparatur sahen und andere als Umgehung. Befürworter verweisen darauf, dass kleine und große Staaten hier nach Regeln streiten, wo früher Armeen entschieden.
 
 ## Aufbruch der Jungen
 
@@ -232,6 +236,12 @@ Zugleich sank die Zahl der Kinder pro Frau fast überall, zuerst in reichen Län
 
 Wie stark ein Staat dabei eingreifen kann, zeigte China. Seit 1980 erlaubte es den meisten Familien in den Städten nur noch ein Kind, mit Strafen, Zwangsabtreibungen und Sterilisationen. Weil viele Eltern einen Sohn wollten, fehlen heute Millionen Mädchen in den Altersgruppen. 2016 wurde die Regel aufgehoben, später warb die Regierung für drei Kinder. Die Geburtenzahlen sanken trotzdem.
 
+## Südostasien: vom Schlachtfeld zur Werkstatt
+
+Kaum eine Region wurde im Kalten Krieg so verwüstet. Über Vietnam, Laos und Kambodscha warfen die USA mehr Bomben ab als alle Seiten im Zweiten Weltkrieg zusammen. In Indonesien wurden 1965 und 1966 Hunderttausende als angebliche Kommunisten ermordet. In Kambodscha starben unter den Roten Khmer zwischen 1975 und 1979 etwa anderthalb bis zwei Millionen Menschen.
+
+Umso erstaunlicher ist, was folgte. 1967 gründeten fünf Staaten den Verband ASEAN, der heute fast die ganze Region umfasst und auf Absprache ohne Einmischung setzt. Vietnam öffnete seit 1986 seine Wirtschaft, ohne die Einparteienherrschaft aufzugeben, und baut heute Telefone und Textilien für die Welt. Indonesien wurde nach dem Sturz Suhartos 1998 eine Demokratie. In Myanmar dagegen putschte 2021 das Militär, und das Land versank im Bürgerkrieg.
+
 ## Indien: die größte Demokratie
 
 Am Tag der Unabhängigkeit sprach Jawaharlal Nehru von einem Treffen mit dem Schicksal. Die Verfassung von 1950, an der Bhimrao Ramji Ambedkar maßgeblich mitschrieb, versprach gleiches Wahlrecht und hob die Unberührbarkeit auf. Dass ein so armes und vielsprachiges Land Wahlen abhielt, galt vielen als unmöglich. Es geschah, Mal für Mal, mit einer Unterbrechung im Ausnahmezustand von 1975 bis 1977, als Indira Gandhi Rechte aussetzte.
@@ -281,6 +291,14 @@ Am 11. September 2001 entführten Terroristen der Organisation al-Qaida Flugzeug
 Auch in Ruanda 1994 hatte die Welt zugesehen, als innerhalb weniger Wochen etwa 800.000 Menschen ermordet wurden. Die neue Ordnung war mächtig und doch oft nicht bereit zu handeln.
 
 Wie begrenzt militärische Macht war, zeigte sich nach zwanzig Jahren in Afghanistan. Im August 2021 drängten sich Menschen am Flughafen von Kabul, um mit den letzten Maschinen zu entkommen. Schulen für Mädchen oberhalb der Grundschule wurden bald geschlossen. Die Kriege nach 2001 hatten Hunderttausende Menschen das Leben gekostet, die meisten von ihnen in den betroffenen Ländern.
+
+## Glaube in einer modernen Welt
+
+Lange erwarteten viele Gelehrte, mit Wohlstand und Bildung werde die Religion verschwinden. In weiten Teilen Europas gingen die Kirchen tatsächlich leer aus, was Mitglieder und Gottesdienste angeht. Für die Welt insgesamt traf die Erwartung nicht zu. Die große Mehrheit der Menschen gehört bis heute einer Religion an.
+
+Gewachsen sind vor allem der Islam und das Christentum in Afrika, Lateinamerika und Asien, dort besonders die Pfingstkirchen mit lauten Gottesdiensten, Heilungen und enger Gemeinschaft. Das Zweite Vatikanische Konzil von 1962 bis 1965 öffnete die katholische Kirche, erlaubte den Gottesdienst in den Landessprachen und suchte das Gespräch mit anderen Religionen. In Lateinamerika stellten sich Theologen der Befreiung auf die Seite der Armen. In Polen stärkte die Wahl eines polnischen Papstes 1978 den Widerstand gegen das Regime.
+
+Religion wurde zugleich wieder zur politischen Kraft, in Iran, in Israel, in Indien, in den USA und in vielen anderen Ländern. Sie begründete Hilfsbereitschaft und Versöhnung, und sie diente als Fahne für Gewalt. Wer die Gegenwart verstehen will, kommt an ihr nicht vorbei.
 
 ## Die stille Revolution der Maschinen
 
@@ -363,6 +381,8 @@ Die Fortschritte sind real und zu langsam. Strom aus Sonne und Wind ist sehr vie
 ![Farbfoto: die halb beleuchtete blaue Erde über dem grauen Horizont des Mondes](/bilder/modern-erde.jpg "»Earthrise«, aufgenommen von der Besatzung der Apollo 8 am 24. Dezember 1968. | [NASA](https://images.nasa.gov/details/as08-14-2383), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de)")
 
 Dass internationale Regeln wirken können, hat man an anderer Stelle gesehen. 1987 verpflichteten sich Staaten im Protokoll von Montreal, die Stoffe abzuschaffen, die die Ozonschicht zerstören. Sie erholt sich seither langsam. Beim Kohlendioxid ist es schwerer, weil nicht ein paar Chemikalien ersetzt werden müssen, sondern die Grundlage von Verkehr, Industrie und Heizung.
+
+Am stärksten trifft es Menschen, deren Leben am Wetter hängt. Bauern im Sahel, Fischer auf flachen Inseln im Pazifik, Familien im Mündungsdelta von Ganges und Brahmaputra haben zur Erwärmung wenig beigetragen. 2022 stand ein großer Teil Pakistans unter Wasser. Auch in Deutschland starben 2021 bei einer Flut im Ahrtal und in Nordrhein-Westfalen mehr als hundertachtzig Menschen. Wie viel ein einzelnes Ereignis dem Klimawandel zuzurechnen ist, berechnet die Forschung inzwischen von Fall zu Fall.
 
 ## Was besser wurde
 

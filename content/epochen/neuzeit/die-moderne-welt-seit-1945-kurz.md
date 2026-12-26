@@ -53,7 +53,7 @@ Anderswo gingen die Dinge eigene Wege. Indien blieb trotz Armut und Vielfalt ein
 
 Die Lebenserwartung stieg weltweit von unter 50 auf über 70 Jahre. Extreme Armut ging laut Weltbank von über 40 auf rund zehn Prozent zurück. Die Macht, die lange beim Westen lag, verteilt sich wieder. Die Fragen von 1945 sind geblieben: Wie verhindert man Krieg, wie teilt man Wohlstand, und wer macht die Regeln?
 
-Lies, [wie China vom Acker zur Werkbank wurde](/artikel/die-moderne-welt-seit-1945/#kapitel-15), [warum eine Hungerprognose nicht eintraf](/artikel/die-moderne-welt-seit-1945/#kapitel-13) und mehr in [Die moderne Welt seit 1945](/artikel/die-moderne-welt-seit-1945/).
+Lies, [wie China vom Acker zur Werkbank wurde](/artikel/die-moderne-welt-seit-1945/#kapitel-16), [warum eine Hungerprognose nicht eintraf](/artikel/die-moderne-welt-seit-1945/#kapitel-13) und mehr in [Die moderne Welt seit 1945](/artikel/die-moderne-welt-seit-1945/).
 
 # Quellen und weiterführende Literatur
 
