@@ -31,11 +31,15 @@ Widerspruch gab es immer: vom Buddha, von Dichtern wie dem Weber Kabir, von den 
 
 Am zähesten lebt sie in der Heirat. Die große Mehrheit der Ehen wird von den Familien vermittelt, meist innerhalb der eigenen Gruppe. Für Frauen verband sich das lange mit Kinderehe, Witwenelend und Mitgift, obwohl Pionierinnen wie Savitribai Phule schon 1848 Mädchen unterrichteten.
 
+Widerstand kam auch aus dem Süden. In Kerala weihte Narayana Guru eigene Tempel, ohne zu fragen, in Tamil Nadu griff Periyar die Herrschaft der Brahmanen und die Unterordnung der Frau zugleich an. Für Frauen sah die Ordnung je nach Gruppe und Gegend sehr verschieden aus: Arme arbeiteten seit jeher auf den Feldern, während Aufsteiger ihre Frauen oft gerade ins Haus zurückzogen.
+
 ## Der Mann im blauen Anzug
 
 Ambedkar, als Kind in der Schule auf einen Sack abseits gesetzt, wurde Vorsitzender des Ausschusses, der die Verfassung entwarf. Sie verbot die Unberührbarkeit und führte Quoten in Parlamenten, Universitäten und Ämtern ein. 1956 trat er mit Hunderttausenden zum Buddhismus über, weil er nicht glaubte, dass Gleichheit innerhalb der alten Religion zu haben sei.
 
 Ein Dalit kann heute Richter oder Staatspräsident werden. Die Gewalt ist dennoch nicht vorbei, Zehntausende Straftaten werden jährlich registriert. Um die Quoten wird heftig gestritten, und 2027 sollen erstmals seit der Unabhängigkeit alle Kasten gezählt werden.
+
+Festgehalten haben an der Ordnung freilich nicht nur die Oberen. Sie bot Arbeit, Verwandte, eigene Feste, und fast jede Gruppe fand jemanden unter sich. Inzwischen erben Töchter wie Söhne, und in Dorfräten ist ein Drittel der Sitze Frauen vorbehalten.
 
 ## Warum sie hält
 

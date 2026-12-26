@@ -75,6 +75,10 @@ Die Regeln unterscheiden sich von Gegend zu Gegend und haben sich im Lauf der Ze
 
 Das Wort „Kaste“ selbst ist nicht indisch. Es stammt vom portugiesischen „casta“, Geschlecht oder Abstammung. Die Seefahrer des 16. Jahrhunderts benutzten es für das, was sie an der Küste sahen. In Indien spricht man von zwei Dingen, die oft vermischt werden.
 
+Wie das im Dorf aussah, haben Ethnologen im 20. Jahrhundert oft beschrieben. Eine Grundbesitzerfamilie ließ sich vom Barbier rasieren, vom Wäscher die Kleider waschen, vom Töpfer die Gefäße liefern und vom Priester die Feste ausrichten. Bezahlt wurde nicht Stück für Stück, sondern mit einem Anteil an der Ernte, und die Beziehung vererbte sich. Das gab den Handwerkern Sicherheit und band sie zugleich: Den Dienstherrn zu wechseln, war schwer. Wer den Boden besaß, hatte das Sagen, gleich welchen Rang die Bücher ihm zuwiesen. Der Soziologe Srinivas sprach von der „herrschenden Kaste“ eines Dorfes, der zahlreichsten und landreichsten Gruppe.
+
+Gegessen wurde nach Regeln, die ein Außenstehender kaum durchschaut. In Fett gekochte Speisen konnte man von mehr Menschen annehmen als in Wasser gekochte. Vom Brahmanen nahm jeder Essen an, der Brahmane von fast niemandem, weshalb viele Köche Brahmanen waren. So ließ sich an jeder Mahlzeit ablesen, wer wo stand.
+
 ## Vier Stände und Tausende Gruppen
 
 Das eine ist „varna“, der Stand. Die alten Texte kennen vier: Brahmanen, die lehren und opfern; Kshatriyas, die herrschen und kämpfen; Vaishyas, die wirtschaften; Shudras, die den anderen dienen. Ein Hymnus des Rigveda lässt sie aus dem Körper eines Urwesens entstehen, wie der erste Teil, [Vom Indus zum Ganges](/artikel/indus-und-veda/), erzählt. Die ersten drei gelten als „zweimal geboren“, weil ihre Knaben in einer Weihe eine heilige Schnur erhalten.
@@ -101,6 +105,8 @@ Andere betonen die Arbeitsteilung: Berufe wurden vererbt, und Stämme, die in di
 
 Vermutlich wirkte alles zusammen. Eine Ordnung, die wirtschaftlich nützt, religiös begründet ist und im Alltag von den Familien selbst durchgesetzt wird, braucht keinen Staat, um zu bestehen. Das erklärt, warum sie den Untergang von Reichen überstand. Selbst Muslime, Christen und Sikhs in Indien, deren Lehren die Gleichheit betonen, kennen vielfach kastenähnliche Trennungen.
 
+Jede Gruppe hatte Gründe, an der Ordnung festzuhalten, auch die weit unten Stehenden. Sie verschaffte ein Monopol auf eine Arbeit, ein Netz von Verwandten, eigene Götter und Feste und einen eigenen Stolz. Viele Kasten erzählen Ursprungsgeschichten, in denen ihre Vorfahren einst hochgestellt waren und durch eine List oder ein Versehen abstiegen. Und fast jede fand jemanden, auf den sie herabsehen konnte, auch unter den Unberührbaren gab es Rangstufen. Wer die Ordnung nur als Zwang von oben beschreibt, versteht nicht, warum sie von so vielen mitgetragen wurde. Das macht den Zwang gegen jene, die ganz unten standen oder ausbrechen wollten, nicht kleiner.
+
 ## Die außerhalb stehen
 
 Unterhalb der vier Stände standen Gruppen, die gar nicht mitgezählt wurden. Man nannte sie „Unberührbare“. Sie entfernten tote Tiere, gerbten Häute, verbrannten Leichen, leerten Latrinen. Diese Arbeit war unentbehrlich, und gerade sie machte die Arbeitenden in den Augen der anderen unrein, und zwar durch Geburt, auch wenn ein Kind sie nie getan hatte.
@@ -117,6 +123,10 @@ Die Sikhs richteten in ihren Gotteshäusern die gemeinsame Küche ein, in der al
 
 Darin liegt ein Muster. Viele Bewegungen erklärten die Gleichheit vor Gott oder in der eigenen Gemeinschaft, ließen aber die Ordnung im Dorf unangetastet. Manche wurden mit der Zeit selbst zu einer weiteren Kaste. Gleichheit im Heiligen und Ungleichheit am Brunnen konnten erstaunlich lange nebeneinander bestehen.
 
+Die Religion lieferte beides, Rechtfertigung und Ausweg. Manche Geschichten erzählen von einem Gott, der sich einem Unberührbaren zeigt, während der stolze Priester leer ausgeht. Ein Heiliger des Südens, Nandanar, durfte den Tempel nicht betreten; der Stier vor Shiva soll zur Seite gerückt sein, damit er vom Tor aus das Bild sehen konnte. Er wird verehrt, und doch endet die Legende damit, dass er durch ein Feuer gehen muss, um rein ins Heiligtum zu gelangen. Die Gleichheit, die solche Erzählungen versprachen, hatte ihren Preis.
+
+Wer konnte, suchte andere Wege hinaus. Im Süden Indiens, in Bengalen und im Nordosten traten ganze Gruppen zum Christentum oder zum Islam über, wie es auch der Artikel über das [Weltchristentum](/artikel/weltchristentum/) berührt. Oft folgte ihnen die alte Verachtung in die neue Gemeinde.
+
 ## Gezählt und sortiert
 
 Als die Briten im 19. Jahrhundert das Land verwalteten, wollten sie wissen, wen sie regierten. Von 1871 an ließen sie Volkszählungen durchführen, die jeden nach Religion und Kaste erfassten. 1901 versuchte der Beamte Herbert Risley sogar, die Kasten landesweit in eine Rangfolge zu bringen, und vermaß Nasen, um Rassen nachzuweisen.
@@ -124,6 +134,8 @@ Als die Briten im 19. Jahrhundert das Land verwalteten, wollten sie wissen, wen 
 Die Folge waren Bittschriften in großer Zahl. Gruppen verlangten, höher eingestuft zu werden, gründeten Vereine und schrieben ihre Geschichte um. Was vorher örtlich und beweglich gewesen war, wurde nun in Listen festgehalten. Der Historiker Nicholas Dirks spricht deshalb davon, die moderne Kaste sei in wichtigen Zügen ein Produkt der Kolonialherrschaft. Andere halten das für überzogen, denn die Trennungen, die Verachtung und die Heiratsregeln sind lange vorher belegt. Einig ist man sich, dass die Kolonialzeit die Kaste nicht erfunden, aber neu geformt hat.
 
 Die Verwaltung schuf zugleich Listen benachteiligter Gruppen und erste Förderungen. Missionsschulen nahmen Kinder auf, die anderswo keinen Platz fanden. Die Eisenbahn setzte Menschen in denselben Wagen, und in den Städten ließ sich schwerer prüfen, wer neben einem stand. Die Moderne hat die Kaste also zugleich gelockert und verfestigt.
+
+Auch Gegenbewegungen unter den Niedriggestellten selbst gab es lange vor Ambedkar. In Kerala lehrte Narayana Guru, aus einer als unrein geltenden Palmzapferkaste, „eine Kaste, eine Religion, ein Gott für die Menschen“, und weihte eigene Tempel, ohne um Erlaubnis zu fragen. In Vaikom kämpfte man in den zwanziger Jahren um das Recht, die Straßen am Tempel zu benutzen. In Tamil Nadu gründete E. V. Ramasamy, genannt Periyar, eine Bewegung der Selbstachtung, die Brahmanenherrschaft, Götterglauben und Unterordnung der Frau zugleich angriff. Aus ihr gingen Parteien hervor, die den Bundesstaat jahrzehntelang regiert haben. Deshalb verläuft die Politik der Kaste im Süden bis heute anders als im Norden.
 
 ## Die Ehe als Sache der Familie
 
@@ -140,6 +152,10 @@ Indien verehrt mächtige Göttinnen, es hatte Herrscherinnen wie Razia Sultan in
 Die Verbrennung der Witwe auf dem Scheiterhaufen des Mannes, „sati“, war nie allgemein üblich, sondern vor allem in bestimmten Kriegerfamilien und Gegenden verbreitet. Viel häufiger war das lange Elend der Witwen, die ihr Haar scheren, Weiß tragen und auf Feste verzichten mussten, oft schon als Kinder verwitwet, weil man sie als Kinder verheiratet hatte. In manchen Familien lebten Frauen hinter dem Vorhang, abgeschirmt von fremden Männern, bei Hindus wie bei Muslimen.
 
 Die Mitgift, eigentlich verboten seit 1961, wird weiter verlangt und gezahlt. Jedes Jahr sterben Tausende junge Frauen im Zusammenhang mit Mitgiftforderungen. Weil Söhne als Stütze und Töchter als Last gelten, werden weibliche Föten abgetrieben, obwohl die Bestimmung des Geschlechts vor der Geburt untersagt ist. Bei der Volkszählung 2011 kamen auf 1000 Jungen unter sieben Jahren nur etwas mehr als 900 Mädchen. Seither hat sich das Verhältnis etwas gebessert, mit großen regionalen Unterschieden: Kerala und der Süden stehen meist weit besser da als Teile des Nordens.
+
+Die Lage der Frauen unterschied sich stark nach Gruppe und Gegend. Frauen aus armen und niedrigen Familien arbeiteten immer auf Feldern und Baustellen; das Zurückziehen ins Haus war ein Zeichen von Wohlstand und Rang. Wer als Gruppe aufstieg, schränkte deshalb oft gerade die Freiheiten seiner Frauen ein. In Teilen Keralas und im Nordosten wurde Besitz dagegen in weiblicher Linie vererbt, und Frauen hatten eine Stellung, die britische Beobachter befremdete. Im Norden heiratet eine Frau häufig in ein fremdes Dorf und steht unter der Aufsicht der Schwiegermutter, im Süden sind Ehen unter Verwandten üblicher, und sie bleibt näher bei den Ihren. Es gibt also nicht die eine indische Frau.
+
+Auch die Vielfalt jenseits von Mann und Frau hat eine lange Geschichte. Die Hijras, eine Gemeinschaft, die sich weder als Männer noch als Frauen versteht, segnen bei Geburten und Hochzeiten und werden zugleich verachtet. 2014 erkannte das Oberste Gericht ein drittes Geschlecht an.
 
 ## Frauen, die aufstanden
 
@@ -162,6 +178,10 @@ Seine Schrift „Die Vernichtung der Kaste“ zieht den Schluss, wer die Kaste a
 Die Verfassung von 1950, deren Entwurfsausschuss Ambedkar leitete, erklärte die Unberührbarkeit für abgeschafft und machte ihre Ausübung strafbar. Sie verbot Benachteiligung wegen Kaste und erlaubte zugleich gezielte Förderung: reservierte Sitze in den Parlamenten, Quoten an Universitäten und im Staatsdienst für registrierte Kasten und Stämme.
 
 1990 beschloss die Regierung, auch die „anderen rückständigen Klassen“, meist Bauern- und Handwerkergruppen in der Mitte der Leiter, mit 27 Prozent der Stellen zu berücksichtigen. Die Proteste waren heftig, Studenten zündeten sich an. Seither ist die Kaste in der Politik sichtbarer denn je: Parteien stützen sich auf bestimmte Gruppen, und mächtige Kasten fordern, selbst als rückständig anerkannt zu werden. Kritiker sagen, die Quoten verewigten, was sie überwinden sollen, und nützten vor allem den Bessergestellten innerhalb der geförderten Gruppen. Befürworter antworten, ohne sie gäbe es kaum Dalits in Hörsälen und Amtsstuben.
+
+Gleichberechtigung wurde Schritt für Schritt erstritten. Frauen erhielten das Recht auf Scheidung und auf Erbe, seit 2005 erben Töchter im Hindu-Familienrecht den gemeinsamen Besitz wie Söhne. In den Dorf- und Stadträten ist seit den neunziger Jahren ein Drittel der Sitze Frauen vorbehalten. Anfangs regierten oft die Ehemänner an ihrer Stelle, mit der Zeit haben viele das Amt selbst ergriffen. 2023 beschloss das Parlament, auch in der Volksvertretung ein Drittel für Frauen zu reservieren; wirksam werden soll das erst nach einer Neueinteilung der Wahlkreise.
+
+Die Städte verändern die Familie. Wohnungen sind klein, Berufe führen weit weg, junge Paare leben öfter allein. Doch das Geld fließt nach Hause, die Eltern kommen für Monate, und bei Krankheit oder Hochzeit zeigt sich, wie weit das Netz reicht. Viele Inder, die im Westen leben, beschreiben als größten Unterschied weniger die Religion als diese Selbstverständlichkeit, füreinander zuständig zu sein, mit allem Halt und aller Enge, die darin liegen.
 
 ## Die Gegenwart
 
