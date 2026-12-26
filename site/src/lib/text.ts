@@ -1,5 +1,6 @@
 import { Marked } from 'marked';
 import type { Artikel } from './artikel.ts';
+import { abbildung } from './bild.ts';
 
 /** Gerüst aus der Artikelvorlage, das Leser nicht sehen sollen. */
 const INTERN = ['Leitfrage', 'Arbeitsthese', 'Möglicher Zuschnitt', 'Prüfpunkte'];
@@ -47,6 +48,11 @@ export function lesetext(a: Artikel): { html: string; kapitel: Kapitel[]; minute
         if (depth === 2) kapitel.push({ id, titel });
         anker.push({ id, titel, kapitel: kapitel.at(-1)?.titel ?? titel });
         return `<h${depth} id="${id}">${html}</h${depth}>\n`;
+      },
+      paragraph({ tokens }) {
+        const [t] = tokens;
+        if (tokens.length === 1 && t.type === 'image') return abbildung(t.href, t.text, t.title);
+        return `<p>${this.parser.parseInline(tokens)}</p>\n`;
       },
       table(token) {
         // Breite Tabellen scrollen in sich, nicht die ganze Seite.

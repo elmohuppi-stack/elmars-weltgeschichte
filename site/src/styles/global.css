@@ -93,6 +93,12 @@ aside [aria-current] { color: var(--text); font-weight: 650; }
 .text h2, .text h3 { font-family: var(--schau); line-height: 1.2; }
 .text h3 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
 .text img { max-width: 100%; height: auto; }
+.abbildung { margin: 2.25rem 0; }
+.abbildung a { display: block; } .abbildung img { display: block; width: 100%; }
+.abbildung.hoch img { width: min(100%, 29rem); margin-inline: auto; }
+.abbildung figcaption { font: .95rem/1.45 var(--schau); margin-top: .6rem; }
+.abbildung figcaption a { display: inline; }
+.nachweis { display: block; font-size: .82rem; margin-top: .2rem; }
 .text blockquote { margin: 1.75rem 0; padding-left: 1.4rem; border-left: 4px solid var(--band); font-style: italic; }
 .tabelle { overflow-x: auto; }
 table { border-collapse: collapse; font: 1rem/1.4 var(--schau); }

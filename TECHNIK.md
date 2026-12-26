@@ -127,7 +127,8 @@ Der Build bricht mit einer Meldung ab bei doppeltem `slug`, unbekanntem Status, 
 - Der Artikeltext steht unter `# Entwurf`, auch wenn er fertig ist. Zwischenüberschriften beginnen mit `##`.
 - Die Überschriften `## Einstieg`, `## Hauptteil` und `## Schluss` werden entfernt, ihr Text bleibt.
 - Links auf andere Artikel als `[Text](/artikel/<slug>/)` schreiben, nicht als Pfad zur `.md`-Datei.
-- Bilder liegen in `site/public/bilder/` und werden als `![Beschreibung](/bilder/datei.jpg)` eingebunden.
+- Bilder liegen in `site/public/bilder/` (JPEG, PNG oder SVG, lange Seite höchstens etwa 1500 Pixel) und stehen in einem eigenen Absatz: `![Beschreibung für Blinde](/bilder/datei.jpg "Bildunterschrift | Nachweis mit Link")`. Fehlen Datei, Beschreibung oder Nachweis, bricht der Build ab.
+- Nur Bilder mit geprüfter freier Lizenz (gemeinfrei, CC0, CC BY, CC BY-SA). Karten und Schemata als eigenes SVG mit Quellenangabe; Beispiel: `site/scripts/karte-rom.mjs`. Keine KI-Bilder, die historische Szenen vortäuschen.
 
 ## Wie aus Markdown HTML wird
 

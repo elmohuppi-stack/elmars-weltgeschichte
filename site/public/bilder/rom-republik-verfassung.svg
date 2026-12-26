@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560">
+<title>Die gemischte Verfassung der römischen Republik nach Polybios</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.kopf{fill:#9a3324}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{fill:#fff;font-size:22px;font-weight:700}.art{font-style:italic;fill:#9a3324}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.name{fill:#fff}.art{fill:#f0957f}.pfeil{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="560"/>
+<g>
+<rect class="kasten" x="215" y="10" width="290" height="142"/><path class="kopf" d="M215 10h290v40H215z"/>
+<text class="name" x="360" y="38" text-anchor="middle">Konsuln</text>
+<text class="art" x="360" y="76" text-anchor="middle">monarchisches Element</text>
+<text x="360" y="106" text-anchor="middle">führen das Heer</text>
+<text x="360" y="132" text-anchor="middle">und leiten die Geschäfte</text>
+</g>
+<g>
+<rect class="kasten" x="10" y="318" width="290" height="142"/><path class="kopf" d="M10 318h290v40H10z"/>
+<text class="name" x="155" y="346" text-anchor="middle">Senat</text>
+<text class="art" x="155" y="384" text-anchor="middle">aristokratisches Element</text>
+<text x="155" y="414" text-anchor="middle">verwaltet die Staatskasse,</text>
+<text x="155" y="440" text-anchor="middle">empfängt Gesandte</text>
+</g>
+<g>
+<rect class="kasten" x="420" y="318" width="290" height="142"/><path class="kopf" d="M420 318h290v40H420z"/>
+<text class="name" x="565" y="346" text-anchor="middle">Volksversammlungen</text>
+<text class="art" x="565" y="384" text-anchor="middle">demokratisches Element</text>
+<text x="565" y="414" text-anchor="middle">wählen, beschließen Gesetze,</text>
+<text x="565" y="440" text-anchor="middle">entscheiden über Krieg</text>
+</g>
+<path class="pfeil" marker-end="url(#s)" d="M155 310C155 220 170 110 207 90"/>
+<path class="pfeil" marker-end="url(#s)" d="M513 90C550 110 565 220 565 310"/>
+<path class="pfeil" marker-end="url(#s)" d="M412 389H308"/>
+<text x="184" y="208">bewilligt Geld</text><text x="184" y="232">und Nachschub</text>
+<text x="536" y="208" text-anchor="end">befehligen die</text><text x="536" y="232" text-anchor="end">Bürger im Krieg</text>
+<text x="360" y="500" text-anchor="middle">Volkstribune können Beschlüsse</text><text x="360" y="524" text-anchor="middle">des Senats blockieren</text>
+<path class="pfeil" d="M360 480V398" stroke-dasharray="2 6"/>
+</svg>
