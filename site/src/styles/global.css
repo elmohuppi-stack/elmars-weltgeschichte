@@ -16,6 +16,7 @@
 [data-epoche="antike"] { --band: #9a3324; --akzent: light-dark(#9a3324, #f0957f); }
 [data-epoche="mittelalter"] { --band: #24664e; --akzent: light-dark(#24664e, #7cc7a8); }
 [data-epoche="neuzeit"] { --band: #1d456f; --akzent: light-dark(#1d456f, #8dbbe8); }
+[data-epoche="religionen"] { --band: #5b2a5e; --akzent: light-dark(#5b2a5e, #cf9fd2); }
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -40,6 +41,7 @@ ul, ol { padding: 0; list-style: none; margin: 0; }
 .kopf nav { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; }
 .kopf a, .fuss a { text-decoration: none; padding-block: .3rem; }
 .kopf a:hover, .fuss a:hover, .kopf [aria-current] { text-decoration: underline; text-decoration-color: currentColor; }
+.neu { margin-left: .3rem; font-size: .68rem; font-weight: 700; background: #5b2a5e; color: #fff; border-radius: 3px; padding: .05rem .3rem; display: inline-block; }
 .name { font-weight: 750; font-stretch: 80%; font-size: 1.2rem; }
 .fuss { margin-top: 5rem; color: var(--leise); }
 
@@ -85,6 +87,7 @@ aside li { padding: .3rem 0; line-height: 1.35; }
 aside a { text-decoration: none; color: var(--leise); }
 aside a:hover { text-decoration: underline; }
 aside [aria-current] { color: var(--text); font-weight: 650; }
+aside .offen { color: var(--leise); opacity: .7; }
 .dauer { margin: 0; color: var(--leise); }
 .text { font: 400 1.16rem/1.7 var(--lese); overflow-wrap: break-word; }
 .text ul { list-style: disc; } .text ol { list-style: decimal; }

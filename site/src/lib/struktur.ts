@@ -39,7 +39,7 @@ export const QUERSCHNITT: Bereich = {
 
 export const BEREICHE = [...EPOCHEN, QUERSCHNITT];
 /** Pigmente der Epochen; `farbe` im Artikel weicht vom Standard seines Bereichs ab. */
-export const FARBEN = ['ocker', 'rot', 'gruen', 'blau', 'grau'] as const;
+export const FARBEN = ['ocker', 'rot', 'gruen', 'blau', 'grau', 'violett'] as const;
 export const BEREICHSFARBE: Record<string, (typeof FARBEN)[number]> = { 'vor-und-fruehgeschichte': 'ocker', antike: 'rot', mittelalter: 'gruen', neuzeit: 'blau', querschnitte: 'grau' };
 
 export const REGIONEN = ['Welt', 'Europa', 'Vorderer Orient', 'Asien', 'Afrika', 'Amerika', 'Ozeanien'] as const;

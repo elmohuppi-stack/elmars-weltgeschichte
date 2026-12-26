@@ -5,6 +5,7 @@
 [data-farbe="rot"] { --pigment: #9a3324; --hell: #d9735f; }
 [data-farbe="gruen"] { --pigment: #24664e; --hell: #5fb592; }
 [data-farbe="blau"] { --pigment: #1d456f; --hell: #4b8ed0; }
+[data-farbe="violett"] { --pigment: #5b2a5e; --hell: #9a5f9e; }
 [data-farbe="grau"] { --pigment: #3b444a; --hell: #9aa5ac; }
 
 .kopf.breit { max-width: 80rem; }
@@ -44,6 +45,11 @@ main[data-reiter] ~ .fuss { margin-top: 0; }
 .stand p { margin: 0; }
 .stand > button { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
 .stand .haken { margin-left: auto; }
+
+/* Hinweis auf die Rubrik und Marke an Reihenartikeln */
+.rubrikhinweis { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1.25rem; background: #5b2a5e; color: #fff; text-decoration: none; border-radius: 6px; padding: 1rem 1.25rem; margin-bottom: .9rem; }
+.rubrikhinweis strong { display: block; font-stretch: 80%; font-size: 1.35rem; }
+.reihenmarke { position: relative; z-index: 1; align-self: flex-start; font-size: .75rem; font-weight: 700; color: light-dark(#5b2a5e, #cf9fd2); text-decoration: none; }
 
 /* Karten */
 .kacheln { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr)); gap: .7rem; }

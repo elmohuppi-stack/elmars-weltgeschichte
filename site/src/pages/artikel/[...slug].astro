@@ -7,6 +7,7 @@ import Vorlesen from '../../komponenten/Vorlesen.astro';
 import { alleFamilien, artikelLink, istFertig, istKurzfassung, istLesbar, verwandte, zeitraum, FASSUNG, STATUS } from '../../lib/artikel';
 import { leitfrage, lesetext } from '../../lib/text';
 import { textKennung } from '../../lib/sprechtext';
+import { inReihe, reiheLink, teile, teilstaende } from '../../lib/religionen';
 import aufnahmen from '../../daten/audio.json';
 
 export async function getStaticPaths() {
@@ -32,11 +33,20 @@ const laengen = lesbar && a.data.edition
   : [];
 // Die Seitenleiste nennt andere Texte nur, wenn es mehr gibt als die beiden Längen.
 const weitereTexte = f.artikel.filter((b) => istLesbar(b) || !istKurzfassung(b)).length > Math.max(1, laengen.length);
+// Teil einer Religionsreihe: Pfad, Seitenleiste und Weiterlesen folgen der Reihe statt der Epoche.
+const serie = inReihe(f.id);
+const stand = serie && await teilstaende();
 ---
-<Base title={a.data.title} description={a.data.summary} epoche={f.bereich.slug}>
+<Base title={a.data.title} description={a.data.summary} epoche={serie ? 'religionen' : f.bereich.slug}>
   <div class="innen lesen">
     <article data-pagefind-body>
-      <Pfad bereich={f.bereich} thema={eigeneSeite ? f : undefined} />
+      {serie ? (
+        <nav class="pfad" aria-label="Du bist hier" data-pagefind-ignore>
+          <a href="/religionen/">Religionen</a>
+          <a href={reiheLink(serie.reihe)}>{serie.reihe.titel}</a>
+          <span>Teil {serie.nr} von {serie.anzahl}</span>
+        </nav>
+      ) : <Pfad bereich={f.bereich} thema={eigeneSeite ? f : undefined} />}
       <h1>{a.data.title}</h1>
       <p class="zeitangabe" data-pagefind-ignore>
         {a.data.zeit ?? zeitraum(a.data)}
@@ -63,6 +73,18 @@ const weitereTexte = f.artikel.filter((b) => istLesbar(b) || !istKurzfassung(b))
 
     <aside>
       {lesbar && <p class="dauer">{minuten} Min. Lesezeit</p>}
+      {serie && (
+        <nav aria-label="Teile der Reihe">
+          <h2>Reihe {serie.reihe.titel}</h2>
+          <ol>
+            {teile(serie.reihe).map((t, n) => (
+              <li>{stand!.get(t.topic)!.link
+                ? <a href={stand!.get(t.topic)!.link} aria-current={t === serie.teil ? 'page' : undefined}>{n + 1}. {t.titel}</a>
+                : <span class="offen">{n + 1}. {t.titel}</span>}</li>
+            ))}
+          </ol>
+        </nav>
+      )}
       {weitereTexte && (
         <nav aria-label="Texte zu diesem Thema">
           <h2>Zu diesem Thema</h2>
@@ -86,7 +108,15 @@ const weitereTexte = f.artikel.filter((b) => istLesbar(b) || !istKurzfassung(b))
 
   <div class="innen">
     <Schlagworte worte={a.data.topics} />
-    {(davor || danach) && (
+    {serie && (
+      <nav class="weiter" aria-label="Weiterlesen in der Reihe">
+        {[serie.davor, serie.danach].map((t, n) => {
+          const link = t && stand!.get(t.topic)!.link;
+          return link && <a class={n ? 'danach' : undefined} href={link}><span>{n ? `Weiter mit Teil ${serie.nr + 1}` : `Zurück zu Teil ${serie.nr - 1}`}</span>{t.titel}</a>;
+        })}
+      </nav>
+    )}
+    {!serie && (davor || danach) && (
       <nav class="weiter" aria-label="Weiterlesen in dieser Epoche">
         {davor && <a href={davor.link}><span>Davor</span>{davor.titel}</a>}
         {danach && <a class="danach" href={danach.link}><span>Danach</span>{danach.titel}</a>}

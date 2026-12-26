@@ -2,6 +2,7 @@
 import aufnahmen from '../daten/audio.json';
 import { alleFamilien, artikelLink, istFertig, zeitraum, type Artikel, type Familie } from './artikel';
 import { BEREICHSFARBE, EPOCHEN } from './struktur';
+import { inReihe } from './religionen';
 import { lesetext } from './text';
 
 const HEUTE = new Date().getFullYear();
@@ -9,7 +10,13 @@ const HEUTE = new Date().getFullYear();
 export const jahreHer = (jahr: number) => HEUTE - jahr - (jahr < 0 ? 1 : 0);
 
 const ohneTags = (html: string) => html.replace(/<[^>]+>/g, '');
-const farbe = (f: Familie, a?: Artikel) => a?.data.farbe ?? BEREICHSFARBE[f.bereich.slug];
+const farbe = (f: Familie, a?: Artikel) => a?.data.farbe ?? (inReihe(f.id) ? 'violett' : BEREICHSFARBE[f.bereich.slug]);
+
+/** Marke für Artikel einer Religionsreihe. */
+function marke(f: Familie) {
+  const r = inReihe(f.id);
+  return r && { text: `${r.reihe.titel} · Teil ${r.nr} von ${r.anzahl}`, link: `/religionen/${r.reihe.slug}/` };
+}
 const fertige = async () => (await alleFamilien()).flatMap((f) => f.artikel.filter(istFertig).map((a) => ({ f, a })));
 
 /** Ziel einer Frage oder Station. Fehlt die Überschrift, bricht der Build ab. */
@@ -29,6 +36,7 @@ export interface Fassung {
 export interface Eintrag extends Fassung {
   zeit: string; farbe: string; fertig: boolean; status: string;
   kurz?: Fassung;
+  reihe?: { text: string; link: string };
   /** Nur die Kurzfassung ist erschienen; dann stehen ihre Angaben im Eintrag selbst. */
   nurKurz?: boolean;
   neu: number; von?: number; bis?: number; suchtext: string;
@@ -76,7 +84,7 @@ export async function eintraege(): Promise<Eintrag[]> {
   const liste = (await alleFamilien()).flatMap((f): Eintrag[] => {
     const erschienen = f.artikel.filter(istFertig);
     if (!erschienen.length) {
-      return [{ id: f.id, titel: f.titel, text: f.text, link: f.link, zeit: zeitraum(f) || f.bereich.zeitraum, farbe: farbe(f, f.artikel[0]), fertig: false,
+      return [{ id: f.id, titel: f.titel, text: f.text, link: f.link, zeit: zeitraum(f) || f.bereich.zeitraum, farbe: farbe(f, f.artikel[0]), reihe: marke(f), fertig: false,
         status: f.status, kapitel: [], neu: 0, von: f.von, bis: f.bis, ...filter(f, f.artikel, f.von, f.bis),
         suchtext: [f.titel, f.text, ...f.schlagworte, ...f.regionen, ...f.artikel.flatMap((a) => a.data.themen)].join(' ').toLowerCase() }];
     }
@@ -88,7 +96,7 @@ export async function eintraege(): Promise<Eintrag[]> {
       const kurz = k && fassung(k);
       return {
         ...haupt.angaben, kurz: istKurz(a) ? haupt.angaben : kurz?.angaben, nurKurz: istKurz(a),
-        zeit: a.data.zeit ?? zeitraum(a.data), farbe: farbe(f, a), fertig: true, status: '',
+        zeit: a.data.zeit ?? zeitraum(a.data), farbe: farbe(f, a), reihe: marke(f), fertig: true, status: '',
         neu: Math.max(haupt.neu, kurz?.neu ?? 0), von: a.data.von, bis: a.data.bis ?? a.data.von,
         ...filter(f, [a], a.data.von, a.data.bis),
         suchtext: [...new Set([...haupt.woerter, ...(kurz?.woerter ?? [])])].join(' ').toLowerCase(),

@@ -1,0 +1,37 @@
+/* Rubrik „Religionen“ */
+.band a { text-decoration-color: currentColor; }
+.leise { color: var(--leise); margin: 0 0 .75rem; }
+.reihenkopf { display: flex; flex-wrap: wrap; gap: 1.5rem 2.5rem; align-items: flex-start; }
+.reihenkarte { flex: 1 1 24rem; display: block; background: color-mix(in srgb, var(--leise) 10%, var(--grund)); border-top: 6px solid #9a5f9e; border-radius: 6px; padding: 1.25rem 1.4rem; text-decoration: none; }
+.reihenkarte strong { display: block; font-stretch: 80%; font-size: 1.85rem; line-height: 1.1; }
+.reihenkarte span { display: block; margin: .6rem 0 .9rem; font: 1.06rem/1.5 var(--lese); }
+.reihenkarte b { color: var(--akzent); }
+.kurzfolge { flex: 1 1 20rem; }
+.kurzfolge li { display: flex; gap: .75rem; border-top: 1px solid var(--linie); padding: .35rem 0; }
+.kurzfolge b { color: var(--akzent); min-width: 1.1rem; }
+.kurzfolge a { text-decoration: none; } .kurzfolge a:hover { text-decoration: underline; }
+.spaeter { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(14rem, 100%), 1fr)); gap: .7rem; }
+.spaeter li { border: 1px dashed var(--leise); border-radius: 6px; padding: .9rem 1rem; }
+.spaeter strong { display: block; font-stretch: 85%; font-size: 1.2rem; }
+.spaeter span { color: var(--leise); font-size: .9rem; }
+.wirkung { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(14.5rem, 100%), 1fr)); gap: .7rem; margin-top: .75rem; }
+.wirkung li { position: relative; display: flex; flex-direction: column; gap: .4rem; background: color-mix(in srgb, var(--leise) 10%, var(--grund)); border-top: 4px solid var(--hell); border-radius: 6px; padding: .75rem .9rem; }
+.wirkung a { font-weight: 650; font-stretch: 88%; font-size: 1.06rem; line-height: 1.25; text-decoration: none; }
+.wirkung a::after { content: ""; position: absolute; inset: 0; }
+.wirkung li:hover a { text-decoration: underline; }
+.wirkung span { color: var(--leise); font-size: .83rem; margin-top: auto; }
+.teile li { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr) 10rem 6.5rem; gap: .2rem 1.25rem; border-top: 1px solid var(--linie); padding: .85rem 0; }
+.teile .nr { font-stretch: 80%; font-weight: 700; font-size: 2.1rem; line-height: 1.1; color: var(--akzent); }
+.teile li[data-geplant] .nr { color: var(--leise); }
+.teile strong { font-stretch: 88%; font-size: 1.25rem; }
+.teile strong a { text-decoration: none; } .teile strong a:hover { text-decoration: underline; }
+.teile p { margin: .15rem 0 0; color: var(--leise); }
+.teile .wann { color: var(--akzent); font-weight: 600; }
+.fassungen-da { display: flex; gap: .8rem; align-items: flex-start; color: var(--leise); }
+.fassungen-da a { font-weight: 700; color: var(--akzent); }
+@media (max-width: 52rem) {
+  .teile li { grid-template-columns: 2rem auto minmax(0, 1fr); }
+  .teile li > div { grid-column: 2 / -1; }
+  .teile .wann { grid-column: 2; font-size: .92rem; }
+  .teile .fassungen-da { font-size: .92rem; }
+}

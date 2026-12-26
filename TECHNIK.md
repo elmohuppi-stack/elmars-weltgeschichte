@@ -81,6 +81,10 @@ Zwei Artikel mit gleichem `topic`, `edition: "kurz"` und `edition: "lang"` (und 
 
 `fragen` und `stationen` gehören nur in die lange Fassung.
 
+### Rubrik „Religionen“
+
+`site/src/lib/religionen.ts` legt die Reihen fest: Titel, Gruppen und Teile. Die Artikel liegen wie alle anderen unter `content/epochen/…` oder `content/querschnitt/`. Zu einer Reihe gehört ein Artikel, wenn seine `topic`-ID die eines Teils ist (etwa `welt-jesu`), kurze und lange Fassung mit derselben ID. Rubrikseite, Reihenseite, Marke „Teil 1 von 9“, Seitenleiste und Weiterlesen entstehen dann von selbst.
+
 ### Metadaten
 
 | Feld | Pflicht | Bedeutung |
@@ -100,7 +104,7 @@ Zwei Artikel mit gleichem `topic`, `edition: "kurz"` und `edition: "lang"` (und 
 | `related` | nein | Liste von `slug`s oder `topic`-IDs, die unter „Verwandte Themen“ zuerst stehen |
 | `updated` | empfohlen | Datum `JJJJ-MM-TT` der letzten Änderung |
 | `erschienen` | beim Veröffentlichen | Zeitpunkt wie `2026-12-25T10:21:22+01:00`; ordnet „Neueste zuerst“ auf der Startseite (ohne Angabe gilt `updated`) |
-| `farbe` | nein | `ocker`, `rot`, `gruen`, `blau` oder `grau`; ohne Angabe die Farbe der Epoche |
+| `farbe` | nein | `ocker`, `rot`, `gruen`, `blau`, `grau` oder `violett`; ohne Angabe die Farbe der Epoche, in einer Religionsreihe violett |
 | `zeit` | nein | Text statt der Jahreszahlen, etwa `Von den ersten Bauern bis zur Atomuhr` |
 | `fragen` | empfohlen | Karten auf der Seite „Fragen“: Liste aus `frage`, `abschnitt`, `antwort` |
 | `stationen` | empfohlen | Punkte am Regler der Zeitachse: Liste aus `jahr`, `wann`, `titel`, `abschnitt`, `text` |

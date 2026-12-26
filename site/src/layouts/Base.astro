@@ -6,6 +6,7 @@ interface Props { title?: string; description?: string; epoche?: string; reiter?
 const { title, epoche, reiter, breit, description = 'Erzählerische Essays über Menschheitsgeschichte, Ideen und historische Deutungen.' } = Astro.props;
 const wege = [
   { href: '/', text: 'Übersicht' },
+  { href: '/religionen/', text: 'Religionen', neu: true },
   { href: '/zeitachse/', text: 'Zeitachse' },
   { href: '/fragen/', text: 'Fragen' },
   { href: '/verzeichnis/', text: 'Verzeichnis' },
@@ -27,7 +28,7 @@ const wege = [
     <header class:list={['kopf', { breit }]}>
       <a class="name" href="/">Elmars Weltgeschichte</a>
       <nav aria-label="Weitere Wege">
-        {wege.map((w) => <a href={w.href} aria-current={Astro.url.pathname === w.href ? 'page' : undefined}>{w.text}</a>)}
+        {wege.map((w) => <a href={w.href} aria-current={Astro.url.pathname.startsWith(w.href) && (w.href !== '/' || Astro.url.pathname === '/') ? 'page' : undefined}>{w.text}{w.neu && <span class="neu">neu</span>}</a>)}
       </nav>
     </header>
     <main id="inhalt" data-reiter={reiter}><slot /></main>

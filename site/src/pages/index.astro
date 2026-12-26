@@ -74,9 +74,15 @@ const daten = liste.map((e) => ({
     </div>
     <p class="leer" id="nichts" hidden>Dazu gibt es noch keinen Artikel.</p>
 
+    <a class="rubrikhinweis" href="/religionen/">
+      <span><strong>Neu: Religionen</strong>Wie Glauben entstand, sich ordnete und spaltete. Erste Reihe: das Christentum.</span>
+      <b>Zur Rubrik →</b>
+    </a>
+
     <ul class="kacheln" data-ansicht="karten">
       {liste.map((e) => (
         <li class="kachel" data-id={e.id} data-farbe={e.farbe} data-geplant={e.fertig ? undefined : ''} hidden={!e.fertig}>
+          {e.reihe && <a class="reihenmarke" href={e.reihe.link}>✦ {e.reihe.text}</a>}
           {varianten(e).map(({ v, nur }) => <h2 class={nur}><a href={v.link}>{teile(v.titel)[0]}<span class="unter">{teile(v.titel)[1]}</span></a></h2>)}
           {varianten(e).map(({ v, nur }) => <p class={nur}>{v.text}</p>)}
           <div class="marken">{e.themen.map((t) => <button type="button" data-gruppe="themen" data-wert={t}>{t}</button>)}</div>

@@ -1,0 +1,15 @@
+---
+import { artikelLink, zeitraum } from '../lib/artikel';
+import { genannte } from '../lib/religionen';
+import { BEREICHSFARBE } from '../lib/struktur';
+interface Props { slugs: string[] }
+const liste = await genannte(Astro.props.slugs);
+---
+<ul class="wirkung">
+  {liste.map(({ f, a }) => (
+    <li data-farbe={a.data.farbe ?? BEREICHSFARBE[f.bereich.slug]}>
+      <a href={artikelLink(a)}>{a.data.title}</a>
+      <span>{f.bereich.titel} · {a.data.zeit ?? zeitraum(a.data)}</span>
+    </li>
+  ))}
+</ul>
