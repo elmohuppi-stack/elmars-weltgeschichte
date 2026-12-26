@@ -44,7 +44,7 @@ const erschienen = alle.filter((t) => stand.get(t.topic)!.kurz || stand.get(t.to
       </section>
     ))}
     <section>
-      <h2>Was das {r.titel} bewirkt hat</h2>
+      <h2>{r.wirkungTitel}</h2>
       <Wirkung slugs={r.wirkung} />
     </section>
   </div>

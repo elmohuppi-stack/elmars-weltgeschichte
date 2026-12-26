@@ -7,6 +7,8 @@ import { alleFamilien, artikelLink, istFertig, istKurzfassung, type Artikel } fr
 export interface Teil { topic: string; titel: string; zeit: string; text: string }
 export interface Reihe {
   slug: string; titel: string; leittitel: string; text: string;
+  /** Überschrift über den Artikeln zur Wirkung. */
+  wirkungTitel: string;
   gruppen: { titel: string; teile: Teil[] }[];
   /** Vorhandene Artikel (slugs) zur Wirkung der Religion. */
   wirkung: string[];
@@ -17,6 +19,7 @@ export interface Reihe {
 export const REIHEN: Reihe[] = [
   {
     slug: 'christentum', titel: 'Christentum', leittitel: 'Vom Wanderprediger zur Weltreligion',
+    wirkungTitel: 'Was das Christentum bewirkt hat',
     text: 'Wie aus einer kleinen jüdischen Bewegung eine Religion mit vielen Kirchen auf allen Kontinenten wurde.',
     gruppen: [
       { titel: 'Ursprünge', teile: [
@@ -38,12 +41,34 @@ export const REIHEN: Reihe[] = [
     wirkung: ['christentum-protestantismus-aufstieg-europas', 'rom-reich-recht-infrastruktur', 'geburt-europas-300-800'],
     auch: ['islam-und-europa'],
   },
+  {
+    slug: 'islam', titel: 'Islam', leittitel: 'Vom Propheten zur Weltreligion',
+    wirkungTitel: 'Was der Islam bewirkt hat',
+    text: 'Wie aus der Verkündigung Mohammeds eine Weltreligion, eine politische Ordnung und eine Zivilisation wurde.',
+    gruppen: [
+      { titel: 'Ursprünge', teile: [
+        { topic: 'arabien-vor-dem-islam', titel: 'Arabien am Rand zweier Weltreiche', zeit: '300 – 610', text: 'Stämme, Handel und viele Götter zwischen Byzanz und Persien.' },
+        { topic: 'mohammed', titel: 'Mohammed', zeit: 'um 570 – 632', text: 'Mekka, Medina und was wir darüber wissen können.' },
+        { topic: 'islam-glaube', titel: 'Glauben und leben', zeit: 'Grundlagen', text: 'Koran, Propheten, die fünf Säulen, Tag und Jahr.' },
+      ] },
+      { titel: 'Reich, Recht und Zivilisation', teile: [
+        { topic: 'kalifen-und-eroberer', titel: 'Nachfolger und Eroberer', zeit: '632–750', text: 'Kalifen, Eroberungen, Bürgerkriege, Sunniten und Schiiten.' },
+        { topic: 'gelehrte-richter-mystiker', titel: 'Gelehrte, Richter, Mystiker', zeit: '750–1100', text: 'Hadithe, Scharia, Rechtsschulen, Theologie und Sufis.' },
+        { topic: 'islamische-weltzivilisation', titel: 'Eine Weltzivilisation', zeit: '750–1500', text: 'Städte, Wissen und Handel von Spanien bis Südostasien.' },
+      ] },
+      { titel: 'Großreiche und Gegenwart', teile: [
+        { topic: 'osmanen-safawiden-moguln', titel: 'Osmanen, Safawiden, Moguln', zeit: '1450–1800', text: 'Drei Reiche, drei Modelle von Herrschaft und Religion.' },
+        { topic: 'islam-reform-kolonialzeit', titel: 'Reform, Kolonialzeit, Islamismus', zeit: '1750–1979', text: 'Erneuerer, Kolonialherrschaft, Nationalismus und Iran 1979.' },
+        { topic: 'islam-heute', titel: 'Eine Religion, viele Welten', zeit: '1979 – heute', text: 'Länder, Richtungen, Alltag und Muslime in Europa.' },
+      ] },
+    ],
+    wirkung: ['islam-und-europa', 'handel-und-macht', 'die-welt-vor-dem-westen-1200-1500'],
+  },
 ];
 
 /** Angekündigt ohne Termin. */
 export const SPAETER = [
   { titel: 'Judentum', text: 'Von den Anfängen bis heute' },
-  { titel: 'Islam', text: 'Glaube, Recht und Richtungen' },
   { titel: 'Buddhismus', text: 'Von Indien nach Ostasien' },
   { titel: 'Hinduismus', text: 'Viele Wege, ein Name' },
 ];

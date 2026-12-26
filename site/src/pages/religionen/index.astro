@@ -39,7 +39,7 @@ const stand = await teilstaende();
     <section>
       <h2>Schon auf der Website</h2>
       <p class="leise">Artikel aus den Epochen und Querschnitten zum selben Stoff.</p>
-      <Wirkung slugs={REIHEN.flatMap((r) => [...r.wirkung, ...(r.auch ?? [])])} />
+      <Wirkung slugs={[...new Set(REIHEN.flatMap((r) => [...r.wirkung, ...(r.auch ?? [])]))]} />
     </section>
   </div>
 </Base>
