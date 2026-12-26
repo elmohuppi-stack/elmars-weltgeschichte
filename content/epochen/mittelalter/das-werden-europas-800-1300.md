@@ -115,6 +115,8 @@ Und doch blieb von Karl mehr als eine Erinnerung. Seine Schrift, seine Klostersc
 
 Am Ende des neunten Jahrhunderts saßen in den Teilreichen Könige, die oft nur noch dem Namen nach herrschten. Die wirkliche Macht lag bei denen, die eine Gegend schützen konnten. Der Schutz aber war dringend geworden.
 
+Das alles geschah in einer Welt, in der die wenigsten lesen konnten und Nachrichten so schnell reisten wie ein Pferd. Ein Bauer an der Loire erfuhr von einer Reichsteilung vielleicht gar nicht. Er merkte nur, dass ein neuer Herr Abgaben verlangte oder dass bewaffnete Fremde durchzogen. Die großen Ereignisse erreichten die meisten Menschen als Lasten.
+
 ## Die Männer aus dem Norden
 
 Die Angreifer kamen von drei Seiten. Aus dem Süden fuhren Flotten aus Nordafrika die Küsten Italiens und der Provence an und plünderten 846 sogar die Peterskirche vor den Mauern Roms. Aus dem Osten erschienen seit den 890er Jahren die Ungarn, ein Reitervolk, das sich im Karpatenbecken niedergelassen hatte und von dort aus bis nach Frankreich und Süditalien streifte. Aus dem Norden aber kamen die Wikinger.
@@ -143,6 +145,8 @@ Im Osten fiel die Wahl anders aus. Der Fürst Wladimir von Kiew ließ sich um 98
 
 Für die Herrscher hatte die Taufe handfeste Vorteile. Die Kirche brachte Schreiber, Urkunden, Kalender und eine Begründung dafür, warum man dem König gehorchen sollte. Sie brachte auch den Eintritt in eine Familie von Höfen, die untereinander heirateten. Wer drinnen war, konnte Bündnisse schließen. Wer draußen blieb, wie die Pruzzen oder die Litauer, galt als erlaubtes Ziel. Die Litauer wurden erst 1387 Christen, als letzter großer Staat Europas.
 
+Mit dem Glauben der Fürsten war das Volk noch lange nicht bekehrt. Alte Feste, Amulette und Bräuche am Brunnen lebten weiter, oft unter neuen Namen. Bischöfe klagten darüber noch Jahrhunderte später. Christ zu sein hieß für viele zunächst, getauft zu werden, sonntags zur Kirche zu gehen und den Zehnten zu zahlen.
+
 ## Die reichste Stadt, die ein Franke je sah
 
 Während der Westen Burgen aus Holz baute, lebte im Osten eine Stadt, die seine Besucher sprachlos machte. Konstantinopel hatte Aquädukte, Zisternen, Krankenhäuser, gepflasterte Straßen und eine Goldmünze, die seit Konstantin kaum an Wert verloren hatte. Der italienische Bischof Liutprand von Cremona, der 949 als Gesandter kam, beschreibt einen Thron, der sich samt Kaiser in die Höhe hob, und mechanische Löwen, die brüllten. Beim zweiten Besuch, 968, wurde er schlecht behandelt und rächte sich mit einem bitteren Bericht. Die Verachtung war gegenseitig. Für die Griechen waren die Westleute ungewaschene Emporkömmlinge.
@@ -150,6 +154,8 @@ Während der Westen Burgen aus Holz baute, lebte im Osten eine Stadt, die seine 
 Das Reich erlebte im neunten und zehnten Jahrhundert eine zweite Blüte. Gelehrte sammelten und kommentierten antike Texte, viele Werke der griechischen Literatur sind nur in Abschriften aus dieser Zeit erhalten. Die Missionare Kyrill und Method zogen um 863 nach Mähren und gaben den Slawen eine eigene Schrift und einen Gottesdienst in ihrer Sprache. Kaiser Basileios II. unterwarf bis 1018 das bulgarische Reich und dehnte die Herrschaft vom Balkan bis nach Armenien aus.
 
 Fünfzig Jahre später stand alles auf der Kippe. 1071 schlugen die Seldschuken bei Manzikert das kaiserliche Heer und nahmen den Kaiser gefangen, im selben Jahr verlor Byzanz seine letzte Stadt in Italien an die Normannen. Kleinasien, das Rekruten und Korn geliefert hatte, ging zu großen Teilen verloren. Um Schiffe zu bekommen, gewährte Kaiser Alexios den Venezianern Zollfreiheit. Damit begann eine Abhängigkeit, die Byzanz teuer zu stehen kam. Und er bat den Westen um Krieger. Die Antwort sollte er nie vergessen.
+
+Konstantinopel gab den Westen nie ganz auf und brauchte ihn doch selten. Seine Kaiser heirateten gelegentlich Töchter in westliche Häuser, um Verbündete zu gewinnen, wie Theophanu, die Otto II. zur Frau bekam. Sie brachte Seide, Elfenbein und Umgangsformen mit, über die man an deutschen Höfen staunte und spottete.
 
 ## Ein Kaiser, der es heilig wollte
 
@@ -160,6 +166,8 @@ Aus diesem Bündnis von ostfränkischem Königtum und römischem Kaisertum entst
 Stark war diese Herrschaft, solange der Herrscher anwesend war. Er zog unablässig umher, von Pfalz zu Pfalz, und sein Gefolge aß auf, was die Umgebung lieferte. Die Herzöge blieben selbstbewusst, und bei jedem Wechsel der Familie verhandelte man neu. Der Glanz der Ottonen und der folgenden Salier beruhte auf Zustimmung, die man immer wieder gewinnen musste. Auch Frauen regierten mit: Adelheid und ihre Schwiegertochter Theophanu, eine Verwandte des byzantinischen Kaiserhauses, führten nach 983 die Geschäfte für ein Kind auf dem Thron.
 
 Im Westfrankenreich sah es bescheidener aus. Als dort 987 Hugo Capet König wurde, beherrschte er wirklich nur ein Gebiet um Paris und Orléans. Die Herzöge der Normandie oder Aquitaniens waren reicher als er. Solche Gewichte verschieben sich freilich. Niemand hätte darauf gewettet, dass seine Familie dreihundert Jahre lang in direkter Folge den Thron halten und daraus den stärksten Staat Europas machen würde.
+
+Das Kaisertum brachte den Herrschern Ansehen und eine dauernde Sorge. Italien war reich und unruhig, jeder Zug über die Alpen kostete Monate, und wer dort war, fehlte in Sachsen oder Bayern. Manche Könige starben im Süden an Fieber, ihre Heere oft mit ihnen.
 
 ## Die Familie, die Ehe und das Erbe
 
@@ -215,6 +223,8 @@ Gleich waren die Bürger deshalb nicht. Oben saßen reiche Kaufmannsfamilien, di
 
 Der Handel verband die Städte über Hunderte Kilometer. Auf den Messen der Champagne tauschten italienische Kaufleute Gewürze und Seide gegen flämisches Tuch. Weil man ungern Säcke voll Silber über die Alpen trug, entwickelten sie den Wechselbrief: eine Zahlungsanweisung, die man an einem anderen Ort und in anderer Währung einlöste. Im Norden gründete Heinrich der Löwe 1159 Lübeck neu. Von dort aus entstand aus Kaufmannsgruppen ein Verbund, den man die Hanse nennt, mit Kontoren in London, Brügge, Bergen und Nowgorod. Seine große Zeit lag erst im 14. Jahrhundert. Mehr über den Weg der Münzen und Kredite steht in der [Geschichte des Geldes](/artikel/geschichte-des-geldes/).
 
+Die Städte waren eng, laut und oft schmutzig. Häuser aus Holz standen dicht an dicht, und ein Brand konnte ganze Viertel vernichten. Seuchen fanden leichte Beute. Trotzdem kamen die Menschen, denn hier gab es Arbeit, Märkte und die Aussicht, den Stand der Eltern hinter sich zu lassen.
+
 ## Häuser für die Ewigkeit
 
 Um 1140 ließ Abt Suger die Kirche von Saint-Denis bei Paris erneuern, die Grablege der französischen Könige. Er wollte Licht. Mit spitzen Bögen, Gewölberippen und Strebepfeilern, die den Druck nach außen ableiten, ließen sich Mauern in große Fensterflächen auflösen. Suger erklärte, das farbige Licht hebe den Geist vom Stofflichen zum Göttlichen. Kritiker wie der Zisterzienser Bernhard von Clairvaux hielten solche Pracht für Verschwendung, solange Arme hungerten.
@@ -222,6 +232,8 @@ Um 1140 ließ Abt Suger die Kirche von Saint-Denis bei Paris erneuern, die Grabl
 Die Städte aber wetteiferten. Chartres, Reims, Amiens, Köln bauten höher und höher. In Beauvais stürzten 1284 Teile des Chorgewölbes ein. Eine Kathedrale war oft ein Werk von Generationen, finanziert aus Spenden, Ablässen, Einkünften der Domherren und Abgaben der Bürger. Steinmetzen zogen von Baustelle zu Baustelle und trugen neue Lösungen mit sich. Sie rechneten nicht mit Statikformeln, sondern mit Erfahrung und geometrischen Regeln. Dass so viele ihrer Bauten noch stehen, ist erstaunlich.
 
 Die Kathedralen zeigen zugleich, wie viel überschüssige Arbeit und Geld diese Gesellschaft aufbringen konnte. Wo ein Jahrhundert früher ein Holzturm gestanden hatte, erhob sich nun ein Bauwerk, für das Steine über Flüsse herbeigeschafft, Glasmacher angeworben und Gerüste aus ganzen Wäldern gezimmert wurden. Und sie zeigen, wie europäisch der Geschmack geworden war. Ein französischer Baumeister konnte in Schweden arbeiten, deutsche Glasfenster gelangten nach Italien.
+
+Auch für die einfachen Gläubigen war das Bauwerk mehr als Stein. Fenster und Portale erzählten die Heilsgeschichte in Bildern, für die man nicht lesen musste. Glocken regelten den Tag, riefen zum Gebet und warnten vor Feuer. Die Kathedrale war Kirche, Versammlungsort und Stolz der Stadt in einem.
 
 ## Schnee vor Canossa
 
@@ -293,6 +305,8 @@ Nicht alles Denken saß in Hörsälen. Hildegard von Bingen, Äbtissin im 12. Ja
 
 Zur gleichen Zeit veränderte sich, wie man rechnete. Der Pisaner Kaufmannssohn Leonardo, genannt Fibonacci, hatte in Nordafrika die indisch-arabischen Ziffern gelernt und erklärte sie 1202 seinen Landsleuten. Es dauerte freilich Jahrhunderte, bis sie die römischen Zahlen verdrängten, wie die [Geschichte des Rechnens](/artikel/geschichte-des-rechnens/) erzählt.
 
+Das Buch selbst blieb kostbar. Jedes wurde von Hand abgeschrieben, auf Pergament aus Tierhäuten, für eine große Bibel brauchte man die Häute einer ganzen Herde. Studenten mieteten sich Teile eines Lehrbuchs, um sie abzuschreiben. Erst das Papier, das allmählich aus Spanien und Italien kam, machte das Lesen billiger.
+
 ## Vier Wege zum Staat
 
 1086 ließ Wilhelm der Eroberer in England erfassen, wer wie viel Land, Pflüge und Vieh besaß. Die Angelsachsen nannten das Ergebnis Domesday Book, Buch des Jüngsten Gerichts, weil es keine Berufung gab. Nirgends sonst konnte ein König so früh sein Land derart überblicken. Gerade diese Stärke führte zu Widerstand. 1215 zwangen Barone König Johann auf der Wiese von Runnymede, die Magna Carta zu besiegeln. Sie sicherte vor allem Adelsrechte. Aber sie hielt fest, dass kein freier Mann ohne gesetzliches Urteil verhaftet werden dürfe. Aus Ratsversammlungen entwickelte sich im 13. Jahrhundert das Parlament, das dem König Steuern bewilligte.
@@ -307,15 +321,17 @@ In der Mitte Europas lief die Entwicklung anders. Die Staufer, allen voran Fried
 
 War das ein deutscher Sonderweg in die Ohnmacht? Die ältere Forschung hat so geklagt. Heute sieht man im Reich eher eine andere Form von Ordnung, in der viele Herren und Städte mitsprachen, mit Vorteilen für Vielfalt und Nachteilen für Schlagkraft.
 
+Gemeinsam war diesen Wegen, dass Herrschaft zunehmend auf Schrift beruhte. Urkunden, Register und Rechnungen traten neben das gesprochene Wort und den Handschlag. Wer lesen und rechnen konnte, meist ein Kleriker oder ein studierter Jurist, wurde unentbehrlich. So wuchs langsam eine Verwaltung, die auch dann weiterarbeitete, wenn der König fern war.
+
 ## Reiter aus dem Osten
 
 Im Jahr 1241 erschienen in Polen und Ungarn Heere, für die Europa keine Erklärung hatte. Die Mongolen, unter den Nachfolgern Dschingis Khans, hatten bereits China angegriffen und die Städte der Rus zerstört, Kiew fiel 1240. Bei Liegnitz vernichteten sie im April 1241 das Heer des schlesischen Herzogs, zwei Tage später bei Mohi das ungarische. Ihre Taktik aus Scheinflucht, Bogenschützen zu Pferd und genauer Abstimmung war den schwer gepanzerten Rittern überlegen.
 
 Dann zogen sie ab. Warum, ist bis heute umstritten. Die verbreitete Erklärung nennt den Tod des Großkhans Ögedei, der die Fürsten zur Nachfolge heimgerufen habe. Andere verweisen darauf, dass die ungarische Ebene zu wenig Weide für so viele Pferde bot und die Festungen Widerstand leisteten. Wahrscheinlich kam mehreres zusammen.
 
-Für die Rus war es keine Episode. Zweieinhalb Jahrhunderte lang zahlten ihre Fürsten Tribut an die Goldene Horde an der Wolga. Moskau stieg auf, indem es diesen Tribut eintrieb. Für den Westen öffnete das mongolische Großreich dagegen Wege. Der Franziskaner Wilhelm von Rubruk reiste 1253 bis nach Karakorum, venezianische Kaufleute wie die Familie Polo bis nach China. Zum ersten Mal lag Asien für Europäer nicht nur als Gerücht vor.
+Für die Rus war es keine Episode. Zweieinhalb Jahrhunderte lang zahlten ihre Fürsten Tribut an die Goldene Horde an der Wolga. Moskau stieg auf, indem es diesen Tribut eintrieb. Für den Westen öffnete das mongolische Großreich dagegen Wege. Der Franziskaner Wilhelm von Rubruk brach 1253 auf und gelangte bis nach Karakorum, venezianische Kaufleute wie die Familie Polo bis nach China. Zum ersten Mal lag Asien für Europäer nicht nur als Gerücht vor.
 
-Rubruks Bericht ist ein nüchternes, staunendes Buch. Er schildert Gersteschnaps aus Stutenmilch, ein Religionsgespräch zwischen Christen, Muslimen und Buddhisten am Hof des Großkhans und einen Pariser Goldschmied, der in Karakorum für die Mongolen einen silbernen Brunnenbaum gebaut hatte. Die Welt war größer und voller, als die Gelehrten in Paris gedacht hatten. Auch das Papier, das Schießpulver und der Kompass stammen aus dem Osten, wenn auch auf längeren und meist unbekannten Wegen. Wie diese Welt jenseits Europas aussah, erzählt der Artikel [Die Welt vor dem Westen](/artikel/die-welt-vor-dem-westen-1200-1500/).
+Rubruks Bericht ist ein nüchternes, staunendes Buch. Er schildert, wie man aus Stutenmilch ein berauschendes Getränk gärt, ein Religionsgespräch zwischen Christen, Muslimen und Buddhisten am Hof des Großkhans und einen Pariser Goldschmied, der in Karakorum für die Mongolen einen silbernen Brunnenbaum gebaut hatte. Die Welt war größer und voller, als die Gelehrten in Paris gedacht hatten. Auch das Papier, das Schießpulver und der Kompass stammen aus dem Osten, wenn auch auf längeren und meist unbekannten Wegen. Wie diese Welt jenseits Europas aussah, erzählt der Artikel [Die Welt vor dem Westen](/artikel/die-welt-vor-dem-westen-1200-1500/).
 
 ## Was zusammengewachsen war
 
