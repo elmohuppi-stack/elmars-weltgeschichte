@@ -1,6 +1,6 @@
 # Plan: Reihe Indien
 
-Stand 26. Dezember 2026. Freigegeben; Rubrik und zehn Ideen-Dateien sind angelegt (Schritte 1 und 2), noch keine Artikel.
+Stand 26. Dezember 2026. Alle zehn Teile sind lang und kurz veröffentlicht. Die langen Fassungen haben rund 2.700 bis 4.100 Wörter (geplant 5.500), die kurzen 450 bis 630 (geplant 750). Offen: Ausbau mit neuer Recherche, Bilder, Vertonung.
 
 ## 1. Idee
 
