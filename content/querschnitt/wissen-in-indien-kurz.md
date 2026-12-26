@@ -31,9 +31,13 @@ Bei uns bedeutet dieselbe Ziffer je nach Platz zwei, zwanzig oder zweihundert. D
 
 Auch der Himmel wurde vermessen. Aryabhata, 23 Jahre alt, lehrte 499, die Erde drehe sich. Die Sterne schienen zu wandern wie Bäume am Ufer vom fahrenden Boot aus. Seine Kollegen glaubten ihm nicht.
 
+Das Wissen ging vom Lehrer zum Schüler, in knappen Merksprüchen, die man erklärt bekommen musste. Man stritt nach festen Regeln der Logik. Aus der Frage nach den Versmaßen wurde Mathematik, und selbst für Theater und Liebe schrieb man Lehrbücher. Astronomen rechneten mit Zeitaltern von Millionen Jahren. Nicht nur der Westen profitierte: Indische Schriften gingen auch nach China, Tibet und Südostasien, und Indien lernte selbst von den Griechen.
+
 ## Die Nase aus der Stirn
 
 1794 staunte eine Londoner Zeitschrift: Ein Mann aus der Töpferkaste hatte einem verstümmelten Fuhrmann aus Stirnhaut eine neue Nase geformt. Ein altes Lehrbuch, das des Sushruta, kennt ein ähnliches Verfahren. Die Heillehre Ayurveda hat solche Höhepunkte, doch vieles in ihr ist nach heutigen Maßstäben nicht belegt, und manche Präparate enthalten Blei.
+
+Daneben stand handfestes Können: Stauseen, die den Monsun auffingen, Brunnen mit Treppen über viele Stockwerke, Stahl, aus dem im Orient berühmte Klingen geschmiedet wurden.
 
 ## Der lange Weg
 
