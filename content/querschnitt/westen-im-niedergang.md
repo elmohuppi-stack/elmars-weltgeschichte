@@ -250,7 +250,7 @@ Stärke: Hier gibt es keine ehrliche Antwort mit Ja oder Nein. Die Belastungen s
 
 Macartney reiste mit der Gewissheit ab, dass China sich irrte. Qianlong entließ ihn mit der Gewissheit, dass sein Reich nichts brauche. Beide Gewissheiten hielten der Zeit nur schlecht stand. Vielleicht ist das die nützlichste Lehre dieser Szene: Am gefährlichsten ist es, die eigene Stellung für selbstverständlich zu halten.
 
-Ob die Muster der alten Reiche in einer Welt aus Industrie, Atomwaffen und weltweiter Verflechtung überhaupt noch gelten, fragt der letzte Teil der Reihe.
+Ob die Muster der alten Reiche in einer Welt aus Industrie, Atomwaffen und weltweiter Verflechtung überhaupt noch gelten, fragt [der letzte Teil der Reihe](/artikel/was-diesmal-anders-ist/).
 
 # Quellen und weiterführende Literatur
 

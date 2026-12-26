@@ -137,7 +137,7 @@ Im Chaco Canyon im Südwesten der heutigen USA entstanden zwischen dem 9. und de
 
 Tainters Stärke ist, dass er ohne schlechte Kaiser und ohne verdorbene Sitten auskommt. Er beschreibt einen Mechanismus, der in Rom, bei den Maya im südlichen Tiefland und in den Siedlungen des Chaco Canyon im heutigen New Mexico wirken konnte. Kritiker fragen allerdings, wie man Grenzerträge in Gesellschaften ohne Buchhaltung messen soll. Wer nach einem Zusammenbruch sagt, die Erträge seien eben gesunken, erklärt nichts, wenn er das Sinken nicht unabhängig belegen kann. Außerdem löst neue Energie das Problem vorübergehend: Eine Eroberung, eine Erfindung oder die Kohle verschieben die Kurve. Tainter hat das selbst gesehen.
 
-Einen Gedanken fügte er am Ende hinzu, der heute wieder zitiert wird. Ein einzelner Staat inmitten starker Nachbarn kann kaum noch zusammenbrechen, weil ein anderer die Lücke füllen würde. Sollte es in der Gegenwart zu einem Zusammenbruch kommen, dann beträfe er viele Staaten zugleich. Darauf kommt der letzte Teil dieser Reihe zurück.
+Einen Gedanken fügte er am Ende hinzu, der heute wieder zitiert wird. Ein einzelner Staat inmitten starker Nachbarn kann kaum noch zusammenbrechen, weil ein anderer die Lücke füllen würde. Sollte es in der Gegenwart zu einem Zusammenbruch kommen, dann beträfe er viele Staaten zugleich. Darauf kommt [der letzte Teil dieser Reihe](/artikel/was-diesmal-anders-ist/) zurück.
 
 ## Die Buchhaltung der Unruhe
 
