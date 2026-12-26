@@ -1,8 +1,8 @@
 ---
 title: "Unter britischer Herrschaft"
 slug: "britisch-indien"
-status: idee
-summary: "Wie eine Handelsgesellschaft ein Reich eroberte und was die Herrschaft Indien nahm und brachte."
+status: veroeffentlicht
+summary: "Eine Aktiengesellschaft aus London eroberte eines der reichsten Länder der Erde. Wie ging das, und was kostete es Indien?"
 topic: "britisch-indien"
 edition: "lang"
 topics: ["Indien", "Kolonialismus"]
@@ -13,25 +13,149 @@ bis: 1914
 region: ["Asien"]
 related: ["der-westen-erobert-die-welt-1750-1914"]
 updated: 2026-12-26
+erschienen: 2026-12-26T17:50:00+01:00
+fragen:
+  - frage: "Wie konnte eine Firma Indien erobern?"
+    abschnitt: "Eine Firma mit Armee"
+    antwort: "Die Ostindien-Kompanie nutzte Rivalitäten, warb indische Soldaten an, finanzierte sie aus indischen Steuern und verbündete sich mit Bankiers und Fürsten."
+  - frage: "Was geschah 1857?"
+    abschnitt: "Der große Aufstand"
+    antwort: "Soldaten der Kompanie meuterten, Teile Nordindiens erhoben sich. Die Niederschlagung war äußerst blutig, danach übernahm die Krone."
+  - frage: "Haben die Briten Indien ausgeplündert?"
+    abschnitt: "Der Abfluss"
+    antwort: "Reichtum floss nach Britannien. Wie viel und mit welcher Wirkung, ist unter Wirtschaftshistorikern stark umstritten."
+  - frage: "Hat die Eisenbahn Indien genützt?"
+    abschnitt: "Schienen"
+    antwort: "Sie verband das Land, war aber nach britischen Interessen gebaut und finanziert. Hungersnöte verhinderte sie zunächst nicht."
+stationen:
+  - jahr: 1757
+    wann: "1757"
+    titel: "Plassey"
+    abschnitt: "Plassey"
+    text: "Die Kompanie gewinnt Bengalen, auch durch Verrat."
+  - jahr: 1770
+    wann: "1770"
+    titel: "Hunger in Bengalen"
+    abschnitt: "Die Ernte der Steuern"
+    text: "Millionen Menschen sterben."
+  - jahr: 1857
+    wann: "1857"
+    titel: "Der große Aufstand"
+    abschnitt: "Der große Aufstand"
+    text: "Soldaten und Fürsten erheben sich."
+  - jahr: 1877
+    wann: "1877"
+    titel: "Kaiserin von Indien"
+    abschnitt: "Die Krone"
+    text: "Queen Victoria lässt sich zur Kaiserin ausrufen, während im Süden gehungert wird."
+  - jahr: 1885
+    wann: "1885"
+    titel: "Der Kongress"
+    abschnitt: "Eine neue Elite"
+    text: "Indische Juristen und Journalisten gründen den Nationalkongress."
 ---
 
 # Leitfrage
 
 Wie konnten so wenige Briten so viele Menschen beherrschen?
 
-# Möglicher Zuschnitt
+# Entwurf
 
-Lange Fassung mit 5.500 bis 6.000 Wörtern, dazu eine Kurzfassung mit 700 bis 800 (`britisch-indien-kurz`, gleiche `topic`-ID).
+Am 23. Juni 1757 regnete es bei dem Dorf Plassey in Bengalen. Auf der einen Seite stand das Heer des Herrschers Siraj-ud-Daula, Zehntausende Mann, mit Kanonen und Elefanten. Auf der anderen standen etwa dreitausend Soldaten, die meisten von ihnen Inder, unter dem Befehl eines 31-jährigen Angestellten namens Robert Clive. Dass Clive siegte, lag weniger am Gefecht als am Vorabend. Der Feldherr Mir Jafar hatte sich kaufen lassen und hielt seine Truppen still.
 
-1. Die Ostindien-Kompanie
-2. Steuern und Hunger in Bengalen
-3. Textilien
-4. 1857
-5. Die Krone und ihre Verwaltung
-6. Eisenbahn, Schulen, Reformer
-7. Hungersnöte
+Clives Auftraggeber war keine Regierung. Es war eine Aktiengesellschaft mit Sitz in London, die Pfeffer und Stoffe handelte. Hundert Jahre später regierte die britische Krone ein Land mit über zweihundert Millionen Menschen. Wie war das möglich, und was bedeutete es für Indien?
+
+## Eine Firma mit Armee
+
+Die Ostindien-Kompanie wurde 1600 gegründet. Lange war sie ein Händler unter vielen, geduldet von den Moguln, die von den Fremden Silber für ihre Waren bekamen. Die Kompanie unterhielt Stützpunkte, aus denen Madras, Bombay und Kalkutta wurden. Als das Mogulreich nach 1707 zerfiel, von dem der sechste Teil, [Sultane und Moguln](/artikel/moguln-in-indien/), erzählt, begannen Briten und Franzosen, in den Kämpfen der Nachfolger mitzumischen.
+
+Die Kompanie hatte etwas, was ihren Gegnern oft fehlte: Kredit. Sie warb indische Soldaten an, Sepoys, drillte sie nach europäischer Art und bezahlte sie pünktlich. Indische Bankiers liehen ihr Geld, indische Kaufleute machten mit ihr Geschäfte, Fürsten suchten ihre Hilfe gegen Nachbarn. Sie eroberte Indien also mit Indern, für indisches Geld.
+
+1765 übertrug ihr der machtlose Mogulkaiser das Recht, in Bengalen die Steuern einzuziehen. Von nun an musste sie kein Silber mehr aus Europa bringen, um Waren zu kaufen. Sie bezahlte sie aus den Abgaben der Menschen, die sie herstellten.
+
+## Plassey
+
+Die Angestellten der Kompanie nutzten die neue Lage hemmungslos. Sie nahmen Geschenke, die man Bestechung nennen muss, trieben privat Handel und kehrten als reiche Männer heim. In England nannte man sie spöttisch „Nabobs“. Clive erklärte vor einem Parlamentsausschuss, angesichts dessen, was er hätte nehmen können, staune er über seine eigene Mäßigung.
+
+London sah die Sache mit Unbehagen. 1788 begann ein Verfahren gegen den Generalgouverneur Warren Hastings, in dem der Politiker Edmund Burke die Herrschaft der Kompanie als Unrecht anprangerte. Hastings wurde nach sieben Jahren freigesprochen. Aber der Staat nahm die Firma Schritt für Schritt an die Leine, ohne ihr die Macht zu nehmen.
+
+Ihre Gegner besiegte sie nacheinander: Tipu Sultan von Mysore, der mit Raketen und französischer Hilfe kämpfte und 1799 fiel, dann die Marathen, schließlich 1849 das Reich der Sikhs im Punjab. Andere Fürsten durften bleiben, unter Aufsicht. Am Ende gab es Hunderte solcher Fürstenstaaten, die einen guten Teil des Landes umfassten.
+
+## Die Ernte der Steuern
+
+1769 blieb der Regen aus. 1770 folgte in Bengalen eine Hungersnot, der nach Schätzungen etwa ein Drittel der Bevölkerung zum Opfer fiel, vielleicht zehn Millionen Menschen. Dürre hatte es immer gegeben. Die Kompanie aber hielt die Steuern hoch und trieb sie ein, während die Felder verwaisten.
+
+Um verlässliche Einnahmen zu bekommen, führte sie 1793 in Bengalen die „Dauerveranlagung“ ein: Steuerpächter wurden zu Grundherren, die eine feste Summe abzuliefern hatten. Wer nicht zahlte, verlor sein Land. In anderen Gegenden schloss man die Verträge mit den Bauern selbst ab. In beiden Fällen wurde Boden zur Ware, die man versteigern konnte, und Verschuldung zum Dauerzustand.
+
+Auf den Feldern wuchs nun vieles für den Weltmarkt: Indigo zum Färben, Baumwolle, Tee, vor allem aber Mohn. Aus ihm wurde Opium, das die Kompanie nach China schmuggeln ließ, um den Tee zu bezahlen. Die Folgen für China erzählt die [Geschichte Chinas](/artikel/geschichte-chinas/).
+
+## Die Weber
+
+Um 1700 war indisches Baumwolltuch ein Welterfolg. Europäische Weber fürchteten die Konkurrenz so sehr, dass England die Einfuhr bedruckter Stoffe verbot. Hundert Jahre später hatte sich das Bild gedreht. Die Maschinen in Lancashire spannen und webten billiger, britische Waren kamen fast zollfrei nach Indien, indische nach Britannien aber nicht.
+
+Städte wie Dhaka, berühmt für hauchfeinen Musselin, verloren einen großen Teil ihrer Bewohner. Die oft erzählte Geschichte, man habe den Webern die Daumen abgehackt, ist nicht belegt. Gegen die Fabrik brauchte es solche Gewalt nicht. Indiens Anteil an der gewerblichen Produktion der Welt sank im 18. und 19. Jahrhundert drastisch, nach gängigen Schätzungen von rund einem Viertel auf wenige Prozent. Ein großer Teil davon erklärt sich allerdings dadurch, dass Europa und Amerika so schnell wuchsen.
+
+## Wissen und Reform
+
+Die Herren wollten ihr Land verstehen. 1784 gründete der Richter William Jones in Kalkutta die Asiatische Gesellschaft; Gelehrte übersetzten Sanskrittexte, vermaßen den Subkontinent und entzifferten alte Schriften. Manche bewunderten, was sie fanden. Andere verachteten es. Der Politiker Thomas Macaulay schrieb 1835, ein einziges Regal europäischer Bücher sei die gesamte Literatur Indiens und Arabiens wert. Man müsse eine Klasse heranbilden, indisch in Blut und Farbe, englisch in Geschmack und Meinung.
+
+Englisch wurde die Sprache der höheren Bildung. Missionare gründeten Schulen. Gesetze verboten 1829 die Witwenverbrennung und erlaubten 1856 die Wiederheirat, beides auch auf Drängen indischer Reformer wie Ram Mohan Roy. Viele Menschen empfanden die Eingriffe dennoch als Angriff auf ihren Glauben, zumal die neuen Herren nun kaum noch mit den alten Eliten verkehrten und Abstand nach Hautfarbe hielten.
+
+## Der große Aufstand
+
+1857 erhielten die Sepoys ein neues Gewehr. Seine Patronen mussten aufgebissen werden, und es hieß, sie seien mit Rinder- und Schweinefett geschmiert, ein Gräuel für Hindus wie für Muslime. Der Funke traf auf angestauten Zorn: über Sold und Dienst, über die Einziehung von Fürstentümern, über die Entmachtung von Grundherren, über die Furcht vor der Bekehrung.
+
+Im Mai meuterten die Soldaten in Meerut, zogen nach Delhi und riefen den greisen Mogul, einen Dichter ohne Macht, zum Kaiser aus. Der Aufstand erfasste weite Teile Nordindiens. Die Rani von Jhansi, eine junge Witwe, deren Staat eingezogen werden sollte, fiel im Kampf und wurde zur Heldin. In Kanpur wurden britische Frauen und Kinder ermordet.
+
+Die Vergeltung war maßlos. Dörfer wurden niedergebrannt, Gefangene vor Kanonenmündungen gebunden und zerrissen, Delhi geplündert. Nicht alle Inder schlossen sich an: Der Süden blieb weitgehend ruhig, Sikhs und viele Fürsten standen auf britischer Seite. War es eine Meuterei, ein Bauernaufstand, der erste Unabhängigkeitskrieg? Die Namen verraten die Deutung.
+
+## Die Krone
+
+1858 löste die Krone die Kompanie ab. Ein Vizekönig regierte im Namen der Königin, die den Indern Glaubensfreiheit und gleiche Behandlung versprach. Eine kleine Spitze von wenig mehr als tausend Beamten des „Indian Civil Service“ lenkte das Land, gestützt auf eine Armee und Hunderttausende indische Angestellte, Polizisten und Schreiber. Das Examen für den höchsten Dienst fand in London statt.
+
+Darin liegt ein großer Teil der Antwort auf die Frage nach den wenigen Briten: Sie regierten durch Inder, mit Fürsten, Grundherren und Aufsteigern, und sie verstanden es, Unterschiede zwischen Religionen, Kasten und Regionen für sich zu nutzen. Die Volkszählungen ordneten jeden in ein Fach.
+
+1877 ließ sich Victoria in Delhi mit großem Pomp zur Kaiserin von Indien ausrufen. In denselben Monaten verhungerten im Süden Millionen.
+
+## Hunger
+
+Die Hungersnot von 1876 bis 1878 kostete nach Schätzungen mehr als fünf Millionen Menschen das Leben, eine weitere Welle um 1900 wieder Millionen. Auslöser waren Monsunausfälle. Aber aus Indien wurde in Hungerjahren weiter Getreide ausgeführt, und Beamte fürchteten, Hilfe mache die Menschen abhängig. Wer Unterstützung wollte, musste oft schwer arbeiten für eine Ration, die kaum zum Leben reichte.
+
+Der Historiker Mike Davis hat daraus den Vorwurf der politisch gemachten Katastrophe entwickelt. Andere verweisen darauf, dass Hungersnöte auch vor den Briten furchtbar waren und dass später Hilfsordnungen Wirkung zeigten. Der Ökonom Amartya Sen hat allgemein argumentiert, Hunger entstehe selten allein aus Mangel, sondern daraus, dass Menschen sich Nahrung nicht leisten können, und dass Demokratien mit freier Presse große Hungersnöte verhindern.
+
+## Schienen
+
+Ab 1853 fuhren Züge. Um 1900 besaß Indien eines der größten Eisenbahnnetze der Erde. Die Bahnen verbanden Häfen mit dem Hinterland, brachten Baumwolle hinaus und britische Waren hinein, und sie konnten Truppen rasch verlegen. Private britische Gesellschaften erhielten eine staatlich garantierte Rendite, bezahlt notfalls aus indischen Steuern. Lokomotiven kamen meist aus Britannien, die gut bezahlten Stellen gingen an Europäer.
+
+Und doch veränderten die Züge das Leben der Inder. Pilger erreichten ferne Orte, Arbeiter die Städte, Zeitungen ihre Leser. Menschen aus verschiedenen Kasten saßen in denselben Wagen. Ein Land, das sich bereisen ließ, ließ sich auch als eines denken.
+
+## Der Abfluss
+
+Schon im 19. Jahrhundert rechnete der Parse Dadabhai Naoroji, der als erster Inder ins britische Unterhaus gewählt wurde, vor, dass Jahr für Jahr Reichtum abfließe: Pensionen, Zinsen, Gebühren, Gewinne. Diese Lehre vom „drain“ wurde zum Kern der nationalen Kritik.
+
+Wie groß war der Abfluss? Die Ökonomin Utsa Patnaik kommt für die Jahre 1765 bis 1938, mit Zinseszins gerechnet, auf [rund 45 Billionen Dollar](https://www.aljazeera.com/opinions/2018/12/19/how-britain-stole-45-trillion-from-india). Der Wirtschaftshistoriker Tirthankar Roy hält [die Rechnung für unhaltbar](https://historyreclaimed.co.uk/did-the-british-loot-india/): Ein Ausfuhrüberschuss sei nicht einfach Raub, ein Teil der Zahlungen habe Kapital und Leistungen vergütet. Dass Indien unter britischer Herrschaft pro Kopf kaum reicher wurde, während Britannien aufstieg, bestreitet fast niemand. Über Ursachen und Summen wird gestritten.
+
+## Eine neue Elite
+
+Die englische Bildung brachte hervor, was ihre Erfinder nicht vorgesehen hatten: Juristen, Lehrer und Journalisten, die die Briten an ihren eigenen Grundsätzen maßen. Wenn Freiheit, Recht und Vertretung für Engländer gelten, warum nicht für Inder? 1885 gründeten sie den Indischen Nationalkongress, anfangs eine höfliche Versammlung, die um mehr Mitsprache bat.
+
+Als die Regierung 1905 Bengalen teilte, wurde daraus Widerstand: Boykott britischer Waren, Freudenfeuer aus englischem Tuch, auch Bomben. 1906 entstand die Muslimliga, weil viele Muslime fürchteten, in einer Mehrheitsherrschaft unterzugehen. 1911 wurde die Teilung zurückgenommen. Wie aus diesen Anfängen die Unabhängigkeit und eine zweite, furchtbare Teilung wurden, erzählt der nächste Teil, [Gandhi und die Teilung](/artikel/freiheit-und-teilung/).
+
+## Wenige und viele
+
+Die Briten herrschten, weil sie selten allein handelten. Sie hatten Schiffe, Kredit und Disziplin, fanden in einem zerfallenen Reich Verbündete und bezahlten ihre Herrschaft mit den Steuern der Beherrschten. Gewalt stand immer bereit, wie 1857 zeigte.
+
+Zurück ließen sie Eisenbahnen, Gerichte, Universitäten, eine gemeinsame Verwaltungssprache und eine verarmte Landbevölkerung. Das eine hebt das andere nicht auf. Die Männer, die die Herrschaft schließlich beendeten, hatten ihre Sprache gelernt, fuhren in ihren Zügen und zitierten ihre Gesetze gegen sie.
+
+# Quellen und weiterführende Literatur
+
+- Jason Hickel: [How Britain stole $45 trillion from India](https://www.aljazeera.com/opinions/2018/12/19/how-britain-stole-45-trillion-from-india). Al Jazeera, 2018, über die Berechnung von Utsa Patnaik.
+- Tirthankar Roy: [Did the British loot India?](https://historyreclaimed.co.uk/did-the-british-loot-india/) History Reclaimed.
+- Mike Davis: Late Victorian Holocausts. London 2001.
+- Amartya Sen: Poverty and Famines. Oxford 1981.
+- William Dalrymple: The Anarchy. London 2019.
 
 # Prüfpunkte
 
-- Schätzungen zum Abfluss von Reichtum als umstritten kennzeichnen.
-- Indische Mitwirkung und Widerstand zeigen.
+- Nachgeschlagen wurde nur die Debatte um den Abfluss; Daten, Opferzahlen und Produktionsanteile sind gängige Schätzungen aus Handbuchwissen.
+- Die Bücher wurden nicht neu eingesehen.
