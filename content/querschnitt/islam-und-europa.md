@@ -118,15 +118,11 @@ Diese Geschichte lässt sich als Religionsgeschichte erzählen. Hier wird sie al
 
 Dabei ist eine Vorsicht nötig. Es gab nie einen islamischen Block, der geschlossen gegen ein ebenso geschlossenes Europa stand. Auf der einen Seite kämpften Araber, Perser, Berber, Türken, Kurden und viele andere unter wechselnden Dynastien, auf der anderen Byzantiner, Franken, Venezianer, Spanier, Habsburger, Franzosen, Russen und Briten. Ein König von Frankreich konnte mit dem Sultan gegen den Kaiser paktieren, und ein muslimischer Fürst in Spanien konnte christliche Söldner gegen seinen muslimischen Nachbarn anwerben.
 
-Es hilft außerdem, drei Arten von Macht auseinanderzuhalten:
-
-- **Herrschaft:** Welche Dynastie kontrollierte welches Gebiet?
-- **Militärische Macht:** Wer konnte seine Nachbarn bedrohen und größere Kriege durchstehen?
-- **Wirtschaftliches und technisches Gewicht:** Wo lagen die großen Städte, die Handelsströme, die Werkstätten und das gefragte Wissen?
+Es hilft außerdem, drei Arten von Macht auseinanderzuhalten. Da ist zunächst die Herrschaft: Welche Dynastie kontrollierte welches Gebiet? Dann die militärische Macht: Wer konnte seine Nachbarn bedrohen und größere Kriege durchstehen? Und schließlich das wirtschaftliche und technische Gewicht: Wo lagen die großen Städte, die Handelsströme, die Werkstätten und das gefragte Wissen?
 
 Die drei fallen oft auseinander. Ein großes Reich kann arm an Einnahmen sein, ein kleiner Stadtstaat wie Venedig kann eine Seemacht sein, und ein politisch zerrissener Raum kann wirtschaftlich und geistig blühen.
 
-Vier große Bewegungen ziehen sich durch die folgenden Kapitel: die **Ausdehnung** aus Arabien heraus, die **Verwandlung** eines arabisch geführten Reiches in eine Welt vieler Völker, die **Konkurrenz** innerhalb dieser Welt und schließlich die **Umkehrung** der Kräfteverhältnisse zugunsten Europas.
+Vier große Bewegungen ziehen sich durch die folgenden Kapitel. Die erste ist die **Ausdehnung** aus Arabien heraus, die zweite die **Verwandlung** eines arabisch geführten Reiches in eine Welt vieler Völker, die dritte die **Konkurrenz** innerhalb dieser Welt. Am Ende steht die **Umkehrung** der Kräfteverhältnisse zugunsten Europas.
 
 ## Vor dem Sturm: Zwei erschöpfte Weltmächte
 
@@ -138,7 +134,7 @@ Am Ende stand auf dem Papier die alte Grenze wieder. In Wirklichkeit waren beide
 
 Arabien lag am Rand dieser Welt, aber nicht außerhalb. Arabische Verbände dienten beiden Reichen als Grenztruppen, Händler zogen nach Syrien, und jüdische wie christliche Vorstellungen waren auf der Halbinsel bekannt. Politisch war sie in Stämme und Städte gespalten. Niemand in Konstantinopel oder Ktesiphon hatte Grund, von dort eine Gefahr für die Weltordnung zu erwarten.
 
-## Epoche 1: Aus Arabien zur Weltmacht (622–750)
+## Epoche 1: Aus Arabien zur Weltmacht, 622 bis 750
 
 ### Mohammed und die Gemeinde von Medina
 
@@ -156,19 +152,15 @@ Mehrere Stämme betrachteten ihr Bündnis mit dem Tod Mohammeds als erloschen. A
 
 ### Die großen Eroberungen
 
-Was dann geschah, gehört zu den erstaunlichsten Vorgängen der Weltgeschichte. Unter den Kalifen Abu Bakr und vor allem Umar (634–644) fielen die arabischen Heere in Syrien und im Irak zugleich ein. 636 schlugen sie am Fluss Jarmuk das byzantinische Heer, wenig später bei al-Qadisiyya das persische. Ktesiphon, die Residenz der Sasaniden, wurde geplündert, Jerusalem ergab sich 637 oder 638.
+Was dann geschah, gehört zu den erstaunlichsten Vorgängen der Weltgeschichte. Unter den Kalifen Abu Bakr und vor allem Umar, also zwischen 634 und 644, fielen die arabischen Heere in Syrien und im Irak zugleich ein. 636 schlugen sie am Fluss Jarmuk das byzantinische Heer, wenig später bei al-Qadisiyya das persische. Ktesiphon, die Residenz der Sasaniden, wurde geplündert, Jerusalem ergab sich 637 oder 638.
 
 Zwischen 639 und 642 folgte Ägypten, die Kornkammer Konstantinopels. 642 verloren die Perser bei Nihawand ihr letztes großes Aufgebot. Der letzte Großkönig, Yazdegerd III., floh nach Osten und wurde 651 ermordet. Persien, seit Jahrhunderten Roms ebenbürtiger Gegner, hatte aufgehört zu bestehen.
 
 ### Warum ging es so schnell?
 
-Eine einzige Ursache gibt es nicht. Hugh Kennedy, dessen Darstellung der Eroberungen zu den bekanntesten gehört, und andere Historiker nennen ein Bündel:
+Eine einzige Ursache gibt es nicht. Hugh Kennedy, dessen Darstellung der Eroberungen zu den bekanntesten gehört, und andere Historiker nennen ein Bündel. Die Gegner waren erschöpft, denn Krieg, Pest und Thronwirren hatten beide Reiche geschwächt. Stämme, die sich zuvor bekämpft hatten, zogen nun unter einer Führung und mit einem gemeinsamen Sinn für ihre Sache aus. Die Heere waren eher klein, anspruchslos und schnell, und Kamele erlaubten Märsche durch Steppen und Wüsten, die man auf der anderen Seite für unpassierbar hielt.
 
-- **Erschöpfte Gegner.** Krieg, Pest und Thronwirren hatten beide Reiche geschwächt.
-- **Eine neue Einheit.** Stämme, die sich zuvor bekämpft hatten, zogen unter einer Führung und mit einem gemeinsamen Sinn für ihre Sache aus.
-- **Beweglichkeit.** Die Heere waren eher klein, anspruchslos und schnell. Kamele erlaubten Märsche durch Steppen und Wüsten, die Gegner für unpassierbar hielten.
-- **Annehmbare Bedingungen.** Städte, die sich vertraglich unterwarfen, behielten meist Besitz, Kirchen und eigene Gerichte und zahlten dafür Abgaben. Für viele Bauern und Städter änderte sich zunächst vor allem der Empfänger der Steuern.
-- **Schwache Bindung der Provinzen.** Widerstand bis zum Äußersten lohnte sich für viele nicht, zumal Konstantinopel wenig Hilfe brachte.
+Dazu kamen annehmbare Bedingungen. Städte, die sich vertraglich unterwarfen, behielten meist Besitz, Kirchen und eigene Gerichte und zahlten dafür Abgaben. Für viele Bauern und Städter änderte sich zunächst vor allem, wer die Steuern bekam. Widerstand bis zum Äußersten lohnte sich für viele nicht, zumal Konstantinopel wenig Hilfe brachte.
 
 War das nun ein religiöser Krieg oder ein Beutezug? Die Frage setzt eine Trennung voraus, die den Beteiligten fremd gewesen sein dürfte. Glaube, Aussicht auf Beute, Stammesehre und die Absicht der Führung, die unruhigen Krieger nach außen zu lenken, wirkten zusammen. Eine Zwangsbekehrung der Unterworfenen war in der Regel nicht das Ziel. Gewaltlos waren die Eroberungen deshalb nicht: Es gab Schlachten, Plünderungen, Massaker und die Versklavung von Gefangenen.
 
@@ -190,7 +182,7 @@ Kaum war das Reich gewonnen, stritten die Sieger darum. 656 wurde der Kalif Uthm
 
 680 starb Alis Sohn Husain bei Kerbela im Kampf gegen ein weit überlegenes umayyadisches Heer. Für die Anhänger der Familie Alis, die *Schiat Ali* oder Schiiten, wurde dieser Tod zum Sinnbild von Unrecht und Opfer. Aus einem Streit um die Führung wuchsen mit der Zeit zwei religiöse Richtungen mit eigenen Lehren: die Mehrheit, die sich später Sunniten nannte, und die verschiedenen Zweige der Schia.
 
-Unter Abd al-Malik (685–705) gewann das Reich ein deutlich arabisches und islamisches Gesicht. Arabisch wurde Verwaltungssprache, neue Münzen ohne Bilder von Herrschern ersetzten die alten Vorbilder, und in Jerusalem entstand der Felsendom. Aus der Herrschaft der Eroberer wurde ein Staat.
+Unter Abd al-Malik, der von 685 bis 705 herrschte, gewann das Reich ein deutlich arabisches und islamisches Gesicht. Arabisch wurde Verwaltungssprache, neue Münzen ohne Bilder von Herrschern ersetzten die alten Vorbilder, und in Jerusalem entstand der Felsendom. Aus der Herrschaft der Eroberer wurde ein Staat.
 
 ### Der Kampf um Konstantinopel
 
@@ -208,7 +200,7 @@ Von Spanien aus zogen Heere über die Pyrenäen. 732, nach manchen Forschern 733
 
 Weit im Osten stießen arabische Heere zur selben Zeit nach Transoxanien und ins Industal vor. 751 besiegten sie am Fluss Talas ein chinesisches Heer. Das Reich der [Tang](/artikel/china/) zog sich kurz darauf vor allem wegen eigener Krisen aus Zentralasien zurück.
 
-## Epoche 2: Viele Zentren (750–1050)
+## Epoche 2: Viele Zentren, 750 bis 1050
 
 ### Die abbasidische Revolution
 
@@ -236,6 +228,8 @@ Im Irak selbst verließen sich die Kalifen seit dem 9. Jahrhundert immer mehr au
 
 Im 10. Jahrhundert gab es plötzlich drei Kalifen. 909 riefen in Nordafrika die Fatimiden, die sich auf Alis Frau Fatima, die Tochter des Propheten, zurückführten und dem ismailitischen Zweig der Schia angehörten, ein Gegenkalifat aus. Sie beanspruchten die ganze islamische Welt. 969 eroberten sie Ägypten, gründeten Kairo und stifteten die Azhar-Moschee, die später zu einem Zentrum sunnitischer Gelehrsamkeit wurde.
 
+![Foto: Ein dämmriger Saal mit vielen Säulen und doppelten, rot und weiß gestreiften Bögen.](/bilder/islam-cordoba.jpg "Die Große Moschee von Córdoba, heute Kathedrale. Begonnen im 8. Jahrhundert, mehrfach erweitert. | Foto: Steven J. Dunlop, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mosque_of_Cordoba_Spain.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
+
 929 nahm auch der Umayyade Abd al-Rahman III. in Córdoba den Kalifentitel an. Sein Reich war eine der stärksten Mächte Westeuropas, seine Hauptstadt an Größe und Glanz den Städten des lateinischen Europa weit voraus.
 
 Damit war der Anspruch auf eine einzige Führung der Gläubigen politisch erledigt. Er lebte als Idee weiter. Der abbasidische Kalif blieb für die Sunniten die Quelle rechtmäßiger Herrschaft: Wer sich Sultan nannte, ließ sich seine Macht gern von ihm bestätigen, auch wenn der Bestätigende kaum mehr als seinen Palast kontrollierte.
@@ -246,7 +240,7 @@ Die politische Teilung bedeutete keineswegs den Niedergang. Kaufleute, Gelehrte 
 
 Der amerikanische Historiker Marshall Hodgson hat für diese Welt das Wort „islamicate“ geprägt, um das Religiöse von der Kultur zu unterscheiden, die von vielen getragen wurde, auch von Christen und Juden. Der Zusammenhalt lag weniger im Staat als in Netzen: Recht, Gelehrsamkeit, Handel und bald auch mystische Bruderschaften.
 
-## Epoche 3: Die türkischen Dynastien übernehmen (1050–1250)
+## Epoche 3: Die türkischen Dynastien übernehmen, 1050 bis 1250
 
 ### Aus der Steppe an die Macht
 
@@ -308,11 +302,13 @@ Erst die Heirat Isabellas von Kastilien und Ferdinands von Aragón und die inner
 
 Ähnlich wechselte Sizilien die Seiten. Die Normannen eroberten die Insel bis 1091, nutzten eine Zeit lang arabische Verwaltung und Gelehrsamkeit und duldeten die Muslime, bis diese im 13. Jahrhundert verdrängt und deportiert wurden. Gerade über Toledo und Palermo gelangte viel arabisches Wissen ins Lateinische.
 
-## Epoche 4: Mongolen, Mamluken und Osmanen (1250–1453)
+## Epoche 4: Mongolen, Mamluken und Osmanen, 1250 bis 1453
 
 ### Die Mongolen
 
 Im 13. Jahrhundert kam die größte Erschütterung aus Asien. Die Heere Dschingis Khans überrannten seit 1219 das Reich der Choresmschahs; Städte wie Samarkand, Merw und Nischapur erlitten furchtbare Zerstörungen. 1258 eroberte sein Enkel Hülegü Bagdad und ließ den letzten dort regierenden Abbasiden töten.
+
+![Buchmalerei: Eine befestigte Stadt mit Kuppeln an einem Fluss, davor Krieger zu Pferd und Wurfmaschinen.](/bilder/islam-bagdad.jpg "Die Belagerung Bagdads 1258 in einer persischen Handschrift der Weltchronik des Raschid ad-Din, gemalt gut anderthalb Jahrhunderte später. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bagdad1258.jpg), gemeinfrei.")
 
 Die Erfolge beruhten auf Disziplin, Beweglichkeit, planvoller Organisation, Belagerungstechnik, die man von Unterworfenen übernahm, und gezieltem Schrecken. Ihre Gegner waren getrennt und oft unterschätzend.
 
@@ -346,9 +342,11 @@ Dann traf sie ein Schlag aus dem Osten. 1402 besiegte der Eroberer Timur Sultan 
 
 1453 belagerte der 21-jährige Mehmed II. Konstantinopel. Die einst riesige Stadt war entvölkert, das Reich auf wenige Reste geschrumpft. Mehmed sperrte den Bosporus mit einer Festung, ließ große Geschütze gießen, deren größte ein Meister aus dem christlichen Europa baute, und Schiffe über Land ins Goldene Horn ziehen. Am 29. Mai fiel die Stadt. Kaiser Konstantin XI. starb im Kampf.
 
+![Buchmalerei: Eine ummauerte Stadt zwischen Wasserarmen, ringsum Schiffe, im Vordergrund Zelte und Kanonen.](/bilder/islam-konstantinopel.jpg "Die Belagerung von Konstantinopel, wie sie ein westeuropäischer Buchmaler wenige Jahre danach darstellte. Links ziehen Männer Schiffe über Land. | Bild: Jean Le Tavernier, nach 1455, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_si%C3%A8ge_de_Constantinople_(1453)_by_Jean_Le_Tavernier_after_1455.jpg), gemeinfrei.")
+
 Militärisch war der Ausgang kaum überraschend, symbolisch war er gewaltig. Das zweite Rom war untergegangen. Mehmed verstand sich auch als Erbe der römischen Kaiser, siedelte Muslime, Griechen, Armenier und Juden an und setzte einen griechisch-orthodoxen Patriarchen ein. Istanbul wurde wieder eine Weltstadt. Europas Schrecken war groß, ein gemeinsamer Kreuzzug kam trotzdem nicht zustande.
 
-## Epoche 5: Drei große Imperien (1453–1683)
+## Epoche 5: Drei große Imperien, 1453 bis 1683
 
 Um 1550 standen zwischen Balkan und Bengalen drei mächtige Reiche unter muslimischen Dynastien: das Osmanische Reich, das Reich der Safawiden in Iran und das Mogulreich in Indien. Alle drei nutzten Feuerwaffen, alle drei hatten türkisch geprägte Herrscherhäuser oder Eliten und persisch geprägte Hofkulturen. Einig waren sie nicht.
 
@@ -356,17 +354,17 @@ Um 1550 standen zwischen Balkan und Bengalen drei mächtige Reiche unter muslimi
 
 Unter Selim I. verdoppelte sich das Reich fast. 1516 und 1517 eroberte er Syrien und Ägypten und beendete die Herrschaft der Mamluken. Damit gewann er die heiligen Stätten von Mekka und Medina und die reichsten Steuerprovinzen des östlichen Mittelmeers.
 
-Sein Sohn Süleyman (1520–1566), in Europa „der Prächtige“, im eigenen Land „der Gesetzgeber“ genannt, nahm 1521 Belgrad und 1522 Rhodos. 1526 vernichtete er bei Mohács das ungarische Heer. 1529 stand er vor Wien, wo Wetter, lange Nachschubwege und die Verteidiger den Erfolg verhinderten. Ungarn wurde größtenteils osmanisch, der Krieg mit den Habsburgern zog sich über Generationen.
+![Gemälde: Ein bärtiger Mann mit großem weißem Turban im Profil unter einem verzierten Bogen.](/bilder/islam-mehmed.jpg "Sultan Mehmed der Zweite, dem venezianischen Maler Gentile Bellini zugeschrieben, 1480. Der Eroberer holte sich einen Künstler aus Italien. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Sultan_Mehmet_II.jpg), gemeinfrei.")
+
+Sein Sohn Süleyman, Sultan von 1520 bis 1566,, in Europa „der Prächtige“, im eigenen Land „der Gesetzgeber“ genannt, nahm 1521 Belgrad und 1522 Rhodos. 1526 vernichtete er bei Mohács das ungarische Heer. 1529 stand er vor Wien, wo Wetter, lange Nachschubwege und die Verteidiger den Erfolg verhinderten. Ungarn wurde größtenteils osmanisch, der Krieg mit den Habsburgern zog sich über Generationen.
 
 ### Wie das Reich funktionierte
 
-Die Stärke des Reiches lag weniger im Glaubenseifer als in seiner Organisation:
+Die Stärke des Reiches lag weniger im Glaubenseifer als in seiner Organisation. Das Heer bestand aus zwei Teilen. Die Provinzreiter erhielten Einkünfte aus zugewiesenem Land, *Timar* genannt, und stellten dafür sich und ihr Gefolge. Daneben stand ein besoldetes Heer in der Hauptstadt.
 
-- **Ein Heer aus zwei Teilen.** Die Provinzreiter erhielten Einkünfte aus zugewiesenem Land, *Timar*, und stellten dafür sich und ihr Gefolge. Daneben stand ein besoldetes Heer in der Hauptstadt.
-- **Die Janitscharen.** Diese Fußtruppe, früh mit Feuerwaffen ausgerüstet, gehörte zu den ersten stehenden Heeren der Neuzeit. Viele ihrer Soldaten stammten aus der *Knabenlese*: Christliche Jungen, vor allem vom Balkan, wurden ihren Familien weggenommen, bekehrt und ausgebildet. Die Begabtesten konnten bis zum Großwesir aufsteigen. Für die Familien war es dennoch ein Zwang.
-- **Zentrale Verwaltung.** Register erfassten Land, Haushalte und Abgaben. Sultanisches Recht ergänzte das religiöse Recht.
-- **Verwaltete Vielfalt.** Orthodoxe Christen, Armenier und Juden regelten viele Angelegenheiten in eigenen Gemeinschaften.
-- **Nachschub.** Straßen, Magazine und Planung erlaubten Feldzüge weit von der Hauptstadt.
+Zu ihm gehörten die Janitscharen, eine Fußtruppe, die früh mit Feuerwaffen ausgerüstet war und zu den ersten stehenden Heeren der Neuzeit zählte. Viele ihrer Soldaten stammten aus der *Knabenlese*: Christliche Jungen, vor allem vom Balkan, wurden ihren Familien weggenommen, bekehrt und ausgebildet. Die Begabtesten konnten bis zum Großwesir aufsteigen. Für die Familien war es dennoch ein Zwang.
+
+Ebenso wichtig war die Verwaltung. Register erfassten Land, Haushalte und Abgaben, und sultanisches Recht ergänzte das religiöse. Orthodoxe Christen, Armenier und Juden regelten viele Angelegenheiten in eigenen Gemeinschaften. Straßen, Magazine und Planung schließlich erlaubten Feldzüge weit von der Hauptstadt.
 
 Gábor Ágoston hat anhand der Archive gezeigt, dass die Osmanen Geschütze und Pulver in großem Umfang selbst herstellten und bei der Waffentechnik lange auf der Höhe der Zeit waren. Das alte Bild vom Orient, der Feuerwaffen nur unbeholfen nachahmte, hält dem nicht stand. Mehr über den Zusammenhang von Heer und Staat steht im Artikel [Militär und Zivilisation](/artikel/militaer-und-zivilisation/).
 
@@ -376,11 +374,11 @@ Gábor Ágoston hat anhand der Archive gezeigt, dass die Osmanen Geschütze und 
 
 Für die Osmanen war das eine doppelte Gefahr, denn in Anatolien gab es viele Anhänger des Schahs. 1514 schlug Selim ihn bei Tschaldiran mit überlegener Artillerie. Die Kriege dauerten an, bis der Vertrag von 1639 eine Grenze festlegte, die dem heutigen Verlauf zwischen der Türkei, dem Irak und Iran in Teilen ähnelt.
 
-Unter Abbas I. (1587–1629) erlebte das Safawidenreich seinen Höhepunkt mit der Hauptstadt Isfahan. Abbas reformierte das Heer und suchte Verbündete in Europa gegen die Osmanen. Europäische Höfe hofften ihrerseits auf die zweite Front. Die Religionsgrenze war auch hier kein Hindernis.
+Unter Abbas dem Ersten, der von 1587 bis 1629 regierte, erlebte das Safawidenreich seinen Höhepunkt mit der Hauptstadt Isfahan. Abbas reformierte das Heer und suchte Verbündete in Europa gegen die Osmanen. Europäische Höfe hofften ihrerseits auf die zweite Front. Die Religionsgrenze war auch hier kein Hindernis.
 
 ### Die Moguln: Eine Großmacht fern von Europa
 
-1526 siegte Babur, ein Nachfahre Timurs, bei Panipat über den Sultan von Delhi und begründete das Mogulreich. Sein Enkel Akbar (1556–1605) baute es zu einem der mächtigsten Staaten der Erde aus. Er regierte eine überwiegend hinduistische Bevölkerung, band hinduistische Fürsten ein und schaffte die Kopfsteuer für Nichtmuslime ab. Aurangzeb (1658–1707) führte sie wieder ein und dehnte das Reich noch weiter aus, überspannte aber seine Kräfte.
+1526 siegte Babur, ein Nachfahre Timurs, bei Panipat über den Sultan von Delhi und begründete das Mogulreich. Sein Enkel Akbar, der von 1556 bis 1605 herrschte, baute es zu einem der mächtigsten Staaten der Erde aus. Er regierte eine überwiegend hinduistische Bevölkerung, band hinduistische Fürsten ein und schaffte die Kopfsteuer für Nichtmuslime ab. Aurangzeb, Herrscher von 1658 bis 1707, führte sie wieder ein und dehnte das Reich noch weiter aus, überspannte aber seine Kräfte.
 
 Für das europäische Machtgleichgewicht waren die Moguln zunächst wenig bedeutsam. Für die Weltwirtschaft waren sie es außerordentlich: Indische Baumwollstoffe wurden rund um den Globus gehandelt, und ein großer Teil des amerikanischen Silbers endete in Indien und China. Von diesen Strömen erzählt auch die [Geschichte des Geldes](/artikel/geschichte-des-geldes/).
 
@@ -400,7 +398,7 @@ Die strategischen Folgen waren begrenzt. Die Osmanen bauten innerhalb eines Jahr
 
 Die Antwort hängt davon ab, wohin und wann man schaut. Zu Lande war das Osmanische Reich den meisten einzelnen Gegnern bis weit ins 17. Jahrhundert gewachsen oder überlegen, an Größe, Einnahmen und Organisation. Die Hauptstadt war größer als fast jede Stadt Europas.
 
-Gleichzeitig verschob sich anderswo das Gewicht. Portugiesen erreichten 1498 auf dem Seeweg Indien, Spanier erschlossen Amerika. Europäische Seemächte errichteten Stützpunkte im Indischen Ozean. Giancarlo Casale hat gezeigt, dass die Osmanen darauf mit eigenen Unternehmungen bis nach Indien und Ostafrika reagierten und den Handel durch das Rote Meer behaupteten; der Gewürzweg durch den Nahen Osten brach also nicht einfach ab. Erst die niederländischen und englischen Handelskompanien lenkten im 17. Jahrhundert große Teile des Verkehrs dauerhaft um das Kap.
+Gleichzeitig verschob sich anderswo das Gewicht. Portugiesen erreichten 1498 auf dem Seeweg Indien, Spanier erschlossen Amerika. Europäische Seemächte errichteten Stützpunkte im Indischen Ozean. Giancarlo Casale hat gezeigt, dass die Osmanen darauf mit eigenen Unternehmungen bis nach Indien und Ostafrika reagierten und den Handel durch das Rote Meer behaupteten. Der Gewürzweg durch den Nahen Osten brach also nicht einfach ab. Erst die niederländischen und englischen Handelskompanien lenkten im 17. Jahrhundert große Teile des Verkehrs dauerhaft um das Kap.
 
 Europas spätere Überlegenheit war damals weder sichtbar noch ausgemacht. Sie entstand zunächst auf den Ozeanen und in wenigen nordwesteuropäischen Ländern.
 
@@ -448,7 +446,7 @@ In den Städten entlang der Seidenstraße war der Islam früh verwurzelt, in der
 
 Eroberung konnte dem Islam den Weg bahnen, war aber weder nötig noch ausreichend. In Spanien verschwand er nach Jahrhunderten der Herrschaft wieder, weil er vertrieben wurde. Auf dem Balkan blieb er in Teilen Bosniens, Albaniens und Bulgariens. In Indonesien gewann er ohne Eroberungsreich. Dauerhaft wurde er dort, wo er in Familien, Recht, Schulen, Handel und Alltag verankert war, unabhängig davon, wer gerade regierte.
 
-## Epoche 6: Die Wende zugunsten Europas (1683–1918)
+## Epoche 6: Die Wende zugunsten Europas, 1683 bis 1918
 
 ### Russland und Österreich rücken vor
 
@@ -498,15 +496,13 @@ Um 1914 lebte die große Mehrheit der Muslime unter nichtmuslimischer Herrschaft
 
 Die Frage, warum Europa an den islamischen Reichen vorbeizog, gehört zu den meistdiskutierten der Geschichtswissenschaft. Keine einzelne Antwort genügt.
 
-- **Atlantik und Weltmeere.** Amerikas Silber und Plantagen, die auf Sklavenarbeit beruhten, und die Kontrolle der Seewege verschafften Westeuropa Mittel, die andere nicht hatten.
-- **Staatsfinanzen und Krieg.** Die ständige Konkurrenz europäischer Staaten erzwang neue Formen von Steuern, Krediten und stehenden Heeren. Im 18. Jahrhundert konnten Mächte wie Russland und Österreich ihre Armeen wirksamer finanzieren und drillen als die Osmanen.
-- **Wissenschaft und Technik.** Seit der wissenschaftlichen Revolution und vor allem der Industrialisierung wuchs der Abstand bei Waffen, Verkehr und Produktion rasch.
-- **Recht und Wirtschaftsformen.** Timur Kuran argumentiert, Teile des islamischen Rechts, etwa beim Erben und das Fehlen der Körperschaft, hätten große, dauerhafte Unternehmen erschwert.
-- **Bündnis von Religion und Militär.** Ahmet Kuru sieht den Knackpunkt in einer Allianz von Gelehrten und Herrschern seit etwa dem 11. Jahrhundert, die unabhängige Kaufleute und Denker schwächte; er hält sie ausdrücklich nicht für eine Folge des Islams selbst.
+Ein Teil liegt auf den Weltmeeren. Amerikas Silber, die Plantagen mit ihrer Sklavenarbeit und die Kontrolle der Seewege verschafften Westeuropa Mittel, die andere nicht hatten. Ein zweiter liegt in den Staatsfinanzen. Die ständige Konkurrenz europäischer Staaten erzwang neue Formen von Steuern, Krediten und stehenden Heeren. Im 18. Jahrhundert konnten Mächte wie Russland und Österreich ihre Armeen wirksamer finanzieren und drillen als die Osmanen. Seit der wissenschaftlichen Revolution und vor allem der Industrialisierung wuchs dann der Abstand bei Waffen, Verkehr und Produktion rasch.
+
+Manche suchen die Gründe tiefer. Timur Kuran argumentiert, Teile des islamischen Rechts, etwa die Regeln beim Erben und das Fehlen der Körperschaft, hätten große, dauerhafte Unternehmen erschwert. Ahmet Kuru sieht den Knackpunkt in einem Bündnis von Gelehrten und Herrschern seit etwa dem 11. Jahrhundert, das unabhängige Kaufleute und Denker schwächte. Er hält es ausdrücklich nicht für eine Folge des Islams selbst.
 
 Die letzten beiden Thesen sind umstritten. Kritiker wenden ein, dass islamische Gesellschaften ihr Recht sehr flexibel handhabten und dass der große Abstand erst spät entstand. Fest steht: Die Vorstellung, der Islam sei seit dem Mittelalter in Erstarrung versunken, passt schlecht zu den Befunden über die Osmanen, Safawiden und Moguln des 16. und 17. Jahrhunderts. Verändert hat sich vor allem, dass Europa einen Sprung machte, den zunächst fast niemand nachvollziehen konnte, außer unter großen Mühen wie später [Japan](/artikel/japan/). Die [Frage, warum gerade Europa](/artikel/christentum-protestantismus-aufstieg-europas/), wird an anderer Stelle ausführlicher behandelt.
 
-## Epoche 7: Nach den Großreichen (1918 bis heute)
+## Epoche 7: Nach den Großreichen, 1918 bis heute
 
 ### Die Neuordnung des Nahen Ostens
 
@@ -552,13 +548,7 @@ Eine Zentralmacht, die sich mit dem Osmanischen Reich vergleichen ließe, gibt e
 
 ### Warum es nie eine dauerhafte Einheit gab
 
-Die Einheit aller Muslime unter einem Herrscher bestand nur wenige Generationen und war schon damals von Bürgerkriegen erschüttert. Dafür gibt es mehrere Gründe:
-
-- Die Nachfolge war nie unumstritten geregelt, und aus dem politischen Streit wurden religiöse Trennungen.
-- Die Entfernungen waren für vormoderne Verwaltung zu groß.
-- Regionale Eliten, Sprachen und Wirtschaftsräume hatten eigene Interessen, vor allem Iran, Ägypten, Nordafrika und Spanien.
-- Die Heere wurden zu eigenen politischen Kräften.
-- Neue Völker, besonders Türken und Mongolen, brachten eigene Dynastien und Herrschaftsvorstellungen.
+Die Einheit aller Muslime unter einem Herrscher bestand nur wenige Generationen und war schon damals von Bürgerkriegen erschüttert. Dafür gibt es mehrere Gründe. Die Nachfolge war nie unumstritten geregelt, und aus dem politischen Streit wurden religiöse Trennungen. Die Entfernungen waren für eine vormoderne Verwaltung zu groß. Iran, Ägypten, Nordafrika und Spanien hatten eigene Eliten, Sprachen, Wirtschaftsräume und Interessen. Die Heere wurden zu eigenen politischen Kräften. Und neue Völker, besonders Türken und Mongolen, brachten eigene Dynastien und Vorstellungen von Herrschaft mit.
 
 Der Vergleich mit der lateinischen Kirche ist lehrreich. Sie hatte eine Priesterhierarchie mit dem Papst an der Spitze, die neben den weltlichen Herrschern fortbestand. Im sunnitischen Islam gab es kein solches Amt für die Lehre: Über Recht und Glauben entschieden viele Gelehrte. Darum konnte die Religion die Staaten überdauern, ohne von einer Zentrale abzuhängen.
 
@@ -568,20 +558,9 @@ Araber, Perser, Berber, Türken, Kurden, Mongolen: Die Führung ging mehrfach an
 
 ### Momentaufnahmen der Macht
 
-| Zeit | Wer herrschte | Lage im Verhältnis zu Europa |
-| --- | --- | --- |
-| um 700 | Umayyaden | stürmische Ausdehnung, Byzanz in der Defensive |
-| um 750 | Abbasiden | Schwerpunkt wandert nach Osten |
-| um 950 | drei Kalifate | Córdoba und Kairo glänzen, Byzanz gewinnt Boden zurück |
-| um 1100 | Seldschuken, Fatimiden | Kreuzfahrer nutzen die Zerstrittenheit |
-| um 1260 | Mamluken, Mongolen | Kreuzfahrerreste am Ende, Granada als letzter Posten in Spanien |
-| 1453 | Osmanen | Konstantinopel fällt |
-| um 1560 | Osmanen, Safawiden, Moguln | Höhepunkt der drei Reiche, europäische Schiffe auf den Ozeanen |
-| 1683 | Osmanen | letzter Großangriff auf Mitteleuropa |
-| um 1800 | schwächere Großreiche | europäische Expansion in Indien, Ägypten, am Schwarzen Meer |
-| 1914 | Osmanisches Reich | letzte unabhängige Großmacht, die Mehrheit der Muslime unter Fremdherrschaft |
+Um 700 dehnten die Umayyaden ihr Reich stürmisch aus, und Byzanz war in der Defensive. Um 750 verlagerten die Abbasiden den Schwerpunkt nach Osten. Um 950 glänzten in Córdoba und Kairo eigene Kalifate, während Byzanz Boden zurückgewann. Um 1100 nutzten die Kreuzfahrer die Zerstrittenheit von Seldschuken und Fatimiden. Um 1260 standen sich Mamluken und Mongolen gegenüber, und in Spanien blieb Granada als letzter Posten. 1453 nahmen die Osmanen Konstantinopel. Um 1560 erlebten Osmanen, Safawiden und Moguln ihren Höhepunkt, während europäische Schiffe die Ozeane befuhren. 1683 folgte der letzte Großangriff auf Mitteleuropa. Um 1800 rückte Europa in Indien, in Ägypten und am Schwarzen Meer vor. 1914 war das Osmanische Reich die letzte unabhängige Großmacht, und die Mehrheit der Muslime lebte unter Fremdherrschaft.
 
-Die Tabelle zeigt, was auch die Erzählung zeigt: Die Kräfte verschoben sich mehrfach, und keine Seite war je einfach „die stärkere“. Um 700 stand Europa in der Defensive, um 1100 griff es an, um 1500 rückten die Osmanen vor, um 1900 herrschte Europa fast überall.
+Der Überblick zeigt, was auch die Erzählung zeigt: Die Kräfte verschoben sich mehrfach, und keine Seite war je einfach „die stärkere“. Um 700 stand Europa in der Defensive, um 1100 griff es an, um 1500 rückten die Osmanen vor, um 1900 herrschte Europa fast überall.
 
 ### Was bleibt
 
