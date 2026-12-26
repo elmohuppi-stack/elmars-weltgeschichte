@@ -1,4 +1,35 @@
 {
+  "amerika-vor-kolumbus": {
+    "datei": "amerika-vor-kolumbus.951c0481.mp3",
+    "sekunden": 2341,
+    "text": "564335df5fef",
+    "stimme": "ryan",
+    "kapitel": [
+      8.2,
+      136.8,
+      397.3,
+      534.3,
+      883.2,
+      1412.5,
+      1832,
+      1991,
+      2149.6,
+      2260.6
+    ]
+  },
+  "amerika-vor-kolumbus-kurz": {
+    "datei": "amerika-vor-kolumbus-kurz.05ba6f58.mp3",
+    "sekunden": 362,
+    "text": "79291facf2c6",
+    "stimme": "ryan",
+    "kapitel": [
+      56.6,
+      128.2,
+      184.5,
+      251,
+      282.2
+    ]
+  },
   "ende-der-eiszeit": {
     "datei": "ende-der-eiszeit.0125740d.mp3",
     "sekunden": 1823,
