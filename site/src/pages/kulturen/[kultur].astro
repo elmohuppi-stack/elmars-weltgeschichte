@@ -1,0 +1,7 @@
+---
+import Reihenseite from '../../komponenten/Reihenseite.astro';
+import { KULTUREN } from '../../lib/religionen';
+
+export const getStaticPaths = () => KULTUREN.map((r) => ({ params: { kultur: r.slug }, props: { r } }));
+---
+<Reihenseite r={Astro.props.r} />

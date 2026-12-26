@@ -7,7 +7,7 @@ import Vorlesen from '../../komponenten/Vorlesen.astro';
 import { alleFamilien, artikelLink, istFertig, istKurzfassung, istLesbar, verwandte, zeitraum, FASSUNG, STATUS } from '../../lib/artikel';
 import { leitfrage, lesetext } from '../../lib/text';
 import { textKennung } from '../../lib/sprechtext';
-import { inReihe, reiheLink, teile, teilstaende } from '../../lib/religionen';
+import { inReihe, reiheLink, rubrik, teile, teilstaende } from '../../lib/religionen';
 import aufnahmen from '../../daten/audio.json';
 
 export async function getStaticPaths() {
@@ -33,16 +33,16 @@ const laengen = lesbar && a.data.edition
   : [];
 // Die Seitenleiste nennt andere Texte nur, wenn es mehr gibt als die beiden Längen.
 const weitereTexte = f.artikel.filter((b) => istLesbar(b) || !istKurzfassung(b)).length > Math.max(1, laengen.length);
-// Teil einer Religionsreihe: Pfad, Seitenleiste und Weiterlesen folgen der Reihe statt der Epoche.
+// Teil einer Reihe: Pfad, Seitenleiste und Weiterlesen folgen der Reihe statt der Epoche.
 const serie = inReihe(f.id);
 const stand = serie && await teilstaende();
 ---
-<Base title={a.data.title} description={a.data.summary} epoche={serie ? 'religionen' : f.bereich.slug}>
+<Base title={a.data.title} description={a.data.summary} epoche={serie ? rubrik(serie.reihe).slug : f.bereich.slug}>
   <div class="innen lesen">
     <article data-pagefind-body>
       {serie ? (
         <nav class="pfad" aria-label="Du bist hier" data-pagefind-ignore>
-          <a href="/religionen/">Religionen</a>
+          <a href={`/${rubrik(serie.reihe).slug}/`}>{rubrik(serie.reihe).titel}</a>
           <a href={reiheLink(serie.reihe)}>{serie.reihe.titel}</a>
           <span>Teil {serie.nr} von {serie.anzahl}</span>
         </nav>

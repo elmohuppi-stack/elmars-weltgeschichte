@@ -1,51 +1,7 @@
 ---
-import Base from '../../layouts/Base.astro';
-import Wirkung from '../../komponenten/Wirkung.astro';
-import { REIHEN, teile, teilstaende } from '../../lib/religionen';
-import { artikelLink } from '../../lib/artikel';
-import '../../styles/religionen.css';
+import Reihenseite from '../../komponenten/Reihenseite.astro';
+import { REIHEN } from '../../lib/religionen';
 
 export const getStaticPaths = () => REIHEN.map((r) => ({ params: { religion: r.slug }, props: { r } }));
-
-const { r } = Astro.props;
-const stand = await teilstaende();
-const alle = teile(r);
-const erschienen = alle.filter((t) => stand.get(t.topic)!.kurz || stand.get(t.topic)!.lang).length;
 ---
-<Base title={r.titel} description={r.text} epoche="religionen">
-  <div class="band"><div class="innen">
-    <p><a href="/religionen/">Religionen</a> / {r.titel}</p>
-    <h1>{r.titel}</h1>
-    <p>{alle.length} Teile · {erschienen ? `${erschienen} erschienen` : 'in Vorbereitung'}</p>
-    <p>{r.text}</p>
-  </div></div>
-
-  <div class="innen">
-    {r.gruppen.map((g) => (
-      <section>
-        <h2>{g.titel}</h2>
-        <ul class="teile">
-          {g.teile.map((t) => {
-            const s = stand.get(t.topic)!;
-            return (
-              <li data-geplant={s.kurz || s.lang ? undefined : ''}>
-                <span class="nr">{alle.indexOf(t) + 1}</span>
-                <div><strong>{s.link ? <a href={s.link}>{t.titel}</a> : t.titel}</strong><p>{t.text}</p></div>
-                <span class="wann">{t.zeit}</span>
-                <span class="fassungen-da">
-                  {s.kurz && <a href={artikelLink(s.kurz)}>Kurz</a>}
-                  {s.lang && <a href={artikelLink(s.lang)}>Lang</a>}
-                  {!s.kurz && !s.lang && 'geplant'}
-                </span>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-    ))}
-    <section>
-      <h2>{r.wirkungTitel}</h2>
-      <Wirkung slugs={r.wirkung} />
-    </section>
-  </div>
-</Base>
+<Reihenseite r={Astro.props.r} />

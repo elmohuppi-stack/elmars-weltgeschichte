@@ -2,7 +2,7 @@
 import aufnahmen from '../daten/audio.json';
 import { alleFamilien, artikelLink, istFertig, zeitraum, type Artikel, type Familie } from './artikel';
 import { BEREICHSFARBE, EPOCHEN } from './struktur';
-import { inReihe } from './religionen';
+import { inReihe, reiheLink, rubrik } from './religionen';
 import { lesetext } from './text';
 
 const HEUTE = new Date().getFullYear();
@@ -10,12 +10,15 @@ const HEUTE = new Date().getFullYear();
 export const jahreHer = (jahr: number) => HEUTE - jahr - (jahr < 0 ? 1 : 0);
 
 const ohneTags = (html: string) => html.replace(/<[^>]+>/g, '');
-const farbe = (f: Familie, a?: Artikel) => a?.data.farbe ?? (inReihe(f.id) ? 'violett' : BEREICHSFARBE[f.bereich.slug]);
+const farbe = (f: Familie, a?: Artikel) => {
+  const r = inReihe(f.id);
+  return a?.data.farbe ?? (r ? rubrik(r.reihe).farbe : BEREICHSFARBE[f.bereich.slug]);
+};
 
-/** Marke für Artikel einer Religionsreihe. */
+/** Marke für Artikel einer Reihe. */
 function marke(f: Familie) {
   const r = inReihe(f.id);
-  return r && { text: `${r.reihe.titel} · Teil ${r.nr} von ${r.anzahl}`, link: `/religionen/${r.reihe.slug}/` };
+  return r && { text: `${r.reihe.titel} · Teil ${r.nr} von ${r.anzahl}`, link: reiheLink(r.reihe) };
 }
 const fertige = async () => (await alleFamilien()).flatMap((f) => f.artikel.filter(istFertig).map((a) => ({ f, a })));
 

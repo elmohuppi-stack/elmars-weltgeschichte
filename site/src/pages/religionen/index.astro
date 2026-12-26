@@ -1,45 +1,7 @@
 ---
-import Base from '../../layouts/Base.astro';
-import Wirkung from '../../komponenten/Wirkung.astro';
-import { REIHEN, SPAETER, reiheLink, teile, teilstaende } from '../../lib/religionen';
-import '../../styles/religionen.css';
-
-const stand = await teilstaende();
+import Rubrikseite from '../../komponenten/Rubrikseite.astro';
+import { SPAETER } from '../../lib/religionen';
 ---
-<Base title="Religionen" description="Wie Glauben entstand, was er lehrt, wie er sich ordnete und spaltete." epoche="religionen">
-  <div class="band"><div class="innen">
-    <p>Rubrik</p>
-    <h1>Religionen</h1>
-    <p>Wie Glauben entstand, was er lehrt, wie er sich ordnete und spaltete. Was die Religionen mit der Welt gemacht haben, erzählen die Epochen und Querschnitte.</p>
-  </div></div>
-
-  <div class="innen">
-    {REIHEN.map((r) => (
-      <section>
-        <h2>{r.titel}</h2>
-        <div class="reihenkopf">
-          <a class="reihenkarte" href={reiheLink(r)}>
-            <strong>{r.leittitel}</strong>
-            <span>{teile(r).length} Teile, jeder in einer kurzen und einer langen Fassung. Der Reihe nach oder einzeln zu lesen.</span>
-            <b>Reihe ansehen →</b>
-          </a>
-          <ol class="kurzfolge">
-            {teile(r).map((t, i) => <li><b>{i + 1}</b>{stand.get(t.topic)!.link ? <a href={stand.get(t.topic)!.link}>{t.titel}</a> : <span>{t.titel}</span>}</li>)}
-          </ol>
-        </div>
-      </section>
-    ))}
-
-    <section>
-      <h2>Später</h2>
-      <p class="leise">Gleicher Aufbau, die Reihen folgen nach und nach.</p>
-      <ul class="spaeter">{SPAETER.map((s) => <li><strong>{s.titel}</strong><span>{s.text}</span></li>)}</ul>
-    </section>
-
-    <section>
-      <h2>Schon auf der Website</h2>
-      <p class="leise">Artikel aus den Epochen und Querschnitten zum selben Stoff.</p>
-      <Wirkung slugs={[...new Set(REIHEN.flatMap((r) => [...r.wirkung, ...(r.auch ?? [])]))]} />
-    </section>
-  </div>
-</Base>
+<Rubrikseite rubrik="religionen" spaeter={SPAETER}
+  beschreibung="Wie Glauben entstand, was er lehrt, wie er sich ordnete und spaltete."
+  einleitung="Wie Glauben entstand, was er lehrt, wie er sich ordnete und spaltete. Was die Religionen mit der Welt gemacht haben, erzählen die Epochen und Querschnitte." />

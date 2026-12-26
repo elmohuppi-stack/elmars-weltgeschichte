@@ -6,6 +6,7 @@
 [data-farbe="gruen"] { --pigment: #24664e; --hell: #5fb592; }
 [data-farbe="blau"] { --pigment: #1d456f; --hell: #4b8ed0; }
 [data-farbe="violett"] { --pigment: #5b2a5e; --hell: #9a5f9e; }
+[data-farbe="petrol"] { --pigment: #0f5661; --hell: #3f9aa8; }
 [data-farbe="grau"] { --pigment: #3b444a; --hell: #9aa5ac; }
 
 .kopf.breit { max-width: 80rem; }

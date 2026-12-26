@@ -18,6 +18,7 @@
 [data-epoche="mittelalter"] { --band: #24664e; --akzent: light-dark(#24664e, #7cc7a8); }
 [data-epoche="neuzeit"] { --band: #1d456f; --akzent: light-dark(#1d456f, #8dbbe8); }
 [data-epoche="religionen"] { --band: #5b2a5e; --akzent: light-dark(#5b2a5e, #cf9fd2); }
+[data-epoche="kulturen"] { --band: #0f5661; --akzent: light-dark(#0f5661, #79c6d1); }
 
 :root[data-thema="light"] { color-scheme: light; }
 :root[data-thema="dark"] { color-scheme: dark; }

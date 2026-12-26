@@ -85,6 +85,10 @@ Zwei Artikel mit gleichem `topic`, `edition: "kurz"` und `edition: "lang"` (und 
 
 `site/src/lib/religionen.ts` legt die Reihen fest: Titel, Gruppen und Teile. Die Artikel liegen wie alle anderen unter `content/epochen/…` oder `content/querschnitt/`. Zu einer Reihe gehört ein Artikel, wenn seine `topic`-ID die eines Teils ist (etwa `welt-jesu`), kurze und lange Fassung mit derselben ID. Rubrikseite, Reihenseite, Marke „Teil 1 von 9“, Seitenleiste und Weiterlesen entstehen dann von selbst.
 
+### Rubrik „Kulturen“
+
+Reihen über Kulturräume, zuerst Indien. Sie stehen als `KULTUREN` in derselben Datei `site/src/lib/religionen.ts` und funktionieren wie die Religionsreihen, unter `/kulturen/`. Ein `topic` gehört nur zu einer Reihe.
+
 ### Metadaten
 
 | Feld | Pflicht | Bedeutung |

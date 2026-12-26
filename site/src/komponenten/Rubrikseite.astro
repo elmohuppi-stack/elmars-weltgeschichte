@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import Wirkung from './Wirkung.astro';
+import { RUBRIKEN, reiheLink, teile, teilstaende } from '../lib/religionen';
+import '../styles/religionen.css';
+
+interface Props { rubrik: keyof typeof RUBRIKEN; beschreibung: string; einleitung: string; spaeter?: { titel: string; text: string }[] }
+const { rubrik, beschreibung, einleitung, spaeter = [] } = Astro.props;
+const R = RUBRIKEN[rubrik];
+
+const stand = await teilstaende();
+---
+<Base title={R.titel} description={beschreibung} epoche={R.slug}>
+  <div class="band"><div class="innen">
+    <p>Rubrik</p>
+    <h1>{R.titel}</h1>
+    <p>{einleitung}</p>
+  </div></div>
+
+  <div class="innen">
+    {R.reihen.map((r) => (
+      <section>
+        <h2>{r.titel}</h2>
+        <div class="reihenkopf">
+          <a class="reihenkarte" href={reiheLink(r)}>
+            <strong>{r.leittitel}</strong>
+            <span>{teile(r).length} Teile, jeder in einer kurzen und einer langen Fassung. Der Reihe nach oder einzeln zu lesen.</span>
+            <b>Reihe ansehen →</b>
+          </a>
+          <ol class="kurzfolge">
+            {teile(r).map((t, i) => <li><b>{i + 1}</b>{stand.get(t.topic)!.link ? <a href={stand.get(t.topic)!.link}>{t.titel}</a> : <span>{t.titel}</span>}</li>)}
+          </ol>
+        </div>
+      </section>
+    ))}
+
+    {spaeter.length > 0 && (
+      <section>
+        <h2>Später</h2>
+        <p class="leise">Gleicher Aufbau, die Reihen folgen nach und nach.</p>
+        <ul class="spaeter">{spaeter.map((s) => <li><strong>{s.titel}</strong><span>{s.text}</span></li>)}</ul>
+      </section>
+    )}
+
+    <section>
+      <h2>Schon auf der Website</h2>
+      <p class="leise">Artikel aus den Epochen und Querschnitten zum selben Stoff.</p>
+      <Wirkung slugs={[...new Set(R.reihen.flatMap((r) => [...r.wirkung, ...(r.auch ?? [])]))]} />
+    </section>
+  </div>
+</Base>

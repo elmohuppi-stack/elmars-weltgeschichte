@@ -1,6 +1,6 @@
 /**
- * Rubrik „Religionen“: Reihen als Leseweg. Die Artikel liegen weiter in ihrer Epoche
- * oder unter content/querschnitt/; zur Reihe gehören sie über ihre `topic`-ID.
+ * Rubriken „Religionen“ und „Kulturen“: Reihen als Leseweg. Die Artikel liegen weiter in ihrer
+ * Epoche oder unter content/querschnitt/; zur Reihe gehören sie über ihre `topic`-ID.
  */
 import { alleFamilien, artikelLink, istFertig, istKurzfassung, type Artikel } from './artikel';
 
@@ -73,23 +73,59 @@ export const SPAETER = [
   { titel: 'Hinduismus', text: 'Viele Wege, ein Name' },
 ];
 
+export const KULTUREN: Reihe[] = [
+  {
+    slug: 'indien', titel: 'Indien', leittitel: 'Der vielstimmige Subkontinent',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Was Indien der Welt gegeben hat und wie etwas so Vielfältiges zusammenhält.',
+    gruppen: [
+      { titel: 'Wurzeln', teile: [
+        { topic: 'indus-und-veda', titel: 'Vom Indus zum Ganges', zeit: '2600–600 v. Chr.', text: 'Städte mit ungelesener Schrift, neue Sprachen und die ältesten heiligen Texte.' },
+        { topic: 'buddha-und-ashoka', titel: 'Buddha und Ashoka', zeit: '600–200 v. Chr.', text: 'Asketen, Wiedergeburt, ein Erwachter und ein Kaiser, der bereut.' },
+        { topic: 'entstehung-des-hinduismus', titel: 'Götter, Epen, Tempel', zeit: '200 v. Chr. – 1200', text: 'Wie der Hinduismus wurde und seine Geschichten bis Angkor wanderten.' },
+      ] },
+      { titel: 'Ordnung und Wissen', teile: [
+        { topic: 'kaste-und-gesellschaft', titel: 'Kaste, Familie, Frauen', zeit: 'Längsschnitt', text: 'Eine Ordnung der Ungleichheit und die Menschen, die gegen sie aufstanden.' },
+        { topic: 'wissen-in-indien', titel: 'Null, Sterne, Heilkunst', zeit: '500 v. Chr. – 1500', text: 'Grammatik, Zahlen, Astronomie und Medizin.' },
+      ] },
+      { titel: 'Herrschaft', teile: [
+        { topic: 'moguln-in-indien', titel: 'Sultane und Moguln', zeit: '1200–1757', text: 'Islam in Indien, Sufis und Sikhs, Akbar und das Taj Mahal.' },
+        { topic: 'britisch-indien', titel: 'Unter britischer Herrschaft', zeit: '1757–1914', text: 'Wie eine Handelsgesellschaft ein Reich eroberte und was es kostete.' },
+      ] },
+      { titel: 'Freiheit und Gegenwart', teile: [
+        { topic: 'freiheit-und-teilung', titel: 'Gandhi und die Teilung', zeit: '1915–1948', text: 'Gewaltfreier Widerstand, Unabhängigkeit, Flucht und Gewalt.' },
+        { topic: 'republik-indien', titel: 'Die größte Demokratie', zeit: '1947 – heute', text: 'Verfassung, Kaschmir, Aufstieg und Hindu-Nationalismus.' },
+        { topic: 'indien-und-der-westen', titel: 'Sehnsucht Indien', zeit: '1780 – heute', text: 'Von Schopenhauer über die Beatles bis zur Yogamatte.' },
+      ] },
+    ],
+    wirkung: ['geschichte-des-rechnens', 'die-moderne-welt-seit-1945', 'der-westen-erobert-die-welt-1750-1914'],
+  },
+];
+
+export const RUBRIKEN = {
+  religionen: { slug: 'religionen', titel: 'Religionen', farbe: 'violett', reihen: REIHEN },
+  kulturen: { slug: 'kulturen', titel: 'Kulturen', farbe: 'petrol', reihen: KULTUREN },
+};
+const ALLE = [...REIHEN, ...KULTUREN];
+export const rubrik = (r: Reihe) => (KULTUREN.includes(r) ? RUBRIKEN.kulturen : RUBRIKEN.religionen);
+
 export const teile = (r: Reihe) => r.gruppen.flatMap((g) => g.teile);
 
 /** Stelle eines Themas in seiner Reihe, etwa Teil 1 von 9. */
 export function inReihe(topic: string) {
-  for (const reihe of REIHEN) {
+  for (const reihe of ALLE) {
     const alle = teile(reihe);
     const i = alle.findIndex((t) => t.topic === topic);
     if (i >= 0) return { reihe, teil: alle[i], nr: i + 1, anzahl: alle.length, davor: alle[i - 1], danach: alle[i + 1] };
   }
 }
 
-export const reiheLink = (r: Reihe) => `/religionen/${r.slug}/`;
+export const reiheLink = (r: Reihe) => `/${rubrik(r).slug}/${r.slug}/`;
 
 /** Je Teil die erschienenen Fassungen, sonst die Ankündigung, falls eine Datei da ist. */
 export async function teilstaende() {
   const familien = await alleFamilien();
-  return new Map(REIHEN.flatMap(teile).map((t) => {
+  return new Map(ALLE.flatMap(teile).map((t) => {
     const artikel = familien.find((f) => f.id === t.topic)?.artikel ?? [];
     const fertig = artikel.filter((a) => istFertig(a) && !a.data.perspective);
     const kurz = fertig.find(istKurzfassung);
@@ -104,7 +140,7 @@ export async function genannte(slugs: string[]) {
   const alle = (await alleFamilien()).flatMap((f) => f.artikel.map((a) => ({ f, a })));
   return slugs.map((s) => {
     const treffer = alle.find((x) => x.a.id === s);
-    if (!treffer) throw new Error(`Religionen: Artikel "${s}" gibt es nicht`);
+    if (!treffer) throw new Error(`Reihen: Artikel "${s}" gibt es nicht`);
     return treffer;
   });
 }
