@@ -14,6 +14,7 @@ const { familien, mitEpoche } = Astro.props;
           {mitEpoche && <span class="epoche">{f.bereich.titel}</span>}
           {f.artikel.filter((a) => !istKurzfassung(a)).length > 1 && <span>{f.artikel.length} Texte</span>}
           {f.artikel.some((a) => istKurzfassung(a) && istFertig(a)) && <span>Auch als Kurzfassung</span>}
+          {f.artikel.some((a) => a.data.meinung) && <span>Meinung</span>}
           {f.status && <span>{f.status}</span>}
         </p>
       </div>

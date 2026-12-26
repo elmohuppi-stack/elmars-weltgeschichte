@@ -30,6 +30,8 @@ const artikel = defineCollection({
     topic: optional(z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'nur a-z, 0-9 und Bindestriche')),
     edition: optional(z.enum(['kurz', 'lang'])),
     perspective: optional(z.string()),
+    // Kennzeichnet Meinungsartikel sichtbar über dem Text und in den Listen
+    meinung: optional(z.boolean()),
     related: optional(z.array(z.string())),
     summary: z.string().default(''),
     topics: z.array(z.string()).default([]),

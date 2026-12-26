@@ -47,6 +47,7 @@ const stand = serie && await teilstaende();
           <span>Teil {serie.nr} von {serie.anzahl}</span>
         </nav>
       ) : <Pfad bereich={f.bereich} thema={eigeneSeite ? f : undefined} />}
+      {a.data.meinung && <p class="meinung">Meinung</p>}
       <h1>{a.data.title}</h1>
       <p class="zeitangabe" data-pagefind-ignore>
         {a.data.zeit ?? zeitraum(a.data)}
