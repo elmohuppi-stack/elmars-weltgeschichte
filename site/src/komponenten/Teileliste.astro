@@ -1,0 +1,32 @@
+---
+import { teile, type Reihe, type teilstaende } from '../lib/religionen';
+import { artikelLink, type Artikel } from '../lib/artikel';
+import { lesetext } from '../lib/text';
+
+/** Die Teile einer Reihe in ihren Abschnitten, für Reihenseite und Seitenleiste. */
+interface Props { r: Reihe; stand: Awaited<ReturnType<typeof teilstaende>>; ebene?: 'h2' | 'h3' }
+const { r, stand, ebene: Titel = 'h2' } = Astro.props;
+const alle = teile(r);
+const fassungen = (...f: [string, Artikel?][]) => f.flatMap(([name, a]) => (a ? [{ name, link: artikelLink(a), minuten: lesetext(a).minuten }] : []));
+---
+{r.gruppen.map((g) => (
+  <section>
+    <Titel class="gruppe">{g.titel}</Titel>
+    <ul class="teile">
+      {g.teile.map((t) => {
+        const s = stand.get(t.topic)!;
+        return (
+          <li data-geplant={s.kurz || s.lang ? undefined : ''}>
+            <span class="nr">{alle.indexOf(t) + 1}</span>
+            <div><strong>{s.link ? <a href={s.link}>{t.titel}</a> : t.titel}</strong><p>{t.text}</p></div>
+            <span class="wann">{t.zeit}</span>
+            <span class="fassungen-da">
+              {fassungen(['Kurz', s.kurz], ['Lang', s.lang]).map((f) => <a href={f.link}>{f.name} {f.minuten} Min.</a>)}
+              {!s.kurz && !s.lang && 'geplant'}
+            </span>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+))}

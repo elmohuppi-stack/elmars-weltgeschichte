@@ -1,8 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import Wirkung from './Wirkung.astro';
-import { rubrik, teile, teilstaende, type Reihe } from '../lib/religionen';
-import { artikelLink } from '../lib/artikel';
+import Teileliste from './Teileliste.astro';
+import { reiheLink, rubrik, teile, teilstaende, type Reihe } from '../lib/religionen';
 import '../styles/religionen.css';
 
 interface Props { r: Reihe }
@@ -21,28 +21,13 @@ const erschienen = alle.filter((t) => stand.get(t.topic)!.kurz || stand.get(t.to
   </div></div>
 
   <div class="innen">
-    {r.gruppen.map((g) => (
-      <section>
-        <h2>{g.titel}</h2>
-        <ul class="teile">
-          {g.teile.map((t) => {
-            const s = stand.get(t.topic)!;
-            return (
-              <li data-geplant={s.kurz || s.lang ? undefined : ''}>
-                <span class="nr">{alle.indexOf(t) + 1}</span>
-                <div><strong>{s.link ? <a href={s.link}>{t.titel}</a> : t.titel}</strong><p>{t.text}</p></div>
-                <span class="wann">{t.zeit}</span>
-                <span class="fassungen-da">
-                  {s.kurz && <a href={artikelLink(s.kurz)}>Kurz</a>}
-                  {s.lang && <a href={artikelLink(s.lang)}>Lang</a>}
-                  {!s.kurz && !s.lang && 'geplant'}
-                </span>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-    ))}
+    {R.reihen.length > 1 && (
+      <nav class="reihenwechsel" aria-label="Andere Reihen">
+        <a href={`/${R.slug}/`}>Alle Reihen</a>
+        {[...R.reihen].sort((x, y) => x.titel.localeCompare(y.titel, 'de')).map((x) => <a href={reiheLink(x)} aria-current={x === r ? 'page' : undefined}>{x.titel}</a>)}
+      </nav>
+    )}
+    <Teileliste r={r} stand={stand} />
     <section>
       <h2>{r.wirkungTitel}</h2>
       <Wirkung slugs={r.wirkung} />

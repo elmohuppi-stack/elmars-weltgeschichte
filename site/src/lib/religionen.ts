@@ -2,6 +2,7 @@
  * Rubriken „Religionen“, „Kulturen“ und „Debatten“: Reihen als Leseweg. Die Artikel liegen weiter in ihrer
  * Epoche oder unter content/querschnitt/; zur Reihe gehören sie über ihre `topic`-ID.
  */
+import type { REGIONEN } from './struktur';
 import { alleFamilien, artikelLink, istFertig, istKurzfassung, type Artikel } from './artikel';
 
 export interface Teil { topic: string; titel: string; zeit: string; text: string }
@@ -14,11 +15,21 @@ export interface Reihe {
   wirkung: string[];
   /** Weitere vorhandene Artikel, die nur die Rubrikseite nennt. */
   auch?: string[];
+  /** Zeitspanne der ganzen Reihe auf der Rubrikseite; `von` ordnet nach Alter (negativ = v. Chr.). */
+  zeit?: string; von?: number;
+  /** Titelbild der Karte auf der Rubrikseite: eine Abbildung aus einem Artikel der Reihe. */
+  bild?: string;
+  /** Sichtbarer Ausschnitt (CSS object-position), falls die Mitte nicht passt. */
+  ausschnitt?: string;
+  /** Filter auf der Rubrikseite. */
+  region?: (typeof REGIONEN)[number];
 }
 
 export const REIHEN: Reihe[] = [
   {
     slug: 'christentum', titel: 'Christentum', leittitel: 'Vom Wanderprediger zur Weltreligion',
+    zeit: '63 v. Chr. – heute', von: -63,
+    bild: '/bilder/welt-jesu-tempelmodell.jpg',
     wirkungTitel: 'Was das Christentum bewirkt hat',
     text: 'Wie aus einer kleinen jüdischen Bewegung eine Religion mit vielen Kirchen auf allen Kontinenten wurde.',
     gruppen: [
@@ -43,6 +54,8 @@ export const REIHEN: Reihe[] = [
   },
   {
     slug: 'islam', titel: 'Islam', leittitel: 'Vom Propheten zur Weltreligion',
+    zeit: '300 – heute', von: 300,
+    bild: '/bilder/mohammed-koranblatt.jpg',
     wirkungTitel: 'Was der Islam bewirkt hat',
     text: 'Wie aus der Verkündigung Mohammeds eine Weltreligion, eine politische Ordnung und eine Zivilisation wurde.',
     gruppen: [
@@ -66,6 +79,8 @@ export const REIHEN: Reihe[] = [
   },
   {
     slug: 'judentum', titel: 'Judentum', leittitel: 'Ein Volk und sein Buch',
+    zeit: 'um 1200 v. Chr. – heute', von: -1200,
+    bild: '/bilder/israel-und-juda-tel-dan.jpg',
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Wie ein Volk es selbst blieb, als sich fast alles änderte, worauf es stand: Land, Tempel, Sprache, Lebensweise.',
     gruppen: [
@@ -99,6 +114,8 @@ export const SPAETER = [
 export const KULTUREN: Reihe[] = [
   {
     slug: 'indien', titel: 'Indien', leittitel: 'Der vielstimmige Subkontinent',
+    zeit: '2600 v. Chr. – heute', von: -2600,
+    region: 'Asien',
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Was Indien der Welt gegeben hat und wie etwas so Vielfältiges zusammenhält.',
     gruppen: [
@@ -125,6 +142,8 @@ export const KULTUREN: Reihe[] = [
   },
   {
     slug: 'deutschland', titel: 'Deutschland', leittitel: 'Viele Länder, viele Antworten',
+    zeit: '800 – heute', von: 800,
+    region: 'Europa', bild: '/bilder/deutschland-mittelalter-karl.jpg', ausschnitt: '50% 25%',
     wirkungTitel: 'Der weitere europäische Rahmen',
     text: 'Was dieses Deutschland sein sollte, wer das jeweils anders sah und wie man heute darüber urteilen kann.',
     gruppen: [
@@ -143,6 +162,8 @@ export const KULTUREN: Reihe[] = [
   },
   {
     slug: 'china', titel: 'China', leittitel: 'Reich, Menschen, Welt',
+    zeit: '8000 v. Chr. – heute', von: -8000,
+    region: 'Asien', bild: '/bilder/china-terrakotta.jpg',
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Wie China regiert, gedacht und gelebt hat und warum es heute so viel zuwege bringt, mit welchem Preis.',
     gruppen: [
@@ -173,6 +194,8 @@ export const KULTUREN: Reihe[] = [
   },
   {
     slug: 'amerika', titel: 'Amerika', leittitel: 'Viele Welten, eine Eroberung',
+    zeit: 'von den ersten Menschen bis heute', von: -19000,
+    region: 'Amerika', bild: '/bilder/amerika-olmekenkopf.jpg',
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Was in Amerika entstanden war, wie Europa es eroberte, wer widerstand und was daraus wurde.',
     gruppen: [
@@ -201,6 +224,8 @@ export const KULTUREN: Reihe[] = [
   },
   {
     slug: 'asien', titel: 'Asien', leittitel: 'Reiche und Eroberer',
+    zeit: '200 v. Chr. – heute', von: -200,
+    region: 'Asien', bild: '/bilder/steppe-kultegin.jpg', ausschnitt: '50% 35%',
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Wer in Asien wen eroberte, wie die Beherrschten lebten und welche Grenzen davon geblieben sind.',
     gruppen: [
@@ -229,6 +254,8 @@ export const KULTUREN: Reihe[] = [
   },
   {
     slug: 'naher-osten', titel: 'Naher Osten', leittitel: 'Reiche, Glauben, Grenzen',
+    zeit: '4000 v. Chr. – heute', von: -4000,
+    region: 'Vorderer Orient', bild: '/bilder/arabien-vor-dem-islam-marib.jpg',
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Wer zwischen Nil und Iran herrschte, womit er das zusammenhielt und was davon blieb.',
     gruppen: [
