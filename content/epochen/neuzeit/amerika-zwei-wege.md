@@ -145,6 +145,6 @@ Humboldt hätte den Reichtum Mexikos nicht als Garantie gelesen. Die Ungleichhei
 
 # Prüfpunkte
 
-- Die Einkommensverhältnisse nach Maddison stammen aus der Erinnerung an seine Tabellen, nicht aus erneuter Prüfung; neuere Schätzungen weichen ab.
+- Maddisons Schätzungen: 1700 (Gleichstand) und 1820 sind per Suche abgeglichen, der Abstand für 1913 nur ungefähr. Neuere Berechnungen der Maddison-Datenbank weichen ab.
 - Aufsätze und Bücher wurden nicht vollständig gelesen; Thesen nach Zusammenfassungen und allgemeinem Forschungsstand.
 - Humboldts Urteil ist sinngemäß wiedergegeben, kein wörtliches Zitat.
