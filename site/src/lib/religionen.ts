@@ -227,6 +227,50 @@ export const KULTUREN: Reihe[] = [
     ],
     wirkung: ['die-welt-vor-dem-westen-1200-1500', 'der-westen-erobert-die-welt-1750-1914', 'die-moderne-welt-seit-1945'],
   },
+  {
+    slug: 'naher-osten', titel: 'Naher Osten', leittitel: 'Reiche, Glauben, Grenzen',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wer zwischen Nil und Iran herrschte, womit er das zusammenhielt und was davon blieb.',
+    gruppen: [
+      { titel: 'Die ersten Städte und Reiche', teile: [
+        { topic: 'mesopotamien-staedte', titel: 'Zwischen Euphrat und Tigris', zeit: '4000–2000 v. Chr.', text: 'Uruk, Keilschrift, Ur und Akkad: wie Städte, Schrift und das erste große Reich entstanden.' },
+        { topic: 'babylon-assyrien', titel: 'Babylon und Assur', zeit: '2000–539 v. Chr.', text: 'Hammurabis Recht, Assyriens Heer und das Babylon Nebukadnezars.' },
+        { topic: 'bronzezeit-maechte', titel: 'Die Welt der großen Könige', zeit: '1500–700 v. Chr.', text: 'Ägypten, Hethiter, Kadesch und der Zusammenbruch um 1200.' },
+        { topic: 'perserreich', titel: 'Persien, das Reich der vielen Völker', zeit: '550–330 v. Chr.', text: 'Kyros, Dareios, Straßen und Satrapen: wie man viele Völker regiert.' },
+      ] },
+      { titel: 'Zwischen West und Ost', teile: [
+        { topic: 'hellenismus-parther', titel: 'Griechen, Parther, Karawanen', zeit: '330 v. Chr. – 224', text: 'Alexanders Erben, das Partherreich, Petra und Palmyra.' },
+        { topic: 'rom-und-sassaniden', titel: 'Rom gegen Persien', zeit: '224–630', text: 'Vierhundert Jahre Ringen zweier Großmächte und die Menschen dazwischen.' },
+        { topic: 'arabien-vor-dem-islam', titel: 'Arabien am Rand zweier Weltreiche', zeit: '300–610', text: 'Stämme, Handel und viele Götter zwischen Byzanz und Persien.' },
+      ] },
+      { titel: 'Kalifen, Kreuzfahrer, Sultane', teile: [
+        { topic: 'kalifen-und-eroberer', titel: 'Nachfolger und Eroberer', zeit: '632–750', text: 'Kalifen, Eroberungen, Bürgerkriege, Sunniten und Schiiten.' },
+        { topic: 'islamische-weltzivilisation', titel: 'Eine Weltzivilisation', zeit: '750–1500', text: 'Städte, Wissen und Handel von Spanien bis Südostasien.' },
+        { topic: 'kreuzfahrer-mamluken', titel: 'Kreuzfahrer, Türken, Mamluken', zeit: '1050–1517', text: 'Seldschuken, Kreuzfahrerstaaten, Saladin und die Sklavensoldaten von Kairo.' },
+        { topic: 'osmanen-safawiden-moguln', titel: 'Osmanen, Safawiden, Moguln', zeit: '1450–1800', text: 'Drei Reiche, drei Modelle von Herrschaft und Religion.' },
+      ] },
+      { titel: 'Europa und das Ende der Reiche', teile: [
+        { topic: 'nahost-reformen', titel: 'Reform auf Kredit', zeit: '1798–1914', text: 'Napoleon, Muhammad Ali, Tanzimat und der Suezkanal: Erneuerung und Abhängigkeit.' },
+        { topic: 'osmanisches-ende', titel: 'Krieg, Völkermord, neue Grenzen', zeit: '1914–1923', text: 'Das Ende des Osmanischen Reiches und wer dafür bezahlte.' },
+        { topic: 'nahost-mandate', titel: 'Unter Mandat und neuen Königen', zeit: '1920–1946', text: 'Irak, Syrien, Libanon, Jordanien und der Aufstieg der Saud.' },
+      ] },
+      { titel: 'Israel und Palästina', teile: [
+        { topic: 'zionismus-und-staatsgruendung', titel: 'Zionismus und Staatsgründung', zeit: '1880–1949', text: 'Eine umstrittene Idee, das Mandat, Israel und die Nakba.' },
+        { topic: 'israel-und-diaspora', titel: 'Israel und die Diaspora', zeit: '1949 – heute', text: 'Staat, Konflikt und die Gemeinschaften in aller Welt.' },
+        { topic: 'palaestinenser', titel: 'Die Palästinenser', zeit: '1917 – heute', text: 'Von der Mandatszeit über die Nakba bis Gaza.' },
+      ] },
+      { titel: 'Staaten, Öl, Gegenwart', teile: [
+        { topic: 'tuerkei-republik', titel: 'Die Türkei', zeit: '1923 – heute', text: 'Atatürk, Generäle, Erdoğan: eine Nation von oben.' },
+        { topic: 'iran-moderne', titel: 'Iran', zeit: '1905 – heute', text: 'Verfassung, Schah, Revolution und Gottesstaat.' },
+        { topic: 'arabischer-nationalismus', titel: 'Nasser, Baath und die Generäle', zeit: '1945–2000', text: 'Der Traum von der arabischen Einheit und die Macht der Offiziere.' },
+        { topic: 'oel-und-golf', titel: 'Öl und die Throne am Golf', zeit: '1908 – heute', text: 'Konzessionen, OPEC, Golfmonarchien und Arbeiter aus aller Welt.' },
+        { topic: 'kurden', titel: 'Die Kurden', zeit: '1514 – heute', text: 'Ein Volk, vier Staaten und kein eigener.' },
+        { topic: 'nahost-kriege-aufstaende', titel: 'Zerbrochene Staaten', zeit: '2003 – heute', text: 'Irak, Arabischer Frühling, Syrien, Libanon und Jemen.' },
+        { topic: 'nahost-bilanz', titel: 'Warum so zerrissen, und was nun?', zeit: 'heute', text: 'Grenzen, Religion, Öl und Einmischung auf dem Prüfstand.' },
+      ] },
+    ],
+    wirkung: ['handel-und-macht', 'islam-und-europa', 'wie-reiche-enden', 'vom-fruehen-menschen-zu-zivilisationen'],
+  },
 ];
 
 export const DENKEN: Reihe[] = [
