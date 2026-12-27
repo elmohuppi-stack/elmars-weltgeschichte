@@ -199,6 +199,34 @@ export const KULTUREN: Reihe[] = [
     ],
     wirkung: ['eine-welt-wird-verbunden-1450-1750', 'handel-und-macht', 'usa'],
   },
+  {
+    slug: 'asien', titel: 'Asien', leittitel: 'Reiche und Eroberer',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wer in Asien wen eroberte, wie die Beherrschten lebten und welche Grenzen davon geblieben sind.',
+    gruppen: [
+      { titel: 'Reiche der Steppe und des Südens', teile: [
+        { topic: 'asien-steppe', titel: 'Steppe und Ackerland', zeit: '200 v. Chr. – 1200', text: 'Xiongnu, Türken, Tibeter, Kitan: warum Reiter immer wieder Reiche erschütterten.' },
+        { topic: 'mongolen', titel: 'Der Sturm der Mongolen', zeit: '1206–1368', text: 'Wie ein kleines Volk von Korea bis Ungarn ausgriff, und was das kostete.' },
+        { topic: 'suedostasien-reiche', titel: 'Angkor, Bagan, Ayutthaya', zeit: '800–1800', text: 'Tempelstädte, Seereiche und Kriege um Menschen: die Mächte des Südostens.' },
+        { topic: 'vietnam', titel: 'Vietnam', zeit: '111 v. Chr. – 1860', text: 'Tausend Jahre unter China, dann frei, dann selbst auf dem Weg nach Süden.' },
+      ] },
+      { titel: 'Die großen Landreiche', teile: [
+        { topic: 'qing-eroberung', titel: 'Die Mandschu', zeit: '1616–1800', text: 'Eine Minderheit erobert China und verdoppelt dann das Reich.' },
+        { topic: 'russland-sibirien', titel: 'Vom Ural zum Pazifik', zeit: '1580–1860', text: 'Pelze, Kosaken, Forts: wie Russland Nordasien nahm und wer darin lebte.' },
+        { topic: 'zentralasien', titel: 'Das Große Spiel', zeit: '1730–1924', text: 'Russland und Großbritannien teilen Innerasien, ohne die Menschen zu fragen.' },
+      ] },
+      { titel: 'Europa und Japan', teile: [
+        { topic: 'asien-kolonien', titel: 'Europa greift zu', zeit: '1511–1914', text: 'Von Malakka bis Manila: wie aus Handelsposten Kolonien wurden und Siam frei blieb.' },
+        { topic: 'korea', titel: 'Korea zwischen den Mächten', zeit: '660–1910', text: 'Ein Land behauptet sich tausend Jahre zwischen Größeren und verliert doch.' },
+        { topic: 'japan', titel: 'Japan', zeit: 'bis heute', text: 'Vom abgeschotteten Inselreich zur Weltmacht: Aufstieg, Eroberung, Neuanfang.' },
+        { topic: 'japans-imperium', titel: 'Unter der aufgehenden Sonne', zeit: '1869–1945', text: 'Taiwan, Korea, Mandschukuo, Nanjing: Japans Reich aus Sicht der Beherrschten.' },
+      ] },
+      { titel: 'Folgen', teile: [
+        { topic: 'asien-nach-den-reichen', titel: 'Das Ende der Reiche', zeit: '1945 – heute', text: 'Unabhängigkeit, Teilungen, Kriege und Grenzen, um die noch immer gestritten wird.' },
+      ] },
+    ],
+    wirkung: ['die-welt-vor-dem-westen-1200-1500', 'der-westen-erobert-die-welt-1750-1914', 'die-moderne-welt-seit-1945'],
+  },
 ];
 
 export const DENKEN: Reihe[] = [
