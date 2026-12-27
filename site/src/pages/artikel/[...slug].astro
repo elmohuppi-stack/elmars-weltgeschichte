@@ -24,8 +24,6 @@ export async function getStaticPaths() {
 const { a, f, auch, davor, danach } = Astro.props;
 const lesbar = istLesbar(a);
 const { html, kapitel, minuten } = lesetext(a);
-const audio = (aufnahmen as Record<string, { datei: string; sekunden: number; text: string; kapitel?: number[] }>)[a.id];
-const veraltet = audio && audio.text !== textKennung(a.data.title, a.body ?? '');
 const eigeneSeite = f.link.startsWith('/thema/');
 // Kurze und lange Fassung desselben Blickwinkels: Schalter unter dem Titel.
 const laengen = lesbar && a.data.edition
@@ -62,7 +60,7 @@ const stand = serie && await teilstaende();
       {a.data.edition === 'kurz' && <span hidden data-pagefind-meta="fassung">Kurzfassung</span>}
       <span hidden data-pagefind-filter="epoche">{f.bereich.titel}</span>
 
-      {lesbar && <Vorlesen aufnahme={audio} veraltet={veraltet} />}
+      {lesbar && <Vorlesen aufnahme={(aufnahmen as Record<string, any>)[a.id]} kennung={textKennung(a.data.title, a.body ?? '')} />}
 
       {lesbar ? <div class="text" set:html={html} /> : (
         <div class="hinweis">

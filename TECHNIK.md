@@ -174,18 +174,21 @@ Läuft der Build ohne Fehler durch, klappt er in der Regel auch auf dem Server. 
 
 Artikel mit Aufnahme spielen eine KI-Stimme ab, die übrigen liest die Stimme des Geräts vor. In beiden Fällen wird der gerade gelesene Absatz farblich markiert, und es lässt sich ab jedem Kapitel beginnen; die Steuerung bleibt am unteren Rand sichtbar (`site/src/komponenten/Vorlesen.astro`).
 
-Die Stimme ist „Ryan“ von Qwen3-TTS (0.6B). Sie wird ohne laufende Kosten auf Elmars Server erzeugt, in einem Container, der nur für die Aufträge läuft (höchstens 4 Kerne und 8 GB RAM). Gestartet wird auf Elmars Rechner, nicht beim Deploy, und nur auf seinen Auftrag:
+Die Stimme ist „Ryan“ von Qwen3-TTS (0.6B). Einzelne Artikel haben zusätzlich die „Erzählerin“ (Qwen3-TTS 1.7B, eigens entworfene deutsche Stimme); dort lässt sich im Player zwischen den Aufnahmen und der Stimme des Geräts wählen. Aufnahmen werden ohne laufende Kosten auf Elmars Server erzeugt, in einem Container, der nur für die Aufträge läuft (höchstens 4 Kerne und 8 GB RAM). Gestartet wird auf Elmars Rechner, nicht beim Deploy, und nur auf seinen Auftrag:
 
 ```bash
 cd site && npm run vertonen -- --plan     # was fehlt
 cd site && npm run vertonen               # alles Fehlende beauftragen (oder: -- <slug>)
 cd site && npm run vertonen -- --holen    # fertige Aufnahmen eintragen, Stand anzeigen
+cd site && npm run vertonen -- --stimme=erzaehlerin <slug>   # weitere Stimme zur Auswahl
 ```
 
 1. Beauftragt werden veröffentlichte Artikel ohne aktuelle Aufnahme. Ein Artikel braucht grob eine bis zwei Stunden; der Server rechnet auch weiter, wenn der Rechner aus ist. Nach einem Neustart des Servers `npm run vertonen` erneut ausführen.
 2. Der Text wird in Stücken gesprochen, mit Whisper mitgeschrieben und verglichen (`site/scripts/tts/arbeiter.py`). Gelingt ein Stück nach mehreren Versuchen nicht, entsteht keine Aufnahme; `--holen` zeigt die Meldung. Die Prüfgrenzen nicht lockern.
 3. Die MP3 liegt in `/var/www/weltgeschichte-audio`, nicht im Git. Modelle und fertige Stücke liegen in `/srv/weltgeschichte-tts`; bei geänderten Artikeln werden nur die betroffenen Stücke neu gesprochen.
 4. `--holen` trägt die Aufnahmen in `site/src/daten/audio.json` ein (nie von Hand ändern). Dabei bestimmt es aus Textlänge und Sprechpausen der Stücke, wann welcher Absatz beginnt (`site/scripts/tts/absatzzeiten.mjs`). Passt der Text nicht mehr zur Aufnahme, entfällt die Markierung. Nach `npm run build` committen und pushen, dann erscheint der Player.
+
+Weitere Stimmen stehen in `audio.json` unter `weitere`. Eine neue Stimme braucht einen Eintrag in `STIMMEN` (`site/scripts/tts/arbeiter.py`), einen Namen in `site/src/daten/stimmen.json` und, falls sie entworfen ist, Vorlage und Text in `site/scripts/tts/stimmen/`.
 
 Nötig sind Node ab 22.18, `rsync` und der SSH-Zugang `elmarhepp`.
 

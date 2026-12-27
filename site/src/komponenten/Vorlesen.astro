@@ -1,20 +1,35 @@
 ---
 // Aufnahme mit der KI-Stimme, sonst die kostenlose Vorlesefunktion des Browsers. Beide mit kleiner Steuerung am unteren Rand.
-interface Props { aufnahme?: { datei: string; sekunden: number; kapitel?: number[]; absaetze?: number[] }; veraltet?: boolean }
-const { aufnahme, veraltet } = Astro.props;
+// Gibt es mehrere Aufnahmen, lässt sich die Stimme wählen, auch die des Geräts.
+import stimmen from '../daten/stimmen.json';
+
+interface Aufnahme { stimme: string; datei: string; sekunden: number; text: string; kapitel?: number[]; absaetze?: number[] }
+interface Props { aufnahme?: Aufnahme & { weitere?: Aufnahme[] }; kennung: string }
+const { aufnahme, kennung } = Astro.props;
+const aufnahmen = aufnahme ? [aufnahme, ...(aufnahme.weitere ?? [])].map(({ stimme, datei, sekunden, text, kapitel = [], absaetze = [] }) => {
+  const veraltet = text !== kennung;
+  return {
+    stimme, datei, kapitel, absaetze: veraltet ? [] : absaetze,
+    hinweis: `${Math.max(1, Math.round(sekunden / 60))} Min., gelesen von einer KI-Stimme.${veraltet ? ' Der Text wurde seit der Aufnahme geändert.' : ''}`,
+  };
+}) : [];
+const auswahl = aufnahmen.length > 1;
+const GERAET = 'Gelesen von der Stimme deines Geräts. Bei jeder Kapitelüberschrift kannst du auch erst dort beginnen.';
 ---
-<div class="vorlesen" id={aufnahme && 'anhoeren'} data-pagefind-ignore data-kapitel={aufnahme && JSON.stringify(aufnahme.kapitel ?? [])} data-absaetze={aufnahme && !veraltet && JSON.stringify(aufnahme.absaetze ?? [])} hidden={!aufnahme}>
+<div class="vorlesen" id={aufnahme && 'anhoeren'} data-pagefind-ignore data-aufnahmen={JSON.stringify(aufnahmen)} data-geraet={GERAET} hidden={!aufnahme}>
   <p><button type="button" data-vorlesen="alles">{aufnahme ? '▶ Ganzen Artikel anhören' : '▶ Ganzen Artikel vorlesen'}</button></p>
-  <p class="hinweistext" role="status">
-    {aufnahme
-      ? `${Math.max(1, Math.round(aufnahme.sekunden / 60))} Min., gelesen von einer KI-Stimme.${veraltet ? ' Der Text wurde seit der Aufnahme geändert.' : ''}`
-      : 'Gelesen von der Stimme deines Geräts. Bei jeder Kapitelüberschrift kannst du auch erst dort beginnen.'}
-  </p>
+  {auswahl && (
+    <fieldset class="stimmen">
+      <legend>Stimme</legend>
+      {aufnahmen.map((a, i) => <label><input type="radio" name="stimme" value={a.stimme} checked={i === 0} /> {(stimmen as Record<string, string>)[a.stimme]}</label>)}
+      <label hidden><input type="radio" name="stimme" value="geraet" /> Dein Gerät<span data-vorlesen="geraetename"></span></label>
+    </fieldset>
+  )}
+  <p class="hinweistext" role="status">{aufnahmen[0]?.hinweis ?? GERAET}</p>
   <div class="leiste" role="group" aria-label="Vorlesen steuern" hidden>
     <span data-vorlesen="kapitel"></span>
-    {aufnahme
-      ? <audio controls preload="none" src={`/audio/${aufnahme.datei}`}></audio>
-      : <button type="button" data-vorlesen="halt">Pause</button>}
+    {aufnahme && <audio controls preload="none" src={`/audio/${aufnahme.datei}`}></audio>}
+    {(!aufnahme || auswahl) && <button type="button" data-vorlesen="halt" hidden={!!aufnahme}>Pause</button>}
     <button type="button" data-vorlesen="ende">Beenden</button>
   </div>
 </div>
@@ -22,153 +37,220 @@ const { aufnahme, veraltet } = Astro.props;
 <script>
   import aussprache from '../../aussprache.json';
 
+  interface Aufnahme { stimme: string; datei: string; kapitel: number[]; absaetze: number[]; hinweis: string }
+  /** Liest ab einem Absatz vor, ohne Angabe von vorn. */
+  interface Leser { lies(ab?: HTMLElement): void; beende(): void; kann(ab: HTMLElement): boolean; laeuft(): boolean }
+
   const box = document.querySelector<HTMLElement>('.vorlesen');
   const text = document.querySelector<HTMLElement>('.text');
-  const element = <T extends HTMLElement>(n: string) => box!.querySelector<T>(`[data-vorlesen="${n}"]`)!;
-  // Kapitel, die vorgelesen werden; die Quellen am Ende bleiben stumm (wie in lib/sprechtext.ts).
-  const STUMM = /^(Quellen|Literatur|Anmerkungen|Weiterführende)/i;
-  const ueberschriften = [...(text?.querySelectorAll<HTMLElement>('h2') ?? [])]
-    .filter((h) => !STUMM.test(h.textContent!.trim()));
-  const namen = ueberschriften.map((h) => h.textContent!.trim());
+  if (box && text) richteEin(box, text);
 
-  function leiste(offen: boolean) {
-    box!.querySelector<HTMLElement>('.leiste')!.hidden = !offen;
-    document.body.classList.toggle('mit-leiste', offen);
-  }
-  function knopf(nach: HTMLElement, beschriftung: string, tu: () => void) {
-    const k = Object.assign(document.createElement('button'), { type: 'button', className: 'ab-hier', textContent: beschriftung });
-    k.addEventListener('click', tu);
-    nach.after(k);
-  }
-
-  /** Absätze in Lesereihenfolge; Tabellen, Bilder und die Quellen am Ende bleiben stumm (wie in lib/sprechtext.ts). */
-  function gelesenes(): HTMLElement[] {
-    const alle = [...text!.querySelectorAll<HTMLElement>('h2, h3, h4, p, li')]
-      .filter((el) => el.textContent!.trim() && !el.parentElement!.closest('li')); // Unterpunkte gehören zum Listenpunkt
-    const quellen = alle.findIndex((el) => el.matches('h2') && STUMM.test(el.textContent!.trim()));
-    return quellen < 0 ? alle : alle.slice(0, quellen);
-  }
-
-  let markiert: HTMLElement | undefined;
-  function markiere(el?: HTMLElement) {
-    if (el === markiert) return;
-    markiert?.classList.remove('wird-gelesen');
-    markiert = el;
-    el?.classList.add('wird-gelesen');
-    el?.scrollIntoView({ block: 'center', behavior: 'smooth' });
-  }
-
-  if (box && text && box.dataset.kapitel !== undefined) {
-    const audio = box.querySelector('audio')!;
-    const marken: number[] = JSON.parse(box.dataset.kapitel);
-    // Zeit 0 gehört dem Titel, der über dem Text steht. Passt die Anzahl nicht, lieber gar nicht markieren als falsch.
-    const zeiten: number[] = JSON.parse(box.dataset.absaetze ?? '[]');
-    const absaetze = gelesenes();
-    const markierbar = zeiten.length === absaetze.length + 1;
-    const spiele = (ab: number) => {
-      leiste(true);
-      // Vor dem ersten Laden nimmt der Browser die Stelle entgegen und springt dorthin, sobald er kann.
-      audio.currentTime = ab;
-      audio.play().catch(() => {});
-    };
-    element('alles').addEventListener('click', () => spiele(0));
-    element('ende').addEventListener('click', () => { audio.pause(); audio.currentTime = 0; markiere(); leiste(false); });
-    audio.addEventListener('ended', () => markiere());
-    audio.addEventListener('timeupdate', () => {
-      if (box.querySelector<HTMLElement>('.leiste')!.hidden || audio.ended) return; // nach „Beenden“ kommt noch ein Ereignis
-      if (markierbar) markiere(absaetze[zeiten.findLastIndex((z) => z <= audio.currentTime + 0.2) - 1]);
-      const nr = marken.findLastIndex((m) => m <= audio.currentTime + 0.5);
-      element('kapitel').textContent = namen[nr] ?? '';
-    });
-    // Ältere Aufnahmen kennen ihre Kapitel nicht.
-    if (marken.length === ueberschriften.length) ueberschriften.forEach((h, i) => knopf(h, '▶ Ab hier anhören', () => spiele(marken[i])));
-  } else if (box && text && 'speechSynthesis' in window) {
-    const sprecher = window.speechSynthesis;
-    const [alles, halt, ende] = [element('alles'), element('halt'), element('ende')];
+  function richteEin(box: HTMLElement, text: HTMLElement) {
+    const element = <T extends HTMLElement>(n: string) => box.querySelector<T>(`[data-vorlesen="${n}"]`)!;
     const hinweis = box.querySelector<HTMLElement>('.hinweistext')!;
-    const erklaerung = hinweis.textContent!;
+    const aufnahmen: Aufnahme[] = JSON.parse(box.dataset.aufnahmen!);
 
-    const sprechbar = (s: string) => Object.entries(aussprache as Record<string, string>)
-      .reduce((t, [kurz, lang]) => t.replaceAll(kurz, lang), s).replace(/\[\^?\d+\]/g, '');
-    /** Kurze Häppchen: manche Browser brechen lange Ansagen mittendrin ab. */
-    const haeppchen = (s: string) => (s.match(/[^.!?…;:]+[.!?…;:]*["“”«»)]*\s*/g) ?? [s])
-      .reduce<string[]>((l, satz) => {
-        if (l.length && l.at(-1)!.length + satz.length < 180) l[l.length - 1] += satz; else l.push(satz);
-        return l;
-      }, []);
+    // Absätze in Lesereihenfolge; Tabellen, Bilder und die Quellen am Ende bleiben stumm (wie in lib/sprechtext.ts).
+    const alle = [...text.querySelectorAll<HTMLElement>('h2, h3, h4, p, li')]
+      .filter((el) => el.textContent!.trim() && !el.parentElement!.closest('li')); // Unterpunkte gehören zum Listenpunkt
+    const quellen = alle.findIndex((el) => el.matches('h2') && /^(Quellen|Literatur|Anmerkungen|Weiterführende)/i.test(el.textContent!.trim()));
+    const absaetze = quellen < 0 ? alle : alle.slice(0, quellen);
+    const ueberschriften = absaetze.filter((el) => el.matches('h2'));
+    const namen = new Map(ueberschriften.map((h) => [h, h.textContent!.trim()]));
 
-    const teile: { el: HTMLElement; satz: string }[] = [];
-    const start = new Map<HTMLElement, number>();
-    for (const el of gelesenes()) {
-      if (el.matches('h2')) start.set(el, teile.length);
-      for (const satz of haeppchen(sprechbar(el.textContent!.trim()))) if (satz.trim()) teile.push({ el, satz });
+    function leiste(offen: boolean) {
+      box.querySelector<HTMLElement>('.leiste')!.hidden = !offen;
+      document.body.classList.toggle('mit-leiste', offen);
+    }
+    const zeigeKapitel = (h?: HTMLElement) => { element('kapitel').textContent = (h && namen.get(h)) ?? ''; };
+
+    let markiert: HTMLElement | undefined;
+    function markiere(el?: HTMLElement) {
+      if (el === markiert) return;
+      markiert?.classList.remove('wird-gelesen');
+      markiert = el;
+      el?.classList.add('wird-gelesen');
+      el?.scrollIntoView({ block: 'center', behavior: 'smooth' });
     }
 
-    let stimme: SpeechSynthesisVoice | undefined;
-    let stelle = 0;
-    let lauf = 0;
-    let stumme = 0;
-
-    function zustand(z: 'still' | 'laeuft' | 'pause') {
-      leiste(z !== 'still');
-      halt.textContent = z === 'pause' ? '▶ Weiter' : 'Pause';
-    }
-
-    function sprich(nr: number) {
-      if (nr !== lauf) return;
-      const teil = teile[stelle];
-      if (!teil) return beenden();
-      const ansage = new SpeechSynthesisUtterance(teil.satz);
-      ansage.lang = 'de-DE';
-      ansage.voice = stimme ?? null;
-      let begonnen = false;
-      const seit = performance.now();
-      ansage.onstart = () => (begonnen = true);
-      ansage.onend = () => {
-        if (nr !== lauf) return;
-        // Ohne Tonausgabe melden manche Browser jeden Satz sofort als fertig und rasen durch den Artikel.
-        stumme = !begonnen && performance.now() - seit < 100 ? stumme + 1 : 0;
-        if (stumme >= 3) return scheitern();
-        stelle++;
-        sprich(nr);
+    function aufnahmeLeser(aufnahme: Aufnahme): Leser {
+      const audio = box.querySelector('audio')!;
+      const adresse = `/audio/${aufnahme.datei}`;
+      const { kapitel, absaetze: zeiten } = aufnahme;
+      // Zeit 0 gehört dem Titel, der über dem Text steht. Passt die Anzahl nicht, lieber gar nicht markieren als falsch.
+      const markierbar = zeiten.length === absaetze.length + 1;
+      const beginn = (el: HTMLElement): number | undefined => {
+        if (markierbar) return zeiten[absaetze.indexOf(el) + 1];
+        // Ältere Aufnahmen kennen ihre Kapitel nicht.
+        return kapitel.length === ueberschriften.length ? kapitel[ueberschriften.indexOf(el)] : undefined;
       };
-      ansage.onerror = () => { if (nr === lauf) scheitern(); };
-      markiere(teil.el);
-      element('kapitel').textContent = namen[[...start.values()].findLastIndex((ab) => ab <= stelle)] ?? '';
-      sprecher.speak(ansage);
+      let aktiv = false;
+      audio.addEventListener('timeupdate', () => {
+        if (!aktiv || audio.ended) return; // nach „Beenden“ kommt noch ein Ereignis
+        if (markierbar) markiere(absaetze[zeiten.findLastIndex((z) => z <= audio.currentTime + 0.2) - 1]);
+        zeigeKapitel(ueberschriften[kapitel.findLastIndex((z) => z <= audio.currentTime + 0.5)]);
+      });
+      audio.addEventListener('ended', () => { if (aktiv) markiere(); });
+      return {
+        lies(ab) {
+          aktiv = true;
+          if (audio.getAttribute('src') !== adresse) audio.src = adresse;
+          audio.hidden = false;
+          leiste(true);
+          // Vor dem ersten Laden nimmt der Browser die Stelle entgegen und springt dorthin, sobald er kann.
+          audio.currentTime = (ab && beginn(ab)) ?? 0;
+          audio.play().catch(() => {});
+        },
+        beende() {
+          aktiv = false;
+          audio.pause();
+          audio.currentTime = 0;
+          audio.hidden = true;
+          markiere();
+          leiste(false);
+        },
+        kann: (el) => beginn(el) !== undefined,
+        laeuft: () => aktiv && !audio.paused,
+      };
     }
 
-    function lies(ab: number) {
-      const nr = ++lauf;
-      sprecher.cancel();
-      stelle = ab;
-      stumme = 0;
-      hinweis.textContent = erklaerung;
-      zustand('laeuft');
-      sprich(nr);
+    function geraeteLeser(): Leser & { stimme?: SpeechSynthesisVoice } {
+      const sprecher = window.speechSynthesis;
+      const halt = element('halt');
+      const sprechbar = (s: string) => Object.entries(aussprache as Record<string, string>)
+        .reduce((t, [kurz, lang]) => t.replaceAll(kurz, lang), s).replace(/\[\^?\d+\]/g, '');
+      /** Kurze Häppchen: manche Browser brechen lange Ansagen mittendrin ab. */
+      const haeppchen = (s: string) => (s.match(/[^.!?…;:]+[.!?…;:]*["“”«»)]*\s*/g) ?? [s])
+        .reduce<string[]>((l, satz) => {
+          if (l.length && l.at(-1)!.length + satz.length < 180) l[l.length - 1] += satz; else l.push(satz);
+          return l;
+        }, []);
+      const teile = absaetze.flatMap((el) => haeppchen(sprechbar(el.textContent!.trim())).filter((s) => s.trim()).map((satz) => ({ el, satz })));
+
+      let stelle = 0;
+      let lauf = 0;
+      let stumme = 0;
+
+      function zustand(z: 'still' | 'laeuft' | 'pause') {
+        leiste(z !== 'still');
+        halt.hidden = z === 'still';
+        halt.textContent = z === 'pause' ? '▶ Weiter' : 'Pause';
+      }
+
+      function sprich(nr: number) {
+        if (nr !== lauf) return;
+        const teil = teile[stelle];
+        if (!teil) return leser.beende();
+        const ansage = new SpeechSynthesisUtterance(teil.satz);
+        ansage.lang = 'de-DE';
+        ansage.voice = leser.stimme ?? null;
+        let begonnen = false;
+        const seit = performance.now();
+        ansage.onstart = () => (begonnen = true);
+        ansage.onend = () => {
+          if (nr !== lauf) return;
+          // Ohne Tonausgabe melden manche Browser jeden Satz sofort als fertig und rasen durch den Artikel.
+          stumme = !begonnen && performance.now() - seit < 100 ? stumme + 1 : 0;
+          if (stumme >= 3) return scheitern();
+          stelle++;
+          sprich(nr);
+        };
+        ansage.onerror = () => { if (nr === lauf) scheitern(); };
+        markiere(teil.el);
+        zeigeKapitel(ueberschriften.findLast((h) => absaetze.indexOf(h) <= absaetze.indexOf(teil.el)));
+        sprecher.speak(ansage);
+      }
+
+      function abStelle(ab: number) {
+        const nr = ++lauf;
+        sprecher.cancel();
+        stelle = ab;
+        stumme = 0;
+        hinweis.textContent = box.dataset.geraet!;
+        zustand('laeuft');
+        sprich(nr);
+      }
+      // Pause heißt abbrechen und beim selben Satz neu ansetzen: pause() ist in manchen Browsern unzuverlässig.
+      function pause() { lauf++; sprecher.cancel(); zustand('pause'); }
+      function scheitern() { leser.beende(); hinweis.textContent = 'Vorlesen klappt in diesem Browser gerade nicht.'; }
+
+      halt.addEventListener('click', () => (halt.textContent === 'Pause' ? pause() : abStelle(stelle)));
+      addEventListener('pagehide', () => sprecher.cancel());
+
+      const leser: Leser & { stimme?: SpeechSynthesisVoice } = {
+        lies: (ab) => abStelle(ab ? Math.max(0, teile.findIndex((t) => t.el === ab)) : 0),
+        beende() { lauf++; sprecher.cancel(); stelle = 0; markiere(); zustand('still'); },
+        kann: () => true,
+        laeuft: () => !halt.hidden && halt.textContent === 'Pause',
+      };
+      return leser;
     }
-    // Pause heißt abbrechen und beim selben Satz neu ansetzen: pause() ist in manchen Browsern unzuverlässig.
-    function pause() { lauf++; sprecher.cancel(); zustand('pause'); }
-    function beenden() { lauf++; sprecher.cancel(); stelle = 0; markiere(); zustand('still'); }
 
-    function scheitern() { beenden(); hinweis.textContent = 'Vorlesen klappt in diesem Browser gerade nicht.'; }
+    const leser = new Map<string, Leser>(aufnahmen.map((a) => [a.stimme, aufnahmeLeser(a)]));
+    let aktuell: Leser | undefined = leser.get(aufnahmen[0]?.stimme);
+    const knoepfe: { knopf: HTMLButtonElement; h: HTMLElement }[] = [];
 
-    alles.addEventListener('click', () => lies(0));
-    halt.addEventListener('click', () => (halt.textContent === 'Pause' ? pause() : lies(stelle)));
-    ende.addEventListener('click', beenden);
-    addEventListener('pagehide', () => sprecher.cancel());
+    function waehle(name: string) {
+      const neu = leser.get(name);
+      if (!neu || neu === aktuell) return;
+      // Beim Wechsel mitten im Artikel liest die neue Stimme denselben Absatz weiter.
+      const [lief, stelle] = [aktuell?.laeuft(), markiert];
+      aktuell?.beende();
+      aktuell = neu;
+      hinweis.textContent = aufnahmen.find((a) => a.stimme === name)?.hinweis ?? box.dataset.geraet!;
+      for (const { knopf, h } of knoepfe) knopf.hidden = !neu.kann(h);
+      if (lief) neu.lies(stelle);
+    }
 
-    function bereit() {
-      const deutsch = sprecher.getVoices().filter((v) => v.lang.toLowerCase().startsWith('de'));
-      if (!deutsch.length || !box!.hidden) return;
-      stimme = deutsch.find((v) => /premium|enhanced|erweitert|natural|google/i.test(v.name)) ?? deutsch.find((v) => v.default) ?? deutsch[0];
-      box!.hidden = false;
-      for (const [titel, ab] of start) {
-        if (ab === 0) continue; // dafür gibt es den Knopf ganz oben
-        knopf(titel, '▶ Ab hier vorlesen', () => lies(ab));
+    function knoepfeSetzen() {
+      for (const h of ueberschriften) {
+        if (h === absaetze[0]) continue; // dafür gibt es den Knopf ganz oben
+        const knopf = Object.assign(document.createElement('button'), { type: 'button', className: 'ab-hier', textContent: aufnahmen.length ? '▶ Ab hier anhören' : '▶ Ab hier vorlesen' });
+        knopf.hidden = !aktuell!.kann(h);
+        knopf.addEventListener('click', () => aktuell!.lies(h));
+        h.after(knopf);
+        knoepfe.push({ knopf, h });
       }
     }
-    bereit();
-    sprecher.addEventListener('voiceschanged', bereit);
+
+    element('alles').addEventListener('click', () => aktuell?.lies());
+    element('ende').addEventListener('click', () => aktuell?.beende());
+    if (aktuell) knoepfeSetzen();
+
+    const wahl = [...box.querySelectorAll<HTMLInputElement>('input[name="stimme"]')];
+    const MERKER = 'vorlesestimme';
+    for (const w of wahl) w.addEventListener('change', () => {
+      waehle(w.value);
+      try { localStorage.setItem(MERKER, w.value); } catch { /* dann eben nicht gemerkt */ }
+    });
+    function gemerkte() {
+      let name: string | null = null;
+      try { name = localStorage.getItem(MERKER); } catch { /* ohne Speicher gilt die erste Stimme */ }
+      const w = wahl.find((x) => x.value === name && leser.has(x.value));
+      if (w && !w.checked) { w.checked = true; waehle(w.value); }
+    }
+    gemerkte();
+
+    // Die Stimme des Geräts: einzige Möglichkeit ohne Aufnahme, sonst eine zur Auswahl.
+    if ((!aufnahmen.length || wahl.length) && 'speechSynthesis' in window) {
+      const geraet = geraeteLeser();
+      const bereit = () => {
+        const deutsch = speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith('de'));
+        if (!deutsch.length || leser.has('geraet')) return;
+        geraet.stimme = deutsch.find((v) => /premium|enhanced|erweitert|natural|google/i.test(v.name)) ?? deutsch.find((v) => v.default) ?? deutsch[0];
+        leser.set('geraet', geraet);
+        if (wahl.length) {
+          element('geraetename').textContent = ` (${geraet.stimme.name.replace(/\s*\(.*$/, '')})`;
+          wahl.at(-1)!.closest('label')!.hidden = false;
+          gemerkte();
+        } else {
+          aktuell = geraet;
+          box.hidden = false;
+          knoepfeSetzen();
+        }
+      };
+      bereit();
+      speechSynthesis.addEventListener('voiceschanged', bereit);
+    }
   }
 </script>

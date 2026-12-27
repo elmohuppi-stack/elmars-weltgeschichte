@@ -130,6 +130,11 @@ th, td { text-align: left; vertical-align: top; padding: .5rem 1rem .5rem 0; bor
 figure { margin: 1.75rem 0; } figcaption { color: var(--leise); font-size: .92rem; }
 .vorlesen p { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.75rem 0 0; }
 .vorlesen .hinweistext { margin: .5rem 0 1.75rem; color: var(--leise); font-size: .92rem; }
+.stimmen { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; margin: .9rem 0 0; padding: 0; border: 0; font: 1rem/1.5 var(--schau); }
+.stimmen legend { float: left; margin-right: 1.2rem; padding: 0; color: var(--leise); }
+.stimmen label[hidden] { display: none; }
+.stimmen input { accent-color: var(--akzent); }
+.vorlesen .leiste button[hidden], .vorlesen .leiste audio[hidden], .ab-hier[hidden] { display: none; }
 .vorlesen button { font: 650 1rem/1.5 var(--schau); color: var(--text); background: var(--grund); border: 1px solid var(--leise); border-radius: 4px; padding: .5rem 1rem; cursor: pointer; }
 /* Steuerung: kompaktes Kästchen rechts unten, unter der Seitenleiste, neben dem Text */
 .vorlesen .leiste { position: fixed; bottom: 1rem; right: calc(max(0px, (100% - 70rem) / 2) + clamp(1.1rem, 4vw, 2.5rem)); width: 17rem; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .4rem; padding: .5rem .6rem; background: var(--grund); border: 1px solid var(--linie); border-top: 2px solid var(--akzent); border-radius: 8px; box-shadow: 0 4px 16px rgb(0 0 0 / .18); }

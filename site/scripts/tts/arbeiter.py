@@ -1,4 +1,4 @@
-"""Spricht die Aufträge in /w/auftraege nacheinander (Qwen3-TTS, Stimme Ryan) und prüft jedes Stück mit Whisper.
+"""Spricht die Aufträge in /w/auftraege nacheinander (Qwen3-TTS) und prüft jedes Stück mit Whisper.
 
 Läuft im Container auf dem Server, gestartet von scripts/vertonen.mjs.
 Ergebnis: MP3 in /audio und Eintrag in /w/fertig, bei Fehlern eine Meldung in /w/fehler.
@@ -8,7 +8,11 @@ import glob, hashlib, json, os, re, subprocess, wave
 from faster_whisper import WhisperModel
 from huggingface_hub import snapshot_download
 
-MODELL = "/w/m/0.6B-CustomVoice"
+# Die Erzählerin ist mit Qwen3-TTS VoiceDesign entworfen; stimmen/erzaehlerin.wav ist die Vorlage, die das Modell nachspricht.
+STIMMEN = {
+    "ryan": {"modell": "0.6B-CustomVoice", "argumente": ["-s", "ryan"]},
+    "erzaehlerin": {"modell": "1.7B-Base", "argumente": ["--load-voice", "/w/stimmen/erzaehlerin.qvoice", "--icl-only"]},
+}
 RATE = 24000
 VERSUCHE = 5
 MIN_TREUE = 0.9
@@ -16,8 +20,20 @@ MAX_LUECKE = 5  # Wörter am Stück
 
 for o in ("auftraege", "fertig", "fehler", "lager", "m"):
     os.makedirs(f"/w/{o}", exist_ok=True)
-snapshot_download("Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice", local_dir=MODELL)
 pruefer = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8", cpu_threads=4, download_root="/w/m/whisper")
+
+
+def bereite_vor(stimme):
+    """Lädt das Modell und liest eine Vorlage einmal ein, damit das nicht bei jedem Stück nötig ist."""
+    modell = STIMMEN[stimme]["modell"]
+    if not os.path.exists(f"/w/m/{modell}/model.safetensors"):
+        snapshot_download(f"Qwen/Qwen3-TTS-12Hz-{modell}", local_dir=f"/w/m/{modell}")
+    vorlage, fertig = f"/w/stimmen/{stimme}.wav", f"/w/stimmen/{stimme}.qvoice"
+    if os.path.exists(vorlage) and not os.path.exists(fertig):
+        with open(f"/w/stimmen/{stimme}.txt") as f:
+            text = f.read().strip()
+        subprocess.run(["/opt/qwen/qwen_tts", "-d", f"/w/m/{modell}", "-l", "German", "--int8", "-j", "4", "--ref-audio", vorlage,
+                        "--ref-text", text, "--voice-name", stimme, "--save-voice", fertig], check=True, capture_output=True)
 
 
 def worte(s):
@@ -53,15 +69,20 @@ def fehlende_zahlen(soll, ist):
     return [z for z in ziffern(soll) if z not in gehoert]
 
 
-def spreche(t):
+def lagername(stimme, text):
+    """Wie lagername() in scripts/vertonen.mjs."""
+    return hashlib.sha256((text if stimme == "ryan" else f"{stimme}|{text}").encode()).hexdigest()[:20]
+
+
+def spreche(t, stimme):
     """Gibt die WAV-Datei eines geprüften Stücks zurück; fertige Stücke kommen aus dem Lager."""
-    datei = f"/w/lager/{hashlib.sha256(t['text'].encode()).hexdigest()[:20]}.wav"
+    datei = f"/w/lager/{lagername(stimme, t['text'])}.wav"
     if os.path.exists(datei):
         return datei
     bestes, meldung = None, ""
     for versuch in range(VERSUCHE):
         probe = f"{datei}.{versuch}.wav"
-        lauf = subprocess.run(["/opt/qwen/qwen_tts", "-d", MODELL, "-s", "ryan", "-l", "German", "--int8", "-j", "4",
+        lauf = subprocess.run(["/opt/qwen/qwen_tts", "-d", f"/w/m/{STIMMEN[stimme]['modell']}", *STIMMEN[stimme]["argumente"], "-l", "German", "--int8", "-j", "4",
                                "--seed", str(42 + versuch), "--text", t["text"], "-o", probe],
                               capture_output=True, text=True)
         if lauf.returncode:
@@ -91,9 +112,11 @@ def spreche(t):
 
 
 def vertone(a):
+    stimme = a.get("stimme", "ryan")
+    bereite_vor(stimme)
     pcm, kapitel, nummer = b"", [], 0
     for i, t in enumerate(a["teile"]):
-        with wave.open(spreche(t)) as w:
+        with wave.open(spreche(t, stimme)) as w:
             ton = w.readframes(w.getnframes())
         if t["kapitel"] != nummer:
             nummer = t["kapitel"]
@@ -106,7 +129,7 @@ def vertone(a):
                     "-metadata", f"title={a['titel']}", "-metadata", "artist=Elmars Weltgeschichte (KI-Stimme)",
                     f"/audio/{name}"], input=pcm, check=True)
     os.chmod(f"/audio/{name}", 0o644)  # nginx im Container der Website muss die Datei lesen dürfen
-    return {"datei": name, "sekunden": round(len(pcm) / 2 / RATE), "text": a["kennung"], "stimme": "ryan", "kapitel": kapitel}
+    return {"datei": name, "sekunden": round(len(pcm) / 2 / RATE), "text": a["kennung"], "stimme": stimme, "kapitel": kapitel}
 
 
 # Nach jedem Artikel neu nachsehen: Währenddessen können Aufträge dazukommen.
@@ -115,16 +138,17 @@ while offen := sorted(glob.glob("/w/auftraege/*.json"), key=os.path.getmtime):
     with open(pfad) as f:
         stand = f.read()
     a = json.loads(stand)
-    print("beginne", a["slug"], flush=True)
+    print("beginne", pfad, flush=True)
+    name = os.path.basename(pfad)[:-5]  # slug, bei weiteren Stimmen slug@stimme
     try:
         eintrag = vertone(a)
-        with open(f"/w/fertig/{a['slug']}.json", "w") as f:
+        with open(f"/w/fertig/{name}.json", "w") as f:
             json.dump(eintrag, f)
-        print("✓", a["slug"], eintrag["datei"], flush=True)
+        print("✓", name, eintrag["datei"], flush=True)
     except Exception as e:
-        with open(f"/w/fehler/{a['slug']}.txt", "w") as f:
+        with open(f"/w/fehler/{name}.txt", "w") as f:
             f.write(str(e))
-        print("✗", a["slug"], e, flush=True)
+        print("✗", name, e, flush=True)
     with open(pfad) as f:
         if f.read() == stand:  # nicht löschen, wenn inzwischen eine neue Fassung kam
             os.remove(pfad)

@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 /**
- * Vertont veröffentlichte Artikel mit Qwen3-TTS (Stimme „Ryan“) auf dem eigenen Server.
+ * Vertont veröffentlichte Artikel mit Qwen3-TTS auf dem eigenen Server, normalerweise mit der Stimme „Ryan“.
  *
  *   npm run vertonen                  Aufträge für alle Artikel ohne aktuelle Aufnahme starten
  *   npm run vertonen -- <slug> …      nur für diese
+ *   npm run vertonen -- --stimme=erzaehlerin <slug> …   weitere Stimme zur Auswahl
  *   npm run vertonen -- --holen       fertige Aufnahmen in audio.json eintragen, Stand anzeigen
  *   npm run vertonen -- --plan        zeigt nur, was zu tun wäre
  *
@@ -22,7 +23,7 @@ import { sprechtext, textKennung } from '../src/lib/sprechtext.ts';
 import { zahlenSprechen } from '../src/lib/zahlen.ts';
 import { absatzZeiten } from './tts/absatzzeiten.mjs';
 
-const STIMME = 'ryan';
+const STANDARD = 'ryan';
 const SERVER = 'elmarhepp';
 const BASIS = '/srv/weltgeschichte-tts';
 const ZIEL = '/var/www/weltgeschichte-audio'; // neben dem Checkout: fremde Dateien darin würden den Deploy sperren
@@ -37,9 +38,17 @@ const LISTE = join(SITE, 'src', 'daten', 'audio.json');
 const args = process.argv.slice(2);
 const holen = args.includes('--holen');
 const nurPlan = args.includes('--plan');
+const STIMME = args.find((a) => a.startsWith('--stimme='))?.slice(9) ?? STANDARD;
 const gewuenscht = args.filter((a) => !a.startsWith('--'));
 const aussprache = Object.entries(JSON.parse(readFileSync(join(SITE, 'aussprache.json'), 'utf8')));
 const liste = JSON.parse(readFileSync(LISTE, 'utf8'));
+
+if (!(STIMME in JSON.parse(readFileSync(join(SITE, 'src', 'daten', 'stimmen.json'), 'utf8')))) throw new Error(`Unbekannte Stimme "${STIMME}"`);
+if (STIMME !== STANDARD && !gewuenscht.length) throw new Error('Weitere Stimmen nur für ausdrücklich genannte Artikel');
+
+/** Die Aufnahme steht unter dem slug, weitere Stimmen darin unter `weitere`. */
+const aufnahmen = (slug) => (liste[slug] ? [liste[slug], ...(liste[slug].weitere ?? [])] : []);
+const auftragsname = (slug) => (STIMME === STANDARD ? slug : `${slug}@${STIMME}`);
 
 const sprich = (text) => aussprache.reduce((t, [von, nach]) => t.replaceAll(von, nach), text);
 
@@ -61,7 +70,7 @@ function artikelListe() {
       if (gewuenscht.length) console.log(`– ${a.slug}: Status ${a.status}, übersprungen`);
       return false;
     }
-    return liste[a.slug]?.text !== textKennung(a.titel, a.body) || liste[a.slug]?.stimme !== STIMME;
+    return !aufnahmen(a.slug).some((e) => e.stimme === STIMME && e.text === textKennung(a.titel, a.body));
   });
 }
 
@@ -99,23 +108,23 @@ const ssh = (skript, input) => fern('ssh', ['-o', 'BatchMode=yes', '-o', 'Connec
 const rsync = (...argumente) => fern('rsync', ['-rt', '-e', 'ssh -o BatchMode=yes -o ConnectTimeout=10', ...argumente]);
 
 /** Name des Tonstücks im Lager, wie in tts/arbeiter.py. */
-const lagername = (text) => createHash('sha256').update(text).digest('hex').slice(0, 20);
+const lagername = (stimme, text) => createHash('sha256').update(stimme === 'ryan' ? text : `${stimme}|${text}`).digest('hex').slice(0, 20);
 
 /** Trägt nach, wann in den Aufnahmen welcher Absatz beginnt. Geht nur, solange der Text zur Aufnahme passt. */
 function absaetzeNachtragen() {
-  const offen = alleArtikel()
-    .filter((a) => liste[a.slug] && !liste[a.slug].absaetze && liste[a.slug].text === textKennung(a.titel, a.body))
-    .map((a) => ({ slug: a.slug, teile: stuecke(sprechtext(a.titel, a.body)) }));
+  const offen = alleArtikel().flatMap((a) => aufnahmen(a.slug)
+    .filter((e) => !e.absaetze && e.text === textKennung(a.titel, a.body))
+    .map((e) => ({ e, teile: stuecke(sprechtext(a.titel, a.body)) })));
   if (!offen.length) return;
   rsync(join(SITE, 'scripts', 'tts', 'pausen.py'), `${SERVER}:${BASIS}/`);
-  const namen = [...new Set(offen.flatMap((a) => a.teile.map((t) => lagername(t.text))))];
+  const namen = [...new Set(offen.flatMap(({ e, teile }) => teile.map((t) => lagername(e.stimme, t.text))))];
   const messungen = JSON.parse(ssh(`nice python3 ${BASIS}/pausen.py ${BASIS}/lager`, JSON.stringify(namen)));
-  for (const { slug, teile } of offen) {
-    const gemessen = teile.map((t) => messungen[lagername(t.text)]);
-    if (gemessen.includes(undefined)) { console.log(`– ${slug}: Tonstücke fehlen im Lager, keine Absatzmarkierung`); continue; }
+  for (const { e, teile } of offen) {
+    const gemessen = teile.map((t) => messungen[lagername(e.stimme, t.text)]);
+    if (gemessen.includes(undefined)) { console.log(`– ${e.datei}: Tonstücke fehlen im Lager, keine Absatzmarkierung`); continue; }
     const { absaetze, sekunden } = absatzZeiten(teile, gemessen);
-    if (Math.abs(sekunden - liste[slug].sekunden) > 1) { console.log(`– ${slug}: Tonstücke passen nicht zur Aufnahme, keine Absatzmarkierung`); continue; }
-    liste[slug].absaetze = absaetze;
+    if (Math.abs(sekunden - e.sekunden) > 1) { console.log(`– ${e.datei}: Tonstücke passen nicht zur Aufnahme, keine Absatzmarkierung`); continue; }
+    e.absaetze = absaetze;
   }
 }
 
@@ -126,12 +135,15 @@ function eintragen() {
   rsync(`${SERVER}:${BASIS}/fertig/`, `${ordner}/`);
   let neu = 0;
   for (const datei of globSync('*.json', { cwd: ordner })) {
-    const slug = datei.slice(0, -5);
+    const [slug, stimme] = datei.slice(0, -5).split('@');
     const eintrag = JSON.parse(readFileSync(join(ordner, datei), 'utf8'));
-    if (liste[slug]?.datei === eintrag.datei) continue;
-    liste[slug] = eintrag;
+    if (aufnahmen(slug).some((e) => e.datei === eintrag.datei)) continue;
+    const weitere = liste[slug]?.weitere ?? [];
+    if (!stimme) liste[slug] = weitere.length ? { ...eintrag, weitere } : eintrag;
+    else if (liste[slug]) liste[slug].weitere = [...weitere.filter((e) => e.stimme !== stimme), eintrag];
+    else { console.log(`– ${slug}: ${stimme} wartet auf die erste Aufnahme`); continue; }
     neu++;
-    console.log(`✓ ${slug}: ${Math.round(eintrag.sekunden / 60)} min`);
+    console.log(`✓ ${slug}${stimme ? ` (${stimme})` : ''}: ${Math.round(eintrag.sekunden / 60)} min`);
   }
   absaetzeNachtragen();
   const json = JSON.stringify(Object.fromEntries(Object.entries(liste).sort(([x], [y]) => x.localeCompare(y))), null, 2);
@@ -147,7 +159,7 @@ if (holen) {
 }
 
 const offen = artikelListe();
-const auftraege = offen.map((a) => ({ slug: a.slug, titel: a.titel, kennung: textKennung(a.titel, a.body), teile: stuecke(sprechtext(a.titel, a.body)) }));
+const auftraege = offen.map((a) => ({ slug: a.slug, stimme: STIMME, titel: a.titel, kennung: textKennung(a.titel, a.body), teile: stuecke(sprechtext(a.titel, a.body)) }));
 if (nurPlan || !auftraege.length) {
   console.log(auftraege.length ? 'Zu vertonen:' : 'Nichts zu vertonen.');
   for (const a of auftraege) console.log(`  ${a.slug} (${a.teile.reduce((n, t) => n + t.soll.length, 0)} Zeichen)`);
@@ -157,10 +169,11 @@ if (nurPlan || !auftraege.length) {
 const ordner = join(LAGER, 'auftraege');
 rmSync(ordner, { recursive: true, force: true });
 mkdirSync(ordner, { recursive: true });
-for (const a of auftraege) writeFileSync(join(ordner, `${a.slug}.json`), JSON.stringify(a));
-ssh(`mkdir -p ${BASIS}/auftraege ${BASIS}/fehler ${BASIS}/bau ${ZIEL}; rm -f ${auftraege.map((a) => `${BASIS}/fehler/${a.slug}.txt`).join(' ')}`);
+for (const a of auftraege) writeFileSync(join(ordner, `${auftragsname(a.slug)}.json`), JSON.stringify(a));
+ssh(`mkdir -p ${BASIS}/auftraege ${BASIS}/fehler ${BASIS}/bau ${BASIS}/stimmen ${ZIEL}; rm -f ${auftraege.map((a) => `${BASIS}/fehler/${auftragsname(a.slug)}.txt`).join(' ')}`);
 rsync(join(SITE, 'scripts', 'tts', 'Dockerfile'), `${SERVER}:${BASIS}/bau/`);
 rsync(join(SITE, 'scripts', 'tts', 'arbeiter.py'), `${SERVER}:${BASIS}/`);
+rsync(`${join(SITE, 'scripts', 'tts', 'stimmen')}/`, `${SERVER}:${BASIS}/stimmen/`);
 rsync(`${ordner}/`, `${SERVER}:${BASIS}/auftraege/`);
 console.log('Baue die Laufzeit auf dem Server (beim ersten Mal einige Minuten) …');
 ssh(`docker build -q -t ${NAME} ${BASIS}/bau`);
