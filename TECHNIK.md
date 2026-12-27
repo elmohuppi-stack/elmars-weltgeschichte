@@ -187,7 +187,7 @@ cd site && npm run vertonen -- --holen    # fertige Aufnahmen eintragen, Stand a
 cd site && npm run vertonen -- --stimme=ryan <slug>   # andere Stimme
 ```
 
-1. Beauftragt werden veröffentlichte Artikel ohne aktuelle Aufnahme. Ein Artikel braucht grob eine bis zwei Stunden; der Server rechnet auch weiter, wenn der Rechner aus ist. Nach einem Neustart des Servers `npm run vertonen` erneut ausführen.
+1. Beauftragt werden veröffentlichte Artikel ohne aktuelle Aufnahme. Die Reihenfolge ist zufällig, aber je Artikel fest: Später beauftragte Artikel reihen sich irgendwo zwischen die wartenden ein. Ein langer Artikel braucht grob eine bis zwei Stunden; der Server rechnet auch weiter, wenn der Rechner aus ist. Nach einem Neustart des Servers `npm run vertonen` erneut ausführen.
 2. Der Text wird in Stücken gesprochen, mit Whisper mitgeschrieben und verglichen (`site/scripts/tts/arbeiter.py`). Gelingt ein Stück nach mehreren Versuchen nicht, entsteht keine Aufnahme; `--holen` zeigt die Meldung. Die Prüfgrenzen nicht lockern.
 3. Die MP3 liegt in `/var/www/weltgeschichte-audio`, nicht im Git. Modelle und fertige Stücke liegen in `/srv/weltgeschichte-tts`; bei geänderten Artikeln werden nur die betroffenen Stücke neu gesprochen.
 4. `--holen` trägt die Aufnahmen in `site/src/daten/audio.json` ein (nie von Hand ändern). Dabei bestimmt es aus Textlänge und Sprechpausen der Stücke, wann welcher Absatz beginnt (`site/scripts/tts/absatzzeiten.mjs`). Passt der Text nicht mehr zur Aufnahme, entfällt die Markierung. Nach `npm run build` committen und pushen, dann erscheint der Player.

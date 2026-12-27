@@ -162,7 +162,9 @@ if (holen) {
 const offen = artikelListe();
 const auftraege = offen.map((a) => ({ slug: a.slug, stimme: STIMME, titel: a.titel, kennung: textKennung(a.titel, a.body), teile: stuecke(sprechtext(a.titel, a.body)) }));
 const zeichen = (a) => a.teile.reduce((n, t) => n + t.soll.length, 0);
-auftraege.sort((x, y) => zeichen(x) - zeichen(y)); // Kurzes zuerst, damit früh viel zu hören ist
+// Zufällige, aber je Artikel feste Reihenfolge: auch später beauftragte reihen sich irgendwo dazwischen ein.
+const los = (a) => parseInt(createHash('sha256').update(auftragsname(a.slug)).digest('hex').slice(0, 7), 16);
+auftraege.sort((x, y) => los(x) - los(y));
 if (nurPlan || !auftraege.length) {
   console.log(auftraege.length ? 'Zu vertonen:' : 'Nichts zu vertonen.');
   for (const a of auftraege) console.log(`  ${a.slug} (${zeichen(a)} Zeichen)`);
@@ -172,12 +174,11 @@ if (nurPlan || !auftraege.length) {
 const ordner = join(LAGER, 'auftraege');
 rmSync(ordner, { recursive: true, force: true });
 mkdirSync(ordner, { recursive: true });
-// Der Server arbeitet nach Änderungszeit ab, rsync übernimmt sie: eine Sekunde je Platz in der Liste.
-const jetzt = Math.floor(Date.now() / 1000);
-auftraege.forEach((a, i) => {
+// Der Server arbeitet nach Änderungszeit ab, rsync übernimmt sie: Sie ist das Los, gezählt ab 2000.
+auftraege.forEach((a) => {
   const datei = join(ordner, `${auftragsname(a.slug)}.json`);
   writeFileSync(datei, JSON.stringify(a));
-  utimesSync(datei, jetzt + i, jetzt + i);
+  utimesSync(datei, 946684800 + los(a), 946684800 + los(a));
 });
 ssh(`mkdir -p ${BASIS}/auftraege ${BASIS}/fehler ${BASIS}/bau ${BASIS}/stimmen ${ZIEL}; rm -f ${auftraege.map((a) => `${BASIS}/fehler/${auftragsname(a.slug)}.txt`).join(' ')}`);
 rsync(join(SITE, 'scripts', 'tts', 'Dockerfile'), `${SERVER}:${BASIS}/bau/`);
