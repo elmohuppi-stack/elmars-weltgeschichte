@@ -52,3 +52,11 @@ Stand 27. Dezember 2026. Freigegeben am 27. Dezember 2026. Rubrik „Debatten“
 ## Wellen
 
 1. Teile 1–4, 2. Teile 5–8, 3. Teile 9, 10, 12–14, 4. Teile 15, 16, 18.
+
+## Stand nach der Umsetzung (27. Dezember 2026)
+
+Alle 16 neuen Teile sind lang, kurz und bebildert live. Offen:
+
+- Die langen Teile sind deutlich kürzer als geplant, die Kurzfassungen ebenfalls.
+- Viele Angaben sind nur aus allgemeinem Kenntnisstand, die Bücher wurden nicht eingesehen (siehe `# Prüfpunkte` der Artikel).
+- Keine Vertonung.
