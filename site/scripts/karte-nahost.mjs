@@ -67,6 +67,18 @@ const KARTEN = {
     gebiete: [['Anatolien', 33, 39], ['Ägypten', 29.5, 27.5]],
     meere: [['Mittelmeer', 28, 33.8], ['Schwarzes Meer', 34, 43]],
   },
+  mandate: {
+    datei: 'mandate-orte-karte.svg', titel: 'Städte der Mandatszeit und Arabiens',
+    mitte: [41, 29], parallelen: [20, 36], mass: 1300, ursprung: [360, 265], ausschnitt: [15, 5, 70, 45],
+    staedte: [
+      ['Bagdad', 44.36, 33.31, 'start', 9, 6, 'haupt'], ['Damaskus', 36.29, 33.51, 'start', 9, -3], ['Beirut', 35.5, 33.89, 'end', -8, -3],
+      ['Jerusalem', 35.21, 31.77, 'end', -8, 8], ['Amman', 35.93, 31.95, 'start', 9, 8], ['Mossul', 43.13, 36.34, 'start', 9, 0],
+      ['Basra', 47.78, 30.5, 'start', 9, 6], ['Riad', 46.72, 24.69, 'start', 9, 6], ['Mekka', 39.83, 21.42, 'start', 9, 6],
+      ['Medina', 39.61, 24.47, 'start', 9, 6], ['Kairo', 31.24, 30.04, 'end', -8, 8],
+    ],
+    gebiete: [['Irak', 42, 32.2], ['Syrien', 38.5, 35.3], ['Saudi-Arabien', 44, 22.5], ['Ägypten', 29, 26]],
+    meere: [['Mittelmeer', 27, 33.6], ['Rotes Meer', 37.5, 20.5], ['Persischer Golf', 50.8, 27.3]],
+  },
 };
 
 // Flüsse werden als Linien gezeichnet und blau statt rot gefärbt.
