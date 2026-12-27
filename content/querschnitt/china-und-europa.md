@@ -11,7 +11,7 @@ themen: ["Wirtschaft & Handel", "Herrschaft & Staat"]
 art: "Längsschnitt"
 region: ["Asien", "Europa"]
 related: ["china", "china-staat-heute", "china-innovation"]
-von: 2000
+von: 1800
 bis: 2026
 zeit: "Von 2000 bis heute"
 farbe: "rot"
@@ -34,6 +34,11 @@ fragen:
     abschnitt: "Was Europa lernen kann"
     antwort: "Langfristige Planung, Tempo bei Genehmigungen, Geld für Forschung und eine eigene Industrie, ohne die Freiheit aufzugeben."
 stationen:
+  - jahr: 1840
+    wann: "1839 bis 1842"
+    titel: "Opiumkrieg"
+    abschnitt: "Wie alt ist der Vorsprung?"
+    text: "Europa besiegt China, und ein langes Jahrhundert der Schwäche beginnt."
   - jahr: 2001
     wann: "2001"
     titel: "China in der WTO"
@@ -83,6 +88,14 @@ Die zweite Zeile: Die Wirtschaftsleistung je Einwohner lag 2025 in Deutschland b
 
 Beide Zahlen sind richtig. China holt auf und hat in einigen Branchen überholt. Europa ist trotzdem in vielen Dingen reicher, gesünder und freier. Die Frage ist, wie es in zwanzig Jahren aussieht, und darauf geben Wachstumsraten allein keine Antwort. Japan wuchs einst sehr schnell und stagnierte danach lange.
 
+## Wie alt ist der Vorsprung?
+
+Die Frage, wer vorne liegt, ist keine neue. Um 1800 waren China und Europa in manchen Gegenden ähnlich wohlhabend, darüber streiten Wirtschaftshistoriker bis heute. Kenneth Pomeranz hat in seinem Buch über die „Great Divergence“ argumentiert, das reiche Gebiet am unteren Jangtse habe England lange kaum nachgestanden, und erst Kohle und die Rohstoffe aus den Kolonien hätten Europa davonziehen lassen. Andere sehen die Unterschiede früher, in Wissenschaft, Institutionen und in der Konkurrenz der europäischen Staaten.
+
+Fest steht, was folgte. Im 19. Jahrhundert besiegte Europa China im Opiumkrieg, und China erlebte Jahrzehnte der Schwäche. Aus chinesischer Sicht ist der heutige Aufstieg deshalb eine Rückkehr. Aus europäischer Sicht ist es eine ungewohnte Lage, weil zwei Jahrhunderte lang der eigene Vorrang als selbstverständlich galt.
+
+Ein Unterschied hat die Gelehrten schon im 18. Jahrhundert beschäftigt. China war meist ein Reich, Europa ein Flickenteppich rivalisierender Staaten. Wer in einem Land abgewiesen wurde, konnte beim Nachbarn sein Glück versuchen, so wie Kolumbus, der nach Absagen in Portugal bei Spanien Gehör fand. Vielfalt gab Spielraum. Sie machte es aber auch schwer, gemeinsam zu handeln. Ob Europas Zersplitterung heute noch Stärke ist oder vor allem Last, ist die offene Frage, die hinter jedem Streit in Brüssel steht.
+
 ## Die Wette, die nicht aufging
 
 Als China 2001 in die Welthandelsorganisation eintrat, setzte der Westen auf eine Vermutung. Wer Handel treibt und reicher wird, werde auch freier. Die Mittelschicht werde Rechte fordern, das Internet lasse sich nicht einzäunen. Deutsche Kanzler reisten mit großen Wirtschaftsdelegationen, und viele Manager hielten die Politik für nebensächlich.
@@ -107,6 +120,12 @@ Dieser Effekt ist echte Macht. Er erklärt, warum amerikanische Konzerne europä
 
 Der Gegensatz zu China ist daher ein anderer als Zentrale gegen Vielfalt. China entscheidet an der Spitze und lässt die Provinzen wetteifern. Europa entscheidet in vielen Hauptstädten und vereinheitlicht in Brüssel die Regeln. Warum Europa so vielstaatlich geblieben ist, ist eine der alten Fragen der Geschichte; [der Aufstieg Europas](/artikel/das-werden-europas-800-1300/) begann in dieser Vielfalt.
 
+## Der Handel kippt
+
+Am deutlichsten zeigt sich die neue Lage im Handel. 2025 führte die EU Waren im Wert von rund 560 Milliarden Euro aus China ein und lieferte für knapp 200 Milliarden dorthin. Das Defizit lag [bei rund 360 Milliarden Euro](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260410-2). Die Einfuhren stiegen, die Ausfuhren sanken. Manche Fachleute führen das darauf zurück, dass die hohen amerikanischen Zölle chinesische Waren nach Europa umlenken. Ein Forscher des Kieler Instituts hält dagegen, vor allem die europäischen Exporteure seien [weniger wettbewerbsfähig geworden](https://www.courthousenews.com/eu-china-deficit-jumps-18-in-2025-as-us-tariffs-divert-trade-to-europe/). Vermutlich stimmt beides.
+
+Für eine Exportnation wie Deutschland ist das besonders schmerzlich. Maschinen und Autos waren jahrzehntelang der Stolz, und China war der Wachstumsmarkt. Jetzt baut China viele Maschinen selbst und verkauft sie in die Welt. Manche nennen das den „zweiten China-Schock“. Der erste traf nach 2001 vor allem Textilien, Spielzeug und Möbel. Der zweite trifft Branchen, die Europa für sein Kerngeschäft hielt.
+
 ## Lähmen die Vorschriften?
 
 Im September 2024 legte Mario Draghi, früher Präsident der Europäischen Zentralbank, der EU einen Bericht zur Wettbewerbsfähigkeit vor. Er beklagt vor allem den Rückstand bei Innovation gegenüber den USA und China, teure Energie und zu wenig Investitionen. Er schätzt, dass Europa jährlich rund 800 Milliarden Euro zusätzlich investieren müsste. Als ein Hemmnis nennt er auch die Regulierung, weil Firmen mit zahlreichen Berichtspflichten und mit unterschiedlichen nationalen Vorschriften kämpfen.
@@ -114,6 +133,14 @@ Im September 2024 legte Mario Draghi, früher Präsident der Europäischen Zentr
 Die Kommission hat 2025 mit Paketen zur Vereinfachung begonnen, die Pflichten zur Nachhaltigkeitsberichterstattung verschieben und einschränken. Ob das genügt, ist offen. Kritiker warnen, dabei würden Schutzstandards geopfert, andere halten die Änderungen für zu zaghaft.
 
 Vorschriften sind nur ein Teil. Strom und Gas sind in Europa teurer als in den USA und in China. Für junge Firmen fehlt großes Wagniskapital. Der Binnenmarkt ist bei Dienstleistungen nach wie vor lückenhaft. Und die Bevölkerung altert. Wer alles auf Brüssel schiebt, übersieht, dass Genehmigungen, Schulen und Schienen vor allem nationale Aufgaben sind. Wie das in der Praxis aussieht, zeigt [der Vergleich von Stuttgart und Shenzhen](/artikel/china-staat-heute/).
+
+## Strom, Geld, Köpfe
+
+Drei Dinge entscheiden mehr über die Zukunft als die Länge der Gesetzestexte. Das erste ist Energie. Nach Angaben der Internationalen Energieagentur zahlten stromintensive Betriebe in der EU 2025 im Schnitt [mehr als doppelt so viel wie in den USA und fast 50 Prozent mehr als in China](https://iea.org/reports/electricity-2026/prices). China baut zugleich Solar- und Windanlagen, Leitungen und auch neue Kohlekraftwerke in großem Stil. Eine Chemiefabrik fragt zuerst nach dem Strompreis.
+
+Das zweite ist Geld für neue Firmen. Europas Ersparnisse sind groß, aber sie liegen häufig in Sparkonten, Versicherungen und Immobilien und wandern selten in junge, riskante Unternehmen. In den USA gibt es dafür einen tiefen Kapitalmarkt, in China lenkt der Staat Geld in die Zweige, die er für wichtig hält. Europa hat beides nur teilweise.
+
+Das dritte sind Menschen. Europa altert, und in vielen Berufen fehlen Fachkräfte. China wird noch schneller älter, hat aber vorerst viele junge Ingenieure. Wer in zwanzig Jahren erfolgreich sein will, muss Schulen, Hochschulen und Zuwanderung klug gestalten. Kein Gesetz kann eine Lehrerin ersetzen, die Kindern Mathematik beibringt.
 
 ## Die andere Seite der Rechnung
 
@@ -123,9 +150,13 @@ Die Preise sinken seit einiger Zeit, was zuerst angenehm klingt. Fallende Preise
 
 Schließlich die Politik. Wenn die Spitze irrt, fehlt eine Instanz, die widersprechen darf. Der Große Sprung in den Hunger war ein Extremfall, die strenge Ein-Kind-Politik und die lange Zero-Covid-Strategie jüngere Beispiele. Europa irrt auch, aber es kann Regierungen abwählen.
 
+## Und die anderen?
+
+Ein Vergleich nur zwischen China und Europa verdeckt die Vereinigten Staaten. Sie führen bei Software, künstlicher Intelligenz und Kapital, streiten aber selbst heftig um Schulden und Zölle. Indien wächst schnell und hat eine junge Bevölkerung. Die Welt wird nicht zwischen zwei Mächten aufgeteilt, sondern hat mehrere Schwerpunkte, und Europa ist einer davon, mit Gewicht, wenn es zusammenhält.
+
 ## Braucht Europa mehr Staat oder weniger?
 
-Die Antwort auf China hängt davon ab, wie man Europas Schwäche deutet. Eine Richtung sagt: Die Europäer regulieren zu viel und geben Unternehmern zu wenig Raum. Die andere sagt: Sie investieren zu wenig und überlassen Strategie dem Markt, während China und die USA ihre Industrien fördern. Beide haben Belege.
+Wie Europa antworten soll, hängt davon ab, wie man Europas Schwäche deutet. Eine Richtung sagt: Die Europäer regulieren zu viel und geben Unternehmern zu wenig Raum. Die andere sagt: Sie investieren zu wenig und überlassen Strategie dem Markt, während China und die USA ihre Industrien fördern. Beide haben Belege.
 
 Wahrscheinlich brauchen die Europäer beides: weniger Vorschriften dort, wo sie nichts schützen, und mehr gemeinsames Geld dort, wo ein Land allein zu klein ist, etwa bei Chips, Stromnetzen und Forschung. Der Streit ist nicht technisch, sondern politisch. Er berührt, wie viel Souveränität die Staaten abgeben wollen.
 
@@ -144,11 +175,15 @@ Die ehrliche Antwort auf die Frage dieses Artikels lautet: China ist aufgestiege
 # Quellen und weiterführende Literatur
 
 - Internationaler Währungsfonds: [World Economic Outlook, Juli 2026](https://www.imf.org/-/media/files/publications/weo/2026/update/july/english/text.pdf)
+- Eurostat: [Warenhandel mit China 2025](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260410-2)
+- Internationale Energieagentur: [Electricity 2026, Preise](https://iea.org/reports/electricity-2026/prices)
+- Kenneth Pomeranz: The Great Divergence, 2000
 - Mario Draghi: The Future of European Competitiveness, 2024
 - Anu Bradford: The Brussels Effect, 2020
 - ABC News: [Chinas Bevölkerung 2025](https://www.abc.net.au/news/2026-01-20/china-population-decline-fourth-straight-year/106245406)
 
 # Prüfpunkte
 
+- Aus allgemeinem Wissen: die Deutung von Pomeranz und die Geschichte des Kolumbus.
 - Die Wachstumszahlen ändern sich mit jeder Prognose. Die Werte je Einwohner sind gerundete Angaben aus Sammelseiten.
 - Aus allgemeinem Wissen: WTO-Beitritt, die Formel der EU von 2019, die Zölle auf Elektroautos, die Vereinfachungspakete 2025, der Investitionsbedarf im Draghi-Bericht, die Abschaffung der Amtszeitbegrenzung 2018.
