@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460">
+<title>Kirbys Versuch: Eine Kunstsprache wandert durch eine Kette von Lernenden</title>
+<style>
+.grund{fill:#fff}text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.kopf{font-size:22px;font-weight:700}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}.ergebnis{font-weight:700;fill:#9a3324}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.pfeil{stroke:#9aa5ac}.spitze{fill:#9aa5ac}.ergebnis{fill:#f0957f}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="460"/>
+<text class="kopf" x="20" y="38">Lernen in der Kette (Kirby u. a., 2008)</text>
+<text x="20" y="66">27 Bilder: 3 Formen, 3 Farben, 3 Bewegungen</text>
+<rect class="kasten" x="20" y="90" width="190" height="90"/>
+<text x="115" y="128" text-anchor="middle">Zufällige</text><text x="115" y="154" text-anchor="middle">Fantasiewörter</text>
+<rect class="kasten" x="265" y="90" width="190" height="90"/>
+<text x="360" y="128" text-anchor="middle">Person 1 lernt</text><text x="360" y="154" text-anchor="middle">einen Teil, rät alles</text>
+<rect class="kasten" x="510" y="90" width="190" height="90"/>
+<text x="605" y="128" text-anchor="middle">Person 2 lernt</text><text x="605" y="154" text-anchor="middle">deren Antworten</text>
+<path class="pfeil" marker-end="url(#s)" d="M212 135H260"/>
+<path class="pfeil" marker-end="url(#s)" d="M457 135H505"/>
+<path class="pfeil" marker-end="url(#s)" d="M605 182V222"/>
+<text x="605" y="250" text-anchor="middle">bis Person 10</text>
+<rect class="kasten" x="20" y="290" width="330" height="150"/>
+<text class="ergebnis" x="35" y="322">Ohne Filter</text>
+<text x="35" y="352">Wörter werden weniger,</text>
+<text x="35" y="378">Unterschiede gehen verloren.</text>
+<text x="35" y="404">Eine Kette endet mit</text>
+<text x="35" y="430">2 Wörtern statt 27.</text>
+<rect class="kasten" x="370" y="290" width="330" height="150"/>
+<text class="ergebnis" x="385" y="322">Doppelte aus dem Lernstoff gefiltert</text>
+<text x="385" y="352">12 bis 23 Wörter bleiben.</text>
+<text x="385" y="378">Sie bekommen Bausteine für</text>
+<text x="385" y="404">Farbe, Form und Bewegung.</text>
+</svg>

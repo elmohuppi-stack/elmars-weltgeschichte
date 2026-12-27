@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" width="720" height="580" font-family="system-ui, sans-serif">
+<style>
+.bg{fill:#fbf7f0}.t{fill:#2b2620}.s{fill:#6b6257}.a{stroke:#c9bfae}.d{fill:#c9862b}
+@media (prefers-color-scheme: dark){.bg{fill:#1c1a17}.t{fill:#f0e9dd}.s{fill:#b9ae9d}.a{stroke:#4a443b}.d{fill:#e0a44d}}
+</style>
+<rect class="bg" width="720" height="580"/>
+<text class="t" x="24" y="38" font-size="26" font-weight="700">Wie weit Steine und Menschen reisten</text>
+<text class="s" x="24" y="68" font-size="18">Entfernungen in Kilometern Luftlinie oder wie berichtet</text>
+<line class="a" x1="40" y1="90" x2="40" y2="510"/><text class="s" x="40" y="534" font-size="18" text-anchor="middle">0</text>
+<line class="a" x1="253" y1="90" x2="253" y2="510"/><text class="s" x="253" y="534" font-size="18" text-anchor="middle">100</text>
+<line class="a" x1="467" y1="90" x2="467" y2="510"/><text class="s" x="467" y="534" font-size="18" text-anchor="middle">200</text>
+<line class="a" x1="680" y1="90" x2="680" y2="510"/><text class="s" x="680" y="534" font-size="18" text-anchor="middle">300</text>
+<text class="t" x="40" y="108" font-size="20" font-weight="700">Olorgesailie, Kenia</text>
+<text class="s" x="40" y="132" font-size="18">vor etwa 300.000 Jahren: Gestein</text>
+<rect class="d" x="93" y="146" width="53" height="16" rx="8"/>
+<text class="t" x="165" y="160" font-size="18">25 bis 50 km (mindestens)</text>
+<text class="t" x="40" y="208" font-size="20" font-weight="700">Sibilo School Road, Kenia</text>
+<text class="s" x="40" y="232" font-size="18">vor etwa 200.000 Jahren: Obsidian</text>
+<rect class="d" x="93" y="246" width="301" height="16" rx="8"/>
+<circle class="d" cx="93" cy="254" r="11"/>
+<circle class="d" cx="339" cy="254" r="11"/>
+<circle class="d" cx="394" cy="254" r="11"/>
+<text class="t" x="412" y="260" font-size="18">25, 140, 166 km</text>
+<text class="t" x="40" y="308" font-size="20" font-weight="700">Champ Grand, Frankreich</text>
+<text class="s" x="40" y="332" font-size="18">Neandertaler: Feuerstein</text>
+<circle class="d" cx="573" cy="354" r="9"/><path class="d" d="M587 345 l16 9 l-16 9 z"/>
+<text class="t" x="557" y="360" font-size="18" text-anchor="end">über 250 km</text>
+<text class="t" x="40" y="408" font-size="20" font-weight="700">Ju/'hoansi, Kalahari</text>
+<text class="s" x="40" y="432" font-size="18">1970er Jahre: Tauschpartner</text>
+<rect class="d" x="104" y="446" width="363" height="16" rx="8"/>
+<text class="t" x="485" y="460" font-size="18">30 bis 200 km</text>
+<text class="s" x="24" y="566" font-size="18">Brooks 2018, Blegen 2017, Slimak und Giraud 2007, Wiessner 2014.</text>
+</svg>

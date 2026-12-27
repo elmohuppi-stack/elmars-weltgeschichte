@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" width="720" height="620">
+<title>Wann entstand die Sprache? Vorschläge und Anhaltspunkte im Vergleich</title>
+<style>
+.grund{fill:#fff}text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.kopf{font-size:22px;font-weight:700}.zeit{font-weight:700;fill:#9a3324}
+.achse{stroke:#566068;stroke-width:3}.punkt{fill:#9a3324}.balken{fill:#9a3324;opacity:.25}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}text{fill:#e4e8ea}.zeit{fill:#f0957f}.achse{stroke:#9aa5ac}.punkt{fill:#f0957f}.balken{fill:#f0957f;opacity:.3}}
+</style>
+<rect class="grund" width="720" height="620"/>
+<text class="kopf" x="20" y="36">Wann entstand die Sprache?</text>
+<text x="20" y="62">Jahre vor heute, Abstände nicht maßstäblich</text>
+<line class="achse" x1="190" y1="90" x2="190" y2="590"/>
+<circle class="punkt" cx="190" cy="115" r="8"/>
+<text class="zeit" x="170" y="121" text-anchor="end">500.000</text>
+<text x="215" y="115">Dediu und Levinson: erkennbar moderne</text>
+<text x="215" y="139">Sprache schon beim Vorfahren von uns</text>
+<text x="215" y="163">und den Neandertalern</text>
+<circle class="punkt" cx="190" cy="215" r="8"/>
+<text class="zeit" x="170" y="221" text-anchor="end">300.000</text>
+<text x="215" y="215">McBrearty und Brooks: modernes Verhalten</text>
+<text x="215" y="239">womöglich schon ab etwa dieser Zeit</text>
+<circle class="punkt" cx="190" cy="305" r="8"/>
+<text class="zeit" x="170" y="311" text-anchor="end">135.000</text>
+<text x="215" y="305">Miyagawa: Sprachfähigkeit spätestens da,</text>
+<text x="215" y="329">erschlossen aus genetischen Trennungen</text>
+<rect class="balken" x="182" y="375" width="16" height="70"/>
+<text class="zeit" x="170" y="391" text-anchor="end">100.000</text>
+<text class="zeit" x="170" y="441" text-anchor="end">70.000</text>
+<text x="215" y="391">Chomsky und Berwick: Merge entsteht</text>
+<text x="215" y="415">in diesem Zeitraum, rasch und spät</text>
+<circle class="punkt" cx="190" cy="490" r="8"/>
+<text class="zeit" x="170" y="496" text-anchor="end">70.000</text>
+<text x="215" y="490">Harari: Beginn der kognitiven Revolution</text>
+<text x="215" y="514">(von Archäologen bestritten)</text>
+<circle class="punkt" cx="190" cy="565" r="8"/>
+<text class="zeit" x="170" y="571" text-anchor="end">5.000</text>
+<text x="215" y="571">Älteste Schriftzeugnisse</text>
+</svg>

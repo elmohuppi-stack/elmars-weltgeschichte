@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 688" width="720" height="688" font-family="system-ui, sans-serif">
+<style>
+.bg{fill:#fbf7f0}.t{fill:#2b2620}.s{fill:#6b6257}.d{fill:#c9862b}.n{fill:#3d4f8a}
+@media (prefers-color-scheme: dark){.bg{fill:#1c1a17}.t{fill:#f0e9dd}.s{fill:#b9ae9d}.d{fill:#e0a44d}.n{fill:#8fa2e0}}
+</style>
+<rect class="bg" x="0" y="0" width="720" height="688"/>
+<text class="t" x="24" y="38" font-size="26" font-weight="700">Gespräche bei Tag und bei Nacht</text>
+<text class="s" x="24" y="68" font-size="18">Anteil der Themen in Prozent, Ju/'hoansi, 1974</text>
+<rect class="d" x="24" y="88" width="20" height="20"/><text class="t" x="52" y="104" font-size="19">Tag (122 Gespräche)</text>
+<rect class="n" x="300" y="88" width="20" height="20"/><text class="t" x="328" y="104" font-size="19">Nacht (52 Gespräche)</text>
+<text class="t" x="24" y="168" font-size="19">Geschichten</text>
+<rect class="d" x="230" y="140" width="31" height="24"/>
+<text class="t" x="269" y="159" font-size="19">6</text>
+<rect class="n" x="230" y="170" width="420" height="24"/>
+<text class="t" x="658" y="189" font-size="19">81</text>
+<text class="t" x="24" y="242" font-size="19">Kritik und Streit</text>
+<rect class="d" x="230" y="214" width="176" height="24"/>
+<text class="t" x="414" y="233" font-size="19">34</text>
+<rect class="n" x="230" y="244" width="36" height="24"/>
+<text class="t" x="274" y="263" font-size="19">7</text>
+<text class="t" x="24" y="316" font-size="19">Wirtschaften</text>
+<rect class="d" x="230" y="288" width="161" height="24"/>
+<text class="t" x="399" y="307" font-size="19">31</text>
+<rect class="n" x="230" y="318" width="21" height="24"/>
+<text class="t" x="259" y="337" font-size="19">4</text>
+<text class="t" x="24" y="390" font-size="19">Scherze</text>
+<rect class="d" x="230" y="362" width="83" height="24"/>
+<text class="t" x="321" y="381" font-size="19">16</text>
+<text class="s" x="230" y="411" font-size="18">nicht ausgewiesen</text>
+<text class="t" x="24" y="464" font-size="19">Landrechte</text>
+<rect class="d" x="230" y="436" width="47" height="24"/>
+<text class="t" x="285" y="455" font-size="19">9</text>
+<rect class="n" x="230" y="466" width="10" height="24"/>
+<text class="t" x="248" y="485" font-size="19">2</text>
+<text class="t" x="24" y="538" font-size="19">Andere Gruppen</text>
+<rect class="d" x="230" y="510" width="21" height="24"/>
+<text class="t" x="259" y="529" font-size="19">4</text>
+<rect class="n" x="230" y="540" width="10" height="24"/>
+<text class="t" x="248" y="559" font-size="19">2</text>
+<text class="t" x="24" y="612" font-size="19">Mythen</text>
+<text class="s" x="230" y="603" font-size="18">nicht ausgewiesen</text>
+<rect class="n" x="230" y="614" width="21" height="24"/>
+<text class="t" x="259" y="633" font-size="19">4</text>
+<text class="s" x="24" y="674" font-size="18">Nach Polly Wiessner, PNAS 2014. Werte gerundet.</text>
+</svg>

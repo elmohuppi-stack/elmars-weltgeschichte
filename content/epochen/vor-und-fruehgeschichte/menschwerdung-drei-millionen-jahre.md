@@ -13,7 +13,7 @@ bis: -3200
 region: ["Welt"]
 related: []
 created: "2026-12-25"
-updated: "2026-12-26"
+updated: "2026-12-27"
 erschienen: 2026-12-25T10:11:03+01:00
 fragen:
   - frage: "Wer erfand die Steinwerkzeuge?"
@@ -232,7 +232,7 @@ Homo erectus war außerordentlich erfolgreich. In Asien überlebten Populationen
 
 Eine der faszinierendsten Fragen betrifft die Beherrschung des Feuers. Wann begann der Mensch, Feuer gezielt zu kontrollieren? Man muss dabei Verschiedenes auseinanderhalten. Man kann ein Feuer nutzen, das von selbst entstanden ist. Man kann Glut suchen und hüten. Man kann regelmäßig an festen Feuerstellen brennen. Und schließlich kann man Feuer selbst entzünden.
 
-Das sind vier unterschiedliche Entwicklungsstufen. Es gibt Hinweise auf eine mögliche Nutzung von Feuer vor etwa einer Million Jahren. Eindeutigere und wiederholbare Belege für kontrollierte Feuerstellen werden vor allem aus späteren Zeiträumen bekannt. Die Frage, ob Homo erectus bereits regelmäßig Feuer verwendete, ist nicht endgültig geklärt.
+Das sind vier unterschiedliche Entwicklungsstufen. Es gibt Hinweise auf eine mögliche Nutzung von Feuer vor etwa einer Million Jahren. Eindeutigere und wiederholbare Belege für kontrollierte Feuerstellen werden vor allem aus späteren Zeiträumen bekannt. Die Frage, ob Homo erectus bereits regelmäßig Feuer verwendete, ist nicht endgültig geklärt. Aus Barnham in England meldeten Forscher 2025 [Spuren, dass Menschen dort vor rund 400.000 Jahren selbst Feuer machten](https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html). Mehr dazu steht in [Feuer und Stein](/artikel/feuer-und-stein/).
 
 Warum wäre das so wichtig? Feuer veränderte das Leben auf grundlegende Weise. Gekochte Nahrung lässt sich leichter verdauen. Viele Pflanzen und tierische Lebensmittel werden durch Erhitzen besser nutzbar. Feuer bietet Schutz vor Raubtieren, Licht in der Dunkelheit und Wärme in kühleren Regionen. Außerdem verändert Feuer das soziale Leben.
 
@@ -258,7 +258,7 @@ In der spanischen Sierra de Atapuerca wurden Fossilien gefunden, die ungefähr 8
 
 Eine weitere wichtige Bezeichnung ist Homo heidelbergensis. Die entsprechenden Fossilien stammen ungefähr aus der Zeit zwischen 700.000 und 200.000 Jahren vor heute, wobei die zeitliche und taxonomische Abgrenzung stark von der jeweiligen Definition abhängt. Besonders bekannt ist der Unterkiefer von Mauer bei Heidelberg, der 1907 entdeckt wurde. Die Vertreter dieser Gruppe hatten ein deutlich größeres Gehirn als Homo erectus. Sie waren körperlich kräftig gebaut und verfügten über eine beachtliche Werkzeugkultur.
 
-In Europa finden wir beispielsweise beeindruckende Holzspeere aus Schöningen, die ungefähr 300.000 Jahre alt sind. Diese Funde zeigen, dass damalige Menschen bereits hochentwickelte Jagdtechniken besaßen. Aber was war Homo heidelbergensis eigentlich? Hier wird es schwierig. Traditionell wurde die Art als gemeinsamer Vorfahr von Neandertalern und modernen Menschen betrachtet. Eine europäische Entwicklungslinie führte zu den Neandertalern, eine afrikanische zu Homo sapiens.
+In Europa finden wir beispielsweise beeindruckende Holzspeere aus Schöningen. Lange hielt man sie für 300.000 Jahre alt, eine [Neudatierung von 2025](https://www.york.ac.uk/news-and-events/news/2025/research/age-schoningen-spears/) kommt auf rund 200.000. Diese Funde zeigen, dass damalige Menschen bereits hochentwickelte Jagdtechniken besaßen. Aber was war Homo heidelbergensis eigentlich? Hier wird es schwierig. Traditionell wurde die Art als gemeinsamer Vorfahr von Neandertalern und modernen Menschen betrachtet. Eine europäische Entwicklungslinie führte zu den Neandertalern, eine afrikanische zu Homo sapiens.
 
 Heute ist diese Darstellung umstritten. Einige Forscher verwenden den Namen Homo heidelbergensis weiterhin für eine weit gefasste Gruppe archaischer Menschen. Andere möchten die europäischen und afrikanischen Fossilien stärker voneinander trennen und verwenden dafür unterschiedliche Artbezeichnungen. Manche sehen in europäischen Fossilien eine frühe Entwicklungslinie der Neandertaler. In Afrika werden unter anderem Homo rhodesiensis und Homo bodoensis als alternative Bezeichnungen diskutiert. Das Problem liegt nicht nur darin, dass Fossilien fehlen. Es liegt auch darin, dass die Evolution selbst keine scharfen Grenzen zwischen Populationen erzeugt.
 
@@ -382,7 +382,7 @@ Bereits vor mehr als 100.000 Jahren finden wir in Afrika Hinweise auf die Verwen
 
 ### Die Kunst in den Höhlen Europas
 
-Vor etwa 40.000 Jahren finden wir in Europa beeindruckende Kunstwerke. Die Höhlenmalereien von Chauvet in Frankreich sind teilweise ungefähr 36.000 Jahre alt. Sie zeigen Tiere in einer erstaunlichen künstlerischen Qualität. Auch die Höhlen von Lascaux und Altamira zeigen eine außergewöhnliche Fähigkeit zur Darstellung von Tieren, Bewegung und räumlichen Zusammenhängen. Diese Kunst ist keineswegs das Werk primitiver Menschen. Die Künstler verfügten über genaue Kenntnisse der Tierwelt und über erstaunliche handwerkliche Fähigkeiten.
+Ein Handumriss auf der indonesischen Insel Muna ist nach einer [2026 veröffentlichten Datierung](https://pmc.ncbi.nlm.nih.gov/articles/PMC12916292/) mindestens 67.800 Jahre alt. Bilder gab es also lange vor denen, die in Europa berühmt wurden. Vor etwa 40.000 Jahren finden wir in Europa beeindruckende Kunstwerke. Die Höhlenmalereien von Chauvet in Frankreich sind teilweise ungefähr 36.000 Jahre alt. Sie zeigen Tiere in einer erstaunlichen künstlerischen Qualität. Auch die Höhlen von Lascaux und Altamira zeigen eine außergewöhnliche Fähigkeit zur Darstellung von Tieren, Bewegung und räumlichen Zusammenhängen. Diese Kunst ist keineswegs das Werk primitiver Menschen. Die Künstler verfügten über genaue Kenntnisse der Tierwelt und über erstaunliche handwerkliche Fähigkeiten.
 
 ### Musik und die Geburt der Kunst
 

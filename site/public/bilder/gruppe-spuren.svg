@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 616" width="720" height="616">
+<title>Spuren von Fürsorge und Gewalt in Knochenfunden</title>
+<style>
+.grund{fill:#fff}text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.kopf{font-size:22px;font-weight:700}.wann{font-weight:700;fill:#9a3324}.leise{fill:#566068}
+.linie{stroke:#566068;stroke-width:2.5;fill:none}.sorge{fill:#2f6f73}.gewalt{fill:#9a3324}.verbraucht{fill:#9a3324}.beschafft{fill:#2f6f73}.rest{fill:#dfe3e5}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}text{fill:#e4e8ea}.wann{fill:#f0957f}.leise{fill:#9aa5ac}.linie{stroke:#9aa5ac}.sorge{fill:#6fb5b9}.gewalt{fill:#e0705a}.verbraucht{fill:#e0705a}.beschafft{fill:#6fb5b9}.rest{fill:#2a3237}}
+</style>
+<rect class="grund" width="720" height="616"/>
+<text class="kopf" x="10" y="30">Spuren in den Knochen</text>
+<circle class="sorge" cx="20" cy="56" r="8"/><text x="36" y="62">Hinweis auf Pflege</text><path class="gewalt" d="M220 46l10 17h-20z"/><text x="236" y="62">Hinweis auf Gewalt</text>
+<path class="linie" d="M258 90V552"/>
+<text class="wann" x="240" y="110" text-anchor="end">vor 1,77 Mio. Jahren</text>
+<circle class="sorge" cx="258" cy="104" r="9"/>
+<text font-weight="700" x="280" y="100">Dmanisi</text><text x="280" y="123">ein Zahn übrig, lebt Jahre weiter</text>
+<text class="wann" x="240" y="172" text-anchor="end">vor 430.000 Jahren</text>
+<path class="gewalt" d="M258 155l11 19h-22z"/>
+<text font-weight="700" x="280" y="162">Sima de los Huesos</text><text x="280" y="185">zwei Schläge auf die Stirn</text>
+<text class="wann" x="240" y="234" text-anchor="end">vor 146.000 bis 273.000</text>
+<circle class="sorge" cx="258" cy="228" r="9"/>
+<text font-weight="700" x="280" y="224">Cova Negra</text><text x="280" y="247">krankes Kind wird mindestens 6</text>
+<text class="wann" x="240" y="296" text-anchor="end">vor etwa 75.000</text>
+<circle class="sorge" cx="258" cy="290" r="9"/>
+<text font-weight="700" x="280" y="286">Shanidar</text><text x="280" y="309">verheilte Gesichtsverletzung</text>
+<text class="wann" x="240" y="358" text-anchor="end">vor etwa 75.000</text>
+<path class="gewalt" d="M258 341l11 19h-22z"/>
+<text font-weight="700" x="280" y="348">Shanidar</text><text x="280" y="371">Stich ins Schulterblatt</text>
+<text class="wann" x="240" y="420" text-anchor="end">vor etwa 14.300</text>
+<circle class="sorge" cx="258" cy="414" r="9"/>
+<text font-weight="700" x="280" y="410">Oberkassel</text><text x="280" y="433">kranker Welpe wird gepflegt</text>
+<text class="wann" x="240" y="482" text-anchor="end">vor 13.400 und mehr</text>
+<path class="gewalt" d="M258 465l11 19h-22z"/>
+<text font-weight="700" x="280" y="472">Jebel Sahaba</text><text x="280" y="495">wiederholte Verletzungen</text>
+<text class="wann" x="240" y="544" text-anchor="end">vor rund 10.000</text>
+<path class="gewalt" d="M258 527l11 19h-22z"/>
+<text font-weight="700" x="280" y="534">Nataruk</text><text x="280" y="557">Tote durch Gewalt (umstritten)</text>
+<text class="leise" x="10" y="600">Abstände nicht maßstäblich. Pflege und Gewalt sind erschlossen, nicht beobachtet.</text>
+</svg>

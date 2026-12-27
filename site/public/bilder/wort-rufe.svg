@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="470" viewBox="0 0 720 470" role="img" aria-label="Drei Rufe aus dem Lautsprecher und die Reaktion der Meerkatzen">
+<style>.bg{fill:#faf6ec}.t{fill:#2b2620;font-family:Georgia,serif}.m{fill:#6b6257;font-family:Georgia,serif}.box{fill:#f0e6d0;stroke:#a5812f;stroke-width:2}.l{stroke:#2b2620;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.a{stroke:#a5812f;stroke-width:4;fill:none}.f{fill:#a5812f}@media (prefers-color-scheme: dark){.bg{fill:#1d1a16}.t{fill:#ece4d4}.m{fill:#b3a894}.box{fill:#2b261e;stroke:#c9a24e}.l{stroke:#ece4d4}.a{stroke:#c9a24e}.f{fill:#c9a24e}}</style>
+<rect class="bg" width="720" height="470"/>
+<text class="t" x="360" y="36" text-anchor="middle" font-size="24" font-weight="bold">Ein Ruf vom Band, kein Raubtier in Sicht</text>
+<text class="m" x="360" y="64" text-anchor="middle" font-size="19">Versuche mit Grünen Meerkatzen in Amboseli, veröffentlicht 1980</text>
+<rect class="box" x="24" y="90" width="230" height="100" rx="12"/>
+<path class="l" d="M50 128h14l20-16v56l-20-16H50z M98 126q10 14 0 28 M110 117q18 23 0 46"/>
+<text class="t" x="128" y="147" font-size="18">Leopardenruf</text>
+<path class="a" d="M270 140H316"/><path class="f" d="M312 130l18 10-18 10z"/>
+<rect class="box" x="346" y="90" width="350" height="100" rx="12"/>
+<path class="l" d="M386 174V138 M386 152l-14-12 M386 148l14-12 M362 134a14 14 0 0 1 10-24a16 16 0 0 1 28 0a14 14 0 0 1 10 24z"/>
+<text class="t" x="430" y="147" font-size="18">rennen auf die Bäume</text>
+<rect class="box" x="24" y="210" width="230" height="100" rx="12"/>
+<path class="l" d="M50 248h14l20-16v56l-20-16H50z M98 246q10 14 0 28 M110 237q18 23 0 46"/>
+<text class="t" x="128" y="267" font-size="18">Adlerruf</text>
+<path class="a" d="M270 260H316"/><path class="f" d="M312 250l18 10-18 10z"/>
+<rect class="box" x="346" y="210" width="350" height="100" rx="12"/>
+<path class="l" d="M360 250q13-18 26 0q13-18 26 0 M386 292V266l-8 10 M386 266l8 10"/>
+<text class="t" x="430" y="267" font-size="18">schauen zum Himmel</text>
+<rect class="box" x="24" y="330" width="230" height="100" rx="12"/>
+<path class="l" d="M50 368h14l20-16v56l-20-16H50z M98 366q10 14 0 28 M110 357q18 23 0 46"/>
+<text class="t" x="128" y="387" font-size="18">Schlangenruf</text>
+<path class="a" d="M270 380H316"/><path class="f" d="M312 370l18 10-18 10z"/>
+<rect class="box" x="346" y="330" width="350" height="100" rx="12"/>
+<path class="l" d="M358 402q9-18 18 0t18 0t18 0 M386 350v26l-8-10 M386 376l8-10"/>
+<text class="t" x="430" y="375" font-size="18">richten sich auf,</text><text class="t" x="430" y="402" font-size="18">blicken zu Boden</text>
+</svg>

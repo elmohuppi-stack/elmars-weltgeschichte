@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 714" width="720" height="714">
+<title>Funde zur Geschichte der Technik, vom Steingerät bis zum Knochenbau</title>
+<style>
+.grund{fill:#fff}.linie{stroke:#566068;stroke-width:3}.fest{fill:#9a3324;stroke:#9a3324;stroke-width:3}.offen{fill:#fff;stroke:#9a3324;stroke-width:3}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:19px}.alter{font-weight:700;fill:#9a3324}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.linie{stroke:#9aa5ac}.fest{fill:#f0957f;stroke:#f0957f}.offen{fill:#13171a;stroke:#f0957f}text{fill:#e4e8ea}.alter{fill:#f0957f}}
+</style>
+<rect class="grund" width="720" height="714"/>
+<text x="20" y="34">Alter in Jahren. Die Abstände sind nicht maßstäblich.</text>
+<path class="linie" d="M250 66V634"/>
+<circle class="offen" cx="250" cy="80" r="9"/><text class="alter" x="228" y="87" text-anchor="end">3,3 Millionen</text><text x="274" y="87">Steingeräte von Lomekwi, Kenia</text>
+<circle class="fest" cx="250" cy="134" r="9"/><text class="alter" x="228" y="141" text-anchor="end">2,9 Millionen</text><text x="274" y="141">Zerlegte Nilpferde in Nyayanga, Kenia</text>
+<circle class="fest" cx="250" cy="188" r="9"/><text class="alter" x="228" y="195" text-anchor="end">1,95 Millionen</text><text x="274" y="195">Faustkeile in Melka Kunture, Äthiopien</text>
+<circle class="offen" cx="250" cy="242" r="9"/><text class="alter" x="228" y="249" text-anchor="end">1 bis 1,8 Millionen</text><text x="274" y="249">Verbrannte Knochen in Wonderwerk</text>
+<circle class="fest" cx="250" cy="296" r="9"/><text class="alter" x="228" y="303" text-anchor="end">790.000</text><text x="274" y="303">Herdstellen am Jordan</text>
+<circle class="fest" cx="250" cy="350" r="9"/><text class="alter" x="228" y="357" text-anchor="end">476.000</text><text x="274" y="357">Verzapfte Stämme in Sambia</text>
+<circle class="offen" cx="250" cy="404" r="9"/><text class="alter" x="228" y="411" text-anchor="end">400.000</text><text x="274" y="411">Feuer mit Pyrit in Barnham, England</text>
+<circle class="fest" cx="250" cy="458" r="9"/><text class="alter" x="228" y="465" text-anchor="end">200.000</text><text x="274" y="465">Speere von Schöningen</text>
+<circle class="offen" cx="250" cy="512" r="9"/><text class="alter" x="228" y="519" text-anchor="end">64.000</text><text x="274" y="519">Pfeilspitzen in Sibudu, Südafrika</text>
+<circle class="fest" cx="250" cy="566" r="9"/><text class="alter" x="228" y="573" text-anchor="end">40.000</text><text x="274" y="573">Nadeln mit Öhr in Sibirien</text>
+<circle class="fest" cx="250" cy="620" r="9"/><text class="alter" x="228" y="627" text-anchor="end">18.000</text><text x="274" y="627">Mammutknochenbau von Meschyritsch</text>
+<circle class="fest" cx="30" cy="674" r="9"/><text x="48" y="680">weitgehend anerkannt</text><circle class="offen" cx="330" cy="674" r="9"/><text x="348" y="680">Lage oder Deutung umstritten</text>
+</svg>

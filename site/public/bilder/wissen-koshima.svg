@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430" font-family="system-ui, sans-serif" role="img">
+<style>.bg{fill:#fbf8f1}.t{fill:#2b2620}.s{fill:#6b6257}.tr{fill:#e6ded0}.b{fill:#a8711f}@media (prefers-color-scheme: dark){.bg{fill:#1d1a16}.t{fill:#f0e9dc}.s{fill:#b9ae9d}.tr{fill:#3a342b}.b{fill:#d9a24a}}</style>
+<rect class="bg" width="720" height="430"/>
+<text class="t" x="32" y="48" font-size="28" font-weight="600">Wer auf Koshima Kartoffeln wusch</text>
+<text class="s" x="32" y="80" font-size="19">Anteil der Makaken, die das Verfahren nutzten</text>
+<text class="t" x="32" y="130" font-size="21">März 1958, Erwachsene</text>
+<rect class="tr" x="32" y="142" width="656" height="36" rx="4"/>
+<rect class="b" x="32" y="142" width="119" height="36" rx="4"/>
+<text class="t" x="688" y="130" font-size="21" text-anchor="end">2 von 11</text>
+<text class="t" x="32" y="218" font-size="21">März 1958, Junge von 2 bis 7 Jahren</text>
+<rect class="tr" x="32" y="230" width="656" height="36" rx="4"/>
+<rect class="b" x="32" y="230" width="518" height="36" rx="4"/>
+<text class="t" x="688" y="218" font-size="21" text-anchor="end">15 von 19</text>
+<text class="t" x="32" y="306" font-size="21">August 1962, alle über 2 Jahre</text>
+<rect class="tr" x="32" y="318" width="656" height="36" rx="4"/>
+<rect class="b" x="32" y="318" width="482" height="36" rx="4"/>
+<text class="t" x="688" y="306" font-size="21" text-anchor="end">36 von 49</text>
+<text class="s" x="32" y="406" font-size="18">Nach Hirata, Watanabe und Kawai 2001</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 910" width="720" height="910">
+<title>Zeitleiste früher Zeichen: von der Muschel von Trinil bis Sungir</title>
+<style>
+.grund{fill:#fff}text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:19px}
+.zeit{font-weight:700}.klein{font-size:18px}.linie{stroke:#566068;stroke-width:3}
+.e{fill:#fff;stroke:#566068;stroke-width:4}.n{fill:#2f6f8f}.s{fill:#9a3324}.o{fill:#d99a2b}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}text{fill:#e4e8ea}.linie{stroke:#9aa5ac}.e{fill:#13171a;stroke:#9aa5ac}.n{fill:#74b3d1}.s{fill:#e0705a}.o{fill:#f0bd5a}}
+</style>
+<rect class="grund" width="720" height="910"/>
+<circle class="e" cx="30" cy="28" r="10"/><text x="50" y="34">Homo erectus</text>
+<circle class="n" cx="240" cy="28" r="10"/><text x="260" y="34">Neandertaler</text>
+<circle class="s" cx="30" cy="62" r="10"/><text x="50" y="68">Homo sapiens</text>
+<circle class="o" cx="240" cy="62" r="10"/><text x="260" y="68">Urheber offen</text>
+<text class="klein" x="20" y="104">Abstände nicht maßstäblich. Zuordnung nach Forschungsstand, nicht immer sicher.</text>
+<line class="linie" x1="40" y1="140" x2="40" y2="854"/>
+<circle class="e" cx="40" cy="150" r="12"/><text class="zeit" x="76" y="152">vor 540.000 bis 430.000 Jahren</text><text x="76" y="178">Zickzack auf einer Muschel, Trinil</text>
+<circle class="n" cx="40" cy="226" r="12"/><text class="zeit" x="76" y="228">vor 176.500 Jahren</text><text x="76" y="254">Ringe aus Tropfsteinen, Bruniquel</text>
+<circle class="s" cx="40" cy="302" r="12"/><text class="zeit" x="76" y="304">mindestens 142.000 Jahre</text><text x="76" y="330">Perlen aus Schneckenhäusern, Bizmoune</text>
+<circle class="s" cx="40" cy="378" r="12"/><text class="zeit" x="76" y="380">vor etwa 100.000 Jahren</text><text x="76" y="406">Farbwerkstatt, Blombos</text>
+<circle class="s" cx="40" cy="454" r="12"/><text class="zeit" x="76" y="456">vor etwa 73.000 Jahren</text><text x="76" y="482">Gezeichnetes Gitter, Blombos</text>
+<circle class="o" cx="40" cy="530" r="12"/><text class="zeit" x="76" y="532">mindestens 67.800 Jahre</text><text x="76" y="558">Handumriss, Muna</text>
+<circle class="n" cx="40" cy="606" r="12"/><text class="zeit" x="76" y="608">mindestens 57.000 Jahre</text><text x="76" y="634">Fingerspuren, La Roche-Cotard</text>
+<circle class="s" cx="40" cy="682" r="12"/><text class="zeit" x="76" y="684">mindestens 51.200 Jahre</text><text x="76" y="710">Schwein und Gestalten, Sulawesi</text>
+<circle class="s" cx="40" cy="758" r="12"/><text class="zeit" x="76" y="760">vor 40.000 bis 35.000 Jahren</text><text x="76" y="786">Löwenmensch, Schwäbische Alb</text>
+<circle class="s" cx="40" cy="834" r="12"/><text class="zeit" x="76" y="836">vor etwa 34.000 Jahren</text><text x="76" y="862">Gräber mit Perlen, Sungir</text>
+</svg>
