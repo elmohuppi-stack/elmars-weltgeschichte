@@ -2,16 +2,17 @@
 import '@fontsource-variable/archivo/wdth.css';
 import '@fontsource-variable/literata/opsz.css';
 import '../styles/global.css';
-interface Props { title?: string; description?: string; epoche?: string; reiter?: 'zeit' | 'fragen'; breit?: boolean }
-const { title, epoche, reiter, breit, description = 'Erzählerische Essays über Menschheitsgeschichte, Ideen und historische Deutungen.' } = Astro.props;
+interface Props { title?: string; description?: string; epoche?: string; reiter?: 'zeit' | 'fragen' }
+const { title, epoche, reiter, description = 'Erzählerische Essays über Menschheitsgeschichte, Ideen und historische Deutungen.' } = Astro.props;
+// Ein neuer Weg braucht nur eine Zeile: Ziel, Name und die Pfade seines Symbols (24 × 24).
 const wege = [
-  { href: '/', text: 'Übersicht' },
-  { href: '/religionen/', text: 'Religionen' },
-  { href: '/kulturen/', text: 'Kulturen' },
-  { href: '/geschichte-denken/', text: 'Debatten' },
-  { href: '/zeitachse/', text: 'Zeitachse' },
-  { href: '/fragen/', text: 'Fragen' },
-  { href: '/schlagworte/', text: 'Schlagworte' },
+  { href: '/', text: 'Übersicht', symbol: '<path d="M3 11 12 4l9 7"/><path d="M5.5 9.5V20h13V9.5"/>' },
+  { href: '/religionen/', text: 'Religionen', symbol: '<path d="M12 3c1 4 5 5.5 5 10.5a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 .3 1.8 1 2.5 2 3C11 8.5 11 6 12 3Z"/>' },
+  { href: '/kulturen/', text: 'Kulturen', symbol: '<path d="M3 9 12 4l9 5ZM5.5 12v5M10 12v5M14 12v5M18.5 12v5M3 20h18"/>' },
+  { href: '/geschichte-denken/', text: 'Debatten', symbol: '<path d="M3 5h12v9H8l-4 3v-3H3ZM18 9h3v8h-1v3l-4-3h-5"/>' },
+  { href: '/zeitachse/', text: 'Zeitachse', symbol: '<path d="M2 12h20M6 9.8V5M13 14.2V19M19 9.8V7"/><circle cx="6" cy="12" r="2.2"/><circle cx="13" cy="12" r="2.2"/>' },
+  { href: '/fragen/', text: 'Fragen', symbol: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/>' },
+  { href: '/schlagworte/', text: 'Schlagworte', symbol: '<path d="M3 12V4h8l10 10-7 7ZM7.5 8h.01"/>' },
 ];
 const aktuell = (href: string) => Astro.url.pathname.startsWith(href) && (href !== '/' || Astro.url.pathname === '/') ? 'page' : undefined;
 ---
@@ -28,23 +29,43 @@ const aktuell = (href: string) => Astro.url.pathname.startsWith(href) && (href !
       try {
         const thema = localStorage.getItem('thema');
         if (thema === 'light' || thema === 'dark') document.documentElement.dataset.thema = thema;
+        if (localStorage.getItem('menue') === 'offen') document.documentElement.dataset.menue = 'offen';
       } catch {}
     </script>
   </head>
   <body data-epoche={epoche}>
     <a class="sprung" href="#inhalt">Zum Inhalt</a>
-    <header class:list={['kopf', { breit }]}>
-      <a class="name" href="/">Elmars Weltgeschichte</a>
-      <nav aria-label="Weitere Wege">
-        {wege.map((w) => <a href={w.href} aria-current={aktuell(w.href)}>{w.text}</a>)}
+    <div class="handykopf">
+      <a class="name" href="/" aria-label="History: zur Übersicht">History</a>
+    </div>
+    <button type="button" class="menueknopf" aria-controls="menue" aria-expanded="false" aria-label="Menü öffnen">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
+    <div class="abdunkeln" hidden></div>
+    <header class="menue" id="menue">
+      <a class="name" href="/" aria-label="History: zur Übersicht">History</a>
+      <nav aria-label="Hauptmenü">
+        {wege.map((w) => (
+          <a class="eintrag" href={w.href} title={w.text} aria-current={aktuell(w.href)}>
+            <svg viewBox="0 0 24 24" aria-hidden="true" set:html={w.symbol} />
+            <span>{w.text}</span>
+          </a>
+        ))}
       </nav>
       <div class="werkzeuge">
-        <a class="symbol" href="/suche/" aria-label="Suche" title="Suche" aria-current={aktuell('/suche/')}>
+        <a class="eintrag" href="/suche/" title="Suche" aria-current={aktuell('/suche/')}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.8-3.8" /></svg>
+          <span>Suche</span>
         </a>
-        <button type="button" class="symbol" id="thema">
+        <button type="button" class="eintrag" id="thema">
           <svg class="mond" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" /></svg>
           <svg class="sonne" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" /><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" /></svg>
+          <span></span>
+        </button>
+        <button type="button" class="eintrag" id="breite">
+          <svg class="auf" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6M19 5v14" /></svg>
+          <svg class="zu" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6M5 5v14" /></svg>
+          <span>Einklappen</span>
         </button>
       </div>
     </header>
@@ -66,6 +87,7 @@ const aktuell = (href: string) => Astro.url.pathname.startsWith(href) && (href !
         const text = dunkel() ? 'Zur hellen Darstellung wechseln' : 'Zur dunklen Darstellung wechseln';
         knopf.setAttribute('aria-label', text);
         knopf.title = text;
+        knopf.querySelector('span')!.textContent = dunkel() ? 'Helle Darstellung' : 'Dunkle Darstellung';
       }
       knopf.addEventListener('click', () => {
         const neu = dunkel() ? 'light' : 'dark';
@@ -79,9 +101,55 @@ const aktuell = (href: string) => Astro.url.pathname.startsWith(href) && (href !
       addEventListener('storage', () => zeigen());
       zeigen();
 
-      // Alles, was unter dem festen Kopf kleben oder dorthin springen soll, braucht seine Höhe.
-      const kopf = document.querySelector<HTMLElement>('.kopf')!;
-      new ResizeObserver(() => wurzel.style.setProperty('--kopfhoehe', `${kopf.offsetHeight}px`)).observe(kopf);
+      // Breite der Seitenleiste am Bildschirm: die Wahl bleibt gemerkt.
+      const breite = document.querySelector<HTMLButtonElement>('#breite')!;
+      function breiteZeigen(offen = wurzel.dataset.menue === 'offen') {
+        if (offen) wurzel.dataset.menue = 'offen';
+        else delete wurzel.dataset.menue;
+        const text = offen ? 'Menü einklappen' : 'Menü ausklappen';
+        breite.setAttribute('aria-label', text);
+        breite.title = text;
+      }
+      breite.addEventListener('click', () => {
+        const offen = wurzel.dataset.menue !== 'offen';
+        try { offen ? localStorage.setItem('menue', 'offen') : localStorage.removeItem('menue'); } catch {}
+        breiteZeigen(offen);
+      });
+      breiteZeigen();
+
+      // Am Handy schiebt sich das Menü von rechts ein.
+      const menue = document.querySelector<HTMLElement>('#menue')!;
+      const menueknopf = document.querySelector<HTMLButtonElement>('.menueknopf')!;
+      const abdunkeln = document.querySelector<HTMLElement>('.abdunkeln')!;
+      const hinter = document.querySelectorAll<HTMLElement>('.sprung, .handykopf, main, .fuss');
+      const schmal = matchMedia('(max-width: 52rem)');
+      function schieben(offen: boolean) {
+        menue.classList.toggle('da', offen);
+        abdunkeln.hidden = !offen;
+        hinter.forEach((teil) => (teil.inert = offen));
+        document.body.style.overflow = offen ? 'hidden' : '';
+        menueknopf.setAttribute('aria-expanded', String(offen));
+        menueknopf.setAttribute('aria-label', offen ? 'Menü schließen' : 'Menü öffnen');
+      }
+      menueknopf.addEventListener('click', () => {
+        const offen = !menue.classList.contains('da');
+        schieben(offen);
+        if (offen) menue.querySelector('a')!.focus();
+      });
+      const schliessen = () => { schieben(false); menueknopf.focus(); };
+      abdunkeln.addEventListener('click', schliessen);
+      addEventListener('keydown', (e) => { if (e.key === 'Escape' && menue.classList.contains('da')) schliessen(); });
+      schmal.addEventListener('change', () => schieben(false));
+      addEventListener('pageshow', () => schieben(false));
+
+      // Der Menüknopf macht beim Weiterlesen Platz und kommt beim Zurückblättern wieder.
+      let zuletzt = scrollY;
+      addEventListener('scroll', () => {
+        const y = Math.max(0, scrollY);
+        if (Math.abs(y - zuletzt) < 8) return;
+        menueknopf.classList.toggle('weg', y > zuletzt && y > 80);
+        zuletzt = y;
+      }, { passive: true });
     </script>
   </body>
 </html>
