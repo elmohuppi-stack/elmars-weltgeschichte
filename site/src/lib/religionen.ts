@@ -1,5 +1,5 @@
 /**
- * Rubriken „Religionen“, „Kulturen“ und „Debatten“: Reihen als Leseweg. Die Artikel liegen weiter in ihrer
+ * Rubriken „Menschheit“, „Religionen“, „Kulturen“ und „Debatten“: Reihen als Leseweg. Die Artikel liegen weiter in ihrer
  * Epoche oder unter content/querschnitt/; zur Reihe gehören sie über ihre `topic`-ID.
  */
 import type { REGIONEN } from './struktur';
@@ -452,13 +452,39 @@ export const DENKEN: Reihe[] = [
   },
 ];
 
+export const MENSCHHEIT: Reihe[] = [
+  {
+    slug: 'menschwerden', titel: 'Wie wir Menschen wurden', leittitel: 'Bevor es Geschichte gab',
+    wirkungTitel: 'Davor und danach',
+    text: 'Was konnten unsere Vorfahren gemeinsam, was keiner allein konnte?',
+    zeit: '3,3 Millionen Jahre bis zur Schrift', von: -3300000,
+    gruppen: [
+      { titel: 'Hand und Gruppe', teile: [
+        { topic: 'feuer-und-stein', titel: 'Feuer und Stein', zeit: '3,3 Mio. – 40.000 Jahre', text: 'Steingeräte, Feuer, Kochen, Speere und Kleidung.' },
+        { topic: 'es-braucht-eine-gruppe', titel: 'Es braucht eine Gruppe', zeit: '2 Mio. – 10.000 Jahre', text: 'Lange Kindheit, viele Helfer, Teilen, Pflege und Gewalt.' },
+      ] },
+      { titel: 'Verständigung und Sprache', teile: [
+        { topic: 'vor-dem-ersten-wort', titel: 'Vor dem ersten Wort', zeit: 'vor der Sprache', text: 'Warnrufe, Gesten, Kehlkopf, Gehirn und Gene.' },
+        { topic: 'ursprung-der-sprache', titel: 'Wie die Sprache in die Welt kam', zeit: 'offen', text: 'Erfunden oder gewachsen? Theorien, Streit und das Beispiel Nicaragua.' },
+      ] },
+      { titel: 'Erzählen, Zeichen, Gedächtnis', teile: [
+        { topic: 'geschichten-am-feuer', titel: 'Geschichten am Feuer', zeit: 'Altsteinzeit', text: 'Klatsch, Regeln, Vertrauen und Netze über weite Wege.' },
+        { topic: 'zeichen-bilder-geister', titel: 'Zeichen, Bilder, Geister', zeit: '300.000 – 10.000 Jahre', text: 'Ocker, Perlen, Höhlenbilder, Flöten und Gräber.' },
+        { topic: 'wissen-das-bleibt', titel: 'Das Wissen, das nicht stirbt', zeit: 'bis zur Schrift', text: 'Nachahmen, Lehren, Kultur, die sich aufschichtet.' },
+      ] },
+    ],
+    wirkung: ['menschwerdung-drei-millionen-jahre', 'ausbreitung-des-menschen', 'ende-der-eiszeit', 'vom-fruehen-menschen-zu-zivilisationen'],
+  },
+];
+
 export const RUBRIKEN = {
+  menschheit: { slug: 'menschheit', titel: 'Menschheit', farbe: 'ocker', reihen: MENSCHHEIT },
   religionen: { slug: 'religionen', titel: 'Religionen', farbe: 'violett', reihen: REIHEN },
   kulturen: { slug: 'kulturen', titel: 'Kulturen', farbe: 'petrol', reihen: KULTUREN },
   denken: { slug: 'geschichte-denken', titel: 'Debatten', farbe: 'grau', reihen: DENKEN },
 };
-const ALLE = [...REIHEN, ...KULTUREN, ...DENKEN];
-export const rubrik = (r: Reihe) => (DENKEN.includes(r) ? RUBRIKEN.denken : KULTUREN.includes(r) ? RUBRIKEN.kulturen : RUBRIKEN.religionen);
+const ALLE = [...MENSCHHEIT, ...REIHEN, ...KULTUREN, ...DENKEN];
+export const rubrik = (r: Reihe) => (MENSCHHEIT.includes(r) ? RUBRIKEN.menschheit : DENKEN.includes(r) ? RUBRIKEN.denken : KULTUREN.includes(r) ? RUBRIKEN.kulturen : RUBRIKEN.religionen);
 
 export const teile = (r: Reihe) => r.gruppen.flatMap((g) => g.teile);
 
