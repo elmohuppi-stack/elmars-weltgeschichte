@@ -114,7 +114,7 @@ Für Europa war das ein Schock, der den dritten Kreuzzug auslöste. Für die Men
 
 Um 1050 war das Kalifat von Bagdad nur noch ein Schatten. Der Kalif segnete, herrschen taten andere. Im Osten erschienen türkische Reiter, die Seldschuken, die 1055 Bagdad einnahmen. Ihr Anführer ließ sich zum Sultan machen, ein neuer Titel für den, der die Macht hat. Sie waren Sunniten und bekämpften die schiitischen Fatimiden in Kairo, die ihr eigenes Kalifat führten.
 
-![Karte mit Konstantinopel, Manzikert, Edessa, Antiochia, Aleppo, Damaskus, Akkon, Hattin, Jerusalem, Kairo und Bagdad.](/bilder/kreuzfahrer-orte-karte.svg "Die Orte dieses Artikels. Ohne Grenzen, denn die Herrschaften wechselten oft. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/), gemeinfrei.")
+![Karte mit Konstantinopel, Manzikert, Edessa, Antiochia, Aleppo, Damaskus, Akkon, Hattin, Jerusalem, Kairo und Bagdad.](/bilder/kreuzfahrer-orte-karte.svg "Die Orte dieses Artikels. Ohne Grenzen, denn die Herrschaften wechselten oft. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/downloads/50m-physical-vectors/), gemeinfrei.")
 
 1071 besiegten die Seldschuken bei Manzikert im Osten Anatoliens das byzantinische Heer und nahmen den Kaiser gefangen. In den folgenden Jahrzehnten strömten türkische Stämme nach Anatolien. Der Name, unter dem wir das Land heute kennen, ist auch ihr Erbe. Zugleich zerfiel das Seldschukenreich nach 1092 in streitende Teile. Syrien war eine Landschaft aus Stadtfürsten, die einander misstrauten.
 

@@ -28,7 +28,7 @@ Und doch gilt sein Reich als das große Beispiel der Duldsamkeit. Wie passt das 
 
 Um 550 v. Chr. war der persische König Kyros eine Randfigur. Gut zwanzig Jahre später gehörten ihm das Reich der Meder, Lydien und Babylonien. 539 zog er in Babylon ein, die größte Stadt jener Zeit. Auf einem Tonzylinder ließ er schreiben, der babylonische Stadtgott Marduk habe ihn erwählt, und er habe Götterbilder und Verschleppte heimgeschickt. Manche nennen den Zylinder die erste Erklärung der Menschenrechte. Das ist er nicht, er folgt dem Muster alter Königsinschriften. Aber die Politik dahinter war echt: Judäer durften heimkehren und einen neuen Tempel bauen.
 
-![Karte vom Mittelmeer bis Iran mit Persepolis, Susa, Babylon, Sardes, Memphis, Elephantine und Athen.](/bilder/perser-orte-karte.svg "Orte aus diesem Artikel. Flussläufe nach heutigem Stand, ohne Grenzen. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/), gemeinfrei.")
+![Karte vom Mittelmeer bis Iran mit Persepolis, Susa, Babylon, Sardes, Memphis, Elephantine und Athen.](/bilder/perser-orte-karte.svg "Orte aus diesem Artikel. Flussläufe nach heutigem Stand, ohne Grenzen. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/downloads/50m-physical-vectors/), gemeinfrei.")
 
 Sein Sohn Kambyses nahm Ägypten. Dann starb er, und Dareios riss die Macht an sich. Der Mann, den er stürzte, war laut Dareios ein Betrüger, der sich als Bruder des Königs ausgab. Viele Forscher halten es für möglich, dass es der echte Bruder war. Sicher ist: Fast das ganze Reich erhob sich, und Dareios schlug zurück, teils mit Verstümmelung und Pfählen.
 

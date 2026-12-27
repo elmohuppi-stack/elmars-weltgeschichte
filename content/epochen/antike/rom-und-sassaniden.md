@@ -94,7 +94,7 @@ Das Relief erzählt vom Höhepunkt eines Kampfes, der schon unter den Parthern b
 
 224 schlug Ardaschir, ein Fürst aus der Persis, den letzten Partherkönig, wie der [vorige Teil](/artikel/hellenismus-parther/) erzählt. Er und sein Sohn Schapur bauten ein strafferes Reich: mit Statthaltern, einem Beamtenapparat, Städten, die der König gründete, und einer Priesterschaft, die eng mit dem Thron verbunden war. Der Zoroastrismus wurde zur Religion des Staates, heilige Feuer brannten in Tempeln, und mächtige Priester wie Kartir rühmten sich in Inschriften, sie hätten andere Glauben bekämpft, Juden, Christen, Buddhisten und Manichäer.
 
-![Karte mit Ktesiphon, Nisibis, Edessa, Antiochia, Palmyra, Ninive, Jerusalem, Alexandria und Konstantinopel.](/bilder/sassaniden-grenze-karte.svg "Zwischen den beiden Mächten lagen Städte wie Nisibis und Edessa. Ohne Grenzen dargestellt, sie wechselten. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/), gemeinfrei.")
+![Karte mit Ktesiphon, Nisibis, Edessa, Antiochia, Palmyra, Ninive, Jerusalem, Alexandria und Konstantinopel.](/bilder/sassaniden-grenze-karte.svg "Zwischen den beiden Mächten lagen Städte wie Nisibis und Edessa. Ohne Grenzen dargestellt, sie wechselten. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/downloads/50m-physical-vectors/), gemeinfrei.")
 
 Die Könige nannten sich „König der Könige von Iran und Nicht-Iran“. Ktesiphon am Tigris, mit seiner gewaltigen Bogenhalle, von der ein Stück noch steht, war der Ort ihres Glanzes. Die Gesellschaft war in Stände gegliedert: Priester, Krieger, Schreiber und das arbeitende Volk. Ein Aufstieg war schwer.
 

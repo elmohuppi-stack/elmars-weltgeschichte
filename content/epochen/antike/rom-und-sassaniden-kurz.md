@@ -32,7 +32,7 @@ An einer Felswand in Iran sitzt ein König auf seinem Pferd. Vor ihm kniet ein M
 
 Die Grenze lief durch Obermesopotamien und Armenien. Städte wechselten, Menschen wurden verschleppt. 363 fiel Kaiser Julian auf einem Feldzug, und sein Nachfolger gab die Stadt Nisibis auf. Doch es gab auch lange Friedenszeiten, in denen sich die Herrscher „Brüder“ nannten. Beide bezahlten arabische Stämme als Grenzwächter.
 
-![Karte mit Ktesiphon, Nisibis, Edessa, Antiochia, Palmyra, Ninive, Jerusalem, Alexandria und Konstantinopel.](/bilder/sassaniden-grenze-karte.svg "Zwischen den beiden Mächten lagen Städte wie Nisibis und Edessa. Ohne Grenzen dargestellt, sie wechselten. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/), gemeinfrei.")
+![Karte mit Ktesiphon, Nisibis, Edessa, Antiochia, Palmyra, Ninive, Jerusalem, Alexandria und Konstantinopel.](/bilder/sassaniden-grenze-karte.svg "Zwischen den beiden Mächten lagen Städte wie Nisibis und Edessa. Ohne Grenzen dargestellt, sie wechselten. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/downloads/50m-physical-vectors/), gemeinfrei.")
 
 Für die Christen in Persien wurde der Glaube gefährlich, seit Roms Kaiser Christ war. Verfolgungen kamen und gingen. Die Kirche des Ostens wuchs trotzdem und sandte Missionare bis China.
 

@@ -94,7 +94,7 @@ Glaube spielt eine große Rolle, und Gruppen berufen sich auf ihn, um zu töten.
 
 Die Linien von Sykes und Picot von 1916 sind berühmt, so wurden sie freilich nie umgesetzt. Die tatsächlichen Grenzen entstanden in Konferenzen, Kriegen und Verträgen der folgenden Jahre, wie [Unter Mandat und neuen Königen](/artikel/nahost-mandate/) erzählt. Sie haben Kurden verteilt und Gruppen in Staaten zusammengesperrt, die sich nicht gewählt hatten. Aber viele Grenzen weltweit sind willkürlich, und die Staaten Jordanien oder Kuwait haben gehalten. Und wo Staaten zerbrachen, zerbrachen sie meist entlang der Macht, nicht entlang einer Linie auf der Karte.
 
-![Karte des Nahen Ostens mit den Städten Kairo, Jerusalem, Damaskus, Bagdad, Riad, Mekka und weiteren.](/bilder/mandate-orte-karte.svg "Wichtige Städte der Region. Die Länder sind ohne Grenzen beschriftet. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/), gemeinfrei.")
+![Karte des Nahen Ostens mit den Städten Kairo, Jerusalem, Damaskus, Bagdad, Riad, Mekka und weiteren.](/bilder/mandate-orte-karte.svg "Wichtige Städte der Region. Die Länder sind ohne Grenzen beschriftet. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/downloads/50m-physical-vectors/), gemeinfrei.")
 
 ## „Das Öl ist schuld“
 

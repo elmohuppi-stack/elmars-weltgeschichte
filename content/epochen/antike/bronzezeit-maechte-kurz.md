@@ -28,7 +28,7 @@ updated: "2026-12-27"
 
 Vier große Könige teilten sich den Raum: der Pharao, der Herr der Hethiter in Anatolien, die Herrscher von Babylon und von Mitanni, später Assyrien. In den Amarna-Briefen, rund 380 Tontafeln aus Ägypten, nennen sie einander Bruder und feilschen um Gold und Bräute. Die kleinen Fürsten dazwischen schrieben anders. Rib-Hadda von Byblos flehte Brief um Brief um Soldaten. Er bekam kaum welche und wurde vertrieben.
 
-![Karte des östlichen Mittelmeers mit Hattusa, Ugarit, Kadesch, Byblos, Megiddo, Amarna, Mykene, Assur und Babylon.](/bilder/bronzezeit-orte-karte.svg "Die Mächte und Städte dieses Artikels. Die Namen der Reiche zeigen ihr Kerngebiet, keine Grenzen. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/), gemeinfrei.")
+![Karte des östlichen Mittelmeers mit Hattusa, Ugarit, Kadesch, Byblos, Megiddo, Amarna, Mykene, Assur und Babylon.](/bilder/bronzezeit-orte-karte.svg "Die Mächte und Städte dieses Artikels. Die Namen der Reiche zeigen ihr Kerngebiet, keine Grenzen. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/downloads/50m-physical-vectors/), gemeinfrei.")
 
 ## Streit um eine Stadt
 

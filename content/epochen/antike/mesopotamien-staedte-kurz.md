@@ -28,7 +28,7 @@ Uruk lag im Süden des heutigen Irak, in einem Land ohne Baustein, ohne Metall u
 
 Die Flüsse Euphrat und Tigris hatten fruchtbaren Boden abgelagert. Wer Wasser auf die Felder lenkte, erntete viel Gerste. In den Sümpfen gab es Fische, Vögel und Schilf. Und auf den Flüssen ließ sich billig transportieren, was fehlte: Holz, Stein, Kupfer, sogar blauer Lapislazuli aus Afghanistan. Dafür gab man Wollstoffe. Wer tauschen will, muss Vorräte sammeln und Handwerker ernähren.
 
-![Karte Mesopotamiens mit den Flüssen Euphrat und Tigris und den frühen Städten, die meisten dicht beieinander im Süden.](/bilder/mesopotamien-staedte-karte.svg "Die Städte, von denen dieser Artikel erzählt. Die Flussläufe sind die heutigen; damals flossen sie vielfach anders, und der Golf reichte weiter ins Land. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/), gemeinfrei.")
+![Karte Mesopotamiens mit den Flüssen Euphrat und Tigris und den frühen Städten, die meisten dicht beieinander im Süden.](/bilder/mesopotamien-staedte-karte.svg "Die Städte, von denen dieser Artikel erzählt. Die Flussläufe sind die heutigen; damals flossen sie vielfach anders, und der Golf reichte weiter ins Land. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/downloads/50m-physical-vectors/), gemeinfrei.")
 
 Um 3100 v. Chr. bedeckte Uruk etwa 250 Hektar. Wie viele Menschen dort wohnten, ist geschätzt, die Zahlen reichen von 25.000 bis 50.000. Riesige Bauten mit bunten Wandmosaiken standen in der Mitte. Überall fanden Ausgräber grobe, gleich große Schalen, vermutlich für Essensrationen.
 

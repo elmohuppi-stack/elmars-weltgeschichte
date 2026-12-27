@@ -91,7 +91,7 @@ Zur gleichen Zeit führte im Herzen Arabiens ein anderer Mann seine Kamelreiter 
 
 1920 verteilte die Konferenz von San Remo die ehemals osmanischen Gebiete. Frankreich erhielt Syrien und Libanon, Großbritannien Palästina mit Transjordanien und Mesopotamien, aus dem der Irak wurde. Der Völkerbund bestätigte das als „Mandate“: Die Siegermacht sollte die Völker verwalten und zur Unabhängigkeit führen, unter Aufsicht einer Kommission in Genf. Gebiete dieser Art galten als „Klasse A“, fast reif für die Selbstständigkeit.
 
-![Karte mit Kairo, Jerusalem, Amman, Beirut, Damaskus, Mossul, Bagdad, Basra, Riad, Medina und Mekka.](/bilder/mandate-orte-karte.svg "Die Städte dieses Artikels. Die Länder sind ohne Grenzen beschriftet. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/), gemeinfrei.")
+![Karte mit Kairo, Jerusalem, Amman, Beirut, Damaskus, Mossul, Bagdad, Basra, Riad, Medina und Mekka.](/bilder/mandate-orte-karte.svg "Die Städte dieses Artikels. Die Länder sind ohne Grenzen beschriftet. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/downloads/50m-physical-vectors/), gemeinfrei.")
 
 In der Praxis regierten Briten und Franzosen mit Truppen, Zensur und Beamten. Sie unterschieden sich aber. Die Briten setzten lieber auf einheimische Herrscher, die sie beeinflussen konnten. Die Franzosen regierten direkter und teilten ihre Gebiete in kleine Einheiten auf. Beide kosteten Geld, und im Mutterland stritt man, ob es sich lohnte. Wie das Osmanische Reich zu Ende ging und die Versprechen an Araber und Zionisten sich widersprachen, erzählt [Das Ende des Osmanischen Reiches](/artikel/osmanisches-ende/).
 

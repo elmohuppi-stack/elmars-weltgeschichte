@@ -28,7 +28,7 @@ In Berlin steht ein blaues Tor aus Babylon. Wer hindurchgeht und abends die Nach
 
 „Schon immer Krieg“ erklärt nicht, warum Gewalt zu bestimmten Zeiten ausbrach. Europa führte in denselben Jahrhunderten Religionskriege und zwei Weltkriege. „Die Religion ist schuld“ übersieht, dass hinter ihr oft Land, Macht und Sicherheit stehen. „Die Grenzen sind künstlich“ stimmt teils, doch viele willkürliche Grenzen halten. „Das Öl ist schuld“ passt nicht zum armen Jemen mit seinem Krieg. Und „die anderen sind schuld“ verschweigt, dass Herrscher und Milizen selbst Kriege begannen und Minderheiten verfolgten. An jeder Antwort ist etwas, keine reicht.
 
-![Karte des Nahen Ostens mit den Städten Kairo, Jerusalem, Damaskus, Bagdad, Riad, Mekka und weiteren.](/bilder/mandate-orte-karte.svg "Wichtige Städte der Region. Die Länder sind ohne Grenzen beschriftet. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/), gemeinfrei.")
+![Karte des Nahen Ostens mit den Städten Kairo, Jerusalem, Damaskus, Bagdad, Riad, Mekka und weiteren.](/bilder/mandate-orte-karte.svg "Wichtige Städte der Region. Die Länder sind ohne Grenzen beschriftet. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/downloads/50m-physical-vectors/), gemeinfrei.")
 
 ## Was mehr erklärt
 

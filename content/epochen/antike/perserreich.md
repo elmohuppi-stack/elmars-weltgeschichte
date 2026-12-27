@@ -102,7 +102,7 @@ Der König ist Dareios. Die Gefangenen sind Anführer von Aufständen, die er na
 
 Um 550 v. Chr. war Persis, eine Landschaft im Südwesten Irans, kein Zentrum der Welt. Dort herrschte ein König namens Kyros, abhängig oder halb abhängig von den Medern im Norden. Die großen Mächte saßen anderswo: in Babylon, in Ägypten, in Lydien in Kleinasien, wo König Krösus für seinen Reichtum bekannt war.
 
-![Karte vom Mittelmeer bis Iran mit Persepolis, Susa, Babylon, Sardes, Memphis, Elephantine und Athen.](/bilder/perser-orte-karte.svg "Orte aus diesem Artikel. Flussläufe nach heutigem Stand, ohne Grenzen. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/), gemeinfrei.")
+![Karte vom Mittelmeer bis Iran mit Persepolis, Susa, Babylon, Sardes, Memphis, Elephantine und Athen.](/bilder/perser-orte-karte.svg "Orte aus diesem Artikel. Flussläufe nach heutigem Stand, ohne Grenzen. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/downloads/50m-physical-vectors/), gemeinfrei.")
 
 Innerhalb von gut zwanzig Jahren hatte Kyros die Meder, Lydien und Babylonien unterworfen und war weit nach Zentralasien gezogen. Die Griechen erzählten sich, er sei als Säugling ausgesetzt und von Hirten großgezogen worden. So ähnlich hatte man schon von Sargon erzählt. Seine eigene Inschrift sagt nüchterner, er sei Sohn, Enkel und Urenkel von Königen von Anschan. Was ihn so erfolgreich machte, wissen wir nur ungefähr: gute Heere, geschickte Bündnisse, die Unzufriedenheit in den angegriffenen Reichen und Glück.
 

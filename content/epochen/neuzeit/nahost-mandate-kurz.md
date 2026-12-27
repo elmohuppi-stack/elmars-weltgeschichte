@@ -28,7 +28,7 @@ August 1921 in Bagdad. Eine Kapelle spielt „God Save the King“, denn der neu
 
 1920 verteilte man die osmanischen Gebiete. Frankreich bekam Syrien und Libanon, Großbritannien Palästina, Transjordanien und den Irak. Der Völkerbund nannte das Mandate: Die Mächte sollten die Völker zur Selbstständigkeit führen. In Wahrheit regierten sie mit Soldaten und Beamten. Die Briten setzten lieber einheimische Herrscher ein, die Franzosen regierten direkter und teilten auf.
 
-![Karte mit Kairo, Jerusalem, Amman, Beirut, Damaskus, Mossul, Bagdad, Basra, Riad, Medina und Mekka.](/bilder/mandate-orte-karte.svg "Die Städte dieses Artikels. Die Länder sind ohne Grenzen beschriftet. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/), gemeinfrei.")
+![Karte mit Kairo, Jerusalem, Amman, Beirut, Damaskus, Mossul, Bagdad, Basra, Riad, Medina und Mekka.](/bilder/mandate-orte-karte.svg "Die Städte dieses Artikels. Die Länder sind ohne Grenzen beschriftet. | Karte: eigene Darstellung, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/downloads/50m-physical-vectors/), gemeinfrei.")
 
 ## Irak, Syrien, Libanon
 
