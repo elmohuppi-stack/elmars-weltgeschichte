@@ -168,6 +168,7 @@ html[data-fassung="kurz"] [data-weg="lang"],
 html[data-fassung="lang"] [data-weg="kurz"] { display: none !important; }
 .wege { display: inline-flex; flex-wrap: wrap; gap: 0 .8rem; }
 .wege a { position: relative; z-index: 1; font-weight: 700; white-space: nowrap; }
+.ton { margin-left: .3em; color: var(--leise); }
 .tabelle td .wege a { display: inline; font-size: inherit; text-decoration: underline; }
 .spurkopf .fassungen-wahl { font-size: .95rem; }
 .spurkopf .fassungen-wahl { background: transparent; border-color: var(--linie); }

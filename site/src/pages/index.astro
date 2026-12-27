@@ -5,12 +5,18 @@ import { eintraege, type Eintrag, type Fassung } from '../lib/einstieg';
 import { ARTEN, EPOCHEN, REGIONEN, THEMEN } from '../lib/struktur';
 
 const liste = await eintraege();
+/** Aufnahmen gibt es je Länge; bei „nur Kurzfassung“ steht ihre im Eintrag selbst. */
+const ton = (e: Eintrag) => ({ tonKurz: !!e.kurz?.hoerminuten, tonLang: !e.nurKurz && !!e.hoerminuten });
+const vertont = (e: Eintrag) => Object.values(ton(e)).includes(true);
 const gruppen = ([
   ['themen', 'Thema', THEMEN],
   ['epochen', 'Epoche', EPOCHEN.map((e) => e.titel)],
   ['regionen', 'Region', REGIONEN],
   ['arten', 'Art', ARTEN],
-] as const).map(([id, name, werte]) => ({ id, name, werte: werte.filter((w) => liste.some((e) => (e[id] as string[]).includes(w))) }));
+] as const).map(([id, name, werte]) => ({ id: id as string, name: name as string, werte: werte.filter((w) => liste.some((e) => (e[id] as string[]).includes(w))) as string[] }));
+if (liste.some(vertont)) gruppen.push({ id: 'ton', name: 'Ton', werte: ['Vertont'] });
+/** Zeichen an jeder Länge, zu der es eine Aufnahme gibt. */
+const note = '<span class="ton" role="img" aria-label="vertont" title="Mit Aufnahme einer KI-Stimme">♪</span>';
 
 /** „Japan: Vom … zur Weltmacht“ wird zu Titel und Untertitel. */
 const teile = (titel: string) => titel.match(/^(.*?)(?::| [–-]) (.*)$/)?.slice(1) ?? [titel, ''];
@@ -32,7 +38,7 @@ const spanne = (e: Eintrag) => (e.von === undefined ? undefined : `left:${ort(e.
 const daten = liste.map((e) => ({
   id: e.id, fertig: e.fertig, suche: e.suchtext, themen: e.themen, epochen: e.epochen, regionen: e.regionen, arten: e.arten,
   neu: e.neu, zeit: e.von ?? 99999, az: e.titel, kurz: e.minuten ?? 99999,
-  hatKurz: !!e.kurz, hatLang: !e.nurKurz, minutenKurz: e.kurz?.minuten ?? 99999,
+  hatKurz: !!e.kurz, hatLang: !e.nurKurz, minutenKurz: e.kurz?.minuten ?? 99999, ...ton(e),
 }));
 ---
 <Base>
@@ -82,8 +88,8 @@ const daten = liste.map((e) => ({
           {varianten(e).map(({ v, nur }) => <p class={nur}>{v.text}</p>)}
           <div class="marken">{e.themen.map((t) => <button type="button" data-gruppe="themen" data-wert={t}>{t}</button>)}</div>
           <p class="angaben"><span>{e.zeit}</span>{paar(e) ? (
-            <span class="wege"><a data-weg="kurz" href={e.kurz!.link}>Kurz · {e.kurz!.minuten} Min.</a><a data-weg="lang" href={e.link}>Lang · {e.minuten} Min.</a></span>
-          ) : <span>{dauer(e)}</span>}</p>
+            <span class="wege"><a data-weg="kurz" href={e.kurz!.link}>Kurz · {e.kurz!.minuten} Min.{e.kurz!.hoerminuten && <Fragment set:html={note} />}</a><a data-weg="lang" href={e.link}>Lang · {e.minuten} Min.{e.hoerminuten && <Fragment set:html={note} />}</a></span>
+          ) : <span>{dauer(e)}{vertont(e) && <Fragment set:html={note} />}</span>}</p>
           {spanne(e) && <span class="spanne" aria-hidden="true"><i style={spanne(e)} /></span>}
         </li>
       ))}
@@ -108,8 +114,8 @@ const daten = liste.map((e) => ({
               <td class="weg">{spanne(e) && <span class="spanne" aria-hidden="true"><i style={spanne(e)} /></span>}</td>
               <td class="weg"><div class="marken">{e.themen.map((t) => <button type="button" data-gruppe="themen" data-wert={t}>{t}</button>)}</div></td>
               <td>{paar(e) ? (
-                <span class="wege"><a data-weg="kurz" href={e.kurz!.link}>Kurz · {e.kurz!.minuten} Min.</a><a data-weg="lang" href={e.link}>Lang · {e.minuten} Min.</a></span>
-              ) : dauer(e)}</td>
+                <span class="wege"><a data-weg="kurz" href={e.kurz!.link}>Kurz · {e.kurz!.minuten} Min.{e.kurz!.hoerminuten && <Fragment set:html={note} />}</a><a data-weg="lang" href={e.link}>Lang · {e.minuten} Min.{e.hoerminuten && <Fragment set:html={note} />}</a></span>
+              ) : <>{dauer(e)}{vertont(e) && <Fragment set:html={note} />}</>}</td>
             </tr>
           ))}
         </tbody>
@@ -145,9 +151,9 @@ const daten = liste.map((e) => ({
 
   <script type="application/json" id="daten" set:html={JSON.stringify(daten).replaceAll('<', '\\u003c')} />
   <script>
-    type Gruppe = 'themen' | 'epochen' | 'regionen' | 'arten';
+    type Gruppe = 'themen' | 'epochen' | 'regionen' | 'arten' | 'ton';
     type Sortierung = 'neu' | 'zeit' | 'az' | 'kurz';
-    type Artikel = Record<Gruppe, string[]> & { id: string; fertig: boolean; suche: string; neu: number; zeit: number; az: string; kurz: number; hatKurz: boolean; hatLang: boolean; minutenKurz: number };
+    type Artikel = Record<Gruppe, string[]> & { id: string; fertig: boolean; suche: string; neu: number; zeit: number; az: string; kurz: number; hatKurz: boolean; hatLang: boolean; minutenKurz: number; tonKurz: boolean; tonLang: boolean };
     /** „beide“, „kurz“ oder „lang“; ohne Schalter gibt es keine Kurzfassung. */
     const fassung = () => document.documentElement.dataset.fassung ?? 'beide';
 
@@ -161,7 +167,7 @@ const daten = liste.map((e) => ({
 
     // Filter gelten für den Besuch, die Ansicht merkt sich der Browser dauerhaft.
     const stand = JSON.parse(sessionStorage.getItem('uebersicht') ?? '{}');
-    const wahl: Record<Gruppe, Set<string>> = { themen: new Set(stand.themen), epochen: new Set(stand.epochen), regionen: new Set(stand.regionen), arten: new Set(stand.arten) };
+    const wahl: Record<Gruppe, Set<string>> = { themen: new Set(stand.themen), epochen: new Set(stand.epochen), regionen: new Set(stand.regionen), arten: new Set(stand.arten), ton: new Set(stand.ton) };
     let sicht = localStorage.getItem('ansicht') ?? 'karten';
     let offen: boolean = stand.offen ?? false;
     let umgekehrt: boolean = stand.umgekehrt ?? false;
@@ -180,6 +186,8 @@ const daten = liste.map((e) => ({
 
     function zeigen() {
       const s = sortierung.value as Sortierung;
+      // „Vertont“ richtet sich nach der gewählten Länge.
+      for (const a of artikel) a.ton = (fassung() !== 'lang' && a.tonKurz) || (fassung() !== 'kurz' && a.tonLang) ? ['Vertont'] : [];
       const treffer = artikel.filter((a) => passt(a));
       const wert = s === 'kurz' && fassung() === 'kurz' ? 'minutenKurz' : s;
       treffer.sort((a, b) => (wert === 'az' ? a.az.localeCompare(b.az, 'de') : wert === 'neu' ? b.neu - a.neu : a[wert] - b[wert]) || a.az.localeCompare(b.az, 'de'));
@@ -230,7 +238,7 @@ const daten = liste.map((e) => ({
       $('#nichts').hidden = ids.length > 0;
 
       sessionStorage.setItem('uebersicht', JSON.stringify({
-        themen: [...wahl.themen], epochen: [...wahl.epochen], regionen: [...wahl.regionen], arten: [...wahl.arten],
+        themen: [...wahl.themen], epochen: [...wahl.epochen], regionen: [...wahl.regionen], arten: [...wahl.arten], ton: [...wahl.ton],
         offen, umgekehrt, gewaehlt, q: suche.value, sort: s, geplante: geplante.checked,
       }));
     }
