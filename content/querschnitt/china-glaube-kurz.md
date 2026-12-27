@@ -46,7 +46,7 @@ Konfessionskriege wie in Europa gab es kaum, Aufstände mit religiösem Kern abe
 
 Die Kommunisten sind atheistisch, in der Kulturrevolution zerstörten sie Tempel und Kirchen. Heute dürfen fünf Religionen unter Aufsicht wirken, andere werden verfolgt. Unter dem Wort Sinisierung soll der Glaube sich der Partei anpassen. Und doch pilgern Menschen weiter zum Grab und zum Tempel.
 
-Wie [Konfuzius dachte](/artikel/china-glaube/#kapitel-3) und warum [China keine Kirche hervorbrachte](/artikel/china-glaube/#kapitel-12), erzählt [der ganze Artikel](/artikel/china-glaube/).
+Wie [Konfuzius dachte](/artikel/china-glaube/#kapitel-3) und warum [China keine Kirche hervorbrachte](/artikel/china-glaube/#kapitel-11), erzählt [der ganze Artikel](/artikel/china-glaube/).
 
 # Quellen und weiterführende Literatur
 
