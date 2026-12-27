@@ -13,12 +13,14 @@
  * Voraussetzungen: rsync, SSH-Alias elmarhepp mit Docker-Rechten.
  */
 import { spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { globSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
 import { adresse } from '../src/lib/adresse.ts';
 import { sprechtext, textKennung } from '../src/lib/sprechtext.ts';
 import { zahlenSprechen } from '../src/lib/zahlen.ts';
+import { absatzZeiten } from './tts/absatzzeiten.mjs';
 
 const STIMME = 'ryan';
 const SERVER = 'elmarhepp';
@@ -41,13 +43,17 @@ const liste = JSON.parse(readFileSync(LISTE, 'utf8'));
 
 const sprich = (text) => aussprache.reduce((t, [von, nach]) => t.replaceAll(von, nach), text);
 
-function artikelListe() {
-  const alle = globSync('**/*.md', { cwd: join(WURZEL, 'content') }).filter((e) => !e.endsWith('/index.md')).map((entry) => {
+function alleArtikel() {
+  return globSync('**/*.md', { cwd: join(WURZEL, 'content') }).filter((e) => !e.endsWith('/index.md')).map((entry) => {
     const treffer = readFileSync(join(WURZEL, 'content', entry), 'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
     if (!treffer) throw new Error(`${entry}: Metadaten fehlen`);
     const daten = parse(treffer[1]);
     return { slug: adresse(entry, daten.slug), titel: daten.title, status: daten.status, body: treffer[2] };
   });
+}
+
+function artikelListe() {
+  const alle = alleArtikel();
   for (const slug of gewuenscht) if (!alle.some((a) => a.slug === slug)) throw new Error(`Kein Artikel mit slug "${slug}"`);
   return alle.filter((a) => {
     if (gewuenscht.length && !gewuenscht.includes(a.slug)) return false;
@@ -59,28 +65,59 @@ function artikelListe() {
   });
 }
 
-/** Zerlegt die Kapitel in Stücke bis MAX_ZEICHEN, möglichst an Absatz-, sonst an Satzgrenzen. Kapitel 0 ist der Titel. */
+/**
+ * Zerlegt die Kapitel in Stücke bis MAX_ZEICHEN, möglichst an Absatz-, sonst an Satzgrenzen. Kapitel 0 ist der Titel.
+ * `absaetze` nennt zu jedem Abschnitt eines Stücks die Nummer des Absatzes im Artikel.
+ */
 function stuecke(kapitel) {
+  let absatz = 0;
   return kapitel.flatMap((absaetze, nummer) => {
-    const saetze = absaetze.map(sprich).flatMap((a) => (a.length <= MAX_ZEICHEN ? [a]
-      : [...new Intl.Segmenter('de', { granularity: 'sentence' }).segment(a)].map((s) => s.segment.trim())));
+    const saetze = absaetze.map(sprich).flatMap((a) => {
+      const nr = absatz++;
+      return (a.length <= MAX_ZEICHEN ? [a]
+        : [...new Intl.Segmenter('de', { granularity: 'sentence' }).segment(a)].map((s) => s.segment.trim())).map((s) => ({ s, nr }));
+    });
     const teile = [];
-    for (const s of saetze) {
-      if (teile.length && teile.at(-1).length + s.length + 2 <= MAX_ZEICHEN) teile[teile.length - 1] += `\n\n${s}`;
-      else teile.push(s);
+    for (const { s, nr } of saetze) {
+      const letztes = teile.at(-1);
+      if (letztes && letztes.soll.length + s.length + 2 <= MAX_ZEICHEN) {
+        letztes.soll += `\n\n${s}`;
+        letztes.absaetze.push(nr);
+      } else teile.push({ soll: s, absaetze: [nr] });
     }
     // Pause danach: zwischen Kapiteln länger als zwischen Absätzen
-    return teile.map((soll, i) => ({ kapitel: nummer, soll, text: zahlenSprechen(soll), pause: i === teile.length - 1 ? 1.2 : 0.6 }));
+    return teile.map(({ soll, absaetze: nummern }, i) => ({ kapitel: nummer, soll, text: zahlenSprechen(soll), absaetze: nummern, pause: i === teile.length - 1 ? 1.2 : 0.6 }));
   });
 }
 
-function fern(befehl, argumente) {
-  const lauf = spawnSync(befehl, argumente, { encoding: 'utf8', maxBuffer: 1 << 26 });
+function fern(befehl, argumente, input) {
+  const lauf = spawnSync(befehl, argumente, { encoding: 'utf8', maxBuffer: 1 << 26, input });
   if (lauf.status) throw new Error(`${befehl} fehlgeschlagen: ${lauf.stderr.trim()}`);
   return lauf.stdout;
 }
-const ssh = (skript) => fern('ssh', ['-o', 'BatchMode=yes', '-o', 'ConnectTimeout=10', SERVER, skript]);
+const ssh = (skript, input) => fern('ssh', ['-o', 'BatchMode=yes', '-o', 'ConnectTimeout=10', SERVER, skript], input);
 const rsync = (...argumente) => fern('rsync', ['-rt', '-e', 'ssh -o BatchMode=yes -o ConnectTimeout=10', ...argumente]);
+
+/** Name des Tonstücks im Lager, wie in tts/arbeiter.py. */
+const lagername = (text) => createHash('sha256').update(text).digest('hex').slice(0, 20);
+
+/** Trägt nach, wann in den Aufnahmen welcher Absatz beginnt. Geht nur, solange der Text zur Aufnahme passt. */
+function absaetzeNachtragen() {
+  const offen = alleArtikel()
+    .filter((a) => liste[a.slug] && !liste[a.slug].absaetze && liste[a.slug].text === textKennung(a.titel, a.body))
+    .map((a) => ({ slug: a.slug, teile: stuecke(sprechtext(a.titel, a.body)) }));
+  if (!offen.length) return;
+  rsync(join(SITE, 'scripts', 'tts', 'pausen.py'), `${SERVER}:${BASIS}/`);
+  const namen = [...new Set(offen.flatMap((a) => a.teile.map((t) => lagername(t.text))))];
+  const messungen = JSON.parse(ssh(`nice python3 ${BASIS}/pausen.py ${BASIS}/lager`, JSON.stringify(namen)));
+  for (const { slug, teile } of offen) {
+    const gemessen = teile.map((t) => messungen[lagername(t.text)]);
+    if (gemessen.includes(undefined)) { console.log(`– ${slug}: Tonstücke fehlen im Lager, keine Absatzmarkierung`); continue; }
+    const { absaetze, sekunden } = absatzZeiten(teile, gemessen);
+    if (Math.abs(sekunden - liste[slug].sekunden) > 1) { console.log(`– ${slug}: Tonstücke passen nicht zur Aufnahme, keine Absatzmarkierung`); continue; }
+    liste[slug].absaetze = absaetze;
+  }
+}
 
 function eintragen() {
   const ordner = join(LAGER, 'fertig');
@@ -96,7 +133,10 @@ function eintragen() {
     neu++;
     console.log(`✓ ${slug}: ${Math.round(eintrag.sekunden / 60)} min`);
   }
-  writeFileSync(LISTE, `${JSON.stringify(Object.fromEntries(Object.entries(liste).sort(([x], [y]) => x.localeCompare(y))), null, 2)}\n`);
+  absaetzeNachtragen();
+  const json = JSON.stringify(Object.fromEntries(Object.entries(liste).sort(([x], [y]) => x.localeCompare(y))), null, 2);
+  // Die vielen Absatzzeiten in eine Zeile, sonst wird die Datei unlesbar lang.
+  writeFileSync(LISTE, `${json.replace(/"absaetze": \[[^\]]*\]/g, (a) => a.replace(/\s+/g, ' ').replace('[ ', '[').replace(' ]', ']'))}\n`);
   console.log(ssh(`cd ${BASIS}; for f in fehler/*.txt; do [ -e "$f" ] && { echo "✗ $f"; head -c 500 "$f"; echo; }; done; echo "Offene Aufträge: $(ls auftraege | wc -l)"; docker ps --filter name=^${NAME}$ --format 'Server rechnet: {{.Status}}'; docker logs --tail 3 ${NAME} 2>/dev/null || true`));
   if (neu) console.log('site/src/daten/audio.json committen und pushen, dann erscheinen die neuen Aufnahmen.');
 }

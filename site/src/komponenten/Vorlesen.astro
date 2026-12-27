@@ -1,9 +1,9 @@
 ---
 // Aufnahme mit der KI-Stimme, sonst die kostenlose Vorlesefunktion des Browsers. Beide mit kleiner Steuerung am unteren Rand.
-interface Props { aufnahme?: { datei: string; sekunden: number; kapitel?: number[] }; veraltet?: boolean }
+interface Props { aufnahme?: { datei: string; sekunden: number; kapitel?: number[]; absaetze?: number[] }; veraltet?: boolean }
 const { aufnahme, veraltet } = Astro.props;
 ---
-<div class="vorlesen" id={aufnahme && 'anhoeren'} data-pagefind-ignore data-kapitel={aufnahme && JSON.stringify(aufnahme.kapitel ?? [])} hidden={!aufnahme}>
+<div class="vorlesen" id={aufnahme && 'anhoeren'} data-pagefind-ignore data-kapitel={aufnahme && JSON.stringify(aufnahme.kapitel ?? [])} data-absaetze={aufnahme && !veraltet && JSON.stringify(aufnahme.absaetze ?? [])} hidden={!aufnahme}>
   <p><button type="button" data-vorlesen="alles">{aufnahme ? '▶ Ganzen Artikel anhören' : '▶ Ganzen Artikel vorlesen'}</button></p>
   <p class="hinweistext" role="status">
     {aufnahme
@@ -26,8 +26,9 @@ const { aufnahme, veraltet } = Astro.props;
   const text = document.querySelector<HTMLElement>('.text');
   const element = <T extends HTMLElement>(n: string) => box!.querySelector<T>(`[data-vorlesen="${n}"]`)!;
   // Kapitel, die vorgelesen werden; die Quellen am Ende bleiben stumm (wie in lib/sprechtext.ts).
+  const STUMM = /^(Quellen|Literatur|Anmerkungen|Weiterführende)/i;
   const ueberschriften = [...(text?.querySelectorAll<HTMLElement>('h2') ?? [])]
-    .filter((h) => !/^(Quellen|Literatur|Anmerkungen|Weiterführende)/i.test(h.textContent!.trim()));
+    .filter((h) => !STUMM.test(h.textContent!.trim()));
   const namen = ueberschriften.map((h) => h.textContent!.trim());
 
   function leiste(offen: boolean) {
@@ -40,9 +41,30 @@ const { aufnahme, veraltet } = Astro.props;
     nach.after(k);
   }
 
+  /** Absätze in Lesereihenfolge; Tabellen, Bilder und die Quellen am Ende bleiben stumm (wie in lib/sprechtext.ts). */
+  function gelesenes(): HTMLElement[] {
+    const alle = [...text!.querySelectorAll<HTMLElement>('h2, h3, h4, p, li')]
+      .filter((el) => el.textContent!.trim() && !el.parentElement!.closest('li')); // Unterpunkte gehören zum Listenpunkt
+    const quellen = alle.findIndex((el) => el.matches('h2') && STUMM.test(el.textContent!.trim()));
+    return quellen < 0 ? alle : alle.slice(0, quellen);
+  }
+
+  let markiert: HTMLElement | undefined;
+  function markiere(el?: HTMLElement) {
+    if (el === markiert) return;
+    markiert?.classList.remove('wird-gelesen');
+    markiert = el;
+    el?.classList.add('wird-gelesen');
+    el?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  }
+
   if (box && text && box.dataset.kapitel !== undefined) {
     const audio = box.querySelector('audio')!;
     const marken: number[] = JSON.parse(box.dataset.kapitel);
+    // Zeit 0 gehört dem Titel, der über dem Text steht. Passt die Anzahl nicht, lieber gar nicht markieren als falsch.
+    const zeiten: number[] = JSON.parse(box.dataset.absaetze ?? '[]');
+    const absaetze = gelesenes();
+    const markierbar = zeiten.length === absaetze.length + 1;
     const spiele = (ab: number) => {
       leiste(true);
       // Vor dem ersten Laden nimmt der Browser die Stelle entgegen und springt dorthin, sobald er kann.
@@ -50,8 +72,11 @@ const { aufnahme, veraltet } = Astro.props;
       audio.play().catch(() => {});
     };
     element('alles').addEventListener('click', () => spiele(0));
-    element('ende').addEventListener('click', () => { audio.pause(); audio.currentTime = 0; leiste(false); });
+    element('ende').addEventListener('click', () => { audio.pause(); audio.currentTime = 0; markiere(); leiste(false); });
+    audio.addEventListener('ended', () => markiere());
     audio.addEventListener('timeupdate', () => {
+      if (box.querySelector<HTMLElement>('.leiste')!.hidden || audio.ended) return; // nach „Beenden“ kommt noch ein Ereignis
+      if (markierbar) markiere(absaetze[zeiten.findLastIndex((z) => z <= audio.currentTime + 0.2) - 1]);
       const nr = marken.findLastIndex((m) => m <= audio.currentTime + 0.5);
       element('kapitel').textContent = namen[nr] ?? '';
     });
@@ -72,12 +97,9 @@ const { aufnahme, veraltet } = Astro.props;
         return l;
       }, []);
 
-    // Absätze in Lesereihenfolge; Tabellen und die Quellen am Ende bleiben stumm.
     const teile: { el: HTMLElement; satz: string }[] = [];
     const start = new Map<HTMLElement, number>();
-    for (const el of text.querySelectorAll<HTMLElement>('h2, h3, p, li')) {
-      if (el.matches('h2') && /^(Quellen|Literatur|Anmerkungen|Weiterführende)/i.test(el.textContent!.trim())) break;
-      if (el.parentElement!.closest('li')) continue; // schon mit dem Listenpunkt gelesen
+    for (const el of gelesenes()) {
       if (el.matches('h2')) start.set(el, teile.length);
       for (const satz of haeppchen(sprechbar(el.textContent!.trim()))) if (satz.trim()) teile.push({ el, satz });
     }
@@ -86,15 +108,6 @@ const { aufnahme, veraltet } = Astro.props;
     let stelle = 0;
     let lauf = 0;
     let stumme = 0;
-    let markiert: HTMLElement | undefined;
-
-    function markiere(el?: HTMLElement) {
-      if (el === markiert) return;
-      markiert?.classList.remove('wird-gelesen');
-      markiert = el;
-      el?.classList.add('wird-gelesen');
-      el?.scrollIntoView({ block: 'center', behavior: 'smooth' });
-    }
 
     function zustand(z: 'still' | 'laeuft' | 'pause') {
       leiste(z !== 'still');
