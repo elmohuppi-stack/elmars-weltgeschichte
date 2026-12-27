@@ -346,6 +346,40 @@ export const DENKEN: Reihe[] = [
     ],
     wirkung: ['rom-untergang-europa-lang', 'china', 'osmanen-safawiden-moguln', 'der-westen-erobert-die-welt-1750-1914', 'die-moderne-welt-seit-1945'],
   },
+  {
+    slug: 'kommunismus', titel: 'Kommunismus', leittitel: 'Traum, Revolution und Wirklichkeit',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Was aus dem Versprechen einer Gesellschaft ohne Herren und Knechte wurde, und warum.',
+    gruppen: [
+      { titel: 'Die Idee', teile: [
+        { topic: 'guetergemeinschaft', titel: 'Alles gehört allen', zeit: 'Antike – 1797', text: 'Platon, Urchristen, Müntzer, Morus und Babeuf: die lange Vorgeschichte.' },
+        { topic: 'fruehsozialismus', titel: 'Fabrik und Zukunftsstadt', zeit: '1800 – 1848', text: 'Owen, Fourier, Saint-Simon und Weitling antworten auf das Elend der Industrie.' },
+        { topic: 'marx-und-engels', titel: 'Marx und Engels', zeit: '1843 – 1883', text: 'Manifest, Kapital, Kommune und der Streit mit den Anarchisten.' },
+        { topic: 'reform-oder-revolution', titel: 'Reform oder Revolution?', zeit: '1875 – 1919', text: 'Wie sich die Arbeiterbewegung in Sozialdemokraten und Kommunisten teilte.' },
+      ] },
+      { titel: 'Revolution und Sowjetstaat', teile: [
+        { topic: 'russische-revolution', titel: 'Das Jahr 1917', zeit: '1905 – 1917', text: 'Wie der Zar fiel und die Bolschewiki die Macht nahmen.' },
+        { topic: 'partei-wird-staat', titel: 'Die Partei wird Staat', zeit: '1918 – 1924', text: 'Bürgerkrieg, Geheimpolizei, Kronstadt und die Neue Ökonomische Politik.' },
+        { topic: 'stalinismus', titel: 'Stalin', zeit: '1924 – 1953', text: 'Kollektivierung, Hunger, Industrie, Terror und Krieg.' },
+        { topic: 'leben-im-plan', titel: 'Leben im Plan', zeit: '1928 – 1985', text: 'Arbeit, Wohnung, Bildung, Mangel und eine Wirtschaft ohne Preise.' },
+      ] },
+      { titel: 'Eine Weltbewegung', teile: [
+        { topic: 'komintern', titel: 'Befehle aus Moskau?', zeit: '1919 – 1945', text: 'Komintern, KPD, Spanien, der Pakt mit Hitler und der Widerstand.' },
+        { topic: 'ostblock', titel: 'Der Ostblock', zeit: '1944 – 1968', text: 'Wie die Volksrepubliken entstanden und wo man gegen sie aufstand.' },
+        { topic: 'china-revolution', titel: 'China: Ein Jahrhundert Revolution', zeit: '1850 – 1976', text: 'Vom Kaiserreich zu Mao.' },
+        { topic: 'kuba-und-lateinamerika', titel: 'Kuba und Lateinamerika', zeit: '1953 – 1990', text: 'Castro, Guevara, Allende und die Sandinisten.' },
+        { topic: 'rote-khmer', titel: 'Die Roten Khmer', zeit: '1953 – 1979', text: 'Wie in Kambodscha eine Utopie zum Massenmord wurde.' },
+        { topic: 'kommunismus-im-westen', titel: 'Genossen im Westen', zeit: '1945 – 1989', text: 'Italien, Frankreich, 1968 und der Eurokommunismus.' },
+      ] },
+      { titel: 'Ende und Nachleben', teile: [
+        { topic: 'ende-der-sowjetunion', titel: 'Gorbatschow und das Ende', zeit: '1985 – 1991', text: 'Reformen, das Jahr 1989 und die Auflösung der Sowjetunion.' },
+        { topic: 'nach-dem-kommunismus', titel: 'Nach dem Kommunismus', zeit: '1989 – heute', text: 'Privatisierung, Gewinner, Verlierer und Erinnerung.' },
+        { topic: 'china-staat-heute', titel: 'China heute: Der Staat, der baut', zeit: 'heute', text: 'Eine kommunistische Partei und ein Kapitalismus, den sie lenkt.' },
+        { topic: 'kommunismus-bilanz', titel: 'Was bleibt?', zeit: 'Bilanz', text: 'Widerlegt, verfälscht oder nie erprobt?' },
+      ] },
+    ],
+    wirkung: ['das-lange-19-jahrhundert-1815-1914', 'das-kurze-20-jahrhundert-1914-1991', 'deutschland-seit-1945', 'die-moderne-welt-seit-1945'],
+  },
 ];
 
 export const RUBRIKEN = {
