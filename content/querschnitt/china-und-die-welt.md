@@ -156,4 +156,6 @@ Die alte Ordnung brach, als China auf Mächte traf, die ihre Regeln nicht anerka
 
 # Prüfpunkte
 
-- Ohne neue Websuche. Zahlen zur Flotte, Macartney-Zitat (sinngemäß), Jahreszahlen und Vertragsinhalte nachprüfen.
+- Faktendurchsicht am 2026-12-27. Per Websuche gegengeprüft: Stärke der Flotte Zheng Hes und der Feldzug auf Ceylon, das Bild Macartneys vom alten Kriegsschiff (die Fundstelle im Tagebuch wurde nicht eingesehen).
+- Alles Übrige wurde mit allgemeinem Wissen gegengelesen und nicht einzeln an Quellen belegt. Zitate sind sinngemäß wiedergegeben.
+- Noch nicht an Quellen belegt: Jahreszahlen und Vertragsinhalte; das Macartney-Zitat ist sinngemäß.

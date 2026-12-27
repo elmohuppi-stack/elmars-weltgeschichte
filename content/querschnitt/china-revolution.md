@@ -118,7 +118,7 @@ Nationalisten und Kommunisten schlossen eine widerwillige Einheitsfront. Die Nat
 
 ## Bürgerkrieg und Sieg
 
-Nach Japans Kapitulation 1945 brach der Bürgerkrieg aus. Die Kommunisten hatten Bauern mit Landverteilung gewonnen und eine disziplinierte Armee. Die Nationalisten litten unter Inflation und Korruption. 1949 zog Chiang nach Taiwan, und Mao rief die Volksrepublik aus.
+Nach Japans Kapitulation 1945 brach der Bürgerkrieg aus. Die Kommunisten hatten Bauern mit Landverteilung gewonnen und eine disziplinierte Armee. Die Nationalisten litten unter Inflation und Korruption. 1949 rief Mao die Volksrepublik aus, und wenige Wochen später zog sich Chiang nach Taiwan zurück.
 
 Die Landreform ging mit Kampfsitzungen einher, bei denen Grundbesitzer öffentlich angeklagt und oft getötet wurden. Schätzungen reichen in die Millionen. Die Revolution brachte Schulen, Impfungen und steigende Lebenserwartung. Sie brachte auch Kampagnen gegen „Feinde“.
 
@@ -148,7 +148,7 @@ Draußen und in einzelnen Büchern lebt die Erinnerung weiter, etwa in den Beric
 
 ## Warum so gewaltsam?
 
-Mehrere Antworten passen zusammen. Der Staat zerfiel, und Gewalt wurde zum Mittel, wer wieder herrschen wollte. Fremde Kriege verrohten die Gesellschaft. Eine Ideologie teilte Menschen in Klassen und erklärte manche zu Feinden. Und eine Herrschaft ohne Gegengewicht konnte Fehler nicht korrigieren, bis sie in Katastrophen mündeten.
+Mehrere Antworten passen zusammen. Der Staat zerfiel, und wer wieder herrschen wollte, griff zur Gewalt. Fremde Kriege verrohten die Gesellschaft. Eine Ideologie teilte Menschen in Klassen und erklärte manche zu Feinden. Und eine Herrschaft ohne Gegengewicht konnte Fehler nicht korrigieren, bis sie in Katastrophen mündeten.
 
 Das ist nicht typisch chinesisch. Europa hat im selben Jahrhundert seine eigenen Abgründe gehabt. Doch die Zahlen in China sind schwer zu fassen. Nach Mao begann ein anderer Weg, den [der Teil über den Staat, der baut](/artikel/china-staat-heute/), erzählt. Wie das Reich vorher zerbrach, steht [bei China und der Welt](/artikel/china-und-die-welt/).
 
@@ -163,4 +163,6 @@ Das ist nicht typisch chinesisch. Europa hat im selben Jahrhundert seine eigenen
 
 # Prüfpunkte
 
-- Ohne neue Websuche. Opferzahlen sind in der Forschung umstritten und sollten nachgeprüft werden, ebenso Zahlen zum Langen Marsch.
+- Faktendurchsicht am 2026-12-27. Per Websuche gegengeprüft: Stärke beim Langen Marsch zu Beginn, Opferzahlen der Landreform, der Kampagne gegen Rechtsabweichler, des Massakers von Nanjing und der großen Hungersnot.
+- Alles Übrige wurde mit allgemeinem Wissen gegengelesen und nicht einzeln an Quellen belegt. Zitate sind sinngemäß wiedergegeben.
+- Opferzahlen sind in der Forschung umstritten. Nicht nachgeschlagen: die Opfer des Krieges gegen Japan und der Kulturrevolution.

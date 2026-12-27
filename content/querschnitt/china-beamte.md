@@ -54,8 +54,8 @@ stationen:
     titel: "Die großen Prüfungen"
     abschnitt: "Ein Leben für eine Prüfung"
     text: "Unter den Sui entsteht das Prüfungswesen, das später zur Säule des Staates wird."
-  - jahr: 1565
-    wann: "1565"
+  - jahr: 1566
+    wann: "1566"
     titel: "Hai Rui"
     abschnitt: "Die Kunst, den Kaiser zu tadeln"
     text: "Ein Beamter reicht dem Kaiser eine scharfe Mahnschrift ein, nachdem er seinen Sarg gekauft hat."
@@ -106,11 +106,11 @@ Die Han-Zeit lieferte auch das Muster für die Erzählung, die bis heute wirkt: 
 
 ## Warum die Teile wieder zusammenfanden
 
-Nach dem Ende der Han um 220 unserer Zeit zerfiel das Reich für rund dreihundertsechzig Jahre. Nach den Tang folgte im 10. Jahrhundert wieder eine Zeit der Teilungen, und die Song konnten den Norden nicht halten. Die Vorstellung vom ewig einigen China ist eine Legende. Dennoch kam die Einheit immer wieder.
+Nach dem Ende der Han um 220 unserer Zeit zerfiel das Reich, mit einer kurzen Ausnahme, für rund dreieinhalb Jahrhunderte. Nach den Tang folgte im 10. Jahrhundert wieder eine Zeit der Teilungen, und die Song konnten den Norden nicht halten. Die Vorstellung vom ewig einigen China ist eine Legende. Dennoch kam die Einheit immer wieder.
 
 Mehrere Gründe wirkten zusammen. Die Schrift war für alle Gebildeten dieselbe, auch wenn sie ganz verschieden sprachen. Die Klassiker, die man lernte, beschrieben Einheit als richtigen Zustand. Die Akten, Ämter und Verfahren der Verwaltung lagen wie Bauteile bereit, und wer mit Gewalt einte, griff auf sie zurück. Und die Nordchinesische Ebene ist ein großes, zusammenhängendes Ackerland, das sich leichter zentral beherrschen lässt als eine zerklüftete Landschaft. Der Historiker Walter Scheidel hat argumentiert, dass gerade die Nähe zur Steppe China immer wieder zur Einigung zwang, während Europa ein Vorteil war, dass Rom nicht wiederkehrte.
 
-Man sollte die Einheit nicht für naturgegeben halten. Sie kostete jedes Mal Millionen Menschenleben, und jede neue Dynastie begann mit Gewalt.
+Man sollte die Einheit nicht für naturgegeben halten. Sie kostete oft ungeheuer viele Menschenleben, und fast jede neue Dynastie begann mit Gewalt.
 
 ## Ein Leben für eine Prüfung
 
@@ -122,7 +122,7 @@ Am Ende stand ein System aus Stufen. Wer in seinem Kreis bestand, durfte zur Pro
 
 ![Zwei lange Reihen kleiner, schmaler Zellen mit beschrifteten Wänden entlang eines gepflasterten Weges, fotografiert in Schwarzweiß.](/bilder/china-beamte-zellen.jpg "Prüfungszellen, Aufnahme von 1873. Hier saßen die Kandidaten tagelang. | Foto: Unbekannt, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Exam_cells-large.jpg), gemeinfrei, verkleinert.")
 
-Die Chancen waren winzig. Für die höchste Stufe schätzt der Historiker Benjamin Elman, dass in der Qing-Zeit nur etwa einer von sechstausend Anwärtern alle Hürden nahm. Und wie fair war es? Ping-ti Ho fand in den 1960er Jahren, dass viele der höchsten Absolventen aus Familien ohne frühere Beamte stammten, und sah darin eine Aufstiegsleiter. Elman [widersprach](https://www.cambridge.org/core/elements/political-economy-of-chinas-imperial-examination-system/3DA0EC88AE5901AEE641FD5686C7F8B8): Wer jahrelang lernen wollte, brauchte Geld und einen Lehrer, und so habe das System vor allem die Elite neu sortiert. Beide Sichten haben Belege. Aufstieg war möglich, aber selten.
+Die Chancen waren winzig. Für die höchste Stufe schätzt der Historiker Benjamin Elman, dass in der Qing-Zeit nur etwa einer von sechstausend Anwärtern alle Hürden nahm. Und wie fair war es? Ping-ti Ho fand in den 1960er Jahren, dass viele der höchsten Absolventen aus Familien ohne frühere Beamte stammten, und sah darin eine Aufstiegsleiter. Elman widersprach: Wer jahrelang lernen wollte, brauchte Geld und einen Lehrer, und so habe das System vor allem die Elite neu sortiert. Beide Sichten haben Belege. Aufstieg war möglich, aber selten.
 
 Frauen waren ausgeschlossen. Wer durchfiel, konnte Lehrer, Schreiber oder Händler werden, oder er wurde zum Aufrührer. Hong Xiuquan fiel mehrmals durch die Prüfung, erlebte Visionen und führte später den Taiping-Aufstand an, bei dem Millionen starben.
 
@@ -138,7 +138,7 @@ Der Staat war also gleichzeitig mächtig und weit weg. Ein altes Sprichwort sagt
 
 Beamte waren dem Kaiser nicht nur zu Gehorsam verpflichtet. Die konfuzianische Lehre verlangte, dass ein treuer Diener mahnt, wenn der Herrscher irrt. Dafür gab es ein Zensorat, das Amtsträger überwachte und Vorstellungen an den Thron richten durfte.
 
-Der bekannteste Mahner ist Hai Rui. 1565 reichte er dem Kaiser Jiajing eine Schrift ein, in der er ihm vorwarf, sich den Pillen der Daoisten zu widmen, statt zu regieren. Er hatte zuvor seinen Sarg gekauft und sich von der Familie verabschiedet. Der Kaiser warf ihn ins Gefängnis, ließ ihn aber nicht hinrichten. Nach dem Tod des Kaisers kam er frei. Seine Geschichte wurde im 20. Jahrhundert zum politischen Zündstoff: Ein Theaterstück über seine Absetzung wurde 1965 angegriffen, und mit diesem Angriff begann die Kulturrevolution.
+Der bekannteste Mahner ist Hai Rui. 1566 reichte er dem Kaiser Jiajing eine Schrift ein, in der er ihm vorwarf, sich den Pillen der Daoisten zu widmen, statt zu regieren. Er hatte zuvor seinen Sarg gekauft und sich von der Familie verabschiedet. Der Kaiser warf ihn ins Gefängnis, ließ ihn aber nicht hinrichten. Nach dem Tod des Kaisers kam er frei. Seine Geschichte wurde im 20. Jahrhundert zum politischen Zündstoff: Ein Theaterstück über seine Absetzung wurde 1965 angegriffen, und mit diesem Angriff begann die Kulturrevolution.
 
 Die Mahner hatten Mut, aber keine Rechte. Es gab keine unabhängigen Gerichte, die den Kaiser hätten binden können, und kein Parlament, das Steuern verweigerte. Der Gelehrte Huang Zongxi schrieb 1663, die Herrscher behandelten das Reich wie ihr Privateigentum, und verlangte Schulen als Orte der öffentlichen Kritik. Sein Buch war lange kaum gedruckt.
 
@@ -171,4 +171,6 @@ Sie brachte auch Starrheit. Wer nach festen Aufsätzen ausgewählt wurde, hatte 
 
 # Prüfpunkte
 
-- Die Debatte zwischen Ho und Elman stammt aus Suchauszügen. Der Rest beruht auf allgemeinem Wissen und wurde nicht eigens nachgeschlagen, auch nicht die Zahlen und Jahre zu Qin, Han, Sui und Hai Rui.
+- Faktendurchsicht am 2026-12-27. Per Websuche gegengeprüft: die Debatte zwischen Ho und Elman, Jahr und Umstände von Hai Ruis Mahnschrift (die meisten Quellen nennen 1566, einzelne 1565).
+- Alles Übrige wurde mit allgemeinem Wissen gegengelesen und nicht einzeln an Quellen belegt. Zitate sind sinngemäß wiedergegeben.
+- Zahlen und Jahre zu Qin, Han und Sui sind nicht eigens nachgeschlagen.

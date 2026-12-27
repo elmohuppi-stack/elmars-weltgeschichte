@@ -72,17 +72,17 @@ Im selben Jahrhundert hatten die meisten Städte Westeuropas nur ein paar Tausen
 
 ## Die Song und ihr Aufschwung
 
-Zwischen 960 und 1279 wuchs Chinas Bevölkerung auf über hundert Millionen. Der Süden mit seinem Reis trug den Aufschwung. Die Regierung erließ die alte Sperrstunde in den Städten, Märkte durften überall stehen. Schiffe mit Kompass fuhren zur See, Porzellan wurde in Massen gebrannt, und Kohle heizte Öfen.
+Zwischen 960 und 1279 wuchs Chinas Bevölkerung auf über hundert Millionen. Der Süden mit seinem Reis trug den Aufschwung. Die alte Sperrstunde in den Städten fiel weg, und Märkte durften fast überall stehen. Schiffe mit Kompass fuhren zur See, Porzellan wurde in Massen gebrannt, und Kohle heizte Öfen.
 
 Die Eisenproduktion war so hoch, dass Forscher sie mit der englischen Jahrhunderte später verglichen haben. Die Zahlen sind unsicher und werden bestritten. Sicher ist: Holz wurde knapp, und man wich auf Kohle aus.
 
-Vier Erfindungen werden oft genannt: Papier, Buchdruck, Schießpulver und Kompass. Sie alle erreichten Europa, auf Wegen über Zentralasien und die islamische Welt, und wurden dort anders genutzt. Der Buchdruck mit beweglichen Lettern, in China schon im 11. Jahrhundert erprobt, setzte sich wegen der vielen Zeichen kaum durch.
+Vier Erfindungen werden oft genannt: Papier, Buchdruck, Schießpulver und Kompass. Papier, Pulver und Kompass gelangten nach Europa, oft über die islamische Welt, und wurden dort anders genutzt. Ob auch die Idee des Drucks diesen Weg nahm, ist nicht belegt. Der Buchdruck mit beweglichen Lettern, in China schon im 11. Jahrhundert erprobt, setzte sich wegen der vielen Zeichen kaum durch.
 
 ## Kanäle, Häfen, Werkstätten
 
 Der Aufschwung hing am Wasser. Reis aus dem Süden fuhr auf dem Kaiserkanal nach Norden, Holz und Salz auf den Flüssen. Die Regierung besteuerte Salz und Tee und zog daraus einen großen Teil ihrer Einnahmen. Gilden regelten Preise und Aufnahme von Mitgliedern, Verträge über Land und Waren wurden schriftlich geschlossen und gestempelt.
 
-Die Seefahrt war technisch weit: Schiffe mit wasserdichten Kammern, Ruder am Heck, der Kompass. Quanzhou war einer der großen Häfen der Welt, in dem arabische und persische Kaufleute lebten. Die Mongolen nutzten das Netz weiter, und der Zustrom von Silber begann damals schon. Wer meint, China habe sich immer abgeschlossen, übersieht diese Jahrhunderte.
+Die Seefahrt war technisch weit: Schiffe mit wasserdichten Kammern, Ruder am Heck, der Kompass. Quanzhou war einer der großen Häfen der Welt, in dem arabische und persische Kaufleute lebten. Die Mongolen nutzten das Netz weiter. Wer meint, China habe sich immer abgeschlossen, übersieht diese Jahrhunderte.
 
 ## Geld aus Papier
 
@@ -116,7 +116,7 @@ Die Kehrseite zeigte sich im 19. Jahrhundert. Als Flotten, Soldaten und Aufstän
 
 ## Der große Unterschied
 
-2000 veröffentlichte der Historiker Kenneth Pomeranz sein Buch [„The Great Divergence“](https://www.goodreads.com/book/show/161815450-the-great-divergence). Er behauptete, das Jangtsedelta und England seien bis etwa 1800 in Lebensstandard und Wirtschaftsweise ähnlich gewesen. Der Abstand entstand dann durch zwei Glücksfälle Englands: Kohle nahe den Zentren und die Rohstoffe der amerikanischen Kolonien, die Land ersetzten.
+2000 veröffentlichte der Historiker Kenneth Pomeranz sein Buch „The Great Divergence“. Er behauptete, das Jangtsedelta und England seien bis etwa 1800 in Lebensstandard und Wirtschaftsweise ähnlich gewesen. Der Abstand entstand dann durch zwei Glücksfälle Englands: Kohle nahe den Zentren und die Rohstoffe der amerikanischen Kolonien, die Land ersetzten.
 
 Die These löste eine lange Debatte aus. Pomeranz selbst rückte den Beginn des Abstands später in die Mitte des 18. Jahrhunderts oder früher. Der Historiker Philip Huang meint, die Landwirtschaft beider Regionen sei [grundverschieden gewesen](https://journals.sagepub.com/doi/full/10.1177/00977004231164778). Andere betonen Englands hohe Löhne, die Maschinen lohnend machten, oder seine Institutionen mit Parlament und geschütztem Eigentum, oder eine neue Kultur des Experimentierens.
 
@@ -157,4 +157,6 @@ Die Frage nach England hat keine eine Antwort. Sie lehrt Bescheidenheit: Wer vor
 
 # Prüfpunkte
 
-- Die Debatte um Pomeranz stammt aus Suchauszügen. Song-Zahlen, Papiergeld, Silber und Needham beruhen auf allgemeinem Wissen; der Link zum Pomeranz-Buch ist eine Buchseite, keine wissenschaftliche Quelle.
+- Faktendurchsicht am 2026-12-27. Per Websuche gegengeprüft: die Debatte um Pomeranz und das Papiergeld der Yuan.
+- Alles Übrige wurde mit allgemeinem Wissen gegengelesen und nicht einzeln an Quellen belegt. Zitate sind sinngemäß wiedergegeben.
+- Die Song-Zahlen und Needham beruhen auf allgemeinem Wissen.

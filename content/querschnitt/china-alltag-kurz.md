@@ -20,7 +20,7 @@ updated: "2026-12-27"
 
 # Entwurf
 
-Herbst 1887: Der Gelbe Fluss bricht durch die Deiche. Ein langsames Meer deckt Dörfer zu, dann kommen Hunger und Seuchen. Die Toten zählen in Hunderttausenden.
+Herbst 1887: Der Gelbe Fluss bricht durch die Deiche. Ein langsames Meer deckt Dörfer zu, dann kommen Hunger und Seuchen. Schätzungen nennen rund 900.000 bis zwei Millionen Tote.
 
 Wie lebte man mit solchen Flüssen, und wie überlebte man?
 

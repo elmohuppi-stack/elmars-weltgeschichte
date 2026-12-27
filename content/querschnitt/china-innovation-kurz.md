@@ -32,7 +32,7 @@ Ausländische Firmen durften oft nur mit chinesischen Partnern produzieren. Die 
 
 Schon 1986 hatten vier Wissenschaftler die Führung gewarnt, China drohe den Anschluss zu verlieren. Daraus wurde ein großes Forschungsprogramm. Studenten gingen in Scharen ins Ausland, und ein Teil kam mit neuen Ideen zurück. Der Sprung, der heute so plötzlich wirkt, war über Jahrzehnte vorbereitet.
 
-Deutschland hat es bei den Solarzellen erlebt. Die Bundesrepublik schuf mit Fördergeld die Nachfrage, chinesische Firmen bauten die großen Werke, und 2017 ging Solarworld endgültig in die Insolvenz.
+Deutschland hat es bei den Solarzellen erlebt. Die Bundesrepublik schuf mit Fördergeld die Nachfrage, chinesische Firmen bauten die großen Werke, und 2017 meldete Solarworld Insolvenz an, und 2018 scheiterte auch der Neustart.
 
 ## Die Wette auf die Batterie
 

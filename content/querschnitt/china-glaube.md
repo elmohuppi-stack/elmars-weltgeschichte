@@ -86,7 +86,7 @@ Kurz vor dem Frühlingsfest stellte eine Familie vielerorts in China ein Bild de
 
 ![Kleiner Hausaltar mit roter Tafel, Räucherstäbchen, Kerzen, Teeschälchen und Obst.](/bilder/china-glaube-kuechengott.jpg "Ein Schrein für den Küchengott mit Opfergaben, 2026. | Foto: Slabain258, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kitchen_God.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
-Europäer haben oft behauptet, China habe keine Religion, nur Moral. Matteo Ricci und andere Jesuiten meinten im 17. Jahrhundert, die Gebildeten glaubten eigentlich an nichts Übernatürliches. Aber wer den Küchengott mit Honig besticht, an den Gräbern der Vorfahren opfert, vor dem Bau eines Hauses einen Kundigen nach der günstigen Richtung fragt oder eine Nacht im Tempel betet, lebt in einer dichten religiösen Welt. Nur ist sie anders gebaut als die christliche.
+Europäer haben oft behauptet, China habe keine Religion, nur Moral. Der Jesuit Matteo Ricci schrieb 1609, die Lehre der Gelehrten befasse sich nicht mit Übernatürlichem, stimme aber in der Moral mit den Christen überein. Aber wer den Küchengott mit Honig besticht, an den Gräbern der Vorfahren opfert, vor dem Bau eines Hauses einen Kundigen nach der günstigen Richtung fragt oder eine Nacht im Tempel betet, lebt in einer dichten religiösen Welt. Nur ist sie anders gebaut als die christliche.
 
 ## Fragen an die Ahnen
 
@@ -102,7 +102,7 @@ Konfuzius, chinesisch Kong Qiu, lebte um 551 bis 479 vor unserer Zeit in einer Z
 
 Als man ihn nach dem Tod und den Geistern fragte, soll er gesagt haben: Wenn man das Leben noch nicht versteht, wie will man den Tod verstehen? Und Geister solle man ehren, aber Abstand halten. Das ist kein Unglaube, sondern eine Verschiebung des Gewichts auf das Diesseits.
 
-Zentral sind fünf Beziehungen, die spätere Denker so zusammenfassten: Herrscher und Untertan, Vater und Sohn, Mann und Frau, älterer und jüngerer Bruder, Freund und Freund. Die meisten sind ungleich, und in jeder schuldet auch die höhere Seite etwas. Menzius, ein späterer Schüler, ging weit: Ein Herrscher, der das Volk quält, sei kein Herrscher mehr, sondern nur noch ein Mann, den man beseitigen dürfe.
+Zentral sind fünf Beziehungen, die spätere Denker so zusammenfassten: Herrscher und Untertan, Vater und Sohn, Mann und Frau, älterer und jüngerer Bruder, Freund und Freund. Die meisten sind ungleich, und in jeder schuldet auch die höhere Seite etwas. Menzius, ein späterer Nachfolger, ging weit: Ein Herrscher, der das Volk quält, sei kein Herrscher mehr, sondern nur noch ein Mann, den man beseitigen dürfe.
 
 ## Der Weg, der sich nicht benennen lässt
 
@@ -177,5 +177,7 @@ China hat viele Antworten auf die großen Fragen gesammelt und wenige Dogmen. Ko
 
 # Prüfpunkte
 
-- Dieser Teil beruht auf allgemeinem Wissen ohne neue Websuche. Daten und Zahlen, besonders zu Wuzong, den Ritenedikten und den Opfern des Taiping-Aufstands, sollten noch nachgeprüft werden.
+- Faktendurchsicht am 2026-12-27. Per Websuche gegengeprüft: Riccis Urteil über die Lehre der Gelehrten.
+- Alles Übrige wurde mit allgemeinem Wissen gegengelesen und nicht einzeln an Quellen belegt. Zitate sind sinngemäß wiedergegeben.
+- Noch nachzuprüfen: Daten und Zahlen zu Wuzong, den Ritenedikten und den Opfern des Taiping-Aufstands.
 - Das Zitat des Konfuzius ist sinngemäß wiedergegeben.

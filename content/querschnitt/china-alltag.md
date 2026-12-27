@@ -48,7 +48,7 @@ stationen:
     wann: "1887"
     titel: "Flut am Gelben Fluss"
     abschnitt: "Der Kummer Chinas"
-    text: "Eine Überschwemmung tötet Hunderttausende, nach manchen Schätzungen mehr."
+    text: "Eine Überschwemmung fordert nach Schätzungen 900.000 bis zwei Millionen Tote."
   - jahr: 1959
     wann: "1959 bis 1961"
     titel: "Große Hungersnot"
@@ -69,13 +69,13 @@ Wie lebte man, und wie überlebte man Hunger und Flut?
 
 ## Der Damm bricht
 
-Im Herbst 1887 brach der Gelbe Fluss in der Provinz Henan durch die Deiche. Das Wasser ergoss sich über eine flache Ebene, in der Dorf an Dorf lag. Es kam nicht als Welle, sondern als ein großes, langsames Meer. Wer konnte, flüchtete auf Dämme und Dächer. Danach fehlte die Ernte, und Seuchen folgten. Die Zahl der Toten wird sehr verschieden geschätzt, meist in Hunderttausenden.
+Im Herbst 1887 brach der Gelbe Fluss in der Provinz Henan durch die Deiche. Das Wasser ergoss sich über eine flache Ebene, in der Dorf an Dorf lag. Es kam nicht als Welle, sondern als ein großes, langsames Meer. Wer konnte, flüchtete auf Dämme und Dächer. Danach fehlte die Ernte, und Seuchen folgten. Eine amtliche Zahl der Toten gibt es nicht, die gängigen Schätzungen reichen von rund 900.000 bis zwei Millionen.
 
 Solche Ereignisse sind der Hintergrund fast aller chinesischen Geschichte. Die meisten Menschen waren Bauern, und ihr Leben hing an Wasser, Erde, Wetter und Verwandten.
 
 ## Der Kummer Chinas
 
-Der Gelbe Fluss entspringt im Hochland von Tibet und fließt durch das Lößplateau, wo der feine gelbe Boden bei jedem Regen fortgespült wird. Kein großer Fluss der Erde trägt so viel Schlamm. In der Ebene sinkt er ab, das Flussbett steigt, und die Deiche müssen mitwachsen. An manchen Stellen fließt der Fluss höher als das Land ringsum.
+Der Gelbe Fluss entspringt im Hochland von Tibet und fließt durch das Lößplateau, wo der feine gelbe Boden bei jedem Regen fortgespült wird. Kaum ein großer Fluss der Erde führt so trübes, schlammbeladenes Wasser. In der Ebene sinkt er ab, das Flussbett steigt, und die Deiche müssen mitwachsen. An manchen Stellen fließt der Fluss höher als das Land ringsum.
 
 ![Gemälde auf Seide: aufgewühlte, hoch schäumende Wellen.](/bilder/china-alltag-fluss.jpg "Ma Yuan, „Der Gelbe Fluss strömt rückwärts“, Song-Zeit. | Foto: Ma Yuan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ma_Yuan_-_Water_Album_-_The_Yellow_River_Breaches_its_Course.jpg), gemeinfrei, verkleinert.")
 
@@ -162,4 +162,6 @@ Das alte Dorf verschwindet, aber manches bleibt. Zum Frühlingsfest reisen Hunde
 
 # Prüfpunkte
 
-- Ohne neue Websuche. Opferzahlen, Bevölkerungszahlen, Jahre zu Kanal und Damm nachprüfen; die Bandbreite der Hungersnot ist in der Forschung groß.
+- Faktendurchsicht am 2026-12-27. Per Websuche gegengeprüft: die Opferschätzungen zur Flut von 1887.
+- Alles Übrige wurde mit allgemeinem Wissen gegengelesen und nicht einzeln an Quellen belegt. Zitate sind sinngemäß wiedergegeben.
+- Noch nachzuprüfen: Bevölkerungszahlen und Jahre zu Kanal und Damm. Die Bandbreite der Hungersnot ist in der Forschung groß.

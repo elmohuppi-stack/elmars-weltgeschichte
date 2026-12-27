@@ -116,7 +116,7 @@ Zu diesem Aufstieg gehört ein Gesicht, das auf den Werbeplakaten fehlt: der Wan
 
 ## Städte als Unternehmer
 
-Im Frühjahr 1992 reiste der fast neunzigjährige Deng Xiaoping durch den Süden, ohne ein hohes Staatsamt. Seit dem Juni 1989 hatten die Gegner der Öffnung Oberwasser. Deng besuchte Shenzhen und Zhuhai und drängte darauf, die Reformen zu beschleunigen. Entwicklung sei die harte Wahrheit, lautet der Satz, den jeder mit dieser Reise verbindet. Die Botschaft an die Funktionäre war unmissverständlich: Wer bremst, steht auf der falschen Seite.
+Im Frühjahr 1992 reiste der 87-jährige Deng Xiaoping durch den Süden, ohne ein hohes Staatsamt. Seit dem Juni 1989 hatten die Gegner der Öffnung Oberwasser. Deng besuchte Shenzhen und Zhuhai und drängte darauf, die Reformen zu beschleunigen. Entwicklung sei die harte Wahrheit, lautet der Satz, den jeder mit dieser Reise verbindet. Die Botschaft an die Funktionäre war unmissverständlich: Wer bremst, steht auf der falschen Seite.
 
 Kurz darauf verteilte sich die Macht über das Geld neu. Die Steuerreform von 1994 gab der Zentrale einen viel größeren Teil der Einnahmen. Die Provinzen und Städte behielten aber die meisten Aufgaben, von Schulen bis zu Straßen. Ihnen fehlte Geld, und sie suchten es dort, wo sie frei verfügen konnten: beim Boden. Sie wandelten Ackerland in Bauland, verkauften Nutzungsrechte und lockten Fabriken mit billigen Grundstücken und fertiger Infrastruktur an.
 
@@ -252,3 +252,4 @@ Für Europa bleibt eine unbequeme Lehre. Man muss China nicht kopieren, um zu se
 - Aus allgemeinem Wissen, nicht eigens nachgeschlagen: das Nagelhaus von Chongqing, die Bauzeit Peking–Shanghai, die Strecke Berlin–München, die Volksabstimmung 2011, das Terminal in Wilhelmshaven, die Befunde von Li und Zhou sowie Shih, Adolph und Liu.
 - Die Zahl für Sichuan ist die amtliche und umstritten.
 - Ebenfalls aus allgemeinem Wissen: Dengs Südreise 1992, die Steuerreform 1994, Pudong, Ordos, Xiong'an.
+- Faktendurchsicht am 2026-12-27: Nagelhaus per Websuche bestätigt, Dengs Alter berichtigt.

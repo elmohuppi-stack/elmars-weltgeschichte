@@ -102,7 +102,7 @@ Anders als beim Latein aber blieb die Schrift über den Alltag der Völker hinwe
 
 Bambusleisten waren schwer, Seide war teuer. Seit etwa dem zweiten Jahrhundert unserer Zeit gab es brauchbares Papier, das man dem Hofbeamten Cai Lun zuschreibt, obwohl es schon ältere Funde gibt. Es machte Schreiben billig. Später lernte man, ganze Seiten in Holzplatten zu schneiden und abzudrucken. Ein buddhistisches Sutra aus Dunhuang, datiert auf 868, ist das älteste bekannte datierte Druckbuch der Welt.
 
-Unter den Song druckte man Klassiker, Kalender, Heilbücher und Romane in Massen. Wer lernen wollte, konnte Bücher kaufen, statt sie abzuschreiben. Das weitete den Kreis der Lesenden und gehört zu dem, was die Prüfungen erst möglich machte. Bewegliche Lettern gab es, aber bei Tausenden Zeichen lohnte die Holzplatte oft mehr.
+Unter den Song druckte man Klassiker, Kalender und Heilbücher in großer Zahl. Wer lernen wollte, konnte Bücher kaufen, statt sie abzuschreiben. Das weitete den Kreis der Lesenden und gehört zu dem, was die Prüfungen erst möglich machte. Bewegliche Lettern gab es, aber bei Tausenden Zeichen lohnte die Holzplatte oft mehr.
 
 ## Die Klassiker
 
@@ -124,7 +124,7 @@ Das Übersetzen verliert viel. Ein Vierzeiler mit zwanzig Silben lässt Personen
 
 Die Gelehrtenwelt war Männersache, doch Frauen schrieben. Li Qingzhao, um 1084 geboren, dichtete über Liebe, Wein und den Verlust, als der Krieg sie aus dem Norden vertrieb und ihr Mann starb. Ihre Lieder zählen zu den schönsten der Sprache. In der späten Kaiserzeit gaben gebildete Familien in der Jangtseregion ihren Töchtern Unterricht, und Frauen tauschten Gedichte in Zirkeln.
 
-In einem Kreis in Hunan nutzten Frauen eine eigene Schrift, Nüshu, die nur sie lasen. Sie schrieben Briefe und Klagen, oft an Freundinnen, die durch die Heirat weit fortgezogen waren. Die letzten, die sie von Kind an gelernt hatten, sind um 2000 gestorben. Heute wird Nüshu als Kulturerbe gepflegt.
+In einem Kreis in Hunan nutzten Frauen eine eigene Schrift, Nüshu, die nur sie lasen. Sie schrieben Briefe und Klagen, oft an Freundinnen, die durch die Heirat weit fortgezogen waren. Yang Huanyi, die als letzte Meisterin dieser Schrift galt, starb 2004. Heute wird Nüshu als Kulturerbe gepflegt.
 
 ## Der Pinsel als Kunst
 
@@ -173,4 +173,6 @@ Wie konnten Menschen zusammengehören, die einander nicht verstanden? Sie teilte
 
 # Prüfpunkte
 
-- Ohne neue Websuche aus allgemeinem Wissen. Lu-Xun-Zitat, Zahlen und Jahre nachprüfen. Der Inhalt der Gedichte ist sinngemäß wiedergegeben.
+- Faktendurchsicht am 2026-12-27. Per Websuche gegengeprüft: Yang Huanyi und das Ende der mündlich weitergegebenen Nüshu.
+- Alles Übrige wurde mit allgemeinem Wissen gegengelesen und nicht einzeln an Quellen belegt. Zitate sind sinngemäß wiedergegeben.
+- Noch nachzuprüfen: das Lu-Xun-Zitat sowie Zahlen und Jahre. Der Inhalt der Gedichte ist sinngemäß wiedergegeben.

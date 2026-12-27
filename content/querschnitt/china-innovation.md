@@ -96,7 +96,7 @@ Wichtiger als jeder einzelne Diebstahl war etwas anderes: die Nachbarschaft von 
 
 ![Lange Reihen von Arbeiterinnen und Arbeitern in weißen Schutzanzügen an Montagetischen.](/bilder/china-innovation-fabrik.jpg "Montage in einer Elektronikfabrik in Shenzhen. Aus solcher Übung wuchs ein Teil des Könnens. | Foto: Steve Jurvetson, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electronics_factory_in_Shenzhen.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.de), verkleinert.")
 
-Ein Beispiel aus Deutschland zeigt, wie das lief. Mit dem Erneuerbare-Energien-Gesetz schuf die Bundesrepublik ab 2000 eine große Nachfrage nach Solarmodulen. Deutsche Firmen und Maschinenbauer führten zunächst. Chinesische Hersteller kauften die Maschinen, bauten riesige Werke, bekamen günstige Kredite und Grundstücke und unterboten die Preise. 2017 ging mit Solarworld der bekannteste deutsche Hersteller endgültig in die Insolvenz. Die Deutschen hatten den Markt geschaffen, und China hatte die Fabrik gebaut. Heute kommen [mehr als vier Fünftel der Solarzellen](https://www.cleaninvestmentmonitor.org/reports/global-clean-investment-2025) aus China.
+Ein Beispiel aus Deutschland zeigt, wie das lief. Mit dem Erneuerbare-Energien-Gesetz schuf die Bundesrepublik ab 2000 eine große Nachfrage nach Solarmodulen. Deutsche Firmen und Maschinenbauer führten zunächst. Chinesische Hersteller kauften die Maschinen, bauten riesige Werke, bekamen günstige Kredite und Grundstücke und unterboten die Preise. 2017 meldete mit Solarworld der bekannteste deutsche Hersteller Insolvenz an, 2018 scheiterte auch der Neustart. Die Deutschen hatten den Markt geschaffen, und China hatte die Fabrik gebaut. Heute kommen [mehr als vier Fünftel der Solarzellen](https://www.cleaninvestmentmonitor.org/reports/global-clean-investment-2025) aus China.
 
 ## Der lange Anlauf
 
@@ -211,3 +211,4 @@ Zurück zum Santana. Er war ein deutsches Auto, gebaut in China, für Chinesen, 
 
 - Die verlinkten Zahlen stammen aus Suchauszügen.
 - Aus allgemeinem Wissen, nicht eigens nachgeschlagen: das Programm 863, Zhongguancun, DJI, WeChat, Seltene Erden 2025, die Überwachung in Xinjiang, die Arbeitszeit 996, VW-Werk in Shanghai, Solarworld, die Gründungen von BYD und CATL, das Werk von Tesla, die Vorgänge um Jack Ma, DeepSeek, die Chipbeschränkungen.
+- Faktendurchsicht am 2026-12-27: Ant-Börsengang und Strafe gegen Alibaba per Websuche bestätigt, die Angabe zu Solarworld aus allgemeinem Wissen berichtigt.

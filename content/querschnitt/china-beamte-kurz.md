@@ -42,7 +42,7 @@ In der Provinz regierte ein Kreisbeamter Hunderttausende mit wenigen Helfern. Vi
 
 ## Der Sarg
 
-1565 schrieb der Beamte Hai Rui dem Kaiser, er vernachlässige das Regieren. Vorher hatte er seinen Sarg gekauft. Er kam ins Gefängnis, nicht aufs Schafott. Mahner gab es also, aber keine Rechte, die den Kaiser gebunden hätten.
+1566 schrieb der Beamte Hai Rui dem Kaiser, er vernachlässige das Regieren. Vorher hatte er seinen Sarg gekauft. Er kam ins Gefängnis, nicht aufs Schafott. Mahner gab es also, aber keine Rechte, die den Kaiser gebunden hätten.
 
 ## Was blieb
 

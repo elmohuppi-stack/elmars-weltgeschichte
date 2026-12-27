@@ -103,7 +103,7 @@ Entstanden ist diese Mehrheit durch Wanderung. Bauern aus der Nordchinesischen E
 
 Darüber streiten Historiker. Die Vertreter der sogenannten New Qing History betonen, dass die Qing ein Reich eigener Art waren, in dem China ein Teil unter mehreren war. Viele chinesische Forscher sehen darin eine Deutung, die die Einheit der Nation in Frage stellt. Die Antwort hat politische Folgen, denn die Volksrepublik beansprucht im Wesentlichen die Grenzen der Qing.
 
-Als die Monarchie 1911 stürzte, sprach Sun Yat-sen zunächst von den „Han“, die die Fremden vertreiben, später von einer Republik aus fünf Völkern: Han, Mandschu, Mongolen, Hui und Tibeter. Der Satz sollte die Grenzen retten.
+Als die Monarchie 1911 stürzte, sprach Sun Yat-sen zunächst von den „Han“, die die Fremden vertreiben, später von einer Republik aus fünf Völkern: Han, Mandschu, Mongolen, Hui und Tibeter. Die Formel sollte die Grenzen retten.
 
 ## Sechsundfünfzig Nationalitäten
 
@@ -121,7 +121,7 @@ Tibet hatte eine eigene Schrift, eine eigene Religion und seit Jahrhunderten eig
 
 ## Xinjiang
 
-Xinjiang, „neue Grenze“, ist die westlichste Provinz, größer als Iran. Dort leben Uiguren, Kasachen und andere Völker, die meist Muslime sind, und inzwischen sehr viele Han. Nach Anschlägen und Unruhen verschärfte die Regierung ab 2014 die Kontrolle und ab 2017 noch einmal: Lager, Überwachung, Haft ohne Verfahren, Eingriffe in Familien und Religion.
+Xinjiang, „neue Grenze“, ist das westlichste Gebiet Chinas, eine autonome Region, etwas größer als Iran. Dort leben Uiguren, Kasachen und andere Völker, die meist Muslime sind, und inzwischen sehr viele Han. Nach Anschlägen und Unruhen verschärfte die Regierung ab 2014 die Kontrolle und ab 2017 noch einmal: Lager, Überwachung, Haft ohne Verfahren, Eingriffe in Familien und Religion.
 
 ![Eine gelbe Moschee mit zwei Türmen an einem großen Platz.](/bilder/china-raender-kashgar.jpg "Die Id-Kah-Moschee in Kaschgar, der großen Stadt der Uiguren. Aufnahme von 2017. | Foto: David Stanley, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Id_Kah_Mosque_(39712811190).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.de), verkleinert.")
 
@@ -171,4 +171,6 @@ Man muss nicht alles gegen China lesen, um das zu sehen. Viele Staaten haben Min
 
 # Prüfpunkte
 
-- Volkszählung, UN-Bericht, Dalai Lama, Gesetz 2026 und Hongkong stammen aus Suchauszügen. Der übrige Stoff beruht auf allgemeinem Wissen, auch die Zahl der Auslandschinesen und die Umfragen in Taiwan.
+- Faktendurchsicht am 2026-12-27. Per Websuche gegengeprüft: Volkszählung 2020, UN-Bericht, Flucht des Dalai Lama, Gesetz von 2026 und Hongkongs Sicherheitsgesetze.
+- Alles Übrige wurde mit allgemeinem Wissen gegengelesen und nicht einzeln an Quellen belegt. Zitate sind sinngemäß wiedergegeben.
+- Die Zahl der Auslandschinesen und die Umfragen in Taiwan beruhen auf allgemeinem Wissen.
