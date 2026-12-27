@@ -27,3 +27,9 @@ await k('russland-19-jahrhundert-karte.svg', 'Schauplätze des Jahrhunderts', [1
   [28.83, 47.01, 'Kischinjow, Pogrom 1903'], [49.87, 40.4, 'Baku, Öl'], [37.8, 48.0, 'Donezbecken, Kohle und Stahl'],
   [46.1, 43.1, 'Tschetschenien und Dagestan'],
 ]);
+
+await k('russland-voelker-karte.svg', 'Völker des Reiches: Orte der Gewalt und der Deportation', [18, 36, 80, 64], [
+  [49.1, 55.8, 'Kasan, erobert 1552'], [21.01, 52.23, 'Warschau, 1831 und 1863'], [30.52, 50.45, 'Kiew'],
+  [47.5, 42.98, 'Dagestan, Krieg bis 1859'], [45.7, 43.32, 'Grosny, Deportation 1944'], [34.1, 44.95, 'Krim, Deportation 1944'],
+  [46.0, 51.5, 'Wolgadeutsche, Deportation 1941'], [32.0, 54.78, 'Katyn, 1940'], [71.4, 51.1, 'Kasachstan, Verbannungsziel'],
+]);
