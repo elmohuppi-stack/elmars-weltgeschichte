@@ -2,7 +2,7 @@
 title: "Ein Fenster nach Europa: Zar, Kaiserin, Kosaken in Paris"
 slug: "russland-peter-katharina-kurz"
 status: veroeffentlicht
-erschienen: 2026-12-28T09:02:00+01:00
+erschienen: 2026-12-27T09:02:00+01:00
 summary: "Wie Russland mit Axt, Rekruten und Leibeigenen zur europäischen Großmacht wurde und wen das traf."
 topic: "russland-peter-katharina"
 edition: "kurz"

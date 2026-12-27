@@ -2,7 +2,7 @@
 title: "Ein Reich vieler Völker: Dienst, Zwang, Güterwagen"
 slug: "russland-voelker-kurz"
 status: veroeffentlicht
-erschienen: 2026-12-28T10:00:00+01:00
+erschienen: 2026-12-27T10:00:00+01:00
 summary: "Von Kasan bis 1991: wie Zaren und Sowjets über Dutzende Völker herrschten und warum das Reich entlang seiner eigenen Linien zerfiel."
 topic: "russland-voelker"
 edition: "kurz"

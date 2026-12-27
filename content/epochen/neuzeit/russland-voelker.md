@@ -2,7 +2,7 @@
 title: "Ein Reich vieler Völker: Russland und die anderen"
 slug: "russland-voelker"
 status: veroeffentlicht
-erschienen: 2026-12-28T10:00:00+01:00
+erschienen: 2026-12-27T10:00:00+01:00
 summary: "Tataren, Polen, Ukrainer, Tschetschenen, Juden und viele andere lebten unter Zaren und Sowjets. Wie regiert man Menschen, die nicht dazugehören wollen oder sollen, und was blieb davon nach 1991?"
 topic: "russland-voelker"
 edition: "lang"

@@ -2,7 +2,7 @@
 title: "Freiheit, Absturz, starke Hand: Russland 1991 bis 2012"
 slug: "russland-seit-1991"
 status: veroeffentlicht
-erschienen: 2026-12-28T11:00:00+01:00
+erschienen: 2026-12-27T11:00:00+01:00
 summary: "Freiheit und Armut, Panzer gegen das Parlament, zwei Kriege in Tschetschenien und dann ein Präsident, der Ordnung verspricht. War der Weg zurück zur starken Hand vorgezeichnet?"
 topic: "russland-seit-1991"
 edition: "lang"

@@ -2,7 +2,7 @@
 title: "Zarenreich 1815 bis 1917: Reformen, die man zurücknehmen konnte"
 slug: "russland-19-jahrhundert-kurz"
 status: veroeffentlicht
-erschienen: 2026-12-28T09:03:00+01:00
+erschienen: 2026-12-27T09:03:00+01:00
 summary: "Ein Zar befreit die Bauern und wird von Revolutionären getötet. Konnte sich die Autokratie selbst reformieren?"
 topic: "russland-19-jahrhundert"
 edition: "kurz"

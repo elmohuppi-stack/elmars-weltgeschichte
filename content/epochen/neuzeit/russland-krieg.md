@@ -2,7 +2,7 @@
 title: "Der Weg in den Krieg: Russland seit 2012"
 slug: "russland-krieg"
 status: veroeffentlicht
-erschienen: 2026-12-28T11:01:00+01:00
+erschienen: 2026-12-27T11:01:00+01:00
 summary: "Von den Protesten in Moskau über die Krim bis zum Angriff auf die ganze Ukraine: Warum Russland diesen Krieg begann, was er kostet und wo er Ende 2026 steht."
 topic: "russland-krieg"
 edition: "lang"

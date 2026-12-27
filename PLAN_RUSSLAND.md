@@ -150,4 +150,6 @@ Noch nicht am Text geprüft; vor dem Zitieren je Teil nachschlagen.
 
 ## Stand
 
-In Arbeit: Teile 1–4.
+Alle zehn Teile lang und kurz veröffentlicht am 27. Dezember 2026, bebildert. Keine Vertonung.
+
+Offen, falls gewünscht: Die langen Artikel sind mit rund 1.500 bis 4.200 Wörtern kürzer als geplant, die Kurzfassungen mit 300 bis 600 Wörtern ebenfalls. Die genannten Bücher sind Grundliteratur und nicht für jede Angabe nachgeschlagen.

@@ -2,7 +2,7 @@
 title: "Europa oder eigener Weg? Russlands Streit mit sich selbst"
 slug: "russland-idee"
 status: veroeffentlicht
-erschienen: 2026-12-28T10:01:00+01:00
+erschienen: 2026-12-27T10:01:00+01:00
 summary: "Ein Edelmann erklärt sein Land für leer und wird für verrückt erklärt. Seitdem streiten Russen darüber, wohin sie gehören. Von Slawophilen über Dostojewski bis zu den Eurasiern und zur Legende von der russischen Seele."
 topic: "russland-idee"
 edition: "lang"

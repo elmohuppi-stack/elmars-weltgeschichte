@@ -2,7 +2,7 @@
 title: "Moskau: Vom Holznest zum Zarenreich"
 slug: "russland-moskau-kurz"
 status: veroeffentlicht
-erschienen: 2026-12-28T09:01:00+01:00
+erschienen: 2026-12-27T09:01:00+01:00
 summary: "Ein Nebenort im Wald wird zur Macht, die Nowgorod demütigt und Kasan erobert. Dann bricht alles zusammen, und die Untertanen retten den Staat."
 topic: "russland-moskau"
 edition: "kurz"

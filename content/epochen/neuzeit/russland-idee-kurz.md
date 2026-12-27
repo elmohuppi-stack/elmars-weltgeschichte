@@ -2,7 +2,7 @@
 title: "Die russische Seele und andere Erfindungen"
 slug: "russland-idee-kurz"
 status: veroeffentlicht
-erschienen: 2026-12-28T10:01:00+01:00
+erschienen: 2026-12-27T10:01:00+01:00
 summary: "Ein Offizier erklärt sein Land für leer, und seitdem streiten Russen, ob sie zu Europa gehören. Warum das Wort von der russischen Seele so beliebt wurde."
 topic: "russland-idee"
 edition: "kurz"

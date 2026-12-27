@@ -2,7 +2,7 @@
 title: "Krieg gegen die Ukraine: Wie es dazu kam"
 slug: "russland-krieg-kurz"
 status: veroeffentlicht
-erschienen: 2026-12-28T11:01:00+01:00
+erschienen: 2026-12-27T11:01:00+01:00
 summary: "Proteste, Krim, ein Aufsatz über die Einheit und am Ende der Großangriff. Stand Dezember 2026."
 topic: "russland-krieg"
 edition: "kurz"

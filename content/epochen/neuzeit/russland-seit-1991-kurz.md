@@ -2,7 +2,7 @@
 title: "Russland nach 1991: Panzer, Preise, Putin"
 slug: "russland-seit-1991-kurz"
 status: veroeffentlicht
-erschienen: 2026-12-28T11:00:00+01:00
+erschienen: 2026-12-27T11:00:00+01:00
 summary: "Freiheit und Absturz, ein beschossenes Parlament und ein Nachfolger, der Ordnung verspricht. Musste es so kommen?"
 topic: "russland-seit-1991"
 edition: "kurz"

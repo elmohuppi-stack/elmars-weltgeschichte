@@ -2,7 +2,7 @@
 title: "Moskau sammelt die Länder"
 slug: "russland-moskau"
 status: veroeffentlicht
-erschienen: 2026-12-28T09:01:00+01:00
+erschienen: 2026-12-27T09:01:00+01:00
 summary: "Ein unbedeutender Ort an der Moskwa wird zur Macht, die sich von den Mongolen löst, Nowgorod unterwirft und Kasan erobert. Dann stürzt alles in den Abgrund. Wie Moskau aufstieg und was dieser Aufstieg kostete."
 topic: "russland-moskau"
 edition: "lang"

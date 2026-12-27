@@ -2,7 +2,7 @@
 title: "Reform, Stillstand, Sprengstoff: Das Zarenreich 1815 bis 1917"
 slug: "russland-19-jahrhundert"
 status: veroeffentlicht
-erschienen: 2026-12-28T09:03:00+01:00
+erschienen: 2026-12-27T09:03:00+01:00
 summary: "Adlige Offiziere wagen den Aufstand, ein Zar befreit die Bauern und wird von Revolutionären getötet, ein Reich baut Eisenbahnen und verweigert das Parlament. Konnte sich die Autokratie selbst reformieren?"
 topic: "russland-19-jahrhundert"
 edition: "lang"

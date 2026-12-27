@@ -2,7 +2,7 @@
 title: "Ein Fenster nach Europa: Von den Romanows bis Napoleon"
 slug: "russland-peter-katharina"
 status: veroeffentlicht
-erschienen: 2026-12-28T09:02:00+01:00
+erschienen: 2026-12-27T09:02:00+01:00
 summary: "Ein Zar, der als Zimmermann in Holland arbeitet, eine deutsche Prinzessin, die ein Reich erweitert, und Kosaken in Paris: Wie Russland zur europäischen Großmacht wurde und wer dafür bezahlte."
 topic: "russland-peter-katharina"
 edition: "lang"

@@ -2,7 +2,7 @@
 title: "Die Rus: Fremde Ruderer, gemeinsames Erbe"
 slug: "russland-rus-kurz"
 status: veroeffentlicht
-erschienen: 2026-12-28T09:00:00+01:00
+erschienen: 2026-12-27T09:00:00+01:00
 summary: "Wie aus Händlern aus dem Norden ein Land wurde, auf das sich heute drei Staaten berufen, und warum die Frage, wem es gehört, Krieg bedeuten kann."
 topic: "russland-rus"
 edition: "kurz"

@@ -2,7 +2,7 @@
 title: "Sowjetisch und russisch: Bruch oder Fortsetzung?"
 slug: "russland-sowjetzeit"
 status: veroeffentlicht
-erschienen: 2026-12-28T10:02:00+01:00
+erschienen: 2026-12-27T10:02:00+01:00
 summary: "Die Bolschewiki wollten das Zarenreich abschaffen und erbten seinen Raum. Krieg, Atombombe und Sputnik machten die Sowjetunion zur Supermacht. War das Russlands Fortsetzung oder sein Gegenteil?"
 topic: "russland-sowjetzeit"
 edition: "lang"

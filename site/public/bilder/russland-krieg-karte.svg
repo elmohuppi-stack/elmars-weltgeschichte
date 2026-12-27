@@ -19,19 +19,17 @@ text{fill:#f2f4f5}.punkt{fill:#f2f4f5;stroke:#13171a}.ort{fill:#f2f4f5}.zeiger{s
 <circle class="punkt" cx="344.3" cy="279.7" r="12"/><text class="nr" x="344.3" y="284.7">1</text>
 <circle class="punkt" cx="531.2" cy="302.9" r="12"/><text class="nr" x="531.2" y="307.9">2</text>
 <circle class="punkt" cx="574.4" cy="448.5" r="12"/><text class="nr" x="574.4" y="453.5">3</text>
-<circle class="punkt" cx="334.5" cy="274.6" r="12"/><text class="nr" x="334.5" y="279.6">4</text>
-<circle class="punkt" cx="461.5" cy="556.8" r="12"/><text class="nr" x="461.5" y="561.8">5</text>
-<circle class="punkt" cx="582.5" cy="403.1" r="12"/><text class="nr" x="582.5" y="408.1">6</text>
-<circle class="punkt" cx="495.5" cy="411.2" r="12"/><text class="nr" x="495.5" y="416.2">7</text>
-<circle class="punkt" cx="576.7" cy="12.6" r="12"/><text class="nr" x="576.7" y="17.6">8</text>
+<circle class="punkt" cx="461.5" cy="556.8" r="12"/><text class="nr" x="461.5" y="561.8">4</text>
+<circle class="punkt" cx="582.5" cy="403.1" r="12"/><text class="nr" x="582.5" y="408.1">5</text>
+<circle class="punkt" cx="495.5" cy="411.2" r="12"/><text class="nr" x="495.5" y="416.2">6</text>
+<circle class="punkt" cx="576.7" cy="12.6" r="12"/><text class="nr" x="576.7" y="17.6">7</text>
 </svg>
-<text class="leg" x="14" y="685">1  Kiew</text>
+<text class="leg" x="14" y="685">1  Kiew und Butscha</text>
 <text class="leg" x="14" y="712">2  Charkiw</text>
 <text class="leg" x="14" y="739">3  Mariupol</text>
-<text class="leg" x="14" y="766">4  Butscha</text>
-<text class="leg" x="374" y="685">5  Krim, annektiert 2014</text>
-<text class="leg" x="374" y="712">6  Donezk</text>
-<text class="leg" x="374" y="739">7  Saporischschja</text>
-<text class="leg" x="374" y="766">8  Moskau</text>
+<text class="leg" x="14" y="766">4  Krim, annektiert 2014</text>
+<text class="leg" x="374" y="685">5  Donezk</text>
+<text class="leg" x="374" y="712">6  Saporischschja</text>
+<text class="leg" x="374" y="739">7  Moskau</text>
 
 </svg>

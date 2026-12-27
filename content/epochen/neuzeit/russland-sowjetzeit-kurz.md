@@ -2,7 +2,7 @@
 title: "Sowjetisch oder russisch? Ein Trinkspruch und seine Folgen"
 slug: "russland-sowjetzeit-kurz"
 status: veroeffentlicht
-erschienen: 2026-12-28T10:02:00+01:00
+erschienen: 2026-12-27T10:02:00+01:00
 summary: "Die Bolschewiki wollten das alte Russland abschaffen und bauten auf seinem Boden. Was war an der Sowjetunion russisch?"
 topic: "russland-sowjetzeit"
 edition: "kurz"

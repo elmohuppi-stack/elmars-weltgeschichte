@@ -40,7 +40,7 @@ await k("russland-seit-1991-karte.svg", "Schauplätze 1991 bis 2012", [18, 38, 6
 ]);
 
 await k("russland-krieg-karte.svg", "Krieg gegen die Ukraine: Orte", [20, 43, 42, 56], [
-  [30.52, 50.45, "Kiew"], [36.23, 49.99, "Charkiw"], [37.55, 47.1, "Mariupol"], [30.22, 50.55, "Butscha"],
+  [30.52, 50.45, "Kiew und Butscha"], [36.23, 49.99, "Charkiw"], [37.55, 47.1, "Mariupol"], 
   [34.1, 44.95, "Krim, annektiert 2014"], [37.8, 48.0, "Donezk"], [35.14, 47.84, "Saporischschja"], [37.62, 55.75, "Moskau"],
 ]);
 

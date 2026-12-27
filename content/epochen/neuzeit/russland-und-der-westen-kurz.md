@@ -2,7 +2,7 @@
 title: "Russland und der Westen: Wessen Schuld?"
 slug: "russland-und-der-westen-kurz"
 status: veroeffentlicht
-erschienen: 2026-12-28T11:02:00+01:00
+erschienen: 2026-12-27T11:02:00+01:00
 summary: "Ein Satz aus dem Jahr 1990, drei Erklärungen und die Frage, ob eine gemeinsame Ordnung möglich war."
 topic: "russland-und-der-westen"
 edition: "kurz"

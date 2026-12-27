@@ -2,7 +2,7 @@
 title: "Eine verpasste Ordnung? Russland und der Westen"
 slug: "russland-und-der-westen"
 status: veroeffentlicht
-erschienen: 2026-12-28T11:02:00+01:00
+erschienen: 2026-12-27T11:02:00+01:00
 summary: "Hat der Westen Russland in die Ecke gedrängt, brauchte die Herrschaft in Moskau den Konflikt, oder hat das Reich seinen Verlust nie verwunden? Drei Erklärungen auf dem Prüfstand."
 topic: "russland-und-der-westen"
 edition: "lang"

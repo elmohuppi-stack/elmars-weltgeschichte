@@ -2,7 +2,7 @@
 title: "Die Rus: Ein Erbe, drei Länder"
 slug: "russland-rus"
 status: veroeffentlicht
-erschienen: 2026-12-28T09:00:00+01:00
+erschienen: 2026-12-27T09:00:00+01:00
 summary: "Händler aus dem Norden, Bauern an großen Flüssen und ein Fürst, der sich taufen lässt: So entstand die Rus. Russland, die Ukraine und Belarus berufen sich auf sie, und über die Frage, wem sie gehört, wird bis heute gekämpft."
 topic: "russland-rus"
 edition: "lang"
