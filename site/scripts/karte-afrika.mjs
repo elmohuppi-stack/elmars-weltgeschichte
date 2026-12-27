@@ -131,3 +131,17 @@ await punktkarte({
     [32.6, 0.35, 'Buganda'],
   ],
 });
+
+await punktkarte({ datei:'afrika-menschenhandel-karte.svg', skript:'karte-afrika.mjs', titel:'Drei Wege des Menschenhandels', ausschnitt:[-85,-35,75,45], aufloesung:'110m',
+  orte:[[-1.3,5.1,'Elmina',-70,18],[2.1,6.3,'Ouidah',8,18],[13.2,-8.8,'Luanda'],[-38.5,-13,'Salvador'],[-76.8,18,'Jamaika',-20,-10],[39.3,-6.2,'Sansibar'],[3.0,36.8,'Algier'],[31.2,30,'Kairo'],[47.8,30.5,'Basra',-10,-10]],
+  wege:[[[-1.3,5],[-15,0],[-38.5,-13]],[[2,6],[-30,12],[-76.8,18]],[[13,-9],[-15,-18],[-43,-23]],[[8,12],[9,22],[11,33]],[[39.3,-6],[52,10],[58,22],[49,29]]], wegtext:'Wege der Verschleppten (vereinfacht)' });
+await punktkarte({ datei:'afrika-19-jahrhundert-karte.svg', skript:'karte-afrika.mjs', titel:'Afrika im 19. Jahrhundert', ausschnitt:[-20,-36,52,41], aufloesung:'110m',
+  orte:[[5.2,13.1,'Sokoto'],[-3,16.8,'Timbuktu',-75,-6],[3,36.8,'Algier'],[31.2,30,'Kairo'],[32.5,15.6,'Khartum'],[38.7,9,'Addis Abeba'],[39.3,-6.2,'Sansibar'],[29.6,-4.9,'Ujiji',-50,5],[27.8,-29.4,'Thaba Bosiu',-95,5],[31.5,-28,'Zululand'],[18.4,-33.9,'Kapstadt'],[47.5,-18.9,'Merina',8,4]] });
+await punktkarte({ datei:'afrika-kolonialzeit-karte.svg', skript:'karte-afrika.mjs', titel:'Orte der Eroberung und des Widerstands', ausschnitt:[-20,-36,52,38], aufloesung:'110m',
+  orte:[[38.9,14.2,'Adwa 1896'],[32.5,15.8,'Omdurman 1898'],[-1.6,6.7,'Kumasi 1900',-90,16],[-8,9,'Reich Samoris',-105,-6],[17,-20.4,'Waterberg 1904',8,0],[37,-8.5,'Maji-Maji 1905'],[31,-18,'Aufstand 1896'],[15.3,-4.3,'Kongo'],[7.5,5.5,'Frauenkrieg 1929',8,14],[-17.4,14.7,'Thiaroye 1944',-20,-10]] });
+await punktkarte({ datei:'afrika-befreiung-karte.svg', skript:'karte-afrika.mjs', titel:'Wege in die Unabhängigkeit', ausschnitt:[-20,-36,52,41], aufloesung:'110m',
+  orte:[[10.2,36.8,'Tunesien 1956',8,-6],[3,36.8,'Algerien 1962',-45,-12],[-1,7.9,'Ghana 1957',-70,18],[-11,10.5,'Guinea 1958',-30,-22],[8,9.5,'Nigeria 1960'],[23,-3,'Kongo 1960'],[37,0,'Kenia 1963'],[18,-12,'Angola 1975',-80,0],[35,-18,'Mosambik 1975'],[30,-19,'Simbabwe 1980',-60,-8],[17,-22,'Namibia 1990',-90,4],[25,-30,'Südafrika 1994',-20,18]] });
+await punktkarte({ datei:'afrika-staaten-karte.svg', skript:'karte-afrika.mjs', titel:'Schauplätze nach der Unabhängigkeit', ausschnitt:[-20,-36,52,38], aufloesung:'110m',
+  orte:[[-0.2,5.6,'Accra 1966',-70,18],[7.5,5.5,'Biafra',8,4],[15.3,-4.3,'Zaire'],[18,-12,'Angola'],[30,-2,'Ruanda 1994'],[38.7,9,'Äthiopien'],[45,2,'Somalia',8,0],[32.6,0.3,'Uganda',-45,-10],[24,-22,'Botswana'],[39,-7,'Tansania'],[2.3,9.5,'Benin',5,-12]] });
+await punktkarte({ datei:'afrika-heute-karte.svg', skript:'karte-afrika.mjs', titel:'Schauplätze Ende 2026', ausschnitt:[-20,-36,60,38], aufloesung:'110m',
+  orte:[[36.8,-1.3,'Nairobi'],[3.4,6.5,'Lagos',-40,18],[15.3,-4.3,'Kinshasa',-70,6],[29.2,-1.7,'Goma',8,6],[30,13,'Sudan: Krieg'],[-8,12.6,'Bamako',-60,-4],[39.5,13.5,'Mekele'],[38.7,9,'Addis Abeba',8,12],[25.9,-24.6,'Gaborone'],[57.5,-20.2,'Mauritius',-30,-12],[-0.2,5.6,'Accra',-50,14],[30.1,-1.9,'Kigali',20,30]] });
