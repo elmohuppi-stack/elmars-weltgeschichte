@@ -33,3 +33,19 @@ await k('russland-voelker-karte.svg', 'Völker des Reiches: Orte der Gewalt und 
   [47.5, 42.98, 'Dagestan, Krieg bis 1859'], [45.7, 43.32, 'Grosny, Deportation 1944'], [34.1, 44.95, 'Krim, Deportation 1944'],
   [46.0, 51.5, 'Wolgadeutsche, Deportation 1941'], [32.0, 54.78, 'Katyn, 1940'], [71.4, 51.1, 'Kasachstan, Verbannungsziel'],
 ]);
+
+await k("russland-seit-1991-karte.svg", "Schauplätze 1991 bis 2012", [18, 38, 60, 62], [
+  [37.62, 55.75, "Moskau, 1993"], [45.7, 43.32, "Grosny"], [44.55, 43.19, "Beslan, 2004"], [39.74, 54.63, "Rjasan, 1999"],
+  [44.0, 42.22, "Südossetien, 2008"], [19.04, 47.5, "Budapest, 1994"],
+]);
+
+await k("russland-krieg-karte.svg", "Krieg gegen die Ukraine: Orte", [20, 43, 42, 56], [
+  [30.52, 50.45, "Kiew"], [36.23, 49.99, "Charkiw"], [37.55, 47.1, "Mariupol"], [30.22, 50.55, "Butscha"],
+  [34.1, 44.95, "Krim, annektiert 2014"], [37.8, 48.0, "Donezk"], [35.14, 47.84, "Saporischschja"], [37.62, 55.75, "Moskau"],
+]);
+
+await k("russland-und-der-westen-karte.svg", "Zwischen NATO und Russland", [8, 42, 45, 68], [
+  [21.01, 52.23, "Polen, NATO seit 1999"], [24.75, 59.44, "Estland, seit 2004"], [24.11, 56.95, "Lettland, seit 2004"],
+  [25.28, 54.69, "Litauen, seit 2004"], [24.94, 60.17, "Finnland, seit 2023"], [18.07, 59.33, "Schweden, seit 2024"],
+  [30.52, 50.45, "Ukraine"], [27.57, 53.9, "Belarus"], [37.62, 55.75, "Moskau"],
+]);

@@ -44,7 +44,7 @@ Danach kam der Aufstieg zur Supermacht: Atombombe, Sputnik, Gagarin. Eine Genera
 
 Die Sowjetunion war kein russischer Nationalstaat, sie verfolgte auch Russen und förderte zeitweise andere Völker. Sie war dennoch auf Russland gebaut, mit seinem Raum, seiner Sprache und seiner Gewohnheit, von oben zu regieren. Und ihr Erbe lebt weiter, denn Russland übernahm den Sitz im Sicherheitsrat, die Atomwaffen und viele Geschichtsbilder. Wer nur Kontinuität sieht, übersieht das Neue. Wer die Sowjetzeit für einen fremden Einbruch hält, spricht Russland frei.
 
-Wie der Krieg das Selbstbild prägte, steht im [Kapitel über ihn](/artikel/russland-sowjetzeit/#kapitel-3), warum viele ihr nachtrauern, im [Kapitel zur Nostalgie](/artikel/russland-sowjetzeit/#kapitel-6). Alles erzählt der [lange Artikel](/artikel/russland-sowjetzeit/).
+Wie der Krieg das Selbstbild prägte, steht im [Kapitel über ihn](/artikel/russland-sowjetzeit/#kapitel-5), warum viele ihr nachtrauern, im [Kapitel zur Nostalgie](/artikel/russland-sowjetzeit/#kapitel-9). Alles erzählt der [lange Artikel](/artikel/russland-sowjetzeit/).
 
 # Quellen und weiterführende Literatur
 

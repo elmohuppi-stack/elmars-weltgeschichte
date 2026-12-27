@@ -46,7 +46,7 @@ In der Sowjetunion verstummte die Debatte nicht ganz. Achmatowas Gedichte lernte
 
 Wer sagt, Russland denke so oder so, hat ausgewählt. Die Antwort auf die Frage nach Europa lautet: Die russische Kultur gehört dazu, und auch der Anspruch, eine besondere Sendung zu haben, ist europäisch. Die Bedingungen aber waren andere, und gestritten wird weiter.
 
-Warum Dostojewskis Rede die Hörer zu Tränen rührte, steht im [Kapitel über ihn](/artikel/russland-idee/#kapitel-4), wer die Eurasier waren, im [Kapitel über sie](/artikel/russland-idee/#kapitel-8). Alles erzählt der [lange Artikel](/artikel/russland-idee/).
+Warum Dostojewskis Rede die Hörer zu Tränen rührte, steht im [Kapitel über ihn](/artikel/russland-idee/#kapitel-5), wer die Eurasier waren, im [Kapitel über sie](/artikel/russland-idee/#kapitel-10). Alles erzählt der [lange Artikel](/artikel/russland-idee/).
 
 # Quellen und weiterführende Literatur
 

@@ -48,7 +48,7 @@ Die Regierung baute trotzdem Fabriken und Eisenbahnen. 1891 brach an der Wolga e
 
 War das unvermeidlich? Die einen sehen ein Land auf gutem Weg, das der Krieg zerstörte. Die anderen sehen unlösbare Gegensätze. Sicher ist: Die Autokratie konnte vieles reformieren, nur nicht sich selbst. Wer mitreden wollte, stieß an ihre Grenze. So blieben Reformen Geschenke, die man zurücknehmen konnte.
 
-Wie die befreiten Bauern lange zahlten, steht im [Kapitel zur Bauernbefreiung](/artikel/russland-19-jahrhundert/#kapitel-5), wie das Parlament scheiterte, im [Kapitel zu Duma und Stolypin](/artikel/russland-19-jahrhundert/#kapitel-11). Alles erzählt der [lange Artikel](/artikel/russland-19-jahrhundert/).
+Wie die befreiten Bauern lange zahlten, steht im [Kapitel zur Bauernbefreiung](/artikel/russland-19-jahrhundert/#kapitel-6), wie das Parlament scheiterte, im [Kapitel zu Duma und Stolypin](/artikel/russland-19-jahrhundert/#kapitel-13). Alles erzählt der [lange Artikel](/artikel/russland-19-jahrhundert/).
 
 # Quellen und weiterführende Literatur
 

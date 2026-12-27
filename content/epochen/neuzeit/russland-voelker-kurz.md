@@ -48,7 +48,7 @@ Als Gorbatschow das Reden erlaubte, ging es bald um Sprache, Geschichte und Land
 
 Regiert hatte man also mit Zusammenarbeit, Förderung und Gewalt, je nach Lage. Gerade die Förderung schuf die Republiken, die später gehen konnten. Und in Russland selbst leben bis heute über hundert Völker. Wer ein Russe ist und wer nur ein Bürger Russlands, ist nicht entschieden.
 
-Wie die Hungersnot gedeutet wird, steht im [Kapitel über den Hunger](/artikel/russland-voelker/#kapitel-9), was Deportation hieß, im [Kapitel über die Güterwagen](/artikel/russland-voelker/#kapitel-10). Alles erzählt der [lange Artikel](/artikel/russland-voelker/).
+Wie die Hungersnot gedeutet wird, steht im [Kapitel über den Hunger](/artikel/russland-voelker/#kapitel-11), was Deportation hieß, im [Kapitel über die Güterwagen](/artikel/russland-voelker/#kapitel-12). Alles erzählt der [lange Artikel](/artikel/russland-voelker/).
 
 # Quellen und weiterführende Literatur
 
