@@ -141,6 +141,36 @@ export const KULTUREN: Reihe[] = [
     ],
     wirkung: ['das-werden-europas-800-1300', 'das-lange-19-jahrhundert-1815-1914', 'die-moderne-welt-seit-1945'],
   },
+  {
+    slug: 'china', titel: 'China', leittitel: 'Reich, Menschen, Welt',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wie China regiert, gedacht und gelebt hat und warum es heute so viel zuwege bringt, mit welchem Preis.',
+    gruppen: [
+      { titel: 'Einstieg', teile: [
+        { topic: 'china', titel: 'Geschichte für europäische Leser', zeit: '8000 v. Chr. – heute', text: 'Von der Jungsteinzeit bis Xi Jinping im Überblick.' },
+      ] },
+      { titel: 'Ordnung', teile: [
+        { topic: 'china-beamte', titel: 'Das Reich der Beamten', zeit: '221 v. Chr. – heute', text: 'Kaiser, Prüfungen und Akten: die Kunst, ein Riesenreich zu regieren.' },
+        { topic: 'china-glaube', titel: 'Himmel, Ahnen, Lehren', zeit: '1250 v. Chr. – heute', text: 'Konfuzius, Laozi, Buddha, Tempel und Ahnen: woran China glaubt.' },
+        { topic: 'china-schrift', titel: 'Zeichen und Dichter', zeit: '1250 v. Chr. – heute', text: 'Eine Schrift, viele Sprachen, Gedichte, die jedes Kind kennt.' },
+      ] },
+      { titel: 'Leben', teile: [
+        { topic: 'china-alltag', titel: 'Fluss, Feld, Familie', zeit: 'Längsschnitt', text: 'Deiche, Reisfelder, Ahnenhallen: wie man lebte und überlebte.' },
+        { topic: 'china-wirtschaft', titel: 'Märkte und Erfindungen', zeit: '1000 – 1900', text: 'Papiergeld, Porzellan, Silber und die Frage nach der Industrie.' },
+      ] },
+      { titel: 'Ränder und Welt', teile: [
+        { topic: 'china-raender', titel: 'Die vielen Chinas', zeit: 'Längsschnitt', text: 'Steppe, Tibet, Xinjiang, Süden, Taiwan, Hongkong: wer gehört dazu?' },
+        { topic: 'china-und-die-welt', titel: 'China und die Welt', zeit: '130 v. Chr. – 1900', text: 'Seidenstraße, Tribut, Zheng He und die Kanonenboote.' },
+      ] },
+      { titel: 'Gegenwart', teile: [
+        { topic: 'china-revolution', titel: 'Ein Jahrhundert Revolution', zeit: '1850 – 1976', text: 'Taiping, Republik, Krieg, Mao: ein Umbruch mit Millionen Toten.' },
+        { topic: 'china-staat-heute', titel: 'Der Staat, der baut', zeit: '1978 – heute', text: 'Schnellbahn und Shenzhen neben BER und Stuttgart 21.' },
+        { topic: 'china-innovation', titel: 'Vom Nachahmer zum Erfinder', zeit: '1978 – heute', text: 'Batterien, Elektroautos, Telefone, KI: Chinas Sprung an die Spitze.' },
+        { topic: 'china-und-europa', titel: 'Wer hat die Zukunft?', zeit: 'Heute', text: 'Aufsteiger und Absteiger? China und Europa im nüchternen Vergleich.' },
+      ] },
+    ],
+    wirkung: ['die-welt-vor-dem-westen-1200-1500', 'der-westen-erobert-die-welt-1750-1914', 'die-moderne-welt-seit-1945'],
+  },
 ];
 
 export const DENKEN: Reihe[] = [
