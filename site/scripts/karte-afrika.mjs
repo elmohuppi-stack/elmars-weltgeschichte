@@ -1,0 +1,47 @@
+// node scripts/karte-afrika.mjs (in site/)
+import { punktkarte } from './punktkarte.mjs';
+
+await punktkarte({
+  datei: 'afrika-sahel-karte.svg',
+  skript: 'karte-afrika.mjs',
+  titel: 'Städte, Salz und Gold zwischen Sahara und Niger',
+  ausschnitt: [-18, 6, 18, 35],
+  aufloesung: '110m',
+  orte: [
+    [-7.99, 31.63, 'Marrakesch'],
+    [-4.28, 31.28, 'Sidschilmasa'],
+    [-5.0, 23.6, 'Taghaza (Salz)'],
+    [-7.97, 15.77, 'Koumbi Saleh'],
+    [-3.0, 16.77, 'Timbuktu'],
+    [-4.55, 13.9, 'Djenné'],
+    [-0.04, 16.27, 'Gao'],
+    [1.09, 18.77, 'Tadmakka'],
+    [-11.5, 13.3, 'Bambuk (Gold)'],
+    [-9.3, 11.4, 'Bure (Gold)'],
+    [8.52, 12.0, 'Kano'],
+    [12.35, 13.1, 'Ngazargamu (Bornu)'],
+  ],
+  wege: [[[-4.28, 31.28], [-5.0, 23.6], [-3.0, 16.77]], [[-4.28, 31.28], [-9, 22], [-7.97, 15.77]], [[1.09, 18.77], [-0.04, 16.27]]],
+  wegtext: 'Karawanenwege, stark vereinfacht',
+});
+
+await punktkarte({
+  datei: 'afrika-ozean-karte.svg',
+  skript: 'karte-afrika.mjs',
+  titel: 'Häfen am westlichen Indischen Ozean und Zentren im Hochland',
+  ausschnitt: [22, -28, 78, 28],
+  orte: [
+    [58.4, 23.6, 'Maskat'],
+    [72.6, 22.3, 'Khambhat (Gujarat)'],
+    [45.03, 12.8, 'Aden'],
+    [45.34, 2.04, 'Mogadischu'],
+    [40.12, -3.22, 'Malindi', 18, -8],
+    [39.67, -4.05, 'Mombasa', -22, -2],
+    [39.51, -8.96, 'Kilwa'],
+    [34.73, -20.15, 'Sofala', 14, 0],
+    [30.93, -20.27, 'Groß-Simbabwe', 0, -20],
+    [29.38, -22.2, 'Mapungubwe', -10, 18],
+  ],
+  wege: [[[72.6, 22.3], [62, 12], [50, 2], [39.9, -5]], [[58.4, 23.6], [56, 16], [45.03, 12.8]], [[30.93, -20.27], [33, -20.6], [34.73, -20.15], [41, -15], [39.51, -8.96]]],
+  wegtext: 'Handelswege, stark vereinfacht',
+});

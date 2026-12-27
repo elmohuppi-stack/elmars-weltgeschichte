@@ -271,6 +271,32 @@ export const KULTUREN: Reihe[] = [
     ],
     wirkung: ['handel-und-macht', 'islam-und-europa', 'wie-reiche-enden', 'vom-fruehen-menschen-zu-zivilisationen'],
   },
+  {
+    slug: 'afrika', titel: 'Afrika', leittitel: 'Viele Welten, eigene Wege',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Welche Reiche und Gesellschaften Afrika hervorbrachte, was Menschenhandel und Eroberung anrichteten und warum die Wege heute so verschieden sind.',
+    gruppen: [
+      { titel: 'Anfänge und Reiche', teile: [
+        { topic: 'afrika-anfaenge', titel: 'Der Kontinent in Bewegung', zeit: 'bis 500', text: 'Klima, Krankheiten und Wanderungen: wie Gesellschaften auf einem großen Kontinent entstanden.' },
+        { topic: 'afrika-nil-horn', titel: 'Am Nil und am Roten Meer', zeit: '2500 v. Chr. – 1500', text: 'Kusch, Aksum, Nubien und Äthiopien: alte Reiche neben Ägypten und Rom.' },
+        { topic: 'afrika-nord', titel: 'Karthago, Rom und die Berber', zeit: '800 v. Chr. – 1500', text: 'Nordafrika zwischen Mittelmeer und Sahara.' },
+        { topic: 'afrika-sahel', titel: 'Gold, Salz und Gelehrte', zeit: '700–1600', text: 'Wagadu, Mali, Songhai und Bornu: Reiche am Rand der Sahara.' },
+        { topic: 'afrika-ozean', titel: 'Mit dem Monsun', zeit: '800–1700', text: 'Kilwa, Groß-Simbabwe und die Städte am Indischen Ozean.' },
+        { topic: 'afrika-wald-savanne', titel: 'Waldstädte und Savannenreiche', zeit: '1000–1800', text: 'Benin, Kongo, Asante, Dahomey und Gesellschaften ohne König.' },
+      ] },
+      { titel: 'Menschenhandel und Eroberung', teile: [
+        { topic: 'afrika-menschenhandel', titel: 'Menschen als Ware', zeit: '650–1900', text: 'Sahara, Indischer Ozean, Atlantik: wer handelte und was es anrichtete.' },
+        { topic: 'afrika-19-jahrhundert', titel: 'Das afrikanische Jahrhundert', zeit: '1780–1880', text: 'Neue Staaten, Reformer und Kriege, bevor Europa den Kontinent eroberte.' },
+        { topic: 'afrika-kolonialzeit', titel: 'Erobert und beherrscht', zeit: '1880–1945', text: 'Der Wettlauf um Afrika, der Widerstand und das Leben unter fremder Herrschaft.' },
+      ] },
+      { titel: 'Seit 1945', teile: [
+        { topic: 'afrika-befreiung', titel: 'Die Befreiung', zeit: '1945–1994', text: 'Ghana, Algerien, Kongo, Südafrika: verschiedene Wege in die Freiheit.' },
+        { topic: 'afrika-staaten', titel: 'Die geerbten Staaten', zeit: '1960–2000', text: 'Grenzen, Kalter Krieg, Putsche und Bürgerkriege.' },
+        { topic: 'afrika-heute', titel: 'Der junge Kontinent', zeit: '2000 – heute', text: 'Armut, Aufstieg, Krieg und eine sehr junge Bevölkerung.' },
+      ] },
+    ],
+    wirkung: ['eine-welt-wird-verbunden-1450-1750', 'der-westen-erobert-die-welt-1750-1914', 'die-moderne-welt-seit-1945'],
+  },
 ];
 
 export const DENKEN: Reihe[] = [
