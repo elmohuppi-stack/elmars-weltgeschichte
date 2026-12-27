@@ -78,6 +78,12 @@ Die Eisenproduktion war so hoch, dass Forscher sie mit der englischen Jahrhunder
 
 Vier Erfindungen werden oft genannt: Papier, Buchdruck, Schießpulver und Kompass. Sie alle erreichten Europa, auf Wegen über Zentralasien und die islamische Welt, und wurden dort anders genutzt. Der Buchdruck mit beweglichen Lettern, in China schon im 11. Jahrhundert erprobt, setzte sich wegen der vielen Zeichen kaum durch.
 
+## Kanäle, Häfen, Werkstätten
+
+Der Aufschwung hing am Wasser. Reis aus dem Süden fuhr auf dem Kaiserkanal nach Norden, Holz und Salz auf den Flüssen. Die Regierung besteuerte Salz und Tee und zog daraus einen großen Teil ihrer Einnahmen. Gilden regelten Preise und Aufnahme von Mitgliedern, Verträge über Land und Waren wurden schriftlich geschlossen und gestempelt.
+
+Die Seefahrt war technisch weit: Schiffe mit wasserdichten Kammern, Ruder am Heck, der Kompass. Quanzhou war einer der großen Häfen der Welt, in dem arabische und persische Kaufleute lebten. Die Mongolen nutzten das Netz weiter, und der Zustrom von Silber begann damals schon. Wer meint, China habe sich immer abgeschlossen, übersieht diese Jahrhunderte.
+
 ## Geld aus Papier
 
 Kupfermünzen waren schwer. Wer große Geschäfte machte, schleppte Säcke voll. In Sichuan, wo man Eisenmünzen benutzte, noch schwerer als Kupfer, gaben Kaufleute Quittungen aus. 1024 übernahm der Staat die Ausgabe. Es war das erste staatliche Papiergeld der Welt.
@@ -102,6 +108,12 @@ Im Jangtsedelta, Jiangnan genannt, lagen Städte wie Suzhou und Hangzhou. Bauern
 
 Es gab also Märkte, Geld, Verträge und Spezialisierung. Was nicht in gleichem Maß entstand, waren große Fabriken mit Maschinen.
 
+## Ein leichter Staat
+
+Die Qing nahmen wenig Steuern. Im 18. Jahrhundert bezog der Staat nur einen kleinen Teil der Wirtschaftsleistung, viel weniger als Großbritannien, das hohe Verbrauchssteuern erhob und sich tief verschuldete, um Kriege zu führen. Ein Kaiser versprach 1713 sogar, die Kopfsteuer nicht mehr zu erhöhen. Das entlastete die Bauern und galt als gute Herrschaft.
+
+Die Kehrseite zeigte sich im 19. Jahrhundert. Als Flotten, Soldaten und Aufstände Geld verlangten, fehlten Einnahmen, Banken für Staatsschulden und ein geübter Kreditmarkt. Manche Historiker sehen hier einen wichtigen Unterschied zu Europa: Kriege hatten dort Staaten gelehrt, Geld zu beschaffen. Dass dies mit Industrie und Wohlstand zusammenhängt, ist eine Deutung, kein Beweis.
+
 ## Der große Unterschied
 
 2000 veröffentlichte der Historiker Kenneth Pomeranz sein Buch [„The Great Divergence“](https://www.goodreads.com/book/show/161815450-the-great-divergence). Er behauptete, das Jangtsedelta und England seien bis etwa 1800 in Lebensstandard und Wirtschaftsweise ähnlich gewesen. Der Abstand entstand dann durch zwei Glücksfälle Englands: Kohle nahe den Zentren und die Rohstoffe der amerikanischen Kolonien, die Land ersetzten.
@@ -121,6 +133,12 @@ Antworten gibt es viele: Die Prüfungen belohnten das Wissen der Klassiker, nich
 Im 19. Jahrhundert kehrte sich das Verhältnis um. Britische Händler verkauften Opium aus Indien, um den Tee zu bezahlen, und Silber floss nun aus China ab. Als ein Beamter 1839 das Opium vernichten ließ, kam der Krieg. 1842 musste China im Vertrag von Nanjing Häfen öffnen und Hongkong abtreten. Aufstände wie der der Taiping verwüsteten dazu die reichsten Gegenden.
 
 Reformer gründeten Werften und Arsenale, doch die Ergebnisse blieben begrenzt. Der Abstand zu Europa und Japan wuchs und prägte das Jahrhundert, das China später das der Erniedrigung nannte.
+
+## Werften und Fabriken
+
+Nach den Kriegen versuchten Beamte, mit fremder Technik nachzuholen. Es entstanden Arsenale in Jiangnan und Fuzhou, Dampfschifffahrtsgesellschaften, Telegraphenlinien, Spinnereien und Bergwerke. Viele Betriebe wurden von Beamten geleitet und von Kaufleuten finanziert, und die Rollen blieben unklar. Korruption und Eingriffe von oben bremsten.
+
+In den Vertragshäfen, vor allem in Shanghai, wuchs daneben eine Industrie mit fremdem und chinesischem Kapital. Um 1900 gab es dort Textilfabriken und Banken. Die Grundlage für spätere Unternehmer war gelegt, aber sie lag in einem Land, dessen Staat schwach war und dessen Häfen unter fremdem Recht standen.
 
 ## Lehren für heute
 

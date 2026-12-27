@@ -84,6 +84,12 @@ Der Niedergang der Qing hatte mehrere Gesichter: Niederlagen gegen Europa, eine 
 
 Der Krieg dauerte bis 1864 und zerstörte reiche Gegenden. Nach Schätzungen starben 20 Millionen Menschen oder mehr. Niedergeschlagen wurde er von regionalen Armeen, die gelehrte Beamte aufstellten. Damit verschob sich die militärische Macht vom Hof in die Provinzen.
 
+## Die Selbststärkung
+
+Zwischen dem Taiping-Krieg und 1894 versuchte eine Gruppe von Beamten, das Reich mit fremder Technik zu retten. Zeng Guofan und Li Hongzhang, beide durch die Prüfungen aufgestiegen und durch den Krieg mächtig geworden, gründeten Arsenale, Werften, Übersetzungsbüros und eine moderne Flotte. Junge Leute gingen zum Studium ins Ausland. Das Schlagwort lautete, man solle das chinesische Wissen als Grundlage behalten und das westliche als Werkzeug nutzen.
+
+Die Rechnung ging nicht auf. Werkzeuge ließen sich kaufen, aber Finanzen, Ausbildung und Befehlswege blieben alt. Die Provinzherren bauten ihre eigenen Betriebe und Truppen auf, statt ein gemeinsames Heer. Als Japan 1894 angriff, hatte China auf dem Papier eine starke Flotte. Sie ging trotzdem unter. Seither gilt die Lehre, dass Maschinen allein keine Erneuerung machen, und genau darüber stritten die nächsten Generationen.
+
 ## Reform und Sturz
 
 Nach den Niederlagen suchte man Rettung in der Technik, dann in Institutionen. 1898 versuchte der junge Kaiser mit Reformern wie Kang Youwei in hundert Tagen Schulen und Verwaltung umzubauen. Die Kaiserinwitwe Cixi stoppte das Experiment. 1900 griffen die „Boxer“ Ausländer und Christen an, die Armeen von acht Mächten marschierten in Peking ein.
@@ -116,6 +122,12 @@ Nach Japans Kapitulation 1945 brach der Bürgerkrieg aus. Die Kommunisten hatten
 
 Die Landreform ging mit Kampfsitzungen einher, bei denen Grundbesitzer öffentlich angeklagt und oft getötet wurden. Schätzungen reichen in die Millionen. Die Revolution brachte Schulen, Impfungen und steigende Lebenserwartung. Sie brachte auch Kampagnen gegen „Feinde“.
 
+## Der neue Staat
+
+Die ersten Jahre der Volksrepublik brachten vieles, was Menschen lange entbehrt hatten. Die Inflation wurde gestoppt, Straßen und Deiche wurden gebaut, Opiumsucht und Zwangsprostitution bekämpft. Ein Ehegesetz von 1950 verbot Zwangsheiraten und Kinderehen. Schulen und einfache Gesundheitshelfer erreichten die Dörfer. Die Lebenserwartung stieg über die folgenden Jahrzehnte stark.
+
+Zugleich griff der Staat tief in das Leben ein. Jeder gehörte zu einer Einheit, die Wohnung, Arbeit und Erlaubnisse verteilte. Im Koreakrieg ab 1950 standen chinesische Soldaten amerikanischen gegenüber, und im Inneren liefen Kampagnen gegen „Konterrevolutionäre“. 1956 lud Mao Gebildete ein, offen zu kritisieren, mit dem Bild der hundert Blumen. 1957 folgte die Kampagne gegen „Rechtsabweichler“, und Hunderttausende, die sich geäußert hatten, verloren Stellung oder Freiheit. Wer überlebte, lernte zu schweigen.
+
 ## Der Große Sprung
 
 1958 wollte Mao England in wenigen Jahren überholen. Bauern wurden in riesige Volkskommunen gefasst, in Hinterhöfen schmolz man Eisen in kleinen Öfen, Ernten wurden übertrieben gemeldet. Der Staat forderte Getreide nach den falschen Zahlen. 1959 bis 1961 verhungerten nach den meisten Schätzungen 15 bis 45 Millionen Menschen. Der Verteidigungsminister Peng Dehuai kritisierte Mao und wurde gestürzt. Danach wagte lange kaum jemand, offen zu widersprechen.
@@ -127,6 +139,12 @@ Die Landreform ging mit Kampfsitzungen einher, bei denen Grundbesitzer öffentli
 ![Schwarzweißfoto: Mao Zedong und Richard Nixon geben sich die Hand.](/bilder/china-revolution-mao.jpg "Mao Zedong empfängt 1972 den US-Präsidenten Nixon. | Foto: White House Photo Office, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_and_Mao_Zedong.jpg), gemeinfrei, verkleinert.")
 
 Die Partei bewertete später Maos Werk als überwiegend richtig, mit schweren Fehlern in späten Jahren. Eine freie Aufarbeitung gibt es nicht.
+
+## Erinnern und Vergessen
+
+Wer heute in China eine Familie fragt, hört oft Geschichten von Hunger, Verschickung und zerstörten Büchern. Öffentlich darüber zu forschen, ist schwierig. Die Partei fasste 1981 einen Beschluss, der die Kulturrevolution als schweren Fehler bezeichnete und Mao dennoch als großen Revolutionär würdigte. Damit war die Deutung gesetzt. Museen und Schulbücher gehen über die Opfer meist kurz hinweg.
+
+Draußen und in einzelnen Büchern lebt die Erinnerung weiter, etwa in den Berichten von Zeitzeugen und in Studien, die Archive der Provinzen nutzten, solange sie zugänglich waren. Die Frage, wie viel eine Gesellschaft vergessen kann, ohne denselben Fehler zu wiederholen, ist offen. Sie stellt sich nicht nur in China.
 
 ## Warum so gewaltsam?
 

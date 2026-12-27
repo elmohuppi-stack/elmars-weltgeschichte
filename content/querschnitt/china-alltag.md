@@ -93,6 +93,12 @@ Nassreis verlangt Gemeinschaft. Felder müssen eben, Dämme dicht und Wasser mus
 
 Seit dem 16. Jahrhundert kamen aus Amerika Mais, Süßkartoffeln, Kartoffeln und Erdnüsse. Sie wuchsen auf Hängen, wo kein Reis gedeihen konnte, und ernährten eine wachsende Bevölkerung, die von etwa 150 Millionen um 1700 auf über 400 Millionen um 1850 stieg. Der Preis waren gerodete Wälder und abgespülter Boden.
 
+## Essen und Tee
+
+Die Küche war eine Antwort auf Knappheit. Brennholz war teuer, also schnitt man Zutaten klein und garte sie schnell im Wok oder dämpfte sie in gestapelten Körben. Sojabohnen lieferten Eiweiß, als Tofu, Sojasoße oder Paste. Fleisch gab es selten, Schwein an Festen, und nichts wurde weggeworfen. Dünger aus der Stadt, auch aus menschlichem Abfall, ging zurück auf die Felder.
+
+Tee war im Süden seit langem bekannt und wurde unter den Tang zum Getränk des ganzen Landes. Ein Gelehrter namens Lu Yu schrieb im 8. Jahrhundert ein Buch nur darüber. Der Salzhandel dagegen war ein Staatsmonopol, und Salzschmuggler machten manche Aufstände erst möglich. Was auf dem Tisch stand, war auch eine politische Frage.
+
 ## Dorf und Klan
 
 Das Dorf war eine Welt aus Verwandtschaft. In manchen Orten trugen fast alle denselben Familiennamen. Der Klan besaß Land, aus dessen Ertrag er Schulen, Ahnenhallen und Hilfe für Arme bezahlte. Er schlichtete Streit und bestrafte Verfehlungen. Wie viel der Staat davon abhängig war, erzählt [der Teil über die Beamten](/artikel/china-beamte/).
@@ -107,6 +113,12 @@ Seit der Song-Zeit verbreitete sich das Füßebinden. Mädchen wurden die Füße
 
 Frauen arbeiteten dennoch überall: Sie spannen, webten und züchteten Seidenraupen, und ihre Arbeit brachte oft das Geld ins Haus. Manche wurden Gelehrte oder Dichterinnen, manche lenkten als Witwen das Vermögen. Kaiserin Wu Zetian regierte im 7. und 8. Jahrhundert als einzige Frau unter eigenem Titel.
 
+## Bauern und Grundherren
+
+Nicht jeder Bauer besaß sein Land. Besonders im Süden pachteten viele Felder und gaben oft die Hälfte der Ernte ab. Wer in schlechten Jahren borgte, zahlte hohe Zinsen und verlor mitunter das Feld. Kleine Parzellen, über Generationen geteilt, ließen wenig Spielraum. Frauen webten am Abend, Männer suchten im Winter Lohnarbeit.
+
+Aus dieser Enge kamen Aufstände, und sie wurde zum stärksten Argument der Kommunisten. Ihre Landreform nach 1949 nahm Grundherren das Land und gab es den Bauern, mit großer Gewalt. Wenige Jahre später kam das Land in Kollektive. Erst ab 1978 durften Familien wieder selbst entscheiden, was sie anbauten, und die Ernten stiegen rasch.
+
 ## Speicher und Hunger
 
 Ein guter Kaiser sollte Speicher füllen und in schlechten Jahren Getreide verteilen oder billig verkaufen. Die Qing betrieben im 18. Jahrhundert ein weit ausgedehntes System, und Forscher wie R. Bin Wong haben gezeigt, dass es eine Zeit lang erstaunlich gut arbeitete. Als die Finanzen verfielen und Kriege tobten, brach es zusammen. Die Dürre in Nordchina 1876 bis 1879 tötete Millionen.
@@ -118,6 +130,12 @@ Die schlimmste Hungersnot kam in Friedenszeiten. Nach dem Großen Sprung nach vo
 Um 610 verbanden die Sui den Süden mit dem Norden durch den Kaiserkanal. Er brachte Reis nach Norden und hielt das Reich zusammen, kostete aber unzählige Arbeiter das Leben. Heute gibt es Dämme und Umleitungen in einem anderen Maßstab: Der Drei-Schluchten-Damm am Jangtse, fertiggestellt um 2006, liefert Strom und bremst Fluten. Mehr als eine Million Menschen mussten umziehen. Ein Projekt führt Wasser aus dem feuchten Süden in den trockenen Norden. Wie solche Vorhaben so rasch entstehen, erzählt [der Teil über den Staat, der baut](/artikel/china-staat-heute/).
 
 ![Breiter Kanal in Suzhou mit Ausflugsbooten und alten Häusern am Ufer.](/bilder/china-alltag-kanal.jpg "Der Kaiserkanal in Suzhou, 2018. | Foto: Peter K Burian, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grand_Canal,_tour_boats,_Suzhou,_China.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
+
+## Krankheit und Heilung
+
+Wer krank wurde, suchte Rat bei Kräuterkundigen, Akupunkteuren, Mönchen oder Geisterheilern, oft nacheinander. Die gelehrte Medizin erklärte den Körper als Zusammenspiel von Kräften wie Qi, Yin und Yang. Früh erprobte man auch eine Form der Pockenimpfung, bei der man Gesunde mit Krankheitsstoff in Kontakt brachte, lange bevor Europa die Kuhpockenimpfung kannte.
+
+Die Volksrepublik verband alte Heilkunde und moderne Medizin und schickte einfach ausgebildete Helfer, die „Barfußärzte“, in die Dörfer. Sie konnten nicht alles, aber sie impften, halfen bei Geburten und klärten über Hygiene auf. Die Kindersterblichkeit sank stark. Nach den Reformen wurde Gesundheit wieder teurer, und auf dem Land blieb die Versorgung lange dünn.
 
 ## Ein Kind
 

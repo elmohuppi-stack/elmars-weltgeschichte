@@ -87,6 +87,12 @@ China nannte sich Reich der Mitte. In dieser Vorstellung war der Kaiser Sohn des
 
 Forscher streiten, wie weit diese Ordnung Wirklichkeit war. Der Historiker John Fairbank beschrieb sie als System. Andere halten sie für ein Ritual, das jede Seite anders verstand. Für Korea war das Verhältnis eng, für manche Händler ein Vorwand, um Handel zu treiben.
 
+## Die Steppe und die Pferde
+
+Die wichtigsten Nachbarn standen nicht am Meer, sondern im Norden. Ein Heer ohne Pferde war gegen Reiter hilflos, und China hatte wenig Weiden. So kaufte man Pferde mit Tee und Seide, oder man bezahlte Frieden. Unter den Song, die den Norden nicht halten konnten, zahlte der Hof an die Liao und später an die Jin jährlich Silber und Seide. Das Reich, das sich als Mitte sah, schloss Verträge mit Gleichen, auch wenn es das ungern so nannte.
+
+Dann kamen die Mongolen. Sie eroberten den Norden, dann den Süden, und 1279 war ganz China in ihrer Hand. Ihre Dynastie, die Yuan, öffnete Wege quer durch Eurasien, auf denen auch Marco Polo gereist sein will. Als die Ming sie vertrieben, bauten sie die Mauer aus. Außenpolitik hieß über Jahrhunderte vor allem: Was tun gegen die Steppe?
+
 ## Korea, Vietnam, Japan
 
 Korea übernahm Schrift, Klassiker und Prüfungen und blieb doch ein eigenes Reich. Vietnam war rund tausend Jahre lang von chinesischen Dynastien beherrscht, machte sich im 10. Jahrhundert frei und wehrte spätere Angriffe ab, blieb aber kulturell eng verbunden. Japan lieh sich Schrift und Buddhismus, ließ sich aber kaum unterordnen. Die Versuche der Mongolen, Japan 1274 und 1281 zu erobern, scheiterten, auch an Stürmen. Die Japaner nannten diese Winde Kamikaze, göttlicher Wind.
@@ -98,6 +104,12 @@ Auch China selbst führte Eroberungskriege, etwa die Qing gegen die Dschungaren 
 Zwischen 1405 und 1433 führte der Eunuch Zheng He, ein Muslim aus Yunnan, sieben Flotten nach Südostasien, Indien, Arabien und Ostafrika. Mehr als zwanzigtausend Menschen sollen auf der größten Fahrt gewesen sein. Aus Afrika kam eine Giraffe an den Hof, die man als glückverheißendes Tier deutete.
 
 Die Flotten siedelten keine Kolonien wie die Europäer. Sie griffen aber durchaus mit Gewalt ein, etwa auf Ceylon, wo ein Herrscher gefangen nach China gebracht wurde. Dann hörten die Fahrten auf. Europäische Schiffe, kleiner und zahlreicher, kamen wenige Jahrzehnte später.
+
+## Der Seehandel
+
+Das Reich lebte nicht nur vom Land. Aus den Häfen Fujians und Guangdongs segelten Kaufleute nach Manila, Java und Siam. Viele blieben und gründeten Gemeinden, aus denen die heutigen Auslandschinesen hervorgingen. Zeitweise verbot der Hof diesen Handel, aus Furcht vor Piraten und vor Verschwörungen. Dann wurde er zum Schmuggel, und manche Küstenfamilien lebten davon.
+
+Als die Qing 1683 Taiwan eingenommen hatten, lockerten sie die Verbote. Der Handel wuchs rasch. Porzellan, Seide und Tee gingen hinaus, Silber kam herein, Reis kam aus Südostasien. Über dieses Netz, nicht über Gesandtschaften, war China mit der Welt verbunden, lange bevor Macartney erschien.
 
 ## Die Gäste aus Europa
 
@@ -116,6 +128,12 @@ Die Briten fanden eine andere Ware, die China nicht wollte, aber kaufte: Opium a
 ![Stich: Eine chinesische Kriegsdschunke explodiert, rechts ein britisches Dampfschiff.](/bilder/china-welt-opium.jpg "Britische Schiffe zerstören chinesische Dschunken im Opiumkrieg, Stich von 1843. | Foto: Edward Duncan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Destroying_Chinese_war_junks,_by_E._Duncan_(1843).jpg), gemeinfrei, verkleinert.")
 
 Ein zweiter Opiumkrieg folgte 1856 bis 1860. Britische und französische Truppen plünderten und verbrannten den Sommerpalast bei Peking. Russland gewann riesige Gebiete nördlich des Amur. Die Verträge gaben Ausländern eigenes Recht auf chinesischem Boden. In China heißen sie die ungleichen Verträge.
+
+## Antworten auf die Kanonen
+
+Zwischen 1842 und 1895 suchte der Hof nach neuen Wegen. 1861 entstand ein Amt, das sich um fremde Staaten kümmerte, weil das alte Ritenwesen dafür nicht taugte. China schickte erstmals ständige Gesandte ins Ausland und übersetzte Bücher über internationales Recht. Ein amerikanischer Missionar übertrug ein Lehrbuch des Völkerrechts, und Beamte lasen nach, was Europa für Regeln hielt.
+
+Zugleich wuchs der Druck. Russland besetzte Gebiete im Westen, Frankreich führte 1884 und 1885 Krieg um Vietnam, Großbritannien nahm Burma. Die alte Kette der Nachbarn, die Gaben brachten, riss Glied für Glied. Übrig blieb die Erkenntnis, dass man in einer Welt von Staaten lebte, in der Stärke mehr zählte als Rang.
 
 ## 1895
 

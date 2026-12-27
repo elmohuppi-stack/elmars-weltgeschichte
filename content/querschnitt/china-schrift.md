@@ -98,6 +98,12 @@ Hochchinesisch, Kantonesisch, Shanghaierisch, Hokkien, Hakka und weitere sind so
 
 Anders als beim Latein aber blieb die Schrift über den Alltag der Völker hinweg gemeinsam. Europa zerfiel in Nationalsprachen mit eigenen Schreibweisen. China blieb bei einer Schrift. Man sollte das nicht übertreiben: Die Einheit hatte auch Gewalt und Verwaltung zur Stütze, wie [der Teil über die Beamten](/artikel/china-beamte/) erzählt. Aber die Schrift half.
 
+## Papier und Druck
+
+Bambusleisten waren schwer, Seide war teuer. Seit etwa dem zweiten Jahrhundert unserer Zeit gab es brauchbares Papier, das man dem Hofbeamten Cai Lun zuschreibt, obwohl es schon ältere Funde gibt. Es machte Schreiben billig. Später lernte man, ganze Seiten in Holzplatten zu schneiden und abzudrucken. Ein buddhistisches Sutra aus Dunhuang, datiert auf 868, ist das älteste bekannte datierte Druckbuch der Welt.
+
+Unter den Song druckte man Klassiker, Kalender, Heilbücher und Romane in Massen. Wer lernen wollte, konnte Bücher kaufen, statt sie abzuschreiben. Das weitete den Kreis der Lesenden und gehört zu dem, was die Prüfungen erst möglich machte. Bewegliche Lettern gab es, aber bei Tausenden Zeichen lohnte die Holzplatte oft mehr.
+
 ## Die Klassiker
 
 Wer lernen wollte, begann mit kurzen Fibeln und kam dann zu den Klassikern: dem Buch der Lieder, den Aufzeichnungen der Geschichte, dem Buch der Wandlungen, den Riten, den Frühling-und-Herbst-Annalen, später den vier Büchern, die der Gelehrte Zhu Xi im 12. Jahrhundert zusammenstellte. Zitate daraus waren die gemeinsame Sprache der Gebildeten. Wer eine Zeile anspielte, wusste, dass der andere den Rest kannte.
@@ -114,6 +120,12 @@ Du Fu, sein Freund, erlebte den Aufstand des An Lushan, der das Reich ab 755 ver
 
 Das Übersetzen verliert viel. Ein Vierzeiler mit zwanzig Silben lässt Personen und Zeiten weg und überlässt dem Leser, sie zu ergänzen.
 
+## Frauen, die schrieben
+
+Die Gelehrtenwelt war Männersache, doch Frauen schrieben. Li Qingzhao, um 1084 geboren, dichtete über Liebe, Wein und den Verlust, als der Krieg sie aus dem Norden vertrieb und ihr Mann starb. Ihre Lieder zählen zu den schönsten der Sprache. In der späten Kaiserzeit gaben gebildete Familien in der Jangtseregion ihren Töchtern Unterricht, und Frauen tauschten Gedichte in Zirkeln.
+
+In einem Kreis in Hunan nutzten Frauen eine eigene Schrift, Nüshu, die nur sie lasen. Sie schrieben Briefe und Klagen, oft an Freundinnen, die durch die Heirat weit fortgezogen waren. Die letzten, die sie von Kind an gelernt hatten, sind um 2000 gestorben. Heute wird Nüshu als Kulturerbe gepflegt.
+
 ## Der Pinsel als Kunst
 
 Schreiben war selbst eine Kunst. Wang Xizhi, ein Gelehrter des 4. Jahrhunderts, gilt als größter Kalligraf. Seine berühmte Vorrede zu einem Gedichttreffen im Orchideenpavillon ist nur in Kopien erhalten, und Kaiser Taizong soll das Original mit ins Grab genommen haben. Man liest in einem Strich den Charakter des Schreibers.
@@ -127,6 +139,12 @@ Die Landschaftsmalerei der Song teilte diese Haltung. Berge ragen aus Nebel, ein
 Neben der hohen Schrift wuchs Literatur in Umgangssprache: Geschichtenerzähler auf dem Markt, Theater, Romane. „Die drei Reiche“ erzählen den Kampf nach dem Ende der Han, „Die Räuber vom Liangshan-Moor“ von Ausgestoßenen, „Die Reise in den Westen“ vom Affenkönig. Der größte ist „Der Traum der roten Kammer“ von Cao Xueqin, der das Verblühen einer reichen Familie erzählt. 1791 erschien er gedruckt.
 
 Diese Bücher waren den Gelehrten lange verdächtig und wurden doch gelesen. Viele Figuren leben bis heute in Serien und Spielen.
+
+## Theater und Erzähler
+
+Nicht jeder konnte lesen, aber jeder konnte zuhören. Auf Märkten saßen Erzähler, die Abende lang von Helden berichteten und an der spannendsten Stelle abbrachen. Theatertruppen zogen durch Dörfer und spielten an Tempelfesten. Aus solchen Stoffen wuchsen Opernformen, deren bekannteste die Peking-Oper ist, mit geschminkten Gesichtern, Gesang und Akrobatik.
+
+So gelangten Geschichte und Moral auch zu Menschen ohne Schule. Ein Bauer, der kein Zeichen lesen konnte, kannte doch den treuen General und den listigen Berater. Das erklärt, warum spätere Regierungen Theater und Film so ernst nahmen. In der Kulturrevolution blieben nur wenige Modellstücke erlaubt.
 
 ## Die Zeichen sollen weg
 

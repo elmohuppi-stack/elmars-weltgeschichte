@@ -42,7 +42,7 @@ Maos Großer Sprung endete 1959 bis 1961 in der größten Hungersnot der Geschic
 
 Zerfall, fremde Kriege, eine Ideologie, die Feinde schuf, und Macht ohne Gegengewicht: So lässt sich die Gewalt erklären, entschuldigt ist sie nicht.
 
-Wie [das Kaiserreich fiel](/artikel/china-revolution/#kapitel-3) und wie es zum [Großen Sprung](/artikel/china-revolution/#kapitel-8) kam, erzählt [der ganze Artikel](/artikel/china-revolution/).
+Wie [das Kaiserreich fiel](/artikel/china-revolution/#kapitel-4) und wie es zum [Großen Sprung](/artikel/china-revolution/#kapitel-10) kam, erzählt [der ganze Artikel](/artikel/china-revolution/).
 
 # Quellen und weiterführende Literatur
 

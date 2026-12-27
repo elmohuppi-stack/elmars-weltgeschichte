@@ -46,7 +46,7 @@ Kluge Kaiser füllten Speicher. Die schwerste Hungersnot kam aber unter Mao: Nac
 
 1980 kam die Ein-Kind-Politik, mit Zwang. Heute schrumpft die Bevölkerung, und viele Einzelkinder müssen Eltern und Großeltern versorgen. Zwei Drittel leben in Städten. Zum Frühlingsfest reisen Hunderte Millionen heim.
 
-Was es heißt, mit [dem Kummer Chinas](/artikel/china-alltag/#kapitel-2) zu leben, und was aus [der Familie](/artikel/china-alltag/#kapitel-4) wurde, erzählt [der ganze Artikel](/artikel/china-alltag/).
+Was es heißt, mit [dem Kummer Chinas](/artikel/china-alltag/#kapitel-2) zu leben, und was aus [der Familie](/artikel/china-alltag/#kapitel-5) wurde, erzählt [der ganze Artikel](/artikel/china-alltag/).
 
 # Quellen und weiterführende Literatur
 

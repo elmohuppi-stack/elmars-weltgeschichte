@@ -40,7 +40,7 @@ Die Briten zahlten ihren Tee mit Opium aus Indien. Als China 1839 die Vorräte v
 
 Den schwersten Schlag brachte 1895 Japan, ein Nachbar, den man für klein hielt. China verlor Taiwan. Seitdem fragte man nicht mehr, ob sich das Land ändern müsse, sondern wie.
 
-Was die [Flotten Zheng Hes](/artikel/china-und-die-welt/#kapitel-5) wollten und warum [Macartney](/artikel/china-und-die-welt/#kapitel-7) scheiterte, erzählt [der ganze Artikel](/artikel/china-und-die-welt/).
+Was die [Flotten Zheng Hes](/artikel/china-und-die-welt/#kapitel-6) wollten und warum [Macartney](/artikel/china-und-die-welt/#kapitel-9) scheiterte, erzählt [der ganze Artikel](/artikel/china-und-die-welt/).
 
 # Quellen und weiterführende Literatur
 

@@ -42,7 +42,7 @@ Kenneth Pomeranz meinte, das Jangtsedelta und England seien lange ähnlich gewes
 
 Im 19. Jahrhundert kamen Opium, Krieg und Aufstände. Der Abstand wuchs. Heute ist China wieder eine Werkbank der Welt. Aber wer vorn liegt, liegt nicht sicher vorn, das gilt für Europa ebenso.
 
-Wie [Papiergeld entstand](/artikel/china-wirtschaft/#kapitel-3) und was [Forscher über England streiten](/artikel/china-wirtschaft/#kapitel-7), erzählt [der ganze Artikel](/artikel/china-wirtschaft/).
+Wie [Papiergeld entstand](/artikel/china-wirtschaft/#kapitel-4) und was [Forscher über England streiten](/artikel/china-wirtschaft/#kapitel-9), erzählt [der ganze Artikel](/artikel/china-wirtschaft/).
 
 # Quellen und weiterführende Literatur
 
