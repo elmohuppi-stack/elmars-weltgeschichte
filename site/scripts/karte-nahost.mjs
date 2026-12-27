@@ -33,6 +33,17 @@ const KARTEN = {
     gebiete: [['Lydien', 29.6, 36.9], ['Persis', 52, 27.8], ['Medien', 50.5, 36], ['Ägypten', 29, 26.5], ['Baktrien', 62, 37]],
     meere: [['Mittelmeer', 26, 33.8], ['Persischer Golf', 51.5, 26.3], ['Schwarzes Meer', 35, 43.2]],
   },
+  bronze: {
+    datei: 'bronzezeit-orte-karte.svg', titel: 'Orte der Spätbronzezeit am östlichen Mittelmeer',
+    mitte: [34, 36], parallelen: [30, 42], mass: 1500, ursprung: [360, 265], ausschnitt: [8, 18, 62, 52],
+    staedte: [
+      ['Hattusa', 34.61, 40.02, 'start', 9, 6, 'haupt'], ['Ugarit', 35.78, 35.6, 'start', 9, 4], ['Kadesch', 36.52, 34.56, 'start', 9, 12],
+      ['Byblos', 35.65, 34.12, 'end', -8, 4], ['Megiddo', 35.18, 32.58, 'end', -8, 0], ['Uluburun', 29.68, 36.13, 'end', -8, 14],
+      ['Amarna', 30.9, 27.65, 'start', 9, 4], ['Mykene', 22.75, 37.73, 'start', 9, 4], ['Babylon', 44.42, 32.54, 'end', 0, -11], ['Assur', 43.26, 35.46, 'start', 9, 4],
+    ],
+    gebiete: [['Hethiter', 32.5, 38.8], ['Mitanni', 40.5, 36.8], ['Ägypten', 29.5, 29.3], ['Zypern', 33.2, 35.0]],
+    meere: [['Mittelmeer', 27, 33.5], ['Schwarzes Meer', 34, 43]],
+  },
 };
 
 // Flüsse werden als Linien gezeichnet und blau statt rot gefärbt.
