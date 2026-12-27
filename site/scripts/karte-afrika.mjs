@@ -110,3 +110,24 @@ await punktkarte({
     [31.24, 30.05, 'Kairo'],
   ],
 });
+
+await punktkarte({
+  datei: 'afrika-wald-savanne-karte.svg',
+  skript: 'karte-afrika.mjs',
+  titel: 'Städte und Reiche zwischen Volta und Kongo',
+  ausschnitt: [-8, -12, 35, 18],
+  orte: [
+    [-1.62, 6.69, 'Kumasi (Asante)'],
+    [-1.35, 5.08, 'Elmina'],
+    [1.99, 7.19, 'Abomey (Dahomey)', -10, -14],
+    [2.08, 6.36, 'Ouidah', 8, 14],
+    [4.0, 9.0, 'Alt-Oyo'],
+    [4.56, 7.49, 'Ife'],
+    [5.63, 6.34, 'Benin City'],
+    [7.9, 5.4, 'Arochukwu'],
+    [14.25, -6.27, 'Mbanza Kongo'],
+    [13.23, -8.81, 'Luanda'],
+    [17.0, -9.0, 'Matamba'],
+    [32.6, 0.35, 'Buganda'],
+  ],
+});
