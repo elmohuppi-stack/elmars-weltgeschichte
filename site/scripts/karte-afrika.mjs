@@ -67,3 +67,26 @@ await punktkarte({
   wege: [[[10.5, 6], [13, -2], [16, -9], [18, -18]], [[10.5, 6], [20, 4], [29, 0], [33, -8], [33, -18], [30, -25]]],
   wegtext: 'Ausbreitung der Bantusprachen, sehr stark vereinfacht',
 });
+
+await punktkarte({
+  datei: 'afrika-nil-horn-karte.svg',
+  skript: 'karte-afrika.mjs',
+  titel: 'Orte am Nil, am Roten Meer und im Hochland von Äthiopien',
+  ausschnitt: [24, 5, 48, 33],
+  orte: [
+    [31.25, 29.85, 'Memphis'],
+    [32.9, 24.09, 'Assuan'],
+    [31.6, 21.95, 'Faras'],
+    [30.41, 19.6, 'Kerma'],
+    [31.83, 18.54, 'Napata (Dschebel Barkal)'],
+    [30.75, 18.22, 'Alt-Dongola'],
+    [33.75, 16.94, 'Meroë'],
+    [39.66, 15.26, 'Adulis'],
+    [38.72, 14.13, 'Aksum'],
+    [39.04, 12.03, 'Lalibela'],
+    [43.47, 11.35, 'Zeila'],
+    [42.12, 9.31, 'Harar'],
+  ],
+  wege: [[[31.25, 30], [30.8, 28], [31.2, 27], [32.7, 26], [32.9, 24], [31.6, 22], [30.5, 20.8], [30.4, 19.5], [30.5, 18.2], [32, 18.6], [33.4, 19.5], [34, 17.7], [33.6, 17], [32.5, 15.6]]],
+  wegtext: 'Lauf des Nil, stark vereinfacht',
+});
