@@ -326,6 +326,32 @@ export const KULTUREN: Reihe[] = [
     ],
     wirkung: ['eine-welt-wird-verbunden-1450-1750', 'der-westen-erobert-die-welt-1750-1914', 'die-moderne-welt-seit-1945'],
   },
+  {
+    slug: 'russland', titel: 'Russland', leittitel: 'Ein Reich zwischen den Welten',
+    zeit: 'von 860 bis heute', von: 860,
+    region: 'Europa', bild: '/bilder/russland-peter-strelitzen.jpg', ausschnitt: '50% 40%',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wie aus Fürstentümern am Rand Europas ein Imperium wurde, und warum es Russland so schwerfällt, ein Staat ohne Imperium zu sein.',
+    gruppen: [
+      { titel: 'Von der Rus zum Zarenreich', teile: [
+        { topic: 'russland-rus', titel: 'Die Rus: Ein Erbe, drei Länder', zeit: '860–1240', text: 'Ruderer aus dem Norden, Kiew, Nowgorod und die Taufe.' },
+        { topic: 'russland-moskau', titel: 'Moskau sammelt die Länder', zeit: '1240–1613', text: 'Unter dem Khan, gegen Nowgorod, der erste Zar und die Wirren.' },
+      ] },
+      { titel: 'Das Imperium', teile: [
+        { topic: 'russland-peter-katharina', titel: 'Ein Fenster nach Europa', zeit: '1613–1815', text: 'Peter, Katharina, Polen, die Ukraine und Napoleon.' },
+        { topic: 'russland-19-jahrhundert', titel: 'Reform, Stillstand, Sprengstoff', zeit: '1815–1917', text: 'Dekabristen, Bauernbefreiung, Attentat, 1905 und der Krieg.' },
+        { topic: 'russland-voelker', titel: 'Ein Reich vieler Völker', zeit: '1552–1991', text: 'Tataren, Polen, Ukrainer, Kaukasus, Juden und die Republiken.' },
+        { topic: 'russland-idee', titel: 'Europa oder eigener Weg?', zeit: '1820 – heute', text: 'Westler, Slawophile, Dichter, Eurasier und die russische Seele.' },
+      ] },
+      { titel: 'Sowjetzeit und Gegenwart', teile: [
+        { topic: 'russland-sowjetzeit', titel: 'Sowjetisch und russisch', zeit: '1917–1991', text: 'Bruch oder Fortsetzung: Krieg, Atommacht, Erinnerung.' },
+        { topic: 'russland-seit-1991', titel: 'Freiheit, Absturz, starke Hand', zeit: '1991–2012', text: 'Jelzin, Oligarchen, Tschetschenien und der frühe Putin.' },
+        { topic: 'russland-krieg', titel: 'Der Weg in den Krieg', zeit: '2012 – heute', text: 'Proteste, Krim, Donbass und der Angriff auf die Ukraine.' },
+        { topic: 'russland-und-der-westen', titel: 'Eine verpasste Ordnung?', zeit: '1989 – heute', text: 'NATO, Nachbarn und drei Erklärungen für den Bruch.' },
+      ] },
+    ],
+    wirkung: ['russland-sibirien', 'zentralasien', 'russische-revolution', 'stalinismus'],
+  },
 ];
 
 export const DENKEN: Reihe[] = [
