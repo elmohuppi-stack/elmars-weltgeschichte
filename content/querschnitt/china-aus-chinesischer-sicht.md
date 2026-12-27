@@ -98,7 +98,7 @@ Wie sieht die chinesische Geschichte aus, wenn ein heutiger Chinese sie erzählt
 
 # Entwurf
 
-*Vorbemerkung: Der Erzähler dieses Textes ist erfunden. Chen Ming, seine Familie und der Abend in München hat es nie gegeben. Die historischen Ereignisse, Bücher und Zahlen, auf die er sich beruft, sind belegt. Seine Urteile sind seine eigenen. Sie folgen Haltungen, die in China verbreitet sind, in Schulbüchern, in Parteitexten und an Küchentischen. Viele Chinesen würden ihm widersprechen. Was er auslässt, steht am Ende. Eine Darstellung von außen bietet der Artikel [China: Eine Geschichte für europäische Leser](/artikel/china/).*
+*Vorbemerkung: Der Erzähler dieses Textes ist erfunden. Chen Ming, seine Familie und der Abend in München haben nie existiert. Die historischen Ereignisse, Bücher und Zahlen, auf die er sich beruft, sind belegt. Seine Urteile sind seine eigenen. Sie folgen Haltungen, die in China verbreitet sind, in Schulbüchern, in Parteitexten und an Küchentischen. Viele Chinesen würden ihm widersprechen. Was er auslässt, steht am Ende. Eine Darstellung von außen bietet der Artikel [China: Eine Geschichte für europäische Leser](/artikel/china/).*
 
 ## Die Frage beim Abendessen
 
@@ -110,13 +110,13 @@ Ich habe etwas über Wirtschaftswachstum gesagt. Sie haben höflich genickt. Lin
 
 Seitdem sitze ich abends in Chengdu an diesem Brief. Ich unterrichte seit siebenundzwanzig Jahren Geschichte an einer Mittelschule und sollte antworten können. Sie werden vieles darin nicht teilen. Ich bitte Sie nur um eines: Lesen Sie ihn so, wie Sie lesen würden, wenn Sie nicht schon wüssten, wie die Geschichte ausgehen soll.
 
-Denn das ist mein erster Einwand. In Ihren Büchern, so weit ich sie kenne, läuft die Welt auf ein Ziel zu. Erst die Griechen, dann die Römer, die Reformation, die Aufklärung, die Französische Revolution, das Grundgesetz. Wer noch nicht dort ist, ist unterwegs oder auf einem Irrweg. In diesem Bild bin ich ein Mensch, dem etwas fehlt. Ich möchte Ihnen erzählen, wie es aussieht, wenn man das Bild von einem anderen Ort aus betrachtet.
+Denn das ist mein erster Einwand. In Ihren Büchern, soweit ich sie kenne, läuft die Welt auf ein Ziel zu. Erst die Griechen, dann die Römer, die Reformation, die Aufklärung, die Französische Revolution, das Grundgesetz. Wer noch nicht dort ist, ist unterwegs oder auf einem Irrweg. In diesem Bild bin ich ein Mensch, dem etwas fehlt. Ich möchte Ihnen erzählen, wie es aussieht, wenn man das Bild von einem anderen Ort aus betrachtet.
 
 Ich wurde 1975 in einem Dorf in Sichuan geboren, ein Jahr vor Maos Tod. Mein Vater führte die Bücher der Produktionsbrigade, meine Mutter pflanzte Reis. Heute besitzt meine Familie zwei Wohnungen, und meine Tochter studiert Maschinenbau in Deutschland. Wenn ich über Politik urteile, urteile ich mit diesem Leben im Rücken. Das macht mich nicht unparteiisch. Ihr Leben macht Sie aber auch nicht unparteiisch.
 
 ## Ein Gedicht, das jedes Kind kann
 
-Fragen Sie ein dreijähriges Kind in China nach dem Mond vor dem Bett. Es wird Ihnen vier Zeilen aufsagen: Vor meinem Bett heller Mondschein, als läge Reif auf dem Boden. Ich hebe den Kopf und sehe den Mond, ich senke ihn und denke an die Heimat. Li Bai hat das vor rund 1.300 Jahren geschrieben. Das Kind versteht jedes Wort.
+Fragen Sie in China ein dreijähriges Kind nach dem Mond vor dem Bett. Es wird Ihnen vier Zeilen aufsagen: Vor meinem Bett heller Mondschein, als läge Reif auf dem Boden. Ich hebe den Kopf und sehe den Mond, ich senke ihn und denke an die Heimat. Li Bai hat das vor rund 1.300 Jahren geschrieben. Das Kind versteht fast jedes Wort.
 
 Denken Sie nun an ein deutsches Kind und einen Text aus der Zeit Karls des Großen. Es könnte ihn nicht einmal vorlesen.
 
@@ -144,11 +144,11 @@ Wenn also ein Europäer fragt, warum wir nicht mehr Streit zulassen, höre ich i
 
 Nun zu Ihrem eigentlichen Vorwurf. Wer gibt dieser Regierung das Recht zu regieren, wenn niemand sie wählt?
 
-Die Antwort ist alt. Um 1000 v. Chr. stürzten die Zhou das Königshaus der Shang und mussten sich rechtfertigen. Sie sagten: Der Himmel leiht die Herrschaft aus. Wer schlecht regiert, verliert sie. Ein späteres Wort, das Mengzi zitiert, lautet: Der Himmel sieht, wie das Volk sieht, und hört, wie das Volk hört. Derselbe Mengzi schrieb, das Volk sei das Wichtigste, der Staat komme danach und der Herrscher zuletzt. Als man ihn fragte, ob es erlaubt sei, einen Tyrannen zu töten, sagte er, er habe gehört, dass ein gewisser Mann getötet worden sei, aber nicht, dass man einen König ermordet habe.
+Die Antwort ist alt. Um 1000 v. Chr. stürzten die Zhou das Königshaus der Shang und mussten sich rechtfertigen. Sie sagten: Der Himmel leiht die Herrschaft aus. Wer schlecht regiert, verliert sie. Ein altes Wort, das Mengzi zitiert, lautet: Der Himmel sieht, wie das Volk sieht, und hört, wie das Volk hört. Derselbe Mengzi schrieb, das Volk sei das Wichtigste, der Staat komme danach und der Herrscher zuletzt. Als man ihn fragte, ob es erlaubt sei, einen Tyrannen zu töten, sagte er, er habe gehört, dass ein gewisser Mann getötet worden sei, aber nicht, dass man einen König ermordet habe.
 
 Wir nennen diese Lehre minben, das Volk als Wurzel. Verstehen Sie den Unterschied richtig. Es heißt nicht: Herrschaft durch das Volk. Es heißt: Herrschaft für das Volk, gemessen an dem, was beim Volk ankommt. Ob eine Regierung gut ist, erkennt man nicht an dem Verfahren, mit dem sie ins Amt kam. Man erkennt es daran, ob die Leute essen, ob die Kinder zur Schule gehen, ob die Deiche halten.
 
-Ein alter Staatslehrer, Guanzi, sagt: Erst wenn die Speicher voll sind, kennt man Anstand. Wer hungert, hat von seinem Wahlzettel wenig.
+In einem alten Buch der Staatskunst, dem Guanzi, heißt es: Erst wenn die Speicher voll sind, kennt man Anstand. Wer hungert, hat von seinem Wahlzettel wenig.
 
 Forscher des Asiatischen Demokratiebarometers haben festgestellt, dass viele Chinesen, wenn man sie nach Demokratie fragt, [genau so etwas meinen](https://www.wilsonquarterly.com/quarterly/_/chinas-confucian-democracy): eine Regierung, die sich um das Volk kümmert und es anhört. Sie meinen weniger den Wettbewerb mehrerer Parteien. Europäer halten das gern für ein Missverständnis. Ich halte es für eine andere Antwort auf dieselbe Frage.
 
@@ -165,6 +165,8 @@ Der Historiker Qian Mu hielt 1952 Vorlesungen, in denen er bestritt, dass das Ka
 Heute nennt sich das Land nicht mehr konfuzianisch. Doch sehen Sie, wie ein Spitzenfunktionär aufsteigt. Er leitet meist erst einen Kreis, dann eine Stadt, dann eine Provinz mit so vielen Einwohnern wie Frankreich oder Polen. Unterwegs misst man ihn an Wachstum, Armut, Umwelt und Ruhe. Der Politikwissenschaftler Zhang Weiwei nennt das [Auswahl plus Wahl](https://www.noemamag.com/?p=40385) und hält es der Demokratie für überlegen. Ich bin vorsichtiger. Auswahl durch Vorgesetzte lädt dazu ein, sich Vorgesetzte zu kaufen, und das ist oft genug geschehen. Aber bei Ihnen kann ein Mann, der nie eine Behörde geleitet hat, ein großes Land führen. Das käme uns sehr leichtsinnig vor.
 
 Jeden Juni erlebe ich die moderne Prüfung. Rund dreizehn Millionen junge Leute schreiben das Gaokao, die Hochschulaufnahme. In den Städten werden Baustellen stillgelegt, damit niemand gestört wird. Ich habe selbst 1993 so geschwitzt. Es ist grausam und eintönig. Es ist zugleich das Gerechteste, was wir haben, denn der Sohn des Parteisekretärs bekommt dieselben Aufgaben wie die Tochter der Gemüsefrau. Wohlhabende Eltern kaufen Nachhilfe und Wohnungen im richtigen Schulbezirk, das weiß jeder. Trotzdem hat die Gemüsefrau eine Chance, die ihr kein anderes Verfahren gäbe.
+
+![Ein breites steinernes Schultor mit chinesischer Inschrift und rotem Spruchband, davor eine leere Kreuzung, Polizei auf Motorrädern und eine Reihe blauer Busse.](/bilder/china-sicht-gaokao.jpg "Prüfungstag im Juli 2020 an der Hua-Luogeng-Mittelschule, einem Prüfungsort in der Provinz Jiangsu. Wegen der Pandemie fand die Prüfung damals einen Monat später statt als üblich. | Foto: Lekhaki, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hua_Luogeng_High_at_2020_Gaokao_Exam.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 ## Als man uns die Tür eintrat
 
@@ -184,13 +186,17 @@ Vielleicht denken Sie, wir kennten Ihre Ideen nicht. Das Gegenteil stimmt. Selte
 
 Der wichtigste Übersetzer hieß Yan Fu. Er hatte in England Marinewesen studiert. Er brachte uns Thomas Huxley, Adam Smith, Herbert Spencer und 1903 John Stuart Mills Buch über die Freiheit. Sehen Sie sich den Titel an, den er wählte: ungefähr [„Von der Grenze zwischen den Rechten der Gruppe und denen des Selbst“](https://palladiummag.com/2021/02/16/yan-fus-lessons-on-the-true-mission-of-liberalism/). Mill fragt, wie weit die Gesellschaft den Einzelnen zwingen darf. Yan Fu fragte außerdem, ob freie Einzelne eine schwache Nation stark machen. Wie viel er dabei umgedeutet hat, ist unter Forschern umstritten. Er war kein Feind der Freiheit. Er sah in ihr eine Quelle der Kraft, die seinem Land fehlte.
 
+![Ovales Schwarz-Weiß-Porträt eines Mannes mit runder Brille, Kinnbart und dunkler Kappe.](/bilder/china-sicht-yanfu.jpg "Yan Fu, der Übersetzer, durch den viele Chinesen Mill, Smith und Huxley kennenlernten. Aufnahmejahr und Fotograf sind unbekannt. | Bild: unbekannt, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yan_fu.jpg), gemeinfrei.")
+
 Fast alle unsere Reformer lasen so. Die Frage hieß selten: Was steht mir als Mensch zu? Sie hieß: Was rettet uns? Das ist für mich der Schlüssel zu allem, was folgte. Wo Ihre Aufklärung gegen Kirche und König den Einzelnen befreien wollte, musste unsere ein Volk vor dem Untergang bewahren.
 
-Liang Qichao, der klügste Publizist jener Jahre, hatte für Volksrechte geworben. 1903 reiste er durch Amerika, sah auch die Chinesenviertel mit ihren Fehden und Vereinen und kam ernüchtert zurück. Er schrieb, seine Landsleute seien für eine freie Republik noch nicht vorbereitet. Ob er recht hatte, darüber stritten die Revolutionäre heftig mit ihm.
+Liang Qichao, der klügste Publizist jener Jahre, hatte für Volksrechte geworben. 1903 reiste er durch Amerika, sah auch die Chinesenviertel mit ihren Fehden und Vereinen und kam ernüchtert zurück. Er schloss daraus, seine Landsleute seien für eine freie Republik noch nicht vorbereitet. Ob er recht hatte, darüber stritten die Revolutionäre heftig mit ihm.
 
 Dann kam die Revolution, und 1912 war das Kaisertum zu Ende. Wir hatten eine Republik, ein Parlament, Parteien. Binnen weniger Jahre wurde ein führender Politiker am Bahnhof von Shanghai erschossen, der Präsident löste das Parlament auf und wollte sich zum Kaiser machen, und dann zerfiel das Land unter Generälen. Es war unser erster Versuch mit Ihren Einrichtungen. Sie haben nicht gehalten.
 
 Am 4. Mai 1919 gingen Studenten in Peking auf die Straße, weil die Siegermächte in Versailles die deutschen Rechte in Shandong an Japan gegeben hatten. Sie riefen nach Herrn Wissenschaft und Herrn Demokratie und wollten den Laden des Konfuzius einreißen. Das waren begeisterte Schüler Europas, die gerade erlebt hatten, wie Europa über sie verfügte. Zwei Jahre später gründeten einige von ihnen die Kommunistische Partei.
+
+![Schwarz-Weiß-Foto eines Demonstrationszugs: Menschen in langen Gewändern tragen große Fahnen und beschriftete Banner.](/bilder/china-sicht-vierter-mai.jpg "Studenten protestieren am 4. Mai 1919 in Peking gegen den Vertrag von Versailles. | Foto: unbekannt, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beijing_students_protesting_the_Treaty_of_Versailles_(May_4,_1919).jpg), gemeinfrei.")
 
 Vergessen Sie also nie: Der Marxismus kam aus Trier. Wenn Sie uns vorwerfen, wir hätten uns dem Westen verschlossen, muss ich lächeln. Wir haben seine Ideen so ernst genommen, dass wir unsere eigene Kultur dafür zerschlagen haben.
 
@@ -213,6 +219,8 @@ Ich bin ehrlich mit Ihnen: In der Schule unterrichte ich diese Jahre kürzer, al
 1978 begann unter Deng Xiaoping die Reform. Ich war drei. Meine erste Erinnerung an Politik ist Fleisch. Die Familien bekamen ihr Land zur eigenen Bewirtschaftung zurück, und plötzlich gab es nicht nur an Neujahr Schwein.
 
 Deng stritt nicht über Lehren. Es sei gleich, welche Farbe die Katze habe, Hauptsache, sie fange Mäuse. Man probierte Neues in einer Gegend aus und übertrug es, wenn es funktionierte. Meine Mutter ging mit vierzig für vier Jahre in eine Schuhfabrik nach Guangdong. Sie schlief mit sieben Frauen in einem Zimmer. Von ihrem Lohn habe ich studiert.
+
+![Eine lange Werkhalle: Dutzende Beschäftigte in weißen Schutzanzügen mit Kapuze und Mundschutz sitzen in Reihen an Messplätzen.](/bilder/china-sicht-fabrik.jpg "Eine Elektronikfabrik in Shenzhen, 2005. Es ist keine Schuhfabrik wie die der Mutter, zeigt aber die Arbeitswelt, die Millionen vom Land anzog. | Foto: Steve Jurvetson, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electronics_factory_in_Shenzhen.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.de), verkleinert.")
 
 2001 trat China der Welthandelsorganisation bei. Die Weltbank rechnet, dass in vierzig Jahren [fast 800 Millionen Menschen der extremen Armut entkommen](https://www.worldbank.org/en/news/press-release/2022/04/01/lifting-800-million-people-out-of-poverty-new-report-looks-at-lessons-from-china-s-experience) sind. Nennen Sie mir eine Regierung, die für mehr Menschen mehr verändert hat.
 
@@ -238,7 +246,7 @@ Trotzdem tausche ich nicht ohne Weiteres. Sie fragen, was geschieht, wenn oben e
 
 ## Meine Tochter und die Ringe im Wasser
 
-Als Lin achtzehn war, wollte sie Kunst studieren. Meine Frau weinte, ich rechnete. Am Ende wurde es Maschinenbau. Sie erzählen Ihren Kindern, sie sollten ihren eigenen Weg gehen. Ich habe meinem erzählt, dass ihr Weg auch unserer ist.
+Als Lin achtzehn war, wollte sie Kunst studieren. Meine Frau weinte, ich rechnete. Am Ende wurde es Maschinenbau. Sie erzählen Ihren Kindern, sie sollten ihren eigenen Weg gehen. Ich habe meiner Tochter erzählt, dass ihr Weg auch unserer ist.
 
 Sie finden das vielleicht übergriffig. Dann hören Sie, wie es von hier aussieht. Ihr Nachbar, dessen Sohn zweimal im Jahr anruft und dessen Mutter im Heim liegt, nennt das Freiheit. Uns erscheint es kalt.
 
@@ -266,7 +274,7 @@ Auch hier muss ich mir selbst ins Wort fallen. Das Recht auf Essen und das Recht
 
 ## Sie, aus der Nähe betrachtet
 
-Als ich studierte, war Amerika ein Traum. Wir hörten heimlich Englisch im Radio. Europa galt als vornehm und etwas müde.
+Als ich studierte, war Amerika ein Traum. Abends lernten wir Englisch aus dem Kurzwellenradio. Europa galt als vornehm und etwas müde.
 
 Im Mai 1999 trafen Bomben der NATO die chinesische Botschaft in Belgrad und töteten drei Journalisten. Washington nannte es einen Irrtum. Ich kenne kaum jemanden in meinem Alter, der das glaubte. Ich war vierundzwanzig und habe auf der Straße gerufen. 2003 kam der Irakkrieg mit Waffen, die es nicht gab. 2008, im Jahr unserer Olympiade und des Erdbebens in meiner Provinz, riss die amerikanische Finanzkrise die Welt mit. Damals hörte bei vielen das Staunen auf.
 
@@ -280,7 +288,7 @@ Was ich nicht annehme, ist der Schluss daraus, dass wir werden müssen wie Sie. 
 
 ## Worüber ich leise spreche
 
-Ein Brief nach Deutschland reist durch Netze, die nicht nur mir gehören. Ich schreibe trotzdem einiges hin, und manches lasse ich weg. Dass ich wählen muss, gehört zur Antwort auf Ihre Frage.
+Ein Brief nach Deutschland reist durch Netze, die nicht nur mir gehören. Ich schreibe trotzdem einiges hin, und manches lasse ich weg. Dass ich dabei auswählen muss, gehört zur Antwort auf Ihre Frage.
 
 Über den 4. Juni wird bei uns öffentlich nicht gesprochen. Meine Schüler wissen fast nichts davon. Die Regierung nannte damals rund 200 bis 300 Tote, [andere Angaben liegen weit höher](https://hongkongfp.com/2017/12/21/declassified-chinese-official-said-least-10000-civilians-died-1989-tiananmen-massacre-documents-show/). Viele meiner Generation sagen, die Härte habe uns den Zerfall erspart, den die Sowjetunion erlebte. Ich habe das selbst jahrelang gesagt. Niemand kann es beweisen. Die Eltern der Toten dürfen nicht öffentlich trauern, und das widerspricht allem, was ich Ihnen über das Gräberfegen geschrieben habe.
 
@@ -340,4 +348,4 @@ Forschung:
 - Fei Xiaotongs Bild (Reisigbündel und Wasserringe) vor einer Endfassung am Buch prüfen.
 - Zhang Pengchuns Anteil am Wort „Gewissen“ ist eine Deutung der Forschung.
 - Die Angabe, Wang Hunings Buch sei unter Lehrern verbreitet, ist Teil der Erzählerfigur.
-- Eine Kurzfassung fehlt.
+- Mengzi, Guanzi und Liang Qichao: Vor einer Endfassung an den Texten prüfen.
