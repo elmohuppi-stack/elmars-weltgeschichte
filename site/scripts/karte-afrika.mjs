@@ -90,3 +90,23 @@ await punktkarte({
   wege: [[[31.25, 30], [30.8, 28], [31.2, 27], [32.7, 26], [32.9, 24], [31.6, 22], [30.5, 20.8], [30.4, 19.5], [30.5, 18.2], [32, 18.6], [33.4, 19.5], [34, 17.7], [33.6, 17], [32.5, 15.6]]],
   wegtext: 'Lauf des Nil, stark vereinfacht',
 });
+
+await punktkarte({
+  datei: 'afrika-nord-karte.svg',
+  skript: 'karte-afrika.mjs',
+  titel: 'Städte Nordafrikas und ihre Nachbarn am Mittelmeer',
+  ausschnitt: [-12, 25, 34, 45],
+  orte: [
+    [-7.99, 31.63, 'Marrakesch'],
+    [-5.0, 34.03, 'Fès'],
+    [-5.35, 36.13, 'Gibraltar'],
+    [-5.99, 37.39, 'Sevilla'],
+    [1.33, 34.88, 'Tlemcen'],
+    [7.77, 36.9, 'Hippo'],
+    [10.33, 36.86, 'Karthago'],
+    [10.1, 35.68, 'Kairouan'],
+    [14.29, 32.64, 'Leptis Magna'],
+    [12.5, 41.9, 'Rom'],
+    [31.24, 30.05, 'Kairo'],
+  ],
+});
