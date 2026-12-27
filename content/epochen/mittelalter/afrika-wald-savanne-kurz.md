@@ -1,7 +1,7 @@
 ---
 title: "Könige, Stühle, Dorfräte"
 slug: "afrika-wald-savanne-kurz"
-status: entwurf
+status: veroeffentlicht
 summary: "Benin, Kongo, Asante und Dahomey, und daneben Millionen Menschen ohne König: warum an manchen Orten Staaten entstanden und an anderen nicht."
 topic: "afrika-wald-savanne"
 edition: "kurz"
@@ -15,6 +15,7 @@ farbe: "gruen"
 zeit: "Vom 11. bis zum 18. Jahrhundert"
 created: "2026-12-27"
 updated: "2026-12-27"
+erschienen: 2026-12-27T14:25:08+01:00
 ---
 
 # Entwurf

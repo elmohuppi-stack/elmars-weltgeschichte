@@ -1,7 +1,7 @@
 ---
 title: "Der Kontinent in Bewegung"
 slug: "afrika-anfaenge"
-status: entwurf
+status: veroeffentlicht
 summary: "Seen in der Sahara, Rinder vor den Feldern, eine Fliege als Grenze und Sprachen, die ihre Wanderung verraten: wie Gesellschaften in Afrika entstanden, lange bevor jemand darüber schrieb."
 topic: "afrika-anfaenge"
 edition: "lang"
@@ -16,6 +16,7 @@ zeit: "Von der grünen Sahara bis um 500"
 farbe: "gruen"
 created: "2026-12-27"
 updated: "2026-12-27"
+erschienen: 2026-12-27T14:25:08+01:00
 fragen:
   - frage: "War die Sahara wirklich einmal grün?"
     abschnitt: "Als in der Wüste gefischt wurde"

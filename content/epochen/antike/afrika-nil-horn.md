@@ -1,7 +1,7 @@
 ---
 title: "Am Nil und am Roten Meer"
 slug: "afrika-nil-horn"
-status: entwurf
+status: veroeffentlicht
 summary: "Ein vergrabener Kaiserkopf, Pharaonen aus dem Süden, Münzen mit dem Kreuz und Kirchen aus dem Fels: die Reiche von Kerma bis Äthiopien, und warum man sie so lange für Anhängsel Ägyptens hielt."
 topic: "afrika-nil-horn"
 edition: "lang"
@@ -16,6 +16,7 @@ zeit: "Von 2500 vor Christus bis um 1500"
 farbe: "ocker"
 created: "2026-12-27"
 updated: "2026-12-27"
+erschienen: 2026-12-27T14:25:08+01:00
 fragen:
   - frage: "Waren die Nubier nur Nachahmer Ägyptens?"
     abschnitt: "Die schwarzen Pharaonen"
@@ -124,7 +125,7 @@ In der älteren Forschung galten sie als Barbaren, die Ägyptens Kultur angenomm
 
 ## Der Sturz und der Umzug
 
-Der Rückzug nach Süden war keine Flucht in die Bedeutungslosigkeit. Die Könige von Kusch regierten noch fast tausend Jahre, fast so lange, wie heute seit der Völkerwanderung vergangen ist. Sie ließen sich weiter in Pyramiden bestatten, zuerst bei Napata, später bei Meroë, wo noch heute Reihen spitzer Grabbauten aus der Ebene ragen.
+Der Rückzug nach Süden war keine Flucht in die Bedeutungslosigkeit. Die Könige von Kusch regierten noch fast tausend Jahre, fast so lange, wie von der ersten Jahrtausendwende bis heute vergangen ist. Sie ließen sich weiter in Pyramiden bestatten, zuerst bei Napata, später bei Meroë, wo noch heute Reihen spitzer Grabbauten aus der Ebene ragen.
 
 Ein neuer König wurde nicht einfach Sohn nach Vater. Offenbar wählten Priester, Heer und Familie unter mehreren Anwärtern, und Herrschaft lief oft über die Linie der Frauen. Die königlichen Frauen trugen eigene Titel, besaßen Güter und erscheinen auf Reliefs in voller Größe, breit und mächtig gebaut, manchmal mit der Waffe in der Hand, wie sie Feinde am Schopf packen. Das ist ein Bild, das sonst nur Königen zustand.
 

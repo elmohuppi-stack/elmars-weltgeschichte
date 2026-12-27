@@ -1,7 +1,7 @@
 ---
 title: "Waldstädte und Savannenreiche"
 slug: "afrika-wald-savanne"
-status: entwurf
+status: veroeffentlicht
 summary: "Bronzeköpfe aus Ife, die Mauern von Benin, ein christlicher König im Kongo, ein goldener Stuhl und viele Menschen, die ohne König auskamen: warum an manchen Orten Staaten entstanden und an anderen nicht."
 topic: "afrika-wald-savanne"
 edition: "lang"
@@ -16,6 +16,7 @@ zeit: "Vom 11. bis zum 18. Jahrhundert"
 farbe: "gruen"
 created: "2026-12-27"
 updated: "2026-12-27"
+erschienen: 2026-12-27T14:25:08+01:00
 fragen:
   - frage: "Was sind die Benin-Bronzen?"
     abschnitt: "Die Stadt des Oba"
@@ -131,7 +132,7 @@ Die Yoruba lebten in vielen Städten, mit eigenen Königen und eigenen Tradition
 
 Weiter südlich, um die Mündung des Kongoflusses, lag das Königreich Kongo. Seine Hauptstadt Mbanza Kongo stand auf einem Hochplateau. Als 1483 portugiesische Schiffe an die Mündung kamen, fanden sie einen Staat mit Provinzen, Statthaltern, Tributen und einer Währung aus Muschelschalen.
 
-Der König Nzinga a Nkuwu ließ sich [1491 taufen](https://www.ebsco.com/research-starters/religion-and-philosophy/christianity-established-kingdom-kongo) und hieß nun João. Später wandte er sich wohl wieder ab. Sein Sohn Nzinga Mbemba, getauft Afonso, setzte sich im Kampf um die Nachfolge durch und regierte über dreißig Jahre. Er ließ Kirchen bauen, schickte junge Adlige zum Studium nach Lissabon und Rom, und sein Sohn Henrique wurde 1518 zum Bischof geweiht, als erster Schwarzer Bischof aus dem Afrika südlich der Sahara.
+Der König Nzinga a Nkuwu ließ sich [1491 taufen](https://www.ebsco.com/research-starters/religion-and-philosophy/christianity-established-kingdom-kongo) und hieß nun João. Später wandte er sich wohl wieder ab. Sein Sohn Nzinga Mbemba, getauft Afonso, setzte sich im Kampf um die Nachfolge durch und regierte über dreißig Jahre. Er ließ Kirchen bauen, schickte junge Adlige zum Studium nach Lissabon und Rom, und sein Sohn Henrique wurde 1518 zum Bischof geweiht, wohl als erster Bischof aus dem Afrika südlich der Sahara.
 
 Afonso war kein passiver Empfänger. Er bat um Lehrer, Handwerker und Priester, wählte aus und deutete um. Die Kongolesen verbanden den neuen Gott mit ihren Vorstellungen von den Ahnen und dem Jenseits. Das Kreuz hatte für sie schon vorher eine Bedeutung.
 
@@ -171,7 +172,7 @@ Im Inneren, weit von der Küste, wuchsen in diesen Jahrhunderten andere Reiche: 
 
 ## Zwischen den Großen Seen und am Niger
 
-Nicht nur am Meer entstanden Reiche. Zwischen den großen Seen Ostafrikas, weit von jeder Küste, wuchsen Bunyoro, Buganda und Ruanda. Sie lebten von ergiebigen Feldern mit Bananen und Sorghum und von Rinderherden. Ihre Könige galten als Träger heiliger Kraft, ihre Macht beruhte auf einem Netz von Häuptlingen, Tributen und, in Buganda, Flussflotten. In Ruanda gewannen Familien mit vielen Rindern Vorrang, und aus der Unterscheidung von Hirten und Bauern wurde über die Jahrhunderte eine Rangordnung. Die starren Begriffe Tutsi und Hutu, wie das 20. Jahrhundert sie kannte, sind allerdings erst in der Kolonialzeit in dieser Schärfe festgeschrieben worden.
+Nicht nur am Meer entstanden Reiche. Zwischen den großen Seen Ostafrikas, weit von jeder Küste, wuchsen Bunyoro, Buganda und Ruanda. Sie lebten von ergiebigen Feldern mit Bananen und Sorghum und von Rinderherden. Ihre Könige galten als Träger heiliger Kraft, ihre Macht beruhte auf einem Netz von Häuptlingen, Tributen und, in Buganda, später auch auf Flotten von Kriegsbooten auf dem Victoriasee. In Ruanda gewannen Familien mit vielen Rindern Vorrang, und aus der Unterscheidung von Hirten und Bauern wurde über die Jahrhunderte eine Rangordnung. Die starren Begriffe Tutsi und Hutu, wie das 20. Jahrhundert sie kannte, sind allerdings erst in der Kolonialzeit in dieser Schärfe festgeschrieben worden.
 
 Am oberen Volta bestanden die Reiche der Mossi, deren Reiterei Mali und Songhai jahrhundertelang zu schaffen machte. Weiter südlich gründeten muslimische Händler, die man Dyula nennt, die Handelsstadt Kong. Diese Händler verbanden die Goldfelder des Waldes mit den Städten am Niger, und mit ihnen reisten Koran und Schrift, ohne dass sie einen Staat beanspruchten.
 
@@ -250,5 +251,7 @@ Zurück nach Benin. Die Soldaten von 1897 glaubten, eine Barbarei zu beenden, un
 
 # Prüfpunkte
 
-- Gesucht: Benins Mauern und 1897, Ife, Kongos Taufe und Afonso, Asante, Dahomey. Die Bücher nicht neu gelesen.
-- Aus allgemeiner Kenntnis, ohne eigenen Beleg: Mais und Maniok, Märkte, Oyo, Elmina und Forts, Große Seen, Mossi und Kong, Aro und Ekpe, Benins Ausfuhrbeschränkung, Goldgewichte, Joseph Miller, Funde von 1938 und Frobenius, Portugiesen in Benin und Dapper, Henrique als Bischof, der Inhalt des Briefes von 1526 im Einzelnen, Njinga, Kimpa Vita, Luba und Lunda, Yaa Asantewaa, Agaja als angeblicher Gegner des Handels, Feste in Dahomey, Gesellschaften ohne König, Ifa, Kraftgefäße, Trommelsprache, Überlieferungen.
+- Gesucht: Benins Mauern und 1897, Ife, Kongos Taufe und Afonso, Asante, Dahomey.
+- Mit Nachschlageartikeln abgeglichen: Ife-Funde von 1938, Dapper, Oyo, Elmina, Njinga, Mbwila, Kimpa Vita, Henrique, Lunda, Mossi, Kong, Aro, Yaa Asantewaa, Agojie, Igbo-Ukwu.
+- Nur aus allgemeiner Kenntnis: Mais und Maniok, Märkte, Frobenius und Atlantis, Ruanda, Ekpe, Benins Ausfuhrbeschränkung, Goldgewichte, Odwira, Ifa, Trommelsprache, Gesellschaften ohne König.
+- Die Buchangaben sind nicht neu geprüft.

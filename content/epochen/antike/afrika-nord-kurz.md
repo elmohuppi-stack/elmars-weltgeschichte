@@ -1,7 +1,7 @@
 ---
 title: "Zwischen Meer und Wüste: Nordafrika"
 slug: "afrika-nord-kurz"
-status: entwurf
+status: veroeffentlicht
 summary: "Hannibal, Augustinus, Almoraviden: Nordafrika war Teil der römischen und der islamischen Welt. Gehört es deshalb weniger zu Afrika?"
 topic: "afrika-nord"
 edition: "kurz"
@@ -15,6 +15,7 @@ farbe: "rot"
 zeit: "Von etwa 800 vor Christus bis um 1500"
 created: "2026-12-27"
 updated: "2026-12-27"
+erschienen: 2026-12-27T14:25:08+01:00
 ---
 
 # Entwurf

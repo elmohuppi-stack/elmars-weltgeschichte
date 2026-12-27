@@ -1,7 +1,7 @@
 ---
 title: "Afrika: Als die Seen verschwanden"
 slug: "afrika-anfaenge-kurz"
-status: entwurf
+status: veroeffentlicht
 summary: "Erst wurde in der Sahara gefischt, dann wurde sie Wüste. Wie Menschen in Afrika mit Wetter, Fieber und weitem Land zurechtkamen."
 topic: "afrika-anfaenge"
 edition: "kurz"
@@ -15,6 +15,7 @@ farbe: "gruen"
 zeit: "Von der grünen Sahara bis um 500"
 created: "2026-12-27"
 updated: "2026-12-27"
+erschienen: 2026-12-27T14:25:08+01:00
 ---
 
 # Entwurf

@@ -1,7 +1,7 @@
 ---
 title: "Karthago, Rom und die Berber"
 slug: "afrika-nord"
-status: entwurf
+status: veroeffentlicht
 summary: "Elefanten über die Alpen, ein Bischof, der Europas Denken prägte, und Reiche, die aus der Wüste kamen und bis Spanien herrschten: Nordafrika zwischen Meer und Sahara."
 topic: "afrika-nord"
 edition: "lang"
@@ -16,6 +16,7 @@ zeit: "Von etwa 800 vor Christus bis um 1500"
 farbe: "rot"
 created: "2026-12-27"
 updated: "2026-12-27"
+erschienen: 2026-12-27T14:25:08+01:00
 fragen:
   - frage: "Wer sind die Berber?"
     abschnitt: "Die schon vor den Städten da waren"
@@ -107,7 +108,7 @@ Die Sage ist später, ihr Kern stimmt: Phönizische Seefahrer aus dem heutigen L
 
 Regiert wurde die Stadt von zwei jährlich gewählten Beamten, einem Rat und reichen Familien. Aristoteles lobte ihre Verfassung. Mit den Nachbarn im Land war das Verhältnis gemischt: Karthago heiratete mit berberischen Familien, warb ihre Reiter an und presste ihnen Abgaben ab. Mehr als einmal kam es zum Aufstand.
 
-Karthago war auch eine Stadt der Seeleute. Ein Bericht, der unter dem Namen eines gewissen Hanno überliefert ist, erzählt von einer Fahrt an Westafrika entlang, mit Feuern auf Bergen und wilden, behaarten Wesen, die man häutete. Wie weit die Schiffe wirklich kamen, ist unklar. Ein anderer Bericht der Antike, von Herodot, schildert, wie karthagische Händler mit Menschen an der westlichen Küste handelten, ohne sie zu sehen: Sie legten Waren an den Strand, zogen sich zurück und warteten auf Gold.
+Karthago war auch eine Stadt der Seeleute. Ein Bericht, der unter dem Namen eines gewissen Hanno überliefert ist, erzählt von einer Fahrt an Westafrika entlang, mit Feuern auf Bergen und wilden, behaarten Wesen, die man häutete. Wie weit die Schiffe wirklich kamen, ist unklar. Ein anderer Bericht der Antike, von Herodot, schildert, wie karthagische Händler an der Atlantikküste mit den Bewohnern Geschäfte machten, ohne ihnen zu begegnen: Sie legten Waren an den Strand, zogen sich zurück und warteten auf Gold.
 
 ## Die Urnen von Karthago
 
@@ -139,7 +140,7 @@ Auf den Trümmern entstand später ein neues Karthago, bald eine der größten S
 
 Der Reichtum gehörte vor allem den Besitzern großer Güter. Die Arbeit taten Pächter und Sklaven. Außerhalb der Städte, in den Bergen, lebten viele Menschen weiter nach ihren eigenen Regeln, und Rom sicherte die Grenze zur Wüste mit Gräben, Mauern und Posten.
 
-Eine Inschrift aus Maktar in Tunesien erzählt, wie einer dennoch nach oben kam. Ein Mann berichtet auf seinem Grabstein, er sei arm geboren, habe zwölf Jahre als Erntearbeiter unter der glühenden Sonne von Feld zu Feld gezogen, sei Vorarbeiter geworden, habe sich ein Haus gekauft und sei am Ende in den Stadtrat aufgenommen worden. Er ist stolz und lädt zur Nachahmung ein. Die Regel war er gewiss nicht. Aber dass er sich so darstellen konnte, sagt, was in dieser Welt als Erfolg galt.
+Eine [Inschrift aus Maktar in Tunesien](https://roger-pearse.com/weblog/2020/03/06/the-harvester-who-became-a-magistrate-an-inscription-from-260-270-ad) erzählt, wie einer dennoch nach oben kam. Ein Mann berichtet auf seinem Grabstein, er sei arm geboren, habe zwölf Jahre als Erntearbeiter unter der glühenden Sonne von Feld zu Feld gezogen, sei Vorarbeiter geworden, habe sich ein Haus gekauft und sei am Ende in den Stadtrat aufgenommen worden. Er ist stolz und lädt zur Nachahmung ein. Die Regel war er gewiss nicht. Aber dass er sich so darstellen konnte, sagt, was in dieser Welt als Erfolg galt.
 
 Aus den Städten aber stiegen Afrikaner weit auf. Der Schriftsteller Apuleius, der Theologe Tertullian, der Latein zur Sprache der Kirche mitformte, und 193 schließlich Septimius Severus, der erste Kaiser aus Afrika. In diese Welt gehört auch Perpetua. Mit ihr starb eine Sklavin namens Felicitas. Vor dem Glauben, für den sie starben, galten beide als Schwestern.
 
@@ -193,7 +194,7 @@ Im Maghreb blieben Statthalter zurück, die sich bald lossagten. Darauf, so erz�
 
 In der westlichen Sahara lebten Hirten vom Volk der Sanhadscha, deren Männer das Gesicht mit einem Tuch bedeckten. Um 1040 kam ein strenger Lehrer zu ihnen, Ibn Yasin. Er fand, sie seien Muslime nur dem Namen nach, und formte aus seinen Anhängern eine Kampfgemeinschaft, die Almoraviden.
 
-Ihr Aufstieg war erstaunlich. Sie beherrschten die Karawanenwege zum Gold im Süden, gründeten um 1070 Marrakesch, nahmen den Maghreb bis Algier und wurden von den muslimischen Kleinkönigen Spaniens gegen die Christen zu Hilfe gerufen. 1086 siegten sie, und bald setzten sie die Kleinkönige ab. Ihr Herrscher Yusuf ibn Tashfin gebot vom Niger-Vorland bis zum Ebro. Neben ihm nennen die Quellen seine Frau Zainab an-Nafzawiyya, eine reiche und kluge Frau, die als seine Ratgeberin galt. Zum Verhältnis der Almoraviden zu Wagadu im Süden siehe den vierten Teil, [Gold, Salz und Gelehrte](/artikel/afrika-sahel/).
+Ihr Aufstieg war erstaunlich. Sie beherrschten die Karawanenwege zum Gold im Süden, gründeten um 1070 Marrakesch, nahmen den Maghreb bis Algier und wurden von den muslimischen Kleinkönigen Spaniens gegen die Christen zu Hilfe gerufen. 1086 siegten sie, und bald setzten sie die Kleinkönige ab. Ihr Herrscher Yusuf ibn Tashfin gebot am Ende über ein Reich von den Rändern der Sahara bis weit nach Spanien hinein. Neben ihm nennen die Quellen seine Frau Zainab an-Nafzawiyya, eine reiche und kluge Frau, die als seine Ratgeberin galt. Zum Verhältnis der Almoraviden zu Wagadu im Süden siehe den vierten Teil, [Gold, Salz und Gelehrte](/artikel/afrika-sahel/).
 
 Die Spanier sahen die Männer aus der Wüste mit gemischten Gefühlen. Sie retteten sie vor Kastilien und behandelten die verfeinerte Hofkultur der Kleinkönige dann mit Misstrauen. Der letzte König von Granada dieser Zeit, Abd Allah, wurde nach Marokko verbannt und schrieb dort seine Erinnerungen, eine seltene Stimme eines Verlierers.
 
@@ -219,7 +220,7 @@ Man darf daraus kein Naturgesetz machen. Aber er suchte Ursachen in Wirtschaft u
 
 Nach den Almohaden teilte sich der Maghreb in drei Herrschaften: die Meriniden in Fès, die Zayyaniden in Tlemcen und die Hafsiden in Tunis. Ihre Grenzen ähneln schon entfernt denen von Marokko, Algerien und Tunesien. Die Städte handelten mit Genua, Pisa und Barcelona. Ihre Gelehrten reisten weit; Ibn Battuta aus Tanger kam bis China und bis Mali.
 
-Die Städte dieser Zeit waren Werkstätten und Schulen. In Fès lehrten Gelehrte an der Moschee al-Qarawiyyin, die nach der Überlieferung im 9. Jahrhundert von einer Frau, Fatima al-Fihri, gestiftet wurde. Die Meriniden bauten Lehrhäuser mit geschnitztem Zedernholz und Kacheln, in denen Studenten aus dem ganzen Land wohnten. Auf dem Land herrschten die Stämme, oft nur dem Namen nach unterworfen. Zwischen beiden vermittelten fromme Männer, deren Gräber zu Orten der Zuflucht wurden.
+Die Städte dieser Zeit waren Werkstätten und Schulen. In Fès lehrten Gelehrte an der Moschee al-Qarawiyyin, die nach der Überlieferung im 9. Jahrhundert von einer Frau, Fatima al-Fihri, gestiftet wurde. Manche Historiker halten das für eine Legende. Die Meriniden bauten Lehrhäuser mit geschnitztem Zedernholz und Kacheln, in denen Studenten aus dem ganzen Land wohnten. Auf dem Land herrschten die Stämme, oft nur dem Namen nach unterworfen. Zwischen beiden vermittelten fromme Männer, deren Gräber zu Orten der Zuflucht wurden.
 
 Sidschilmasa am Rand der Wüste zeigt, wie eng das zusammenhing. Dort kamen die Karawanen an, dort wurde Gold zu Münzen geprägt, die im ganzen Mittelmeer galten. Kaufleute aus Kairouan, Córdoba und Bagdad hatten ihre Vertreter dort. Wer die Stadt hielt, konnte Heere bezahlen, und deshalb kämpften Fatimiden, Herrscher von Córdoba und Almoraviden um sie. Das Gold, mit dem man in Europa rechnete, hatte oft diesen Weg genommen.
 
@@ -244,6 +245,7 @@ Nordafrika gehörte zum Mittelmeer, weil Schiffe leicht fahren, und zu Afrika, w
 **Karthago und Rom**
 - Patricia Smith u. a., [Aging cremated infants: the problem of sacrifice at the Tophet of Carthage](https://www.cambridge.org/core/journals/antiquity/article/bones-teeth-and-estimating-age-of-perinates-carthaginian-infant-sacrifice-revisited/CA46F625ED28CFD23EFB5A71D06BCF48), Antiquity.
 - Jeffrey Schwartz u. a., [Cemetery or sacrifice? Infant burials at the Carthage Tophet](https://resolve.cambridge.org/core/journals/antiquity/article/cemetery-or-sacrifice-infant-burials-at-the-carthage-tophet/EA2F96A8FD7229800391B766C95ECBE1), Antiquity.
+- [Die Schnitterinschrift von Maktar](https://roger-pearse.com/weblog/2020/03/06/the-harvester-who-became-a-magistrate-an-inscription-from-260-270-ad), Übersetzung bei Roger Pearse.
 - [North Africa's Place in the Mediterranean Economy of Late Antiquity](https://www.worldhistory.org/article/1331/north-africas-place-in-the-mediterranean-economy-o/), World History Encyclopedia.
 
 **Islamische Zeit und Gegenwart**
@@ -257,5 +259,7 @@ Nordafrika gehörte zum Mittelmeer, weil Schiffe leicht fahren, und zu Afrika, w
 
 # Prüfpunkte
 
-- Gesucht und geprüft: Tophet-Streit, afrikanischer Ölexport und Vandalen, Aufstand von 740, Gründung Kairouans und Marrakeschs, Kusaila und Kahina, Ibn Chalduns Muqaddima, Augustinus’ Herkunft, Amtssprache. Fast alles andere stammt aus allgemeiner Kenntnis und ist vor dem Veröffentlichen gegenzulesen, besonders Perpetua, Kriege mit Rom, Hanno, Dougga, Maktar-Inschrift, Rustamiden, Juden in Kairouan, Berberfrühling, Ibn Chalduns Pest und Timur, Malikiten, Fatimiden, Banu Hilal, Almoraviden, Almohaden, Ibn Chaldun.
+- Gesucht: Tophet-Streit, afrikanischer Ölexport und Vandalen, Aufstand von 740, Gründung Kairouans und Marrakeschs, Amtssprache.
+- Mit Nachschlageartikeln abgeglichen: Perpetua, Septimius Severus, Massinissa, Hannibal, Augustinus, Hanno, Dougga, Vandalismus, Kusaila, Kahina, Rustamiden, Fatimiden, Banu Hilal, Almoraviden, Almohaden, Ibn Chaldun, Qarawiyyin, Sidschilmasa, Berberfrühling. Maktar anhand einer Übersetzung der Inschrift.
+- Nur aus allgemeiner Kenntnis: Juden in Kairouan, Götter in römischer Zeit, Malikiten und Bruderschaften, französische Kolonialpolitik.
 - Die Buchangaben sind nicht neu geprüft.

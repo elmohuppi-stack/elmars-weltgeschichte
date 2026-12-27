@@ -1,7 +1,7 @@
 ---
 title: "Der Kaiserkopf unter der Treppe"
 slug: "afrika-nil-horn-kurz"
-status: entwurf
+status: veroeffentlicht
 summary: "Kuschiten eroberten Ägypten und boten Rom die Stirn, Aksum prägte Goldmünzen, Äthiopien blieb christlich. Waren sie Nachahmer oder etwas Eigenes?"
 topic: "afrika-nil-horn"
 edition: "kurz"
@@ -15,6 +15,7 @@ farbe: "ocker"
 zeit: "Von 2500 vor Christus bis um 1500"
 created: "2026-12-27"
 updated: "2026-12-27"
+erschienen: 2026-12-27T14:25:08+01:00
 ---
 
 # Entwurf
