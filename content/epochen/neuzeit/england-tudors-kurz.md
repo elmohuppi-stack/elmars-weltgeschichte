@@ -20,29 +20,43 @@ updated: "2026-12-27"
 ---
 # Entwurf
 
-Pfingsten 1549 hörten die Menschen in England zum ersten Mal Gebete in ihrer Sprache. In einem Dorf in Devon zwangen die Bewohner den Priester, stattdessen die alte lateinische Messe zu lesen. Daraus wurde ein Aufstand, den ein königliches Heer blutig niederschlug.
+In Sampford Courtenay wollten die Leute ihre Messe zurück. Am Pfingstsonntag 1549 hatte der Priester des Dorfes in Devon zum ersten Mal aus dem neuen englischen Gebetbuch gelesen, wie es ein Gesetz verlangte. Schon am Tag darauf bedrängte ihn die Gemeinde, und er zog die alten Messgewänder wieder über. Aus dem Trotz eines Dorfes wurde ein Aufstand im ganzen Südwesten, den ein königliches Heer mit ausländischen Söldnern niederschlug. Vermutlich starben Tausende.
 
-Zwanzig Jahre zuvor hatte derselbe Hof noch gegen Luther geschrieben. Wie konnte er mit Rom brechen, und wie oft ließ sich der Glaube eines Landes umschalten?
+Kaum drei Jahrzehnte zuvor hatte der König noch eine Schrift gegen Luther veröffentlicht, und der Papst hatte ihn dafür Verteidiger des Glaubens genannt. Wie weit kann ein Herrscher den Glauben seines Landes befehlen? Und was geschieht mit Menschen, die nicht mitkommen?
 
-## Ein Sohn, den es nicht gab
+## Ein König braucht einen Sohn
 
-Heinrich VIII. brauchte einen Erben. Seine Frau Katharina hatte nur eine Tochter. Der Papst konnte die Ehe schwer auflösen, denn der Kaiser, Katharinas Neffe, hatte Rom in der Hand. Also entschied England selbst. 1534 erklärte ein Gesetz den König zum Haupt der Kirche. Wer widersprach, wie der Gelehrte Thomas Morus, verlor den Kopf. Die zweite Frau, Anne Boleyn, verlor ihn zwei Jahre später.
+Heinrich VIII. hatte von seiner Frau Katharina nur eine Tochter. Eine regierende Königin schien ihm eine Gefahr für die junge Dynastie, und er verlangte, dass seine Ehe für nichtig erklärt werde. Der Papst konnte kaum zustimmen, denn Katharinas Neffe war der Kaiser, dessen Truppen Rom geplündert hatten. Also entschied England selbst. Heinrich heiratete Anne Boleyn, und 1534 erklärte ein Gesetz den König zum Haupt der Kirche.
 
-Dann fielen die Klöster, etwa achthundert Häuser. Ihr Land ging an die Krone und von dort an Adlige und Gutsherren. Diese Käufer hatten nun allen Grund, keine Rückkehr zu wollen. Im Norden erhoben sich Zehntausende dagegen und wurden getäuscht. Heinrich selbst blieb im Glauben katholisch, nur ohne Papst.
+Die neue Ordnung verlangte einen Eid. Der Bischof John Fisher und der Gelehrte Thomas Morus verweigerten ihn und wurden im Sommer 1535 im Abstand von zwei Wochen enthauptet. Dann fielen die Klöster, fast neunhundert Häuser mit rund zwölftausend Mönchen und Nonnen. Ihr Land ging an die Krone und von dort an Adlige, Gutsherren und Kaufleute. Diese Käufer hatten nun allen Grund, keine Rückkehr zu wünschen. Im Norden erhoben sich Zehntausende, gingen auf ein Versprechen hin nach Hause und wurden getäuscht.
 
-## Drei Richtungswechsel
+Protestant wurde Heinrich nicht. Er wollte die alte Kirche, nur ohne Papst, ließ aber in jeder Pfarrkirche eine englische Bibel auslegen. Damit konnten Menschen selbst lesen oder sich vorlesen lassen und urteilen, und das ließ sich nicht mehr einfangen, auch nicht durch ein späteres Leseverbot für Frauen ohne Adel und für einfache Leute.
 
-Unter seinem Sohn Eduard verschwanden Heiligenbilder und Altäre, und das englische Gebetbuch kam. Unter seiner Tochter Maria kehrte Rom zurück, und rund dreihundert Protestanten starben auf Scheiterhaufen. Wie tief der alte Glaube noch saß, zeigen neuere Forschungen, die die Kirche vor der Reformation keineswegs morsch nennen. Andere betonen, dass die neuen Ideen in Städten früh Anhänger fanden.
+## Hin und zurück
 
-Dann kam Elisabeth. Sie hatte gelernt zu schweigen. 1559 schuf sie einen Kompromiss: eigene Kirche, altes Zeremoniell, Gebete, die man verschieden lesen konnte. Sie wolle keine Fenster in die Seelen machen, soll sie gesagt haben. Wer aber dem Gottesdienst fernblieb, zahlte. Nach der päpstlichen Exkommunikation von 1570 galten katholische Priester als Verräter. Über hundert wurden hingerichtet.
+Unter seinem kleinen Sohn Eduard wurden Heiligenbilder abgeschlagen und Altäre entfernt. Priester durften heiraten, und die Gebete für die Toten verloren ihren Platz. Das war die Welt, gegen die sich der Südwesten erhoben hatte, während im Osten Bauern unter Robert Kett gegen die Macht der Gutsherren aufstanden. Nach Eduards Tod führte seine Halbschwester Maria das Land nach Rom zurück. Mindestens 280 Menschen starben auf dem Scheiterhaufen, unter ihnen Bischöfe, aber auch Weber, Tagelöhner und Witwen.
 
-## Die Antwort
+War die alte Kirche vorher morsch gewesen? Darüber streiten die Historiker. Die einen sehen Schwächen, die viele für neue Ideen empfänglich machten. Eamon Duffy dagegen hält die alte Religion für kraftvoll und beliebt und ihr Ende für einen Eingriff von oben. In Devon zeigt ein Pfarrbuch, wie man sich durchschlug: Der Pfarrer von Morebath begrüßte Marias Messe mit Erleichterung und blieb auch unter ihrer Nachfolgerin im Amt.
 
-Vieles ließ sich befehlen: das Oberhaupt der Kirche, die Sprache der Gebete, das Schicksal des Klosterlandes. Nicht befehlen ließ sich, was die Menschen glaubten. Der Kompromiss hielt, weil er Unschärfen zuließ. Die Frage, wie viel Reform genug sei, blieb offen und zerriss das Land im nächsten Jahrhundert.
+## Die Königin, die schweigen gelernt hatte
 
-Wie die Armada scheiterte, steht im [Kapitel über Königin und Flotte](/artikel/england-tudors/#kapitel-8). Warum die Armengesetze bis ins 19. Jahrhundert galten, erzählt [Wer regierte](/artikel/england-tudors/#kapitel-9). Alles weitere im [langen Artikel](/artikel/england-tudors/).
+Elisabeth löste das Land 1559 wieder von Rom. Ihre Kirche behielt Bischöfe und manche alten Gewänder und betete aus einem Buch, dessen Formeln man verschieden verstehen konnte. Francis Bacon, der ihre Regierung verteidigte, schrieb 1592, sie habe keine Fenster in die Herzen der Menschen machen wollen. Aus diesen Worten wurde später ein Zitat der Königin selbst. Wer dem Gottesdienst fernblieb, zahlte trotzdem. Nachdem der Papst die Königin aus der Kirche ausgeschlossen hatte, galten katholische Priester zunehmend als Verräter, und etwa 200 Katholiken starben.
+
+![Porträt der Königin in reich besticktem Gewand mit Perlen; hinter ihr Schiffe und stürmische See.](/bilder/tudors-elisabeth.jpg "Das sogenannte Armada-Porträt Elisabeths, um 1588. Die Hand auf dem Globus, hinter ihr die Flotten: ein Programm in Farbe. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elizabeth_I_%28Armada_Portrait%29.jpg), gemeinfrei, verkleinert.")
+
+1588 scheiterte die spanische Armada, an englischen Angriffen und mehr noch an den Stürmen auf dem Heimweg. Aus dem Sieg wurde eine Legende. Zu Hause verpflichteten Gesetze jede Pfarrei, eine Abgabe für ihre Armen zu erheben. Die Gemeinde, um deren Gottesdienst man gestritten hatte, wurde so auch zur untersten Stufe der Verwaltung.
+
+## Was ein Befehl vermag
+
+Befehlen ließ sich erstaunlich viel: wer das Haupt der Kirche ist, in welcher Sprache gebetet wird, wem das Klosterland gehört. Nicht befehlen ließ sich, was die Menschen glaubten. Manche gingen dafür in den Tod, Protestanten unter Maria und Katholiken unter Elisabeth. Die meisten passten sich an. Sie gingen in dieselbe Kirche, oft zum selben Priester, behielten etwas für sich und warteten ab. Doch wer lange genug in einer Kirche betet, wird in ihr zu Hause, und gegen Ende des Jahrhunderts war England ein protestantisches Land. Offen blieb, wie viel Reform genug sei. Die Leute aus Sampford Courtenay hatten eine alte Messe verlangt. Ihre Urenkel kämpften um ein englisches Gebetbuch.
+
+## Weiterlesen
+
+Wer William Tyndale war, dessen Übersetzung in den Kirchen auslag, erzählt [Die Bibel in der Kirche](/artikel/england-tudors/#kapitel-6). Ob Elisabeths berühmtester Satz je so gefallen ist, klärt [Fenster in die Herzen](/artikel/england-tudors/#kapitel-9). Und was der Wandel für Waliser und Iren bedeutete, steht in [Arme, Waliser, Iren](/artikel/england-tudors/#kapitel-11). Die ganze Geschichte erzählt der [lange Artikel](/artikel/england-tudors/).
 
 # Quellen und weiterführende Literatur
 
-- Diarmaid MacCulloch: Thomas Cranmer (1996).
-- Eamon Duffy: The Stripping of the Altars (1992).
+- [Wikipedia: Prayer Book Rebellion](https://en.wikipedia.org/wiki/Prayer_Book_Rebellion).
+- [Wikipedia: Dissolution of the Monasteries](https://en.wikipedia.org/wiki/Dissolution_of_the_monasteries).
+- Eamon Duffy: The Stripping of the Altars. Yale 1992.
+- Diarmaid MacCulloch: Thomas Cranmer. Yale 1996.

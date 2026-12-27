@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 720 540" font-family="system-ui, sans-serif">
+<style>
+.bg{fill:#fbf8f1} .t{fill:#2b2620} .m{fill:#6b6257} .g{stroke:#ddd5c6;stroke-width:1}
+.l{fill:none;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
+.a{stroke:#b23a2e} .b{stroke:#d07a10} .c{stroke:#2f5f8f} .d{stroke:#4f7a3a} .e{stroke:#7a4f93}
+.fa{fill:#b23a2e} .fb{fill:#9a590a} .fc{fill:#2f5f8f} .fd{fill:#4f7a3a} .fe{fill:#7a4f93}
+.d{stroke-dasharray:9 6} .c{stroke-dasharray:2 7}
+@media (prefers-color-scheme: dark){
+.bg{fill:#1f1c18} .t{fill:#efe8da} .m{fill:#b9ae9d} .g{stroke:#433d34}
+.a{stroke:#ef7a6d} .b{stroke:#f0a33f} .c{stroke:#7fb0e0} .d{stroke:#98c57f} .e{stroke:#c59ade}
+.fa{fill:#ef7a6d} .fb{fill:#f0a33f} .fc{fill:#7fb0e0} .fd{fill:#98c57f} .fe{fill:#c59ade}}
+</style>
+<rect class="bg" width="720" height="540"/>
+<text class="t" x="24" y="34" font-size="23" font-weight="700">Wirtschaftsleistung je Kopf, 1500 bis 1870</text>
+<text class="m" x="24" y="62" font-size="18">Schätzungen in internationalen Dollar von 1990</text>
+<line class="g" x1="70" x2="540" y1="470" y2="470"/><text class="m" x="62" y="476" font-size="18" text-anchor="end">0</text>
+<line class="g" x1="70" x2="540" y1="375" y2="375"/><text class="m" x="62" y="381" font-size="18" text-anchor="end">1000</text>
+<line class="g" x1="70" x2="540" y1="280" y2="280"/><text class="m" x="62" y="286" font-size="18" text-anchor="end">2000</text>
+<line class="g" x1="70" x2="540" y1="185" y2="185"/><text class="m" x="62" y="191" font-size="18" text-anchor="end">3000</text>
+<line class="g" x1="70" x2="540" y1="90" y2="90"/><text class="m" x="62" y="96" font-size="18" text-anchor="end">4000</text>
+<text class="m" x="70" y="500" font-size="18" text-anchor="middle">1500</text>
+<text class="m" x="197.02702702702703" y="500" font-size="18" text-anchor="middle">1600</text>
+<text class="m" x="324.05405405405406" y="500" font-size="18" text-anchor="middle">1700</text>
+<text class="m" x="451.0810810810811" y="500" font-size="18" text-anchor="middle">1800</text>
+<text class="m" x="540" y="500" font-size="18" text-anchor="middle">1870</text>
+<polyline class="l a" points="70.0,371.1 197.0,371.5 324.1,326.3 387.6,309.0 451.1,270.8 540.0,122.6"/>
+<text class="fa" x="550" y="128.58499999999998" font-size="19" font-weight="600">Großbritannien</text>
+<polyline class="l b" points="70.0,363.7 197.0,275.3 324.1,316.1 387.6,297.9 451.1,279.2 540.0,209.3"/>
+<text class="fb" x="550" y="215.32" font-size="19" font-weight="600">Niederlande</text>
+<polyline class="l c" points="70.0,369.0 197.0,374.1 324.1,369.0 387.6,370.1 451.1,363.0 540.0,291.8"/>
+<text class="fc" x="550" y="297.78" font-size="19" font-weight="600">Frankreich</text>
+<polyline class="l d" points="70.0,413.0 197.0,405.2 324.1,410.9 387.6,415.6 451.1,415.9 540.0,419.4"/>
+<text class="fd" x="550" y="411.365" font-size="19" font-weight="600">Indien</text>
+<polyline class="l e" points="70.0,389.1 197.0,388.4 324.1,366.5 387.6,398.8 451.1,407.9 540.0,419.6"/>
+<text class="fe" x="550" y="441.65" font-size="19" font-weight="600">China</text>
+<text class="m" x="24" y="527" font-size="18">Werte für 1500, 1600, 1700, 1750, 1800 und 1870</text>
+</svg>

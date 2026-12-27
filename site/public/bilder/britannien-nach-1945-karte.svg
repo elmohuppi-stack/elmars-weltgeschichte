@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" font-family="system-ui, sans-serif" font-size="19" fill="#222">
+<title>Industriearbeitsplätze in Großbritannien 1979 bis 2016 und im Ausland Geborene in England und Wales 1951 bis 2021</title>
+<rect width="720" height="500" fill="#faf7f0"/>
+<text x="24" y="34" font-weight="700">Arbeitsplätze in der Industrie, Millionen</text>
+<text x="24" y="58" font-size="16" fill="#555">Verarbeitendes Gewerbe, Vereinigtes Königreich</text>
+<text x="24" y="93">1979</text>
+<rect x="90" y="74" width="500.0" height="26" fill="#8a4b2a"/>
+<text x="600.0" y="93">6,7</text>
+<text x="24" y="129">1983</text>
+<rect x="90" y="110" width="386.0" height="26" fill="#8a4b2a"/>
+<text x="486.0" y="129">5,2</text>
+<text x="24" y="165">1990</text>
+<rect x="90" y="146" width="367.3" height="26" fill="#8a4b2a"/>
+<text x="467.3" y="165">4,9</text>
+<text x="24" y="201">1997</text>
+<rect x="90" y="182" width="319.5" height="26" fill="#8a4b2a"/>
+<text x="419.5" y="201">4,3</text>
+<text x="24" y="237">2010</text>
+<rect x="90" y="218" width="191.7" height="26" fill="#8a4b2a"/>
+<text x="291.7" y="237">2,6</text>
+<text x="24" y="273">2016</text>
+<rect x="90" y="254" width="198.0" height="26" fill="#8a4b2a"/>
+<text x="298.0" y="273">2,7</text>
+<text x="24" y="326" font-weight="700">Im Ausland geboren, Prozent</text>
+<text x="24" y="350" font-size="16" fill="#555">Bevölkerung von England und Wales, Volkszählungen</text>
+<text x="24" y="385">1951</text>
+<rect x="90" y="366" width="128.0" height="26" fill="#2f5d7c"/>
+<text x="228.0" y="385">4,3</text>
+<text x="24" y="421">2011</text>
+<rect x="90" y="402" width="398.8" height="26" fill="#2f5d7c"/>
+<text x="498.8" y="421">13,4</text>
+<text x="24" y="457">2021</text>
+<rect x="90" y="438" width="500.0" height="26" fill="#2f5d7c"/>
+<text x="600.0" y="457">16,8</text>
+<text x="24" y="486" font-size="16" fill="#555">Quelle: Office for National Statistics. Ungleiche Zeitabstände.</text>
+</svg>

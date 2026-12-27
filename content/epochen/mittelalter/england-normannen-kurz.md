@@ -1,9 +1,9 @@
 ---
-title: "Eroberer, Richter, Barone: Als ein König unterschreiben musste"
+title: "Eroberer, Richter, Barone: Als ein König sein Siegel hergeben musste"
 slug: "england-normannen-kurz"
 status: veroeffentlicht
 erschienen: 2026-12-27T15:43:00+01:00
-summary: "Eine Zählung, ein neues Recht und ein König, der unterschreiben muss: Was machten die Normannen aus England?"
+summary: "Die neuen Herren Englands zählen jedes Schwein und schicken Richter durchs Land. Dann zwingen Barone den König, selbst Regeln anzuerkennen. Aber für wen gelten sie?"
 topic: "england-normannen"
 edition: "kurz"
 topics: ["Großbritannien", "Magna Carta", "Normannen"]
@@ -20,40 +20,49 @@ updated: "2026-12-27"
 ---
 # Entwurf
 
-Im Winter 1085 saß König Wilhelm in Gloucester und beriet sich. Danach schickte er Männer in jede Grafschaft. Sie zählten Äcker, Pflüge, Vieh. Ein Chronist fand es beschämend, dass kein Schwein ungezählt blieb. Das Ergebnis heißt Domesday Book, Buch des Jüngsten Gerichts, weil es keine Berufung gab. Es zeigt: Die alte englische Oberschicht war fast verschwunden.
+Ein englischer Chronist ist außer sich. Sein König lässt das ganze Land ausfragen, Dorf für Dorf, und die Männer schreiben alles auf, Äcker, Pflüge, Mühlen. Nicht einmal ein Schwein, klagt er, entgeht ihnen. Mitten im Winter 1085 hatte Wilhelm der Eroberer in Gloucester beschlossen, endlich herauszufinden, was sein neues Reich wert war.
 
-Was machten die Eroberer aus diesem Land, und wie kam es, dass ein König eine Urkunde unterschreiben musste, die ihn band?
+Die Antwort füllt das Domesday Book. Der Name erinnert an das Jüngste Gericht, denn Widerspruch gegen die Einträge war so aussichtslos wie dort. Wenige Generationen später steht ein anderer König auf einer Wiese an der Themse und muss Regeln besiegeln, die ihn selbst fesseln sollen. Wie kommt ein Land vom einen Pergament zum anderen?
 
-## Burgen und drei Sprachen
+## Neue Herren
 
-Wilhelm schlug Aufstände brutal nieder, im Norden so hart, dass Hunger folgte. Überall wuchsen Burgen. Die Herren sprachen Französisch, die Kirche Latein, das Volk Englisch. Davon lebt noch heute der Unterschied: Das Tier auf dem Feld heißt cow, das Fleisch auf dem Teller beef.
+1066 hatte Herzog Wilhelm von der Normandie bei Hastings gesiegt. Doch die Krönung an Weihnachten machte ihn noch nicht zum Herrn des Landes. Immer wieder erhoben sich die Besiegten. Im Winter 1069 ließ er im Norden Ernte, Vieh und Vorräte verbrennen. Wie viele Menschen verhungerten, ist umstritten. Dass er den Hunger als Waffe einsetzte, bestreitet kaum jemand.
 
-Die Könige lebten oft in Frankreich. Damit sie auch aus der Ferne regieren konnten, bauten sie ein Schatzamt und schickten Richter durch das Land. Unter Heinrich II. entstand so das Common Law, ein Recht aus Urteilen, das bis heute auf mehreren Kontinenten gilt. Die unfreie Mehrheit hatte davon wenig.
+Er überzog das Land mit Burgen. Zwanzig Jahre nach Hastings hatte es praktisch eine neue Herrenschicht: Vom Land südlich des Flusses Tees gehörte Engländern gerade noch jedes zwanzigste Stück. Bei Hof redete man Französisch, geschrieben wurde Latein, und auf den Feldern blieb es beim Englischen.
 
-## Schafe und Bauern
+Die meisten Menschen sahen nie einen König. Sie pflügten in schmalen Streifen auf offenen Feldern, und ein großer Teil von ihnen war unfrei. Ohne Weiteres gehen durften sie nicht, und wenn die Tochter heiratete, kassierte der Herr eine Abgabe.
 
-Die meisten Menschen sahen nie einen König. Sie pflügten in Streifenfeldern, und viele durften ihr Dorf ohne Erlaubnis des Herrn nicht verlassen. Sie zahlten, wenn die Tochter heiratete, und oft mit dem besten Tier, wenn sie starben. Der Reichtum des Landes aber lag auf den Weiden. Englische Wolle galt als die beste Europas. Der Vorsitzende des Oberhauses sitzt bis heute auf einem mit Wolle gefüllten Kissen.
+## Richter, Gebühren, Schulden
 
-Zugleich wuchsen Städte mit eigenen Rechten, allen voran London. In Oxford und Cambridge entstanden Universitäten, deren Absolventen die Akten des Königs führten.
+Die neuen Könige hatten auch jenseits des Kanals zu tun, zeitweise bis hinunter an die Pyrenäen. England brauchte deshalb eine Verwaltung, die ohne sie lief. Unter Heinrich II. zogen königliche Richter durch die Grafschaften und urteilten überall nach derselben Praxis. So wuchs das Common Law, ein Recht aus Fällen und Gewohnheiten. Wer frei war, konnte sich nun beim König einen Brief kaufen, um sein Land zurückzuklagen. Der unfreie Bauer konnte das gegen seinen Herrn nicht.
 
-## Ein König, dem man nicht traute
+Eine Gruppe gehörte dem König gewissermaßen selbst: die Juden. Manche verliehen Geld, und die Krone konnte sie besteuern, wann sie wollte. Der Hass der Schuldner traf sie. 1190 suchten die Juden von York Schutz in der königlichen Burg, eine Menge belagerte sie, und etwa 150 Menschen starben. Die Anführer verbrannten danach die Schuldverzeichnisse.
 
-Heinrichs Sohn Johann verlor die Normandie, presste dem Adel Geld ab und stritt mit dem Papst. 1215 zogen die Barone in London ein. Auf der Wiese von Runnymede entstand die Magna Carta. Sie regelt Fischwehre und Erbschaften. Zwei Sätze aber blieben: Kein freier Mann dürfe ohne Urteil oder Recht des Landes verhaftet werden, und Recht dürfe weder verkauft noch verweigert werden.
+Heinrichs Sohn Johann presste aus seiner Verwaltung heraus, was sie hergab. Als ihm 1204 die Normandie verloren ging, wurde Geld zur Besessenheit, denn er wollte sie zurück. Die Frau eines verschuldeten Barons ließ er samt ihrem Sohn verhungern. 1214 scheiterte sein großer Feldzug. Im Jahr darauf besetzten aufständische Barone London.
 
-Haltbar war das zunächst nicht. Johann ließ die Urkunde wenige Wochen später für ungültig erklären. Nach seinem Tod gaben Berater sie neu heraus, um die Barone zu gewinnen. Später bestätigte man sie immer wieder.
+## Die Wiese und das Siegel
 
-## Wo Rat zum Parlament wird
+Am 15. Juni 1215 stand in Runnymede an der Themse der Text fest, der später Magna Carta hieß. Eine Unterschrift Johanns gibt es nicht, nur sein Siegel kam darunter. Die Urkunde regelt Erbgebühren, Abgaben, Maße und die Rechte der Witwen. Zwei Sätze ragen heraus: Kein freier Mann soll ohne Urteil seinesgleichen oder das Recht des Landes eingesperrt oder enteignet werden. Und Recht will der König weder verkaufen noch verweigern.
 
-Auch die Nachfolger brauchten Geld. Ein Aufstand unter Simon de Montfort führte 1265 zu einer Versammlung mit Rittern und Bürgern. Eduard I. rief solche Versammlungen dann selbst, wenn er Steuern wollte. Derselbe König eroberte Wales, fiel in Schottland ein und vertrieb 1290 die Juden.
+![Pergament mit dicht geschriebener lateinischer Schrift, stellenweise verschmutzt.](/bilder/normannen-magnacarta.jpg "Eines von vier erhaltenen Exemplaren der Magna Carta von 1215, aus der British Library. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg), gemeinfrei, verkleinert.")
 
-## Die Antwort
+Keine drei Monate später erklärte der Papst die Urkunde für nichtig, und es herrschte Bürgerkrieg. Dass sie überlebte, verdankt sie Johanns Tod. Die Berater seines neunjährigen Sohnes gaben sie neu heraus, um den Rebellen ihr Argument zu nehmen. 1225 bestätigte Heinrich III. sie im Tausch gegen eine Steuer.
 
-Die Normannen nahmen England seine Herren, übernahmen aber seine Verwaltung und machten sie schärfer. Gerade dieser Druck brachte den Widerstand hervor. Die Magna Carta wollte keine Demokratie, sondern einen König, der sich an Regeln hält.
+Damit war das Muster gefunden: Geld gegen Zusagen. Es führte weiter zum Parlament. 1265 lud der Aufständische Simon de Montfort neben Baronen und Rittern auch Bürger aus den Städten. Eduard I. besiegte ihn und machte sich die Idee später selbst zunutze, denn seine Kriege und Burgen in Wales und Schottland waren teuer.
 
-Was die Juristen Jahrhunderte später aus ihr machten, steht im [Kapitel über den langen Ruhm](/artikel/england-normannen/#kapitel-10). Wie ein Streit zwischen König und Erzbischof mit einem Mord in der Kathedrale endete, erzählt [Die Könige und ihre Richter](/artikel/england-normannen/#kapitel-4). Alles im [langen Artikel](/artikel/england-normannen/).
+## Wer nichts zu bieten hatte
+
+1290 befahl derselbe Eduard, alle Juden hätten England bis Allerheiligen zu verlassen. Die Gemeinde war ausgepresst und zählte vielleicht noch 2000 Menschen. Im selben Sommer bewilligte das Parlament eine ungewöhnlich hohe Steuer. Ob das der Preis für die Vertreibung war, ist unter Historikern umstritten.
+
+So lautet die Antwort: Die Verwaltung, mit der die Eroberer das Land im Griff hielten, brachte auch Richter, Urkunden und eine Versammlung hervor, die Steuern bewilligte. Der König musste Regeln hinnehmen, weil er Geld brauchte und die Zahlenden Bedingungen stellen konnten. Geschützt waren zuerst sie selbst, Freie mit Besitz. Die unfreien Bauern standen am Rand, die Juden draußen.
+
+## Weiterlesen
+
+Wie aus einer gescheiterten Friedensurkunde ein Weltsymbol der Freiheit wurde, ist eine Geschichte für sich, erzählt im [Kapitel über ihren langen Ruhm](/artikel/england-normannen/#kapitel-9). Wie ein König seinen besten Freund zum Erzbischof machte und am Ende als Büßer an dessen Grab stand, steht im [Kapitel über die neunzehn Winter](/artikel/england-normannen/#kapitel-4). Vom Bürgerkrieg bis zur Sandbank in der Themse reicht der [ganze lange Artikel](/artikel/england-normannen/).
 
 # Quellen und weiterführende Literatur
 
-- David Carpenter: Magna Carta (2015).
-- R. H. Hilton: Bond Men Made Free (1973).
-- [National Archives: Domesday Book](https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/domesday-book/).
+- [The Anglo-Saxon Chronicle, englische Übersetzung bei Project Gutenberg](https://www.gutenberg.org/cache/epub/657/pg657.txt).
+- [Magna Carta 1215, englische Übersetzung im Avalon Project der Yale Law School](https://avalon.law.yale.edu/medieval/magna.asp).
+- [English Heritage: The massacre of the Jews at York](https://www.english-heritage.org.uk/visit/places/cliffords-tower-york/history-and-stories/massacre-of-the-jews/).
+- David Carpenter: Magna Carta, 2015.

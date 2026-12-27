@@ -10,42 +10,54 @@ themen: ["Herrschaft & Staat", "Wirtschaft & Handel"]
 art: "Epoche & Ereignis"
 von: 1757
 bis: 1914
+zeit: "1757 bis 1914"
+farbe: "ocker"
 region: ["Asien"]
-updated: 2026-12-26
+updated: 2026-12-27
 erschienen: 2026-12-26T17:50:00+01:00
 ---
 
 # Entwurf
 
-Plassey in Bengalen, 1757. Es regnet. Ein 31-jähriger Angestellter namens Robert Clive steht mit etwa dreitausend Mann einem weit größeren Heer gegenüber. Er siegt, weil er vorher den gegnerischen Feldherrn gekauft hat. Sein Auftraggeber ist eine Londoner Aktiengesellschaft.
+Plassey in Bengalen, Juni 1757. Es regnet. Ein 31-jähriger Offizier namens Robert Clive steht mit etwa dreitausend Mann, die meisten davon Inder, einem weit größeren Heer gegenüber. Er siegt vor allem deshalb, weil der gegnerische Feldherr Mir Jafar gekauft ist und seine Truppen stillhält. Clives Auftraggeber ist keine Regierung. Es ist eine Londoner Aktiengesellschaft, die mit Pfeffer und Stoffen handelt.
 
-Wie konnten so wenige so viele beherrschen?
+Ein Jahrhundert danach gehört Indien, mit mehr als zweihundert Millionen Einwohnern, der britischen Königin. Wie konnten so wenige so viele beherrschen?
 
 ## Mit indischen Händen
 
-Die Ostindien-Kompanie handelte mit Pfeffer und Stoffen, bis das Mogulreich zerfiel. Nun mischte sie sich in die Kämpfe ein, warb indische Soldaten an und lieh bei indischen Bankiers. 1765 bekam sie das Recht, in Bengalen Steuern einzuziehen. Seither bezahlte sie Indiens Waren mit Indiens Geld.
+Die Ostindien-Kompanie war lange ein Händler unter vielen. Dann zerfiel das Reich der Moguln, und die Fremden mischten sich in die Kämpfe der Nachfolger ein. Sie warben indische Soldaten an, bezahlten sie pünktlich und liehen Geld bei indischen Bankiers. 1765 bekam die Kompanie das Recht, in Bengalen die Steuern einzuziehen. Seither bezahlte sie Indiens Waren mit Indiens Geld.
 
-Die Folgen waren hart. 1770 starb in einer Hungersnot vielleicht ein Drittel der Menschen Bengalens, während die Steuern weiter eingetrieben wurden. Die berühmten Weber verloren gegen die Maschinen Englands, das seine Waren fast zollfrei einführen durfte.
+Ihre Gegner waren keineswegs rückständig. Sie gossen Kanonen und drillten eigene Regimenter. Aber jeder sah im Nachbarn die größere Gefahr. Fürsten, die sich von der Kompanie schützen ließen, mussten deren Truppen bezahlen, auf eigene Außenpolitik verzichten und bei Rückständen Land abtreten. Das Gebiet der Firma wurde größer, häufig ganz ohne Schlacht. Ihre Angestellten kehrten als reiche Männer heim, und in England verspottete man sie als Nabobs.
 
-Die Kompanie gewann selten durch Überlegenheit allein. Ihre Gegner hatten Kanonen und gedrillte Regimenter, aber keine Einigkeit. Fürsten, die sich „schützen“ ließen, mussten britische Truppen bezahlen und verloren Schritt für Schritt Land. Bauern zahlten die Steuer in bar, auch nach schlechten Ernten, und gerieten in die Hand der Geldverleiher. Hunderttausende verpflichteten sich als Vertragsarbeiter auf Zuckerplantagen in Übersee.
+## Der Preis
+
+1770 traf Bengalen eine Hungersnot. Die Bevölkerung schrumpfte um etwa ein Drittel, während die Abgaben nicht gesenkt wurden. Später wurden Steuerpächter zu Grundherren, Boden wurde zur versteigerbaren Ware, und viele Bauern gerieten in die Hand von Geldverleihern. In Bengalen zwangen Pflanzer ganze Dörfer, statt Reis den Farbstoff Indigo anzubauen, bis die sich 1859 weigerten. Anderswo wuchs Mohn für das Opium, das nach China geschmuggelt wurde, um den Tee zu bezahlen.
+
+Auch die Weber verloren. Um 1700 war indisches Baumwolltuch so begehrt gewesen, dass England die Einfuhr bedruckter Stoffe verbot. Nun webten die Maschinen in Lancashire billiger, und ihre Ware kam fast zollfrei nach Indien. Die oft erzählte Geschichte von den abgehackten Daumen ist nicht belegt. Gegen die Fabrik brauchte es solche Gewalt nicht.
+
+Die neuen Herren wollten auch erziehen. Sie verboten die Witwenverbrennung und machten Englisch zur Sprache der höheren Bildung. Indische Reformer unterstützten manches davon. Viele Menschen empfanden die Eingriffe aber als Angriff auf ihren Glauben.
 
 ## Der Aufstand
 
-1857 hieß es, die neuen Patronen seien mit Rinder- und Schweinefett geschmiert. Soldaten meuterten, weite Teile Nordindiens erhoben sich, Morde an britischen Familien wurden mit maßloser Gewalt vergolten. Danach übernahm die Krone. Wenig mehr als tausend hohe Beamte lenkten nun das Land, gestützt auf Fürsten, Grundherren und Heerscharen indischer Angestellter.
+1857 hieß es, die Patronen für ein neues Gewehr seien mit Rinder- und Schweinefett geschmiert. In Meerut meuterten die Soldaten, weite Teile Nordindiens erhoben sich. Dahinter stand lange aufgestauter Zorn über Sold und Dienst, über eingezogene Fürstentümer und entmachtete Grundherren. Eine junge Fürstin, die Rani von Jhansi, fiel im Kampf und wurde zur Heldin. In Kanpur wurden britische Frauen und Kinder ermordet, und die Vergeltung war maßlos: Dörfer brannten, Gefangene wurden vor Kanonenmündungen gebunden.
+
+Danach löste die Krone die Kompanie ab. Wenig mehr als tausend hohe Beamte lenkten nun das Land, gestützt auf Fürsten, Grundherren und Heerscharen indischer Angestellter. Britische Beamte lebten in eigenen Vierteln, mit Clubs, die Indern verschlossen blieben. Hunderttausende Arme unterschrieben derweil Verträge für die Zuckerplantagen ferner Inseln, oft ohne zu wissen, worauf sie sich einließen.
 
 ## Schienen und Hunger
 
-Die Briten bauten eines der größten Bahnnetze der Welt, nach eigenen Interessen. Als Victoria 1877 zur Kaiserin ausgerufen wurde, verhungerten im Süden Millionen, und Getreide wurde weiter ausgeführt. Wie viel Reichtum abfloss, ist umstritten: Eine Ökonomin kommt auf 45 Billionen Dollar, andere halten die Rechnung für unhaltbar.
+Die Briten bauten eines der größten Bahnnetze der Welt, vor allem nach ihren eigenen Interessen. Die Züge brachten Baumwolle hinaus und Truppen rasch ins Land, aber sie führten auch Menschen verschiedener Kasten in denselben Wagen zusammen.
 
-Zwischen Herrschern und Beherrschten lag ein tiefer Graben aus eigenen Vierteln und Clubs ohne Zutritt für Inder. Schulen erreichten nur wenige; am Ende der Kolonialzeit konnten weniger als zwanzig von hundert Menschen lesen.
+Als Victoria 1877 zur Kaiserin ausgerufen wurde, verhungerten im Süden Millionen. Trotzdem ging so viel Weizen nach England wie nie zuvor, und die Hilfe war knapp bemessen. Schon der Parse Dadabhai Naoroji hatte vorgerechnet, dass Jahr für Jahr Pensionen, Zinsen und Gewinne das Land verließen. Wie viel es insgesamt war, ist umstritten. Die Ökonomin Utsa Patnaik kommt auf 45 Billionen Dollar. Der Wirtschaftshistoriker Tirthankar Roy hält die Rechnung für unhaltbar.
 
-Auch Britannien veränderte sich. Tee wurde zum Nationalgetränk, Wörter wie Pyjama und Shampoo wanderten ins Englische, und viele Familien lebten vom Dienst in Indien. Seuchen wie die Grippe von 1918 töteten dort Millionen.
+![Stich: Berge von Getreidesäcken hinter einem Zaun am Strand, daneben Boote und Arbeiter](/bilder/britisch-indien-getreide.jpg "Säcke mit Getreide am Strand von Madras, Februar 1877. | Bild: [Wikimedia Commons, aus William Digbys Bericht über die Hungersnot, 1878](https://commons.wikimedia.org/wiki/File:GrainFamineMadras.jpg), gemeinfrei, verkleinert.")
 
 ## Die eigenen Waffen
 
-Englische Schulen sollten brave Gehilfen erziehen. Heraus kamen Juristen und Journalisten, die fragten, warum Freiheit und Recht nur für Engländer gelten. 1885 gründeten sie den Nationalkongress. Die Briten hatten durch Inder regiert, und Inder, die ihre Sprache gelernt hatten, begannen, sie damit herauszufordern.
+Die englischen Schulen sollten brauchbare Gehilfen heranziehen. Heraus kamen Juristen, Lehrer und Journalisten, die fragten, warum Freiheit und Vertretung nur für Engländer gelten sollten. 1885 gründeten sie den Indischen Nationalkongress, anfangs eine höfliche Versammlung. Andere setzten tiefer an. Jyotirao und Savitribai Phule hatten schon 1848 in Poona eine Schule für Mädchen eröffnet und sich gegen die Kastenordnung gestellt. Als die Regierung 1905 Bengalen teilte, wurde daraus Widerstand mit Boykott und Protest. 1906 entstand die Muslimliga, weil viele Muslime fürchteten, in einer Mehrheitsherrschaft unterzugehen.
 
-Warum der Streit um die Patronen ein ganzes Land entzünden konnte, erzählt das Kapitel [Der große Aufstand](/artikel/britisch-indien/#kapitel-6). Und wie Ökonomen um den Abfluss streiten, steht im Kapitel [Der Abfluss](/artikel/britisch-indien/#kapitel-10). Alles ausführlich in [Unter britischer Herrschaft](/artikel/britisch-indien/).
+Zurück blieben am Ende der britischen Zeit Gerichte, Universitäten und Schienen, aber auch eine arme Landbevölkerung, von der die wenigsten lesen konnten. Die Briten hatten durch Inder regiert. Nun forderten Inder, die ihre Sprache gelernt hatten, sie damit heraus.
+
+Warum der Streit um die Patronen ein ganzes Land entzünden konnte, erzählt das Kapitel [Der große Aufstand](/artikel/britisch-indien/#kapitel-6). Wie Ökonomen um den Abfluss streiten, steht im Kapitel [Der Abfluss](/artikel/britisch-indien/#kapitel-10). Alles ausführlich in [Unter britischer Herrschaft](/artikel/britisch-indien/).
 
 # Quellen und weiterführende Literatur
 

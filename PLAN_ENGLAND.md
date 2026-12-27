@@ -1,5 +1,7 @@
 # Plan: Reihe England
 
+**Stand 27. Dezember 2026, Abschluss:** Alle 22 Teile liegen lang und kurz vor, bebildert und auf `status: veroeffentlicht`. Die Langfassungen haben 4.000 bis 5.100 Wörter, nur Teil 13 (Indien) hat 3.200, weil „Unter britischer Herrschaft“ den Stoff der East India Company trägt. Prüfskripte ohne Fehler, Build läuft. Keine Vertonung. Offene Belege stehen in den Artikeln unter `# Prüfpunkte`; Bücher wurden nicht eingesehen.
+
 Stand 27. Dezember 2026. Freigegeben am 27. Dezember 2026 mit 22 Teilen. Auftrag: lang, überarbeiten, kurz, bebildern, veröffentlichen und ohne Rückfrage live stellen. Keine Vertonung. Titel „England und die Briten: Eine Insel und die Welt“, Rubrik „Kulturen“, 22 Teile, davon 21 neu und 1 vorhanden.
 
 ## Urteil über den Ausgangstext
