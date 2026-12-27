@@ -171,6 +171,34 @@ export const KULTUREN: Reihe[] = [
     ],
     wirkung: ['die-welt-vor-dem-westen-1200-1500', 'der-westen-erobert-die-welt-1750-1914', 'die-moderne-welt-seit-1945'],
   },
+  {
+    slug: 'amerika', titel: 'Amerika', leittitel: 'Viele Welten, eine Eroberung',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Was in Amerika entstanden war, wie Europa es eroberte, wer widerstand und was daraus wurde.',
+    gruppen: [
+      { titel: 'Vor 1492', teile: [
+        { topic: 'amerika-vor-kolumbus', titel: 'Viele Welten', zeit: 'bis 1492', text: 'Von den ersten Menschen bis zu Azteken und Inka.' },
+      ] },
+      { titel: 'Eroberung', teile: [
+        { topic: 'amerika-aufbruch', titel: 'Aufbruch nach Westen', zeit: '1415–1519', text: 'Portugal, die Reconquista, Kolumbus und die Karibik: wo die Eroberung eingeübt wurde.' },
+        { topic: 'eroberung-mexikos', titel: 'Der Fall von Tenochtitlán', zeit: '1519–1521', text: 'Cortés, Malintzin, Tlaxcala und die Pocken: wessen Sieg war das?' },
+        { topic: 'eroberung-perus', titel: 'Gold für einen König', zeit: '1524–1572', text: 'Atahualpa, ein Zimmer voller Gold und vierzig Jahre Krieg um Peru.' },
+        { topic: 'amerika-widerstand', titel: 'Die Eroberung, die nicht endete', zeit: '1524–1880er', text: 'Maya, Mapuche, Pueblos und die Reiter der Plains: wer sich nicht unterwerfen ließ.' },
+        { topic: 'amerika-grosses-sterben', titel: 'Das große Sterben', zeit: '1492–1650', text: 'Seuchen, Krieg und Zwangsarbeit: die größte Bevölkerungskatastrophe der Neuzeit.' },
+      ] },
+      { titel: 'Kolonien', teile: [
+        { topic: 'spanisch-amerika', titel: 'Silber, Kreuz und Krone', zeit: '1520–1780', text: 'Vizekönige, Missionare und der Silberberg: wie Spanien ein fernes Reich regierte.' },
+        { topic: 'amerika-zucker-sklaverei', titel: 'Zucker und Ketten', zeit: '1500–1804', text: 'Brasilien, die Karibik und Haiti: Kolonien, die auf Menschenhandel gebaut waren.' },
+        { topic: 'amerika-norden', titel: 'Der Kampf um den Norden', zeit: '1565–1763', text: 'Franzosen, Engländer, Niederländer und die Völker, ohne die keiner gewann.' },
+      ] },
+      { titel: 'Folgen', teile: [
+        { topic: 'amerika-unabhaengigkeit', titel: 'Frei, aber für wen?', zeit: '1763–1890', text: 'Von Washington bis Bolívar: neue Staaten, alte Landnahme.' },
+        { topic: 'amerika-zwei-wege', titel: 'Zwei Amerikas', zeit: '1700 – heute', text: 'Warum wurden die USA reich und industriell, der Süden viel weniger?' },
+        { topic: 'amerika-erbe', titel: 'Was blieb', zeit: '1492 – heute', text: 'Mais und Pferde, Sprachen und Denkmäler: was 1492 aus der Welt gemacht hat.' },
+      ] },
+    ],
+    wirkung: ['eine-welt-wird-verbunden-1450-1750', 'handel-und-macht', 'usa'],
+  },
 ];
 
 export const DENKEN: Reihe[] = [
