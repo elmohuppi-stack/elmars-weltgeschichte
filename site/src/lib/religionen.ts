@@ -352,6 +352,50 @@ export const KULTUREN: Reihe[] = [
     ],
     wirkung: ['russland-sibirien', 'zentralasien', 'russische-revolution', 'stalinismus'],
   },
+  {
+    slug: 'england', titel: 'England', leittitel: 'Eine Insel und die Welt',
+    zeit: 'von den Anfängen bis heute', von: -4000,
+    region: 'Europa', bild: '/bilder/england-revolution-hinrichtung.jpg',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wie eine Insel am Rand Europas so viel Gewicht bekam, wer dafür bezahlte und was davon geblieben ist.',
+    gruppen: [
+      { titel: 'Die Insel wird England', teile: [
+        { topic: 'england-anfaenge', titel: 'Wer waren die Ersten?', zeit: 'bis 1066', text: 'Kelten, Römer, Angelsachsen, Wikinger: wie aus vielen Völkern ein Königreich wurde.' },
+        { topic: 'england-normannen', titel: 'Eroberer, Richter, Barone', zeit: '1066–1307', text: 'Die Normannen, das Gesetzbuch der Richter und die Magna Carta.' },
+        { topic: 'england-spaetmittelalter', titel: 'Pest, Krieg und zwei Rosen', zeit: '1307–1485', text: 'Seuche, Bauernaufstand, Hundertjähriger Krieg und Thronkämpfe.' },
+      ] },
+      { titel: 'Glaube, Thron und vier Nationen', teile: [
+        { topic: 'england-tudors', titel: 'Die Kirche des Königs', zeit: '1485–1603', text: 'Heinrich VIII., seine Töchter und ein Glaube auf Befehl.' },
+        { topic: 'england-revolution', titel: 'Ein König ohne Kopf', zeit: '1603–1689', text: 'Bürgerkrieg, Cromwell und die zweite Revolution von 1688.' },
+        { topic: 'britannien-union', titel: 'Vier Nationen, eine Krone', zeit: '1284–1801', text: 'Wales, Schottland, Irland: wie Großbritannien entstand.' },
+        { topic: 'irland-england', titel: 'Die Insel nebenan', zeit: '1169–1998', text: 'Siedlung, Hunger, Teilung und Nordirland.' },
+      ] },
+      { titel: 'Meer, Geld und Maschinen', teile: [
+        { topic: 'england-seemacht', titel: 'Aufs Meer', zeit: '1497–1713', text: 'Freibeuter, Siedler und Kompanien bauen eine Seemacht.' },
+        { topic: 'england-geld-krieg', titel: 'Kredit für den Krieg', zeit: '1689–1815', text: 'Steuern, Staatsschuld und Flotte gegen Frankreich.' },
+        { topic: 'britannien-sklaverei', titel: 'Liverpools Schiffe', zeit: '1562–1838', text: 'Menschenhandel, Profit, Widerstand und Abschaffung.' },
+        { topic: 'industrielle-revolution', titel: 'Kohle, Kattun, Dampf', zeit: '1700–1850', text: 'Warum die Industrie zuerst auf dieser Insel entstand.' },
+        { topic: 'britannien-wahlrecht', titel: 'Wem gehört das Land?', zeit: '1780–1928', text: 'Arbeiter und Frauen erkämpfen Stimme und Rechte.' },
+      ] },
+      { titel: 'Das Weltreich', teile: [
+        { topic: 'britisch-indien', titel: 'Unter britischer Herrschaft', zeit: '1757–1914', text: 'Wie eine Handelsgesellschaft ein Reich eroberte und was es kostete.' },
+        { topic: 'britisches-weltreich', titel: 'Ein Viertel der Welt', zeit: '1783–1914', text: 'Siedler, Untertanen und Stützpunkte: wie man ein Weltreich regiert.' },
+      ] },
+      { titel: 'Was die Insel dachte und erzählte', teile: [
+        { topic: 'britische-denker', titel: 'Freiheit denken', zeit: '1600–1870', text: 'Hobbes, Locke, Smith, Wollstonecraft, Mill: Freiheit für wen?' },
+        { topic: 'britische-wissenschaft', titel: 'Die Natur befragen', zeit: '1600–1900', text: 'Royal Society, Newton, Faraday, Darwin und die Tüftler.' },
+        { topic: 'britische-kultur', titel: 'Von Shakespeare zu den Beatles', zeit: '1380 – heute', text: 'Theater, Romane, Sport und Pop, die um die Welt gingen.' },
+      ] },
+      { titel: 'Nach der Weltmacht', teile: [
+        { topic: 'britannien-weltkriege', titel: 'Gewonnen und erschöpft', zeit: '1914–1945', text: 'Zwei Weltkriege und der Preis des Sieges.' },
+        { topic: 'empire-abschied', titel: 'Abschied vom Empire', zeit: '1945–1997', text: 'Rückzug, Gewalt und das Commonwealth.' },
+        { topic: 'britannien-nach-1945', titel: 'Die neue Insel', zeit: '1945–2016', text: 'Sozialstaat, Einwanderung, Thatcher und die City.' },
+        { topic: 'brexit-und-union', titel: 'Drinnen und draußen', zeit: '1973 – heute', text: 'Europa, Brexit, Schottland: hält das Königreich zusammen?' },
+        { topic: 'england-bilanz', titel: 'Warum gerade England?', zeit: 'Bilanz', text: 'Was den Aufstieg erklärt und was davon weiterlebt.' },
+      ] },
+    ],
+    wirkung: ['das-werden-europas-800-1300', 'der-westen-erobert-die-welt-1750-1914', 'das-kurze-20-jahrhundert-1914-1991', 'die-moderne-welt-seit-1945'],
+  },
 ];
 
 export const DENKEN: Reihe[] = [
