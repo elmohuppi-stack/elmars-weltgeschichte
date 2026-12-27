@@ -38,7 +38,7 @@ Der Alltag spielte sich in Dörfern ab, die vieles selbst regelten. Ein Sprichwo
 
 Im Delta des Roten Flusses wurde das Land knapp. An der Küste südlich lag Champa, ein Verbund reicher Fürstentümer mit Tempeltürmen aus Ziegeln. Lange gewann mal die eine, mal die andere Seite. 1471 nahm der Herrscher Lê Thánh Tông die Hauptstadt Vijaya. Das letzte Cham-Fürstentum wurde 1832 aufgelöst.
 
-![Verfallene Tempeltürme aus rotem Ziegel inmitten grüner Vegetation.](/bilder/vietnam-myson.jpg "Tempeltürme der Cham in Mỹ Sơn. Sie waren Shiva geweiht. | Foto: Chainwit., [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024_-_M%E1%BB%B9_S%C6%A1n_Group_B,_C_and_D_-_img_03.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), verkleinert.")
+![Ein verwitterter Tempelturm aus rotem Ziegel zwischen Bäumen unter blauem Himmel.](/bilder/vietnam-myson.jpg "Tempeltürme der Cham in Mỹ Sơn. Sie waren Shiva geweiht. | Foto: Chainwit., [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024_-_M%E1%BB%B9_S%C6%A1n_Group_B,_C_and_D_-_img_03.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), verkleinert.")
 
 Weiter im Süden lag das Mekongdelta, Teil des geschwächten Khmer-Reiches. Siedler, Kanäle und Verträge machten es vietnamesisch. In den 1830er Jahren wollte der Hof ganz Kambodscha zur Provinz machen und scheiterte am Aufstand.
 

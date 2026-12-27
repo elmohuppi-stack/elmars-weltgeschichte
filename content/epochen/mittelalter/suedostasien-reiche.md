@@ -108,7 +108,7 @@ Unter Jayavarman VII., der um 1200 regierte, erreichte das Reich seine größte 
 
 Lange hieß es, Angkor sei 1431 nach einem Angriff aus Ayutthaya plötzlich untergegangen. Die Forschung sieht heute eher einen langen Abstieg. Baumringe und Sedimente zeigen, dass im 14. und 15. Jahrhundert schwere Dürren und heftige Regenjahre aufeinanderfolgten, die das Wassersystem überforderten. Andere betonen politische Krisen, die Verlagerung des Handels zum Meer und die Kriege mit den Nachbarn. Bei Ausgrabungen hat man Hinweise gefunden, dass sich das Leben nicht auf einen Schlag leerte. Welcher Grund wie viel wog, ist offen. Die Stadt blieb übrigens nie ganz verlassen. Mönche und Dorfbewohner lebten dort, als französische Reisende im 19. Jahrhundert die Ruinen „wiederentdeckten“.
 
-![Stich: ein Tempel mit Türmen am Ende eines langen Weges, davor Menschen und Bäume.](/bilder/suedost-angkor.jpg "Der Westeingang von Angkor Wat, gezeichnet von Louis Delaporte 1873 für ein französisches Publikum. | Foto: Louis Delaporte, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:View_of_the_West_Entrance_of_Angkor_Wat_by_Delaporte_1873.jpg), gemeinfrei, verkleinert.")
+![Kolorierte Zeichnung: eine Tempelanlage mit Türmen und langen Galerien am Wasser, im Vordergrund Palmen und einige Menschen.](/bilder/suedost-angkor.jpg "Der Westeingang von Angkor Wat, gezeichnet von Louis Delaporte 1873 für ein französisches Publikum. | Foto: Louis Delaporte, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:View_of_the_West_Entrance_of_Angkor_Wat_by_Delaporte_1873.jpg), gemeinfrei, verkleinert.")
 
 ## Bagan
 

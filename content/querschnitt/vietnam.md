@@ -108,7 +108,7 @@ Die Herrschaft war nicht immer gleich dicht. Weite Landstriche regierten sich im
 
 Der Aufstand der Trưng-Schwestern ist der bekannteste. Spätere Chronisten machten aus ihnen Verkörperungen des Widerstands. Was davon sicher ist, ist wenig: Es gab einen Aufstand, ein Han-General namens Ma Yuan schlug ihn nieder, und danach wurde die chinesische Verwaltung enger. Die Zahlen und Szenen der Überlieferung stammen aus viel späterer Zeit. Bemerkenswert bleibt, dass die Erinnerung an zwei Frauen die Jahrhunderte überlebte, in denen die chinesische Lehre die Frau den Männern unterordnete. Heute tragen Straßen in ganz Vietnam ihren Namen.
 
-![Schwarzweißfoto eines Festzugs mit Elefanten und geschmückten Wagen auf einer Straße.](/bilder/vietnam-trung.jpg "Ein Festzug zu Ehren der Trưng-Schwestern in Saigon, um 1961. Die Elefanten gehören zur Erinnerung. | Foto: SAS Scandinavian Airlines, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:On_a_sunny_day_in_Saigon,_national_heroines_of_Viet_Nam_are_honored_with_a_parade_of_elephants_and_floats.jpg), gemeinfrei, verkleinert.")
+![Schwarzweißfoto: ein Elefant mit zwei Reiterinnen unter einem großen Schirm, davor eine weitere Frau in hellem Gewand.](/bilder/vietnam-trung.jpg "Ein Festzug zu Ehren der Trưng-Schwestern in Saigon, um 1961. Die Elefanten gehören zur Erinnerung. | Foto: SAS Scandinavian Airlines, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:On_a_sunny_day_in_Saigon,_national_heroines_of_Viet_Nam_are_honored_with_a_parade_of_elephants_and_floats.jpg), gemeinfrei, verkleinert.")
 
 ## Die Befreiung
 
@@ -138,7 +138,7 @@ Dabei spielte der Konfuzianismus eine Rolle. Der Hof sah sich als Zentrum der Ku
 
 Champa war kein einheitlicher Staat, sondern ein Verbund von Fürstentümern an der Küste, reich durch Handel mit Duftholz, Elfenbein und Seide. Die Cham verehrten Shiva und bauten Tempeltürme aus Ziegeln, die man noch heute sieht, etwa in Mỹ Sơn. Vietnam und Champa führten jahrhundertelang Krieg, und nicht immer war Vietnam der Sieger: Im 14. Jahrhundert stieß der Cham-König Chế Bồng Nga mehrmals bis zur Hauptstadt vor und brannte sie nieder.
 
-![Verfallene Tempeltürme aus rotem Ziegel inmitten grüner Vegetation.](/bilder/vietnam-myson.jpg "Tempeltürme der Cham in Mỹ Sơn. Sie waren Shiva geweiht. | Foto: Chainwit., [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024_-_M%E1%BB%B9_S%C6%A1n_Group_B,_C_and_D_-_img_03.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), verkleinert.")
+![Ein verwitterter Tempelturm aus rotem Ziegel zwischen Bäumen unter blauem Himmel.](/bilder/vietnam-myson.jpg "Tempeltürme der Cham in Mỹ Sơn. Sie waren Shiva geweiht. | Foto: Chainwit., [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024_-_M%E1%BB%B9_S%C6%A1n_Group_B,_C_and_D_-_img_03.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), verkleinert.")
 
 Das änderte sich 1471. Der Herrscher Lê Thánh Tông, ein gelehrter und strenger Konfuzianer, führte ein großes Heer nach Süden und nahm die Hauptstadt Vijaya ein. Zehntausende sollen getötet oder gefangen genommen worden sein, die Zahlen aus den Chroniken lassen sich nicht prüfen. Das Land wurde aufgeteilt, ein Teil der Cham floh nach Kambodscha oder Hainan. Kleinere Cham-Fürstentümer bestanden weiter, jedes abhängiger als das vorige. 1832 ließ Kaiser Minh Mạng das letzte auflösen. Die Cham leben heute als Minderheit in Vietnam und Kambodscha, viele sind Muslime.
 
