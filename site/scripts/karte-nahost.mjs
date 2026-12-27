@@ -55,6 +55,18 @@ const KARTEN = {
     gebiete: [['Armenien', 44.2, 40.2], ['Iran', 52, 33], ['Ägypten', 30, 28], ['Arabien', 41, 27]],
     meere: [['Mittelmeer', 28, 34], ['Schwarzes Meer', 34, 43], ['Persischer Golf', 50.5, 27.5]],
   },
+  kreuzzuege: {
+    datei: 'kreuzfahrer-orte-karte.svg', titel: 'Orte zwischen Konstantinopel, Kairo und Bagdad',
+    mitte: [37, 34], parallelen: [28, 40], mass: 1700, ursprung: [360, 265], ausschnitt: [15, 15, 65, 50],
+    staedte: [
+      ['Jerusalem', 35.21, 31.77, 'start', 10, 8, 'haupt'], ['Akkon', 35.07, 32.93, 'end', -8, 0], ['Hattin', 35.44, 32.8, 'start', 9, 0],
+      ['Damaskus', 36.29, 33.51, 'start', 9, 0], ['Aleppo', 37.16, 36.2, 'start', 9, 8], ['Antiochia', 36.16, 36.2, 'end', -8, 6],
+      ['Edessa', 38.79, 37.16, 'start', 9, -3], ['Kairo', 31.24, 30.04, 'end', -8, 8], ['Bagdad', 44.36, 33.31, 'start', 9, 6],
+      ['Konstantinopel', 28.98, 41.01, 'start', 6, -9], ['Manzikert', 42.54, 39.15, 'start', 9, 0],
+    ],
+    gebiete: [['Anatolien', 33, 39], ['Ägypten', 29.5, 27.5]],
+    meere: [['Mittelmeer', 28, 33.8], ['Schwarzes Meer', 34, 43]],
+  },
 };
 
 // Flüsse werden als Linien gezeichnet und blau statt rot gefärbt.
