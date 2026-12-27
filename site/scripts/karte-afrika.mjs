@@ -45,3 +45,25 @@ await punktkarte({
   wege: [[[72.6, 22.3], [62, 12], [50, 2], [39.9, -5]], [[58.4, 23.6], [56, 16], [45.03, 12.8]], [[30.93, -20.27], [33, -20.6], [34.73, -20.15], [41, -15], [39.51, -8.96]]],
   wegtext: 'Handelswege, stark vereinfacht',
 });
+
+await punktkarte({
+  datei: 'afrika-anfaenge-karte.svg',
+  skript: 'karte-afrika.mjs',
+  titel: 'Fundorte aus diesem Artikel und die Ausbreitung der Bantusprachen',
+  ausschnitt: [-20, -36, 52, 38],
+  aufloesung: '110m',
+  orte: [
+    [-8.87, 31.86, 'Jebel Irhoud'],
+    [10.5, 24.5, 'Takarkori'],
+    [9.45, 17.1, 'Gobero'],
+    [30.73, 22.53, 'Nabta Playa'],
+    [34.5, 15.3, 'Butana (Sorghum)'],
+    [0.6, 18.0, 'Tilemsi-Tal (Hirse)'],
+    [-9.4, 18.4, 'Tichitt'],
+    [8.3, 9.5, 'Nok'],
+    [10.5, 6.0, 'Ursprung der Bantusprachen'],
+    [21.22, -34.41, 'Blombos'],
+  ],
+  wege: [[[10.5, 6], [13, -2], [16, -9], [18, -18]], [[10.5, 6], [20, 4], [29, 0], [33, -8], [33, -18], [30, -25]]],
+  wegtext: 'Ausbreitung der Bantusprachen, sehr stark vereinfacht',
+});
