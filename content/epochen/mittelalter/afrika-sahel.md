@@ -1,7 +1,8 @@
 ---
 title: "Gold, Salz und Gelehrte"
 slug: "afrika-sahel"
-status: entwurf
+status: veroeffentlicht
+erschienen: 2026-12-27T13:42:43+01:00
 summary: "Ein König aus Westafrika kommt 1324 mit so viel Gold nach Kairo, dass man dort noch Jahre später davon spricht. Woher kam dieser Reichtum, und was hielt die Reiche am Rand der Sahara zusammen?"
 topic: "afrika-sahel"
 edition: "lang"
@@ -109,7 +110,7 @@ Das Gold selbst hinterließ weit im Norden Spuren. Ein großer Teil der Münzen,
 
 Über die Menschen, die das Gold aus der Erde holten, wissen wir am wenigsten. Was spätere Reisende und heutige Goldwäscher zeigen, legt nahe: Es waren Bauernfamilien, die in der Trockenzeit gruben, wenn die Felder ruhten. Männer trieben enge Schächte in den Boden, Frauen wuschen die Erde in Kalebassen, bis die Körner zurückblieben. In der Regenzeit kehrte man zur Hirse zurück.
 
-Fremde sollten die Fundstellen nicht kennen. Arabische Autoren erzählen von einem stummen Handel: Die Händler legen Salz und Waren am Flussufer aus, schlagen eine Trommel und ziehen sich zurück; die Goldleute legen daneben ihr Gold und verschwinden, bis beide Seiten zufrieden sind. Ähnliches hatte schon Herodot von einer anderen afrikanischen Küste berichtet. Vermutlich ist die Geschichte mehr Legende als Beschreibung. Sie zeigt aber, wie wenig die Käufer wussten. Von al-Umari stammt auch die Nachricht, die Herrscher Malis hätten die Goldgegenden absichtlich nicht zum Islam gezwungen, weil sonst der Ertrag versiegt sei. Ob das der Grund war, ist offen. Sicher ist, dass zwischen dem König und dem Gold viele Hände lagen, die er nicht befehligte.
+Fremde sollten die Fundstellen nicht kennen. Arabische Autoren erzählen von einem stummen Handel: Die Händler legen Salz und Waren am Flussufer aus, schlagen eine Trommel und ziehen sich zurück; die Goldleute legen daneben ihr Gold und verschwinden, bis beide Seiten zufrieden sind. Ähnliches hatte schon Herodot von einer anderen afrikanischen Küste berichtet. Vermutlich ist die Geschichte mehr Legende als Beschreibung. Sie zeigt aber, wie wenig die Käufer wussten. Sicher ist, dass zwischen dem König und dem Gold viele Hände lagen, die er nicht befehligte.
 
 ## Städte vor den Königen
 
@@ -181,7 +182,7 @@ Die Erben saßen in Gao, am Ostbogen des Niger. Dort herrschte seit 1464 Sonni A
 
 Sonni Ali starb 1492. Im folgenden Jahr stürzte einer seiner Generäle, Muhammad Ture, den Sohn und nahm den Titel Askia an. Weil er sich auf keine Abstammung berufen konnte, suchte er eine andere Begründung: den Glauben. Er pilgerte nach Mekka, förderte die Gelehrten und ließ sich von ihnen beraten.
 
-Vor allem baute er eine Verwaltung aus. Es gab Statthalter für die Provinzen, Beauftragte für Häfen, Felder und Fischerei, einen Flottenbefehlshaber und ein stehendes Heer. Maße und Märkte wurden beaufsichtigt. Ein großer Teil der Nahrung für Hof und Truppen kam von königlichen Gütern, auf denen Unfreie arbeiten mussten. Songhai war um 1500 eines der größten Reiche, die Afrika gekannt hat.
+Vor allem baute er eine Verwaltung aus. Es gab Statthalter für die Provinzen, eigene Ämter für Häfen, Finanzen und Landwirtschaft, einen Befehlshaber der Flussflotte und ein stehendes Heer. Maße und Märkte wurden beaufsichtigt. Ein großer Teil der Nahrung für Hof und Truppen kam von königlichen Gütern, auf denen Unfreie arbeiten mussten. Songhai war um 1500 eines der größten Reiche, die Afrika gekannt hat.
 
 Von den Gelehrten erbat sich der neue Herrscher Rat, auch aus der Ferne. Der nordafrikanische Jurist al-Maghili beantwortete ihm Fragen zur guten Regierung und dazu, wie mit Untertanen zu verfahren sei, die sich Muslime nannten und zugleich alte Bräuche pflegten. Al-Maghili urteilte streng: Solche Leute seien wie Ungläubige zu behandeln. Für einen Eroberer war das nützlich, denn es machte aus einem Feldzug gegen Nachbarn einen Glaubenskrieg. Befolgt wurde der Rat nur so weit, wie es die Lage zuließ.
 
@@ -266,8 +267,7 @@ Wie auf der anderen Seite des Kontinents Städte ohne Kamele, aber mit dem Wind 
 # Prüfpunkte
 
 - Ahmad Babas Argument ist nur über Sekundärangaben geprüft (Cleaveland 2015, Hunwick/Harrak 2000).
-- Stummer Handel, Goldwäscherei, Wagadu-Sage, Lehmmoscheen, Liyongo, Bergbau auf dem Hochland: aus dem Gedächtnis, noch gegenzulesen.
+- Nur aus allgemeiner Kenntnis, ohne eigenen Beleg: stummer Handel, Goldwäscherei, Wagadu-Sage, Lehmmoscheen, Liyongo, Bergbau auf dem Hochland.
 - Die Fachliteratur ist nicht im Volltext gelesen; geprüft wurde über Suchauszüge und Allgemeinwissen.
-- Aus dem Gedächtnis und noch gegenzulesen: Einzelheiten aus al-Bakri und Ibn Battuta, Leo Africanus zum Buchhandel, Ahmad Babas Gutachten von 1615, Katalanischer Atlas, Verwaltung unter Askia Muhammad, Hausa-Städte, Bibliografie-Angaben.
+- Am 27. Dezember 2026 nur teilweise belegt, sonst aus allgemeiner Kenntnis: Einzelheiten aus al-Bakri und Ibn Battuta, Leo Africanus zum Buchhandel, Ahmad Babas Gutachten von 1615, Katalanischer Atlas, Verwaltung unter Askia Muhammad, Hausa-Städte, Bibliografie-Angaben.
 - Mansa Musas Regierungsbeginn ist unsicher.
-- Karte fehlt.

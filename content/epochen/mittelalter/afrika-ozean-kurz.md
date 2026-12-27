@@ -1,7 +1,8 @@
 ---
 title: "Mit dem Monsun: Afrikas Städte am Ozean"
 slug: "afrika-ozean-kurz"
-status: entwurf
+status: veroeffentlicht
+erschienen: 2026-12-27T13:42:43+01:00
 summary: "Steinstädte an der Küste, mächtige Mauern im Hinterland: eine afrikanische Welt, die bis China reichte und die man ihren Erbauern lange nicht zutrauen wollte."
 topic: "afrika-ozean"
 edition: "kurz"

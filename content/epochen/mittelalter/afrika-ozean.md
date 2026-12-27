@@ -1,7 +1,8 @@
 ---
 title: "Mit dem Monsun"
 slug: "afrika-ozean"
-status: entwurf
+status: veroeffentlicht
+erschienen: 2026-12-27T13:42:43+01:00
 summary: "Steinstädte an der Küste, chinesisches Porzellan in den Wänden und im Hinterland Mauern ohne Mörtel: wie das östliche und südliche Afrika am Indischen Ozean hing, und warum man das lange nicht wahrhaben wollte."
 topic: "afrika-ozean"
 edition: "lang"
@@ -160,11 +161,11 @@ Nun ins Landesinnere. Wo heute Südafrika, Botswana und Simbabwe aneinandergrenz
 
 In einem der Gräber auf dem Hügel kam in den 1930er Jahren eine Figur zum Vorschein, ein kleines Nashorn aus dünnem Goldblech, das einst einen Holzkern bedeckte. Dazu fanden sich Goldschmuck und Tausende Glasperlen. Die Perlen waren über den Ozean gekommen, aus Indien und anderen Gegenden Asiens. Das Elfenbein ging den umgekehrten Weg.
 
-Reichtum kam hier zuerst aus Rindern. Wer Vieh verleihen konnte, gewann Gefolgschaft. Der Fernhandel gab den Mächtigen dann Dinge, die niemand selbst herstellen konnte. Die räumliche Trennung von Herrschern und Beherrschten, oben und unten, ist im südlichen Afrika hier zum ersten Mal so deutlich zu sehen.
+Reichtum kam hier zuerst aus Rindern. Wer Vieh verleihen konnte, gewann Gefolgschaft. Der Fernhandel gab den Mächtigen dann Dinge, die niemand selbst herstellen konnte. Die räumliche Trennung von Herrschern und Beherrschten, oben und unten, ist im südlichen Afrika hier so früh und deutlich zu sehen wie kaum irgendwo sonst.
 
 Schriftliches gibt es von dort nicht. Was wir über Glauben und Rang dieser Menschen vermuten, stammt aus Gräbern, Hausgrundrissen und dem Vergleich mit Bräuchen, die viel später bei Shona und Venda beschrieben wurden. Solche Vergleiche sind nützlich und gefährlich, denn sie setzen voraus, dass sich über Jahrhunderte wenig geändert hat.
 
-Die Geschichte seiner Entdeckung gehört dazu. Die Universität Pretoria grub seit den 1930er Jahren, doch unter der Apartheid erfuhr die Öffentlichkeit wenig von einem afrikanischen Staat, der Jahrhunderte vor der Ankunft der ersten Weißen bestanden hatte. Sie passte nicht zur Behauptung, das Land sei damals leer gewesen.
+Die Geschichte seiner Entdeckung gehört dazu. Die Universität Pretoria grub seit den 1930er Jahren, doch ihre Funde wurden lange kaum bekannt gemacht und erst nach 1994 einem breiten Publikum vorgestellt. Ein afrikanischer Staat, Jahrhunderte vor der Ankunft der ersten Weißen, passte jedenfalls schlecht zur Behauptung der Apartheid, das Land sei damals leer gewesen.
 
 Um 1300 verlor Mapungubwe seine Stellung. Lange nannte man eine Klimaverschlechterung und die Verlagerung der Goldwege nach Norden. Der Archäologe Shadreck Chirikure und andere bezweifeln inzwischen den raschen Niedergang und auch die Vorstellung, Groß-Simbabwe sei einfach sein Nachfolger gewesen. An mehreren Orten bildeten sich offenbar gleichzeitig Zentren.
 
@@ -172,7 +173,7 @@ Um 1300 verlor Mapungubwe seine Stellung. Lange nannte man eine Klimaverschlecht
 
 Groß-Simbabwe liegt auf dem Hochland, etwa 500 Kilometer von der Küste entfernt. Der Name bedeutet in der Sprache der Shona wohl große Steinhäuser oder ehrwürdige Häuser. Zwischen dem 11. und dem 15. Jahrhundert, mit dem Höhepunkt im 14., wuchs hier eine Stadt.
 
-Auf einem Granithügel fügen sich Mauern zwischen die Felsen. Darunter im Tal steht die Große Umfriedung: eine Ringmauer von rund 250 Metern Länge, stellenweise etwa zehn Meter hoch und am Fuß fünf Meter dick. Rund eine Million Steine, so die übliche Schätzung, sind ohne Mörtel aufeinandergesetzt. Innen steht ein massiver kegelförmiger Turm ohne Tür und ohne Hohlraum.
+Auf einem Granithügel fügen sich Mauern zwischen die Felsen. Darunter im Tal steht die Große Umfriedung: eine Ringmauer von rund 250 Metern Länge, stellenweise etwa zehn Meter hoch und am Fuß mehr als fünf Meter dick. Rund eine Million Steine, so die übliche Schätzung, sind ohne Mörtel aufeinandergesetzt. Innen steht ein massiver kegelförmiger Turm ohne Tür und ohne Hohlraum.
 
 ![Im Inneren einer hohen, gebogenen Steinmauer steht ein kegelförmiger Turm, davor Reste niedrigerer Mauern und Bäume.](/bilder/afrika-ozean-simbabwe.jpg "In der Großen Umfriedung von Groß-Simbabwe: links der massive Kegelturm, dahinter die Ringmauer. Foto von 1997. | Foto: Jan Derk, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Great-Zimbabwe-2.jpg), gemeinfrei.")
 
@@ -198,13 +199,13 @@ Zu Beginn des 15. Jahrhunderts schickte der Ming-Kaiser Yongle gewaltige Flotten
 
 Die Besuche blieben eine Episode. Nach 1433 stellte China die großen Fahrten ein. Mehr darüber steht in [China und die Welt](/artikel/china-und-die-welt/).
 
-Die Giraffe aus Malindi wurde am Hof gemalt, das Bild ist erhalten. Ein Wärter führt das Tier am Strick, daneben steht ein Lobgedicht auf den Kaiser. Für die Chinesen war die Küste Afrikas ein fernes Ende der Welt, dessen Gaben bewiesen, wie weit der Glanz des Thrones reichte. Was die Gesandten aus Malindi über Peking dachten, hat niemand festgehalten.
+Gemalt wurde am Hof die erste Giraffe, die aus Bengalen, und das Bild ist erhalten. Ein Wärter führt das Tier am Strick, daneben steht ein Lobgedicht auf den Kaiser. Für die Chinesen war die Küste Afrikas ein fernes Ende der Welt, dessen Gaben bewiesen, wie weit der Glanz des Thrones reichte. Was die Gesandten aus Malindi über Peking dachten, hat niemand festgehalten.
 
 Die übliche Verbindung nach Asien führte ohnehin nicht über Kaiserflotten. Sie führte über Aden, Hormus und die Häfen Gujarats, über Kaufleute, die auf eigene Rechnung fuhren. Indische Baumwollstoffe waren das wichtigste Gut, das die Küste einführte und ins Hinterland weiterreichte. Muslime, Hindus und Jains handelten in diesem Ozean, ohne dass eine Macht ihn beherrschte. Krieg und Seeraub gab es, aber keinen Staat, der jedem Schiff einen Pass abverlangte. Das sollte sich ändern.
 
 ## Die Kanonen
 
-1498 umrundete Vasco da Gama die Südspitze Afrikas und segelte die Küste hinauf. Seine Leute fanden Häfen mit Steinhäusern, Lotsen, die den Weg nach Indien kannten, und Kaufleute, die ihre Waren armselig fanden. In Malindi, das mit Mombasa verfeindet war, fanden sie Verbündete und einen Lotsen.
+1498 umrundete Vasco da Gama die Südspitze Afrikas und segelte die Küste hinauf. Seine Leute fanden Häfen mit Steinhäusern, Lotsen, die den Weg nach Indien kannten. In Malindi, das mit Mombasa verfeindet war, fanden sie Verbündete und einen Lotsen.
 
 Die Portugiesen wollten den Handel nicht teilen, sondern beherrschen. 1505 landete Francisco de Almeida mit etwa 500 Mann vor Kilwa. Die Stadt wurde genommen und geplündert, ein Fort errichtet, ein genehmer Herrscher eingesetzt. Wenige Wochen später traf es Mombasa, das sich heftig wehrte und in Brand gesteckt wurde.
 
@@ -254,8 +255,7 @@ Wie zur gleichen Zeit am anderen Ende des Kontinents Kamele taten, was hier die 
 
 # Prüfpunkte
 
-- Stummer Handel, Goldwäscherei, Wagadu-Sage, Lehmmoscheen, Liyongo, Bergbau auf dem Hochland: aus dem Gedächtnis, noch gegenzulesen.
+- Nur aus allgemeiner Kenntnis, ohne eigenen Beleg: stummer Handel, Goldwäscherei, Wagadu-Sage, Lehmmoscheen, Liyongo, Bergbau auf dem Hochland.
 - Die Fachliteratur ist nicht im Volltext gelesen; geprüft wurde über Suchauszüge und Allgemeinwissen.
-- Aus dem Gedächtnis und noch gegenzulesen: Ibn Battutas Anekdote, Rhapta, Shanga, Madagaskar, Maße der Großen Umfriedung, Mauch und die Forschungsgeschichte, Garlake, Giraffen 1414 und 1415, Fort Jesus, Bibliografie-Angaben.
+- Am 27. Dezember 2026 nur teilweise belegt, sonst aus allgemeiner Kenntnis: Ibn Battutas Anekdote, Rhapta, Shanga, Madagaskar, Maße der Großen Umfriedung, Mauch und die Forschungsgeschichte, Garlake, Giraffen 1414 und 1415, Fort Jesus, Bibliografie-Angaben.
 - Die Datierung von Husuni Kubwa ist umstritten.
-- Karte fehlt.

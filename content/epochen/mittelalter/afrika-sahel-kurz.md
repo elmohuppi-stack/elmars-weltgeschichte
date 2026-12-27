@@ -1,7 +1,8 @@
 ---
 title: "Gold, Salz und Gelehrte: Die Reiche am Ufer der Wüste"
 slug: "afrika-sahel-kurz"
-status: entwurf
+status: veroeffentlicht
+erschienen: 2026-12-27T13:42:43+01:00
 summary: "Ein König mit so viel Gold, dass in Kairo der Preis nachgab: wie Reiche am Rand der Sahara an Wegen reich wurden, die sie nicht selbst gingen."
 topic: "afrika-sahel"
 edition: "kurz"
