@@ -300,6 +300,8 @@ export const KULTUREN: Reihe[] = [
   },
   {
     slug: 'afrika', titel: 'Afrika', leittitel: 'Viele Welten, eigene Wege',
+    zeit: 'von den ersten Menschen bis heute', von: -200000,
+    region: 'Afrika', bild: '/bilder/afrika-sahel-katalanischer-atlas.jpg', ausschnitt: '50% 35%',
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Welche Reiche und Gesellschaften Afrika hervorbrachte, was Menschenhandel und Eroberung anrichteten und warum die Wege heute so verschieden sind.',
     gruppen: [
