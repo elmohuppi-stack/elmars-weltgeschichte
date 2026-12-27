@@ -174,13 +174,13 @@ Läuft der Build ohne Fehler durch, klappt er in der Regel auch auf dem Server. 
 
 Artikel mit Aufnahme spielen eine KI-Stimme ab, die übrigen liest die Stimme des Geräts vor. In beiden Fällen wird der gerade gelesene Absatz farblich markiert, und es lässt sich ab jedem Kapitel beginnen; die Steuerung bleibt am unteren Rand sichtbar (`site/src/komponenten/Vorlesen.astro`).
 
-Die Stimme ist „Ryan“ von Qwen3-TTS (0.6B). Einzelne Artikel haben zusätzlich die „Erzählerin“ (Qwen3-TTS 1.7B, eigens entworfene deutsche Stimme); dort lässt sich im Player zwischen den Aufnahmen und der Stimme des Geräts wählen. Aufnahmen werden ohne laufende Kosten auf Elmars Server erzeugt, in einem Container, der nur für die Aufträge läuft (höchstens 4 Kerne und 8 GB RAM). Gestartet wird auf Elmars Rechner, nicht beim Deploy, und nur auf seinen Auftrag:
+Die Stimme ist die „Erzählerin“ (Qwen3-TTS 1.7B, eigens entworfene deutsche Stimme); ältere Aufnahmen mit „Ryan“ (0.6B) bleiben daneben wählbar. Bei jedem Artikel mit Aufnahme lässt sich im Player zwischen den Aufnahmen und der Stimme des Geräts wählen. Aufnahmen werden ohne laufende Kosten auf Elmars Server erzeugt, in einem Container, der nur für die Aufträge läuft (höchstens 4 Kerne und 8 GB RAM). Gestartet wird auf Elmars Rechner, nicht beim Deploy, und nur auf seinen Auftrag:
 
 ```bash
 cd site && npm run vertonen -- --plan     # was fehlt
 cd site && npm run vertonen               # alles Fehlende beauftragen (oder: -- <slug>)
 cd site && npm run vertonen -- --holen    # fertige Aufnahmen eintragen, Stand anzeigen
-cd site && npm run vertonen -- --stimme=erzaehlerin <slug>   # weitere Stimme zur Auswahl
+cd site && npm run vertonen -- --stimme=ryan <slug>   # andere Stimme
 ```
 
 1. Beauftragt werden veröffentlichte Artikel ohne aktuelle Aufnahme. Ein Artikel braucht grob eine bis zwei Stunden; der Server rechnet auch weiter, wenn der Rechner aus ist. Nach einem Neustart des Servers `npm run vertonen` erneut ausführen.

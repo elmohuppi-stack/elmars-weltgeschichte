@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 /**
- * Vertont veröffentlichte Artikel mit Qwen3-TTS auf dem eigenen Server, normalerweise mit der Stimme „Ryan“.
+ * Vertont veröffentlichte Artikel mit Qwen3-TTS auf dem eigenen Server, normalerweise mit der Stimme „Erzählerin“.
  *
  *   npm run vertonen                  Aufträge für alle Artikel ohne aktuelle Aufnahme starten
  *   npm run vertonen -- <slug> …      nur für diese
- *   npm run vertonen -- --stimme=erzaehlerin <slug> …   weitere Stimme zur Auswahl
+ *   npm run vertonen -- --stimme=ryan <slug> …   andere Stimme
  *   npm run vertonen -- --holen       fertige Aufnahmen in audio.json eintragen, Stand anzeigen
  *   npm run vertonen -- --plan        zeigt nur, was zu tun wäre
  *
@@ -15,7 +15,7 @@
  */
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { globSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { globSync, mkdirSync, readFileSync, rmSync, utimesSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
 import { adresse } from '../src/lib/adresse.ts';
@@ -23,7 +23,7 @@ import { sprechtext, textKennung } from '../src/lib/sprechtext.ts';
 import { zahlenSprechen } from '../src/lib/zahlen.ts';
 import { absatzZeiten } from './tts/absatzzeiten.mjs';
 
-const STANDARD = 'ryan';
+const STANDARD = 'erzaehlerin';
 const SERVER = 'elmarhepp';
 const BASIS = '/srv/weltgeschichte-tts';
 const ZIEL = '/var/www/weltgeschichte-audio'; // neben dem Checkout: fremde Dateien darin würden den Deploy sperren
@@ -44,11 +44,11 @@ const aussprache = Object.entries(JSON.parse(readFileSync(join(SITE, 'aussprache
 const liste = JSON.parse(readFileSync(LISTE, 'utf8'));
 
 if (!(STIMME in JSON.parse(readFileSync(join(SITE, 'src', 'daten', 'stimmen.json'), 'utf8')))) throw new Error(`Unbekannte Stimme "${STIMME}"`);
-if (STIMME !== STANDARD && !gewuenscht.length) throw new Error('Weitere Stimmen nur für ausdrücklich genannte Artikel');
 
 /** Die Aufnahme steht unter dem slug, weitere Stimmen darin unter `weitere`. */
 const aufnahmen = (slug) => (liste[slug] ? [liste[slug], ...(liste[slug].weitere ?? [])] : []);
-const auftragsname = (slug) => (STIMME === STANDARD ? slug : `${slug}@${STIMME}`);
+// Aufträge für Ryan, die erste Stimme, heißen nur wie der Artikel.
+const auftragsname = (slug) => (STIMME === 'ryan' ? slug : `${slug}@${STIMME}`);
 
 const sprich = (text) => aussprache.reduce((t, [von, nach]) => t.replaceAll(von, nach), text);
 
@@ -135,15 +135,16 @@ function eintragen() {
   rsync(`${SERVER}:${BASIS}/fertig/`, `${ordner}/`);
   let neu = 0;
   for (const datei of globSync('*.json', { cwd: ordner })) {
-    const [slug, stimme] = datei.slice(0, -5).split('@');
+    const slug = datei.slice(0, -5).split('@')[0];
     const eintrag = JSON.parse(readFileSync(join(ordner, datei), 'utf8'));
     if (aufnahmen(slug).some((e) => e.datei === eintrag.datei)) continue;
-    const weitere = liste[slug]?.weitere ?? [];
-    if (!stimme) liste[slug] = weitere.length ? { ...eintrag, weitere } : eintrag;
-    else if (liste[slug]) liste[slug].weitere = [...weitere.filter((e) => e.stimme !== stimme), eintrag];
-    else { console.log(`– ${slug}: ${stimme} wartet auf die erste Aufnahme`); continue; }
+    // Je Stimme eine Aufnahme: die erste steht direkt unter dem slug, weitere darin unter `weitere`.
+    const { weitere: _, ...erste } = liste[slug] ?? eintrag;
+    const [kopf, ...rest] = erste.stimme === eintrag.stimme ? [eintrag, ...aufnahmen(slug).slice(1)]
+      : [erste, ...aufnahmen(slug).slice(1).filter((e) => e.stimme !== eintrag.stimme), ...(liste[slug] ? [eintrag] : [])];
+    liste[slug] = rest.length ? { ...kopf, weitere: rest } : kopf;
     neu++;
-    console.log(`✓ ${slug}${stimme ? ` (${stimme})` : ''}: ${Math.round(eintrag.sekunden / 60)} min`);
+    console.log(`✓ ${slug} (${eintrag.stimme}): ${Math.round(eintrag.sekunden / 60)} min`);
   }
   absaetzeNachtragen();
   const json = JSON.stringify(Object.fromEntries(Object.entries(liste).sort(([x], [y]) => x.localeCompare(y))), null, 2);
@@ -160,16 +161,24 @@ if (holen) {
 
 const offen = artikelListe();
 const auftraege = offen.map((a) => ({ slug: a.slug, stimme: STIMME, titel: a.titel, kennung: textKennung(a.titel, a.body), teile: stuecke(sprechtext(a.titel, a.body)) }));
+const zeichen = (a) => a.teile.reduce((n, t) => n + t.soll.length, 0);
+auftraege.sort((x, y) => zeichen(x) - zeichen(y)); // Kurzes zuerst, damit früh viel zu hören ist
 if (nurPlan || !auftraege.length) {
   console.log(auftraege.length ? 'Zu vertonen:' : 'Nichts zu vertonen.');
-  for (const a of auftraege) console.log(`  ${a.slug} (${a.teile.reduce((n, t) => n + t.soll.length, 0)} Zeichen)`);
+  for (const a of auftraege) console.log(`  ${a.slug} (${zeichen(a)} Zeichen)`);
   process.exit();
 }
 
 const ordner = join(LAGER, 'auftraege');
 rmSync(ordner, { recursive: true, force: true });
 mkdirSync(ordner, { recursive: true });
-for (const a of auftraege) writeFileSync(join(ordner, `${auftragsname(a.slug)}.json`), JSON.stringify(a));
+// Der Server arbeitet nach Änderungszeit ab, rsync übernimmt sie: eine Sekunde je Platz in der Liste.
+const jetzt = Math.floor(Date.now() / 1000);
+auftraege.forEach((a, i) => {
+  const datei = join(ordner, `${auftragsname(a.slug)}.json`);
+  writeFileSync(datei, JSON.stringify(a));
+  utimesSync(datei, jetzt + i, jetzt + i);
+});
 ssh(`mkdir -p ${BASIS}/auftraege ${BASIS}/fehler ${BASIS}/bau ${BASIS}/stimmen ${ZIEL}; rm -f ${auftraege.map((a) => `${BASIS}/fehler/${auftragsname(a.slug)}.txt`).join(' ')}`);
 rsync(join(SITE, 'scripts', 'tts', 'Dockerfile'), `${SERVER}:${BASIS}/bau/`);
 rsync(join(SITE, 'scripts', 'tts', 'arbeiter.py'), `${SERVER}:${BASIS}/`);
