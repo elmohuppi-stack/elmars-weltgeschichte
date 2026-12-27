@@ -181,7 +181,7 @@ Für die Vertriebenen war das kein Glück, sondern Verlust der Heimat. Aber es g
 
 Aus diesem Gegensatz haben Historiker wie Eric Jones und zuletzt Walter Scheidel eine große These gebaut: Europa habe davon profitiert, dass nach dem Untergang Roms kein Reich den Kontinent mehr einigen konnte. Scheidels Buch heißt bezeichnenderweise „Escape from Rome“, die Flucht vor Rom.
 
-Die These ist nicht unumstritten, und der stärkste Einwand kommt aus China selbst. Unter der Dynastie der Song, etwa zwischen 960 und 1279, war das Land zentral regiert und dabei erstaunlich erfinderisch: Papiergeld, Buchdruck mit beweglichen Lettern, Schießpulverwaffen, der Kompass auf See. Eine Zentrale kann also durchaus Neues hervorbringen. Auch die spätere [Geschichte Chinas](/artikel/geschichte-chinas/) ist keineswegs nur Erstarrung.
+Die These ist nicht unumstritten, und der stärkste Einwand kommt aus China selbst. Unter der Dynastie der Song, etwa zwischen 960 und 1279, war das Land zentral regiert und dabei erstaunlich erfinderisch: Papiergeld, Buchdruck mit beweglichen Lettern, Schießpulverwaffen, der Kompass auf See. Eine Zentrale kann also durchaus Neues hervorbringen. Auch die spätere [Geschichte Chinas](/artikel/china/) ist keineswegs nur Erstarrung.
 
 Die Antwort darauf lautet: Eine gute Zentrale kann Großes leisten, solange sie gut ist. Das Problem beginnt, wenn sie sich irrt oder ihre Meinung ändert. Dann fehlt der Ausweg. In Europa konnte ein Herrscher die Seefahrt vernachlässigen, die Juden vertreiben oder die Drucker knebeln, und er tat es oft. Aber jedes Mal profitierte irgendwo ein Nachbar, und das sprach sich herum. Europa war nicht klüger regiert. Es war so regiert, dass Dummheit Konkurrenz hatte.
 

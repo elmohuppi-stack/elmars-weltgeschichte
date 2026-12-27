@@ -237,7 +237,7 @@ Zugleich verschleppte er Handwerker in seine Hauptstadt, die dort Kuppeln mit bl
 
 Am östlichsten Rand lebten Muslime unter Herrschern, die nie einer von ihnen war. Seit der Tang-Zeit kamen arabische und persische Kaufleute in die Häfen Südchinas. In Quanzhou stehen noch Reste einer Moschee und Grabsteine mit arabischen Inschriften. Unter den Mongolenkaisern dienten viele Muslime aus Zentralasien als Verwalter, Astronomen und Ärzte. Aus den Nachkommen der Händler und Beamten entstanden Gemeinschaften, die Chinesisch sprachen und chinesisch bauten und doch ihre Speisegebote hielten, die Vorfahren der heutigen Hui.
 
-Aus einer solchen Familie stammte Zheng He, ein Eunuch am Hof der Ming, der zwischen 1405 und 1433 große Flotten bis nach Arabien und Ostafrika führte. Er handelte im Namen eines chinesischen Kaisers, nicht eines Glaubens, und opferte unterwegs auch in buddhistischen Tempeln. Mehr darüber steht in der [Geschichte Chinas](/artikel/geschichte-chinas/).
+Aus einer solchen Familie stammte Zheng He, ein Eunuch am Hof der Ming, der zwischen 1405 und 1433 große Flotten bis nach Arabien und Ostafrika führte. Er handelte im Namen eines chinesischen Kaisers, nicht eines Glaubens, und opferte unterwegs auch in buddhistischen Tempeln. Mehr darüber steht in der [Geschichte Chinas](/artikel/china/).
 
 ## Der Dichter von Konya
 
