@@ -21,6 +21,18 @@ const KARTEN = {
     gebiete: [['Sumer', 44.1, 30.6], ['Akkad', 43.5, 33.0], ['Elam', 49.6, 31.6]],
     meere: [['Persischer Golf', 49.6, 28.9], ['Euphrat', 39.0, 35.4], ['Tigris', 44.4, 35.0]],
   },
+  perser: {
+    datei: 'perser-orte-karte.svg', titel: 'Orte des Perserreichs vom Mittelmeer bis Iran',
+    mitte: [44, 33], parallelen: [28, 40], mass: 900, ursprung: [360, 265], ausschnitt: [0, 5, 90, 55],
+    staedte: [
+      ['Persepolis', 52.89, 29.93, 'start', 9, 14, 'haupt'], ['Pasargadae', 53.17, 30.2, 'start', 9, -6], ['Susa', 48.25, 32.19, 'start', 4, 22],
+      ['Ekbatana', 48.52, 34.8, 'start', 9, -6], ['Bisotun', 47.44, 34.39, 'end', -9, -6], ['Babylon', 44.42, 32.54, 'end', 4, -11],
+      ['Sardes', 28.04, 38.49, 'start', 8, -6], ['Athen', 23.72, 37.98, 'end', -8, 8], ['Memphis', 31.25, 29.85, 'start', 8, 6],
+      ['Elephantine', 32.89, 24.08, 'start', 8, 6], ['Jerusalem', 35.21, 31.77, 'start', 8, 6],
+    ],
+    gebiete: [['Lydien', 29.6, 36.9], ['Persis', 52, 27.8], ['Medien', 50.5, 36], ['Ägypten', 29, 26.5], ['Baktrien', 62, 37]],
+    meere: [['Mittelmeer', 26, 33.8], ['Persischer Golf', 51.5, 26.3], ['Schwarzes Meer', 35, 43.2]],
+  },
 };
 
 // Flüsse werden als Linien gezeichnet und blau statt rot gefärbt.
