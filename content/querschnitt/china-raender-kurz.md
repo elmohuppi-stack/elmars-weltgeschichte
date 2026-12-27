@@ -44,7 +44,7 @@ Die Insel regiert sich selbst, mit freien Wahlen und eigener Armee. Die meisten 
 
 Peking antwortet von oben: Alle gehören dazu, unter Führung der Partei. An den Rändern hört man andere Antworten, und sie zählen wenig. Dazu kommen Dutzende Millionen Menschen chinesischer Herkunft im Ausland. Sie sind meist Bürger ihrer Länder. Herkunft ist keine Staatsangehörigkeit.
 
-Wie sich die Qing ein Reich [aus vielen Völkern](/artikel/china-raender/#kapitel-4) schufen und was [Taiwan](/artikel/china-raender/#kapitel-12) vom Festland trennt, erzählt [der ganze Artikel](/artikel/china-raender/).
+Wie sich die Qing ein Reich [aus vielen Völkern](/artikel/china-raender/#kapitel-4) schufen und was [Taiwan](/artikel/china-raender/#kapitel-11) vom Festland trennt, erzählt [der ganze Artikel](/artikel/china-raender/).
 
 # Quellen und weiterführende Literatur
 
