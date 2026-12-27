@@ -44,6 +44,17 @@ const KARTEN = {
     gebiete: [['Hethiter', 32.5, 38.8], ['Mitanni', 40.5, 36.8], ['Ägypten', 29.5, 29.3], ['Zypern', 33.2, 35.0]],
     meere: [['Mittelmeer', 27, 33.5], ['Schwarzes Meer', 34, 43]],
   },
+  sassaniden: {
+    datei: 'sassaniden-grenze-karte.svg', titel: 'Städte und Festungen zwischen Rom und Persien',
+    mitte: [42, 35], parallelen: [28, 40], mass: 1500, ursprung: [360, 265], ausschnitt: [15, 15, 70, 50],
+    staedte: [
+      ['Ktesiphon', 44.58, 33.09, 'start', 9, 6, 'haupt'], ['Nisibis', 41.22, 37.07, 'start', 9, 6], ['Edessa', 38.79, 37.16, 'end', -8, -4],
+      ['Antiochia', 36.16, 36.2, 'end', -8, 8], ['Palmyra', 38.28, 34.55, 'end', -8, 4], ['Jerusalem', 35.21, 31.77, 'end', -8, 8],
+      ['Konstantinopel', 28.98, 41.01, 'start', 6, -9], ['Alexandria', 29.9, 31.2, 'start', -38, 22], ['Ninive', 43.15, 36.36, 'start', 9, 8],
+    ],
+    gebiete: [['Armenien', 44.2, 40.2], ['Iran', 52, 33], ['Ägypten', 30, 28], ['Arabien', 41, 27]],
+    meere: [['Mittelmeer', 28, 34], ['Schwarzes Meer', 34, 43], ['Persischer Golf', 50.5, 27.5]],
+  },
 };
 
 // Flüsse werden als Linien gezeichnet und blau statt rot gefärbt.
