@@ -63,8 +63,8 @@ const aktuell = (href: string) => Astro.url.pathname.startsWith(href) && (href !
           <span></span>
         </button>
         <button type="button" class="eintrag" id="breite">
-          <svg class="auf" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6M19 5v14" /></svg>
-          <svg class="zu" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6M5 5v14" /></svg>
+          <svg class="auf" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6M5 5v14" /></svg>
+          <svg class="zu" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6M19 5v14" /></svg>
           <span>Einklappen</span>
         </button>
       </div>
@@ -117,7 +117,7 @@ const aktuell = (href: string) => Astro.url.pathname.startsWith(href) && (href !
       });
       breiteZeigen();
 
-      // Am Handy schiebt sich das Menü von rechts ein.
+      // Am Handy schiebt sich das Menü von links ein.
       const menue = document.querySelector<HTMLElement>('#menue')!;
       const menueknopf = document.querySelector<HTMLButtonElement>('.menueknopf')!;
       const abdunkeln = document.querySelector<HTMLElement>('.abdunkeln')!;

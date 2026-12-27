@@ -5,7 +5,7 @@
   color-scheme: light dark;
   /* Oben steht nichts Festes mehr; die Variable bleibt für alles, was beim Scrollen oben klebt. */
   --kopfhoehe: 0px;
-  /* Platz, den die Seitenleiste rechts belegt */
+  /* Platz, den die Seitenleiste links belegt */
   --menue: 4.5rem;
   --grund: light-dark(#ffffff, #13171a);
   --text: light-dark(#1a2024, #e4e8ea);
@@ -30,7 +30,7 @@
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { scroll-padding-top: calc(var(--kopfhoehe) + 1.5rem); }
-body { margin: 0; padding-right: var(--menue); background: var(--grund); color: var(--text); font: 400 1rem/1.5 var(--schau); }
+body { margin: 0; padding-left: var(--menue); background: var(--grund); color: var(--text); font: 400 1rem/1.5 var(--schau); }
 a { color: inherit; text-decoration-color: var(--akzent); text-decoration-thickness: .08em; text-underline-offset: .2em; }
 a:hover { text-decoration-thickness: .16em; }
 :focus-visible { outline: 3px solid var(--akzent); outline-offset: 3px; }
@@ -45,7 +45,7 @@ ul, ol { padding: 0; list-style: none; margin: 0; }
 .sprung:focus { left: 1rem; top: 1rem; z-index: 30; background: var(--grund); padding: .5rem; }
 
 /* Seitenleiste: eingeklappt nur Symbole, ausgeklappt mit Namen */
-.menue { position: fixed; inset: 0 0 0 auto; z-index: 30; width: var(--menue); display: flex; flex-direction: column; gap: .25rem; padding: 1.1rem .6rem .75rem; background: var(--grund); border-left: 1px solid var(--linie); }
+.menue { position: fixed; inset: 0 auto 0 0; z-index: 30; width: var(--menue); display: flex; flex-direction: column; gap: .25rem; padding: 1.1rem .6rem .75rem; background: var(--grund); border-right: 1px solid var(--linie); }
 .menue .name { text-decoration: none; text-align: center; margin-bottom: 1rem; }
 .menue nav { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: .25rem; }
 .werkzeuge { display: flex; flex-direction: column; gap: .25rem; border-top: 1px solid var(--linie); padding-top: .5rem; }
@@ -68,8 +68,8 @@ ul, ol { padding: 0; list-style: none; margin: 0; }
 }
 /* Schmales Fenster: ausgeklappt legt sich das Menü über den Text, statt ihn zu quetschen */
 @media (min-width: 52.01rem) and (max-width: 68rem) {
-  :root[data-menue="offen"] body { padding-right: 4.5rem; }
-  :root[data-menue="offen"] .menue { box-shadow: -6px 0 20px rgb(0 0 0 / .18); }
+  :root[data-menue="offen"] body { padding-left: 4.5rem; }
+  :root[data-menue="offen"] .menue { box-shadow: 6px 0 20px rgb(0 0 0 / .18); }
 }
 .sonne, :root[data-thema="dark"] .mond, :root[data-thema="light"] .sonne { display: none; }
 :root[data-thema="dark"] .sonne, :root[data-thema="light"] .mond { display: block; }
@@ -156,7 +156,7 @@ figure { margin: 1.75rem 0; } figcaption { color: var(--leise); font-size: .92re
 .vorlesen .leiste button[hidden], .vorlesen .leiste audio[hidden], .ab-hier[hidden] { display: none; }
 .vorlesen button { font: 650 1rem/1.5 var(--schau); color: var(--text); background: var(--grund); border: 1px solid var(--leise); border-radius: 4px; padding: .5rem 1rem; cursor: pointer; }
 /* Steuerung: kompaktes Kästchen rechts unten, unter der Seitenleiste, neben dem Text */
-.vorlesen .leiste { position: fixed; bottom: 1rem; right: calc(var(--menue) + max(0px, (100% - var(--menue) - 70rem) / 2) + clamp(1.1rem, 4vw, 2.5rem)); width: 17rem; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .4rem; padding: .5rem .6rem; background: var(--grund); border: 1px solid var(--linie); border-top: 2px solid var(--akzent); border-radius: 8px; box-shadow: 0 4px 16px rgb(0 0 0 / .18); }
+.vorlesen .leiste { position: fixed; bottom: 1rem; right: calc(max(0px, (100% - var(--menue) - 70rem) / 2) + clamp(1.1rem, 4vw, 2.5rem)); width: 17rem; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .4rem; padding: .5rem .6rem; background: var(--grund); border: 1px solid var(--linie); border-top: 2px solid var(--akzent); border-radius: 8px; box-shadow: 0 4px 16px rgb(0 0 0 / .18); }
 .vorlesen .leiste[hidden] { display: none; }
 .vorlesen .leiste button { font-size: .85rem; padding: .25rem .7rem; }
 .vorlesen .leiste [data-vorlesen="kapitel"] { flex: 1 0 100%; min-width: 0; text-align: center; color: var(--leise); font-size: .8rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -187,12 +187,12 @@ mark { background: none; color: inherit; font-weight: 700; }
 @media (max-width: 52rem) {
   /* Schmal: keine Leiste am Rand. Oben steht „History“ und scrollt mit weg, das Menü liegt hinter einem Knopf. */
   :root { --menue: 0px; }
-  .handykopf { display: flex; align-items: center; min-height: 3.75rem; padding-inline: clamp(1.1rem, 4vw, 2.5rem); }
+  .handykopf { display: flex; align-items: center; min-height: 3.75rem; padding-inline: 4.25rem clamp(1.1rem, 4vw, 2.5rem); }
   .handykopf a { text-decoration: none; }
-  .menueknopf { position: fixed; top: .5rem; right: .75rem; z-index: 31; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; color: inherit; background: var(--grund); border: 1px solid var(--linie); border-radius: 50%; box-shadow: 0 2px 10px rgb(0 0 0 / .2); cursor: pointer; transition: transform .2s, visibility .2s; }
+  .menueknopf { position: fixed; top: .5rem; left: .75rem; z-index: 31; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; color: inherit; background: var(--grund); border: 1px solid var(--linie); border-radius: 50%; box-shadow: 0 2px 10px rgb(0 0 0 / .2); cursor: pointer; transition: transform .2s, visibility .2s; }
   .menueknopf.weg:not(:focus-visible, [aria-expanded="true"]) { transform: translateY(-5rem); visibility: hidden; }
   .abdunkeln { display: block; position: fixed; inset: 0; z-index: 29; background: rgb(0 0 0 / .4); }
-  .menue { width: min(17rem, 85vw); padding-top: 4rem; transform: translateX(100%); visibility: hidden; transition: transform .2s, visibility .2s; }
+  .menue { width: min(17rem, 85vw); padding-top: 4rem; transform: translateX(-100%); visibility: hidden; transition: transform .2s, visibility .2s; }
   .menue.da { transform: none; visibility: visible; }
   .menue .name { display: none; }
   .eintrag { justify-content: flex-start; padding-inline: .75rem; }
