@@ -12,7 +12,6 @@ const wege = [
   { href: '/umbrueche/', text: 'Umbrüche', symbol: '<path d="M6 21V4M6 5c4-2 7.5 2 13 0v8.5c-5.5 2-9-2-13 0"/>' },
   { href: '/zeitachse/', text: 'Zeitachse', symbol: '<path d="M2 12h20M6 9.8V5M13 14.2V19M19 9.8V7"/><circle cx="6" cy="12" r="2.2"/><circle cx="13" cy="12" r="2.2"/>' },
   { href: '/fragen/', text: 'Fragen', symbol: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/>' },
-  { href: '/schlagworte/', text: 'Schlagworte', symbol: '<path d="M3 12V4h8l10 10-7 7ZM7.5 8h.01"/>' },
   { href: '/qualitaet/', text: 'Qualität', symbol: '<path d="m3 6 1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17M11 6h10M11 12h10M11 18h6"/>' },
 ];
 const aktuell = (href: string) => Astro.url.pathname.startsWith(href) && (href !== '/' || Astro.url.pathname === '/') ? 'page' : undefined;

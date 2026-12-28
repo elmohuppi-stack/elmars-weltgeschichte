@@ -160,7 +160,7 @@ Die Website ist eine statische [Astro](https://astro.build)-Seite in `site/`. `n
 
 1. Astro liest alle Dateien aus `content/` und prüft die Metadaten (`site/src/content.config.ts`).
 2. `site/src/lib/artikel.ts` bildet die Themen, `site/src/lib/text.ts` entfernt interne Abschnitte und wandelt den Rest in HTML um.
-3. Die Vorlagen in `site/src/pages/` erzeugen Startseite, Epochen, Themen, Artikel, Verzeichnis und Schlagworte. Die Rubrik „Qualität“ (`/qualitaet/`) entsteht aus den Ergebnissen der Schnellprüfung in `protokolle/schnell/` (`site/src/lib/qualitaet.ts`).
+3. Die Vorlagen in `site/src/pages/` erzeugen Startseite, Epochen, Themen, Artikel und Schlagworte. Das Register aller Schlagworte steht auf der Suchseite (`/suche/`) und filtert sich beim Tippen. Die Rubrik „Qualität“ (`/qualitaet/`) entsteht aus den Ergebnissen der Schnellprüfung in `protokolle/schnell/` (`site/src/lib/qualitaet.ts`).
 4. Pagefind erstellt den Suchindex.
 
 Das Ergebnis liegt in `site/dist/` und wird nicht committet.

@@ -4,9 +4,11 @@ export default defineConfig({
   site: 'https://weltgeschichte.elmarhepp.de',
   devToolbar: { enabled: false },
   // Alte Lesezeichen: Das Verzeichnis ist in der Übersicht aufgegangen,
+  // die Schlagworte stehen auf der Suchseite,
   // „Menschheit“ und „Debatten“ (/geschichte-denken/) in der Rubrik „Umbrüche“.
   redirects: {
     '/verzeichnis': '/',
+    '/schlagworte': '/suche/',
     '/menschheit': '/umbrueche/',
     '/menschheit/menschwerden': '/umbrueche/menschwerden/',
     '/geschichte-denken': '/umbrueche/',
