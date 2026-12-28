@@ -364,7 +364,7 @@ Zur Volksabstimmung stand Ende März 1979 eine einzige Frage: Islamische Republi
 
 Heraus kam eine Ordnung, die es so nirgends gab. Unten wählt das Volk einen Präsidenten und ein Parlament. Darüber steht der Revolutionsführer, ein Rechtsgelehrter auf Lebenszeit. Er befehligt das Militär, entscheidet über Krieg und Frieden und ernennt den obersten Richter.
 
-Das Gelenk zwischen beiden Etagen ist der Wächterrat. Er hat zwölf Mitglieder. Sechs Geistliche ernennt der Führer selbst. Sechs Juristen wählt das Parlament, aber nur aus einer Liste des obersten Richters, den wiederum der Führer ernennt. Der Rat prüft jedes Gesetz auf Islam und Verfassung und kann es zurückweisen. Hier kehrt die Idee von 1907 wieder, diesmal mit Zähnen. Außerdem entscheidet er, wer bei Wahlen überhaupt antreten darf. So wird im Iran wirklich gewählt, und die Ergebnisse waren mehrmals eine Überraschung. Aber die Auswahl trifft vorher jemand, der dem Führer verpflichtet ist.
+[Das Gelenk zwischen beiden Etagen](/artikel/gottesstaaten/) ist der Wächterrat. Er hat zwölf Mitglieder. Sechs Geistliche ernennt der Führer selbst. Sechs Juristen wählt das Parlament, aber nur aus einer Liste des obersten Richters, den wiederum der Führer ernennt. Der Rat prüft jedes Gesetz auf Islam und Verfassung und kann es zurückweisen. Hier kehrt die Idee von 1907 wieder, diesmal mit Zähnen. Außerdem entscheidet er, wer bei Wahlen überhaupt antreten darf. So wird im Iran wirklich gewählt, und die Ergebnisse waren mehrmals eine Überraschung. Aber die Auswahl trifft vorher jemand, der dem Führer verpflichtet ist.
 
 | Amt | Wer bestimmt es? | Was kann es? |
 | --- | --- | --- |

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 800" width="720" height="800">
+<title>Die Wahl des Dogen von Venedig seit 1268 in zehn Runden aus Los und Wahl</title>
+<!-- Nach Mowbray und Gollmann, Electing the Doge of Venice, 2007 -->
+<style>
+.grund{fill:#fff}.los{fill:#f6ece9;stroke:#9a3324;stroke-width:2}.wahl{fill:#e6eef2;stroke:#3f6478;stroke-width:2}.start{fill:#fff;stroke:#566068;stroke-width:2}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:20px}
+.zahl{font-size:26px;font-weight:700}.gross{font-size:24px;font-weight:700}.tag{font-style:italic}.klein{font-size:19px;font-style:italic}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.los{fill:#3a241f;stroke:#c4604e}.wahl{fill:#1d2c34;stroke:#7fa8bd}.start{fill:#1e2428;stroke:#9aa5ac}text{fill:#e4e8ea}.pfeil{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="800"/>
+<text class="gross" x="360" y="34" text-anchor="middle">Die Dogenwahl seit 1268</text>
+<rect class="start" x="70" y="56" width="580" height="48" rx="8"/><text x="360" y="87" text-anchor="middle">Großer Rat: alle Mitglieder ab 30 Jahren</text>
+<path class="pfeil" marker-end="url(#s)" d="M360 104v11"/>
+<rect class="los" x="70" y="118" width="580" height="48" rx="8"/><text class="zahl" x="122" y="151" text-anchor="middle">30</text><text x="180" y="149">Männer werden aus ihnen ausgelost</text><text class="tag" x="634" y="149" text-anchor="end">Los</text>
+<path class="pfeil" marker-end="url(#s)" d="M360 166v11"/>
+<rect class="los" x="70" y="180" width="580" height="48" rx="8"/><text class="zahl" x="122" y="213" text-anchor="middle">9</text><text x="180" y="211">bleiben durch Los übrig</text><text class="tag" x="634" y="211" text-anchor="end">Los</text>
+<path class="pfeil" marker-end="url(#s)" d="M360 228v11"/>
+<rect class="wahl" x="70" y="242" width="580" height="48" rx="8"/><text class="zahl" x="122" y="275" text-anchor="middle">40</text><text x="180" y="273">wählen die neun, je mit 7 Stimmen</text><text class="tag" x="634" y="273" text-anchor="end">Wahl</text>
+<path class="pfeil" marker-end="url(#s)" d="M360 290v11"/>
+<rect class="los" x="70" y="304" width="580" height="48" rx="8"/><text class="zahl" x="122" y="337" text-anchor="middle">12</text><text x="180" y="335">bleiben durch Los übrig</text><text class="tag" x="634" y="335" text-anchor="end">Los</text>
+<path class="pfeil" marker-end="url(#s)" d="M360 352v11"/>
+<rect class="wahl" x="70" y="366" width="580" height="48" rx="8"/><text class="zahl" x="122" y="399" text-anchor="middle">25</text><text x="180" y="397">wählen die zwölf</text><text class="tag" x="634" y="397" text-anchor="end">Wahl</text>
+<path class="pfeil" marker-end="url(#s)" d="M360 414v11"/>
+<rect class="los" x="70" y="428" width="580" height="48" rx="8"/><text class="zahl" x="122" y="461" text-anchor="middle">9</text><text x="180" y="459">bleiben durch Los übrig</text><text class="tag" x="634" y="459" text-anchor="end">Los</text>
+<path class="pfeil" marker-end="url(#s)" d="M360 476v11"/>
+<rect class="wahl" x="70" y="490" width="580" height="48" rx="8"/><text class="zahl" x="122" y="523" text-anchor="middle">45</text><text x="180" y="521">wählen die neun</text><text class="tag" x="634" y="521" text-anchor="end">Wahl</text>
+<path class="pfeil" marker-end="url(#s)" d="M360 538v11"/>
+<rect class="los" x="70" y="552" width="580" height="48" rx="8"/><text class="zahl" x="122" y="585" text-anchor="middle">11</text><text x="180" y="583">bleiben durch Los übrig</text><text class="tag" x="634" y="583" text-anchor="end">Los</text>
+<path class="pfeil" marker-end="url(#s)" d="M360 600v11"/>
+<rect class="wahl" x="70" y="614" width="580" height="48" rx="8"/><text class="zahl" x="122" y="647" text-anchor="middle">41</text><text x="180" y="645">wählen die elf</text><text class="tag" x="634" y="645" text-anchor="end">Wahl</text>
+<path class="pfeil" marker-end="url(#s)" d="M360 662v11"/>
+<rect class="start" x="70" y="676" width="580" height="72" rx="8"/><text class="gross" x="360" y="708" text-anchor="middle">Der Doge</text><text x="360" y="736" text-anchor="middle">braucht mindestens 25 der 41 Stimmen</text>
+<text class="klein" x="360" y="780" text-anchor="middle">In keinem Kreis durften zwei Männer einer Familie sitzen.</text>
+</svg>

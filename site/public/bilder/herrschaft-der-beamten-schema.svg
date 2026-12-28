@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500">
+<title>Wer wurde geprüft? China und Preußen im Vergleich</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.frei{fill:#fff;stroke:#566068;stroke-width:2;stroke-dasharray:7 6}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{font-size:21px;font-weight:700}.land{font-size:23px;font-weight:700;fill:#9a3324}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}.frei{fill:#13171a;stroke:#9aa5ac}text{fill:#e4e8ea}.land{fill:#f0957f}}
+</style>
+<rect class="grund" width="720" height="500"/>
+<text class="land" x="180" y="34" text-anchor="middle">China</text>
+<text class="land" x="540" y="34" text-anchor="middle">Preußen</text>
+<rect class="frei" x="10" y="52" width="340" height="104" rx="6"/>
+<text class="name" x="180" y="84" text-anchor="middle">Kaiser</text>
+<text x="180" y="114" text-anchor="middle">ohne Examen;</text>
+<text x="180" y="140" text-anchor="middle">entscheidet auch über Quoten</text>
+<rect class="frei" x="370" y="52" width="340" height="104" rx="6"/>
+<text class="name" x="540" y="84" text-anchor="middle">König</text>
+<text x="540" y="114" text-anchor="middle">ohne Examen;</text>
+<text x="540" y="140" text-anchor="middle">beruft und befördert Beamte</text>
+<rect class="kasten" x="10" y="198" width="340" height="130" rx="6"/>
+<text class="name" x="180" y="230" text-anchor="middle">Geprüfte Beamte</text>
+<text x="180" y="260" text-anchor="middle">anonyme Prüfungen,</text>
+<text x="180" y="286" text-anchor="middle">vor allem zu den Klassikern;</text>
+<text x="180" y="312" text-anchor="middle">Versetzung nach wenigen Jahren</text>
+<rect class="kasten" x="370" y="198" width="340" height="130" rx="6"/>
+<text class="name" x="540" y="230" text-anchor="middle">Geprüfte Beamte</text>
+<text x="540" y="260" text-anchor="middle">Fachprüfungen und</text>
+<text x="540" y="286" text-anchor="middle">Vorbereitungsdienst;</text>
+<text x="540" y="312" text-anchor="middle">Schutz vor Entlassung</text>
+<rect class="frei" x="10" y="370" width="340" height="104" rx="6"/>
+<text class="name" x="180" y="402" text-anchor="middle">Örtliche Gehilfen</text>
+<text x="180" y="432" text-anchor="middle">nie geprüft, oft von Gebühren</text>
+<text x="180" y="458" text-anchor="middle">und Gefälligkeiten lebend</text>
+<rect class="frei" x="370" y="370" width="340" height="104" rx="6"/>
+<text class="name" x="540" y="402" text-anchor="middle">Ohne Zugang</text>
+<text x="540" y="432" text-anchor="middle">Frauen; dazu Hürden für</text>
+<text x="540" y="458" text-anchor="middle">Juden und Sozialdemokraten</text>
+</svg>

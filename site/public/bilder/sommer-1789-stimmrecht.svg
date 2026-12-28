@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440">
+<title>Abstimmung nach Ständen oder nach Köpfen in den Generalständen 1789</title>
+<style>
+.grund{fill:#f7f4ec}.a{fill:#8d9ba3}.b{fill:#b8432f}.r{fill:none;stroke:#8d9ba3;stroke-width:1.5}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:20px}.k{font-weight:700;font-size:24px}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.a{fill:#66757d}.b{fill:#f0957f}text{fill:#f2f4f5}}
+</style>
+<rect class="grund" width="720" height="440"/>
+<text class="k" x="24" y="40">Abgeordnete am 5. Mai 1789</text>
+<text x="24" y="84">Geistlichkeit</text><rect class="a" x="200" y="66" width="221" height="26"/><text x="431" y="86">291</text>
+<text x="24" y="120">Adel</text><rect class="a" x="200" y="102" width="217" height="26"/><text x="427" y="122">285</text>
+<text x="24" y="156">Dritter Stand</text><rect class="b" x="200" y="138" width="439" height="26"/><text x="649" y="158">578</text>
+<text class="k" x="24" y="220">Jeder Stand eine Stimme</text>
+<circle class="a" cx="44" cy="258" r="18"/><circle class="a" cx="88" cy="258" r="18"/><circle class="b" cx="164" cy="258" r="18"/>
+<text x="200" y="265">2 gegen 1: Der dritte Stand verliert.</text>
+<text class="k" x="24" y="330">Jeder Kopf eine Stimme</text>
+<rect class="a" x="24" y="350" width="335" height="30"/><rect class="b" x="359" y="350" width="337" height="30"/>
+<text x="24" y="410">576 aus den oberen Ständen</text><text x="696" y="410" text-anchor="end">578 aus dem dritten Stand</text>
+</svg>

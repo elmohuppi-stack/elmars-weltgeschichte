@@ -169,7 +169,7 @@ Was er wirklich dachte, zeigte sich bald. Die Armee hatte er zurückgezogen, abe
 
 ## Die Nationalversammlung
 
-Am 18. Mai 1848 zogen Abgeordnete in die Frankfurter Paulskirche ein. Gewählt hatten sie, in den meisten Staaten indirekt, die erwachsenen Männer, soweit sie als selbstständig galten. Frauen durften nicht wählen. Im Saal saßen viele Juristen, Professoren, Beamte, kaum Arbeiter, keine Bauern in nennenswerter Zahl.
+Am 18. Mai 1848 [zogen Abgeordnete in die Frankfurter Paulskirche ein](/artikel/revolution-1848/). Gewählt hatten sie, in den meisten Staaten indirekt, die erwachsenen Männer, soweit sie als selbstständig galten. Frauen durften nicht wählen. Im Saal saßen viele Juristen, Professoren, Beamte, kaum Arbeiter, keine Bauern in nennenswerter Zahl.
 
 Das Parlament stand vor einer doppelten Aufgabe, wie sie kaum eine Revolution zuvor hatte: Es sollte einen Staat schaffen und ihm zugleich eine Verfassung geben. Im Dezember beschloss es die Grundrechte: Gleichheit vor dem Gesetz, Freiheit der Meinung, der Presse und des Glaubens, Schutz der Person, Abschaffung von Adelsvorrechten. Juden sollten gleiche Rechte haben. Vieles davon steht heute, fast wörtlich, im Grundgesetz.
 

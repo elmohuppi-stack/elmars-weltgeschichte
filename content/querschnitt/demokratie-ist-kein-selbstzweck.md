@@ -114,7 +114,7 @@ Demokratie ist kein Selbstzweck. Sie ist auch keine Belohnung, die eine Gesellsc
 
 ## Der Endpunkt, der keiner war
 
-Im Sommer 1989 veröffentlicht ein junger amerikanischer Beamter namens Francis Fukuyama einen Aufsatz mit einer kühnen Frage im Titel: Ist das das Ende der Geschichte? Wenige Monate später fällt die Berliner Mauer. Fukuyama meinte nicht, dass nun nichts mehr geschehe. Er meinte, dass der Streit um die beste Ordnung im Grunde entschieden sei, zugunsten der liberalen Demokratie und der Marktwirtschaft.
+Im Sommer 1989 veröffentlicht ein junger amerikanischer Beamter namens Francis Fukuyama einen Aufsatz mit einer kühnen Frage im Titel: Ist das das Ende der Geschichte? Wenige Monate später fällt die Berliner Mauer. Fukuyama meinte nicht, dass nun nichts mehr geschehe. Er meinte, dass [der Streit um die beste Ordnung](/artikel/zukunft-der-demokratie/) im Grunde entschieden sei, zugunsten der liberalen Demokratie und der Marktwirtschaft.
 
 Selten hat eine These so gut zum Augenblick gepasst. Eine Generation wuchs mit dem Gefühl auf, die Geschichte habe ein Ziel, und man selbst sei dort angekommen. Andere Länder waren in diesem Bild noch unterwegs. Mit dem Wohlstand, so die Erwartung, würden auch China und der Rest der Welt irgendwann wählen.
 

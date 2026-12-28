@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 752" width="720" height="752">
+<title>Demokratien zwischen den Kriegen: welche endeten, welche hielten</title>
+<style>
+.grund{fill:#f7f4ec}text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:19px}
+.kopf{font-size:22px;font-weight:700}.land{font-weight:700;font-size:20px}
+.fiel{fill:#b8432f}.hielt{fill:#2f6f8f}.zeile{fill:#fff;stroke:#c9c3b4}
+.al{fill:#2f6f8f}.pp{fill:#b8432f}.rest{fill:#a7a9a6}.linie{stroke:#1a2024;stroke-width:2;stroke-dasharray:5 4}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}text{fill:#f2f4f5}.zeile{fill:#20272b;stroke:#46535a}.fiel{fill:#f0957f}.hielt{fill:#7fbcd8}.al{fill:#7fbcd8}.pp{fill:#f0957f}.rest{fill:#6d7476}.linie{stroke:#f2f4f5}}
+</style>
+<rect class="grund" width="720" height="752"/>
+<rect class="fiel" x="16" y="16" width="22" height="22"/>
+<text x="48" y="35" class="kopf">Die Demokratie endete von innen</text>
+<rect class="zeile" x="16" y="50" width="688" height="62"/>
+<rect class="fiel" x="16" y="50" width="8" height="62"/>
+<text x="36" y="87" class="land">Italien</text>
+<text x="218" y="76">1922 ernennt der König Mussolini.</text>
+<text x="218" y="100">1926 sind alle anderen Parteien verboten.</text>
+<rect class="zeile" x="16" y="120" width="688" height="62"/>
+<rect class="fiel" x="16" y="120" width="8" height="62"/>
+<text x="36" y="157" class="land">Polen</text>
+<text x="218" y="146">1926 marschiert Piłsudski auf Warschau.</text>
+<text x="218" y="170">1930 Verhaftungen, 1935 neue Verfassung.</text>
+<rect class="zeile" x="16" y="190" width="688" height="62"/>
+<rect class="fiel" x="16" y="190" width="8" height="62"/>
+<text x="36" y="227" class="land">Deutschland</text>
+<text x="218" y="216">Ab 1930 Regieren mit Notverordnungen,</text>
+<text x="218" y="240">1933 Hitler Kanzler und Ermächtigung.</text>
+<rect class="zeile" x="16" y="260" width="688" height="62"/>
+<rect class="fiel" x="16" y="260" width="8" height="62"/>
+<text x="36" y="297" class="land">Österreich</text>
+<text x="218" y="286">1933 wird das Parlament ausgeschaltet,</text>
+<text x="218" y="310">1934 neue autoritäre Verfassung.</text>
+<rect class="hielt" x="16" y="358" width="22" height="22"/>
+<text x="48" y="377" class="kopf">Die Demokratie bestand die Krise</text>
+<rect class="zeile" x="16" y="392" width="688" height="62"/>
+<rect class="hielt" x="16" y="392" width="8" height="62"/>
+<text x="36" y="429" class="land">Britannien</text>
+<text x="218" y="418">1931 Regierungswechsel und Neuwahl,</text>
+<text x="218" y="442">1936 Verbot politischer Uniformen.</text>
+<rect class="zeile" x="16" y="462" width="688" height="62"/>
+<rect class="hielt" x="16" y="462" width="8" height="62"/>
+<text x="36" y="499" class="land">Schweden</text>
+<text x="218" y="488">1933 Handel zwischen Sozialdemokraten</text>
+<text x="218" y="512">und Bauernpartei.</text>
+<rect class="zeile" x="16" y="532" width="688" height="62"/>
+<rect class="hielt" x="16" y="532" width="8" height="62"/>
+<text x="36" y="569" class="land">Finnland</text>
+<text x="218" y="558">1932 wird der Aufstand von Mäntsälä</text>
+<text x="218" y="582">beendet und die Lapua-Bewegung verboten.</text>
+<rect class="zeile" x="16" y="602" width="688" height="62"/>
+<rect class="hielt" x="16" y="602" width="8" height="62"/>
+<text x="36" y="639" class="land">Belgien</text>
+<text x="218" y="628">1937 verliert Degrelle in Brüssel gegen</text>
+<text x="218" y="652">einen Kandidaten aller großen Parteien.</text>
+<rect class="zeile" x="16" y="672" width="688" height="62"/>
+<rect class="hielt" x="16" y="672" width="8" height="62"/>
+<text x="36" y="709" class="land" style="font-size:18px">Tschechoslowakei</text>
+<text x="218" y="698">Hält bis 1938, dann erzwingt das</text>
+<text x="218" y="722">Münchner Abkommen die Abtretungen.</text>
+</svg>

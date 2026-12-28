@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" font-family="system-ui, sans-serif">
+<style>.bg{fill:#fbf7ee}.t{fill:#222}.o{fill:#b3402a}.g{fill:#c9c2b4}.w{fill:#fff}@media (prefers-color-scheme: dark){.bg{fill:#1d1b18}.t{fill:#eee}.o{fill:#d4604a}.g{fill:#57524a}}</style>
+<rect class="bg" width="720" height="380"/>
+<text class="t" x="30" y="40" font-size="26" font-weight="700">Polen, 4. Juni 1989</text>
+<text class="t" x="30" y="90" font-size="20">Sejm (Unterhaus): nur 35 Prozent frei wählbar</text>
+<rect class="o" x="30" y="105" width="231" height="56"/><rect class="g" x="261" y="105" width="429" height="56"/>
+<text class="w" x="145.5" y="140" font-size="20" text-anchor="middle">35 Prozent</text>
+<text class="t" x="475.5" y="140" font-size="20" text-anchor="middle">65 Prozent vorab gesichert</text>
+<text class="t" x="30" y="190" font-size="20">Offene Sitze: Solidarność gewann alle 161.</text>
+<text class="t" x="30" y="250" font-size="20">Senat: alle 100 Sitze frei gewählt</text>
+<rect class="o" x="30" y="265" width="653.4" height="56"/><rect class="g" x="683.4" y="265" width="6.6000000000000005" height="56"/>
+<text class="w" x="360.0" y="300" font-size="20" text-anchor="middle">Solidarność: 99 Sitze</text>
+<text class="t" x="690" y="350" font-size="18" text-anchor="end">übrige: 1 Sitz</text>
+</svg>

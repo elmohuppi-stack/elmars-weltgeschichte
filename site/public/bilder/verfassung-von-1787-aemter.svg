@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 870" width="720" height="870">
+<title>Wer wen wählt: die Ämter nach der Verfassung von 1787</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.kopf{fill:#9a3324}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px;text-anchor:middle}
+.name{fill:#fff;font-size:21px;font-weight:700}.weg{font-style:italic}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.name{fill:#fff}.pfeil{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="870"/>
+<rect class="kasten" x="170" y="10" width="380" height="100"/><path class="kopf" d="M170 10h380v40h-380z"/>
+<text class="name" x="360" y="37">Bundesrichter</text>
+<text x="360" y="78">im Amt auf Lebenszeit</text>
+<text x="360" y="103">(bei guter Amtsführung)</text>
+<rect class="kasten" x="10" y="210" width="226" height="135"/><path class="kopf" d="M10 210h226v40h-226z"/>
+<text class="name" x="123" y="237">Repräsentanten</text>
+<text x="123" y="278">Neuwahl alle</text>
+<text x="123" y="303">zwei Jahre,</text>
+<text x="123" y="328">Sitze nach Einwohnern</text>
+<rect class="kasten" x="247" y="210" width="226" height="135"/><path class="kopf" d="M247 210h226v40h-226z"/>
+<text class="name" x="360" y="237">Senat</text>
+<text x="360" y="278">sechs Jahre,</text>
+<text x="360" y="303">zwei Sitze</text>
+<text x="360" y="328">je Staat</text>
+<rect class="kasten" x="484" y="210" width="226" height="135"/><path class="kopf" d="M484 210h226v40h-226z"/>
+<text class="name" x="597" y="237">Präsident</text>
+<text x="597" y="278">vier Jahre,</text>
+<text x="597" y="303">Oberbefehl</text>
+<text x="597" y="328">und Veto</text>
+<rect class="kasten" x="484" y="400" width="226" height="135"/><path class="kopf" d="M484 400h226v40h-226z"/>
+<text class="name" x="597" y="427">Wahlmänner</text>
+<text x="597" y="468">je Staat so viele</text>
+<text x="597" y="493">wie Abgeordnete</text>
+<text x="597" y="518">und Senatoren</text>
+<rect class="kasten" x="247" y="590" width="226" height="100"/><path class="kopf" d="M247 590h226v40h-226z"/>
+<text class="name" x="360" y="617">Staatsparlamente</text>
+<text x="360" y="658">eines je Staat</text>
+<rect class="kasten" x="10" y="760" width="700" height="100"/><path class="kopf" d="M10 760h700v40h-700z"/>
+<text class="name" x="360" y="787">Wahlberechtigte in den Staaten</text>
+<text x="360" y="828">Regeln setzt jeder Staat: meist weiße Männer</text>
+<text x="360" y="853">mit Besitz oder Steuerzahlung</text>
+<path class="pfeil" marker-end="url(#s)" d="M123 757V349"/>
+<text class="weg" x="123" y="550">wählen direkt</text>
+<path class="pfeil" marker-end="url(#s)" d="M360 757V694"/>
+<path class="pfeil" marker-end="url(#s)" d="M330 587V349"/>
+<text class="weg" x="368" y="470">wählen</text>
+<path class="pfeil" marker-end="url(#s)" d="M476 640H597V539"/>
+<text class="weg" x="597" y="670">regeln, wie sie</text><text class="weg" x="597" y="694">bestimmt werden</text>
+<path class="pfeil" marker-end="url(#s)" d="M597 397V349"/>
+<text class="weg" x="540" y="378">wählen</text>
+<path class="pfeil" marker-end="url(#s)" d="M597 207V60H554"/>
+<text class="weg" x="646" y="90">ernennt</text>
+<path class="pfeil" marker-end="url(#s)" d="M360 207V114"/>
+<text class="weg" x="276" y="168">stimmt zu</text>
+</svg>

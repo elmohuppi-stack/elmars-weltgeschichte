@@ -77,7 +77,7 @@ Endete mit der Unabhängigkeit die Eroberung?
 
 # Entwurf
 
-„Alle Menschen sind gleich geschaffen“, heißt es in der Erklärung, die am 4. Juli 1776 in Philadelphia angenommen wurde. Ihr Hauptverfasser, Thomas Jefferson, besaß zu seinen Lebzeiten Hunderte versklavte Menschen. Im selben Text klagt er den König an, er habe die „erbarmungslosen indianischen Wilden“ auf die Grenzsiedler gehetzt. Beides stand also nebeneinander: die große Verheißung und die Feindschaft gegenüber den Völkern, auf deren Land die neue Nation wachsen sollte.
+„Alle Menschen sind gleich geschaffen“, heißt es in der Erklärung, die [am 4. Juli 1776 in Philadelphia angenommen](/artikel/amerika-1776/) wurde. Ihr Hauptverfasser, Thomas Jefferson, besaß zu seinen Lebzeiten Hunderte versklavte Menschen. Im selben Text klagt er den König an, er habe die „erbarmungslosen indianischen Wilden“ auf die Grenzsiedler gehetzt. Beides stand also nebeneinander: die große Verheißung und die Feindschaft gegenüber den Völkern, auf deren Land die neue Nation wachsen sollte.
 
 Wie in den Vereinigten Staaten, so fragte sich überall in Amerika: Frei von wem, und für wen?
 
@@ -95,7 +95,7 @@ Die Sieger schufen eine Republik mit gewählten Vertretern, getrennten Gewalten 
 
 In Spanisch-Amerika kam der Anstoß von außen. 1808 [marschierte Napoleon in Spanien ein](/artikel/napoleon-spanien/) und setzte seinen Bruder auf den Thron. Wer regierte jetzt? In den Städten bildeten sich Räte, die vorläufig für den gefangenen König Ferdinand handeln wollten und bald mehr wollten. Die Kreolen, die amerikanischen Spanier, forderten Gleichstellung, dann Selbstregierung.
 
-Der Weg dahin war lang und blutig. In Mexiko rief 1810 der Priester Miguel Hidalgo die armen Bauern zum Aufstand, die alten Eliten bekamen Angst vor einer Revolution von unten. Mexiko wurde erst 1821 unabhängig, unter Führern, die gerade diese Furcht teilten. Im Norden Südamerikas führte Simón Bolívar, im Süden José de San Martín, der 1817 mit einem Heer die Anden überquerte, Chile befreite und 1821 nach Lima kam. 1824 siegten die Patrioten bei Ayacucho.
+Der Weg dahin war lang und blutig. In Mexiko rief 1810 der Priester Miguel Hidalgo die armen Bauern zum Aufstand, die alten Eliten bekamen Angst vor einer Revolution von unten. Mexiko wurde erst 1821 unabhängig, unter Führern, die gerade diese Furcht teilten. Im Norden Südamerikas [führte Simón Bolívar, im Süden José de San Martín](/artikel/spanisch-amerika-revolutionen/), der 1817 mit einem Heer die Anden überquerte, Chile befreite und 1821 nach Lima kam. 1824 siegten die Patrioten bei Ayacucho.
 
 ![Ganzfigurenbild eines Mannes in reich bestickter Uniform mit Säbel auf einem gefliesten Boden.](/bilder/frei-bolivar.jpg "Simón Bolívar, gemalt 1825 von José Gil de Castro in Lima. | Bild: José Gil de Castro, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simón_Bolívar,_1825.jpg), gemeinfrei, verkleinert.")
 

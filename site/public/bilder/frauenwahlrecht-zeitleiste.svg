@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 800" width="720" height="800">
+<title>Zeitleiste: Einführung des Frauenwahlrechts in ausgewählten Ländern</title>
+<style>.grund{fill:#fff}text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}.h{font-size:22px;font-weight:700}.j{font-weight:700;fill:#9a3324}.l{font-size:20px;font-weight:600}.n{fill:#566068}.achse{stroke:#9aa5ac;stroke-width:3}.p{fill:#9a3324}@media (prefers-color-scheme:dark){.grund{fill:#13171a}text{fill:#e4e8ea}.j{fill:#f0957f}.n{fill:#aab5bc}.p{fill:#f0957f}.achse{stroke:#66757d}}</style>
+<rect class="grund" width="720" height="800"/>
+<text class="h" x="20" y="34">Frauenwahlrecht: ausgewählte Stationen</text>
+<path class="achse" d="M100 70V742"/>
+<text class="j" x="78" y="76" text-anchor="end">1893</text><circle class="p" cx="100" cy="70" r="7"/><text class="l" x="124" y="76">Neuseeland</text>
+<text class="n" x="124" y="100">wählen, noch nicht gewählt werden</text>
+<text class="j" x="78" y="132" text-anchor="end">1902</text><circle class="p" cx="100" cy="126" r="7"/><text class="l" x="124" y="132">Australien, Bundesebene</text>
+<text class="n" x="124" y="156">ohne die meisten Ureinwohner</text>
+<text class="j" x="78" y="188" text-anchor="end">1906</text><circle class="p" cx="100" cy="182" r="7"/><text class="l" x="124" y="188">Finnland</text>
+<text class="n" x="124" y="212">wählen und gewählt werden</text>
+<text class="j" x="78" y="244" text-anchor="end">1913</text><circle class="p" cx="100" cy="238" r="7"/><text class="l" x="124" y="244">Norwegen</text>
+<text class="n" x="124" y="268">alle Frauen</text>
+<text class="j" x="78" y="300" text-anchor="end">1917</text><circle class="p" cx="100" cy="294" r="7"/><text class="l" x="124" y="300">Russland</text>
+<text class="j" x="78" y="356" text-anchor="end">1918</text><circle class="p" cx="100" cy="350" r="7"/><text class="l" x="124" y="356">Deutschland</text>
+<text class="j" x="78" y="412" text-anchor="end">1920</text><circle class="p" cx="100" cy="406" r="7"/><text class="l" x="124" y="412">USA</text>
+<text class="n" x="124" y="436">viele schwarze Frauen weiter gehindert</text>
+<text class="j" x="78" y="468" text-anchor="end">1929</text><circle class="p" cx="100" cy="462" r="7"/><text class="l" x="124" y="468">Ecuador</text>
+<text class="n" x="124" y="492">nur wer lesen und schreiben kann</text>
+<text class="j" x="78" y="524" text-anchor="end">1930</text><circle class="p" cx="100" cy="518" r="7"/><text class="l" x="124" y="524">Südafrika</text>
+<text class="n" x="124" y="548">nur weiße Frauen</text>
+<text class="j" x="78" y="580" text-anchor="end">1944</text><circle class="p" cx="100" cy="574" r="7"/><text class="l" x="124" y="580">Frankreich</text>
+<text class="j" x="78" y="636" text-anchor="end">1947</text><circle class="p" cx="100" cy="630" r="7"/><text class="l" x="124" y="636">Argentinien</text>
+<text class="j" x="78" y="692" text-anchor="end">1950</text><circle class="p" cx="100" cy="686" r="7"/><text class="l" x="124" y="692">Indien</text>
+<text class="n" x="124" y="716">alle Erwachsenen</text>
+<text class="j" x="78" y="748" text-anchor="end">1971</text><circle class="p" cx="100" cy="742" r="7"/><text class="l" x="124" y="748">Schweiz, Bundesebene</text>
+</svg>

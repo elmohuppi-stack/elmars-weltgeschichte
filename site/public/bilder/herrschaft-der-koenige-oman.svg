@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640">
+<title>Thronfolge in Oman nach dem Grundgesetz von 1996 und wie sie 2020 ablief</title>
+<style>
+.bg{fill:#f7f4ec}.kasten{fill:#fff;stroke:#8d9ba3;stroke-width:1.2}.wahl{fill:#dfa595;stroke:#8a4436;stroke-width:1.5}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024}.kopf{font-size:21px;font-weight:700}.klein{font-size:18px}.weg{font-size:18px;font-weight:700;fill:#6d2015}
+.pfeil{stroke:#1a2024;stroke-width:2;fill:none}.spitze{fill:#1a2024}
+@media (prefers-color-scheme:dark){.bg{fill:#13171a}.kasten{fill:#232a2e;stroke:#66757d}.wahl{fill:#6f3227;stroke:#f0957f}text{fill:#f2f4f5}.weg{fill:#ffc9bb}.pfeil{stroke:#f2f4f5}.spitze{fill:#f2f4f5}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="spitze" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect class="bg" width="720" height="640"/>
+<g text-anchor="middle">
+<rect class="kasten" x="180" y="20" width="360" height="56" rx="8"/><text class="kopf" x="360" y="55">Der Thron wird frei</text>
+<path class="pfeil" d="M360 76V108" marker-end="url(#s)"/>
+<rect class="kasten" x="140" y="112" width="440" height="100" rx="8"/><text class="kopf" x="360" y="146">Rat der Herrscherfamilie</text><text class="klein" x="360" y="174">soll innerhalb von drei Tagen</text><text class="klein" x="360" y="198">den Nachfolger bestimmen</text>
+<path class="pfeil" d="M250 212L190 280" marker-end="url(#s)"/><path class="pfeil" d="M470 212L530 280" marker-end="url(#s)"/>
+<text class="weg" x="150" y="248">Einigung</text><text class="weg" x="575" y="248">keine Einigung</text>
+<rect class="kasten" x="20" y="286" width="320" height="130" rx="8"/><text class="kopf" x="180" y="342">Der Gewählte der</text><text class="kopf" x="180" y="370">Familie folgt</text>
+<rect class="kasten" x="380" y="286" width="320" height="130" rx="8"/><text class="kopf" x="540" y="320">Verteidigungsrat</text><text class="klein" x="540" y="350">setzt den Mann ein, den</text><text class="klein" x="540" y="374">der Sultan in einem Brief</text><text class="klein" x="540" y="398">genannt hat</text>
+<rect class="wahl" x="60" y="480" width="600" height="138" rx="8"/><text class="kopf" x="360" y="515">So lief es im Januar 2020</text><text class="klein" x="360" y="546">Die Familie verzichtete auf ihre Wahl und ließ den</text><text class="klein" x="360" y="570">Brief von Sultan Qabus gleich öffnen.</text><text class="klein" x="360" y="594">Haitham bin Tariq wurde Sultan.</text>
+</g>
+<path class="pfeil" d="M360 420V476" stroke-dasharray="6 5" marker-end="url(#s)"/>
+</svg>

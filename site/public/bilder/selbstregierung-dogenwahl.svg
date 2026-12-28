@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 792" width="720" height="792">
+<title>Die Wahl des Dogen in Venedig seit 1268</title>
+<!-- Erzeugt von site/scripts/karte-selbstregierung.mjs -->
+<style>
+.grund{fill:#f7f4ec}.los{fill:#f1ddd6;stroke:#9a3324;stroke-width:2}.wahl{fill:#dfe9ee;stroke:#48616e;stroke-width:2}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;font-size:20px;fill:#1a2024}
+.kopf{font-size:25px;font-weight:700}.art{font-weight:700}.zahl{font-size:27px;font-weight:700}
+.pfeil{fill:none;stroke:#5b666d;stroke-width:2}
+@media (prefers-color-scheme:dark){.grund{fill:#1d2124}.los{fill:#4a271f;stroke:#f0957f}.wahl{fill:#223540;stroke:#9fb6c2}text{fill:#f2f4f5}.pfeil{stroke:#9aa7ae}}
+</style>
+<rect class="grund" width="720" height="792"/>
+<text class="kopf" x="24" y="44">Venedig: zehn Runden bis zum Dogen</text>
+<text x="24" y="80">Los und Wahl wechseln sich ab (Verfahren seit 1268)</text>
+<rect class="los" x="24" y="112" width="672" height="48" rx="8"/>
+<text class="art" x="42" y="143">LOS</text>
+<text class="zahl" x="166" y="145" text-anchor="middle">30</text>
+<text x="212" y="143">Ratsherren werden ausgelost</text>
+<path class="pfeil" d="M166 162v9m-5 -1l5 7l5 -7"/>
+<rect class="los" x="24" y="178" width="672" height="48" rx="8"/>
+<text class="art" x="42" y="209">LOS</text>
+<text class="zahl" x="166" y="211" text-anchor="middle">9</text>
+<text x="212" y="209">bleiben nach einem weiteren Los übrig</text>
+<path class="pfeil" d="M166 228v9m-5 -1l5 7l5 -7"/>
+<rect class="wahl" x="24" y="244" width="672" height="48" rx="8"/>
+<text class="art" x="42" y="275">WAHL</text>
+<text class="zahl" x="166" y="277" text-anchor="middle">40</text>
+<text x="212" y="275">werden von den 9 gewählt</text>
+<path class="pfeil" d="M166 294v9m-5 -1l5 7l5 -7"/>
+<rect class="los" x="24" y="310" width="672" height="48" rx="8"/>
+<text class="art" x="42" y="341">LOS</text>
+<text class="zahl" x="166" y="343" text-anchor="middle">12</text>
+<text x="212" y="341">bleiben nach dem Los übrig</text>
+<path class="pfeil" d="M166 360v9m-5 -1l5 7l5 -7"/>
+<rect class="wahl" x="24" y="376" width="672" height="48" rx="8"/>
+<text class="art" x="42" y="407">WAHL</text>
+<text class="zahl" x="166" y="409" text-anchor="middle">25</text>
+<text x="212" y="407">werden von den 12 gewählt</text>
+<path class="pfeil" d="M166 426v9m-5 -1l5 7l5 -7"/>
+<rect class="los" x="24" y="442" width="672" height="48" rx="8"/>
+<text class="art" x="42" y="473">LOS</text>
+<text class="zahl" x="166" y="475" text-anchor="middle">9</text>
+<text x="212" y="473">bleiben nach dem Los übrig</text>
+<path class="pfeil" d="M166 492v9m-5 -1l5 7l5 -7"/>
+<rect class="wahl" x="24" y="508" width="672" height="48" rx="8"/>
+<text class="art" x="42" y="539">WAHL</text>
+<text class="zahl" x="166" y="541" text-anchor="middle">45</text>
+<text x="212" y="539">werden von den 9 gewählt</text>
+<path class="pfeil" d="M166 558v9m-5 -1l5 7l5 -7"/>
+<rect class="los" x="24" y="574" width="672" height="48" rx="8"/>
+<text class="art" x="42" y="605">LOS</text>
+<text class="zahl" x="166" y="607" text-anchor="middle">11</text>
+<text x="212" y="605">bleiben nach dem Los übrig</text>
+<path class="pfeil" d="M166 624v9m-5 -1l5 7l5 -7"/>
+<rect class="wahl" x="24" y="640" width="672" height="48" rx="8"/>
+<text class="art" x="42" y="671">WAHL</text>
+<text class="zahl" x="166" y="673" text-anchor="middle">41</text>
+<text x="212" y="671">Wahlmänner werden von den 11 gewählt</text>
+<path class="pfeil" d="M166 690v9m-5 -1l5 7l5 -7"/>
+<rect class="wahl" x="24" y="706" width="672" height="48" rx="8"/>
+<text class="art" x="42" y="737">WAHL</text>
+<text class="zahl" x="166" y="739" text-anchor="middle">1</text>
+<text x="212" y="737">Doge: Die 41 wählen ihn (mind. 25 Stimmen)</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" width="720" height="370">
+<title>Wie lange die drei Parteien regierten</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.kopf{fill:#9a3324}.balken{fill:#9a3324}.achse{stroke:#8d9ba3;stroke-width:1;fill:none}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{font-size:21px;font-weight:700}.weiss{fill:#fff;font-size:22px;font-weight:700}.art{font-style:italic;fill:#9a3324}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}.kopf,.balken{fill:#9a3f30}text{fill:#e4e8ea}.weiss{fill:#fff}.art{fill:#f0957f}.achse{stroke:#66757d}}
+</style>
+<rect class="grund" width="720" height="370"/>
+<path class="achse" d="M93.3 20V330"/><text x="93.3" y="354" text-anchor="middle">1920</text>
+<path class="achse" d="M200.0 20V330"/><text x="200.0" y="354" text-anchor="middle">1940</text>
+<path class="achse" d="M306.7 20V330"/><text x="306.7" y="354" text-anchor="middle">1960</text>
+<path class="achse" d="M413.3 20V330"/><text x="413.3" y="354" text-anchor="middle">1980</text>
+<path class="achse" d="M520.0 20V330"/><text x="520.0" y="354" text-anchor="middle">2000</text>
+<path class="achse" d="M626.7 20V330"/><text x="626.7" y="354" text-anchor="middle">2020</text>
+<rect class="grund" x="77.3" y="28" width="390" height="28"/><text class="name" x="77.3" y="50">Sowjetunion: Kommunistische Partei</text>
+<rect class="balken" x="77.3" y="64" width="394.7" height="34"/>
+<text class="weiss" x="89.3" y="89">1917 bis 1991 · 74 Jahre</text>
+<rect class="grund" x="141.3" y="132" width="390" height="28"/><text class="name" x="141.3" y="154">Mexiko: Staatspartei (später PRI)</text>
+<rect class="balken" x="141.3" y="168" width="378.7" height="34"/>
+<text class="weiss" x="153.3" y="193">1929 bis 2000 · 71 Jahre</text>
+<rect class="grund" x="248.0" y="236" width="390" height="28"/><text class="name" x="248.0" y="258">China: Kommunistische Partei</text>
+<path class="balken" d="M248.0 272H658.7l18 17-18 17H248.0z"/>
+<text class="weiss" x="260.0" y="297">seit 1949</text>
+</svg>

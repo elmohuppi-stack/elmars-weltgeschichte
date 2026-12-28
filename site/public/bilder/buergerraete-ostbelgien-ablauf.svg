@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 694" width="720" height="694">
+<title>Der Weg einer Empfehlung im Bürgerdialog Ostbelgiens</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.kopf{fill:#9a3324}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{fill:#fff;font-size:21px;font-weight:700}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.name{fill:#fff}.pfeil{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="694"/>
+<rect class="kasten" x="60" y="10" width="540" height="84"/><path class="kopf" d="M60 10h540v40H60z"/>
+<text class="name" x="330" y="37" text-anchor="middle">Bürgerrat (24 Ausgeloste)</text>
+<text x="330" y="78" text-anchor="middle">bleibt dauerhaft bestehen, wählt Themen</text>
+<path class="pfeil" marker-end="url(#s)" d="M330 98V132"/>
+<rect class="kasten" x="60" y="138" width="540" height="84"/><path class="kopf" d="M60 138h540v40H60z"/>
+<text class="name" x="330" y="165" text-anchor="middle">Bürgerversammlung (25 bis 50 Ausgeloste)</text>
+<text x="330" y="206" text-anchor="middle">berät ein Thema und gibt Empfehlungen</text>
+<path class="pfeil" marker-end="url(#s)" d="M330 226V260"/>
+<rect class="kasten" x="60" y="266" width="540" height="110"/><path class="kopf" d="M60 266h540v40H60z"/>
+<text class="name" x="330" y="293" text-anchor="middle">Parlamentsausschuss</text>
+<text x="330" y="334" text-anchor="middle">hört die Versammlung an und berät</text>
+<text x="330" y="360" text-anchor="middle">öffentlich mit dem zuständigen Minister</text>
+<path class="pfeil" marker-end="url(#s)" d="M330 380V414"/>
+<rect class="kasten" x="60" y="420" width="540" height="110"/><path class="kopf" d="M60 420h540v40H60z"/>
+<text class="name" x="330" y="447" text-anchor="middle">Schriftliche Antwort</text>
+<text x="330" y="488" text-anchor="middle">zu jeder Empfehlung: ob und wie umgesetzt,</text>
+<text x="330" y="514" text-anchor="middle">jedes Nein wird begründet</text>
+<path class="pfeil" marker-end="url(#s)" d="M330 534V568"/>
+<rect class="kasten" x="60" y="574" width="540" height="110"/><path class="kopf" d="M60 574h540v40H60z"/>
+<text class="name" x="330" y="601" text-anchor="middle">Nachschau</text>
+<text x="330" y="642" text-anchor="middle">öffentliche Sitzung binnen eines Jahres:</text>
+<text x="330" y="668" text-anchor="middle">Was ist geschehen?</text>
+<path class="pfeil" marker-end="url(#s)" d="M606 50C660 50 660 50 660 110V624C660 634 660 634 606 634" stroke-dasharray="6 6"/>
+<text transform="translate(696 342) rotate(90)" text-anchor="middle">Der Bürgerrat verfolgt, was daraus wird</text>
+</svg>

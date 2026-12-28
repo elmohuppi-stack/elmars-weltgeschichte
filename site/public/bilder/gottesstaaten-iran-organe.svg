@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 660" width="720" height="660">
+<title>Wer in Irans Verfassung wen wählt, ernennt und prüft</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.kopf{fill:#9a3324}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{fill:#fff;font-size:21px;font-weight:700}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.name{fill:#fff}.pfeil{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="660"/>
+<rect class="kasten" x="200" y="10" width="320" height="104"/><path class="kopf" d="M200 10h320v40H200z"/>
+<text class="name" x="360" y="37" text-anchor="middle">Revolutionsführer</text>
+<text x="360" y="76" text-anchor="middle">befehligt das Militär,</text>
+<text x="360" y="100" text-anchor="middle">ernennt den Justizchef</text>
+<rect class="kasten" x="10" y="260" width="270" height="100"/><path class="kopf" d="M10 260h270v40H10z"/>
+<text class="name" x="145" y="287" text-anchor="middle">Expertenrat</text>
+<text x="145" y="336" text-anchor="middle">Versammlung Gelehrter</text>
+<rect class="kasten" x="440" y="260" width="270" height="100"/><path class="kopf" d="M440 260h270v40H440z"/>
+<text class="name" x="575" y="287" text-anchor="middle">Wächterrat</text>
+<text x="575" y="326" text-anchor="middle">6 Geistliche und</text>
+<text x="575" y="350" text-anchor="middle">6 Juristen</text>
+<rect class="kasten" x="440" y="510" width="270" height="80"/><path class="kopf" d="M440 510h270v40H440z"/>
+<text class="name" x="575" y="537" text-anchor="middle">Parlament, Präsident</text>
+<text x="575" y="576" text-anchor="middle">Gesetze und Regierung</text>
+<rect class="kasten" x="10" y="510" width="270" height="80"/><path class="kopf" d="M10 510h270v40H10z"/>
+<text class="name" x="145" y="537" text-anchor="middle">Volk</text>
+<text x="145" y="576" text-anchor="middle">alle Wahlberechtigten</text>
+<path class="pfeil" marker-end="url(#s)" d="M110 254C110 150 140 70 194 62"/>
+<text x="14" y="100">wählt, kann</text><text x="14" y="124">absetzen</text>
+<path class="pfeil" marker-end="url(#s)" d="M526 62C580 70 610 150 610 254"/>
+<text x="708" y="92" text-anchor="end">ernennt die</text><text x="708" y="116" text-anchor="end">6 Geistlichen</text>
+<path class="pfeil" marker-end="url(#s)" d="M434 310H288"/>
+<text x="360" y="272" text-anchor="middle">prüft, wer</text><text x="360" y="296" text-anchor="middle">antreten darf</text>
+<path class="pfeil" marker-end="url(#s)" d="M145 504V368"/>
+<text x="157" y="440">wählt</text>
+<path class="pfeil" marker-end="url(#s)" d="M286 550H432"/>
+<text x="360" y="538" text-anchor="middle">wählt</text>
+<path class="pfeil" marker-end="url(#s)" d="M480 366V502"/>
+<text x="492" y="396">prüft Kandidaten</text><text x="492" y="420">und Gesetze</text>
+<path class="pfeil" marker-end="url(#s)" d="M695 504V368"/>
+<text x="683" y="458" text-anchor="end">das Parlament</text><text x="683" y="482" text-anchor="end">wählt 6 Juristen</text>
+<text x="360" y="622" text-anchor="middle">Die 6 Juristen wählt das Parlament aus Vorschlägen</text>
+<text x="360" y="646" text-anchor="middle">des Justizchefs.</text>
+</svg>

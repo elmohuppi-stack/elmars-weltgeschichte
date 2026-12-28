@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 376" width="720" height="376">
+<title>Balkendiagramm: Zustimmung zur Kommunistischen Partei Chinas, direkt und geschützt erfragt</title>
+<style>.grund{fill:#fff}text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}.h{font-size:22px;font-weight:700}.l{font-weight:600}.a{fill:#9a3324}.pf{fill:#9a3324}.s{fill:#dfa595}.g{stroke:#8d9ba3;stroke-width:1.5;fill:none}@media (prefers-color-scheme:dark){.grund{fill:#13171a}text{fill:#e4e8ea}.a,.pf{fill:#e07a64}.s{fill:#7a453b}}</style>
+<rect class="grund" width="720" height="376"/>
+<text class="h" x="20" y="34">Zustimmung zur Kommunistischen Partei Chinas</text>
+<text x="20" y="62">zwei Arten zu fragen, nach Carter, Carter und Schick (2024)</text>
+<text class="l" x="60" y="108">Direkt gefragt: über 90 Prozent</text>
+<rect class="a" x="60" y="120" width="540" height="46"/>
+<path class="pf" d="M600 120h16l12 23l-12 23h-16z"/>
+<text class="l" x="60" y="214">Mit besserem Schutz: etwa 50 bis 70 Prozent</text>
+<rect class="a" x="60" y="226" width="300" height="46"/><rect class="s" x="360" y="226" width="120" height="46"/>
+<path class="g" d="M60 282v10"/><text x="60" y="316" text-anchor="middle">0 %</text>
+<path class="g" d="M210 282v10"/><text x="210" y="316" text-anchor="middle">25 %</text>
+<path class="g" d="M360 282v10"/><text x="360" y="316" text-anchor="middle">50 %</text>
+<path class="g" d="M510 282v10"/><text x="510" y="316" text-anchor="middle">75 %</text>
+<path class="g" d="M660 282v10"/><text x="660" y="316" text-anchor="middle">100 %</text>
+<path class="g" d="M60 282H660"/>
+<text x="60" y="354">Laut den Forschern ist auch dies noch eine Obergrenze.</text>
+</svg>

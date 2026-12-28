@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 436" width="720" height="436">
+<title>Sitzverteilung der Wahl in Pakistan 1970</title>
+<style>
+.grund{fill:#f7f4ec}text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:19px}
+.kopf{font-size:22px;font-weight:700}.land{font-weight:700;font-size:20px}
+.fiel{fill:#b8432f}.hielt{fill:#2f6f8f}.zeile{fill:#fff;stroke:#c9c3b4}
+.al{fill:#2f6f8f}.pp{fill:#b8432f}.rest{fill:#a7a9a6}.linie{stroke:#1a2024;stroke-width:2;stroke-dasharray:5 4}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}text{fill:#f2f4f5}.zeile{fill:#20272b;stroke:#46535a}.fiel{fill:#f0957f}.hielt{fill:#7fbcd8}.al{fill:#7fbcd8}.pp{fill:#f0957f}.rest{fill:#6d7476}.linie{stroke:#f2f4f5}}
+</style>
+<rect class="grund" width="720" height="436"/>
+<text x="16" y="34" class="kopf">Wahl in Pakistan 1970: alle 313 Sitze</text>
+<text x="16" y="74">Awami-Liga: 167</text>
+<text x="704" y="74" text-anchor="end">alle anderen: 146</text>
+<rect class="al" x="16.0" y="86" width="365.1" height="46"/>
+<rect class="rest" x="383.1" y="86" width="318.9" height="46"/>
+<path class="linie" d="M361.1 80V146"/>
+<text x="361.1" y="168" text-anchor="middle">absolute Mehrheit ab 157</text>
+<text x="16" y="214" class="land">Die direkt gewählten Sitze nach Landesteil</text>
+<text x="16" y="250">Ostpakistan, 162 Sitze: Awami-Liga 160, andere 2</text>
+<rect class="al" x="16.0" y="262" width="349.7" height="34"/>
+<rect class="rest" x="367.7" y="262" width="2.4" height="34"/>
+<text x="16" y="332">Westpakistan, 138 Sitze: Volkspartei 81, andere 57</text>
+<rect class="pp" x="16.0" y="344" width="176.0" height="34"/>
+<rect class="rest" x="194.0" y="344" width="123.3" height="34"/>
+<text x="16" y="414">Dazu 13 Sitze für Frauen, davon 7 an die Awami-Liga.</text>
+</svg>

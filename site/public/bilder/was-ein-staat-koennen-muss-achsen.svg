@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470">
+<title>Zwei Achsen: Staatsform und Staatsfähigkeit, vier Felder mit Beispielen</title>
+<style>
+.bg{fill:#f7f4ec}.feld{fill:#fff;stroke:#8d9ba3}text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024}
+.achse{font-size:19px;font-weight:700;fill:#6d2015}.kopf{font-size:19px;font-weight:700}.ort{font-size:22px;font-weight:700}.klein{font-size:18px}
+@media (prefers-color-scheme:dark){.bg{fill:#13171a}.feld{fill:#232a2e;stroke:#66757d}text{fill:#f2f4f5}.achse{fill:#ffc9bb}}
+</style>
+<rect class="bg" width="720" height="470"/>
+<text class="achse" x="411" y="32" text-anchor="middle">Wird die Regierung frei gewählt?</text>
+<text class="kopf" x="256" y="66" text-anchor="middle">ja</text>
+<text class="kopf" x="566" y="66" text-anchor="middle">nein</text>
+<text class="achse" transform="translate(28 262) rotate(-90)" text-anchor="middle">Was kann der Staat?</text>
+<text class="kopf" transform="translate(72 169) rotate(-90)" text-anchor="middle">viel</text>
+<text class="kopf" transform="translate(72 367) rotate(-90)" text-anchor="middle">wenig</text>
+<g><rect class="feld" x="104" y="78" width="304" height="182" rx="8"/><rect class="feld" x="414" y="78" width="304" height="182" rx="8"/>
+<rect class="feld" x="104" y="276" width="304" height="182" rx="8"/><rect class="feld" x="414" y="276" width="304" height="182" rx="8"/></g>
+<g text-anchor="middle">
+<text class="ort" x="256" y="156">Dänemark heute</text><text class="klein" x="256" y="194">gewählt und fähig</text><text class="klein" x="256" y="218">verwaltet</text>
+<text class="ort" x="566" y="156">Singapur, China</text><text class="klein" x="566" y="194">fähig verwaltet,</text><text class="klein" x="566" y="218">nicht frei gewählt</text>
+<text class="ort" x="256" y="354">USA im 19. Jh.</text><text class="klein" x="256" y="392">Wahlen, aber schwache</text><text class="klein" x="256" y="416">Verwaltung</text>
+<text class="ort" x="566" y="354">Zaire (Mobutu)</text><text class="klein" x="566" y="392">weder freie Wahlen</text><text class="klein" x="566" y="416">noch fähige Verwaltung</text>
+</g>
+</svg>

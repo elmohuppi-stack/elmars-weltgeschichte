@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 532" width="720" height="532">
+<title>Drei Antworten auf die Frage der Nachfolge</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.kopf{fill:#9a3324}.balken{fill:#9a3324}.achse{stroke:#8d9ba3;stroke-width:1;fill:none}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{font-size:21px;font-weight:700}.weiss{fill:#fff;font-size:22px;font-weight:700}.art{font-style:italic;fill:#9a3324}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}.kopf,.balken{fill:#9a3f30}text{fill:#e4e8ea}.weiss{fill:#fff}.art{fill:#f0957f}.achse{stroke:#66757d}}
+</style>
+<rect class="grund" width="720" height="532"/>
+<rect class="kasten" x="10" y="10" width="700" height="140"/><path class="kopf" d="M10 10h700v40H10z"/><text class="weiss" x="28" y="38">Mexiko: die starre Frist</text>
+<text class="art" x="28" y="80">Grenze</text><text x="190" y="80">sechs Jahre, nie wieder (Verfassung)</text>
+<text class="art" x="28" y="108">Nachfolger</text><text x="190" y="108">bestimmt in der Praxis der Amtsinhaber</text>
+<text class="art" x="28" y="136">Ende</text><text x="190" y="136">Wahlniederlage der PRI im Jahr 2000</text>
+<rect class="kasten" x="10" y="168" width="700" height="140"/><path class="kopf" d="M10 168h700v40H10z"/><text class="weiss" x="28" y="196">Sowjetunion: keine Frist</text>
+<text class="art" x="28" y="238">Grenze</text><text x="190" y="238">keine</text>
+<text class="art" x="28" y="266">Wechsel</text><text x="190" y="266">durch Tod oder Verschwörung, so 1964</text>
+<text class="art" x="28" y="294">Kehrseite</text><text x="190" y="294">alte Führung, wenig Erneuerung</text>
+<rect class="kasten" x="10" y="326" width="700" height="196"/><path class="kopf" d="M10 326h700v40H10z"/><text class="weiss" x="28" y="354">China: Regeln, zum großen Teil Gewohnheit</text>
+<text class="art" x="28" y="396">Grenze</text><text x="190" y="396">Altersgrenze (ungeschrieben),</text>
+<text class="art" x="28" y="424"></text><text x="190" y="424">zwei Amtszeiten als Staatspräsident</text>
+<text class="art" x="28" y="452">Nachfolger</text><text x="190" y="452">früh erkennbar, zweimal geordneter Wechsel</text>
+<text class="art" x="28" y="480">Seit 2018</text><text x="190" y="480">Amtszeitgrenze gestrichen;</text>
+<text class="art" x="28" y="508"></text><text x="190" y="508">Ende 2026 kein Nachfolger benannt</text>
+</svg>

@@ -453,6 +453,64 @@ export const UMBRUECHE: Reihe[] = [
     wirkung: ['geburt-des-modernen-europa-1700-1815', 'das-lange-19-jahrhundert-1815-1914', 'deutschland-einheit-und-freiheit', 'amerika-unabhaengigkeit'],
   },
   {
+    slug: 'demokratie', titel: 'Wer ist das Volk?', leittitel: 'Revolutionen, Demokratie und ihre Grenzen',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wie aus dem Gedanken, das Volk solle mitregieren, eine Staatsform wurde, wer draußen blieb und ob sie Zukunft hat.',
+    bild: '/bilder/sommer-1789-bastille-thevenin.jpg', ausschnitt: '50% 40%',
+    zeit: '1900 v. Chr. bis heute', von: -1900,
+    gruppen: [
+      { titel: 'Vor der Demokratie', teile: [
+        { topic: 'selbstregierung-vor-der-demokratie', titel: 'Regieren ohne König', zeit: '1900 v. Chr. – 1650', text: 'Athen, Assur, Städte und die Haudenosaunee: wer durfte mitmachen?' },
+        { topic: 'vom-gedanken-zur-forderung', titel: 'Vom Gedanken zur Forderung', zeit: '1640 – 1789', text: 'Putney, Kaffeehäuser, Rousseau, Genf und die Flugschriften.' },
+      ] },
+      { titel: 'Die Revolutionen', teile: [
+        { topic: 'amerika-1776', titel: 'Wessen Freiheit?', zeit: '1763 – 1783', text: 'Unabhängigkeit, Bürgerkrieg und wer ausgeschlossen blieb.' },
+        { topic: 'verfassung-von-1787', titel: 'Die Angst vor dem Volk', zeit: '1783 – 1791', text: 'Philadelphia streitet, wie viel das Volk selbst entscheiden soll.' },
+        { topic: 'sommer-1789', titel: 'Der Sommer 1789', zeit: '1789', text: 'Ballhaus, Bastille, Menschenrechte und der Marsch der Marktfrauen.' },
+        { topic: 'haiti-revolution', titel: 'Die Freiheit der Versklavten', zeit: '1789 – 1838', text: 'Haiti nimmt die Gleichheit ernst und bekommt eine Rechnung.' },
+        { topic: 'spanisch-amerika-revolutionen', titel: 'Bolívars Meer', zeit: '1808 – 1830', text: 'Aus dem Überseereich werden Republiken, oft mit Generälen.' },
+      ] },
+      { titel: 'Gegner und Kämpfe', teile: [
+        { topic: 'gegner-der-revolution', titel: 'Die anderen hatten auch Gründe', zeit: '1790 – 1848', text: 'Burke, die Vendée, die Päpste, de Maistre und Metternich.' },
+        { topic: 'revolution-1848', titel: 'Der Frühling der Völker', zeit: '1848 – 1851', text: 'Überall siegt die Revolution und verliert dann fast überall.' },
+        { topic: 'frauenwahlrecht', titel: 'Die andere Hälfte', zeit: '1791 – 1971', text: 'Wie Frauen erkämpften, was allgemein hieß und nicht war.' },
+      ] },
+      { titel: 'Krise und Ausbreitung', teile: [
+        { topic: 'demokratien-der-zwischenkriegszeit', titel: 'Als die Demokratien fielen', zeit: '1918 – 1939', text: 'Warum manche die Krise überlebten und andere nicht.' },
+        { topic: 'demokratie-nach-den-kolonialreichen', titel: 'Wählen nach dem Empire', zeit: '1947 – 1977', text: 'Indien, Pakistan und Ghana.' },
+        { topic: 'demokratie-1989', titel: 'Runde Tische und Panzer', zeit: '1974 – 2004', text: 'Von Lissabon bis Kiew, mit Peking als Gegenbild.' },
+        { topic: 'zukunft-der-demokratie', titel: 'Hat die Demokratie Zukunft?', zeit: 'Gegenwart', text: 'Zweifel, Krisen, China und offene Fragen.' },
+      ] },
+    ],
+    wirkung: ['franzoesische-revolution', 'amerika-unabhaengigkeit', 'england-revolution', 'britannien-wahlrecht', 'das-lange-19-jahrhundert-1815-1914', 'die-moderne-welt-seit-1945'],
+  },
+  {
+    slug: 'staatsformen', titel: 'Wie regiert man gut?', leittitel: 'Staatsformen im Vergleich',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Könige, Parteien, Priester, Beamte oder ausgeloste Bürger: was leisten sie, und wer kann ihnen widersprechen?',
+    bild: '/bilder/venedig-arsenal-canaletto.jpg', ausschnitt: '50% 40%',
+    zeit: '1032 bis heute', von: 1032,
+    gruppen: [
+      { titel: 'Die Frage', teile: [
+        { topic: 'was-ein-staat-koennen-muss', titel: 'Was ein Staat können muss', zeit: '1660 – heute', text: 'Dänemark, der Kongo und fünf Fragen an jede Herrschaft.' },
+      ] },
+      { titel: 'Herrschaft der wenigen', teile: [
+        { topic: 'herrschaft-der-koenige', titel: 'Der Thron', zeit: '1776 – heute', text: 'Warum es noch Könige gibt, die herrschen.' },
+        { topic: 'venedig-republik-der-wenigen', titel: 'Die Republik der wenigen', zeit: '1032 – 1797', text: 'Venedig und Florenz: kann eine Oberschicht sich bändigen?' },
+        { topic: 'herrschaft-der-beamten', titel: 'Regieren nach Prüfung', zeit: '1064 – heute', text: 'China, Preußen und die Herrschaft der Fähigsten.' },
+      ] },
+      { titel: 'Moderne Herrschaft', teile: [
+        { topic: 'einparteienstaaten', titel: 'Die Partei, die nicht abtritt', zeit: '1917 – heute', text: 'Mexiko, die Sowjetunion und China.' },
+        { topic: 'entwicklungsdiktaturen', titel: 'Erst reich, dann frei?', zeit: '1959 – 1997', text: 'Singapur, Südkorea und Zaire.' },
+        { topic: 'gottesstaaten', titel: 'Regieren im Namen Gottes', zeit: '756 – heute', text: 'Iran und der Kirchenstaat.' },
+      ] },
+      { titel: 'Ein anderer Weg', teile: [
+        { topic: 'buergerraete-und-losverfahren', titel: 'Das Los und die Bürgerräte', zeit: 'Antike – heute', text: 'Irland, Frankreich und Ostbelgien.' },
+      ] },
+    ],
+    wirkung: ['china-staat-heute', 'china-beamte', 'papsttum', 'iran-moderne', 'das-kurze-20-jahrhundert-1914-1991'],
+  },
+  {
     slug: 'kommunismus', titel: 'Kommunismus', leittitel: 'Traum, Revolution und Wirklichkeit',
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Was aus dem Versprechen einer Gesellschaft ohne Herren und Knechte wurde, und warum.',
