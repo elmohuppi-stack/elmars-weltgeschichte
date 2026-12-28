@@ -1,0 +1,131 @@
+---
+// Liste mit Suche, Sortierung und aufklappbarem Filter, im Aufbau wie die Startseite.
+// Jede Zeile (li) nennt ihre Werte je Gruppe als `data-<gruppe>`, mehrere durch Leerzeichen getrennt.
+interface Wert { id: string; name: string }
+interface Gruppe { id: string; name: string; werte: Wert[] }
+interface Props {
+  /** Schlüssel, unter dem sich der Browser den Stand für den Besuch merkt. */
+  merken: string;
+  /** Immer sichtbare Gruppe neben der Suche; mit `farbe` steht vor jedem Wert ein Licht. */
+  schnell: Gruppe & { farbe?: boolean };
+  gruppen: Gruppe[];
+  /** `nach` nennt das data-Feld, `ab` kehrt um; ohne `nach` gilt die Reihenfolge des Builds. */
+  sortierungen: { id: string; name: string; nach?: string; ab?: boolean }[];
+  platzhalter: string;
+}
+const { merken, schnell, gruppen, sortierungen, platzhalter } = Astro.props;
+---
+<div class="filterliste" data-merken={merken}>
+  <div class="leiste">
+    <input type="search" id="q" aria-label="Artikel suchen" placeholder={platzhalter} autocomplete="off" />
+    <select id="sort" aria-label="Sortierung">
+      {sortierungen.map((s) => <option value={s.id} data-nach={s.nach} data-ab={s.ab && ''}>{s.name}</option>)}
+    </select>
+    <div class="ansicht" role="group" aria-label={schnell.name}>
+      {schnell.werte.map((w) => (
+        <button type="button" data-gruppe={schnell.id} data-wert={w.id} aria-pressed="false">
+          {schnell.farbe && <span class={`q-punkt ${w.id}`} aria-hidden="true" />}<span data-zahl></span> {w.name}
+        </button>
+      ))}
+    </div>
+    <button type="button" class="fknopf" id="fknopf" aria-controls="filter" aria-expanded="false">Filter ▾</button>
+  </div>
+
+  <div class="filterfeld" id="filter" hidden>
+    {gruppen.map((g) => (
+      <div class="gruppe" role="group" aria-label={g.name}>
+        <span>{g.name}</span>
+        <div class="chips">
+          {g.werte.map((w) => <button type="button" data-gruppe={g.id} data-wert={w.id} data-marke={`${g.name}: ${w.name}`} aria-pressed="false">{w.name} <small data-zahl></small></button>)}
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <div class="stand">
+    <p id="zahl" role="status"></p>
+    <span class="chips" id="aktiv"></span>
+    <button type="button" id="leeren" hidden>Filter zurücksetzen</button>
+  </div>
+
+  <ul class="q-liste"><slot /></ul>
+  <p id="leer" class="q-leise" hidden>Kein Artikel passt zu dieser Auswahl.</p>
+  <button type="button" class="q-knopf" id="mehr" hidden>Weitere Artikel zeigen</button>
+</div>
+
+<script>
+  const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+  const wurzel = $('.filterliste');
+  const liste = $('.q-liste');
+  const alle = [...liste.children] as HTMLElement[];
+  const texte = new Map(alle.map((li) => [li, li.textContent!.toLowerCase()]));
+  const knoepfe = [...wurzel.querySelectorAll<HTMLButtonElement>('[data-gruppe]')];
+  const gruppen = [...new Set(knoepfe.map((k) => k.dataset.gruppe!))];
+  const suche = $<HTMLInputElement>('#q');
+  const sortierung = $<HTMLSelectElement>('#sort');
+  const SCHRITT = 24;
+
+  const stand = JSON.parse(sessionStorage.getItem(wurzel.dataset.merken!) ?? '{}');
+  const wahl = new Map(gruppen.map((g) => [g, new Set<string>(stand.wahl?.[g])]));
+  let offen: boolean = stand.offen ?? false;
+  let grenze: number = stand.grenze ?? SCHRITT;
+  suche.value = stand.q ?? '';
+  if (stand.sort) sortierung.value = stand.sort;
+
+  const werte = new Map(alle.map((li) => [li, new Map(gruppen.map((g) => [g, li.getAttribute(`data-${g}`)?.split(' ') ?? []]))]));
+  const passt = (li: HTMLElement, ohne?: string) =>
+    suche.value.toLowerCase().split(/\s+/).every((w) => texte.get(li)!.includes(w))
+    && gruppen.every((g) => g === ohne || !wahl.get(g)!.size || werte.get(li)!.get(g)!.some((w) => wahl.get(g)!.has(w)));
+
+  function zeigen() {
+    const { nach, ab } = sortierung.selectedOptions[0].dataset;
+    const folge = [...alle];
+    if (nach) folge.sort((x, y) => x.getAttribute(`data-${nach}`)!.localeCompare(y.getAttribute(`data-${nach}`)!, 'de', { numeric: true }));
+    if (ab !== undefined) folge.reverse();
+    let n = 0;
+    for (const li of folge) li.hidden = !passt(li) || ++n > grenze;
+    liste.append(...folge);
+
+    // Die Zahl zeigt, was ein Klick zusammen mit den anderen Gruppen ergäbe.
+    for (const k of knoepfe) {
+      const { gruppe, wert } = k.dataset as { gruppe: string; wert: string };
+      const an = wahl.get(gruppe)!.has(wert);
+      const zahl = alle.filter((li) => werte.get(li)!.get(gruppe)!.includes(wert) && passt(li, gruppe)).length;
+      k.querySelector('[data-zahl]')!.textContent = String(zahl);
+      k.setAttribute('aria-pressed', String(an));
+      k.disabled = !zahl && !an;
+    }
+    const marken = knoepfe.filter((k) => k.dataset.marke && wahl.get(k.dataset.gruppe!)!.has(k.dataset.wert!));
+    $('#filter').hidden = !offen;
+    $('#fknopf').textContent = `Filter${marken.length ? ` (${marken.length})` : ''} ${offen ? '▴' : '▾'}`;
+    $('#fknopf').setAttribute('aria-expanded', String(offen));
+    $('#aktiv').replaceChildren(...(offen ? [] : marken).map((m) => {
+      const k = document.createElement('button');
+      k.type = 'button';
+      k.textContent = `${m.dataset.marke} ×`;
+      k.setAttribute('aria-label', `Filter ${m.dataset.marke} entfernen`);
+      k.addEventListener('click', () => m.click());
+      return k;
+    }));
+    $('#zahl').textContent = `${n} Artikel`;
+    $('#leeren').hidden = !suche.value && ![...wahl.values()].some((m) => m.size);
+    $('#leer').hidden = n > 0;
+    $('#mehr').hidden = n <= grenze;
+    sessionStorage.setItem(wurzel.dataset.merken!, JSON.stringify({
+      wahl: Object.fromEntries([...wahl].map(([g, m]) => [g, [...m]])), offen, grenze, q: suche.value, sort: sortierung.value,
+    }));
+  }
+  const neu = () => { grenze = SCHRITT; zeigen(); };
+
+  for (const k of knoepfe) k.addEventListener('click', () => {
+    const menge = wahl.get(k.dataset.gruppe!)!;
+    if (!menge.delete(k.dataset.wert!)) menge.add(k.dataset.wert!);
+    neu();
+  });
+  suche.addEventListener('input', neu);
+  sortierung.addEventListener('change', neu);
+  $('#fknopf').addEventListener('click', () => { offen = !offen; zeigen(); });
+  $('#leeren').addEventListener('click', () => { wahl.forEach((m) => m.clear()); suche.value = ''; neu(); suche.focus(); });
+  $('#mehr').addEventListener('click', () => { grenze += SCHRITT; zeigen(); });
+  zeigen();
+</script>

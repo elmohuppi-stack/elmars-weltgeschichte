@@ -1,0 +1,14 @@
+---
+interface Props { reiter: 'text' | 'vertonung' }
+const { reiter } = Astro.props;
+const wege = [
+  { id: 'text', href: '/qualitaet/', name: 'Text' },
+  { id: 'vertonung', href: '/qualitaet/vertonung/', name: 'Vertonung' },
+];
+---
+<header class="q-kopfzeile">
+  <h1>Qualität</h1>
+  <nav aria-label="Bereiche der Qualitätsseite">
+    {wege.map((w) => <a href={w.href} aria-current={w.id === reiter ? 'page' : undefined}>{w.name}</a>)}
+  </nav>
+</header>

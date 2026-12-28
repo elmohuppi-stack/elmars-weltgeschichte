@@ -1,0 +1,50 @@
+---
+import '../../styles/qualitaet.css';
+import Base from '../../layouts/Base.astro';
+import Filterliste from '../../komponenten/Filterliste.astro';
+import Qualitaetskopf from '../../komponenten/Qualitaetskopf.astro';
+import { STAND, vertonung, type Stand } from '../../lib/vertonung';
+
+const { zeilen, uebersicht } = await vertonung();
+const gebaut = new Date().toLocaleString('de-DE', { dateStyle: 'long', timeStyle: 'short', timeZone: 'Europe/Berlin' });
+---
+<Base title="Qualität: Vertonung" description="Welche Artikel mit welcher KI-Stimme vertont sind und welche Aufnahmen noch fehlen.">
+  <div class="uebersicht qualitaet">
+    <Qualitaetskopf reiter="vertonung" />
+    <p class="q-leise q-info">Welche der {zeilen.length} Fassungen haben eine Aufnahme? Veröffentlichter Stand vom {gebaut} Uhr; was auf dem Server schon fertig, aber noch nicht eingetragen ist, fehlt hier.</p>
+    <dl class="q-stimmen">
+      {uebersicht.map((s) => (
+        <div>
+          <dt>{s.name}</dt>
+          <dd><b>{s.fertig}</b> von {zeilen.length}{s.veraltet > 0 && `, ${s.veraltet} veraltet`}</dd>
+          <dd class="q-fortschritt" aria-hidden="true"><i style={`width:${(100 * s.fertig) / zeilen.length}%`} /></dd>
+        </div>
+      ))}
+    </dl>
+    <Filterliste
+      merken="qualitaet-vertonung"
+      platzhalter="Zum Beispiel China, Russland oder Geld"
+      schnell={{ id: 'aufnahme', name: 'Aufnahme', werte: [{ id: 'ja', name: 'vertont' }, { id: 'nein', name: 'ohne' }] }}
+      gruppen={[
+        ...uebersicht.map((s) => ({ id: `stimme-${s.id}`, name: s.name, werte: (Object.keys(STAND) as Stand[]).filter((x) => x !== 'veraltet' || s.veraltet).map((id) => ({ id, name: STAND[id] })) })),
+        { id: 'fassung', name: 'Fassung', werte: [{ id: 'kurz', name: 'kurz' }, { id: 'lang', name: 'lang' }] },
+      ]}
+      sortierungen={[
+        { id: 'stand', name: 'Vertonte zuerst' },
+        { id: 'az', name: 'A bis Z', nach: 'titel' },
+        { id: 'kurz', name: 'Kürzeste zuerst', nach: 'zeichen' },
+        { id: 'lang', name: 'Längste zuerst', nach: 'zeichen', ab: true },
+      ]}
+    >
+      {zeilen.map((z) => (
+        <li class="q-ton" data-aufnahme={z.je.some((s) => s.minuten) ? 'ja' : 'nein'} data-fassung={z.kurz ? 'kurz' : 'lang'} data-zeichen={z.zeichen} data-titel={z.titel}
+          {...Object.fromEntries(z.je.map((s) => [`data-stimme-${s.id}`, s.stand]))}>
+          <div><a class="titel" href={z.link}>{z.titel}</a> <span class="q-leise">{z.kurz ? 'Kurze Fassung' : 'Lange Fassung'}</span></div>
+          <ul class="q-marken">
+            {z.je.map((s) => <li data-stand={s.stand}>{s.name} <span>{s.stand === 'fertig' ? `${s.minuten} Min.` : STAND[s.stand]}</span></li>)}
+          </ul>
+        </li>
+      ))}
+    </Filterliste>
+  </div>
+</Base>
