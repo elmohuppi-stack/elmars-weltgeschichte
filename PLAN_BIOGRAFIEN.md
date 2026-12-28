@@ -2,20 +2,34 @@
 
 Lange Biografien nach dem Skill `biografie-schreiben`. Jedes Leben bekommt zuerst ein Dossier mit Leitfrage und Kapitelplan unter `sources/biografien/`, dann den Artikel.
 
-Alle fünf Personen nach Talleyrand wechseln zwischen Welten, und ihr Leben hat deutliche Wendepunkte.
+Die fünf Personen der Nummern 2 bis 6 wechseln zwischen Welten, und ihr Leben hat deutliche Wendepunkte.
 
-Stand: 28. Dezember 2026. Die Angaben zu den fünf neuen Personen stammen aus allgemeiner Kenntnis und sind noch nicht geprüft. Die Leitfragen sind vorläufig.
+Stand: 28. Dezember 2026. Die Nummern 2 bis 6 liegen als Entwurf vor; die Stichpunkte unten sind die Planung von vorher, maßgeblich sind jetzt Dossier und Artikel.
 
 ## Reihenfolge
 
 | Nr. | Person | Lebenszeit | Stand |
 |---|---|---|---|
-| 1 | Talleyrand | 1754–1838 | Dossier fertig, Kapitel 1 bis 3 als Entwurf |
-| 2 | Leo Africanus | um 1486 bis nach 1527 | eingeplant |
-| 3 | Adam Schall von Bell | 1592–1666 | eingeplant |
-| 4 | Georg Forster | 1754–1794 | eingeplant |
-| 5 | Emily Ruete | 1844–1924 | eingeplant |
-| 6 | M. N. Roy | 1887–1954 | eingeplant |
+| 1 | Talleyrand | 1754–1838 | veröffentlicht |
+| 2 | Leo Africanus | um 1486 bis nach 1527 | Entwurf, geprüft und abgenommen |
+| 3 | Adam Schall von Bell | 1592–1666 | Entwurf, geprüft und abgenommen |
+| 4 | Georg Forster | 1754–1794 | Entwurf, geprüft und abgenommen |
+| 5 | Emily Ruete | 1844–1924 | Entwurf, geprüft und abgenommen |
+| 6 | M. N. Roy | 1887–1954 | Entwurf, geprüft und abgenommen |
+| 7 | Maimonides | 1138–1204 | vorgemerkt |
+| 8 | Saladin | 1137/38–1193 | vorgemerkt |
+| 9 | Abd ar-Rahman III. | 891–961 | vorgemerkt |
+| 10 | Rollo | um 860–932 | vorgemerkt |
+| 11 | Harun al-Raschid | um 766–809 | vorgemerkt |
+| 12 | Karl Martell | um 688–741 | vorgemerkt |
+| 13 | Theodora | um 500–548 | vorgemerkt |
+| 14 | Gregor der Große | um 540–604 | vorgemerkt |
+| 15 | Boethius | um 480–524 | vorgemerkt |
+| 16 | Justinian I. | 482–565 | vorgemerkt |
+| 17 | Theoderich der Große | um 454–526 | vorgemerkt |
+| 18 | Peter der Große | 1672–1725 | vorgemerkt |
+
+Die Nummern 7 bis 18 sind am 28. Dezember 2026 dazugekommen. Leitfrage, Wendepunkte und Anschlüsse werden ergänzt, wenn sie an der Reihe sind. Bei Peter dem Großen ist vorher der Artikel `russland-peter-katharina` zu lesen, damit sich beide nicht wiederholen.
 
 ## Leo Africanus
 
