@@ -12,3 +12,37 @@ services:
       - /var/www/weltgeschichte-audio:/usr/share/nginx/html/audio:ro
     mem_limit: 64m
     restart: unless-stopped
+
+  # Zeigt die Reihenfolge der Vertonung und zieht Aufträge vor. Die Aufträge sind nur lesbar.
+  weltgeschichte-warteschlange:
+    container_name: weltgeschichte-warteschlange
+    build: deploy/warteschlange
+    volumes:
+      - /srv/weltgeschichte-tts/auftraege:/w/auftraege:ro
+      - /srv/weltgeschichte-tts/stand:/w/stand:ro
+      - /srv/weltgeschichte-tts/vorrang:/w/vorrang
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 64m
+    restart: unless-stopped
+
+  # Anmeldung mit Passkey (Pocket ID) für das Vorziehen. Zugangsdaten stehen nur auf dem Server;
+  # Vorlage: deploy/anmeldung.cfg.example. Fehlen sie, soll das Deploy abbrechen statt Ordner anzulegen.
+  weltgeschichte-anmeldung:
+    container_name: weltgeschichte-anmeldung
+    image: quay.io/oauth2-proxy/oauth2-proxy:v7.15.6
+    command: ["--config=/anmeldung/anmeldung.cfg"]
+    user: "0:0"
+    volumes:
+      - type: bind
+        source: /etc/weltgeschichte-anmeldung
+        target: /anmeldung
+        read_only: true
+        bind:
+          create_host_path: false
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 64m
+    restart: unless-stopped

@@ -21,30 +21,137 @@ const gebaut = new Date().toLocaleString('de-DE', { dateStyle: 'long', timeStyle
         </div>
       ))}
     </dl>
+    <div class="q-schlange">
+      <p id="schlange" role="status">Die Warteschlange wird geladen …</p>
+      <a id="anmelden" href="/oauth2/start?rd=%2Fqualitaet%2Fvertonung%2F" hidden>Anmelden, um Artikel vorzuziehen</a>
+    </div>
     <Filterliste
       merken="qualitaet-vertonung"
       platzhalter="Zum Beispiel China, Russland oder Geld"
       schnell={{ id: 'aufnahme', name: 'Aufnahme', werte: [{ id: 'ja', name: 'vertont' }, { id: 'nein', name: 'ohne' }] }}
       gruppen={[
+        { id: 'schlange', name: 'Warteschlange', werte: [{ id: 'laeuft', name: 'wird gesprochen' }, { id: 'wartet', name: 'wartet' }, { id: 'nein', name: 'nicht dabei' }] },
         ...uebersicht.map((s) => ({ id: `stimme-${s.id}`, name: s.name, werte: (Object.keys(STAND) as Stand[]).filter((x) => x !== 'veraltet' || s.veraltet).map((id) => ({ id, name: STAND[id] })) })),
         { id: 'fassung', name: 'Fassung', werte: [{ id: 'kurz', name: 'kurz' }, { id: 'lang', name: 'lang' }] },
       ]}
       sortierungen={[
         { id: 'stand', name: 'Vertonte zuerst' },
+        { id: 'platz', name: 'Als Nächstes dran', nach: 'platz' },
         { id: 'az', name: 'A bis Z', nach: 'titel' },
         { id: 'kurz', name: 'Kürzeste zuerst', nach: 'zeichen' },
         { id: 'lang', name: 'Längste zuerst', nach: 'zeichen', ab: true },
       ]}
     >
       {zeilen.map((z) => (
-        <li class="q-ton" data-aufnahme={z.je.some((s) => s.minuten) ? 'ja' : 'nein'} data-fassung={z.kurz ? 'kurz' : 'lang'} data-zeichen={z.zeichen} data-titel={z.titel}
+        <li class="q-ton" data-slug={z.id} data-platz="99999" data-schlange="nein" data-aufnahme={z.je.some((s) => s.minuten) ? 'ja' : 'nein'} data-fassung={z.kurz ? 'kurz' : 'lang'} data-zeichen={z.zeichen} data-titel={z.titel}
           {...Object.fromEntries(z.je.map((s) => [`data-stimme-${s.id}`, s.stand]))}>
           <div><a class="titel" href={z.link}>{z.titel}</a> <span class="q-leise">{z.kurz ? 'Kurze Fassung' : 'Lange Fassung'}</span></div>
           <ul class="q-marken">
-            {z.je.map((s) => <li data-stand={s.stand}>{s.name} <span>{s.stand === 'fertig' ? `${s.minuten} Min.` : STAND[s.stand]}</span></li>)}
+            {z.je.map((s) => <li data-stand={s.stand} data-stimme={s.id}>{s.name} <span>{s.stand === 'fertig' ? `${s.minuten} Min.` : STAND[s.stand]}</span></li>)}
+            <li class="q-prio" hidden><button type="button">Vorziehen</button></li>
           </ul>
         </li>
       ))}
     </Filterliste>
+    <dialog class="q-dialog" id="nachfrage" aria-labelledby="nachfrage-titel">
+      <h2 id="nachfrage-titel">Wollen Sie wirklich die Vertonung priorisieren?</h2>
+      <p id="nachfrage-text"></p>
+      <p id="nachfrage-fehler" role="alert"></p>
+      <div>
+        <button type="button" class="q-knopf" id="ja">Ja, priorisieren</button>
+        <button type="button" class="q-knopf" id="nein">Abbrechen</button>
+      </div>
+    </dialog>
   </div>
 </Base>
+
+<script>
+  interface Schlange { laeuft: { name: string; teil: number; teile: number } | null; folge: string[] }
+  const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+  const zeilen = new Map([...document.querySelectorAll<HTMLElement>('.q-ton')].map((li) => [li.dataset.slug!, li]));
+  const marken = [...document.querySelectorAll<HTMLElement>('.q-ton [data-stimme]')];
+  const urtext = new Map(marken.map((m) => [m, m.querySelector('span')!.textContent!]));
+  const dialog = $<HTMLDialogElement>('#nachfrage');
+  let angemeldet = false;
+  let gewaehlt = '';
+
+  /** Aufträge heißen slug@stimme, die für Ryan nur slug. */
+  const teile = (name: string) => { const [slug, stimme = 'ryan'] = name.split('@'); return { slug, stimme, li: zeilen.get(slug) }; };
+  const marke = (name: string) => { const { li, stimme } = teile(name); return li?.querySelector<HTMLElement>(`[data-stimme="${stimme}"]`); };
+  const stimmname = (name: string) => marke(name)?.firstChild?.textContent?.trim() ?? teile(name).stimme;
+  const titel = (name: string) => {
+    const { li, slug } = teile(name);
+    return li ? `„${li.querySelector('.titel')!.textContent}“ (${li.dataset.fassung === 'kurz' ? 'Kurze' : 'Lange'} Fassung)` : slug;
+  };
+
+  function zeigen({ laeuft, folge }: Schlange) {
+    for (const [m, text] of urtext) { m.querySelector('span')!.textContent = text; delete m.dataset.wartet; }
+    for (const li of zeilen.values()) {
+      Object.assign(li.dataset, { platz: '99999', schlange: 'nein', auftrag: '' });
+      li.querySelector<HTMLElement>('.q-prio')!.hidden = true;
+    }
+    folge.forEach((name, i) => {
+      const { li } = teile(name);
+      const m = marke(name);
+      if (m) { m.querySelector('span')!.textContent = `Platz ${i + 1}`; m.dataset.wartet = ''; }
+      if (!li || li.dataset.auftrag) return;
+      Object.assign(li.dataset, { platz: String(i + 1), schlange: 'wartet', auftrag: name });
+      li.querySelector<HTMLElement>('.q-prio')!.hidden = !angemeldet || i === 0;
+    });
+    if (laeuft) {
+      const { li } = teile(laeuft.name);
+      const m = marke(laeuft.name);
+      if (m) { m.querySelector('span')!.textContent = `${laeuft.teil} von ${laeuft.teile}`; m.dataset.wartet = ''; }
+      if (li) Object.assign(li.dataset, { platz: '0', schlange: li.dataset.schlange === 'wartet' ? 'laeuft wartet' : 'laeuft' });
+    }
+    $('#schlange').textContent = [
+      laeuft ? `Wird gerade gesprochen: ${titel(laeuft.name)} mit ${stimmname(laeuft.name)}, Stück ${laeuft.teil} von ${laeuft.teile}.` : folge.length ? 'Der Server spricht gerade nichts.' : '',
+      folge.length ? `Danach: ${titel(folge[0])} mit ${stimmname(folge[0])}. Es warten ${folge.length} Aufnahmen.` : 'Es warten keine weiteren Aufnahmen.',
+    ].join(' ').trim();
+    $('.filterliste').dispatchEvent(new Event('werte-neu'));
+  }
+
+  async function laden() {
+    try {
+      const antwort = await fetch('/vertonung/warteschlange', { cache: 'no-store' });
+      if (!antwort.ok) throw new Error(String(antwort.status));
+      zeigen(await antwort.json());
+    } catch {
+      $('#schlange').textContent = 'Die Warteschlange ist gerade nicht erreichbar.';
+    }
+  }
+
+  for (const li of zeilen.values()) li.querySelector('.q-prio button')!.addEventListener('click', () => {
+    gewaehlt = li.dataset.auftrag!;
+    $('#nachfrage-text').textContent = `${titel(gewaehlt)} wird dann als Nächstes mit ${stimmname(gewaehlt)} gesprochen, sobald der laufende Artikel fertig ist.`;
+    $('#nachfrage-fehler').textContent = '';
+    dialog.showModal();
+  });
+  $('#nein').addEventListener('click', () => dialog.close());
+  $('#ja').addEventListener('click', async () => {
+    const ja = $<HTMLButtonElement>('#ja');
+    ja.disabled = true;
+    try {
+      const antwort = await fetch('/vertonung/vorziehen', { method: 'POST', body: gewaehlt });
+      if (antwort.ok) {
+        zeigen(await antwort.json());
+        dialog.close();
+      } else {
+        if (antwort.status === 401) $('#anmelden').hidden = false;
+        $('#nachfrage-fehler').textContent = antwort.status === 401 ? 'Die Anmeldung ist abgelaufen. Bitte neu anmelden.'
+          : antwort.status === 404 ? 'Dieser Auftrag wartet nicht mehr.' : 'Das hat nicht geklappt. Bitte später noch einmal versuchen.';
+      }
+    } catch {
+      $('#nachfrage-fehler').textContent = 'Der Server ist gerade nicht erreichbar.';
+    }
+    ja.disabled = false;
+  });
+
+  try {
+    const status = (await fetch('/vertonung/angemeldet', { cache: 'no-store' })).status;
+    angemeldet = status === 204;
+    $('#anmelden').hidden = status !== 401;
+  } catch { /* ohne Server bleibt es bei der Anzeige */ }
+  await laden();
+  setInterval(() => { if (!document.hidden && !dialog.open) laden(); }, 60_000);
+</script>

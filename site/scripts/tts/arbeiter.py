@@ -23,7 +23,7 @@ VERSUCHE = 5
 MIN_TREUE = 0.9
 MAX_LUECKE = 5  # Wörter am Stück
 
-for o in ("auftraege", "fertig", "fehler", "lager", "m"):
+for o in ("auftraege", "fertig", "fehler", "lager", "m", "stand", "vorrang"):
     os.makedirs(f"/w/{o}", exist_ok=True)
 pruefer = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8", cpu_threads=4, download_root="/w/m/whisper")
 
@@ -154,11 +154,25 @@ def spreche(t, stimme):
     return datei
 
 
-def vertone(a):
+def reihenfolge(pfad):
+    """Vorgezogene Aufträge zuerst, der zuletzt vorgezogene ganz vorn; danach nach Änderungszeit (scripts/vertonen.mjs)."""
+    vorrang = f"/w/vorrang/{os.path.basename(pfad)[:-5]}"
+    return (0, -os.path.getmtime(vorrang)) if os.path.exists(vorrang) else (1, os.path.getmtime(pfad))
+
+
+def melde(name, teil, teile):
+    """Was gerade gesprochen wird, für die Seite „Qualität, Vertonung“ (deploy/warteschlange)."""
+    with open("/w/stand/neu.json", "w") as f:
+        json.dump({"name": name, "teil": teil, "teile": teile}, f)
+    os.replace("/w/stand/neu.json", "/w/stand/laeuft.json")
+
+
+def vertone(a, name):
     stimme = a.get("stimme", "ryan")
     bereite_vor(stimme)
     pcm, kapitel, nummer = b"", [], 0
     for i, t in enumerate(a["teile"]):
+        melde(name, i + 1, len(a["teile"]))
         with wave.open(spreche(t, stimme)) as w:
             ton = w.readframes(w.getnframes())
         if t["kapitel"] != nummer:
@@ -176,7 +190,7 @@ def vertone(a):
 
 
 # Nach jedem Artikel neu nachsehen: Währenddessen können Aufträge dazukommen.
-while offen := sorted(glob.glob("/w/auftraege/*.json"), key=os.path.getmtime):
+while offen := sorted(glob.glob("/w/auftraege/*.json"), key=reihenfolge):
     pfad = offen[0]
     with open(pfad) as f:
         stand = f.read()
@@ -184,7 +198,7 @@ while offen := sorted(glob.glob("/w/auftraege/*.json"), key=os.path.getmtime):
     print("beginne", pfad, flush=True)
     name = os.path.basename(pfad)[:-5]  # slug, bei weiteren Stimmen slug@stimme
     try:
-        eintrag = vertone(a)
+        eintrag = vertone(a, name)
         with open(f"/w/fertig/{name}.json", "w") as f:
             json.dump(eintrag, f)
         print("✓", name, eintrag["datei"], flush=True)
@@ -195,4 +209,8 @@ while offen := sorted(glob.glob("/w/auftraege/*.json"), key=os.path.getmtime):
     with open(pfad) as f:
         if f.read() == stand:  # nicht löschen, wenn inzwischen eine neue Fassung kam
             os.remove(pfad)
+            if os.path.exists(f"/w/vorrang/{name}"):
+                os.remove(f"/w/vorrang/{name}")
+if os.path.exists("/w/stand/laeuft.json"):
+    os.remove("/w/stand/laeuft.json")
 print("Alle Aufträge erledigt.", flush=True)

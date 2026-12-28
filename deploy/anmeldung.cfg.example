@@ -1,0 +1,22 @@
+# Vorlage für /etc/weltgeschichte-anmeldung/anmeldung.cfg auf dem Server (root, Mode 600).
+# Hier nur Platzhalter, nie echte Zugangsdaten. Daneben liegt emails.txt mit den zugelassenen Adressen.
+provider = "oidc"
+provider_display_name = "Pocket ID"
+oidc_issuer_url = "https://id.elmarhepp.de"
+client_id = "AUS_POCKET_ID"
+client_secret = "AUS_POCKET_ID"
+cookie_secret = "ZUFALL_32_ZEICHEN"
+redirect_url = "https://weltgeschichte.elmarhepp.de/oauth2/callback"
+authenticated_emails_file = "/anmeldung/emails.txt"
+# Ohne Mailversand liefert Pocket ID email_verified=false; den Zugang regelt emails.txt.
+insecure_oidc_allow_unverified_email = true
+code_challenge_method = "S256"
+upstreams = ["static://202"]
+reverse_proxy = true
+http_address = "0.0.0.0:4180"
+skip_provider_button = true
+cookie_name = "__Host-vertonung"
+cookie_secure = true
+cookie_httponly = true
+cookie_samesite = "lax"
+cookie_expire = "720h"

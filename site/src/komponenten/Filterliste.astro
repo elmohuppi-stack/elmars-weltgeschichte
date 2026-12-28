@@ -72,7 +72,8 @@ const { merken, schnell, gruppen, sortierungen, platzhalter } = Astro.props;
   suche.value = stand.q ?? '';
   if (stand.sort) sortierung.value = stand.sort;
 
-  const werte = new Map(alle.map((li) => [li, new Map(gruppen.map((g) => [g, li.getAttribute(`data-${g}`)?.split(' ') ?? []]))]));
+  const lies = () => new Map(alle.map((li) => [li, new Map(gruppen.map((g) => [g, li.getAttribute(`data-${g}`)?.split(' ') ?? []]))]));
+  let werte = lies();
   const passt = (li: HTMLElement, ohne?: string) =>
     suche.value.toLowerCase().split(/\s+/).every((w) => texte.get(li)!.includes(w))
     && gruppen.every((g) => g === ohne || !wahl.get(g)!.size || werte.get(li)!.get(g)!.some((w) => wahl.get(g)!.has(w)));
@@ -127,5 +128,7 @@ const { merken, schnell, gruppen, sortierungen, platzhalter } = Astro.props;
   $('#fknopf').addEventListener('click', () => { offen = !offen; zeigen(); });
   $('#leeren').addEventListener('click', () => { wahl.forEach((m) => m.clear()); suche.value = ''; neu(); suche.focus(); });
   $('#mehr').addEventListener('click', () => { grenze += SCHRITT; zeigen(); });
+  // Eine Seite, die data-Werte nachträglich ändert, meldet das hiermit.
+  wurzel.addEventListener('werte-neu', () => { werte = lies(); zeigen(); });
   zeigen();
 </script>

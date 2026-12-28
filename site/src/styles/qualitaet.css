@@ -51,6 +51,18 @@
 .q-marken li { padding: .05rem .55rem; border: 1px dashed var(--linie); border-radius: 4px; color: var(--leise); }
 .q-marken [data-stand="fertig"] { border: 1px solid var(--gruen); background: light-dark(#e4f0ea, #1c2b25); color: var(--text); }
 .q-marken [data-stand="veraltet"] { border: 1px solid var(--gelb); color: var(--text); }
+.q-marken [data-wartet] { border-style: solid; color: var(--text); }
+.q-marken .q-prio { padding: 0; border: 0; }
+.q-prio button { padding: .05rem .55rem; background: var(--text); color: var(--grund); border: 1px solid var(--text); border-radius: 4px; }
+.q-schlange { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1.5rem; margin-top: 1rem; padding: .6rem .9rem; background: var(--feld); }
+.q-schlange p { margin: 0; }
+.q-dialog { max-width: min(32rem, calc(100vw - 2rem)); padding: 1.5rem; background: var(--grund); color: var(--text); border: 1px solid var(--rand); border-radius: 6px; }
+.q-dialog::backdrop { background: rgb(0 0 0 / .5); }
+.q-dialog h2 { margin: 0; font-size: 1.35rem; }
+.q-dialog p { margin: .8rem 0 0; }
+.q-dialog p:empty { display: none; }
+#nachfrage-fehler { font-weight: 650; }
+.q-dialog div { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.3rem; }
 
 /* Ein Artikel */
 .q-artikel { max-width: 56rem; font-size: clamp(2.1rem, 1.5rem + 2vw, 3.1rem); }
