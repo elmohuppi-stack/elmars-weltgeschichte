@@ -38,6 +38,8 @@ Bei Kabul entstand das größte Gefängnis, mit völlig dunklen Zellen und laute
 
 Weitere Gefängnisse folgten, auch in Polen, Rumänien und Litauen. Der Europäische Gerichtshof für Menschenrechte [verurteilte diese Staaten](https://prd-echr.coe.int/documents/d/echr/FS_Secret_detention_ENG) später. Er verurteilte auch Mazedonien, wegen eines Deutschen. Khaled el-Masri war an der Grenze festgehalten worden, weil sein Name dem eines Gesuchten glich. Die CIA flog ihn nach Afghanistan und behielt ihn monatelang, obwohl sich der Irrtum früh zeigte. Schließlich setzte man ihn auf einer Straße in Albanien ab.
 
+![Weltkarte mit acht nummerierten Punkten: Guantánamo auf Kuba, Stare Kiejkuty in Polen, Litauen, Rumänien, das Gefängnis COBALT bei Kabul, Thailand, Mazedonien und Albanien. Eine gestrichelte Linie führt von Mazedonien nach Kabul.](/bilder/geheim-haftorte-karte.svg "Haftorte, die im Artikel vorkommen, und der Weg des Khaled el-Masri. Die Punkte für Litauen, Rumänien und Thailand stehen für das ganze Land, nicht für einen bestimmten Ort. Die Linie ist schematisch und keine Flugroute. | Karte: eigene Darstellung, Küsten: [Natural Earth](https://www.naturalearthdata.com/), gemeinfrei.")
+
 ## Waffen, die es nicht gab
 
 Zur selben Zeit bereitete Washington den Krieg gegen den Irak vor. Der wichtigste Zeuge für angebliche Biowaffenlabore war ein Iraker, den der [Bundesnachrichtendienst](https://nsarchive2.gwu.edu/NSAEBB/NSAEBB234/index.htm) befragt hatte. Sein Deckname war Curveball. Deutsche Beamte sagten später, sie hätten vor ihm gewarnt. Außenminister Colin Powell trug seine Angaben trotzdem vor den Vereinten Nationen vor. Die Labore wurden nie gefunden, und 2011 gab der Mann zu, alles erfunden zu haben.
