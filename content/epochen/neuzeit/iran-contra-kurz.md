@@ -37,6 +37,8 @@ Zur selben Zeit hielten Gruppen, die dem Iran nahestanden, im Libanon Amerikaner
 
 Einige Entführte kamen frei, doch bald wurden neue Amerikaner verschleppt. North hatte unterdessen eine Verwendung für die Gewinne gefunden. Die Iraner zahlten weit mehr, als die Waffen die US-Armee gekostet hatten, und ein Teil der Differenz ging an die Contras. Der Sonderermittler konnte [mindestens 3,6 Millionen Dollar](https://irp.fas.org/offdocs/walsh/chap_08.htm) nachweisen.
 
+![Schema des Geldwegs: Waffen aus den USA gehen über das Unternehmen von North, Secord und Hakim an den Iran, dessen Zahlungen teils an die Contras fließen.](/bilder/geheim-iran-contra-geldweg.svg "Der Weg der Raketen und des Geldes. Zwischen Lieferant und Empfänger saß das „Unternehmen“, und dort blieb ein guter Teil hängen. | Eigene Darstellung nach dem [Schlussbericht des Sonderermittlers, Kapitel 8](https://irp.fas.org/offdocs/walsh/chap_08.htm).")
+
 ## Der Krieg in den Dörfern
 
 Bezahlt haben vor allem die Menschen in Nicaragua. Die Contras überfielen Genossenschaften, Kaffeeernten und Gesundheitsposten. Sie töteten Lehrer und Pflegekräfte. Die 16-jährige Gema Velásquez wurde von ihnen verschleppt, zum Marsch nach Honduras gezwungen und dort nach ihrer Aussage [gefoltert](https://www.hrw.org/reports/pdfs/n/nicaraga/nicaragu.89n/nicar89nfull.pdf). Auch staatliche Kräfte töteten Bauern, die sie der Hilfe für die Rebellen verdächtigten. An der Atlantikküste hatte die Armee schon Anfang 1982 Dörfer der Miskito geräumt und Tausende umgesiedelt.
