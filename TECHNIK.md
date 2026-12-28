@@ -152,7 +152,7 @@ Der Build bricht mit einer Meldung ab bei doppeltem `slug`, unbekanntem Status, 
 - Der Artikeltext steht unter `# Entwurf`, auch wenn er fertig ist. Zwischenüberschriften beginnen mit `##`.
 - Die Überschriften `## Einstieg`, `## Hauptteil` und `## Schluss` werden entfernt, ihr Text bleibt.
 - Links auf andere Artikel als `[Text](/artikel/<slug>/)` schreiben, nicht als Pfad zur `.md`-Datei.
-- Unter `/qualitaet/` steht für jede gesichtete lange Fassung das Ergebnis der Schnellprüfung, mit Zitaten und Befunden. Wurde der Artikel danach geändert, steht das dabei. Die gründlichen Protokolle `protokolle/<slug>.md` erscheinen nicht.
+- Unter `/qualitaet/` steht für jede gesichtete lange Fassung das Ergebnis der Schnellprüfung, mit Zitaten und Befunden. Wurde der Artikel danach geändert, steht das dabei. Die gründlichen Protokolle `protokolle/<slug>.md` erscheinen nicht. Der Reiter „Vertonung“ (`/qualitaet/vertonung/`) zeigt je Stimme aus `stimmen.json`, welche Fassungen eine Aufnahme haben; maßgeblich ist `audio.json` beim letzten Build.
 - Bilder liegen in `site/public/bilder/` (JPEG, PNG oder SVG, lange Seite höchstens etwa 1500 Pixel) und stehen in einem eigenen Absatz: `![Beschreibung für Blinde](/bilder/datei.jpg "Bildunterschrift | Nachweis mit Link")`. Fehlen Datei, Beschreibung oder Nachweis, bricht der Build ab.
 - Nur Bilder mit geprüfter freier Lizenz (gemeinfrei, CC0, CC BY, CC BY-SA). Karten und Schemata als eigenes SVG mit Quellenangabe; Beispiel: `site/scripts/karte-rom.mjs`. Keine KI-Bilder, die historische Szenen vortäuschen. Den ganzen Ablauf beschreibt der Skill [artikel-bebildern](.claude/skills/artikel-bebildern/SKILL.md).
 
@@ -185,13 +185,14 @@ Die Stimme ist die „Erzählerin“ (Qwen3-TTS 1.7B, eigens entworfene deutsche
 cd site && npm run vertonen -- --plan     # was fehlt
 cd site && npm run vertonen               # alles Fehlende beauftragen (oder: -- <slug>)
 cd site && npm run vertonen -- --holen    # fertige Aufnahmen eintragen, Stand anzeigen
+cd site && npm run vertonen -- --veraltete-entfernen   # Aufnahmen geänderter Artikel austragen
 cd site && npm run vertonen -- --stimme=ryan <slug>   # andere Stimme
 ```
 
 1. Beauftragt werden veröffentlichte Artikel ohne aktuelle Aufnahme. Die Reihenfolge ist zufällig, aber je Artikel fest: Später beauftragte Artikel reihen sich irgendwo zwischen die wartenden ein. Ein langer Artikel braucht grob eine bis zwei Stunden; der Server rechnet auch weiter, wenn der Rechner aus ist. Nach einem Neustart des Servers `npm run vertonen` erneut ausführen.
 2. Der Text wird in Stücken gesprochen, mit Whisper mitgeschrieben und verglichen (`site/scripts/tts/arbeiter.py`). Gelingt ein Stück nach mehreren Versuchen nicht, entsteht keine Aufnahme; `--holen` zeigt die Meldung. Die Prüfgrenzen nicht lockern.
 3. Die MP3 liegt in `/var/www/weltgeschichte-audio`, nicht im Git. Modelle und fertige Stücke liegen in `/srv/weltgeschichte-tts`; bei geänderten Artikeln werden nur die betroffenen Stücke neu gesprochen.
-4. `--holen` trägt die Aufnahmen in `site/src/daten/audio.json` ein (nie von Hand ändern). Dabei bestimmt es aus Textlänge und Sprechpausen der Stücke, wann welcher Absatz beginnt (`site/scripts/tts/absatzzeiten.mjs`). Passt der Text nicht mehr zur Aufnahme, entfällt die Markierung. Nach `npm run build` committen und pushen, dann erscheint der Player.
+4. `--holen` trägt die Aufnahmen in `site/src/daten/audio.json` ein (nie von Hand ändern). Dabei bestimmt es aus Textlänge und Sprechpausen der Stücke, wann welcher Absatz beginnt (`site/scripts/tts/absatzzeiten.mjs`). Passt der Text nicht mehr zur Aufnahme, entfällt die Markierung; `--veraltete-entfernen` trägt solche Aufnahmen aus, und `--holen` trägt sie nicht wieder ein. Nach `npm run build` committen und pushen, dann erscheint der Player.
 
 Weitere Stimmen stehen in `audio.json` unter `weitere`. Eine neue Stimme braucht einen Eintrag in `STIMMEN` (`site/scripts/tts/arbeiter.py`), einen Namen in `site/src/daten/stimmen.json` und, falls sie entworfen ist, Vorlage und Text in `site/scripts/tts/stimmen/`.
 

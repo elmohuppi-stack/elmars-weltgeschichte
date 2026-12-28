@@ -6,6 +6,7 @@
  *   npm run vertonen -- <slug> …      nur für diese
  *   npm run vertonen -- --stimme=ryan <slug> …   andere Stimme
  *   npm run vertonen -- --holen       fertige Aufnahmen in audio.json eintragen, Stand anzeigen
+ *   npm run vertonen -- --veraltete-entfernen   Aufnahmen austragen, deren Artikel seither geändert wurde
  *   npm run vertonen -- --plan        zeigt nur, was zu tun wäre
  *
  * Der Server rechnet auch weiter, wenn dieser Rechner aus ist. Jedes Stück wird mit Whisper
@@ -37,6 +38,7 @@ const LISTE = join(SITE, 'src', 'daten', 'audio.json');
 
 const args = process.argv.slice(2);
 const holen = args.includes('--holen');
+const entfernen = args.includes('--veraltete-entfernen');
 const nurPlan = args.includes('--plan');
 const STIMME = args.find((a) => a.startsWith('--stimme='))?.slice(9) ?? STANDARD;
 const gewuenscht = args.filter((a) => !a.startsWith('--'));
@@ -128,16 +130,46 @@ function absaetzeNachtragen() {
   }
 }
 
+function speichern() {
+  const json = JSON.stringify(Object.fromEntries(Object.entries(liste).sort(([x], [y]) => x.localeCompare(y))), null, 2);
+  // Die vielen Absatzzeiten in eine Zeile, sonst wird die Datei unlesbar lang.
+  writeFileSync(LISTE, `${json.replace(/"absaetze": \[[^\]]*\]/g, (a) => a.replace(/\s+/g, ' ').replace('[ ', '[').replace(' ]', ']'))}\n`);
+}
+
+/** Kennung des heutigen Texts je Artikel. */
+const kennungen = () => new Map(alleArtikel().map((a) => [a.slug, textKennung(a.titel, a.body)]));
+
+/** Trägt veraltete Aufnahmen aus. Die MP3 auf dem Server bleiben liegen, die Website braucht sie bis zum nächsten Deploy. */
+function veralteteEntfernen() {
+  const aktuell = kennungen();
+  let weg = 0;
+  for (const slug of Object.keys(liste)) {
+    const behalten = aufnahmen(slug).filter((e) => {
+      if (e.text === aktuell.get(slug)) return true;
+      weg++;
+      console.log(`✗ ${slug} (${e.stimme}): ${e.datei}`);
+      return false;
+    });
+    if (!behalten.length) { delete liste[slug]; continue; }
+    const [{ weitere: _, ...kopf }, ...rest] = behalten;
+    liste[slug] = rest.length ? { ...kopf, weitere: rest } : kopf;
+  }
+  speichern();
+  console.log(`${weg} veraltete Aufnahmen ausgetragen.`);
+}
+
 function eintragen() {
   const ordner = join(LAGER, 'fertig');
   rmSync(ordner, { recursive: true, force: true });
   mkdirSync(ordner, { recursive: true });
   rsync(`${SERVER}:${BASIS}/fertig/`, `${ordner}/`);
+  const aktuell = kennungen();
   let neu = 0;
   for (const datei of globSync('*.json', { cwd: ordner })) {
     const slug = datei.slice(0, -5).split('@')[0];
     const eintrag = JSON.parse(readFileSync(join(ordner, datei), 'utf8'));
     if (aufnahmen(slug).some((e) => e.datei === eintrag.datei)) continue;
+    if (eintrag.text !== aktuell.get(slug)) { console.log(`– ${slug} (${eintrag.stimme}): Artikel seither geändert, nicht eingetragen`); continue; }
     // Je Stimme eine Aufnahme: die erste steht direkt unter dem slug, weitere darin unter `weitere`.
     const { weitere: _, ...erste } = liste[slug] ?? eintrag;
     const [kopf, ...rest] = erste.stimme === eintrag.stimme ? [eintrag, ...aufnahmen(slug).slice(1)]
@@ -147,11 +179,14 @@ function eintragen() {
     console.log(`✓ ${slug} (${eintrag.stimme}): ${Math.round(eintrag.sekunden / 60)} min`);
   }
   absaetzeNachtragen();
-  const json = JSON.stringify(Object.fromEntries(Object.entries(liste).sort(([x], [y]) => x.localeCompare(y))), null, 2);
-  // Die vielen Absatzzeiten in eine Zeile, sonst wird die Datei unlesbar lang.
-  writeFileSync(LISTE, `${json.replace(/"absaetze": \[[^\]]*\]/g, (a) => a.replace(/\s+/g, ' ').replace('[ ', '[').replace(' ]', ']'))}\n`);
+  speichern();
   console.log(ssh(`cd ${BASIS}; for f in fehler/*.txt; do [ -e "$f" ] && { echo "✗ $f"; head -c 500 "$f"; echo; }; done; echo "Offene Aufträge: $(ls auftraege | wc -l)"; docker ps --filter name=^${NAME}$ --format 'Server rechnet: {{.Status}}'; docker logs --tail 3 ${NAME} 2>/dev/null || true`));
   if (neu) console.log('site/src/daten/audio.json committen und pushen, dann erscheinen die neuen Aufnahmen.');
+}
+
+if (entfernen) {
+  veralteteEntfernen();
+  process.exit();
 }
 
 if (holen) {
