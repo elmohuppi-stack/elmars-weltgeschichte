@@ -58,4 +58,4 @@ Im 3. Jahrhundert wankte das Reich: Bürgerkriege, Angriffe von außen, Geld, da
 
 ## Weiterlesen
 
-Wie das Recht entstand, das bis heute nachwirkt, steht im Kapitel über [das römische Recht](/artikel/rom-reich-recht-infrastruktur/#kapitel-6). Und warum das Reich zerfiel, erzählt [das Kapitel vom Zerfall](/artikel/rom-reich-recht-infrastruktur/#kapitel-12).
+Wie das Recht entstand, das bis heute nachwirkt, steht im Kapitel über [das römische Recht](/artikel/rom-reich-recht-infrastruktur/#kapitel-8). Und warum das Reich zerfiel, erzählt [das Kapitel vom Zerfall](/artikel/rom-reich-recht-infrastruktur/#kapitel-12).
