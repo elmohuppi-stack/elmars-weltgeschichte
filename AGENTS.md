@@ -21,7 +21,14 @@ Nach `.claude/skills/artikel-schreiben/SKILL.md` vorgehen (in Claude Code der Sk
 
 ## Artikel prüfen und verbessern
 
-Nach `.claude/skills/artikel-ueberarbeiten/SKILL.md` vorgehen (in Claude Code der Skill `artikel-ueberarbeiten`). Jeder Artikel muss sich gut lesen und gut vorlesen lassen.
+Zwei getrennte Schritte, jeder mit eigenem Skill. Jeder Artikel muss sich gut lesen und gut vorlesen lassen.
+
+Gesamtblick über viele Artikel: zuerst die **Schnellprüfung** nach `.claude/skills/artikel-schnellpruefung/SKILL.md` (Skill `artikel-schnellpruefung`). Sie läuft mit dem Haiku-Modell, ohne Internet, und zeigt, welche Artikel die beiden Schritte unten brauchen. Sie prüft keine Tatsachen und ersetzt die Prüfung nicht.
+
+1. **Prüfen** nach `.claude/skills/artikel-pruefen/SKILL.md` (Skill `artikel-pruefen`): ändert nichts am Artikel und schreibt ein Protokoll nach `protokolle/<slug>.md`. Die Prüfung läuft in frischem Kontext, nicht in der Sitzung, die den Text geschrieben oder geändert hat.
+2. **Verbessern** nach `.claude/skills/artikel-ueberarbeiten/SKILL.md` (Skill `artikel-ueberarbeiten`): arbeitet das Protokoll ab und trägt ein, was aus jedem Befund wurde. Danach wird erneut geprüft.
+
+Was ein Befund ist, wie schwer er wiegt und wann ein Artikel abgenommen ist, steht in `.claude/skills/artikel-pruefen/references/massstab.md`.
 
 ## Kurzfassungen
 

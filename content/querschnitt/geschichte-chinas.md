@@ -9,12 +9,12 @@ topics: [China, Kaiserreich, Staat, Wirtschaft, Technik, Kommunismus]
 themen: ["Herrschaft & Staat", "Wirtschaft & Handel", "Technik & Wissen"]
 art: "Land & Kultur"
 region: ["Asien"]
-updated: "2026-12-26"
+updated: "2026-12-27"
 erschienen: 2026-12-25T20:11:47+01:00
 farbe: "rot"
 
 fragen:
-  - frage: "Wie entstand die chinesische Zivilisation und warum war sie so fortgeschritten?"
+  - frage: "Warum war China so lange so fortgeschritten?"
     abschnitt: "Warum China so erfolgreich war"
     antwort: "Eine einzelne Ursache gibt es nicht. Ertragreicher Boden, ein riesiger Binnenmarkt, eine Verwaltung, die Wissen verbreitete, Bildung als Aufstiegsweg, eine gemeinsame Schrift und Aufnahmefähigkeit verstärkten sich gegenseitig."
   - frage: "Stimmt es, dass China kaum je Eroberer war?"
@@ -66,7 +66,7 @@ stationen:
   - jahr: 1644
     wann: "1644"
     titel: "Die Mandschu erobern Peking"
-    text: "Mit den Qing erreicht das Reich seine größte Ausdehnung."
+    text: "Unter den Qing erreicht das Reich im 18. Jahrhundert seine größte Ausdehnung."
     abschnitt: "Die Qing"
   - jahr: 1839
     wann: "1839–1842"
@@ -97,9 +97,9 @@ Als der britische Gesandte George Macartney 1793 am Hof des Kaisers Qianlong ers
 
 In Europa erzählt man diese Szene gern als Beispiel für chinesische Verblendung. Knapp fünfzig Jahre später schossen britische Kanonenboote den Weg nach China frei. Aus der Sicht des Kaisers war die Antwort dennoch vernünftig. Er regierte rund 300 Millionen Menschen, etwa ein Drittel der Menschheit, in einem der größten Reiche der Geschichte. Seine Beamten wurden durch Prüfungen ausgewählt, und die Texte, die sie dafür lernten, waren zum Teil älter als das Römische Reich.
 
-Von dieser Geschichte wissen die meisten Europäer wenig: die Große Mauer, Konfuzius, Marco Polo, Mao, dann die Fabriken. Dazwischen klaffen Jahrhunderte. Dieser Artikel füllt die Lücken. Er fragt, wie eine Zivilisation entstand, die lange zu den fortgeschrittensten der Welt gehörte, und ob China wirklich kaum je Eroberer war. Er fragt auch, wie Maos Kommunismus und Dengs Marktreformen in diese lange Geschichte passen und wie viel altes China im heutigen steckt.
+Von dieser Geschichte wissen die meisten Europäer wenig: die Große Mauer, Konfuzius, Marco Polo, Mao, dann die Fabriken. Dazwischen klaffen Jahrhunderte. Dieser Artikel füllt die Lücken. Er fragt, warum China so lange zu den fortgeschrittensten Ländern der Welt gehörte und ob es wirklich kaum je Eroberer war. Er fragt auch, wie Maos Kommunismus und Dengs Marktreformen in diese lange Geschichte passen und wie viel altes China im heutigen steckt.
 
-Vorab ein Gedanke, der vieles erleichtert. Wer China mit Frankreich oder Deutschland vergleicht, vergleicht falsch. Passender ist ein Gedankenspiel: Das Römische Reich wäre nach jedem Zusammenbruch neu gegründet worden, bis heute. Von Portugal bis Rumänien würde dieselbe Schrift gelesen, und jeder Politiker in Rom müsste sich an Augustus messen lassen. Europa hat die Einheit des Römischen Reichs verloren und nie zurückgewonnen. China hat sie mehrfach verloren und immer wieder hergestellt. Warum das gelang, ist der rote Faden dieser Geschichte.
+Vorab ein Gedanke, der vieles erleichtert. Wer China mit Frankreich oder Deutschland vergleicht, vergleicht falsch. Passender ist ein Gedankenspiel: Das Römische Reich wäre nach jedem Zusammenbruch neu gegründet worden, bis heute. Von Portugal bis Rumänien würde dieselbe Schrift gelesen, und jeder Politiker in Rom müsste sich an Augustus messen lassen. Europa hat die Einheit des Römischen Reichs verloren und nie zurückgewonnen. China hat sie mehrfach verloren und immer wieder hergestellt. Warum gelang das, und wie viel davon wirkt heute fort? Diese Frage ist der rote Faden, und am Ende bekommt sie eine Antwort.
 
 ## Ein Gerüst aus Dynastien
 
@@ -113,7 +113,7 @@ China begann an zwei Flüssen. Am Gelben Fluss im trockenen Norden bauten Mensch
 
 Der Gelbe Fluss war Segen und Bedrohung. Er schwemmt fruchtbaren Löss aus dem Hochland heran, einen gelben Staubboden, der sich leicht bearbeiten lässt. Derselbe Schlamm hebt das Flussbett, bis der Strom über die Deiche tritt. Deiche zu bauen und Hungernde zu versorgen überforderte jedes einzelne Dorf. Die Gründungslegende Chinas handelt darum von Hochwasser: Yu der Große soll die Fluten gebändigt und so das Recht zu herrschen erworben haben. Der gute Herrscher ist in diesem Bild zuerst ein fähiger Organisator.
 
-Lange galt der Norden als alleinige Wiege. Die Archäologie zeichnet heute ein bunteres Bild. In Liangzhu nahe dem heutigen Hangzhou entstand schon im 3. Jahrtausend v. Chr. eine ummauerte Stadt mit Dämmen, Kanälen und kunstvoller Jade. In Sanxingdui im Südwesten fanden sich riesige Bronzemasken, die keiner anderen bekannten Kultur gleichen. China wuchs aus vielen Wurzeln zusammen.
+Lange galt der Norden als alleinige Wiege. Die Archäologie zeichnet heute ein bunteres Bild. In Liangzhu nahe dem heutigen Hangzhou entstand schon um 3000 v. Chr. eine ummauerte Stadt mit Dämmen, Kanälen und kunstvoller Jade. In Sanxingdui im Südwesten fanden sich riesige Bronzemasken, die keiner anderen bekannten Kultur gleichen. China wuchs aus vielen Wurzeln zusammen.
 
 Die Überlieferung nennt als erste Dynastie die Xia. Viele chinesische Archäologen bringen sie mit der Fundstätte Erlitou in Verbindung, wo ab etwa 1900 v. Chr. Paläste und Bronzewerkstätten standen. [Einen schriftlichen Beweis dafür gibt es nicht](https://www.sixthtone.com/news/1011937/can-archaeology-prove-chinas-ancient-historians-right). Die oft zitierten „5000 Jahre chinesische Geschichte“ sind deshalb nur dann richtig, wenn man die schriftlose Zeit mitzählt.
 
@@ -125,7 +125,7 @@ Festen Boden betreten Historiker mit den Shang. Ihre Könige ließen Fragen an d
 
 Man sollte sich die Shang nicht zu friedlich vorstellen. Sie führten Kriege und opferten ihren Ahnen Menschen in großer Zahl. Eine ihrer Heerführerinnen war Fu Hao, Gemahlin des Königs Wu Ding, deren Grab 1976 unversehrt entdeckt wurde.
 
-Die Schrift war das wichtigste Erbe dieser Zeit. Sie gibt vor allem Bedeutungen wieder und nur ungenau den Klang. Menschen, deren gesprochene Sprachen sich so stark unterscheiden wie Deutsch und Schwedisch, konnten dadurch dieselben Texte lesen. Europas Alphabet hielt die Landessprachen fest und half, sie voneinander zu trennen. Chinas Schrift hielt das Reich zusammen.
+Die Schrift war das wichtigste Erbe dieser Zeit. Sie gibt vor allem Bedeutungen wieder und nur ungenau den Klang. Menschen, deren gesprochene Sprachen sich so stark unterscheiden wie Deutsch und Schwedisch, konnten dadurch dieselben Texte lesen. Europas Alphabet hielt die Landessprachen fest und half, sie voneinander zu trennen. [Chinas Schrift](/artikel/china-schrift/) hielt das Reich zusammen.
 
 ## Die Zhou-Zeit: Der Himmel vergibt die Macht auf Abruf
 
@@ -159,7 +159,7 @@ In nur elf Jahren schuf der Kaiser die Grundform des chinesischen Staates. Er te
 
 ![Lebensgroße Tonfiguren von Soldaten in Panzern, hinter ihnen Pferde aus Ton.](/bilder/china-terrakotta.jpg "Krieger aus Grube 1 beim Grab des Ersten Kaisers bei Xi’an. Die Farben, mit denen die Figuren einst bemalt waren, sind fast ganz verloren. | Foto: Gary Lee Todd, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Army,_Pit_1_06.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de), verkleinert.")
 
-Der Preis war hoch. Hunderttausende leisteten Zwangsarbeit, unliebsame Bücher wurden verbrannt. Dass der Kaiser Gelehrte lebendig begraben ließ, berichten spätere Quellen, die ihm feindlich gesinnt waren. Drei Jahre nach seinem Tod 210 v. Chr. erhob sich das Land, und die Dynastie verschwand. Ihr Bauplan blieb. Von den Qin leitet sich vermutlich auch unser Wort „China“ ab.
+Der Preis war hoch. Hunderttausende leisteten Zwangsarbeit, unliebsame Bücher wurden verbrannt. Dass der Kaiser Gelehrte lebendig begraben ließ, berichten spätere Quellen, die ihm feindlich gesinnt waren. Schon im Jahr nach seinem Tod 210 v. Chr. erhob sich das Land, und drei Jahre nach seinem Tod war die Dynastie verschwunden. Ihr Bauplan blieb. Von den Qin leitet sich vermutlich auch unser Wort „China“ ab.
 
 ### Die Han, das Rom des Ostens
 
@@ -171,7 +171,7 @@ Im Jahr 81 v. Chr. kam es am Hof zu einem Streitgespräch, das erstaunlich moder
 
 ### Seide, Reiter und Papier
 
-Im Norden bedrohten die Xiongnu, ein Bund von Reiternomaden, das Reich. Die Han erkauften sich zunächst Frieden mit Seide und Prinzessinnen, dann schlugen sie zurück. Auf der Suche nach Verbündeten zog der Gesandte Zhang Qian ab 138 v. Chr. nach Zentralasien. Aus seinen Berichten entwickelten sich die Handelswege, die ein deutscher Geograf, Ferdinand von Richthofen, 1877 Seidenstraße taufte.
+Im Norden bedrohten die Xiongnu, ein Bund von Reiternomaden, das Reich. Die Han erkauften sich zunächst Frieden mit Seide und Prinzessinnen, dann schlugen sie zurück. Auf der Suche nach Verbündeten zog der Gesandte Zhang Qian ab 138 v. Chr. nach Zentralasien. Aus seinen Berichten entwickelten sich die Handelswege, die ein deutscher Geograf, Ferdinand von Richthofen, 1877 unter dem Namen Seidenstraße bekannt machte.
 
 In dieser Zeit schrieb Sima Qian das Geschichtswerk, das zum Vorbild aller späteren wurde. Hanfpapier gab es schon früh, und der Hofbeamte Cai Lun verbesserte die Herstellung um 105 n. Chr. entscheidend. Zhang Heng baute 132 ein Gerät, das ferne Erdbeben anzeigen sollte.
 
@@ -185,7 +185,7 @@ Warum China zusammenfand, erklären Historiker mit mehreren Gründen. Die gemein
 
 ### Eine Religion aus Indien
 
-In der unsicheren Zeit fand der Buddhismus Anhänger. Er sprach über Leid und Erlösung, wozu Konfuzius wenig gesagt hatte. Mönche übersetzten Tausende Schriften, und Pilger wie Xuanzang wanderten im 7. Jahrhundert bis nach Indien. China nahm die fremde Lehre auf und formte sie um. Aus der Begegnung mit dem Daoismus entstand der Chan-Buddhismus, den Europa unter seinem japanischen Namen Zen kennt.
+In der unsicheren Zeit fand der [Buddhismus](/artikel/china-glaube/) Anhänger. Er sprach über Leid und Erlösung, wozu Konfuzius wenig gesagt hatte. Mönche übersetzten Tausende Schriften, und Pilger wie Xuanzang wanderten im 7. Jahrhundert bis nach Indien. China nahm die fremde Lehre auf und formte sie um. Aus der Begegnung mit dem Daoismus entstand der Chan-Buddhismus, den Europa unter seinem japanischen Namen Zen kennt.
 
 Das ist ein wichtiges Gegenbild zum Klischee vom abgeschotteten China. Buddhismus, Musikinstrumente, Stühle, Weintrauben und später Mais, Süßkartoffeln und Chili kamen von außen.
 
@@ -201,13 +201,15 @@ Li Bai und Du Fu schrieben Gedichte, die chinesische Schulkinder heute auswendig
 
 755 rebellierte der General An Lushan, Sohn eines Sogdiers und einer Türkin. Der Bürgerkrieg dauerte acht Jahre, kostete unzählige Menschen das Leben und brach die Macht der Zentrale. Die Offenheit wich Misstrauen, und 845 ließ der Kaiser Tausende buddhistische Klöster schließen. Auch dieses Pendeln zwischen Öffnung und Abschluss wird sich wiederholen.
 
+907 endete die Dynastie, und das Land zerfiel erneut. Im Norden lösten einander in gut fünfzig Jahren fünf Herrscherhäuser ab, im Süden bestanden mehrere Reiche nebeneinander. Diesmal dauerte die Teilung nur zwei Generationen. 960 griff ein General nach dem Thron und gründete die Song-Dynastie, 979 war der größte Teil Chinas wieder vereint. Im Norden und Nordwesten aber blieben mächtige Nachbarreiche, mit denen die Song leben mussten.
+
 ## Die Song: Eine Moderne vor der Moderne
 
 Wer im Jahr 1100 die reichste und technisch beweglichste Gesellschaft der Erde gesucht hätte, wäre in Kaifeng gelandet. Während in Europa die ersten Kreuzfahrer nach Jerusalem zogen, gab es in der Hauptstadt der Song Restaurants mit Speisekarten, Theaterviertel, Nachtmärkte und eine Feuerwehr.
 
 ![Ausschnitt einer Querrolle: Eine hölzerne Bogenbrücke voller Menschen spannt sich über einen Fluss mit Booten, davor Dächer und belebte Straßen.](/bilder/china-qingming-bruecke.jpg "„Flussaufwärts am Qingming-Fest“ von Zhang Zeduan, gemalt in der späten Zeit der Nördlichen Song. Die Rolle wird meist auf Kaifeng bezogen, ob sie die Hauptstadt wirklichkeitsgetreu zeigt, ist umstritten. | Bild: Zhang Zeduan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg), gemeinfrei, verkleinert.")
 
-Wirtschaftshistoriker um Stephen Broadberry kommen zu dem Ergebnis, dass China unter den Nördlichen Song [beim Lebensstandard weltweit führte, um 1300 aber hinter Italien zurückfiel](https://www.economics.ox.ac.uk/node/1463816). Solche Schätzungen sind unsicher, der Befund eines außergewöhnlichen Wohlstands ist es kaum.
+Wirtschaftshistoriker um Stephen Broadberry kommen zu dem Ergebnis, dass China unter den Nördlichen Song [beim Lebensstandard weltweit führte, um 1300 aber hinter Italien zurückfiel](https://econpapers.repec.org/RePEc:oxf:esohwp:_155). Solche Schätzungen sind unsicher, der Befund eines außergewöhnlichen Wohlstands ist es kaum.
 
 ### Was den Aufschwung trug
 
@@ -247,7 +249,9 @@ Warum entdeckte China dann nicht Amerika? Weil es nichts suchte. Zheng He fuhr a
 
 ![Hochformatiges Seidenbild: Ein Mann führt eine Giraffe am Zügel, darüber steht ein langer Text in chinesischer Schrift.](/bilder/china-tributgiraffe.jpg "1414 brachten Gesandte aus Bengalen dem Kaiser eine Giraffe, ein Tier, wie es die Fahrten jener Jahre an den Hof führten. Das Bild wird Shen Du zugeschrieben; das Museum in Philadelphia hält es eher für ein späteres Werk. | Bild: Philadelphia Museum of Art, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tribute_Giraffe_with_Attendant.jpg), gemeinfrei, verkleinert.")
 
-Die Fahrten kosteten viel und brachten wenig ein. Im Norden wuchs die mongolische Gefahr erneut, 1449 geriet sogar ein Kaiser in Gefangenschaft. Peking beendete die Expeditionen und steckte das Geld in die Landesverteidigung. Der größte Teil der Großen Mauer, die Touristen heute sehen, stammt aus der Ming-Zeit. Aus damaliger Sicht war das eine nüchterne Entscheidung. Europas Seefahrer dagegen kamen aus armen, konkurrierenden Staaten am Rand der bekannten Welt und suchten den Weg zu genau den Gütern, die China schon besaß.
+1433 war Schluss. Warum, ist [bis heute umstritten](https://en.wikipedia.org/wiki/Ming_treasure_voyages). Lange hieß es, die Fahrten hätten viel gekostet und wenig eingebracht. Mehrere Historiker bezweifeln inzwischen, dass sie die Staatskasse überforderten. Eine neuere Deutung sieht den Grund in einem Machtkampf um das Geld. Die Flotte war ein Werkzeug des Kaisers und seiner Eunuchen, vielen Beamten galt sie als Verschwendung. Als 1435 ein Kind den Thron bestieg, setzten sich die Beamten durch, und bei dem Ende blieb es.
+
+Gefahr drohte den Ming ohnehin vor allem zu Lande. 1449 geriet sogar ein Kaiser in mongolische Gefangenschaft, und der größte Teil der Großen Mauer, die Touristen heute sehen, stammt aus der Ming-Zeit. Europas Seefahrer hatten dagegen einen Grund, immer weiter zu fahren. Sie kamen aus armen, konkurrierenden Staaten am Rand der bekannten Welt und suchten den Weg zu genau den Gütern, die China schon besaß.
 
 ### Silber, Porzellan und Untergang
 
@@ -261,7 +265,7 @@ Die Mandschu, ein Volk aus dem Nordosten, stellten nur einen winzigen Teil der B
 
 Ihre Herrschaft festigten die Qing durch geschickte Doppelrollen. Den Chinesen gegenüber traten sie als konfuzianische Kaiser auf, den Mongolen als Großkhane, den Tibetern als Schutzherren des Buddhismus. Drei fähige Herrscher regierten zusammen mehr als 130 Jahre: Kangxi, Yongzheng und Qianlong.
 
-Unter ihnen verdoppelte sich das Staatsgebiet gegenüber der Ming-Zeit ungefähr. Taiwan, die Mongolei, Tibet und das heutige Xinjiang kamen hinzu. Die Bevölkerung wuchs von etwa 150 Millionen um 1700 auf über 400 Millionen um 1850, auch dank Mais und Süßkartoffeln aus Amerika.
+Unter ihnen verdoppelte sich das Staatsgebiet gegenüber der Ming-Zeit durch Eroberungen ungefähr. Die Bevölkerung wuchs von etwa 150 Millionen um 1700 auf über 400 Millionen um 1850, auch dank Mais und Süßkartoffeln aus Amerika.
 
 Europa bewunderte dieses Reich. Leibniz wünschte sich chinesische Missionare, die Europa praktische Philosophie lehren sollten. Voltaire lobte einen Staat ohne Priesterherrschaft. In den Schlössern sammelte man Porzellan, bis man es in Meißen um 1710 selbst herstellen konnte.
 
@@ -283,13 +287,13 @@ Die Verwaltung verbreitete Wissen. Beamte wurden regelmäßig versetzt und nahme
 
 ### Technik: Der lange Vorsprung
 
-Der britische Biochemiker Joseph Needham widmete sein halbes Leben der Frage, was China früher kannte als Europa. Die Antwort ist lang. Gusseisen gab es dort schon im 5. Jahrhundert v. Chr., in Europa erst im Spätmittelalter. Papier entstand rund tausend Jahre, bevor es Europa erreichte. Porzellan brannte man seit etwa dem 7. Jahrhundert, in Meißen erst um 1710.
+Der britische Biochemiker Joseph Needham widmete sein halbes Leben der Frage, was China früher kannte als Europa. Die Antwort ist lang. Gusseisen gab es dort schon im 5. Jahrhundert v. Chr., in Europa erst im Spätmittelalter. Papier entstand rund tausend Jahre, bevor es Europa erreichte. Porzellan brannte man seit etwa dem 7. Jahrhundert, gut tausend Jahre vor Meißen.
 
-Holztafeldruck, Schießpulver und staatliches Papiergeld kamen ebenfalls früher. Bei den beweglichen Lettern betrug der Abstand rund vier Jahrhunderte. Der Kompass diente chinesischen Seeleuten um 1100, europäischen wenig später. Manche dieser Erfindungen wanderten nach Westen, andere wurden in Europa unabhängig gemacht.
+Auch bei Buchdruck, Schießpulver und Papiergeld lagen die Song Jahrhunderte vor Europa. Der Kompass diente chinesischen Seeleuten um 1100, europäischen wenig später. Manche dieser Erfindungen wanderten nach Westen, andere wurden in Europa unabhängig gemacht.
 
 ### Staatswesen: Regieren als Beruf
 
-Chinas folgenreichste Erfindung war vielleicht der geprüfte Beamte. Die Prüfungen entwickelten sich ab der Sui-Zeit und wurden erst 1905 abgeschafft. Die Kandidaten saßen tagelang in engen Zellen, und ihre Arbeiten wurden abgeschrieben, damit niemand eine Handschrift erkannte. Als Großbritannien im 19. Jahrhundert den Staatsdienst reformierte, verwiesen Befürworter und Gegner ausdrücklich auf das chinesische Vorbild.
+Chinas folgenreichste Erfindung war vielleicht der [geprüfte Beamte](/artikel/china-beamte/). Die Prüfungen entwickelten sich ab der Sui-Zeit und wurden erst 1905 abgeschafft. Die Kandidaten saßen tagelang in engen Zellen, und ihre Arbeiten wurden abgeschrieben, damit niemand eine Handschrift erkannte. Als Großbritannien im 19. Jahrhundert den Staatsdienst reformierte, verwiesen Befürworter und Gegner ausdrücklich auf das chinesische Vorbild.
 
 Dazu kamen öffentliche Getreidespeicher, die in guten Jahren kauften und bei Hunger verkauften. Es gab ein Zensorat, das Beamte kontrollieren und sogar den Kaiser ermahnen sollte. Manche Mahner bezahlten das mit dem Leben. Unabhängige Gerichte, Parlamente oder freie Städte entstanden dagegen nicht.
 
@@ -303,7 +307,7 @@ Gegen Pocken übertrug man Schorf leicht Erkrankter auf Gesunde. Das war riskant
 
 ### Gesellschaft: Die Familie als kleiner Staat
 
-Im Zentrum stand die Familie, die Lebende und Ahnen umfasste. Clans unterhielten Schulen, versorgten Witwen und schlichteten Streit. So konnte ein kleiner Beamtenapparat ein riesiges Land regieren. Der Einzelne fand darin Schutz und verlor Freiheit. Für Frauen galt das besonders, denn sie waren nacheinander Vater, Ehemann und Sohn untergeordnet.
+Im Zentrum stand [die Familie](/artikel/china-alltag/), die Lebende und Ahnen umfasste. Clans unterhielten Schulen, versorgten Witwen und schlichteten Streit. So konnte ein kleiner Beamtenapparat ein riesiges Land regieren. Der Einzelne fand darin Schutz und verlor Freiheit. Für Frauen galt das besonders, denn sie waren nacheinander Vater, Ehemann und Sohn untergeordnet.
 
 ## War China wirklich nie ein Eroberer?
 
@@ -311,13 +315,15 @@ Doch, mehrfach. Das Bild vom friedlichen Riesen enthält einen wahren Kern und v
 
 ### Phasen der Expansion
 
-Schon die Qin und Han stießen nach Südchina vor, eroberten 111 v. Chr. Nordvietnam und wenig später den Norden Koreas und führten Feldzüge nach Zentralasien. Nordvietnam blieb mit Unterbrechungen rund tausend Jahre unter chinesischer Herrschaft. Die Sui und Tang kämpften gegen das koreanische Goguryeo und beherrschten das Tarimbecken, bis 751 ein arabisches Heer sie am Fluss Talas schlug.
+Schon die Qin und Han stießen nach Südchina vor, eroberten 111 v. Chr. Nordvietnam und wenig später den Norden Koreas und führten Feldzüge nach Zentralasien. Nordvietnam blieb mit Unterbrechungen rund tausend Jahre unter chinesischer Herrschaft. Die Sui und Tang kämpften gegen das koreanische Goguryeo.
+
+Am weitesten nach Westen kamen die Tang. Sie beherrschten seit 640 zeitweise [das Tarimbecken](https://en.wikipedia.org/wiki/Protectorate_General_to_Pacify_the_West) im heutigen Xinjiang, verloren es an die Tibeter und holten es zurück. 751 schlug sie ein arabisches Heer am Fluss Talas. Das Ende ihrer Herrschaft dort brachte aber erst der Aufstand An Lushans: Die Truppen wurden im Inneren gebraucht, und in den Jahrzehnten danach fiel das Becken an Tibet.
 
 Die mongolischen Yuan griffen Japan, Vietnam, Birma und Java an, meist ohne Erfolg. Die Ming besetzten Vietnam von 1407 bis 1427 und dehnten sich im Südwesten aus. Am weitesten gingen die Qing: Sie nahmen 1683 Taiwan, gewannen bis 1691 die Mongolei, ab 1720 Tibet und bis 1759 das Gebiet des heutigen Xinjiang.
 
-Das dunkelste Kapitel ist wenig bekannt. In den 1750er Jahren vernichteten die Qing das Volk der Dsungaren im heutigen Nordwesten. Durch Krieg, Seuchen und gezielte Tötung starben Schätzungen zufolge [70 bis 80 Prozent von ihnen](https://en.wikipedia.com/wiki/Zunghar_Genocide). Viele Historiker sprechen von Völkermord. Der Historiker Peter Perdue hat gezeigt, wie sehr [das heutige China auf diesen Eroberungen beruht](https://search.worldcat.org/oclc/432663642). Zeitgleich drang Russland von Westen her nach Zentralasien vor.
+Das dunkelste Kapitel ist wenig bekannt. In den 1750er Jahren vernichteten die Qing das Volk der Dsungaren im heutigen Nordwesten. Durch Krieg, Seuchen und gezielte Tötung starben Schätzungen zufolge [etwa 70 Prozent von ihnen](https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/zunghars), viele andere flohen oder wurden versklavt. Viele Historiker sprechen von [Völkermord](https://www.cambridge.org/core/books/cambridge-world-history-of-genocide/qing-extermination-of-the-zunghars/6D038CADD0F808459451175C1CAD6DC5). Der Historiker Peter Perdue hat gezeigt, wie sehr das heutige China auf diesen Eroberungen beruht. Zeitgleich drang Russland von Westen her nach Zentralasien vor.
 
-Hinzu kam eine leise Expansion über zwei Jahrtausende. Han-chinesische Bauern wanderten nach Süden und Südwesten, der Staat folgte. Einheimische Völker wurden aufgenommen, verdrängt oder in die Berge abgedrängt.
+Hinzu kam eine leise Expansion über zwei Jahrtausende. Han-chinesische Bauern wanderten nach Süden und Südwesten, der Staat folgte. Einheimische Völker wurden aufgenommen, verdrängt oder in die Berge abgedrängt. Wer heute zu China gehört und wer darüber entscheidet, erzählt der Artikel [„Die vielen Chinas“](/artikel/china-raender/).
 
 ### Warum trotzdem der Eindruck der Zurückhaltung?
 
@@ -325,7 +331,7 @@ China gründete keine Kolonien in Übersee, versklavte keine fernen Völker für
 
 Die Gefahr kam aus dem Norden. Heer und Geld wurden gegen Reitervölker gebraucht, und ferne Abenteuer hätten die Grenze geschwächt, an der es um das Überleben ging. Außerdem setzte die Geografie Grenzen: Hochgebirge, Wüsten, Dschungel und Meer umgeben das Ackerland, und jenseits davon ließ sich mit Reisbauern kaum Steuer eintreiben.
 
-Es lockte auch wenig. Europäer segelten los, um an Gewürze, Seide und Silber zu kommen, China stellte die begehrtesten Güter selbst her. Im Inneren war Eroberung zudem umstritten, denn konfuzianische Beamte rechneten Kaisern vor, dass Kriege Steuern kosten und Bauern ruinieren. Und Vorrang ließ sich billiger haben, durch das Tributsystem.
+Es lockte auch wenig. Europäer segelten los, um an Gewürze, Seide und Silber zu kommen, China stellte die begehrtesten Güter selbst her. Im Inneren war Eroberung zudem umstritten, denn konfuzianische Beamte rechneten Kaisern vor, dass Kriege Steuern kosten und Bauern ruinieren. Und Vorrang ließ sich billiger haben, durch [das Tributsystem](/artikel/china-und-die-welt/).
 
 ### Oben und unten statt innen und außen
 
@@ -363,7 +369,7 @@ Die Nationalpartei Chiang Kai-sheks einte das Land 1928 teilweise und bekämpfte
 
 ### Krieg gegen Japan
 
-Japan besetzte 1931 die Mandschurei und begann 1937 den umfassenden Krieg. In Nanjing ermordeten japanische Soldaten Zehntausende bis Hunderttausende Menschen, China nennt offiziell 300.000 Opfer. Die Schätzungen der chinesischen Kriegstoten insgesamt reichen meist von [15 bis über 20 Millionen](https://www.iflscience.com/you-probably-didnt-learn-about-the-deadliest-civil-war-in-human-history-at-school-76392). In Europa wird dieser Schauplatz des Zweiten Weltkriegs oft übersehen, obwohl er große Teile des japanischen Heeres band.
+Japan besetzte 1931 die Mandschurei und begann 1937 den umfassenden Krieg. In Nanjing ermordeten japanische Soldaten Zehntausende bis Hunderttausende Menschen, China nennt offiziell 300.000 Opfer. Die Schätzungen der chinesischen Kriegstoten reichen meist von [10 bis 20 Millionen](https://en.wikipedia.org/wiki/Second_Sino-Japanese_War), Peking nennt amtlich noch mehr. In Europa wird dieser Schauplatz des Zweiten Weltkriegs oft übersehen, obwohl er große Teile des japanischen Heeres band.
 
 Nach Japans Kapitulation flammte der Bürgerkrieg wieder auf. Chiangs Regierung verspielte durch Korruption und Inflation ihren Rückhalt, während die Kommunisten den Bauern Land versprachen. 1949 floh Chiang nach Taiwan. Am 1. Oktober rief Mao in Peking die Volksrepublik aus.
 
@@ -371,13 +377,15 @@ Nach Japans Kapitulation flammte der Bürgerkrieg wieder auf. Chiangs Regierung 
 
 Mao Zedong wollte das alte China zerstören und regierte in mancher Hinsicht wie ein Dynastiegründer. Zum ersten Mal seit einem Jahrhundert stand das Festland unter einer Regierung, die Steuern eintrieb, Grenzen sicherte und bis ins letzte Dorf reichte.
 
-Die frühen Jahre veränderten das Leben von Hunderten Millionen. Das Ehegesetz von 1950 verbot Zwangsehen und gab Frauen das Recht auf Scheidung. Impfungen, einfache Hygiene und Alphabetisierung zeigten Wirkung, und die Lebenserwartung stieg bis zu Maos Tod stark an. Die Landreform verteilte Boden an Bauern, begleitet von öffentlichen Anklagen, bei denen wohl ein bis zwei Millionen Grundbesitzer getötet wurden. 1950 rückten Truppen in Tibet ein, und nach einem Aufstand floh 1959 der Dalai Lama nach Indien.
+Die frühen Jahre veränderten das Leben von Hunderten Millionen. Das Ehegesetz von 1950 verbot Zwangsehen und gab Frauen das Recht auf Scheidung. Impfungen, einfache Hygiene und Alphabetisierung zeigten Wirkung, und die Lebenserwartung stieg bis zu Maos Tod stark an. Die Landreform verteilte Boden an Bauern. Begleitet wurde sie von öffentlichen Anklagen, und wohl ein bis zwei Millionen Grundbesitzer wurden getötet.
+
+1950 rückten Truppen in Tibet ein, und nach einem Aufstand floh 1959 der Dalai Lama nach Indien. 1950 begann auch der [Koreakrieg](https://en.wikipedia.org/wiki/Korean_War): Im Juni griff der kommunistische Norden den Süden an. Als sich im Oktober Truppen unter amerikanischer Führung der chinesischen Grenze näherten, schickte Mao Soldaten. Offiziell waren es Freiwillige. Nach drei Jahren Krieg blieb Korea geteilt, und China zählt heute mehr als 180.000 eigene Tote.
 
 ### Der Große Sprung in den Hunger
 
 1958 befahl Mao den „Großen Sprung nach vorn“. Bauern wurden in Volkskommunen zusammengefasst, aßen in Gemeinschaftsküchen und schmolzen in Hinterhöfen Eisen, während die Ernte verdarb. Funktionäre meldeten Fantasieerträge. Der Staat zog danach Getreide ein, das es nicht gab, und exportierte weiter.
 
-Es folgte die wohl größte Hungersnot der Geschichte. Schätzungen reichen von [15 bis 55 Millionen Toten](https://www.Wikipedia.com/wiki/Great_Leap_Forward). Der chinesische Journalist Yang Jisheng, dessen eigener Vater verhungerte, kommt [auf 36 Millionen, der Historiker Frank Dikötter auf mindestens 45 Millionen](https://www.scmp.com/article/723956/revisiting-calamitous-time). Dikötters Zahl liegt [über den Schätzungen der meisten Fachleute](https://lrb.co.uk/v34/n23/james-c-scott/tyranny-of-the-ladle).
+Es folgte die wohl größte Hungersnot der Geschichte. Schätzungen reichen von [15 bis 55 Millionen Toten](https://en.wikipedia.org/wiki/Great_Leap_Forward). Der chinesische Journalist Yang Jisheng, dessen eigener Vater verhungerte, kommt [auf 36 Millionen, der Historiker Frank Dikötter auf mindestens 45 Millionen](https://www.scmp.com/article/723956/revisiting-calamitous-time). Dikötters Zahl liegt [über den Schätzungen der meisten Fachleute](https://lrb.co.uk/v34/n23/james-c-scott/tyranny-of-the-ladle).
 
 Das Drama enthält eine bittere Pointe. Das Kaiserreich hatte mit Speichern und Zensoren Einrichtungen, die Hunger lindern und schlechte Nachrichten nach oben tragen sollten, so unvollkommen sie arbeiteten. Als Verteidigungsminister Peng Dehuai 1959 die Wahrheit aussprach, wurde er abgesetzt.
 
@@ -385,11 +393,11 @@ Das Drama enthält eine bittere Pointe. Das Kaiserreich hatte mit Speichern und 
 
 An den Rand gedrängt, rief Mao 1966 die Jugend zum Aufstand gegen die eigene Partei. Rote Garden verprügelten Lehrer, zerschlugen Tempel und verwüsteten den Friedhof der Familie Konfuzius. Der Kampf galt den „vier Alten“: alten Ideen, alter Kultur, alten Sitten und alten Gewohnheiten. Universitäten schlossen, Millionen junger Städter wurden aufs Land geschickt.
 
-Der Soziologe Andrew Walder errechnete [rund 1,6 Millionen Tote](https://news.stanford.edu/stories/2019/10/violence-unfolded-chinas-cultural-revolution). Viele von ihnen starben erst, als Armee und Behörden die Ordnung wiederherstellten.
+Der Soziologe Andrew Walder schätzt die Zahl der Toten bis 1971 auf [1,1 bis 1,6 Millionen](https://sociology.stanford.edu/sites/sociology/files/walder-ssh.pdf). Die meisten starben nicht durch die Aufständischen. Sie starben, als Armee und Behörden die Ordnung wiederherstellten.
 
 ### Wie kommunistisch war das?
 
-Marx hatte die Revolution im industrialisierten Westen erwartet, getragen von Arbeitern. In China trugen sie Bauern. Bauernaufstände mit dem Versprechen auf gleiches Land kannte man dort seit zweitausend Jahren, zuletzt von den Taiping. Auch die Idee, der Staat müsse die Menschen moralisch erziehen, war alt.
+Marx hatte die Revolution im industrialisierten Westen erwartet, getragen von Arbeitern. In China trugen sie Bauern. Bauernaufstände mit dem Versprechen auf gleiches Land kannte man dort seit zweitausend Jahren, zuletzt von den [Taiping](/artikel/china-revolution/). Auch die Idee, der Staat müsse die Menschen moralisch erziehen, war alt.
 
 Neu waren der Klassenkampf, die Partei nach sowjetischem Vorbild und die Reichweite. Kein Kaiser hatte je bestimmt, was in jedem Dorf gekocht und in jeder Familie gesagt wurde. Der Maoismus war eine europäische Lehre mit russischer Organisation auf chinesischem Boden.
 
@@ -411,9 +419,11 @@ Es folgten Sonderwirtschaftszonen für ausländisches Kapital. Shenzhen bei Hong
 
 Mit dem Markt kamen Inflation, Korruption und Hoffnung auf politische Freiheit. Im Frühjahr 1989 besetzten Studenten wochenlang den Platz des Himmlischen Friedens, Arbeiter und Bürger schlossen sich an. In der Nacht zum 4. Juni ließ Deng die Armee einrücken und auf die Menschen schießen, vor allem in den Straßen, die zum Platz führen.
 
-Die Zahl der Toten ist bis heute ungeklärt. Die Regierung sprach von rund 200 bis 300. [Andere Angaben](https://hongkongfp.com/2017/12/21/declassified-chinese-official-said-least-10000-civilians-died-1989-tiananmen-massacre-documents-show/) reichen von 2.700 bis zu 10.000 in einem britischen Diplomatentelegramm, das [umstritten ist](https://thechinaproject.com/2017/12/25/no-10000-not-killed-in-tiananmen-crackdown/). Öffentliches Gedenken ist in China verboten.
+Die Zahl der Toten ist bis heute ungeklärt. Die Regierung sprach von rund 200 bis 300. Amnesty International schätzte [mehrere Hundert bis knapp tausend](https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre). Der britische Botschafter meldete in einem Telegramm zunächst [mindestens 10.000 Tote](https://hongkongfp.com/2017/12/21/declassified-chinese-official-said-least-10000-civilians-died-1989-tiananmen-massacre-documents-show/), soll sich aber später auf [2.700 bis 3.400](https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre) berichtigt haben. Die Zahl aus dem Telegramm [gilt als überhöht](https://thechinaproject.com/2017/12/25/no-10000-not-killed-in-tiananmen-crackdown/). Öffentliches Gedenken ist in China verboten.
 
-Damit war die Grenze gezogen: wirtschaftliche Freiheit ja, politische nein. 1992 trieb Deng die Marktreformen mit einer Reise in den Süden noch einmal an. 2001 trat China der Welthandelsorganisation bei und wurde zur Werkstatt der Welt.
+Damit war die Grenze gezogen. Wirtschaftliche Freiheit gab es, politische nicht. 1992 trieb Deng die Marktreformen mit einer Reise in den Süden noch einmal an.
+
+Am 1. Juli 1997 kehrte [Hongkong](https://en.wikipedia.org/wiki/Handover_of_Hong_Kong) zurück, so hatten es China und Großbritannien 1984 vereinbart. Damit endete, was mit dem Opiumkrieg begonnen hatte. „Ein Land, zwei Systeme“ hieß die Formel: Fünfzig Jahre lang sollte die Stadt ihre eigene Ordnung behalten. 2001 trat China der Welthandelsorganisation bei und wurde zur Werkstatt der Welt.
 
 ### Das Ergebnis
 
@@ -425,7 +435,7 @@ Das Fundament dafür war zum Teil älter. Die Bevölkerung war um 1980 [arm, abe
 
 Nur zum Teil. Private Firmen schaffen heute die meisten Arbeitsplätze, Unternehmer werden Milliardäre. Der Boden gehört jedoch weiterhin Staat und Kollektiven. Große Banken, Energie, Telekommunikation und Schienen sind staatlich, und die Partei sitzt auch in privaten Konzernen. Offiziell heißt das „Sozialismus chinesischer Prägung“, viele Ökonomen sprechen von Staatskapitalismus.
 
-Historisch wirkt das vertrauter, als es das Wort „Einführung des Kapitalismus“ vermuten lässt. China hatte unter den Song, Ming und Qing lebhafte Märkte, Fernhändler, Banken und Handwerksbetriebe mit Hunderten Beschäftigten. Außergewöhnlich waren die drei Jahrzehnte ohne Markt. Deng ließ eine alte Handelskultur wieder zu und verband sie mit westlicher Technik und Kapital, das oft von Auslandschinesen aus Hongkong, Taiwan und Südostasien kam.
+Historisch wirkt das vertrauter, als es das Wort „Einführung des Kapitalismus“ vermuten lässt. China hatte unter den Song, Ming und Qing [lebhafte Märkte](/artikel/china-wirtschaft/), Fernhändler, Banken und Handwerksbetriebe mit Hunderten Beschäftigten. Außergewöhnlich waren die drei Jahrzehnte ohne Markt. Deng ließ eine alte Handelskultur wieder zu und verband sie mit westlicher Technik und Kapital, das oft von Auslandschinesen aus Hongkong, Taiwan und Südostasien kam.
 
 Auch das Verhältnis von Macht und Geld folgt einem alten Muster. Kaufleute durften im Kaiserreich reich werden, eine eigenständige politische Kraft durften sie nicht sein. Die Debatte über Salz und Eisen hätte Deng sofort verstanden.
 
@@ -435,13 +445,13 @@ China ist wieder da, wo es sich historisch sieht: unter den führenden Mächten 
 
 ### Xi Jinping und die starke Hand
 
-Seit 2012 führt Xi Jinping die Partei. Er ließ Hunderttausende Funktionäre wegen Korruption bestrafen und schaltete dabei auch Rivalen aus. 2018 fiel die Begrenzung auf zwei Amtszeiten als Staatspräsident, die nach den Erfahrungen mit Mao eingeführt worden war. Der nächste Parteitag ist für die [zweite Hälfte des Jahres 2027](https://en.wikipedia.org/wiki/21st_National_Congress_of_the_Chinese_Communist_Party) angesetzt. Taiwans Regierung rechnet damit, dass Xi dort [eine vierte Amtszeit](https://www.usnews.com/news/world/articles/2026-12-06/taiwan-expects-even-greater-chinese-pressure-in-xi-jinpings-fourth-term) antritt.
+Seit 2012 führt Xi Jinping die Partei. Seine Kampagne gegen Korruption traf bis 2025 [rund sieben Millionen Menschen](https://en.wikipedia.org/wiki/Anti-corruption_campaign_under_Xi_Jinping) in Partei und Verwaltung. Die meisten kamen [mit leichten Strafen](https://www.prcleader.org/post/from-purge-to-control-a-recent-pivot-in-xi-jinping-s-anti-corruption-crackdown) davon. Auch Rivalen schaltete Xi auf diesem Weg aus. 2018 fiel die Begrenzung auf zwei Amtszeiten als Staatspräsident, die nach den Erfahrungen mit Mao eingeführt worden war. Der nächste Parteitag ist für die [zweite Hälfte des Jahres 2027](https://en.wikipedia.org/wiki/21st_National_Congress_of_the_Chinese_Communist_Party) angesetzt. Taiwans Regierung rechnet damit, dass Xi dort [eine vierte Amtszeit](https://www.usnews.com/news/world/articles/2026-12-06/taiwan-expects-even-greater-chinese-pressure-in-xi-jinpings-fourth-term) antritt.
 
-Zensur und digitale Überwachung sind dichter geworden. In Hongkong beendete das Sicherheitsgesetz von 2020 weitgehend die Opposition. Zu Xinjiang urteilte das UN-Menschenrechtsbüro 2022, die willkürlichen Inhaftierungen von Uiguren könnten [Verbrechen gegen die Menschlichkeit](https://news.un.org/en/story/2022/08/1125932) darstellen. Peking [weist das zurück](https://www.asisonline.org/security-management-magazine/latest-news/today-in-security/2022/september/UN-Investigation-Finds-Human-Rights-Violations/) und spricht von Terrorabwehr.
+Zensur und digitale Überwachung sind dichter geworden. In Hongkong beendete das Sicherheitsgesetz von 2020 weitgehend die Opposition, nach nicht einmal der Hälfte der zugesagten fünfzig Jahre. Zu Xinjiang urteilte das UN-Menschenrechtsbüro 2022, die willkürlichen Inhaftierungen von Uiguren könnten [Verbrechen gegen die Menschlichkeit](https://news.un.org/en/story/2022/08/1125932) darstellen. Peking [weist das zurück](https://www.asisonline.org/security-management-magazine/latest-news/today-in-security/2022/september/UN-Investigation-Finds-Human-Rights-Violations/) und spricht von Terrorabwehr.
 
 ### Alter, Schulden, Nachbarn
 
-Die größte Herausforderung liegt im Inneren. Die Bevölkerung [schrumpfte 2025 um 3,4 Millionen auf 1,405 Milliarden](https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html). Auf 7,9 Millionen Geburten kamen 11,3 Millionen Todesfälle, und 23 Prozent der Menschen sind 60 Jahre oder älter. Die Immobilienkrise hat viele Familien Vermögen gekostet. Für 2026 setzte die Regierung ihr [Wachstumsziel erstmals unter fünf Prozent](https://www.aljazeera.com/news/2026/3/5/china-economic-growth-target-set-below-5-for-the-first-time-at-key-meeting), auf 4,5 bis 5.
+Die größte Herausforderung liegt im Inneren. Die Bevölkerung [schrumpfte 2025 um 3,4 Millionen auf 1,405 Milliarden](https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html). Auf 7,9 Millionen Geburten kamen 11,3 Millionen Todesfälle, und 23 Prozent der Menschen sind 60 Jahre oder älter. Die Immobilienkrise hat viele Familien Vermögen gekostet. Für 2026 setzte die Regierung ihr Wachstumsziel auf 4,5 bis 5 Prozent, [so niedrig wie seit 1991 nicht mehr](https://www.irishtimes.com/business/2026/03/05/china-sets-lowest-economic-growth-forecast-for-35-years).
 
 Nach außen tritt China selbstbewusster auf. Im Südchinesischen Meer hat es Riffe zu Stützpunkten ausgebaut und beansprucht Gewässer, die auch seine Nachbarn für sich reklamieren. Taiwan betrachtet Peking als Teil Chinas und schließt [Gewalt nicht aus](https://wtaq.com/2026/12/06/taiwan-expects-even-greater-chinese-pressure-in-xi-jinpings-fourth-term/). Die Insel regiert sich selbst, ist eine Demokratie und wurde nie von der Volksrepublik beherrscht. Hier überlagern sich Geschichte und Gegenwart am gefährlichsten.
 
@@ -449,11 +459,19 @@ Nach außen tritt China selbstbewusster auf. Im Südchinesischen Meer hat es Rif
 
 Viel, allerdings gefiltert. Die Volksrepublik ist Erbin des Kaiserreichs, der europäischen Moderne und der sowjetischen Partei zugleich. Wer nur eines davon sieht, versteht sie falsch.
 
+### Warum die Einheit immer wiederkam
+
+Damit zurück zur Frage vom Anfang. Von selbst setzte sich China nie zusammen. Qin, Sui, Song, Ming und Qing haben das Land erobert, und auch die Volksrepublik ging aus einem Bürgerkrieg hervor. Doch wer siegte, fand jedes Mal etwas vor, das den Zerfall überdauert hatte: eine Schrift, die im Norden wie im Süden gelesen wurde, und eine Verwaltung, die sich übernehmen ließ. Selbst Mongolen und Mandschu regierten mit ihr. Kein Eroberer musste von vorn beginnen.
+
+Dazu kam eine Erwartung. In Europa konnte ein König mit Frankreich oder Schweden zufrieden sein, denn kaum jemand verlangte von ihm, das Römische Reich zu erneuern. In China stand hinter jedem Teilreich die Frage, wer der eine rechtmäßige Herrscher sei. So blieb das Ganze das Ziel, auch wenn es gerade nicht existierte.
+
+Selbstverständlich war die Einheit trotzdem nicht. Jahrhundertelang war das Land geteilt, und oft schrieben die Sieger die Geschichte so, als habe alles auf sie zulaufen müssen. Sie wurde jedes Mal erkämpft, und Millionen Menschen bezahlten dafür.
+
 ### Was geblieben ist
 
 Geblieben ist zunächst der Einheitsstaat. Die Volksrepublik beansprucht im Wesentlichen die Grenzen der Qing, ohne die Äußere Mongolei. Teilung gilt als Unglück und Einheit als Normalzustand, was die Härte gegenüber jeder Abspaltung erklärt. Geblieben ist auch die Legitimität durch Leistung. Die Partei wird nicht frei gewählt, sie rechtfertigt sich mit Wohlstand, Ordnung und Stärke. Das erinnert an das Mandat des Himmels, und darum fürchtet sie Wirtschaftskrisen und Katastrophen besonders.
 
-Rund 13 Millionen junge Menschen schreiben jedes Jahr die Hochschulprüfung Gaokao, und auch der Staatsdienst wählt über Prüfungen aus. Der Druck auf Kinder und Eltern wäre einem Kandidaten der Song-Zeit bekannt vorgekommen. Von den Deichen Yus über den Kaiserkanal führt eine Linie zum Drei-Schluchten-Damm und zum größten Hochgeschwindigkeitsnetz der Welt. Kinder sind noch immer gesetzlich verpflichtet, für alte Eltern zu sorgen. Und wie jede Dynastie die Geschichte ihrer Vorgängerin schrieb, legt die Partei amtlich fest, wie die Vergangenheit zu deuten ist, zuletzt in einer Resolution von 2021.
+Rund 13 Millionen junge Menschen schreiben jedes Jahr die Hochschulprüfung Gaokao, und auch der Staatsdienst wählt über Prüfungen aus. Der Druck auf Kinder und Eltern wäre einem Kandidaten der Song-Zeit bekannt vorgekommen. Von den Deichen Yus über den Kaiserkanal führt eine Linie zum Drei-Schluchten-Damm und zum [größten Hochgeschwindigkeitsnetz der Welt](/artikel/china-staat-heute/). Kinder sind noch immer gesetzlich verpflichtet, für alte Eltern zu sorgen. Und wie jede Dynastie die Geschichte ihrer Vorgängerin schrieb, legt die Partei amtlich fest, wie die Vergangenheit zu deuten ist, zuletzt in einer Resolution von 2021.
 
 ### Was neu ist
 
@@ -473,7 +491,7 @@ Ein Muster ist aber keine Vorhersage. Keine Dynastie war so mit der Welt verfloc
 
 ## Was europäische Leser mitnehmen können
 
-Für Europa sind die zwei Jahrhunderte westlicher Vorherrschaft der Normalzustand, und Chinas Aufstieg wirkt wie eine Störung. Aus chinesischer Sicht war dieser Zeitraum eine Ausnahme, verbunden mit Erniedrigung und Massensterben. Wenn Xi von der „großen Wiedergeburt der chinesischen Nation“ spricht, meint er eine Rückkehr.
+Für Europa sind die zwei Jahrhunderte westlicher Vorherrschaft der Normalzustand, und Chinas Aufstieg wirkt wie eine Störung. [Aus chinesischer Sicht](/artikel/china-aus-chinesischer-sicht/) war dieser Zeitraum eine Ausnahme, verbunden mit Erniedrigung und Massensterben. Wenn Xi von der „großen Wiedergeburt der chinesischen Nation“ spricht, meint er eine Rückkehr.
 
 Diese Sicht zu kennen heißt nicht, sie zu übernehmen. Die Erzählung vom stets friedlichen, stets geeinten Reich dient heutigen Zwecken und unterschlägt Eroberungen, Teilungen und die vielen Stimmen, die Herrschern widersprachen. Ebenso schief ist das europäische Bild einer ewigen Despotie, die nur nachahmt. Das Papier, auf dem Europas Aufklärer ihre Bücher druckten, geht auf eine chinesische Erfindung zurück.
 
@@ -481,7 +499,7 @@ Vielleicht hilft am Ende der Blick auf die lange Dauer. China hat Fremdherrschaf
 
 # Quellen und weiterführende Literatur
 
-Verlinkt sind die Stellen, die für diesen Artikel nachgeschlagen wurden: aktuelle Daten, Opferzahlen und strittige Deutungen. Direkt geöffnet wurde davon nur die amtliche Statistik für 2025, die übrigen Angaben stützen sich auf Suchauszüge der verlinkten Seiten. Die unverlinkten Daten und Ereignisse geben allgemeines historisches Wissen wieder und wurden nicht einzeln geprüft. Angaben aus älteren Epochen, besonders Bevölkerungs- und Opferzahlen, sind Schätzungen.
+Verlinkt sind vor allem aktuelle Daten, Opferzahlen und strittige Deutungen. Angaben aus älteren Epochen, besonders Bevölkerungs- und Opferzahlen, sind Schätzungen.
 
 Zum Weiterlesen eignen sich:
 
@@ -494,5 +512,5 @@ Zum Weiterlesen eignen sich:
 
 # Prüfpunkte
 
-- Außer der amtlichen Statistik für 2025 beruhen die verlinkten Angaben auf Suchauszügen.
-- Einige Belege (Wikipedia-Seiten zu Dsungaren und Großem Sprung) sollten durch Fachliteratur ersetzt werden.
+- Allgemein bekannte Daten und Ereignisse ohne Link wurden nur in Stichproben geprüft (siehe Prüfprotokoll).
+- Einige Belege sind Wikipedia-Seiten und sollten durch Fachliteratur ersetzt werden: Tarimbecken, Ende der Ming-Fahrten, chinesische Kriegstote 1937 bis 1945, Koreakrieg, Großer Sprung, Opfer von 1989, Rückgabe Hongkongs, Antikorruptionskampagne.

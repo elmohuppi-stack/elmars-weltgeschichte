@@ -1,0 +1,31 @@
+{
+  "datei": "content/querschnitt/geschichte-der-kindheit.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt als Szene im Mesopotamien-Schulhaus, wird dann überwiegend erklärend und berichtend und kehrt nur an wenigen Stellen zu einzelnen Menschen zurück, zum Schluss wieder zur Schulszene.",
+  "ton_zitat": "Im mittelalterlichen Europa lebte die große Mehrheit auf dem Land, und dort wuchs ein Kind in die Arbeit hinein.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Junge in einer Stadt in Mesopotamien, vor etwa 3700 Jahren, kommt zu spät zur Schule.",
+    "grund": "Der Einstieg holt die Leser mit einer konkreten Szene in eine fremde Zeit, und die Erzählung kehrt am Ende zu diesem Jungen zurück."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Ausbeutung gab es nicht nur an Maschinen.",
+      "problem": "Die Überschrift „Trappers, Hütekinder, Verdingkinder“ nennt die Trapper, doch im Abschnitt kommen sie nicht vor. Das Wort bleibt ohne Erklärung, und der Leser sucht vergeblich nach der Stelle, die es einlösen soll."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Ein achtjähriges Mädchen namens Sarah Gooder berichtete, sie müsse die Wettertür ohne Licht bewachen und habe Angst.",
+      "problem": "Die Wettertür, die im Bergwerk Luftströme lenkt, wird nicht erklärt. Ohne diese Kenntnis bleibt unklar, warum die Arbeit gefährlich und das Kind allein war."
+    }
+  ],
+  "urteil": "Ja, es lohnt sich: ein lebendiger Längsschnitt mit starken Beispielen, der an einer Stelle im Aufbau und bei einzelnen Fachbegriffen hakt.",
+  "stand": "37ce0a5a5535"
+}

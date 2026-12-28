@@ -14,7 +14,7 @@ von: -8000
 bis: 2026
 zeit: "Von der Jungsteinzeit bis heute"
 created: "2026-12-26"
-updated: "2026-12-26"
+updated: "2026-12-27"
 erschienen: 2026-12-26T13:00:00+01:00
 ---
 
@@ -38,7 +38,7 @@ Am Anfang stehen zwei Flüsse, der Gelbe Fluss mit seiner Hirse und der Jangtse 
 
 Um 1100 gab es in der Hauptstadt Kaifeng Restaurants, Nachtmärkte und Papiergeld. Man druckte Bücher, kannte das Schießpulver und beschrieb den Kompass. Söhne aus Familien ohne Adel konnten durch Prüfungen aufsteigen, wenn sie sich das Lernen leisten konnten. Militärisch aber blieb dieses reiche Reich verwundbar, und 1279 herrschten die Mongolen.
 
-Unter den folgenden Ming fuhren riesige Flotten bis nach Ostafrika. 1433 war Schluss. Die Fahrten kosteten viel, und im Norden drohte Gefahr. China suchte auf See nichts, was es nicht schon hatte.
+Unter den folgenden Ming fuhren riesige Flotten bis nach Ostafrika. 1433 war Schluss. Warum, ist bis heute umstritten. China suchte auf See nichts, was es nicht schon hatte.
 
 War das Reich also friedlich? Keineswegs. Es eroberte Land, wenn es stark war, und unter den Qing wurde das Volk der Dsungaren fast ausgelöscht. Nur Kolonien in Übersee gründete es nicht.
 

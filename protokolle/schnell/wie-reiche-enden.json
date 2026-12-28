@@ -1,0 +1,46 @@
+{
+  "datei": "content/querschnitt/wie-reiche-enden.md",
+  "ton": 3,
+  "ton_grund": "Der Text ist überwiegend Erklärung und Einordnung mit einzelnen Szenen (Bagdad 1258, Konstantinopel 1453, Peking 1644, Ankara 1922), und er bleibt über die Fälle hinweg in diesem Modus; die Abschnitte zu Rom und den Osmanen argumentieren mehr, als dass sie erzählen.",
+  "ton_zitat": "Ein Teil ist aus Gold: Die Goldmünze, die Konstantin eingeführt hatte, blieb rund sieben Jahrhunderte lang weitgehend stabil.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Im Februar 1258 öffnete Bagdad seine Tore.",
+    "grund": "Der Einstieg setzt ein Datum, einen Ort und eine Entscheidung in einen Satz und zieht sofort hinein. Die Leitfrage wird danach über sechs Fälle entwickelt, und die Abschnitte zu Bagdad, Konstantinopel und Peking tragen einzelne Menschen."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Dieser Artikel sieht sich sechs Fälle an.",
+      "problem": "Der Einstieg zählt sechs Fälle, im Text stehen aber sieben Abschnitte (Rom, Byzanz, Bagdad, Maya, Azteken und Inka, China, Osmanen) plus die Habsburgermonarchie und die Sowjetunion. Die Zahl passt nicht zum Aufbau."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Im 19. Jahrhundert folgten die Tanzimat-Reformen mit neuen Gerichten, Schulen und Gesetzen",
+      "problem": "Die Tanzimat werden nirgends erklärt. Ähnlich bleibt Ibn Chaldun ohne Vorstellung, obwohl er für die Bagdad-Passage zentral ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Krise sah genauso aus wie ein Ende. Dass sie keines war, weiß man nur hinterher.",
+      "problem": "Merksätze stehen am Schluss vieler Absätze, etwa auch „Das ist ein Bild, kein Protokoll“ und „Das letzte Bild ist leise“. Die Wiederkehr dieser Figuren macht den Ton an einigen Stellen ansagend."
+    },
+    {
+      "feld": "form",
+      "zitat": "Ob man das Untergang nennt, hängt davon ab, woran man misst.",
+      "problem": "Der falsche Artikel: richtig wäre „einen Untergang“."
+    },
+    {
+      "feld": "form",
+      "zitat": "Der Kalif verlieh Titel, regierte wurde anderswo.",
+      "problem": "Der Satz hat einen Fehler: „regiert wurde anderswo“ (oder „er regierte anderswo“)."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text ist klar gegliedert und stellt eine gute Frage, mit einem Ton, der über Strecken eher erklärt als erzählt; die Lesbarkeit leidet nur an wenigen Stellen.",
+  "stand": "bde7d019bd1c"
+}

@@ -1,0 +1,31 @@
+{
+  "datei": "content/epochen/antike/babylon-assyrien.md",
+  "ton": 4,
+  "ton_grund": "Menschen und Szenen tragen den Text, von der Stele über Lamassis Brief bis zu den Reliefs Sanheribs; die Kapitel „Regieren mit Briefen“ und „Kaufleute aus Assur“ wechseln kurz zu sachlicherem Lexikonton, ohne dass der Text insgesamt kippt.",
+  "ton_zitat": "Die Könige richteten Stationen ein, an denen Boten Maultiere wechselten, ein Vorläufer der späteren persischen Post.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Selten hört man eine Stimme aus so ferner Zeit so deutlich.",
+    "grund": "Der Brief der Lamassi macht aus einer Handelsgeschichte einen Menschen, der man zuhört."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das war keine Entgleisung, sondern Ankündigung.",
+      "problem": "Das Muster „kein X, sondern Y“ kehrt im Text mehrmals wieder (auch bei „Assur war damals keine Militärmacht“), und jedes Mal klingt es nach derselben Pointe."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Milde war das nicht. Es war Kalkül.",
+      "problem": "Kurze Merksätze stehen am Ende vieler Absätze, etwa auch „Man weiß es nicht.“ und „Eine einfache Antwort gibt es nicht.“. Einzeln wirken sie gut, in Serie werden sie zu einem vorhersehbaren Schlussgriff."
+    }
+  ],
+  "urteil": "Lohnt sich: eine gut erzählte, faktenreiche Geschichte mit klarer Frage und sauberem Aufbau, deren Stil gegen Ende stellenweise formelhaft wird.",
+  "stand": "c30009712935"
+}

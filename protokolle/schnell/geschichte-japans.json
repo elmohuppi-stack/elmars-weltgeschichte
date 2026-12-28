@@ -1,0 +1,31 @@
+{
+  "datei": "content/querschnitt/geschichte-japans.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt und endet mit szenischen Bildern (Perrys Schiffe, die Missouri), in der Mitte überwiegen Zusammenhänge und Jahreszahlen in sachlichem Erklärton; der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Investiert wurde in Eisenbahnen, moderne Häfen und Telegrafennetze, in Textilindustrie, Stahlproduktion, Schiffbau, Maschinenbau und Bergbau.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 8. Juli 1853 liefen vier dunkle Schiffe in die Bucht von Edo ein",
+    "grund": "Der Einstieg setzt eine konkrete Szene mit Ort und Datum und zieht den Leser sofort in die Geschichte, die Schluss-Szene nimmt sie wieder auf."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Japan erhielt Taiwan, die Pescadoren und die Halbinsel Liaodong, die es allerdings kurz darauf auf Druck Russlands, Frankreichs und Deutschlands wieder zurückgeben musste.",
+      "problem": "In den Abschnitten 9 bis 11 folgen Kriege, Verträge, Reformen und Jahreszahlen dicht aufeinander; man muss oft zurücklesen, um Ursache und Folge zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das war ein entscheidender Schritt: Aus einem lockeren Bund regionaler Herrscher wurde allmählich ein zentral organisierter Staat.",
+      "problem": "Die Wendung „Das war ein entscheidender Schritt“ und ähnliche Ansagen wie „Das war ein weltpolitischer Wendepunkt“ kehren häufig wieder und wirken wie Merksätze, die dem Leser die Bedeutung vorsagen."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut verständlicher Überblick mit starkem Einstieg, dessen Mitte mit Jahreszahlen und Ereignissen dicht gepackt ist und Ansagen-Muster enthält.",
+  "stand": "b7d8750e0752"
+}

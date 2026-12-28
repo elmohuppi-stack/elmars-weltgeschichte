@@ -1,0 +1,31 @@
+{
+  "datei": "content/epochen/mittelalter/mohammed-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt szenisch mit der Höhle bei Mekka und wechselt dann in eine erklärende Darstellung, die Zusammenhänge entwickelt; die Szenen kehren nur selten zurück.",
+  "ton_zitat": "Mohammed verstand sich nicht als Gründer von etwas Neuem.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Sommer 622 versteckt sich ein Mann von etwa fünfzig Jahren in einer Höhle bei Mekka.",
+    "grund": "Der Einstieg setzt Ort, Zeit und Gefahr in einem Satz und macht neugierig, wie es weitergeht."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Hier liegt die Antwort auf die Frage.",
+      "problem": "Der Merksatz kündigt die Antwort an, statt sie zu geben; er gehört zu den Mustern, die beim Lesen auffallen und beim Vorlesen die Spannung bremsen."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "wer sie im Glauben führte, führte sie auch im Recht und im Krieg",
+      "problem": "Die Kernthese wird als feststehende Antwort formuliert und nicht als Deutung gekennzeichnet; der Text sagt nicht, dass Fachleute sie so sehen, obwohl er sonst sichere von umstrittenen Aussagen trennt."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, klar gegliederter Kurztext, der neugierig auf den langen Artikel macht; die Kernthese am Schluss sollte als Deutung ausgewiesen werden.",
+  "stand": "c0693a4fe073"
+}

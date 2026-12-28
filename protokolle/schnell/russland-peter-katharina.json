@@ -1,0 +1,36 @@
+{
+  "datei": "content/epochen/neuzeit/russland-peter-katharina.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene in Zaandam und hat auch später Bilder (Dorffrauen am Abschied, Gutsbesitzerin und Anzeigen), wird aber in der Mitte überwiegend erklärend; die letzten Abschnitte wechseln zwischen Erzählung (1812) und Einordnung.",
+  "ton_zitat": "Diese Jahrzehnte zeigen, wie das Reich funktionierte: Ein Staatsstreich änderte die Person, nicht die Ordnung.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Dorffrauen beweinten ihn beim Abschied wie einen Toten.",
+    "grund": "Ein konkretes Bild zeigt, was die Rekrutierung für die Bauern bedeutete, ohne das Thema zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im Frieden von Nystad 1721 bekam Russland Estland, Livland und die Küste an der Newa.",
+      "problem": "Der Absatz über den Nordischen Krieg reiht Karl, Moskau, Masepa, Menschikow, Baturyn, Poltawa und Nystad mit Jahreszahlen aneinander; man muss an mehreren Stellen zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "ließ Hunderte Strelitzen hinrichten und soll selbst zur Axt gegriffen haben.",
+      "problem": "Die Strelitzen werden nie erklärt, ebenso wenig der Hetman und der Protopope Awwakum; ohne Vorwissen bleibt unklar, wer diese Gruppen waren."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Russland unterschied sich nicht durch die Eroberung, sondern dadurch, dass Kolonie und Heimat ohne Meer aneinandergrenzten.",
+      "problem": "Das Muster „nicht X, sondern Y“ kehrt mehrfach wieder, und Absätze enden oft mit einem kurzen Merksatz wie „Gefragt wurde niemand.“ oder „Die Städte waren echt.“; das wirkt im Vorlesen gleichförmig."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Leitfrage „Wurde Russland europäisch, und für wen?“ wird bis zum Schluss beantwortet, die Erzählung trägt vor allem Anfang und Ende, der Mittelteil ist dichter und erklärender.",
+  "stand": "3c8582391257"
+}
