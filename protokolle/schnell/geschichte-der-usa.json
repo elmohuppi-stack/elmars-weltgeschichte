@@ -1,47 +1,42 @@
 {
   "datei": "content/epochen/neuzeit/geschichte-der-usa.md",
   "ton": 3,
-  "ton_grund": "Sachliche Erklärung mit einzelnen szenischen Inseln wie Boston, Saratoga und Yorktown; Einleitung und Schluss kommentieren stärker, und die Ereignisabschnitte der Mitte reihen stellenweise nur Daten aneinander.",
-  "ton_zitat": "Das war ein schwerer Fehler. Statt die Opposition einzuschüchtern, stärkte er den Zusammenhalt der Kolonien.",
-  "dichte": "dicht",
-  "verstaendlichkeit": "teils",
+  "ton_grund": "Über weite Strecken Erklärung mit Zusammenhängen und Wertungen. Erzählerisch wird es nur am Einstieg, bei Jefferson, dem Sklavenschiff von 1619 und der Kubakrise; der Ton bleibt im Verlauf überwiegend gleich und endet in einer Bilanz.",
+  "ton_zitat": "Die USA waren aus einem Unabhängigkeitskrieg gegen ein europäisches Imperium hervorgegangen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
   "stil": "teils",
   "inhalt": "gut",
-  "deutung": "gut",
+  "deutung": "teils",
   "aufbau": "teils",
   "form": "teils",
   "staerke": {
-    "zitat": "Rechte erhielten sie dadurch nicht. Im Gegenteil: Ihre bloße Existenz vergrößerte das politische Gewicht der Staaten, die sie versklavten.",
-    "grund": "Der Abschnitt zur Verfassung denkt einen Gedanken zu Ende: Die Dreifünftelklausel wird erklärt und sofort in ihrer Wirkung gedeutet. Fakten und Urteil sind klar getrennt."
+    "zitat": "Wer diesen Widerspruch versteht, hat einen Schlüssel zur ganzen Geschichte des Landes in der Hand.",
+    "grund": "Der Einstieg verankert das Thema in einem konkreten Widerspruch, und der Text löst ihn über den ganzen Verlauf immer wieder ein: Freiheit und Sklaverei, Gleichheit und Expansion."
   },
   "befunde": [
     {
-      "feld": "form",
-      "zitat": "Die indigene Bevölkerung war politisch und kulturell äußerst vielfältig. Zu den bedeutenden Gesellschaften gehörten.",
-      "problem": "Der Satz endet nach „gehörten“ mit einem Punkt, die Aufzählung folgt erst im nächsten Satz. Ebenso bricht „Die wichtigsten Konkurrenten waren.“ im Abschnitt über die europäischen Mächte ab, bevor Spanien, Frankreich und England genannt werden. Das wirkt wie ein Rest aus einer Vorlage und sollte geglättet werden."
+      "feld": "stil",
+      "zitat": "Darin liegt ein wiederkehrendes Muster amerikanischer Außenpolitik",
+      "problem": "Die Absätze enden oft mit einem Merksatz, der die Pointe wiederholt. „Hier zeigt sich“ und „Darin liegt“ kehren mehrfach wieder und machen die Schlüsse vorhersehbar, obwohl die Belege davor stark sind."
     },
     {
       "feld": "aufbau",
-      "zitat": "Die Unabhängigkeitsbewegung wurde wesentlich von wohlhabenden und politisch einflussreichen Männern getragen",
-      "problem": "Der Gedanke steht schon im Kapitel zur Revolution (Kaufleute, Plantagenbesitzer), und „Nicht allein durch den freien Markt“ kommt mehrfach vor. Die Abschnitte unter „Was Europäer häufig falsch verstehen“ und der Schluss wiederholen diese Thesen noch einmal, das bremst das Ende."
+      "zitat": "Die amerikanische Führung in der Technik war also keineswegs nur das Werk privater Unternehmer oder eines besonders freien Marktes.",
+      "problem": "Das Thema der Staatsrolle in der Wirtschaft wird zweimal behandelt, im Kapitel über die Industriemacht und im Kapitel über Wissenschaft und Technik. Der zweite Anlauf wiederholt den ersten und bremst den Lesefluss."
     },
     {
-      "feld": "dichte",
-      "zitat": "1845 trat Texas der Union bei, 1846 wurde das Oregon-Gebiet vertraglich geteilt, und 1848 brachte der Krieg gegen Mexiko Kalifornien und den Südwesten.",
-      "problem": "Im Expansionsabschnitt und bei der Staatenliste folgen Jahreszahlen und Namen dicht aufeinander. Man muss an mehreren Stellen zurücklesen; eine Auswahl der wichtigsten Schritte hätte gereicht."
+      "feld": "deutung",
+      "zitat": "In den USA gilt eine gescheiterte Firma nicht zwangsläufig als bleibender persönlicher Makel.",
+      "problem": "Das Kapitel über die Innovationsmacht ist insgesamt bewundernd. Behauptungen wie die über das Scheitern werden nicht belegt, und Schattenseiten des Innovationssystems, etwa Ungleichheit beim Zugang zu Kapital, kommen darin kaum vor."
     },
     {
-      "feld": "verstaendlichkeit",
-      "zitat": "Nun ließ er sich viel schneller durchqueren",
-      "problem": "Das „er“ bezieht sich auf den Kontinent aus dem Satz davor, doch die Konstruktion stolpert. Eine klare Fassung wie „Nun ließ sich der Kontinent viel schneller durchqueren“ würde den Faden halten."
-    },
-    {
-      "feld": "stil",
-      "zitat": "Besonders aufschlussreich ist der Streit zwischen Hamilton und Jefferson.",
-      "problem": "Ansagen wie „Das ist ein wichtiger Punkt“, „Pikant ist, dass“ und „Hier liegt ein wichtiger Schlüssel“ kündigen eine Bedeutung an, statt sie zu zeigen. Sie kommen über den ganzen Text verteilt vor und lassen den Text stellenweise belehrend klingen."
+      "feld": "form",
+      "zitat": "England: Ein spätes Kolonialprojekt",
+      "problem": "Mehrere Abschnittsnamen in den Stationen stimmen nicht mit den Überschriften im Text überein, etwa „Der Unabhängigkeitskrieg“ und „Der Bürgerkrieg 1861“. Das stört bei der Verknüpfung von Zeitleiste und Text."
     }
   ],
-  "urteil": "Lesenswert und in der Deutung ausgewogen; die Mitte braucht Straffung bei Daten und Wiederholungen, und die zwei Satzbrüche und die Ansagen sollten raus.",
+  "urteil": "Lohnt sich: Der Text führt mit einem starken Einstieg durch die ganze Geschichte und hält seine Widersprüche durch; Abzüge gibt es für wiederholte Abschnitte, formelhafte Schlusssätze und einige Verknüpfungen, die nicht stimmen.",
   "datum": "2026-12-28",
-  "stand": "408bf93e984f"
+  "stand": "12d1c88d8568"
 }

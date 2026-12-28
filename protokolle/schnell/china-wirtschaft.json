@@ -1,47 +1,42 @@
 {
   "datei": "content/querschnitt/china-wirtschaft.md",
-  "ton": 3,
-  "ton_grund": "Erklärung mit Zusammenhängen und einzelnen Szenen (Stadtgemälde, Porzellanstadt, Kupfermünzen); der Ton ändert sich im Verlauf kaum und bleibt sachlich.",
-  "ton_zitat": "Antworten gibt es viele: Die Prüfungen belohnten das Wissen der Klassiker, nicht das Experiment.",
-  "dichte": "passend",
-  "verstaendlichkeit": "teils",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit der Bildrolle und den Menschen auf der Brücke trägt; die Abschnitte über Papiergeld, Silber und Zheng He bleiben erzählend, während die Mitte und das Schlusskapitel stärker abwägen, ohne den Faden zu verlieren.",
+  "ton_zitat": "Silber war damit selbst die begehrte Ware, und die Nachfrage aus China trieb den Abbau in Amerika mit an.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
   "stil": "teils",
   "inhalt": "teils",
-  "deutung": "teils",
+  "deutung": "gut",
   "aufbau": "gut",
-  "form": "teils",
+  "form": "gut",
   "staerke": {
-    "zitat": "Kupfermünzen waren schwer. Wer große Geschäfte machte, schleppte Säcke voll.",
-    "grund": "Ein konkretes Bild erklärt, warum man Papiergeld brauchte, bevor der Begriff fällt."
+    "zitat": "Ein Kaufmann in Sichuan hatte ein Problem, das man wiegen konnte.",
+    "grund": "Ein konkreter Einstieg mit einem Alltagsproblem, das die Erfindung des Papiergelds anschaulich aus dem Handel heraus erklärt."
   },
   "befunde": [
     {
-      "feld": "inhalt",
-      "zitat": "Pomeranz selbst rückte den Beginn des Abstands später in die Mitte des 18. Jahrhunderts oder früher.",
-      "problem": "Der Abschnitt davor sagt, die beiden Regionen seien bis etwa 1800 ähnlich gewesen. „Später“ passt nicht zu „Mitte des 18. Jahrhunderts oder früher“, das liegt vor 1800. Vermutlich ist „später“ falsch, ich habe die Datierung nicht an Quellen geprüft (Verdacht). Der Leser stolpert an dieser Stelle."
+      "feld": "dichte",
+      "zitat": "1890 begann in Shanghai eine Baumwollfabrik mit 35.000 Spindeln zu arbeiten, ähnlich groß wie die größten in Japan.",
+      "problem": "Der Abschnitt „Der Sturz“ packt in kurzer Folge Taiping, Zeng Guofan, Li Hongzhang, Selbststärkung, Arsenal, Werft, Dampfschifffahrt, Bergwerke und Fabriken mit Zahlen. Man muss häufig zurücklesen, um den Faden zu behalten. Zwei oder drei Stellen davon wären genug, der Rest kann in den Hintergrund."
     },
     {
-      "feld": "deutung",
-      "zitat": "Sie lehrt Bescheidenheit: Wer vorn liegt, liegt nicht sicher vorn.",
-      "problem": "Die Frage wird als aufgesetzte Lehre für heute zugespitzt. Der Abschnitt „Lehren für heute“ und dieser Satz wirken wie ein Merksatz am Ende, der sich vom bisher abgewogenen Befund löst."
+      "feld": "inhalt",
+      "zitat": "In Shanghai entstand ein großes Arsenal, das auch westliche Fachbücher übersetzen ließ, aber Gewehre teurer und schlechter herstellte als die Vorbilder aus Amerika.",
+      "problem": "Verdacht: Die Vorbilder der chinesischen Waffenfertigung waren eher europäische oder britische, nicht amerikanische. Der Satz wirkt wie eine Verwechslung und sollte im Original nachgesehen werden."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Pomeranz selbst setzte den Beginn des Abstands später weiter nach vorn, spätestens in die Mitte des 18. Jahrhunderts.",
+      "problem": "Verdacht: „später“ und „nach vorn“ widersprechen sich, und die Datierung lässt offen, ob Pomeranz den Abstand früher oder später ansetzt. Der Satz müsste eindeutig formuliert werden."
     },
     {
       "feld": "stil",
-      "zitat": "Wer daraus schließt, China nehme nur seinen natürlichen Platz wieder ein, vereinfacht.",
-      "problem": "Das Muster „Wer …“ kehrt mehrfach wieder („Wer meint, China habe sich immer abgeschlossen, übersieht …“, „Wer vorn liegt …“). Das wirkt schematisch und nimmt den Sätzen die Eigenheit."
-    },
-    {
-      "feld": "verstaendlichkeit",
-      "zitat": "Aufstände wie der der Taiping verwüsteten dazu die reichsten Gegenden.",
-      "problem": "Die Taiping-Aufstände werden nicht erklärt. Auch die Dynastien Song, Ming und Qing sind im Text nie erläutert; ein Leser ohne Vorwissen findet sich nur mit Mühe zurecht."
-    },
-    {
-      "feld": "form",
-      "zitat": "Die Frage nach England hat keine eine Antwort.",
-      "problem": "Doppeltes „keine eine“ ist ein Fehler, im Schlussabsatz besonders auffällig."
+      "zitat": "Man muss ihm nicht folgen, um die Warnung zu hören: Europas Weg ist kein Maßstab, an dem alle anderen versagt haben.",
+      "problem": "Der Absatz endet mit einer Lehre, die kurz vor dem Ende des Kapitels wie ein Merksatz wirkt. Der Satz ist gut formuliert, aber solche Schlusssätze häufen sich im Text, so dass die Überleitung formelhaft wirkt."
     }
   ],
-  "urteil": "Ein lesenswerter, gut erzählter Längsschnitt, dessen Schluss mit Merksatz und Lehre für heute schwächer ist als der Rest und der eine Datierung widersprüchlich formuliert.",
+  "urteil": "Lohnenswert: eine gut erzählte Geschichte mit starkem Einstieg und Schluss, deren Mitte dicht gepackt ist und an zwei Stellen geprüft werden sollte.",
   "datum": "2026-12-28",
-  "stand": "063052c4df8f"
+  "stand": "8c6d90f6294f"
 }

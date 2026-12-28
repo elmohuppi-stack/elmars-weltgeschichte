@@ -1,47 +1,37 @@
 {
   "datei": "content/epochen/vor-und-fruehgeschichte/menschwerdung-drei-millionen-jahre.md",
   "ton": 3,
-  "ton_grund": "Der Text erklärt Zusammenhänge und setzt Szenen nur punktuell ein (Lucy, Ardi, die Fußspuren von Laetoli); in den Abschnitten über die Australopithecinen und die Homo-Arten kippt er kurz in eine Aufzählung, am Ende wird er wieder lehrhaft.",
-  "ton_zitat": "Wir hatten also nicht eine einzige Linie, die sich langsam zum Menschen entwickelte.",
+  "ton_grund": "Erklärender Ton mit Zusammenhängen und einzelnen Szenen (Laetoli, Ardi, Lucy); er wird im Mittelteil trockener und bleibt bis zum Schluss eine Erklärung, keine durchgehende Erzählung.",
+  "ton_zitat": "Es gibt übrigens keinen Grund anzunehmen, dass jeder Homo erectus diese Werkzeuge verwendete.",
   "dichte": "dicht",
   "verstaendlichkeit": "teils",
   "stil": "teils",
   "inhalt": "gut",
   "deutung": "gut",
-  "aufbau": "teils",
-  "form": "teils",
+  "aufbau": "gut",
+  "form": "gut",
   "staerke": {
-    "zitat": "Das war die entscheidende Erkenntnis: Der aufrechte Gang war bereits fest etabliert, lange bevor sich das menschliche Gehirn wesentlich vergrößerte.",
-    "grund": "Der Abschnitt zu Lucy stellt die Leitfrage vom Anfang in einem klaren Befund auf den Kopf und begründet ihn mit Becken, Beinen und Hirnvolumen. Die Unterscheidung zwischen Fund und Deutung wird im ganzen Text konsequent durchgehalten."
+    "zitat": "Wer dort ging, war noch lange kein Mensch wie wir.",
+    "grund": "Der Einstieg mit den Fußspuren von Laetoli holt den Leser sofort in eine konkrete Szene, und die Leitfrage des Artikels ist danach klar gestellt."
   },
   "befunde": [
     {
-      "feld": "verstaendlichkeit",
-      "zitat": "genetische Erkenntnisse über das FOXP2-Gen sprechen dafür",
-      "problem": "Paläoanthropologie, Thermoregulation, Taxonomie, Zungenbein und FOXP2 werden nicht erklärt. Die Begriffe stehen ohne Erläuterung da, und ein Leser ohne Vorwissen bleibt an diesen Stellen hängen. Eine kurze Klammer oder ein Halbsatz würde reichen."
-    },
-    {
       "feld": "dichte",
-      "zitat": "Am Anfang stehen vor rund sieben Millionen Jahren Sahelanthropus und eine Million Jahre später Orrorin, dann Ardipithecus bis vor 4,4 Millionen Jahren.",
-      "problem": "In den Abschnitten zu den frühen Arten und zu den Australopithecinen folgen Gattungsnamen, Zeitspannen und Fundorte dicht aufeinander. Man muss sich viele Namen und Zahlen gleichzeitig merken, bevor die Einordnung kommt. Die Zusammenfassung im Stammbaum-Kapitel wiederholt diese Dichte noch einmal."
+      "zitat": "Den Nahen Osten erreichte unsere Art vor mehr als 100.000 Jahren, Süd- und Südostasien vor etwa 60.000 bis 50.000 Jahren.",
+      "problem": "Der Abschnitt zur Besiedlung der Welt reiht Regionen und Jahreszahlen dicht hintereinander. Man muss zurücklesen, um den Faden nicht zu verlieren."
     },
     {
       "feld": "stil",
-      "zitat": "Jetzt kommen wir zu einer Menschenart, die uns besonders nahe ist.",
-      "problem": "Der Text kündigt Abschnitte oft an, statt sie einfach zu beginnen. Weitere Muster sind „Besonders interessant ist“, „Das ist bemerkenswert“ und „Und nun kommen wir zu“. Die Ansagen wiederholen sich so oft, dass sie den Fluss bremsen."
+      "zitat": "Das ist eine wichtige Beobachtung: Die charakteristischen Merkmale unserer Art entwickelten sich nicht gleichzeitig.",
+      "problem": "Die Ansage „Das ist eine wichtige Beobachtung“ kündigt eine Erkenntnis an, statt sie zu zeigen. Solche Ansagen wiederholen sich über den Text und nehmen dem Leser den eigenen Schluss ab."
     },
     {
-      "feld": "aufbau",
-      "zitat": "Wenn ich aus den vergangenen sieben Millionen Jahren fünf Erkenntnisse herausgreifen sollte, wären es diese.",
-      "problem": "Der Schluss fasst die fünf Erkenntnisse zusammen, die im Text schon einzeln vorkamen, und hängt danach zwei weitere Absätze an, die noch einmal dasselbe sagen. Die Liste der offenen Fragen wiederholt ebenfalls den Inhalt der Abschnitte. Der Schluss könnte nach den Erkenntnissen enden."
-    },
-    {
-      "feld": "form",
-      "zitat": "Etwa 1,98 Millionen Jahre 2008 in Südafrika entdeckt.",
-      "problem": "Bei Australopithecus sediba, garhi und africanus fehlt der Trenner zwischen Datierung und Fundort, den der Toumaï-Abschnitt mit „·“ setzt. Dort läuft die Datierung ohne Satzzeichen in den Text hinein. Bei Ardipithecus kadabba steht der Trenner, es fehlt nur der Punkt vor „Diese Art“."
+      "feld": "verstaendlichkeit",
+      "zitat": "genetische Erkenntnisse über das FOXP2-Gen sprechen dafür",
+      "problem": "Das Gen wird nicht erklärt. Ohne Vorwissen ist nicht klar, warum gerade dieses Gen für die Sprachfähigkeit eine Rolle spielt."
     }
   ],
-  "urteil": "Lohnt sich das Lesen? Ja: Der Text trennt Fund und Deutung sauber und zeigt die offenen Fragen ehrlich, wird aber in der Mitte durch Namen-Ketten schwer und in den Ansagen und im Schluss etwas wiederholend.",
+  "urteil": "Lohnt sich das Lesen: ja, als gut belegter und offener Überblick, dessen Erzählung in Lucy, Ardi und den Denisovanern trägt, während die Abschnitte zur Besiedlung und zu Homo heidelbergensis trocken und zahlenreich werden.",
   "datum": "2026-12-28",
-  "stand": "8afd918aae9d"
+  "stand": "afec742ccf84"
 }

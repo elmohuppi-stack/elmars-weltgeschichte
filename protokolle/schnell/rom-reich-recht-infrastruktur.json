@@ -1,47 +1,37 @@
 {
   "datei": "content/epochen/antike/rom-reich-recht-infrastruktur.md",
   "ton": 3,
-  "ton_grund": "Überwiegend Erklärung: Zusammenhänge zu Republik, Recht, Infrastruktur und Erbe werden entwickelt, nur einzelne Szenen wie Cannae oder der Pont du Gard setzen Akzente; der Ton bleibt über den ganzen Text gleich.",
-  "ton_zitat": "Die römische Republik war keine moderne Verfassungsdemokratie.",
+  "ton_grund": "Überwiegend erklärend mit eingestreuten Szenen (Cannae, Tiberius Gracchus, Regina, Spartacus); die Szenen bleiben Einschübe und tragen die Abschnitte nicht durch.",
+  "ton_zitat": "Die Republik war allerdings keine Demokratie im heutigen Sinne.",
   "dichte": "passend",
   "verstaendlichkeit": "teils",
   "stil": "teils",
-  "inhalt": "teils",
+  "inhalt": "gut",
   "deutung": "gut",
   "aufbau": "teils",
-  "form": "schwach",
+  "form": "gut",
   "staerke": {
-    "zitat": "Ein Amt war nicht einfach eine persönliche Position, sondern eine Funktion innerhalb einer übergeordneten Ordnung.",
-    "grund": "Der Abschnitt zur Republik erklärt einen Begriff aus dem Denken der Zeit und zeigt daran, wie sich Politik anders verstehen lässt. Das ist Erklärung, die einen Gedanken entwickelt."
+    "zitat": "Der Tiber bot Wasser und einen Verkehrsweg ins Landesinnere.",
+    "grund": "Die Geografie wird konkret begründet, bevor die Entwicklung erklärt wird; die Szenen um Regina und die Gracchen geben dem Text Anschauung."
   },
   "befunde": [
     {
-      "feld": "inhalt",
-      "zitat": "0 wurde Rom von den Westgoten unter Alarich geplündert. 5 folgte die Plünderung durch die Vandalen.",
-      "problem": "Die Jahreszahlen 410 und 455 fehlen. Im Abschnitt zum Untergang, also an der Stelle, auf die der Titel zielt, stehen nur Ziffern am Satzanfang. Der Leser kann die Ereignisse nicht einordnen."
-    },
-    {
-      "feld": "form",
-      "zitat": "Seneca beschäftigte sich mit Fragen wie. Was ist ein gutes Leben?",
-      "problem": "Der Satz bricht vor den Fragen ab. Dazu kommen Stellen mit doppelten Sätzen (etwa „Hinzu kamen. Dazu kamen Basiliken“), Abbrüche wie „Die Zwölf Tafeln regelten unter anderem.“ und ein Rest aus einer Quelle („Fachbereich Rechtswissenschaft+2“). Das stört den Lesefluss und wirkt ungeprüft."
+      "feld": "aufbau",
+      "zitat": "Besonders wichtig waren Cicero und Polybios.",
+      "problem": "Polybios und die gemischte Verfassung werden im Republik-Kapitel ausführlich behandelt und im Aufklärungs-Kapitel noch einmal aufgegriffen; ebenso erscheint Trajan mit 117 n. Chr. zweimal. Das bremst den Lesefluss an dieser Stelle."
     },
     {
       "feld": "stil",
-      "zitat": "Besonders interessant ist, dass Rom ehemalige Gegner in das eigene politische System aufnehmen konnte.",
-      "problem": "Die Ansage „besonders interessant ist“ kündigt an, was der Satz selbst zeigen müsste. Dazu kommt das häufige „bemerkenswert“ und „bemerkenswerte“ über den ganzen Text. Die Wörter ersetzen die Begründung."
-    },
-    {
-      "feld": "aufbau",
-      "zitat": "Das Pantheon in Rom ist ein herausragendes Beispiel.",
-      "problem": "Pantheon, Kolosseum und die Wirkung des Bürgerrechts von 212 werden jeweils zweimal behandelt, und die Schlussabschnitte wiederholen die Thesen der Kapitel davor. Der Text könnte an diesen Stellen kürzer und straffer sein."
+      "zitat": "Hier muss man allerdings genau unterscheiden.",
+      "problem": "Vorbehalte und Ansagen wie „allerdings“, „freilich“ und „Hier muss man … unterscheiden“ kehren in vielen Absätzen formelhaft wieder und nehmen dem Text an mehreren Stellen Schwung."
     },
     {
       "feld": "verstaendlichkeit",
-      "zitat": "Wohlhabende Familien konnten immer größere Latifundien erwerben",
-      "problem": "„Latifundien“ wird nicht erklärt. Ebenso bleiben Begriffe wie Usurpationen, Tetrarchie und dediticii ohne kurze Erläuterung. Ein Leser ohne Vorwissen stolpert an diesen Stellen."
+      "zitat": "Patronage, Klientelwesen und den Einfluss wohlhabender Familien",
+      "problem": "Der Begriff Klientelwesen wird nirgends erklärt; ein Leser ohne Vorwissen kann mit ihm wenig anfangen."
     }
   ],
-  "urteil": "Ein gut erzählter Überblick mit klarem Faden und verständlichem Erklärungston, der aber durch fehlende Jahreszahlen, Satzbrüche und Wiederholungen an Schärfe verliert.",
+  "urteil": "Lohnt sich das Lesen: ja, der Text hat einen klaren Faden und konkrete Szenen; die Schwächen liegen in Wiederholungen zwischen Kapiteln und in einigen formelhaften Vorbehalten.",
   "datum": "2026-12-28",
-  "stand": "15078c098ca4"
+  "stand": "2162b7fc258a"
 }

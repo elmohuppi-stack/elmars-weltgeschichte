@@ -1,47 +1,37 @@
 {
   "datei": "content/epochen/mittelalter/juden-im-christlichen-europa.md",
-  "ton": 3,
-  "ton_grund": "Erklärung mit szenischen Einsprengseln (Mainz 1096, Straßburg 1349, Josel, Glückel); die Kapitel Vertreibungen, Polen und Prag werden dagegen oft zur Reihung von Daten und Namen, der Ton bleibt aber durchgehend sachlich-ernst.",
-  "ton_zitat": "Die Haltung der mittelalterlichen Kirche zu den Juden war widersprüchlich.",
-  "dichte": "dicht",
+  "ton": 4,
+  "ton_grund": "Menschen wie Josel von Rosheim, Raschi oder die Zürcher Familie tragen den Text und die Szenen aus Mainz und Röttingen treiben ihn voran; in den Kapiteln Vertreibungen und Polen fallen einzelne Abschnitte stellenweise in Faktenreihen.",
+  "ton_zitat": "Am Sabbat dürfen Juden kein Feuer anzünden, da halfen Nachbarn mit Glut aus.",
+  "dichte": "passend",
   "verstaendlichkeit": "teils",
   "stil": "teils",
-  "inhalt": "teils",
+  "inhalt": "gut",
   "deutung": "gut",
-  "aufbau": "teils",
+  "aufbau": "gut",
   "form": "gut",
   "staerke": {
     "zitat": "Im Mai 1096 liegen in Mainz die Tore des erzbischöflichen Hofes unter Beschuss.",
-    "grund": "Eine konkrete Szene mit Ort, Datum und Bedrohung eröffnet den Text und hält den Faden bis zum Schluss des Einstiegs; die Spannung zwischen Schutzversprechen und Gewalt trägt die Einleitung."
+    "grund": "Der Einstieg setzt eine Szene mit klarem Konflikt und offenen Fragen, die der Text über die ganze Länge einlöst."
   },
   "befunde": [
     {
-      "feld": "inhalt",
-      "zitat": "Vierzehn Jahre zuvor, 1084, hatte ein anderer Kirchenfürst, der Bischof von Speyer, Juden ausdrücklich in seine Stadt eingeladen.",
-      "problem": "Zwischen 1084 und 1096 liegen zwölf Jahre, nicht vierzehn. Der Fehler fällt auf, weil der Absatz den Gegensatz zwischen beiden Augenblicken zuspitzt; die Stationen nennen ebenfalls 1084."
-    },
-    {
-      "feld": "dichte",
-      "zitat": "Frankreich vertrieb sie 1306, holte sie zurück und vertrieb sie 1394 endgültig.",
-      "problem": "Der Absatz im Kapitel Vertreibungen reiht Jahreszahlen und Länder dicht hintereinander; wer das behalten will, muss zurückblättern. Die Stationen tragen davon nur einen Teil."
-    },
-    {
       "feld": "verstaendlichkeit",
-      "zitat": "die Enkel führten die Auslegung als Tossafisten weiter",
-      "problem": "Der Begriff Tossafisten wird nirgends erklärt; ohne Vorwissen bleibt offen, wer gemeint ist. Eine Halbsatz-Erklärung würde genügen."
+      "zitat": "führten die Auslegung als Tossafisten weiter",
+      "problem": "Der Begriff Tossafisten wird nicht erklärt, ebenso wenig Kabbala, Landfrieden und Dunkelmännerbriefen. Ein Leser ohne Vorwissen bleibt an diesen Stellen hängen."
     },
     {
       "feld": "stil",
-      "zitat": "Der Zusammenhang von Aberglaube und Vorteil ist hier mit Händen zu greifen.",
-      "problem": "Eine abgegriffene Wendung, die den Gedanken nur wiederholt. Der Text hat davor mit den Schulden und dem Vermögen bereits gezeigt, worum es geht; das Bild verdeckt das eher."
+      "zitat": "Josels Leben zeigt, dass Juden in dieser Zeit nicht nur auf Entscheidungen anderer warteten.",
+      "problem": "Der Merksatz nach der Szene erklärt, was die Szene schon gezeigt hat, und wirkt wie eine Lehre am Ende des Abschnitts."
     },
     {
-      "feld": "aufbau",
-      "zitat": "Auch 1744 wurde die Prager Gemeinde noch auf Befehl Maria Theresias aus der Stadt vertrieben",
-      "problem": "Im Kapitel Prag springt der Text von 1600 auf 1744, im nächsten Kapitel Polen zurück ins dreizehnte Jahrhundert. Das Kapitelgefüge ist thematisch, nicht chronologisch; das ist vertretbar, doch die Sprünge bremsen den Lesefluss in der zweiten Hälfte."
+      "feld": "stil",
+      "zitat": "Man lebte getrennt und doch im selben geistigen Klima.",
+      "problem": "Auch dieser Schlusssatz wiederholt den Absatz in einer zugespitzten Formel; solche Merksätze am Absatzende häufen sich im Text."
     }
   ],
-  "urteil": "Lohnt sich: Der Text hat starke Szenen, Menschen und einen klaren Schluss, verliert aber in der zweiten Hälfte an Zug, weil die Kapitel stärker reihen und einige Zahlen und Begriffe ungeklärt lassen.",
+  "urteil": "Ein lesenswerter, überwiegend erzählter Artikel, dessen Wert an den vielen konkreten Menschen und Orten hängt; nachzuschärfen sind die unerklärten Fachbegriffe und die Merksätze am Ende mancher Abschnitte.",
   "datum": "2026-12-28",
-  "stand": "d59a5ac089d3"
+  "stand": "4ba3ddbaedc9"
 }

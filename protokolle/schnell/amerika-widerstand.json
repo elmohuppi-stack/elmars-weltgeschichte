@@ -1,47 +1,37 @@
 {
   "datei": "content/epochen/neuzeit/amerika-widerstand.md",
-  "ton": 3,
-  "ton_grund": "Der Einstieg ist eine Szene an der Galeere auf dem See, danach wechseln Erklärung und Längsschnitt, und der Schluss kehrt zur Szene zurück.",
-  "ton_zitat": "Die Itzá lehnten Jahrzehnt um Jahrzehnt ab, sich taufen zu lassen.",
-  "dichte": "passend",
-  "verstaendlichkeit": "teils",
-  "stil": "teils",
+  "ton": 4,
+  "ton_grund": "Die Galeere-Szene, die Mapuche-Geschichte um Lautaro und die Itzá-Mönche tragen den Text mit Menschen und Konflikten; im Kapitel über die Expeditionen wird er knapper und listenhafter, bleibt aber insgesamt bei Erzählung mit Substanz.",
+  "ton_zitat": "Die Spanier antworteten mit Strafzügen und Versklavung. Beides machte es schlimmer, und 1574 nannten Dominikaner den Krieg ungerecht.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
   "inhalt": "gut",
   "deutung": "gut",
   "aufbau": "teils",
   "form": "teils",
   "staerke": {
-    "zitat": "Die Menschen, die aus den brennenden Häusern flohen, hatten Nachkommen, und viele von ihnen sprechen heute die Sprache der Itzá oder verwandter Völker.",
-    "grund": "Der Schluss kehrt zur Eingangsszene zurück und macht aus der Galeere ein Bild für das Fortbestehen eines Volkes; die Leitfrage wird beantwortet."
+    "zitat": "Sie war das Ende eines Staates, nicht eines Volkes.",
+    "grund": "Der Schluss greift die Galeere vom Anfang wieder auf und beantwortet die Leitfrage, ohne sie bloß zusammenzufassen."
   },
   "befunde": [
     {
-      "feld": "verstaendlichkeit",
-      "zitat": "An Grenzen wie in Chile oder am Rand der Plains gab es Feste, bei denen Gouverneure Geschenke verteilten und Häuptlinge Frieden versprachen.",
-      "problem": "„Plains“ wird nie erklärt; auch „Kastenkrieg“ und „Parlament von Quilín“ bleiben ohne Erläuterung. Ein Leser ohne Vorwissen stolpert an diesen Stellen."
-    },
-    {
       "feld": "form",
-      "zitat": "Die Galeere haben Spanier aus Yucatán über eine eigens geschlagene Schneise herangeschleppt.",
-      "problem": "Verbfehler: Das Subjekt „Die Galeere“ ist Singular, das Verb steht im Plural („haben“). Es müsste „hat“ heißen."
-    },
-    {
-      "feld": "stil",
-      "zitat": "Eroberung, das zeigt dieser Teil, ist kein Datum.",
-      "problem": "Merksatz am Ende des Schlusses, wie ihn der Text sonst kaum braucht; er erklärt, was die Szenen schon gezeigt haben, und wirkt dadurch belehrend."
+      "zitat": "Die Galeere haben Spanier aus Yucatán erst am Seeufer zusammengebaut, in zwölf Tagen.",
+      "problem": "Das Subjekt Die Galeere passt nicht zum Verb haben, der Satz ist im Einstieg gebrochen. Gemeint ist wohl ein Relativsatz mit die Spanier als Subjekt; so stolpert der Leser gleich in der ersten Szene."
     },
     {
       "feld": "aufbau",
-      "zitat": "Solche Frieden waren Verträge zwischen zwei Seiten, auch wenn Europäer sie gern als Unterwerfung darstellten.",
-      "problem": "Das Kapitel „Verträge, Geschenke, Missionen“ steht als allgemeine Zusammenfassung nach den Regionen und bringt wenig Neues; es wirkt eher angehängt als aus dem Vorherigen entwickelt."
+      "zitat": "Ob die Ufer 1542 so voll waren, wie Carvajal schrieb, ist damit nicht entschieden.",
+      "problem": "Das Kapitel über die Expeditionen und der Amazonas-Absatz reihen Entdecker, Routen und Jahreszahlen aneinander und stehen ohne Bezug zur Leitfrage zwischen Nordmexiko und den Welsern. Der Faden wird dort einen Moment unterbrochen."
     },
     {
-      "feld": "inhalt",
-      "zitat": "Erst nach fast zwanzig Jahren, unter seinem Sohn, war der Norden unterworfen, 1542 entstand Mérida.",
-      "problem": "Verdacht: Montejo begann seinen Feldzug in Yucatán um 1527, Mérida entstand 1542. Das sind rund fünfzehn Jahre, nicht fast zwanzig. Bitte gegen die Quellen prüfen."
+      "feld": "dichte",
+      "zitat": "Dann erzählte ein Indianer, den die Spanier den Türken nannten, von einem reichen Land namens Quivira weit im Osten.",
+      "problem": "Im Expeditionskapitel stehen in kurzer Folge Coronado, Soto, Orellana, Mabila, Hawikuh und Quivira mit Jahreszahlen und Opferzahlen. Man muss oft zurücklesen, um zu behalten, wer wo war."
     }
   ],
-  "urteil": "Lesenswert, weil die Eingangsszene trägt und die Mitte gut erklärt; der Text endet stärker als er mittendrin ist, und die Schwächen sind Kleinigkeiten in Wortwahl, Grammatik und Schluss.",
+  "urteil": "Lesenswert: Die Galeere-Szene, die Mapuche und der Pueblo-Aufstand tragen den Text und lösen die Leitfrage am Ende ein; Abzüge gibt es für das Expeditionskapitel und den gebrochenen Einstiegssatz.",
   "datum": "2026-12-28",
-  "stand": "43c254a3555a"
+  "stand": "8e73e1213505"
 }

@@ -1,47 +1,32 @@
 {
   "datei": "content/epochen/neuzeit/geburt-der-renaissance-italien.md",
   "ton": 3,
-  "ton_grund": "Überwiegend Erklärung: Zusammenhänge werden entwickelt, Szenen wie Masaccio, die Kuppel oder der junge Maler bleiben kurz; zum Schluss wird der Ton lehrhafter, bleibt aber bei Erklärung.",
-  "ton_zitat": "Die Kuppel wurde zum Symbol des Selbstbewusstseins von Florenz.",
-  "dichte": "duenn",
+  "ton_grund": "Der Text erklärt Zusammenhänge von Handel, Konkurrenz und Humanismus; wenige gut erzählte Szenen (Bronzetür, Pazzi-Anschlag, Scheiterhaufen) lockern ihn auf, die Mitte bleibt aber Erklärung und kehrt am Ende dorthin zurück.",
+  "ton_zitat": "Man sollte sich die Medici nicht als eine Art moderne Kulturstiftung vorstellen.",
+  "dichte": "passend",
   "verstaendlichkeit": "gut",
-  "stil": "schwach",
+  "stil": "teils",
   "inhalt": "gut",
-  "deutung": "teils",
+  "deutung": "gut",
   "aufbau": "teils",
-  "form": "teils",
+  "form": "gut",
   "staerke": {
-    "zitat": "Die Darstellung vermittelt den Eindruck, als öffne sich die Wand tatsächlich in einen dahinterliegenden Raum.",
-    "grund": "Ein konkretes Werk erklärt, was Zentralperspektive bewirkt; der Leser sieht die Sache vor sich, bevor das Prinzip erklärt wird."
+    "zitat": "Am Ende standen sich zwei Männer gegenüber, Lorenzo Ghiberti und Filippo Brunelleschi.",
+    "grund": "Der Wettbewerb um die Florentiner Bronzetür macht die These von der Konkurrenz der Städte an einer konkreten Szene anschaulich."
   },
   "befunde": [
     {
+      "feld": "aufbau",
+      "zitat": "Die Logik dahinter lässt sich in mehreren Schritten beschreiben.",
+      "problem": "Die Konkurrenz als Innovationsmotor wird im Kapitel über die Städte schon ausführlich entwickelt und danach im Abschnitt über Konkurrenz als Mechanismus, bei der Frage nach der Notwendigkeit und im Schluss noch einmal erklärt. Die Wiederholung bremst den Mittelteil und lässt den Schluss wie eine Zusammenfassung wirken."
+    },
+    {
       "feld": "stil",
       "zitat": "Besonders interessant ist die Entwicklung des Finanzwesens.",
-      "problem": "Die Ansage steht im Text kein Einzelfall: „Besonders interessant“, „bemerkenswert“ (mehrfach), „Das ist ein wichtiger Punkt“, „Das ist entscheidend“, „Vielleicht ist dies die wichtigste Parallele“. Der Text kündigt seine Wichtigkeit ständig an, statt sie zu zeigen; das drückt auf die Lesbarkeit und macht den Ton belehrend."
-    },
-    {
-      "feld": "dichte",
-      "zitat": "Sie entstand nicht durch einen einzigen genialen Herrscher, nicht durch eine zentrale politische Entscheidung und nicht durch einen Masterplan.",
-      "problem": "Die These „keine Planung, viele Kräfte, Konkurrenz“ steht in der Einleitung, im Konkurrenz-Kapitel, bei den fünf Erkenntnissen, im Gegenwartsvergleich, im Geheimnis-Kapitel und in der Schlussbetrachtung fast gleich formuliert. Ab etwa der Hälfte drehen sich die Absätze im Kreis, ohne neuen Inhalt."
-    },
-    {
-      "feld": "aufbau",
-      "zitat": "Die Renaissance zeigt uns, dass Fortschritt nicht einfach angeordnet werden kann.",
-      "problem": "Nach dem starken Mittelteil (Kunst, Medici, Humanismus, Kirche) folgen fünf Schlusskapitel (Erkenntnisse, Warnungen, Gegenwart, Geheimnis, Schlussbetrachtung), die dieselbe Lehre wiederholen. Der Schluss fasst nicht zusammen, er wiederholt sich; ein Kapitel würde genügen."
-    },
-    {
-      "feld": "deutung",
-      "zitat": "Eine Wirtschaft, in der Kapital überwiegend verwaltet, umverteilt oder durch bürokratische Regeln gebunden wird, verliert möglicherweise einen Teil ihrer Innovationskraft.",
-      "problem": "Aufgesetzte Lehre für heute: Aus der Renaissance wird eine wirtschaftspolitische Forderung nach weniger Bürokratie und Zentralsteuerung abgeleitet, ohne Gegenstimme. Die Quellenlage für solche Schlüsse ist dünn, und der Text stellt sie als Befund aus der Geschichte dar."
-    },
-    {
-      "feld": "form",
-      "zitat": "Er beschäftigte sich mit. Wie gewinnt man Macht und wie hält man sie?",
-      "problem": "Unvollständige Sätze, wie sie oft in KI-Entwürfen stehen: „Die wichtigsten Machtzentren waren.“, „Entscheidend war vielmehr eine Kombination aus.“, „Zu den Künstlern … gehörten.“, „Denken wir nur an.“ Jeweils fehlt der zweite Teil des Satzes. Die Stellen sind einzeln behebbar, sie fallen aber bei jedem Lesen auf."
+      "problem": "Ansagen wie diese und Merksätze am Ende vieler Absätze („Darin liegt eine große Ironie.“, „Das war eine erhebliche Veränderung.“) stellen den Stoff als wichtig heraus, statt ihn wirken zu lassen. Das fällt im Mittelteil auf."
     }
   ],
-  "urteil": "Lesenswert, besonders im Mittelteil zu Kunst, Medici und Humanismus; die Schlusskapitel wiederholen die Grundthese und verlieren Tempo, und der Stil ist durch Ansagen und Merksätze belastet.",
+  "urteil": "Lohnt sich das Lesen: ein klar gegliederter, gut belegter Überblick mit starken Szenen am Anfang und Ende, dessen Mittelteil durch Wiederholungen und Ansagen an Tempo verliert.",
   "datum": "2026-12-28",
-  "stand": "5de220d00957"
+  "stand": "0efd60d43e7a"
 }

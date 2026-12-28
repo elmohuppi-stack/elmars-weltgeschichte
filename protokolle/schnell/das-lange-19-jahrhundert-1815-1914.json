@@ -1,47 +1,32 @@
 {
   "datei": "content/epochen/neuzeit/das-lange-19-jahrhundert-1815-1914.md",
   "ton": 3,
-  "ton_grund": "Überwiegend erklärend: Zusammenhänge werden entwickelt, Menschen tauchen als Beispiele auf (Bergarbeiter, Bauer, Fabrikantentochter, Dreyfus, Gavrilo Princip); Szenen wie Waterloo, Irland oder Omdurman bleiben kurz, und der Ton ändert sich im Verlauf kaum, nur der Schluss wird wieder etwas erzählender.",
-  "ton_zitat": "Keine zentrale Organisation steuerte das.",
+  "ton_grund": "Erklärung, die mit wenigen Szenen arbeitet (Waterloo am Anfang, der Blutsonntag, Sarajevo am Ende) und dazwischen Zusammenhänge entwickelt; der Ton bleibt über den ganzen Text gleich.",
+  "ton_zitat": "Die Eisenbahn war mehr als ein Verkehrsmittel.",
   "dichte": "dicht",
-  "verstaendlichkeit": "teils",
+  "verstaendlichkeit": "gut",
   "stil": "teils",
   "inhalt": "gut",
   "deutung": "gut",
-  "aufbau": "teils",
-  "form": "teils",
+  "aufbau": "gut",
+  "form": "gut",
   "staerke": {
-    "zitat": "Als 1914 die Soldaten an die Front fuhren, glaubten viele, sie seien zu Weihnachten zurück.",
-    "grund": "Der Schluss kehrt zu den Menschen zurück und macht mit einem einzigen Bild den Abstand zwischen den Erwartungen von 1914 und dem vierjährigen Krieg greifbar."
+    "zitat": "Eine Antwort erhielt er nicht, vermutlich erreichte der Brief sie nie.",
+    "grund": "Ein konkreter Moment, der das Opiumproblem aus der Sicht Chinas greifbar macht, ohne Kommentar; die Szene trägt die Aussage selbst."
   },
   "befunde": [
     {
-      "feld": "aufbau",
-      "zitat": "1853 gerieten Russland und das Osmanische Reich in Krieg.",
-      "problem": "Die Kapitel sind thematisch geordnet und springen dabei in der Zeit: Das Kapitel über Sozialstaat, Antisemitismus und Zionismus reicht bis 1911, dann folgt wieder 1853. Der Leser muss immer wieder zurückrechnen, und der Schluss muss die Zeitlinie erst wieder zusammenfassen."
-    },
-    {
-      "feld": "form",
-      "zitat": "Den weltweiten Zusammenhang behandelt der geplante Artikel",
-      "problem": "Im fertigen Text wirkt das wie eine Notiz aus der Planung. Der Verweis ist zugleich verlinkt; die Formulierung „geplant“ passt nicht zu einem veröffentlichten Artikel. Dasselbe gilt für „im geplanten Artikel“ im Einleitungsabschnitt."
-    },
-    {
       "feld": "dichte",
-      "zitat": "1875 erhoben sich Christen in Bosnien und der Herzegowina, 1876 schlugen osmanische Truppen und Freischärler einen Aufstand in Bulgarien mit Massakern nieder.",
-      "problem": "Der Balkanabschnitt und die Krisenkapitel reihen Jahreszahlen, Orte und Mächte Satz für Satz aneinander. Man muss an mehreren Stellen zurücklesen, um Reihenfolge und Beteiligte zu behalten."
+      "zitat": "Dessen Schwäche ermutigte Serbien, Bulgarien, Griechenland und Montenegro, 1912 gemeinsam loszuschlagen.",
+      "problem": "Der Abschnitt „Die Krisen“ reiht Marokko 1905, Bosnien 1908, Agadir 1911, Libyen und die Balkankriege in wenigen Absätzen aneinander; Namen und Jahreszahlen folgen so dicht, dass man für den Faden zurückblättern muss. Eine der Krisen mehr ausführen oder die anderen knapp zusammenfassen würde helfen."
     },
     {
       "feld": "stil",
-      "zitat": "Der Imperialismus brachte Europa auf den Gipfel seiner Macht, um den Preis der Unterwerfung und oft der Vernichtung anderer.",
-      "problem": "Der Schluss arbeitet mit einer Serie gleich gebauter Absätze („Die Industrie …“, „Der Nationalstaat …“, „Die Politik der Massen …“, „Der Imperialismus …“), die jeweils mit einem Merksatz enden. Das wirkt wie eine Zusammenfassung nach Schema statt wie das Ergebnis der Erzählung."
-    },
-    {
-      "feld": "verstaendlichkeit",
-      "zitat": "1898 bei Omdurman im Sudan fielen rund zehntausend Kämpfer der Mahdisten",
-      "problem": "Die Mahdisten werden nicht erklärt; auch Begriffe wie „Dreiklassenwahlrecht“ oder „Kulturkampf“ setzt der Text ohne Erläuterung voraus. Für Leser ohne Vorwissen stockt der Lesefluss an diesen Stellen, der Faden bleibt aber erhalten."
+      "zitat": "Das Jahrhundert war deshalb weder die gute alte Zeit, als die es nach 1918 vielen erschien, noch bloß die Vorgeschichte der Katastrophe.",
+      "problem": "Die Gegenüberstellung „weder … noch“ und ähnliche Formeln (Kapitel wie „Es war kein Völkerbund“) kehren an den Kapitelenden und im Schluss wieder; im Schluss wirken die fett gesetzten Merksätze wie eine Liste. Die Wirkung ist eine feierliche Abrundung, die man nach dem dritten Mal als Muster erkennt."
     }
   ],
-  "urteil": "Lohnt sich: ja, eine faktenreiche, gut geführte Gesamtdarstellung mit starkem Einstieg und klarer Antwort auf die Leitfrage; die chronologischen Sprünge und die dichten Balkan- und Krisenkapitel bremsen das Lesen.",
+  "urteil": "Ein solide gebauter und gut verständlicher Überblick, der sich lohnt, wenn man sich im Krisenteil auf eine dichte Folge von Namen und Jahreszahlen einlässt.",
   "datum": "2026-12-28",
-  "stand": "672524fe5acd"
+  "stand": "0dbdef7ec8d4"
 }
