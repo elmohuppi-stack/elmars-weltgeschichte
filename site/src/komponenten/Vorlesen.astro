@@ -15,6 +15,7 @@ const aufnahmen = aufnahme ? [aufnahme, ...(aufnahme.weitere ?? [])].sort((x, y)
     hinweis: `${Math.max(1, Math.round(sekunden / 60))} Min., gelesen von einer KI-Stimme.${veraltet ? ' Der Text wurde seit der Aufnahme geändert.' : ''}`,
   };
 }) : [];
+const SPRUNG = 10; // Sekunden je Druck auf eine Spultaste
 const GERAET = 'Gelesen von der Stimme deines Geräts. Bei jeder Kapitelüberschrift kannst du auch erst dort beginnen.';
 ---
 <div class="vorlesen" id={aufnahme && 'anhoeren'} data-pagefind-ignore data-aufnahmen={JSON.stringify(aufnahmen)} data-geraet={GERAET} hidden={!aufnahme}>
@@ -30,17 +31,27 @@ const GERAET = 'Gelesen von der Stimme deines Geräts. Bei jeder Kapitelübersch
   <div class="leiste" role="group" aria-label="Vorlesen steuern" hidden>
     <span data-vorlesen="kapitel"></span>
     {aufnahme && <audio controls preload="none" src={`/audio/${aufnahmen[0].datei}`}></audio>}
+    {[-SPRUNG, SPRUNG].map((sek) => (
+      <button type="button" class="spul" data-spulen={sek} aria-label={`${SPRUNG} Sekunden ${sek < 0 ? 'zurück' : 'vor'}`} title={`${SPRUNG} Sekunden ${sek < 0 ? 'zurück (←)' : 'vor (→)'}`}>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <g transform={sek < 0 ? undefined : 'matrix(-1 0 0 1 24 0)'}><path d="M4.5 7.5A9 9 0 1 1 3 12.5M4 2.5v5.5h5.5" /></g>
+          <text x="12" y="16">{SPRUNG}</text>
+        </svg>
+      </button>
+    ))}
     <button type="button" data-vorlesen="halt" hidden={!!aufnahme}>Pause</button>
     <button type="button" data-vorlesen="ende">Beenden</button>
+    <span class="tasten">Leertaste: Pause · ← →: {SPRUNG} Sek. · Esc: Ende</span>
   </div>
 </div>
 
 <script>
   import aussprache from '../../aussprache.json';
 
+  const SPRUNG = 10; // wie oben im Kopf
   interface Aufnahme { stimme: string; datei: string; kapitel: number[]; absaetze: number[]; hinweis: string }
   /** Liest ab einem Absatz vor, ohne Angabe von vorn. */
-  interface Leser { lies(ab?: HTMLElement): void; beende(): void; kann(ab: HTMLElement): boolean; laeuft(): boolean }
+  interface Leser { lies(ab?: HTMLElement): void; beende(): void; kann(ab: HTMLElement): boolean; laeuft(): boolean; umschalten(): void; spule(sekunden: number): void }
 
   const box = document.querySelector<HTMLElement>('.vorlesen');
   const text = document.querySelector<HTMLElement>('.text');
@@ -112,6 +123,8 @@ const GERAET = 'Gelesen von der Stimme deines Geräts. Bei jeder Kapitelübersch
         },
         kann: (el) => beginn(el) !== undefined,
         laeuft: () => aktiv && !audio.paused,
+        umschalten() { if (audio.paused) audio.play().catch(() => {}); else audio.pause(); },
+        spule(sekunden) { audio.currentTime = Math.max(0, audio.currentTime + sekunden); },
       };
     }
 
@@ -128,7 +141,20 @@ const GERAET = 'Gelesen von der Stimme deines Geräts. Bei jeder Kapitelübersch
         }, []);
       const teile = absaetze.flatMap((el) => haeppchen(sprechbar(el.textContent!.trim())).filter((s) => s.trim()).map((satz) => ({ el, satz })));
 
+      // Die Stimme des Geräts kennt keine Zeit. Gespult wird deshalb über die Zeichenzahl, immer an einen Satzanfang.
+      const vor: number[] = []; // Zeichen vor jedem Häppchen
+      teile.reduce((summe, t) => (vor.push(summe), summe + t.satz.length), 0);
+      // Kein Satzende nach Tageszahlen wie „am 2. April“.
+      const satzende = /(?<![\s(]\d{1,2})[.!?…]["“”«»)]*\s+(?=[„"»«(]?[A-ZÄÖÜ])/g;
+      const anfaenge = teile.flatMap((t, i) => [0, ...[...t.satz.matchAll(satzende)].map((m) => m.index + m[0].length)]
+        .map((versatz) => ({ stelle: i, versatz, zeichen: vor[i] + versatz })))
+        // Ein Häppchen kann mitten im Datum beginnen; dorthin wird nicht gespult.
+        .filter((a) => a.versatz || !/(^|[\s(])\d{1,2}\.\s*$/.test(teile[a.stelle - 1]?.satz ?? ''));
+      let tempo = 14; // Zeichen je Sekunde, wird beim Lesen nachgemessen
+
       let stelle = 0;
+      let versatz = 0; // Zeichen im Häppchen, ab denen gelesen wird
+      let angefangen = 0; // Zeitpunkt, seit dem die laufende Ansage klingt
       let lauf = 0;
       let stumme = 0;
 
@@ -142,40 +168,69 @@ const GERAET = 'Gelesen von der Stimme deines Geräts. Bei jeder Kapitelübersch
         if (nr !== lauf) return;
         const teil = teile[stelle];
         if (!teil) return leser.beende();
-        const ansage = new SpeechSynthesisUtterance(teil.satz);
+        const gesprochen = teil.satz.slice(versatz);
+        const ansage = new SpeechSynthesisUtterance(gesprochen);
         ansage.lang = 'de-DE';
         ansage.voice = leser.stimme ?? null;
         let begonnen = false;
         const seit = performance.now();
-        ansage.onstart = () => (begonnen = true);
+        angefangen = 0;
+        ansage.onstart = () => { if (nr === lauf) { begonnen = true; angefangen = performance.now(); } };
         ansage.onend = () => {
           if (nr !== lauf) return;
           // Ohne Tonausgabe melden manche Browser jeden Satz sofort als fertig und rasen durch den Artikel.
           stumme = !begonnen && performance.now() - seit < 100 ? stumme + 1 : 0;
           if (stumme >= 3) return scheitern();
+          const dauer = (performance.now() - angefangen) / 1000;
+          if (begonnen && dauer > 2) tempo = 0.7 * tempo + 0.3 * Math.min(25, Math.max(8, gesprochen.length / dauer));
           stelle++;
+          versatz = 0;
           sprich(nr);
         };
         ansage.onerror = () => { if (nr === lauf) scheitern(); };
-        markiere(teil.el);
-        zeigeKapitel(ueberschriften.findLast((h) => absaetze.indexOf(h) <= absaetze.indexOf(teil.el)));
+        zeige(teil.el);
         sprecher.speak(ansage);
       }
 
-      function abStelle(ab: number) {
+      function zeige(el: HTMLElement) {
+        markiere(el);
+        zeigeKapitel(ueberschriften.findLast((h) => absaetze.indexOf(h) <= absaetze.indexOf(el)));
+      }
+
+      function abStelle(ab: number, zeichen = 0) {
         const nr = ++lauf;
         sprecher.cancel();
         stelle = ab;
+        versatz = zeichen;
+        angefangen = 0;
         stumme = 0;
         hinweis.textContent = box.dataset.geraet!;
         zustand('laeuft');
         sprich(nr);
       }
       // Pause heißt abbrechen und beim selben Satz neu ansetzen: pause() ist in manchen Browsern unzuverlässig.
-      function pause() { lauf++; sprecher.cancel(); zustand('pause'); }
+      function pause() { lauf++; sprecher.cancel(); angefangen = 0; zustand('pause'); }
+      const umschalten = () => (halt.textContent === 'Pause' ? pause() : abStelle(stelle, versatz));
+
+      function spule(sekunden: number) {
+        if (!teile[stelle]) return;
+        const rest = teile[stelle].satz.length - versatz;
+        const jetzt = vor[stelle] + versatz + (angefangen ? Math.min(rest, ((performance.now() - angefangen) / 1000) * tempo) : 0);
+        const ziel = jetzt + sekunden * tempo;
+        // Rückwärts nicht bloß an den Anfang des gerade begonnenen Satzes.
+        const moeglich = anfaenge.filter((a) => (sekunden < 0 ? a.zeichen < jetzt - 3 * tempo : a.zeichen > jetzt + 1));
+        const neu = moeglich.length
+          ? moeglich.reduce((a, b) => (Math.abs(b.zeichen - ziel) < Math.abs(a.zeichen - ziel) ? b : a))
+          : sekunden < 0 ? anfaenge[0] : undefined;
+        if (!neu) return;
+        if (halt.textContent === 'Pause') return abStelle(neu.stelle, neu.versatz);
+        stelle = neu.stelle; // in der Pause nur die Stelle verschieben
+        versatz = neu.versatz;
+        zeige(teile[stelle].el);
+      }
       function scheitern() { leser.beende(); hinweis.textContent = 'Vorlesen klappt in diesem Browser gerade nicht.'; }
 
-      halt.addEventListener('click', () => (halt.textContent === 'Pause' ? pause() : abStelle(stelle)));
+      halt.addEventListener('click', umschalten);
       addEventListener('pagehide', () => sprecher.cancel());
 
       const leser: Leser & { stimme?: SpeechSynthesisVoice } = {
@@ -183,6 +238,8 @@ const GERAET = 'Gelesen von der Stimme deines Geräts. Bei jeder Kapitelübersch
         beende() { lauf++; sprecher.cancel(); stelle = 0; markiere(); zustand('still'); },
         kann: () => true,
         laeuft: () => !halt.hidden && halt.textContent === 'Pause',
+        umschalten,
+        spule,
       };
       return leser;
     }
@@ -216,7 +273,34 @@ const GERAET = 'Gelesen von der Stimme deines Geräts. Bei jeder Kapitelübersch
 
     element('alles').addEventListener('click', () => aktuell?.lies());
     element('ende').addEventListener('click', () => aktuell?.beende());
+    for (const k of box.querySelectorAll<HTMLElement>('[data-spulen]'))
+      k.addEventListener('click', () => aktuell?.spule(Number(k.dataset.spulen)));
     if (aktuell) knoepfeSetzen();
+
+    // Ein Mausklick soll den Knopf nicht fokussieren, sonst drückt die Leertaste ihn erneut.
+    document.addEventListener('mousedown', (e) => {
+      if ((e.target as Element).closest('.vorlesen button, .ab-hier')) e.preventDefault();
+    });
+    // Tasten: Leertaste oder K Pause/Weiter, ← → oder J L spulen, Esc beendet. K startet auch.
+    addEventListener('keydown', (e) => {
+      if (!aktuell || box.hidden || e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+      const ziel = e.target as HTMLElement;
+      if (ziel.isContentEditable || ziel.closest('input, textarea, select, audio')) return;
+      const taste = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+      // Mit der Tastatur angesteuerte Knöpfe und Links behalten ihre Leertaste.
+      if (taste === ' ' && ziel.closest('button, a, summary')) return;
+      const offen = document.body.classList.contains('mit-leiste');
+      if (!offen) {
+        if (taste === 'k' && !e.repeat) { aktuell.lies(); e.preventDefault(); }
+        return;
+      }
+      if (taste === ' ' || taste === 'k') { if (!e.repeat) aktuell.umschalten(); }
+      else if (taste === 'ArrowLeft' || taste === 'j') aktuell.spule(-SPRUNG);
+      else if (taste === 'ArrowRight' || taste === 'l') aktuell.spule(SPRUNG);
+      else if (taste === 'Escape') aktuell.beende();
+      else return;
+      e.preventDefault();
+    });
 
     const wahl = [...box.querySelectorAll<HTMLInputElement>('input[name="stimme"]')];
     const MERKER = 'vorlesestimme';
