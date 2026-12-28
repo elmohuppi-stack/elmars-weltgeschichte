@@ -15,12 +15,12 @@ bis: 2026
 zeit: "Von 1906 bis 2026"
 farbe: "violett"
 created: "2026-12-27"
-updated: "2026-12-27"
+updated: "2026-12-28"
 ---
 
 # Entwurf
 
-*Stand: 27. Dezember 2026.*
+*Stand: 28. Dezember 2026.*
 
 Am 1. Februar 1979 stieg in Teheran ein alter Mann aus einem Flugzeug, nach fast fünfzehn Jahren Exil. Millionen warteten auf Ruhollah Chomeini. Zwei Wochen zuvor war der Schah geflohen. Wie konnte ein Geistlicher eine Monarchie stürzen, und was wurde aus den Hoffnungen auf Freiheit?
 
@@ -52,7 +52,7 @@ Reformer gewannen Wahlen und wurden gebremst. 2009 und 2022 erhoben sich Million
 
 Die Opposition gegen den Schah verband vor allem das Nein. Der Klerus hatte Netze und Entschlossenheit, der Krieg tat das Übrige. Wie zwangsläufig das war, ist umstritten. Die Frage von 1906, wie man Macht bindet, ist bis heute offen.
 
-Was 1953 geschah, erzählt [das Kapitel über die zwei Schahs](/artikel/iran-moderne/#kapitel-3). Wie es 2026 zum Krieg kam, steht [hier](/artikel/iran-moderne/#kapitel-10). Mehr im [langen Artikel](/artikel/iran-moderne/).
+Was 1953 geschah, erzählt [das Kapitel über Mossadegh](/artikel/iran-moderne/#kapitel-8). Wie es 2026 zum Krieg kam, steht [im Kapitel über die letzten Jahre](/artikel/iran-moderne/#kapitel-17). Mehr im [langen Artikel](/artikel/iran-moderne/).
 
 # Quellen und weiterführende Literatur
 
