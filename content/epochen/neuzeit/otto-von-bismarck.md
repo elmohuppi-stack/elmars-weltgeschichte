@@ -1,7 +1,7 @@
 ---
 title: "Otto von Bismarck: Der Diener, der regierte"
 slug: "otto-von-bismarck"
-status: entwurf
+status: veroeffentlicht
 summary: "Er hatte keine Partei, kein eigenes Heer und kein Wahlamt. Er hatte nur das Vertrauen eines alten Königs. Damit führte Otto von Bismarck drei Kriege, gründete ein Kaiserreich und suchte sich immer neue Feinde."
 topic: "otto-von-bismarck"
 edition: "lang"
@@ -15,6 +15,7 @@ region: ["Europa"]
 farbe: "grau"
 related: ["deutschland-einheit-und-freiheit", "das-lange-19-jahrhundert-1815-1914", "reform-oder-revolution", "emanzipation-und-antisemitismus"]
 created: "2026-12-28"
+erschienen: 2026-12-28T18:23:36+01:00
 updated: 2026-12-28
 fragen:
   - frage: "Hat Bismarck die Emser Depesche gefälscht?"
