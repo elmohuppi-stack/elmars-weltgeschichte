@@ -1,7 +1,7 @@
 ---
 title: "Der Computer kommt nach Hause: PC, Netz und Telefon"
 slug: "pc-netz-telefon"
-status: entwurf
+status: veroeffentlicht
 summary: "Zwei Buchstaben kamen an, dann stürzte der Rechner ab. So begann 1969 ein Netz, an dem heute sechs Milliarden Menschen hängen. Bastler holten den Computer aus den Rechenzentren, ein Forscher in Genf verschenkte das Web, und in Kenia wurde das Handy zur Bank. Alle versprachen Freiheit. Was ist daraus geworden?"
 topic: "pc-netz-telefon"
 edition: "lang"
@@ -16,7 +16,7 @@ farbe: "ocker"
 related: ["transistor-und-chip", "das-gespeicherte-programm", "koennen-maschinen-denken", "geschichte-des-geldes", "leben-im-plan"]
 created: "2026-12-28"
 updated: "2026-12-28"
-erschienen:
+erschienen: 2026-12-28T17:23:19+01:00
 fragen:
   - frage: "Wurde das Internet erfunden, um einen Atomkrieg zu überstehen?"
     abschnitt: "Die Idee der Pakete"

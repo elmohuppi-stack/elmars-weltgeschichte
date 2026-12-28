@@ -1,7 +1,7 @@
 ---
 title: "Können Maschinen denken? Turings Frage und die künstliche Intelligenz"
 slug: "koennen-maschinen-denken"
-status: entwurf
+status: veroeffentlicht
 summary: "1950 stellte Alan Turing eine Frage und ersetzte sie gleich durch ein Spiel: Kann eine Maschine im Gespräch für einen Menschen gehalten werden? Zwei Jahre später stand er vor Gericht. Seine Frage überlebte zwei Winter, einen Schachweltmeister und viele falsche Vorhersagen. Heute reden Maschinen mit Hunderten Millionen Menschen. Denken sie?"
 topic: "koennen-maschinen-denken"
 edition: "lang"
@@ -16,7 +16,7 @@ farbe: "ocker"
 related: ["babbage-und-lovelace", "pc-netz-telefon", "transistor-und-chip", "was-diesmal-anders-ist", "geschichte-der-arbeit"]
 created: "2026-12-28"
 updated: "2026-12-28"
-erschienen:
+erschienen: 2026-12-28T17:22:19+01:00
 fragen:
   - frage: "Was ist der Turing-Test?"
     abschnitt: "Das Nachahmungsspiel"

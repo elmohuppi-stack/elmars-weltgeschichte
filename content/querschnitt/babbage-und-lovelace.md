@@ -1,7 +1,7 @@
 ---
 title: "Babbage und Lovelace: Die Maschine, die nie gebaut wurde"
 slug: "babbage-und-lovelace"
-status: entwurf
+status: veroeffentlicht
 summary: "Charles Babbage entwarf im neunzehnten Jahrhundert Rechenmaschinen aus Messing, eine davon mit Speicher, Rechenwerk und Lochkarten. Der Staat zahlte mehr als 17.000 Pfund, und fertig wurde keine. Warum scheiterte er, obwohl seine Idee stimmte?"
 topic: "babbage-und-lovelace"
 edition: "lang"
@@ -16,7 +16,7 @@ farbe: "ocker"
 related: ["wer-erfand-den-computer", "geschichte-des-rechnens", "industrielle-revolution", "britische-wissenschaft"]
 created: "2026-12-28"
 updated: "2026-12-28"
-erschienen:
+erschienen: 2026-12-28T17:27:19+01:00
 fragen:
   - frage: "Warum wurde Babbages Maschine nicht fertig?"
     abschnitt: "Woran es lag"

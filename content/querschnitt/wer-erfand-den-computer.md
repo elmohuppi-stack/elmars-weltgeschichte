@@ -1,7 +1,7 @@
 ---
 title: "Wer hat den Computer erfunden?"
 slug: "wer-erfand-den-computer"
-status: entwurf
+status: veroeffentlicht
 summary: "1973 erklärte ein Richter in Minneapolis das Patent auf den ENIAC für ungültig. Anspruch auf den ersten Computer haben seither Iowa, Berlin, Harvard und Bletchley Park. Warum hat eine der wichtigsten Maschinen der Welt keinen eindeutigen Erfinder?"
 topic: "wer-erfand-den-computer"
 edition: "lang"
@@ -16,7 +16,7 @@ farbe: "ocker"
 related: ["babbage-und-lovelace", "geschichte-des-rechnens", "das-kurze-20-jahrhundert-1914-1991", "geschichte-der-arbeit"]
 created: "2026-12-28"
 updated: "2026-12-28"
-erschienen:
+erschienen: 2026-12-28T17:26:19+01:00
 fragen:
   - frage: "Wer hat den Computer erfunden?"
     abschnitt: "Was ist ein Computer?"

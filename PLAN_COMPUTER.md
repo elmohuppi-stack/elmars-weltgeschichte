@@ -1,6 +1,6 @@
 # Plan: Reihe „Der Computer“
 
-Stand 28. Dezember 2026. **Entwurf, noch nicht freigegeben.** Sechs neue Teile, vorgesehen für die Rubrik „Umbrüche“. Alle sechs Teile liegen als lange Fassung mit `status: entwurf` in `content/querschnitt/` (5.300 bis 7.500 Wörter). Es fehlen: Freigabe, unabhängige Prüfung, Kurzfassungen, Eintrag in `religionen.ts`. Offene Belege stehen in jedem Teil unter `# Prüfpunkte`; der Recherchestand in Abschnitt 4 ist der vor dem Schreiben.
+Stand 28. Dezember 2026. **Die sechs Teile sind freigegeben und veröffentlicht.** Sechs neue Teile, vorgesehen für die Rubrik „Umbrüche“. Alle sechs Teile liegen als lange Fassung in `content/querschnitt/` (5.300 bis 7.500 Wörter). Es fehlen: Kurzfassungen, Eintrag in `religionen.ts`. Offene Belege stehen in jedem Teil unter `# Prüfpunkte`; der Recherchestand in Abschnitt 4 ist der vor dem Schreiben.
 
 ## 1. Rahmen
 

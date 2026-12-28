@@ -1,7 +1,7 @@
 ---
 title: "Aus Sand wird Rechenkraft: Die Geschichte von Transistor und Chip"
 slug: "transistor-und-chip"
-status: entwurf
+status: veroeffentlicht
 summary: "1969 bestellt ein japanischer Hersteller von Tischrechnern bei einer kleinen kalifornischen Firma ein paar Bauteile. Heraus kommt der erste Prozessor, den jeder kaufen kann. Wie kamen Milliarden Schalter auf ein Plättchen, wer saß dafür am Mikroskop, und warum hängt die Welt heute an wenigen Fabriken in Taiwan und einer Firma in den Niederlanden?"
 topic: "transistor-und-chip"
 edition: "lang"
@@ -16,7 +16,7 @@ farbe: "ocker"
 related: ["das-gespeicherte-programm", "wer-erfand-den-computer", "japan", "leben-im-plan"]
 created: "2026-12-28"
 updated: "2026-12-28"
-erschienen:
+erschienen: 2026-12-28T17:24:19+01:00
 fragen:
   - frage: "Was ist ein Transistor?"
     abschnitt: "Weihnachten in den Bell Labs"

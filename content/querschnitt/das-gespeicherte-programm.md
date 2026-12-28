@@ -1,7 +1,7 @@
 ---
 title: "Das Programm zieht in den Speicher"
 slug: "das-gespeicherte-programm"
-status: entwurf
+status: veroeffentlicht
 summary: "In der Wahlnacht 1952 sagte ein Rechner den Sieger voraus, und niemand traute sich, das zu senden. Wie wurde aus dem Rechengerät eine Maschine für alles, und wer schrieb die Programme, die sie dazu machten?"
 topic: "das-gespeicherte-programm"
 edition: "lang"
@@ -16,7 +16,7 @@ farbe: "ocker"
 related: ["wer-erfand-den-computer", "babbage-und-lovelace", "geschichte-des-rechnens", "geschichte-der-arbeit", "leben-im-plan"]
 created: "2026-12-28"
 updated: "2026-12-28"
-erschienen:
+erschienen: 2026-12-28T17:25:19+01:00
 fragen:
   - frage: "Was bedeutet es, ein Programm zu speichern?"
     abschnitt: "Befehle sind auch nur Zahlen"
