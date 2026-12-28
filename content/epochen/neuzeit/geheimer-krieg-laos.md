@@ -110,6 +110,8 @@ Wie führt man jahrelang Krieg, ohne es dem eigenen Volk zu sagen? Und was blieb
 
 Laos ist ein schmales Binnenland zwischen Vietnam, Thailand, Kambodscha, China und Birma. Berge bedecken den Norden und Osten, der Mekong bildet weithin die Grenze zu Thailand. Unten am Strom leben vor allem die Lao, die das Königreich regieren. In den Höhen siedeln viele andere Völker, darunter die Hmong, die vom Brandrodungsfeldbau leben und Opium als Bargeldpflanze anbauen.
 
+![Karte Südostasiens mit dem hervorgehobenen Laos, den Orten Vientiane, Long Tieng, Ebene der Tonkrüge und Phou Pha Thi sowie Udorn in Thailand und Hanoi.](/bilder/geheim-laos-karte.svg "Laos und die wichtigsten Orte dieses Krieges. Die Grenzen sind die heutigen. | Karte: eigene Darstellung, Küsten und Grenzen: [Natural Earth](https://www.naturalearthdata.com/), gemeinfrei.")
+
 Die Hmong waren erst im 19. und frühen 20. Jahrhundert in größerer Zahl aus China in die Berge gewandert. Gegenüber den Lao im Tal blieb Misstrauen, doch sie waren kein geschlossener Block. Manche Familien hatten im Ersten Indochinakrieg auf französischer Seite gekämpft, andere auf der Seite der Gegner. Mit Touby Lyfoung saß ein Hmong sogar in der Nationalversammlung.
 
 Nach der französischen Niederlage bei Dien Bien Phu sollte die Konferenz von Genf 1954 das Land aus dem Streit der Blöcke heraushalten. Das gelang nie ganz. Im Norden hielten die kommunistischen Pathet Lao eigene Gebiete, gestützt von Nordvietnam. In der Hauptstadt wechselten Regierungen, die Washington, Moskau oder keinem von beiden nahestanden.
@@ -156,6 +158,8 @@ Lair und Vang Pao brauchten eine neue Basis. Sie wählten Long Tieng, ein von Ka
 
 Mitte der sechziger Jahre lebten in und um Long Tieng rund 30.000 Menschen. Das machte den Ort zu einer der größten Siedlungen des Landes. Auf der Landebahn starteten Transportflugzeuge, Hubschrauber und kleine Maschinen, die auf kurzen Pisten in den Bergen aufsetzen konnten. Die meisten gehörten Air America.
 
+![Blick im Landeanflug auf eine Piste in einem Tal, umgeben von steilen Kalkbergen, mit Häusern entlang der Bahn.](/bilder/geheim-laos-long-tieng.jpg "Anflug auf die Piste von Long Tieng, um 1970. | Bild: Ken LaRock, U.S. Air Force, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Landing_view_of_LS-20A_airfield_at_Long_Tieng,_Laos,_circa_in_1970_%28230108-F-IO108-003%29.JPG), gemeinfrei.")
+
 Air America sah wie eine private Fluggesellschaft aus, gehörte aber der CIA. Sie verfügte in Südostasien über etwa dreißig Hubschrauber, zwei Dutzend zweimotorige Transporter und zwei Dutzend Kurzstartmaschinen. Ihre Piloten warfen Reis und Munition ab, flogen Verwundete aus, setzten Kämpfer ab und brachten manchmal Schweine und Saatgut in abgeschnittene Dörfer. Für die Regierung war eine zivile Firma praktisch. Niemand trug eine Uniform, und ein Absturz war amtlich ein Unfall in der Luftfahrt. Ohne Air America hätte Vang Pao seine Stützpunkte kaum halten können, denn Straßen gab es in den Bergen wenige. Schon im Mai 1961 starben zwei ihrer Hubschrauberpiloten. Rund hundert Angestellte der Linie kamen bis zum Ende des Krieges in Laos ums Leben.
 
 Für die Bewohner bedeutete die Luftbrücke Abhängigkeit. Wer vertrieben worden war, konnte oft nicht pflanzen und ernten. Die CIA kaufte in Thailand Saatreis und Werkzeug ein, die US-Entwicklungshilfe lieferte Nahrung. Es reichte nicht immer. In einem Außenposten an der Straße nach Vientiane hatten Miliz und Dorfbewohner einmal zwei Monate lang weder Reis noch Mais. Selbst das Saatgut für das nächste Jahr war aufgegessen. Wer so lebte, hing an den Flugzeugen.
@@ -183,6 +187,8 @@ Wie ist das zu werten? McCoy selbst schrieb, die CIA habe nicht mit Drogen gehan
 ## Die Ebene unter den Bomben
 
 Östlich von Long Tieng liegt eine Hochfläche, auf der Hunderte große Steingefäße aus alter Zeit stehen. Nach ihnen heißt sie die Ebene der Tonkrüge. Die Krüge sind aus Stein, der deutsche Name ist also etwas irreführend. Vor dem Luftkrieg lebten hier rund 50.000 Menschen in Dörfern mit Reisfeldern, Büffeln und Pagoden. Im Mai 1964 übernahmen die Pathet Lao die Gegend.
+
+![Ein bewachsener Bombentrichter auf einer Hochfläche, hinten links große Steingefäße.](/bilder/geheim-laos-tonkruege.jpg "Fundstelle 1 auf der Ebene der Tonkrüge im Jahr 2011: vorne ein Bombentrichter, hinten links Krüge. | Bild: Chaoborus, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PoJ-site_1-4.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), verkleinert.")
 
 Noch im selben Jahr begannen die Angriffe. Die USA flogen ab Dezember 1964 regelmäßig Einsätze über Nordlaos und über dem Nachschubpfad im Süden. Als Washington die Angriffe auf Nordvietnam einschränkte, im November 1968 schließlich ganz, wurden viele Maschinen nach Laos umgeleitet. Von 1964 bis 1973 warfen US-Flugzeuge dort [mehr als zwei Millionen Tonnen](https://obamawhitehouse.archives.gov/the-press-office/2016/09/06/remarks-president-obama-people-laos) Bomben ab. Gezählt werden rund 580.000 Einsätze, im Schnitt also einer etwa alle acht Minuten, neun Jahre lang. Das war mehr, als im Zweiten Weltkrieg auf Deutschland und Japan zusammen fiel. Gemessen an der Einwohnerzahl ist kein Land der Geschichte so stark bombardiert worden.
 
@@ -251,6 +257,8 @@ Vang Pao wurde zum Wortführer im Exil. 2007 verhaftete man ihn in Kalifornien m
 ## Die Bomben, die liegen blieben
 
 Besonders tückisch sind die Streubomben. Das sind Behälter, die in der Luft aufbrechen und Hunderte kleine Sprengkörper verstreuen. Nach Angaben der Fachleute warf man mehr als 270 Millionen solcher Geschosse ab. Ein Teil explodierte nicht, nach verbreiteter Schätzung bis zu 30 Prozent. Am Kriegsende könnten rund 80 Millionen davon im Boden gelegen haben. Gezählt hat das niemand.
+
+![Ein älterer Mann mit Schirmmütze hält einen gelben Metallkörper in den Händen, andere Männer schauen zu.](/bilder/geheim-laos-streubomben.jpg "Ein Mann zeigt Teile von Streubomben, Aufnahme von 2008. | Bild: M M, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laos_%284038141250%29.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), verkleinert.")
 
 Wer pflügt, gräbt oder ein Feuer macht, kann auf einen solchen Sprengkörper stoßen. Kinder halten ihn für Spielzeug. Die laotische Räumstrategie spricht von mindestens [50.000 Opfern](https://npaid.org/mine-action-and-disarmament/where-we-work/lao-pdr) durch Sprengkörper, davon 30.000 Toten. Die Hilfsorganisation HALO zählt [rund 20.000 Getötete und Verletzte seit Kriegsende](https://www.halotrust.org/where-we-work/south-asia/laos/). Die Zahlen beziehen sich auf verschiedene Zeiträume und sind Schätzungen.
 

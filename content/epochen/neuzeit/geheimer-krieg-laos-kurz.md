@@ -43,6 +43,8 @@ Ein Jahr später unterschrieben die Großmächte in Genf, dass alle fremden Trup
 
 In einem Tal namens Long Tieng wuchs aus wenigen Hütten eine der größten Siedlungen des Landes. Von dort flogen die Maschinen einer Fluglinie, die wie ein privates Unternehmen aussah und der CIA gehörte. Sie brachten Reis und Munition in abgelegene Dörfer. Das Kommando führte kein General, sondern der amerikanische Botschafter. Die Regierung konnte so jederzeit abstreiten, dass Amerika hier Krieg führte. Für die Menschen in den Bergen bedeutete die Luftbrücke dagegen, dass ihr Essen vom Himmel kam. Wer vertrieben war, konnte kein Feld bestellen und blieb auf die Maschinen angewiesen.
 
+![Blick im Landeanflug auf eine Piste in einem Tal, umgeben von steilen Kalkbergen, mit Häusern entlang der Bahn.](/bilder/geheim-laos-long-tieng.jpg "Anflug auf die Piste von Long Tieng, um 1970. | Bild: Ken LaRock, U.S. Air Force, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Landing_view_of_LS-20A_airfield_at_Long_Tieng,_Laos,_circa_in_1970_%28230108-F-IO108-003%29.JPG), gemeinfrei.")
+
 Geflogen wurde über Bergen, in denen Opium das wichtigste Verkaufsgut war, und verbündete Offiziere verdienten daran. Dass die CIA selbst mit Drogen handelte, ist nicht belegt. Belegt ist, dass sie lange wegsah.
 
 Lange schien der Plan mit dem Heer in den Bergen aufzugehen. Dann drehte sich die Lage, und die Kämpfer zahlten einen hohen Preis. Nach Angaben des CIA-Direktors verloren die Hmong allein 1969 ein Viertel ihrer Kämpfer. Als Ersatz kamen immer mehr Jugendliche, manche noch Kinder. Ihr Volk war klein, und die Männer wurden knapp.
