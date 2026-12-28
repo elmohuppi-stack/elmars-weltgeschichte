@@ -143,7 +143,7 @@ Und der Kaiser hatte andere Sorgen. Er führte Krieg gegen Frankreich, und im Os
 
 Um 1450 hatte Johannes Gutenberg in Mainz den Druck mit beweglichen Lettern entwickelt. Siebzig Jahre später gab es Druckereien in vielen Städten. Die Reformation war ihre erste große Kampagne. Luther schrieb kurz, derb und auf Deutsch, und seine Schriften wurden in immer neuen Auflagen nachgedruckt. Dazu kamen Bildblätter, die den Papst als Esel oder Antichrist zeigten, vieles aus der Werkstatt von Lucas Cranach in Wittenberg. Auch die Gegner druckten, aber sie taten sich lange schwerer, weil sie den Streit am liebsten unter Gelehrten und auf Latein geführt hätten.
 
-Dabei konnten nur wenige Menschen lesen. Die neuen Gedanken wanderten deshalb vor allem durch Predigten, Lieder, Vorlesen im Wirtshaus und Gespräche auf dem Markt. Gemeindegesang in der Volkssprache wurde zu einem Kennzeichen der Evangelischen. Mit einem Lied ließ sich ein Gedanke behalten, den man in keinem Buch nachschlagen konnte. Mehr zur Geschichte des Mediums steht im Artikel über den [Buchdruck](/artikel/kommunikationsrevolutionen-lang/).
+Dabei konnten nur wenige Menschen lesen. Die neuen Gedanken wanderten deshalb vor allem durch Predigten, Lieder, Vorlesen im Wirtshaus und Gespräche auf dem Markt. Gemeindegesang in der Volkssprache wurde zu einem Kennzeichen der Evangelischen. Mit einem Lied ließ sich ein Gedanke behalten, den man in keinem Buch nachschlagen konnte.
 
 ## Freiheit
 
