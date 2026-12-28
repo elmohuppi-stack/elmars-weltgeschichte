@@ -168,6 +168,8 @@ Ein Erfolg wurde das Werk trotzdem, wenn auch nicht der größte des Jahrhundert
 
 Napoleon starb am 5. Mai 1821, am späten Nachmittag, mit 51 Jahren. In seinem Testament hatte er wenige Wochen zuvor noch einmal zugeschlagen. Er sterbe vor der Zeit, ermordet von der „englischen Oligarchie“. Begraben werden wolle er an den Ufern der Seine, inmitten des französischen Volkes.
 
+![Bronzemedaille: Napoleons Kopf mit Lorbeerkranz, im Tod nach oben gewandt, darüber Ort und Datum seines Todes, darunter ein Satz aus seinem Testament.](/bilder/napoleon-erbe-medaille.jpg "Der tote Napoleon auf einer Medaille von Alexis-Joseph Depaulis, geprägt zur Heimholung 1840 oder später. Unten steht sein Wunsch, an den Ufern der Seine zu ruhen, inmitten des französischen Volkes. | Bild: [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/206685), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 Am nächsten Tag öffnete sein Arzt Francesco Antommarchi die Leiche. Sieben britische Ärzte sahen zu. Sie fanden einen schwer kranken Magen, waren sich aber über Einzelheiten uneinig. Schon damit begann der Streit.
 
 1961 gab der schwedische Zahnarzt Sten Forshufvud dem alten Mordverdacht neue Nahrung. In Haaren, die von Napoleon stammen sollten, war viel Arsen gefunden worden. Daraus wurde eine Kriminalgeschichte mit einem Verräter im engsten Kreis. 2008 untersuchten italienische Physiker weitere Proben. Hohe Werte fanden sie auch in Haaren aus Napoleons Jugend, bei seinem Sohn und bei Joséphine. Arsen steckte damals in vielen Dingen des Alltags. [Für einen Giftmord spricht der Befund also nicht](https://en.wikipedia.org/wiki/Death_of_Napoleon).
@@ -187,6 +189,8 @@ Deshalb feierten sie nach Hazareesingh auch weniger den Feldherrn und schon gar 
 ### Ein Held für die Besiegten
 
 Auch jenseits der Grenzen ließ der Tote die Menschen nicht los, und oft waren es seine früheren Gegner, die über ihn schrieben. In Mailand dichtete Alessandro Manzoni eine Ode auf den 5. Mai, in Wien schrieb Franz Grillparzer Verse auf ihn, in Russland tat es Alexander Puschkin, dessen Land er überfallen hatte.
+
+![Lithografie: Im fahlen Mondlicht ziehen Scharen gespenstischer Reiter vorbei, vorn einer mit Totenkopfgesicht, in der Mitte Napoleon auf einem Schimmel.](/bilder/napoleon-erbe-heerschau.jpg "Die nächtliche Heerschau: Der tote Kaiser mustert seine toten Reiter. Auguste Raffet zeichnete die Szene 1836, als die Legende längst ihre eigenen Bilder hatte. | Bild: [Cleveland Museum of Art](https://clevelandart.org/art/1925.968), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 Dass gerade dort um ihn getrauert wurde, wo seine Soldaten geplündert hatten, hängt wohl mit der Zeit nach 1815 zusammen. In vielen Staaten herrschten wieder Fürsten, die weder Wahlen noch freie Zeitungen wollten. Wer unter ihnen litt, mochte sich gern an den Emporkömmling erinnern, vor dem sie gezittert hatten, und darüber die Steuern und die Aushebungen vergessen. Der tote Napoleon wurde größer, je kleiner die lebenden Herrscher erschienen.
 
@@ -229,6 +233,8 @@ Der Neffe verlor sein Reich 1870 im Krieg gegen Preußen und dessen Verbündete.
 Unter allem, was Napoleon hinterließ, war eines handfester als jede Legende. Oft wird ihm der Ausspruch zugeschrieben, sein wahrer Ruhm seien nicht vierzig gewonnene Schlachten, sondern sein bürgerliches Gesetzbuch. Ob er das je so gesagt hat, ist unsicher. Die Sache selbst ist greifbar. Es war 1804 in Kraft getreten: der [Code civil](/artikel/napoleon-reformen/).
 
 Er war nicht das erste Werk seiner Art. Bayern hatte 1756 ein Gesetzbuch bekommen, Preußen 1794. Und geschrieben hatten ihn Juristen, die auf Entwürfe der Revolution zurückgriffen. Neu war die Verbindung: ein Recht für das ganze Land, knapp und verständlich gefasst, ohne Sonderregeln für Adlige und Bauern.
+
+![Gemälde: Napoleon steht in Uniform in seinem Arbeitszimmer, die Hand in der Weste, hinter ihm ein Schreibtisch mit Papieren und fast heruntergebrannten Kerzen, dahinter eine Standuhr.](/bilder/napoleon-reihe.jpg "Napoleon als Gesetzgeber: Die Uhr zeigt nach vier, die Kerzen sind fast abgebrannt, auf dem Schreibtisch liegt eine Rolle mit dem Wort Code. Jacques-Louis David malte das Bild 1812 für einen schottischen Bewunderer. | Bild: [National Gallery of Art über Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 Mit den Armeen kam es in die Nachbarländer, und in manchen blieb es, als die Armeen fort waren. Im Rheinland verteidigten Bürger das französische Recht gegen die neuen preußischen Herren. Dort und in Baden galt es in Grundzügen, bis am 1. Januar 1900 das Bürgerliche Gesetzbuch in Kraft trat.
 
