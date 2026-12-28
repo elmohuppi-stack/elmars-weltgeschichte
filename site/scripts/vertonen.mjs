@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 /**
- * Vertont veröffentlichte Artikel mit Qwen3-TTS auf dem eigenen Server, normalerweise mit der Stimme „Erzählerin“.
+ * Vertont veröffentlichte Artikel auf dem eigenen Server, normalerweise mit der Stimme „Anna“ (Pocket TTS).
  *
  *   npm run vertonen                  Aufträge für alle Artikel ohne aktuelle Aufnahme starten
  *   npm run vertonen -- <slug> …      nur für diese
- *   npm run vertonen -- --stimme=ryan <slug> …   andere Stimme
+ *   npm run vertonen -- --stimme=peter-yearsley …   andere Stimme
  *   npm run vertonen -- --holen       fertige Aufnahmen in audio.json eintragen, Stand anzeigen
  *   npm run vertonen -- --veraltete-entfernen   Aufnahmen austragen, deren Artikel seither geändert wurde
  *   npm run vertonen -- --plan        zeigt nur, was zu tun wäre
@@ -24,7 +24,9 @@ import { sprechtext, textKennung } from '../src/lib/sprechtext.ts';
 import { zahlenSprechen } from '../src/lib/zahlen.ts';
 import { absatzZeiten } from './tts/absatzzeiten.mjs';
 
-const STANDARD = 'erzaehlerin';
+const STANDARD = 'anna';
+/** In dieser Reihenfolge arbeitet der Server die Stimmen ab, alle übrigen danach. */
+const VORRANG = ['anna', 'peter-yearsley'];
 const SERVER = 'elmarhepp';
 const BASIS = '/srv/weltgeschichte-tts';
 const ZIEL = '/var/www/weltgeschichte-audio'; // neben dem Checkout: fremde Dateien darin würden den Deploy sperren
@@ -199,6 +201,7 @@ const auftraege = offen.map((a) => ({ slug: a.slug, stimme: STIMME, titel: a.tit
 const zeichen = (a) => a.teile.reduce((n, t) => n + t.soll.length, 0);
 // Zufällige, aber je Artikel feste Reihenfolge: auch später beauftragte reihen sich irgendwo dazwischen ein.
 const los = (a) => parseInt(createHash('sha256').update(auftragsname(a.slug)).digest('hex').slice(0, 7), 16);
+const rang = VORRANG.includes(STIMME) ? VORRANG.indexOf(STIMME) : VORRANG.length;
 auftraege.sort((x, y) => los(x) - los(y));
 if (nurPlan || !auftraege.length) {
   console.log(auftraege.length ? 'Zu vertonen:' : 'Nichts zu vertonen.');
@@ -209,11 +212,12 @@ if (nurPlan || !auftraege.length) {
 const ordner = join(LAGER, 'auftraege');
 rmSync(ordner, { recursive: true, force: true });
 mkdirSync(ordner, { recursive: true });
-// Der Server arbeitet nach Änderungszeit ab, rsync übernimmt sie: Sie ist das Los, gezählt ab 2000.
+// Der Server arbeitet nach Änderungszeit ab, rsync übernimmt sie: erst der Rang der Stimme, dann das Los (28 Bit), gezählt ab 2000.
 auftraege.forEach((a) => {
   const datei = join(ordner, `${auftragsname(a.slug)}.json`);
   writeFileSync(datei, JSON.stringify(a));
-  utimesSync(datei, 946684800 + los(a), 946684800 + los(a));
+  const zeit = 946684800 + rang * 2 ** 28 + los(a);
+  utimesSync(datei, zeit, zeit);
 });
 ssh(`mkdir -p ${BASIS}/auftraege ${BASIS}/fehler ${BASIS}/bau ${BASIS}/stimmen ${ZIEL}; rm -f ${auftraege.map((a) => `${BASIS}/fehler/${auftragsname(a.slug)}.txt`).join(' ')}`);
 rsync(join(SITE, 'scripts', 'tts', 'Dockerfile'), `${SERVER}:${BASIS}/bau/`);

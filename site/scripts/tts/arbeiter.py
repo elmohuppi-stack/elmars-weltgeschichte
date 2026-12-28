@@ -1,17 +1,22 @@
-"""Spricht die Aufträge in /w/auftraege nacheinander (Qwen3-TTS) und prüft jedes Stück mit Whisper.
+"""Spricht die Aufträge in /w/auftraege nacheinander (Pocket TTS, Qwen3-TTS) und prüft jedes Stück mit Whisper.
 
 Läuft im Container auf dem Server, gestartet von scripts/vertonen.mjs.
 Ergebnis: MP3 in /audio und Eintrag in /w/fertig, bei Fehlern eine Meldung in /w/fehler.
 """
 import glob, hashlib, json, os, re, subprocess, wave
 
+os.environ["HF_HOME"] = "/w/m/hf"  # Pocket TTS lädt dorthin; muss vor dem Import von huggingface_hub stehen
+
+import numpy as np
 from faster_whisper import WhisperModel
 from huggingface_hub import snapshot_download
 
 # Die Erzählerin ist mit Qwen3-TTS VoiceDesign entworfen; stimmen/erzaehlerin.wav ist die Vorlage, die das Modell nachspricht.
 STIMMEN = {
-    "ryan": {"modell": "0.6B-CustomVoice", "argumente": ["-s", "ryan"]},
-    "erzaehlerin": {"modell": "1.7B-Base", "argumente": ["--load-voice", "/w/stimmen/erzaehlerin.qvoice", "--icl-only"]},
+    "peter-yearsley": {"art": "pocket", "modell": "german", "vorlage": "peter_yearsley"},
+    "anna": {"art": "pocket", "modell": "german", "vorlage": "anna"},
+    "ryan": {"art": "qwen", "modell": "0.6B-CustomVoice", "argumente": ["-s", "ryan"]},
+    "erzaehlerin": {"art": "qwen", "modell": "1.7B-Base", "argumente": ["--load-voice", "/w/stimmen/erzaehlerin.qvoice", "--icl-only"]},
 }
 RATE = 24000
 VERSUCHE = 5
@@ -23,8 +28,43 @@ for o in ("auftraege", "fertig", "fehler", "lager", "m"):
 pruefer = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8", cpu_threads=4, download_root="/w/m/whisper")
 
 
+def schreibe(datei, abschnitte, rate):
+    """Fügt die Absätze mit Pausen zusammen und schreibt sie wie Qwen als 24 kHz, mono, 16 Bit."""
+    stille = np.zeros(int(0.6 * rate), dtype=np.float32)
+    ton = np.concatenate([x for a in abschnitte for x in (stille, a)][1:])
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "f32le", "-ar", str(rate), "-ac", "1", "-i", "pipe:0",
+                    "-ar", str(RATE), "-c:a", "pcm_s16le", datei], input=ton.astype("<f4").tobytes(), check=True)
+
+
+def lade_pocket(s):
+    import torch
+    from pocket_tts import TTSModel
+    torch.set_num_threads(2)  # mehr Threads machen das kleine Modell nicht schneller
+    m = TTSModel.load_model(language=s["modell"])
+    vorlage = m.get_state_for_audio_prompt(s["vorlage"])
+
+    def absatz(text):
+        return m.generate_audio(vorlage, text).numpy().astype(np.float32).reshape(-1)
+    return absatz, m.sample_rate
+
+
+geladen = {}  # Pocket TTS bleibt im Speicher, sonst kostet das Laden mehr als das Sprechen
+
+
+def sprich_schnell(text, stimme, datei):
+    """Pocket TTS. Das Modell würfelt bei jedem Lauf, ein neuer Versuch klingt also von selbst anders."""
+    if stimme not in geladen:
+        geladen[stimme] = lade_pocket(STIMMEN[stimme])
+    absatz, rate = geladen[stimme]
+    # Ausgeschriebene Zahlen stehen am Satzanfang klein; mit Großbuchstaben ist die Satzgrenze eindeutig.
+    text = re.sub(r"(^|[.!?]\s+)([a-zäöü])", lambda m: m[1] + m[2].upper(), text)
+    schreibe(datei, [absatz(a) for a in text.split("\n\n") if a.strip()], rate)
+
+
 def bereite_vor(stimme):
     """Lädt das Modell und liest eine Vorlage einmal ein, damit das nicht bei jedem Stück nötig ist."""
+    if STIMMEN[stimme]["art"] != "qwen":
+        return
     modell = STIMMEN[stimme]["modell"]
     if not os.path.exists(f"/w/m/{modell}/model.safetensors"):
         snapshot_download(f"Qwen/Qwen3-TTS-12Hz-{modell}", local_dir=f"/w/m/{modell}")
@@ -82,12 +122,15 @@ def spreche(t, stimme):
     bestes, meldung = None, ""
     for versuch in range(VERSUCHE):
         probe = f"{datei}.{versuch}.wav"
-        lauf = subprocess.run(["/opt/qwen/qwen_tts", "-d", f"/w/m/{STIMMEN[stimme]['modell']}", *STIMMEN[stimme]["argumente"], "-l", "German", "--int8", "-j", "4",
-                               "--seed", str(42 + versuch), "--text", t["text"], "-o", probe],
-                              capture_output=True, text=True)
-        if lauf.returncode:
-            meldung = lauf.stderr[-300:]
-            continue
+        if STIMMEN[stimme]["art"] == "qwen":
+            lauf = subprocess.run(["/opt/qwen/qwen_tts", "-d", f"/w/m/{STIMMEN[stimme]['modell']}", *STIMMEN[stimme]["argumente"], "-l", "German", "--int8", "-j", "4",
+                                   "--seed", str(42 + versuch), "--text", t["text"], "-o", probe],
+                                  capture_output=True, text=True)
+            if lauf.returncode:
+                meldung = lauf.stderr[-300:]
+                continue
+        else:
+            sprich_schnell(t["text"], stimme, probe)
         segmente, _ = pruefer.transcribe(probe, language="de", beam_size=5, condition_on_previous_text=False)
         ist = " ".join(s.text.strip() for s in segmente)
         ist = re.sub(r"\s*Untertitel\w*( \w+){0,4},? *\d{0,4}\.?$", "", ist)  # Whisper erfindet das bei Stille
