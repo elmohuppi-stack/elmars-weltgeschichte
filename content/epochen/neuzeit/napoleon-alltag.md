@@ -132,6 +132,8 @@ In Frankreich beginnt diese Geschichte mit einem Gesetz vom 5. September 1798. E
 
 Nicht immer braucht der Staat den ganzen Jahrgang. Also entscheidet das Los. So beschreibt eine Anweisung von 1811 den Ablauf. Am festgesetzten Tag versammeln sich die jungen Männer eines Kantons, eines kleinen Bezirks aus mehreren Gemeinden. Den Vorsitz führt ein Unterpräfekt in Uniform. Eine Liste wird nach dem Alphabet verlesen. Jeder tritt vor und zieht einen Zettel mit einer Nummer. Wer verhindert ist, für den zieht ein Vertreter.
 
+![Kupferstich: In einem Kirchenraum zieht ein junger Mann ein Los aus einem Korb, hinter einem Tisch sitzen Offiziere und Beamte.](/bilder/napoleon-alltag-losziehung-amsterdam.jpg "Losziehung für die Konskription in einer Amsterdamer Kirche im Jahr 1811. Der Stich nach einem Entwurf von Haatje Pieters Oosterhuis entstand erst Jahre später, zwischen 1820 und 1854. | Bild: [Rijksmuseum](https://id.rijksmuseum.nl/200438187), [Gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
+
 Die Rechnung dahinter ist einfach: Muss der Kanton fünfzehn Mann stellen, dann gehen die Nummern eins bis fünfzehn, sofern sie tauglich sind. Eine niedrige Zahl bedeutet beinahe sicher den Abschied. Eine hohe bedeutet, dass man vielleicht daheim bleibt, heiratet und den Hof übernimmt.
 
 Danach wird gemessen. Wer weniger als knapp 1,49 Meter groß ist, fällt heraus. Am Ende des Kaiserreichs, als die Männer knapp werden, genügt im Kern die Frage, ob einer mit dem Gewehr umgehen kann, das selbst rund anderthalb Meter lang ist. Ein Rat aus Präfekt, General, Offizieren und Ärzten prüft öffentlich die Gebrechen. Befreit sind unter anderem Verheiratete, Geistliche und bestimmte Arbeiter der Rüstung. Zurückgestellt wird, wer als einziger Sohn eine verwitwete Mutter versorgt oder schon einen Bruder in der Armee hat.
@@ -173,6 +175,8 @@ Trotzdem gelingt es vielen. Wie oft, hängt auch von der Lage ab. Als sich die N
 ## Das Dorf am Weg
 
 Die Einberufung trifft einen Teil der Familien. Die Durchmärsche treffen alle, die an einer Straße wohnen. Eine Armee dieser Zeit führt wenig Verpflegung mit sich. Sie lebt vom Land, das sie durchquert. Ein Regiment auf dem Marsch braucht an jedem Abend Dächer, Kessel, Brot und Futter.
+
+![Zeichnung: Drei zerlumpte Soldaten halten einer Frau mit Kind einen Zettel hin, im Hintergrund schauen ein Mann und eine zweite Frau entsetzt zu.](/bilder/napoleon-alltag-einquartierung-1795.jpg "Französische Soldaten zeigen ihren Quartierzettel vor, gezeichnet 1795 in den Niederlanden von Johan Daniël de Gijselaar. Die Szene stammt aus den Jahren der Republik, kurz vor Napoleons Aufstieg. | Bild: [Rijksmuseum](https://id.rijksmuseum.nl/200471724), [Gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 Die Historikerin Ute Planert hat für den deutschen Süden Tagebücher, Kirchenbücher, Chroniken und Briefe ausgewertet. Sie erfasst die Jahre von 1792 bis 1814. Ihr Bild gleicht dem aus Öhningen, nur in großem Maßstab. Plünderung, erpresste Abgaben, Einquartierung, Aushebung, Seuchen, ruinierte Familien. Auch Vergewaltigungen, ungewollte Schwangerschaften und Prostitution gehören dazu. Am schwersten litten nach ihrem Urteil die Bauerndörfer.
 
@@ -233,6 +237,8 @@ Auf Gemälden fallen Soldaten mit ausgebreiteten Armen vor wehenden Fahnen. Die 
 Zwei Ärzte versuchen das zu ändern. Dominique-Jean Larrey entwirft 1792 die „fliegende Ambulanz“, leichte Wagen, die Verwundete rasch nach hinten bringen. Sein Kollege Pierre-François Percy lässt einen langen, gepolsterten Kasten nach vorn fahren, auf dem die Chirurgen rittlings sitzen. Die Soldaten nennen ihn nach der deutschen Wurst. Larreys Wagen setzt sich erst 1812 breit durch. Gut ausgestattet ist vorher vor allem die Garde.
 
 Der Verbandplatz ist oft eine Scheune oder eine Kirche. Die Verwundeten liegen auf blutigem Stroh. Amputiert wird auf einem Holztisch, ohne Betäubung und ohne Wissen um Keime. Bisweilen bekommt der Mann zwei Gläser Schnaps. Verbände sind knapp, und manchmal nimmt man sie den Toten ab.
+
+![Zeichnung eines Krankensaals: Verwundete werden von einer Trage ins Bett gehoben und versorgt.](/bilder/napoleon-alltag-lazarett-zix.jpg "„Pansement des Blessés“, das Verbinden der Verwundeten: eine Zeichnung von Benjamin Zix, vom Museum mit Fragezeichen auf 1800 bis 1809 datiert. | Bild: [Wellcome Collection](https://wellcomecollection.org/works/nazuztsw), [Gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 Wer die Operation überlebt, hat das Schwerste noch vor sich. Einen Plan für den Abtransport gibt es nicht. Die Verwundeten werden auf Bauernkarren und Wagen der Marketenderinnen gestapelt und tagelang über schlechte Straßen gefahren. Am Ziel wartet ein Kloster oder eine Kaserne, die als Spital herhalten muss. Verwalter, die an Essen und Arznei verdienen, machen es noch schlimmer.
 
