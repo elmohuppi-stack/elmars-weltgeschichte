@@ -1,0 +1,216 @@
+---
+import { Marked } from 'marked';
+import Base from '../../layouts/Base.astro';
+import { BIOGRAFIEN } from '../../lib/biografien';
+import { alleFamilien, artikelLink, istKurzfassung, istLesbar, zeitraum } from '../../lib/artikel';
+import { lesetext } from '../../lib/text';
+import '../../styles/religionen.css';
+
+const familien = await alleFamilien();
+const liste = BIOGRAFIEN.flatMap((b) => {
+  const f = familien.find((x) => x.id === b.topic);
+  if (!f) throw new Error(`Biografie ${b.name}: kein Artikel mit topic "${b.topic}"`);
+  const texte = f.artikel.filter((a) => istLesbar(a) && !a.data.perspective);
+  const lang = texte.find((a) => !istKurzfassung(a));
+  const kurz = texte.find(istKurzfassung);
+  const haupt = lang ?? kurz;
+  if (!haupt) return [];
+  const fassungen = ([['Kurz', kurz], ['Lang', lang]] as const)
+    .flatMap(([name, a]) => (a ? [{ name, link: artikelLink(a), minuten: lesetext(a).minuten }] : []));
+  return [{
+    ...b, haupt, fassungen, link: artikelLink(haupt),
+    // Der Name steht schon darüber.
+    unterzeile: haupt.data.title.replace(`${b.name}: `, ''),
+    von: haupt.data.von, bis: haupt.data.bis,
+    zeit: zeitraum(haupt.data),
+    neu: haupt.data.erschienen?.getTime() ?? 0,
+    umfang: fassungen.at(-1)!.minuten,
+    suche: `${b.name} ${haupt.data.title} ${haupt.data.summary} ${haupt.data.topics.join(' ')}`.toLowerCase(),
+  }];
+}).sort((a, b) => a.ordnen.localeCompare(b.ordnen, 'de'));
+
+// Nachweise der Titelbilder stehen in den Artikeln, aus denen die Bilder stammen.
+const nachweise = liste.flatMap((x) => {
+  if (!x.bild) return [];
+  const fund = x.haupt.body?.split(`](${x.bild} "`)[1]?.split('")')[0]?.split(' | ')[1];
+  if (!fund) throw new Error(`Titelbild ${x.bild} der Biografie ${x.name}: kein Nachweis im Artikel`);
+  return [{ titel: x.name, html: new Marked().parseInline(fund) as string }];
+});
+const einleitung = 'Ein Mensch und seine Zeit: woher er kam, wofür er stand und was von ihm blieb.';
+---
+<Base title="Biografien" description="Lebensgeschichten: Menschen, ihre Zeit und ihre Entscheidungen." epoche="biografien">
+  <div class="band knapp"><div class="innen">
+    <h1>Biografien</h1>
+    <p>{einleitung}</p>
+  </div></div>
+
+  <form class="filterleiste" id="filter" role="search" hidden>
+    <div class="innen">
+      <div class="filterzeile">
+        <input type="search" name="q" placeholder="Name oder Thema suchen …" aria-label="Name oder Thema suchen" />
+        <label>Zeit <select name="zeit">
+          <option value="">alle</option>
+          <option value="antike">Antike (bis 500)</option>
+          <option value="mittelalter">Mittelalter (500–1500)</option>
+          <option value="neuzeit">Neuzeit (1500–1900)</option>
+          <option value="seit1900">ab 1900</option>
+        </select></label>
+        <label>Sortieren <select name="sort">
+          <option value="">Name A–Z</option>
+          <option value="alt">Älteste Zeit zuerst</option>
+          <option value="neu">Zuletzt erschienen</option>
+          <option value="umfang">Längste zuerst</option>
+        </select></label>
+        <span class="umschalter" role="group" aria-label="Ansicht">
+          <button type="button" data-ansicht="karten" aria-pressed="true">Karten</button>
+          <button type="button" data-ansicht="leiste" aria-pressed="false">Seitenleiste</button>
+        </span>
+      </div>
+    </div>
+  </form>
+
+  <div class="innen">
+    <p class="stand" id="stand" aria-live="polite"></p>
+
+    <ul class="karten" id="karten">
+      {liste.map((x) => (
+        <li class="karte" data-slug={x.topic}>
+          {x.bild
+            ? <img class="titelbild" src={x.bild} alt="" loading="lazy" decoding="async" style={x.ausschnitt && `object-position:${x.ausschnitt}`} />
+            : <span class="titelbild" aria-hidden="true">{x.name[0]}</span>}
+          <div>
+            <h2><a href={x.link}>{x.name}</a></h2>
+            <p>{x.unterzeile}</p>
+            <p class="umfang">{x.zeit}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+
+    <div class="zweispaltig" id="zweispaltig" hidden>
+      <div>
+        <select class="reihenwahl" id="wahl" aria-label="Biografie wählen">
+          {liste.map((x) => <option value={x.topic}>{x.name}</option>)}
+        </select>
+        <nav class="reihenleiste" id="leiste" aria-label="Biografien">
+          {liste.map((x) => (
+            <button type="button" data-slug={x.topic} data-von={x.von} data-bis={x.bis} data-neu={x.neu} data-umfang={x.umfang} data-suche={x.suche} aria-pressed="false">
+              <span>{x.name}</span>
+            </button>
+          ))}
+        </nav>
+      </div>
+      <div>
+        {liste.map((x) => (
+          <section class="reihe-inhalt" data-slug={x.topic} hidden>
+            <h2>{x.name}</h2>
+            <p class="leise">{x.unterzeile} · {x.zeit}</p>
+            <p>{x.haupt.data.summary}</p>
+            <p class="fassungen-da">{x.fassungen.map((f) => <a href={f.link}>{f.name} {f.minuten} Min.</a>)}</p>
+            {x.haupt.data.stationen && (
+              <ul class="lebenslauf">
+                {x.haupt.data.stationen.map((s) => <li><span>{s.wann}</span>{s.titel}</li>)}
+              </ul>
+            )}
+          </section>
+        ))}
+      </div>
+    </div>
+
+    {nachweise.length > 0 && (
+      <details class="nachweise">
+        <summary>Bildnachweise der Titelbilder</summary>
+        <ul>{nachweise.map((n) => <li>{n.titel}: <Fragment set:html={n.html} /></li>)}</ul>
+      </details>
+    )}
+  </div>
+</Base>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('#filter')!;
+  const feld = <T extends HTMLElement>(name: string) => form.elements.namedItem(name) as unknown as T;
+  const suche = feld<HTMLInputElement>('q');
+  const zeit = feld<HTMLSelectElement>('zeit');
+  const sort = feld<HTMLSelectElement>('sort');
+  const el = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const karten = el('karten');
+  const zweispaltig = el('zweispaltig');
+  const leiste = el('leiste');
+  const wahl = el<HTMLSelectElement>('wahl');
+  const stand = el('stand');
+  const knoepfe = [...leiste.querySelectorAll<HTMLButtonElement>('button')];
+  const inhalte = [...zweispaltig.querySelectorAll<HTMLElement>('.reihe-inhalt')];
+  const ansichtKnoepfe = [...form.querySelectorAll<HTMLButtonElement>('[data-ansicht]')];
+
+  const BEREICHE: Record<string, [number, number]> = { antike: [-1e6, 500], mittelalter: [500, 1500], neuzeit: [1500, 1900], seit1900: [1900, 1e6] };
+  const zahl = (e: HTMLElement, name: string, sonst: number) => (e.dataset[name] ? Number(e.dataset[name]) : sonst);
+  // Bei Gleichstand bleibt A–Z, die Reihenfolge der Seite.
+  const FOLGEN: Record<string, (a: HTMLElement, b: HTMLElement) => number> = {
+    '': () => 0,
+    alt: (a, b) => zahl(a, 'von', 1e9) - zahl(b, 'von', 1e9),
+    neu: (a, b) => zahl(b, 'neu', 0) - zahl(a, 'neu', 0),
+    umfang: (a, b) => zahl(b, 'umfang', 0) - zahl(a, 'umfang', 0),
+  };
+
+  // Karten oder Seitenleiste gilt wie auf den anderen Rubrikseiten.
+  const ANSICHT = 'reihenansicht';
+  const gemerkt = () => { try { return localStorage.getItem(ANSICHT); } catch { return null; } };
+
+  const p = new URLSearchParams(location.search);
+  suche.value = p.get('q') ?? '';
+  zeit.value = BEREICHE[p.get('zeit') ?? ''] ? p.get('zeit')! : '';
+  sort.value = FOLGEN[p.get('sort') ?? ''] ? p.get('sort') ?? '' : '';
+  let person = knoepfe.some((k) => k.dataset.slug === p.get('person')) ? p.get('person')! : '';
+  let ansicht = p.get('ansicht') ?? (person ? 'leiste' : gemerkt());
+  if (ansicht !== 'leiste') ansicht = 'karten';
+
+  function zeigen() {
+    const q = suche.value.trim().toLowerCase();
+    const bereich = BEREICHE[zeit.value];
+    const passt = (k: HTMLElement) => {
+      const von = zahl(k, 'von', NaN);
+      return (!bereich || (von < bereich[1] && Math.max(von + 1, zahl(k, 'bis', von)) > bereich[0]))
+        && (!q || k.dataset.suche!.includes(q));
+    };
+    const ordnung = [...knoepfe].sort(FOLGEN[sort.value] ?? FOLGEN['']);
+    const slugs = ordnung.filter(passt).map((k) => k.dataset.slug!);
+    const gewaehlt = slugs.includes(person) ? person : slugs[0];
+
+    for (const k of ordnung) {
+      const slug = k.dataset.slug!;
+      const karte = karten.querySelector<HTMLElement>(`[data-slug="${slug}"]`)!;
+      const option = wahl.querySelector<HTMLOptionElement>(`[value="${slug}"]`)!;
+      karte.hidden = k.hidden = option.hidden = option.disabled = !slugs.includes(slug);
+      k.setAttribute('aria-pressed', String(slug === gewaehlt));
+      karten.append(karte);
+      leiste.append(k);
+      wahl.append(option);
+    }
+    wahl.value = gewaehlt ?? '';
+    for (const s of inhalte) s.hidden = s.dataset.slug !== gewaehlt;
+    karten.hidden = ansicht !== 'karten' || !slugs.length;
+    zweispaltig.hidden = ansicht !== 'leiste' || !slugs.length;
+    stand.textContent = slugs.length ? `${slugs.length} von ${knoepfe.length} Biografien` : 'Nichts gefunden. Filter lockern oder anders suchen.';
+    for (const k of ansichtKnoepfe) k.setAttribute('aria-pressed', String(k.dataset.ansicht === ansicht));
+  }
+
+  /** Die Wahl steht in der Adresse: Zurück-Knopf und geteilte Links behalten sie. */
+  function merken() {
+    const p = new URLSearchParams();
+    for (const [name, wert] of [['q', suche.value], ['zeit', zeit.value], ['sort', sort.value], ['ansicht', ansicht], ['person', ansicht === 'leiste' ? person : '']]) if (wert) p.set(name, wert);
+    history.replaceState(history.state, '', `${location.pathname}?${p}${location.hash}`);
+    zeigen();
+  }
+
+  form.addEventListener('submit', (e) => e.preventDefault());
+  form.addEventListener('input', merken);
+  for (const k of ansichtKnoepfe) k.addEventListener('click', () => {
+    ansicht = k.dataset.ansicht!;
+    try { localStorage.setItem(ANSICHT, ansicht); } catch { /* ohne Speicher gilt die Wahl nur für diese Seite */ }
+    merken();
+  });
+  for (const k of knoepfe) k.addEventListener('click', () => { person = k.dataset.slug!; merken(); });
+  wahl.addEventListener('change', () => { person = wahl.value; merken(); });
+  form.hidden = false;
+  zeigen();
+</script>

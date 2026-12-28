@@ -108,6 +108,7 @@ Ergänzen die sechs Prüffelder in `artikel-pruefen`. Keine Punktnoten, sondern 
 ## Einordnung auf der Website
 
 - Ordner nach der Lebenszeit (`content/epochen/…`), `von` und `bis` sind die Lebensdaten.
-- `art: "Epoche & Ereignis"`, bis es eine eigene Art oder Rubrik für Biografien gibt.
+- `art: "Epoche & Ereignis"`, bis es eine eigene Art für Biografien gibt.
+- Die Person in `site/src/lib/biografien.ts` eintragen, damit sie in der Rubrik „Biografien“ erscheint.
 - `topic` und `slug` nach dem Namen (`jakob-fugger`), `edition: "lang"`.
 - Kurzfassung nach `artikel-kurzfassung`, nur wenn Elmar sie möchte.

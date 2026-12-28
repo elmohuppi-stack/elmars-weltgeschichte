@@ -22,6 +22,7 @@
 [data-epoche="neuzeit"] { --band: #1d456f; --akzent: light-dark(#1d456f, #8dbbe8); }
 [data-epoche="religionen"] { --band: #5b2a5e; --akzent: light-dark(#5b2a5e, #cf9fd2); }
 [data-epoche="umbrueche"] { --band: #6b4a12; --akzent: light-dark(#6b4a12, #dcb46a); }
+[data-epoche="biografien"] { --band: #7a2f4a; --akzent: light-dark(#7a2f4a, #e39ab3); }
 [data-epoche="kulturen"] { --band: #0f5661; --akzent: light-dark(#0f5661, #79c6d1); }
 
 :root[data-thema="light"] { color-scheme: light; }

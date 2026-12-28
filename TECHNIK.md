@@ -93,6 +93,10 @@ Reihen über Kulturräume, zuerst Indien. Sie stehen als `KULTUREN` in derselben
 
 Reihen über große Umbrüche: Anfänge, Revolutionen und Zusammenbrüche. Sie stehen als `UMBRUECHE` in derselben Datei und funktionieren ebenso, unter `/umbrueche/`. Die Rubrik fasst die früheren Rubriken „Menschheit“ (`/menschheit/`) und „Debatten“ (`/geschichte-denken/`) zusammen; deren Adressen leitet `redirects` in `site/astro.config.mjs` weiter.
 
+### Rubrik „Biografien“
+
+Das Leben einzelner Menschen unter `/biografien/`, mit denselben Filtern wie die Reihen-Rubriken. Keine Reihen: Jede Person ist ein Eintrag in `site/src/lib/biografien.ts` (Thema, Name, Sortiername, optional Titelbild mit Nachweis im Artikel). Titel, Zeitraum, Zusammenfassung und Lebensstationen kommen aus dem Artikel.
+
 ### Metadaten
 
 | Feld | Pflicht | Bedeutung |
