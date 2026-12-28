@@ -34,6 +34,8 @@ const aktuell = (href: string) => Astro.url.pathname.startsWith(href) && (href !
         if (localStorage.getItem('menue') === 'offen') document.documentElement.dataset.menue = 'offen';
       } catch {}
     </script>
+    {/* Besucherzähler: umami auf dem eigenen Server, ohne Cookies; zählt nur auf der echten Adresse. */}
+    <script is:inline defer src="https://umami.elmarhepp.de/script.js" data-website-id="c0a6c829-5b6e-4bd6-a016-95e6c97adfc6" data-domains="weltgeschichte.elmarhepp.de"></script>
   </head>
   <body data-epoche={epoche}>
     <a class="sprung" href="#inhalt">Zum Inhalt</a>
