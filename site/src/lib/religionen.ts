@@ -422,7 +422,7 @@ export const UMBRUECHE: Reihe[] = [
     slug: 'napoleon', titel: 'Napoleon', leittitel: 'Fünfzehn Jahre, die Europa umbauten',
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Er versprach, die Revolution zu vollenden, und machte sich zum Kaiser. Was brachte er Europa, und wer bezahlte dafür?',
-    bild: '/bilder/geburt-goya.jpg', ausschnitt: '50% 40%',
+    bild: '/bilder/napoleon-reihe.jpg', ausschnitt: '50% 8%',
     zeit: '1787 bis heute', von: 1787,
     gruppen: [
       { titel: 'Aus der Revolution', teile: [
