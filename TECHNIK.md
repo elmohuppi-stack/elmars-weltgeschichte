@@ -233,3 +233,7 @@ Danach auf dem Mac zuerst `git pull` ausführen.
 - `npm run vertonen` nur auf ausdrücklichen Auftrag ausführen, es belegt den Server für Stunden.
 - `Dockerfile`, `docker-compose.yml`, `deploy/` und `.github/` nur auf ausdrücklichen Auftrag ändern.
 - Keine Passwörter, Schlüssel oder privaten Daten in das Repository schreiben.
+
+### Rubrik „Zeit & Raum“
+
+`/zeit-und-raum/` zeigt alle Themen, filterbar nach Epoche (dem Ordner unter `content/`), `region` und Suchwort. Die Seiten `/epoche/…/` sind dieselbe Ansicht mit vorgewählter Epoche (`site/src/komponenten/ZeitRaum.astro`). Die Rubrik entsteht allein aus den Metadaten; zu pflegen ist nichts.

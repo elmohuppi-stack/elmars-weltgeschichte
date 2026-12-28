@@ -101,3 +101,16 @@ span.titelbild { display: grid; place-items: center; background: var(--band); co
   .zweispaltig .teile .wann { grid-area: auto / 2; }
   .zweispaltig .teile .fassungen-da { grid-column: 2 / -1; }
 }
+
+/* Rubrik „Zeit & Raum“: Epoche und Region als Knopfreihen */
+.wahlzeile .art { width: 3rem; color: var(--leise); font-size: .9rem; }
+.wahlzeile .chip:disabled { opacity: .4; cursor: default; }
+.epochentext { color: var(--leise); margin: 0; }
+.zeitgruppe h2 small { display: block; color: var(--akzent); font-size: .9rem; }
+.zeitgruppe [hidden] { display: none; }
+@media (max-width: 52rem) {
+  .wahlzeile { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .wahlzeile > * { flex: none; }
+}
+/* Die Beschriftung bleibt stehen, wenn die Knopfreihe seitlich läuft. */
+.wahlzeile .art { position: sticky; left: 0; z-index: 1; align-self: stretch; display: flex; align-items: center; background: var(--grund); }

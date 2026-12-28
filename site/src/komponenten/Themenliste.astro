@@ -5,7 +5,7 @@ const { familien, mitEpoche } = Astro.props;
 ---
 <ul class="themenliste">
   {familien.map((f) => (
-    <li data-epoche={f.bereich.slug}>
+    <li data-epoche={f.bereich.slug} data-regionen={f.regionen.join('|')} data-suche={`${f.titel} ${f.text} ${f.schlagworte.join(' ')}`.toLowerCase()}>
       <span class="zeit">{zeitraum(f)}</span>
       <div>
         <a class="titel" href={f.link}>{f.titel}</a>

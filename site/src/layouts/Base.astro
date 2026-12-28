@@ -11,11 +11,13 @@ const wege = [
   { href: '/kulturen/', text: 'Kulturen', symbol: '<path d="M3 9 12 4l9 5ZM5.5 12v5M10 12v5M14 12v5M18.5 12v5M3 20h18"/>' },
   { href: '/umbrueche/', text: 'Umbrüche', symbol: '<path d="M6 21V4M6 5c4-2 7.5 2 13 0v8.5c-5.5 2-9-2-13 0"/>' },
   { href: '/biografien/', text: 'Biografien', symbol: '<circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/>' },
+  { href: '/zeit-und-raum/', auch: '/epoche/', text: 'Zeit & Raum', symbol: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.5 3.5 3.5 14.5 0 18M12 3c-3.5 3.5-3.5 14.5 0 18"/>' },
   { href: '/zeitachse/', text: 'Zeitachse', symbol: '<path d="M2 12h20M6 9.8V5M13 14.2V19M19 9.8V7"/><circle cx="6" cy="12" r="2.2"/><circle cx="13" cy="12" r="2.2"/>' },
   { href: '/fragen/', text: 'Fragen', symbol: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/>' },
   { href: '/qualitaet/', text: 'Qualität', symbol: '<path d="m3 6 1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17M11 6h10M11 12h10M11 18h6"/>' },
 ];
-const aktuell = (href: string) => Astro.url.pathname.startsWith(href) && (href !== '/' || Astro.url.pathname === '/') ? 'page' : undefined;
+const aktuell = (href: string, auch?: string) =>
+  (Astro.url.pathname.startsWith(href) && (href !== '/' || Astro.url.pathname === '/')) || (auch && Astro.url.pathname.startsWith(auch)) ? 'page' : undefined;
 ---
 <!doctype html>
 <html lang="de">
@@ -49,7 +51,7 @@ const aktuell = (href: string) => Astro.url.pathname.startsWith(href) && (href !
       <a class="name" href="/" aria-label="History: zur Übersicht">History</a>
       <nav aria-label="Hauptmenü">
         {wege.map((w) => (
-          <a class="eintrag" href={w.href} title={w.text} aria-current={aktuell(w.href)}>
+          <a class="eintrag" href={w.href} title={w.text} aria-current={aktuell(w.href, w.auch)}>
             <svg viewBox="0 0 24 24" aria-hidden="true" set:html={w.symbol} />
             <span>{w.text}</span>
           </a>
