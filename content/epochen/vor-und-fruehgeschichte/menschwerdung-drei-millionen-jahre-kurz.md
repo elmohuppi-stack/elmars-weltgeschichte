@@ -14,13 +14,13 @@ von: -7000000
 bis: -3200
 zeit: "Sieben Millionen Jahre"
 created: "2026-12-26"
-updated: "2026-12-26"
+updated: "2026-12-28"
 erschienen: 2026-12-26T22:00:00+01:00
 ---
 
 # Entwurf
 
-Vor gut drei Millionen Jahren lebte in Ostafrika eine kleine Frau, kaum mehr als einen Meter groß. Sie ging auf zwei Beinen, kletterte vermutlich gut auf Bäume und hatte einen Kopf, in den nur ein kleines Gehirn passte. Wir nennen sie Lucy.
+Vor gut drei Millionen Jahren lebte in Ostafrika ein kleines weibliches Wesen, kaum mehr als einen Meter groß. Es ging auf zwei Beinen, kletterte vermutlich gut auf Bäume und hatte einen Kopf, in den nur ein kleines Gehirn passte. Wir nennen es Lucy.
 
 ![Abguss eines unvollständigen Skeletts auf einem Metallständer: Teile von Schädel, Rippen, Armen, Becken und einem Bein, die fehlenden Knochen sind durch Draht angedeutet.](/bilder/menschwerdung-lucy.jpg "Lucy als Abguss. Erhalten ist nur ein Teil des Skeletts, doch Becken und Oberschenkel genügen, um auf den aufrechten Gang zu schließen. | Foto: Rama, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cast_of_the_skeleton_of_Lucy_at_MHNG-IMG_1481-white.jpg), [CC BY-SA 3.0 FR](https://creativecommons.org/licenses/by-sa/3.0/fr/deed.de), verkleinert.")
 

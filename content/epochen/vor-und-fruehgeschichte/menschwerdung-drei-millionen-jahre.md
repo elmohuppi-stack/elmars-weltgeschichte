@@ -13,7 +13,7 @@ bis: -3200
 region: ["Welt"]
 related: []
 created: "2026-12-25"
-updated: "2026-12-27"
+updated: "2026-12-28"
 erschienen: 2026-12-25T10:11:03+01:00
 fragen:
   - frage: "Wer erfand die Steinwerkzeuge?"
@@ -60,11 +60,11 @@ stationen:
     titel: "Erste Hinweise auf Feuer"
     abschnitt: "Feuer – die große"
     text: "Eindeutige Belege für kontrollierte Feuerstellen sind jünger. Ob Homo erectus regelmäßig Feuer nutzte, ist nicht endgültig geklärt."
-  - jahr: -260000
-    wann: "Vor 260.000 Jahren"
-    titel: "Ein Schädel in Florisbad"
-    abschnitt: "Florisbad"
-    text: "Der Fund aus Südafrika zeigt: Der moderne Mensch muss nicht in einer einzigen Region entstanden sein."
+  - jahr: -300000
+    wann: "Vor etwa 300.000 Jahren"
+    titel: "Frühe Menschen unserer Art in Marokko"
+    abschnitt: "die Entstehung unserer eigenen Art"
+    text: "Die Funde von Jebel Irhoud werden Homo sapiens zugeordnet. Das Gesicht wirkt schon modern, der Hirnschädel noch nicht."
   - jahr: -40000
     wann: "Vor 40.000 Jahren"
     titel: "Musik auf der Schwäbischen Alb"
@@ -82,57 +82,53 @@ Die Menschwerdung verlief nicht als glatte Abfolge, sondern als verzweigter Proz
 
 # Entwurf
 
-Wenn wir heute auf die Geschichte unserer eigenen Art zurückblicken, dann ist das Bild erheblich komplizierter geworden, als es noch vor dreißig oder vierzig Jahren war. Damals konnte man die menschliche Evolution einigermaßen geradlinig erzählen: Der Mensch steigt vom Baum herab, richtet sich auf, entwickelt ein größeres Gehirn, beginnt Werkzeuge herzustellen, entdeckt das Feuer und wird schließlich zum modernen Menschen. Diese Geschichte war schon damals eine Vereinfachung. Heute ist sie kaum noch haltbar.
+Vor rund 3,6 Millionen Jahren liefen im heutigen Tansania einige Wesen durch frische Vulkanasche. Sie gingen auf zwei Beinen. Die Asche wurde hart, und die Fußspuren von Laetoli blieben erhalten. Wer dort ging, war noch lange kein Mensch wie wir.
 
-Die Paläoanthropologie hat in den vergangenen Jahrzehnten eine Fülle neuer Fossilien, archäologischer Funde und genetischer Erkenntnisse hervorgebracht. Wir wissen inzwischen, dass es zeitweise mehrere Menschenarten nebeneinander gab, dass sich ihre Verbreitungsgebiete überschnitten, dass sie sich untereinander fortpflanzten und dass manche unserer vermeintlichen Vorfahren möglicherweise gar keine Vorfahren waren.
+Noch vor dreißig oder vierzig Jahren ließ sich der Weg von solchen Wesen zu uns einigermaßen geradlinig erzählen: Der Mensch steigt vom Baum, richtet sich auf, bekommt ein größeres Gehirn, macht Werkzeuge, zähmt das Feuer. Schon damals war das eine Vereinfachung. Heute ist die Geschichte kaum noch haltbar.
 
-Wir müssen uns die Menschwerdung daher weniger als eine Treppe vorstellen, auf der eine Art die andere ablöst, sondern eher als einen großen, verzweigten Busch. Manche Äste starben früh ab, andere entwickelten sich weiter, einige trafen erneut aufeinander und vermischten sich. Und ganz unten, an den Ursprüngen dieses Busches, liegt noch immer vieles im Dunkeln.
+Neue Fossilien, Ausgrabungen und Erbgutanalysen zeigen, dass zeitweise mehrere Menschenarten nebeneinander lebten, sich begegneten und Kinder miteinander hatten. Manche vermeintlichen Vorfahren waren vielleicht gar keine. Die Menschwerdung gleicht deshalb weniger einer Treppe, auf der eine Art die andere ablöst, als einem verzweigten Busch. Manche Äste starben früh ab, andere trieben weiter, einige verwuchsen wieder miteinander. Und ganz unten, an den Ursprüngen, liegt vieles im Dunkeln.
 
-Ich möchte die Geschichte deshalb nicht als abgeschlossene Lehrbucherzählung präsentieren. Wir werden uns die wichtigsten Funde ansehen, die unterschiedlichen wissenschaftlichen Deutungen kennenlernen und auch dort verweilen, wo die Antworten noch nicht feststehen. Eine wichtige Unterscheidung wird uns dabei begleiten: Ein Fossil ist ein tatsächlicher Fund. Seine Einordnung als bestimmte Art, seine Stellung im Stammbaum und seine Bedeutung für die Evolution sind dagegen wissenschaftliche Interpretationen. Gerade bei den ältesten Vertretern unserer Abstammungslinie können diese Interpretationen erheblich auseinandergehen.
+Eine Unterscheidung begleitet uns dabei. Ein Fossil ist ein tatsächlicher Fund. Welcher Art es angehört, wo es im Stammbaum steht und was es über die Evolution verrät, ist dagegen Deutung. Gerade bei den ältesten Vertretern unserer Linie gehen die Deutungen weit auseinander.
 
-## Am Anfang steht eine Trennung – vor etwa sieben bis acht Millionen Jahren
+## Am Anfang steht eine Trennung – vor etwa sechs bis acht Millionen Jahren
 
-Um unsere Geschichte zu verstehen, müssen wir zunächst einen verbreiteten Irrtum ausräumen: Der Mensch stammt nicht vom Schimpansen ab. Ebenso wenig stammt der Schimpanse vom Menschen ab. Wir beide haben einen gemeinsamen Vorfahren. Irgendwann vor ungefähr sechs bis acht Millionen Jahren lebte in Afrika eine Menschenaffenpopulation, aus der sich im Laufe der Zeit zwei Entwicklungslinien herausbildeten: eine führte zu den heutigen Schimpansen und Bonobos, die andere schließlich zu uns Menschen.
+Am Beginn steht ein verbreiteter Irrtum: Der Mensch stammt nicht vom Schimpansen ab. Ebenso wenig stammt der Schimpanse vom Menschen ab. Wir beide haben einen gemeinsamen Vorfahren. Irgendwann vor ungefähr sechs bis acht Millionen Jahren lebte in Afrika eine Menschenaffenpopulation. Aus ihr bildeten sich im Laufe der Zeit zwei Entwicklungslinien heraus: eine führte zu den heutigen Schimpansen und Bonobos, die andere schließlich zu uns Menschen.
 
-Wie dieser gemeinsame Vorfahr aussah, wissen wir nicht genau. Er war vermutlich ein Menschenaffe, der sich sowohl auf Bäumen als auch am Boden bewegte. Aber selbst das ist nicht unumstritten. Lange Zeit stellte man ihn sich ungefähr wie einen heutigen Schimpansen vor. Neuere Überlegungen legen nahe, dass die tatsächliche Fortbewegung dieser frühen Menschenaffen anders gewesen sein könnte. Das ist keine nebensächliche Frage. Denn sie berührt eines der größten Rätsel der menschlichen Evolution:
-
-### Warum begann eine Linie von Menschenaffen, regelmäßig auf zwei Beinen zu gehen?
-
-Wir werden später sehen, dass diese Entwicklung sehr viel früher einsetzte als die Vergrößerung des Gehirns. Das ist vielleicht die wichtigste Erkenntnis, die man aus der Frühgeschichte des Menschen mitnehmen sollte.
+Wie dieser gemeinsame Vorfahr aussah, wissen wir nicht genau. Er war vermutlich ein Menschenaffe, der sich sowohl auf Bäumen als auch am Boden bewegte. Aber selbst das ist nicht unumstritten. Lange Zeit stellte man ihn sich ungefähr wie einen heutigen Schimpansen vor. Neuere Überlegungen legen nahe, dass die tatsächliche Fortbewegung dieser frühen Menschenaffen anders gewesen sein könnte. Von dieser Frage hängt ab, wie man eines der größten Rätsel der menschlichen Evolution stellt: Warum begann eine Linie von Menschenaffen, regelmäßig auf zwei Beinen zu gehen? Sicher ist so viel: Der aufrechte Gang setzte sehr viel früher ein als das Wachstum des Gehirns.
 
 ### Die ersten Kandidaten
 
-Drei Fossilgruppen sind für diese frühe Phase besonders interessant.
+Drei Fossilfunde sind für diese frühe Phase wichtig.
 
 ### Sahelanthropus tchadensis – Toumaï
 
-Etwa 7 Millionen Jahre alt · Tschad 2001 wurden im Tschad Schädelreste entdeckt, die später den Namen Toumaï erhielten. Besonders interessant ist die Position des Hinterhauptslochs, durch das das Rückenmark in den Schädel eintritt. Sie könnte darauf hindeuten, dass das Tier den Kopf aufrecht auf der Wirbelsäule trug. War Toumaï bereits ein Zweibeiner? Die einen halten das für wahrscheinlich, andere sehen die Beweislage als nicht ausreichend an. Auch die Zuordnung zur menschlichen Entwicklungslinie wird diskutiert.
+Im Jahr 2001 wurde im Tschad ein etwa sieben Millionen Jahre alter Schädel entdeckt, der den Namen Toumaï erhielt. Die Stelle, an der das Rückenmark in den Schädel eintritt, das Hinterhauptsloch, könnte darauf hindeuten, dass Toumaï den Kopf aufrecht auf der Wirbelsäule trug. Heute wird vor allem über einen Oberschenkelknochen und zwei Ellen aus demselben Fundgebiet gestritten. Eine [Studie von 2026](https://www.sciencedaily.com/releases/2026/01/260103155024.htm) liest aus ihnen, dass Sahelanthropus auf zwei Beinen ging und vermutlich viel Zeit in Bäumen verbrachte. Andere Forscher halten die Belege für schwach. Auch ob Toumaï überhaupt zu unserer Linie gehört, ist umstritten.
 
 ### Orrorin tugenensis
 
-Etwa 6 Millionen Jahre alt · Kenia 2000 wurden in den Tugen Hills Fossilien entdeckt, darunter Oberschenkelknochen. Deren Struktur weist Merkmale auf, die mit aufrechtem Gehen vereinbar sind. Orrorin könnte also bereits regelmäßig auf zwei Beinen gegangen sein. Allerdings ist das Material äußerst fragmentarisch. Wie gut er klettern konnte und wie er sich insgesamt fortbewegte, bleibt offen.
+Im Jahr 2000 wurden in den Tugen Hills in Kenia rund sechs Millionen Jahre alte Fossilien entdeckt, darunter Oberschenkelknochen. Deren Struktur weist Merkmale auf, die mit aufrechtem Gehen vereinbar sind. Orrorin könnte also bereits regelmäßig auf zwei Beinen gegangen sein. Allerdings ist das Material äußerst fragmentarisch. Wie gut er klettern konnte und wie er sich insgesamt fortbewegte, bleibt offen.
 
 ### Ardipithecus kadabba
 
-Etwa 5,8 bis 5,2 Millionen Jahre alt · Äthiopien Diese Art wurde anhand von Zahn- und Knochenfunden beschrieben. Ein Zehenknochen zeigt Merkmale, die als Hinweis auf aufrechtes Gehen interpretiert werden. Ob es sich tatsächlich um eine eigenständige Art handelt oder um eine frühe Form einer anderen Ardipithecus-Art, ist ebenfalls eine taxonomische Frage.
+Aus Äthiopien stammen Zähne und Knochen, die etwa 5,8 bis 5,2 Millionen Jahre alt sind. Nach ihnen wurde diese Art beschrieben. Ein Zehenknochen zeigt Merkmale, die als Hinweis auf aufrechtes Gehen interpretiert werden. Ob es sich tatsächlich um eine eigenständige Art handelt oder um eine frühe Form einer anderen Ardipithecus-Art, ist ebenfalls eine taxonomische Frage.
 
 Was lernen wir daraus? Möglicherweise begann die Entwicklung zum aufrecht gehenden Menschen bereits vor sieben Millionen Jahren. Aber wir besitzen aus dieser Zeit keine vollständigen Skelette, die uns eine eindeutige Rekonstruktion erlauben würden. Auch die Umwelt war eine andere als die heutige. Afrika war keineswegs überall eine endlose Savanne. Es gab Wälder, Waldinseln, Flusslandschaften und offene Gebiete. Die Vorstellung, unsere Vorfahren seien wegen des Verschwindens der Wälder gezwungen gewesen, auf zwei Beinen durch die Savanne zu laufen, ist deshalb zu einfach.
 
-**Die Savannenhypothese ist nicht die einzige Erklärung.**
+### Warum auf zwei Beinen?
 
-Andere Ansätze betonen die Vorteile des aufrechten Stehens beim Erreichen von Nahrung, beim Tragen von Gegenständen, bei der Thermoregulation oder bei der Fortbewegung zwischen unterschiedlichen Lebensräumen. Wahrscheinlich gab es nicht den einen entscheidenden Auslöser, sondern mehrere evolutionäre Vorteile, die sich gegenseitig verstärkten.
+Neben dem Leben in offener Landschaft werden andere Erklärungen erwogen. Sie betonen die Vorteile des aufrechten Stehens beim Erreichen von Nahrung, beim Tragen von Gegenständen, bei der Thermoregulation oder bei der Fortbewegung zwischen unterschiedlichen Lebensräumen. Wahrscheinlich gab es nicht den einen entscheidenden Auslöser, sondern mehrere evolutionäre Vorteile, die sich gegenseitig verstärkten.
 
-## Ardi – ein Mensch zwischen Baum und Boden
+## Ardi – zwischen Baum und Boden
 
-Ein besonders faszinierender Fund gelang 1994 in der äthiopischen Afar-Region. Dort entdeckte ein Forschungsteam unter Leitung von Tim White Fossilien, die einer bis dahin unbekannten Art zugeordnet wurden: **Ardipithecus ramidus**. Der berühmteste Fund ist ein weibliches Individuum, das den Spitznamen Ardi erhielt. Ihr Skelett ist ungefähr 4,4 Millionen Jahre alt. Warum ist Ardi so bedeutend? Weil sie uns ein Bild von einem Wesen vermittelt, das weder ein heutiger Menschenaffe noch ein Mensch war. Sie besaß eine bemerkenswerte Mischung unterschiedlicher Eigenschaften. Sie konnte auf zwei Beinen gehen und hatte doch einen Greiffuß mit abspreizbarem großem Zeh. Sie kletterte gut, ihr Gehirn war kaum größer als das eines Schimpansen, und ihr Körper war dennoch deutlich anders gebaut.
+Ein aufsehenerregender Fund gelang 1994 in der äthiopischen Afar-Region. Dort entdeckte ein Forschungsteam unter Leitung von Tim White Fossilien, die einer bis dahin unbekannten Art zugeordnet wurden: **Ardipithecus ramidus**. Der berühmteste Fund ist ein weibliches Individuum, das den Spitznamen Ardi erhielt. Ihr Skelett ist ungefähr 4,4 Millionen Jahre alt. Sie vermittelt uns ein Bild von einem Wesen, das weder ein heutiger Menschenaffe noch ein Mensch war. Sie besaß eine eigentümliche Mischung unterschiedlicher Eigenschaften. Sie konnte auf zwei Beinen gehen und hatte doch einen Greiffuß mit abspreizbarem großem Zeh. Sie kletterte gut, ihr Gehirn war kaum größer als das eines Schimpansen, und ihr Körper war dennoch deutlich anders gebaut.
 
-Besonders interessant sind ihre Hände und Füße. Der Fuß war noch für das Greifen geeignet. Gleichzeitig zeigen Becken und Beine Anpassungen, die mit aufrechter Fortbewegung vereinbar sind. Ardi war also keine verkleinerte Ausgabe eines modernen Menschen, sondern ein eigenständiges evolutionäres Experiment.
+Der Fuß war noch für das Greifen geeignet. Gleichzeitig zeigen Becken und Beine Anpassungen, die mit aufrechter Fortbewegung vereinbar sind. Ardi war also keine verkleinerte Ausgabe eines modernen Menschen, sondern ein eigenständiges evolutionäres Experiment.
 
 ### Was bedeutet Ardi für unsere Vorstellung vom gemeinsamen Vorfahren?
 
-Hier wird es wissenschaftlich besonders interessant. Die klassische Vorstellung lautete: Der gemeinsame Vorfahr von Mensch und Schimpanse war schimpansenähnlich. Unsere Linie entwickelte anschließend den aufrechten Gang. Die Forscher um Tim White argumentierten anhand von Ardi, dass der gemeinsame Vorfahr wahrscheinlich nicht einfach wie ein heutiger Schimpanse aussah und dass sich beide Entwicklungslinien unabhängig voneinander verändert haben. Andere Forscher halten bestimmte Interpretationen der Ardi-Anatomie für problematisch. Insbesondere die Rekonstruktion der Fortbewegung und die Frage, wie stark sich Ardi von frühen afrikanischen Menschenaffen unterschied, werden diskutiert.
+Die klassische Vorstellung lautete: Der gemeinsame Vorfahr von Mensch und Schimpanse war schimpansenähnlich. Unsere Linie entwickelte anschließend den aufrechten Gang. Die Forscher um Tim White argumentierten anhand von Ardi, dass der gemeinsame Vorfahr wahrscheinlich nicht einfach wie ein heutiger Schimpanse aussah und dass sich beide Entwicklungslinien unabhängig voneinander verändert haben. Andere Forscher halten bestimmte Interpretationen der Ardi-Anatomie für problematisch. Insbesondere die Rekonstruktion der Fortbewegung und die Frage, wie stark sich Ardi von frühen afrikanischen Menschenaffen unterschied, werden diskutiert.
 
-Eine 2025 veröffentlichte Untersuchung eines Ardipithecus-Sprungbeins fand beispielsweise weiterhin deutliche Gemeinsamkeiten mit den für afrikanische Menschenaffen typischen Kletteranpassungen. Zugleich wurden Merkmale festgestellt, die zu einer verbesserten Abstoßbewegung beim aufrechten Gehen passen. Das Bild ist also nicht einfach: erst Affe, dann Mensch. Vielmehr könnte sich die Fähigkeit zum aufrechten Gehen aus einem Bewegungsrepertoire entwickelt haben, in dem Klettern, Greifen und verschiedene Formen des Gehens miteinander kombiniert waren. Und noch etwas ist bemerkenswert: Ardi lebte nicht in einer baumlosen Savanne. Die damaligen Umweltrekonstruktionen sprechen für eine bewaldete, aber nicht völlig geschlossene Landschaft. Damit gerät eine der älteren, allzu einfachen Erzählungen über die Entstehung des aufrechten Gangs ins Wanken.
+Eine 2025 veröffentlichte Untersuchung eines Ardipithecus-Sprungbeins fand beispielsweise weiterhin deutliche Gemeinsamkeiten mit den für afrikanische Menschenaffen typischen Kletteranpassungen. Zugleich wurden Merkmale festgestellt, die zu einer verbesserten Abstoßbewegung beim aufrechten Gehen passen. Das Bild ist also nicht einfach: erst Affe, dann Mensch. Vielmehr könnte sich die Fähigkeit zum aufrechten Gehen aus einem Bewegungsrepertoire entwickelt haben, in dem Klettern, Greifen und verschiedene Formen des Gehens miteinander kombiniert waren. Auch ihre Umgebung zählt: Ardi lebte nicht in einer baumlosen Savanne. Die damaligen Umweltrekonstruktionen sprechen für eine bewaldete, aber nicht völlig geschlossene Landschaft. Damit gerät eine der älteren, allzu einfachen Erzählungen über die Entstehung des aufrechten Gangs ins Wanken.
 
 ## Australopithecus – die Zeit der Vormenschen
 
@@ -142,13 +138,13 @@ Wir müssen uns diese Wesen als eine erfolgreiche, über lange Zeit bestehende G
 
 ### Australopithecus anamensis – ein früher Vertreter
 
-Vor etwa 4,2 bis 3,8 Millionen Jahren lebte in Ostafrika Australopithecus anamensis. Die Fossilien zeigen bereits eine Anpassung an den aufrechten Gang. Gleichzeitig besaßen die Tiere noch zahlreiche Merkmale, die an frühere Menschenaffen erinnerten. Besonders interessant ist das Verhältnis zu Australopithecus afarensis. Lange nahm man an, dass anamensis vollständig durch afarensis abgelöst wurde. Funde aus der äthiopischen Afar-Region legen jedoch nahe, dass beide Arten zeitweise nebeneinander existierten. Das ist ein wichtiges Beispiel dafür, wie wenig die Entwicklung einer Art nach einem einfachen Ablösungsprinzip verlaufen muss.
+Vor etwa 4,2 bis 3,8 Millionen Jahren lebte in Ostafrika Australopithecus anamensis. Die Fossilien zeigen bereits eine Anpassung an den aufrechten Gang. Gleichzeitig besaßen die Tiere noch zahlreiche Merkmale, die an frühere Menschenaffen erinnerten. Lange nahm man an, dass anamensis vollständig durch afarensis abgelöst wurde. Funde aus der äthiopischen Afar-Region legen jedoch nahe, dass beide Arten zeitweise nebeneinander existierten. Das ist ein wichtiges Beispiel dafür, wie wenig die Entwicklung einer Art nach einem einfachen Ablösungsprinzip verlaufen muss.
 
 ### Australopithecus afarensis – Lucy
 
-Und nun kommen wir zu einer der berühmtesten Persönlichkeiten der gesamten Menschheitsgeschichte: Lucy. 1974 entdeckte Donald Johanson mit seinem Team in Hadar, Äthiopien, die Überreste eines weiblichen Australopithecus afarensis. Der Fund war ungefähr 3,18 Millionen Jahre alt.
+Die berühmteste Vertreterin der Gruppe heißt Lucy. Im Jahr 1974 entdeckte Donald Johanson mit seinem Team in Hadar, Äthiopien, die Überreste eines weiblichen Australopithecus afarensis. Der Fund war ungefähr 3,18 Millionen Jahre alt.
 
-Lucy war etwa 1,05 Meter groß. Ihr Gehirn war klein, ihr Gesicht vorspringend, ihre Arme relativ lang. Ihr Körper war noch deutlich anders proportioniert als der eines modernen Menschen. Aber ihr Becken und ihre Beine zeigen, dass sie aufrecht gehen konnte. Das war die entscheidende Erkenntnis: Der aufrechte Gang war bereits fest etabliert, lange bevor sich das menschliche Gehirn wesentlich vergrößerte. Lucy war allerdings nicht der einzige bedeutende Fund dieser Art. Inzwischen kennt man Überreste von mehr als 300 Individuen von Australopithecus afarensis.
+Lucy war etwa 1,05 Meter groß. Ihr Gehirn war klein, ihr Gesicht vorspringend, ihre Arme relativ lang. Ihr Körper war noch deutlich anders proportioniert als der eines modernen Menschen. Aber ihr Becken und ihre Beine zeigen, dass sie aufrecht gehen konnte. Das war die entscheidende Erkenntnis: Der aufrechte Gang war bereits fest etabliert, lange bevor sich das menschliche Gehirn wesentlich vergrößerte. Lucy ist allerdings nicht der einzige Fund dieser Art. Inzwischen kennt man Überreste von mehr als 300 Individuen von Australopithecus afarensis.
 
 Eine weitere sensationelle Entdeckung sind die Fußspuren von Laetoli in Tansania. Sie sind ungefähr 3,6 Millionen Jahre alt und zeigen mehrere Individuen, die über vulkanische Asche gelaufen sind. Die Abdrücke dokumentieren eine Fortbewegung auf zwei Beinen. Die Fußspuren sind deshalb so wertvoll, weil sie nicht erst nachträglich aus Knochen interpretiert werden müssen. Wir sehen unmittelbar die Spuren einer Bewegung. Allerdings bleibt auch hier die Frage, wie genau diese Wesen gingen. Ihr Gang war vermutlich nicht in allen Einzelheiten mit unserem heutigen Gang vergleichbar.
 
@@ -156,13 +152,13 @@ Eine weitere sensationelle Entdeckung sind die Fußspuren von Laetoli in Tansani
 
 ### Wie lebte Lucy?
 
-Das ist eine der Fragen, die uns besonders interessieren sollten. Lucy war weder eine Schimpansin noch eine kleine Frau. Sie war eine Vertreterin einer eigenständigen Menschenart mit einer Mischung aus alten und neuen Eigenschaften. Sie konnte auf dem Boden gehen, aber vermutlich auch gut klettern. Sie ernährte sich wahrscheinlich überwiegend von pflanzlicher Nahrung, ergänzt durch andere Nahrungsquellen. Ihr Lebensraum bestand aus einem Mosaik verschiedener Landschaften.
+Lucy war weder eine Schimpansin noch eine kleine Frau. Sie war eine Vertreterin einer eigenen Art der Vormenschen mit einer Mischung aus alten und neuen Eigenschaften. Sie konnte auf dem Boden gehen, aber vermutlich auch gut klettern. Sie ernährte sich wahrscheinlich überwiegend von pflanzlicher Nahrung, ergänzt durch andere Nahrungsquellen. Ihr Lebensraum bestand aus einem Mosaik verschiedener Landschaften.
 
 Wir wissen nicht, ob sie Werkzeuge verwendete. Dass sie keine Steinwerkzeuge hinterlassen hat, bedeutet nicht zwangsläufig, dass sie überhaupt keine Gegenstände benutzte. Schimpansen verwenden heute Zweige, Steine und Blätter als Werkzeuge. Solche Gegenstände verrotten normalerweise und hinterlassen keine fossilen Spuren.
 
 ### Das Rätsel der menschlichen Hände
 
-Bei Lucy sehen wir noch relativ lange Arme und gekrümmte Finger. Das passt zu einer Lebensweise, bei der das Klettern weiterhin eine Rolle spielte. Das wirft eine interessante Frage auf: War die menschliche Hand bereits für die Herstellung von Werkzeugen geeignet, bevor die Herstellung von Werkzeugen zu einem wichtigen Bestandteil des Lebens wurde? Vermutlich entwickelten sich die entsprechenden Fähigkeiten über einen langen Zeitraum. Es ist unwahrscheinlich, dass eines Tages ein Australopithecus aufwachte und beschloss, einen Stein zu bearbeiten.
+Bei Lucy sehen wir noch relativ lange Arme und gekrümmte Finger. Das passt zu einer Lebensweise, bei der das Klettern weiterhin eine Rolle spielte. Daraus folgt die Frage: War die menschliche Hand bereits für die Herstellung von Werkzeugen geeignet, bevor die Herstellung von Werkzeugen zu einem wichtigen Bestandteil des Lebens wurde? Vermutlich entwickelten sich die entsprechenden Fähigkeiten über einen langen Zeitraum. Es ist unwahrscheinlich, dass eines Tages ein Australopithecus aufwachte und beschloss, einen Stein zu bearbeiten.
 
 ## Die verschiedenen Australopithecinen – ein verzweigter Stammbaum
 
@@ -170,21 +166,21 @@ An dieser Stelle müssen wir uns von der Vorstellung verabschieden, dass Lucy un
 
 ### Australopithecus africanus
 
-Etwa 3,3 bis 2,1 Millionen Jahre Vor allem aus Südafrika bekannt. Berühmt ist das 1924 entdeckte Taung-Kind. Die Art besitzt eine interessante Mischung aus menschenähnlichen und affenähnlichen Merkmalen. Ihre genaue Stellung im Stammbaum ist umstritten.
+Diese Art lebte vor etwa 3,3 bis 2,1 Millionen Jahren und ist vor allem aus Südafrika bekannt. Berühmt ist das Taung-Kind, das 1924 entdeckt wurde. Die Art besitzt eine Mischung aus menschenähnlichen und affenähnlichen Merkmalen. Ihre genaue Stellung im Stammbaum ist umstritten.
 
 ### Australopithecus sediba
 
-Etwa 1,98 Millionen Jahre 2008 in Südafrika entdeckt. Die Fossilien zeigen eine überraschende Mischung aus Merkmalen, die an Australopithecus und Homo erinnern. Einige Forscher sehen darin einen möglichen nahen Verwandten der frühen Homo-Arten. Andere halten diese Abstammungshypothese für chronologisch und anatomisch problematisch.
+Im Jahr 2008 wurden in Südafrika etwa 1,98 Millionen Jahre alte Fossilien dieser Art entdeckt. Die Fossilien zeigen eine überraschende Mischung aus Merkmalen, die an Australopithecus und Homo erinnern. Einige Forscher sehen darin einen möglichen nahen Verwandten der frühen Homo-Arten. Andere halten diese Abstammungshypothese für chronologisch und anatomisch problematisch.
 
 ### Australopithecus garhi
 
-Etwa 2,5 Millionen Jahre Aus Äthiopien bekannt. Besonders interessant ist, dass in der Fundregion Tierknochen mit möglichen Schnitt- und Schlagspuren entdeckt wurden. Ob diese Spuren tatsächlich mit der Art in Verbindung stehen, ist nicht sicher. Und dann gibt es noch eine besonders bemerkenswerte Gruppe, die uns zeigt, wie vielfältig die Evolution damals war.
+Diese rund 2,5 Millionen Jahre alte Art ist aus Äthiopien bekannt. In der Fundregion wurden Tierknochen mit möglichen Schnitt- und Schlagspuren entdeckt. Ob diese Spuren tatsächlich mit der Art in Verbindung stehen, ist nicht sicher.
 
 ### Paranthropus – die kräftigen Spezialisten
 
-Vor ungefähr 2,7 bis 1,2 Millionen Jahren lebten in Afrika verschiedene Arten der Gattung Paranthropus. Man bezeichnet sie häufig als robuste Australopithecinen. Ihre Schädel waren besonders auffällig: Sie hatten massive Kiefer, große Backenzähne und mächtige Kaumuskeln, manche sogar einen Knochenkamm auf dem Scheitel, an dem diese Muskeln ansetzten.
+Vor ungefähr 2,7 bis 1,2 Millionen Jahren lebten in Afrika verschiedene Arten der Gattung Paranthropus. Man bezeichnet sie häufig als robuste Australopithecinen. Ihre Schädel fallen auf: Sie hatten massive Kiefer, große Backenzähne und mächtige Kaumuskeln, manche sogar einen Knochenkamm auf dem Scheitel, an dem diese Muskeln ansetzten.
 
-Man vermutet, dass sie auf das Zerkleinern bestimmter harter oder zäher Nahrungsmittel spezialisiert waren. Allerdings war ihre Ernährung vermutlich flexibler, als man früher dachte. Besonders bekannt ist Paranthropus boisei, dessen Schädel wegen seiner extrem kräftigen Kaumuskulatur den Spitznamen „Nussknacker-Mensch“ erhielt. Und jetzt kommt der entscheidende Punkt: Paranthropus lebte zeitweise neben Vertretern der Gattung Homo.
+Man vermutet, dass sie auf das Zerkleinern bestimmter harter oder zäher Nahrungsmittel spezialisiert waren. Allerdings war ihre Ernährung vermutlich flexibler, als man früher dachte. Bekannt ist Paranthropus boisei, dessen Schädel wegen seiner extrem kräftigen Kaumuskulatur den Spitznamen „Nussknacker-Mensch“ erhielt. Und Paranthropus lebte zeitweise neben Vertretern der Gattung Homo.
 
 Wir hatten also nicht eine einzige Linie, die sich langsam zum Menschen entwickelte. Wir hatten verschiedene evolutionäre Wege, die nebeneinander existierten. Einige spezialisierten sich auf bestimmte ökologische Nischen und verschwanden schließlich wieder. Ob Paranthropus direkt von einer bestimmten Australopithecus-Art abstammte, ist nicht abschließend geklärt. Auch seine genaue Verwandtschaft mit den frühen Homo-Arten bleibt offen. Die menschliche Evolution war bereits zu dieser Zeit ein Experimentierfeld mit mehreren möglichen Entwicklungen.
 
@@ -206,9 +202,9 @@ Einige Forscher sehen die anatomischen Unterschiede zu den Australopithecinen al
 
 ### Wer erfand die Steinwerkzeuge?
 
-Lange Zeit glaubte man, dass Homo habilis die ersten Steinwerkzeuge herstellte. Doch dann kam eine Entdeckung, die das Bild veränderte. 2011 wurden in Kenia am Fundplatz Lomekwi Steinwerkzeuge gefunden, die auf ungefähr 3,3 Millionen Jahre datiert wurden. Das ist bemerkenswert, denn sie sind älter als die bisher bekannten Vertreter der Gattung Homo.
+Lange Zeit glaubte man, dass Homo habilis die ersten Steinwerkzeuge herstellte. Doch dann kam eine Entdeckung, die das Bild veränderte. 2011 wurden in Kenia am Fundplatz Lomekwi Steinwerkzeuge gefunden, die auf ungefähr 3,3 Millionen Jahre datiert wurden. Damit sind sie älter als die bisher bekannten Vertreter der Gattung Homo.
 
-Wer hat sie hergestellt? Wir wissen es nicht. Möglicherweise waren es Australopithecinen oder eine andere frühe Menschenaffenart aus unserer Abstammungslinie. Das ist ein schönes Beispiel dafür, wie neue Funde scheinbar gesicherte Zusammenhänge verändern. Die ältesten Steinwerkzeuge sind also nicht automatisch das Werk der ersten Menschen. Auch die Frage, wie eng Werkzeugherstellung und Gehirnentwicklung miteinander zusammenhingen, ist offen. Offenbar gab es keine einfache Ursache-Wirkungs-Beziehung.
+Wer hat sie hergestellt? Wir wissen es nicht. Möglicherweise waren es Australopithecinen oder eine andere frühe Menschenaffenart aus unserer Abstammungslinie. Auch ein jüngerer Fund passt nicht ins alte Bild. Am Fundplatz Nyayanga in Kenia lagen etwa [2,9 Millionen Jahre alte Oldowan-Werkzeuge](https://science.ubc.ca/node/18116), mit denen unter anderem Flusspferde zerlegt wurden. Sie sind also älter als Homo habilis. Bei ihnen fanden sich zwei große Backenzähne von Paranthropus. Ob dieser Vetter des Menschen sie geschlagen hat, lässt sich daraus nicht sicher ableiten. Beides zeigt, wie neue Funde scheinbar gesicherte Zusammenhänge verändern. Die ältesten Steinwerkzeuge sind also nicht automatisch das Werk der ersten Menschen. Auch die Frage, wie eng Werkzeugherstellung und Gehirnentwicklung miteinander zusammenhingen, ist offen. Offenbar gab es keine einfache Ursache-Wirkungs-Beziehung.
 
 ## Homo erectus – der erste Weltreisende
 
@@ -218,19 +214,21 @@ Sein Gehirnvolumen variierte im Laufe der Evolution und lag grob zwischen 600 un
 
 ### Der Aufbruch aus Afrika
 
-Vor ungefähr 1,8 Millionen Jahren finden wir Homo-Fossilien außerhalb Afrikas. Besonders spektakulär sind die Funde von Dmanisi in Georgien. Dort wurden mehrere Schädel und Skelette entdeckt, die ungefähr 1,8 Millionen Jahre alt sind. Sie zeigen eine erstaunliche Vielfalt. Manche Individuen hatten relativ kleine Gehirne, andere deutlich größere. Die Unterschiede sind so ausgeprägt, dass sich die Frage stellt, ob wir es mit einer einzigen Population oder mit mehreren unterschiedlichen Formen zu tun haben.
+Vor ungefähr 1,8 Millionen Jahren finden wir Homo-Fossilien außerhalb Afrikas. Doch Menschen waren wohl schon früher unterwegs. In Shangchen in China liegen [Steinwerkzeuge, die rund 2,1 Millionen Jahre alt sind](https://news-archive.exeter.ac.uk/2018/july/title_669981_en.html). Knochen ihrer Hersteller wurden dort nicht gefunden; wer sie schlug, ist offen.
+
+Spektakulär sind die Funde von Dmanisi in Georgien. Dort wurden mehrere Schädel und Skelette entdeckt, die ungefähr 1,8 Millionen Jahre alt sind. Sie zeigen eine erstaunliche Vielfalt. Manche Individuen hatten relativ kleine Gehirne, andere deutlich größere. Die Unterschiede sind so ausgeprägt, dass sich die Frage stellt, ob wir es mit einer einzigen Population oder mit mehreren unterschiedlichen Formen zu tun haben.
 
 ![Museumsvitrine mit einem fossilen Schädel samt Unterkiefer und einigen Knochen, angeordnet vor dem Umriss eines menschlichen Oberkörpers.](/bilder/menschwerdung-dmanisi.jpg "Schädel D4500 mit dem Unterkiefer D2600 aus Dmanisi, ausgestellt im Georgischen Nationalmuseum: ein kräftiges Gesicht vor einem kleinen Hirnschädel. | Foto: Kober, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dmanisi_hominin_skull_D4500_and_mandible_D2600._National_Museum_of_Georgia.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
-Besonders bekannt ist ein Schädel eines alten Individuums, dem fast alle Zähne fehlten. Trotzdem überlebte es noch eine längere Zeit. Das wird häufig als Hinweis auf soziale Fürsorge interpretiert. Ganz sicher lässt sich daraus aber nicht ableiten, wie die Gruppe tatsächlich mit dem alten Individuum umging. Möglicherweise konnte es auch mit zerkleinerter Nahrung überleben. Dmanisi zeigt uns jedenfalls, dass frühe Menschen bereits erstaunlich früh Afrika verließen. Und sie mussten keineswegs schon über ein riesiges Gehirn oder hochentwickelte Werkzeuge verfügen, um das zu schaffen.
+Bekannt ist ein Schädel eines alten Individuums, dem fast alle Zähne fehlten. Trotzdem überlebte es noch eine längere Zeit. Das wird häufig als Hinweis auf soziale Fürsorge interpretiert. Ganz sicher lässt sich daraus aber nicht ableiten, wie die Gruppe tatsächlich mit dem alten Individuum umging. Möglicherweise konnte es auch mit zerkleinerter Nahrung überleben. Dmanisi zeigt uns jedenfalls, dass frühe Menschen bereits erstaunlich früh Afrika verließen. Und sie mussten keineswegs schon über ein riesiges Gehirn oder hochentwickelte Werkzeuge verfügen, um das zu schaffen.
 
 ### Der rätselhafte Homo erectus
 
-Homo erectus war außerordentlich erfolgreich. In Asien überlebten Populationen dieser Art über einen sehr langen Zeitraum. Die bekannten Funde reichen teilweise bis in die Zeit vor weniger als 150.000 Jahren. Besonders bekannt sind die Funde aus Java und China. Der sogenannte Java-Mensch wurde bereits im 19. Jahrhundert entdeckt. Die Funde aus Zhoukoudian in China wurden als Peking-Mensch berühmt. Die geografische Verbreitung war enorm. Es ist durchaus möglich, dass wir unter dem Namen Homo erectus verschiedene regionale Populationen zusammenfassen, die sich über lange Zeiträume auseinanderentwickelten.
+Homo erectus war außerordentlich erfolgreich. In Asien überlebten Populationen dieser Art über einen sehr langen Zeitraum. Die bekannten Funde reichen teilweise bis in die Zeit vor weniger als 150.000 Jahren. Berühmt sind die Funde aus Java und China. Der sogenannte Java-Mensch wurde bereits im 19. Jahrhundert entdeckt. Die Funde aus Zhoukoudian in China wurden als Peking-Mensch berühmt. Die geografische Verbreitung war enorm. Es ist durchaus möglich, dass wir unter dem Namen Homo erectus verschiedene regionale Populationen zusammenfassen, die sich über lange Zeiträume auseinanderentwickelten.
 
 ### Feuer – die große kulturelle Revolution?
 
-Eine der faszinierendsten Fragen betrifft die Beherrschung des Feuers. Wann begann der Mensch, Feuer gezielt zu kontrollieren? Man muss dabei Verschiedenes auseinanderhalten. Man kann ein Feuer nutzen, das von selbst entstanden ist. Man kann Glut suchen und hüten. Man kann regelmäßig an festen Feuerstellen brennen. Und schließlich kann man Feuer selbst entzünden.
+Eine alte Streitfrage betrifft die Beherrschung des Feuers. Wann begann der Mensch, Feuer gezielt zu kontrollieren? Man muss dabei Verschiedenes auseinanderhalten. Man kann ein Feuer nutzen, das von selbst entstanden ist. Man kann Glut suchen und hüten. Man kann regelmäßig an festen Feuerstellen brennen. Und schließlich kann man Feuer selbst entzünden.
 
 Das sind vier unterschiedliche Entwicklungsstufen. Es gibt Hinweise auf eine mögliche Nutzung von Feuer vor etwa einer Million Jahren. Eindeutigere und wiederholbare Belege für kontrollierte Feuerstellen werden vor allem aus späteren Zeiträumen bekannt. Die Frage, ob Homo erectus bereits regelmäßig Feuer verwendete, ist nicht endgültig geklärt. Aus Barnham in England meldeten Forscher 2025 [Spuren, dass Menschen dort vor rund 400.000 Jahren selbst Feuer machten](https://www.nhm.ac.uk/discover/news/2025/december/earliest-fire-making-dating-back-400-000-years-unearthed-in-suffolk-england.html). Mehr dazu steht in [Feuer und Stein](/artikel/feuer-und-stein/).
 
@@ -240,7 +238,7 @@ Eine Gruppe, die abends gemeinsam um ein Feuer sitzt, hat andere Möglichkeiten 
 
 ### Die Werkzeuge werden raffinierter
 
-Homo erectus wird häufig mit der Acheuléen-Kultur verbunden. Besonders charakteristisch sind die Faustkeile. Das sind beidseitig bearbeitete Steingeräte, die oft eine erstaunlich regelmäßige Form besitzen. Sie sind nicht nur einfache abgeschlagene Steine, sondern Produkte einer planvollen Bearbeitung. Die Acheuléen-Technologie existierte über mehr als eine Million Jahre. Das ist bemerkenswert. Es zeigt, dass sich eine einmal entwickelte Technik über gewaltige Zeiträume halten konnte.
+Homo erectus wird häufig mit der Acheuléen-Kultur verbunden. Ihr Kennzeichen sind die Faustkeile. Das sind beidseitig bearbeitete Steingeräte, die oft eine erstaunlich regelmäßige Form besitzen. Sie sind nicht nur einfache abgeschlagene Steine, sondern Produkte einer planvollen Bearbeitung. Die Acheuléen-Technologie existierte über mehr als eine Million Jahre. Das zeigt, dass sich eine einmal entwickelte Technik über gewaltige Zeiträume halten konnte.
 
 ![Ein ovaler, beidseitig behauener Faustkeil aus hellem Feuerstein vor schwarzem Hintergrund, mit einem alten Sammlungsetikett.](/bilder/menschwerdung-faustkeil.jpg "Faustkeil aus Saint-Acheul in Nordfrankreich, dem Fundort, nach dem das Acheuléen benannt ist. Er wird auf 500.000 bis 300.000 Jahre datiert, stammt also aus einer späten Phase. Wer ihn schlug, ist nicht bekannt. | Foto: Didier Descouens, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Biface_de_St_Acheul_MHNT.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
@@ -252,13 +250,13 @@ Vor etwa einer Million Jahren verändert sich die menschliche Evolution erneut. 
 
 ### Homo antecessor – der frühe Europäer?
 
-In der spanischen Sierra de Atapuerca wurden Fossilien gefunden, die ungefähr 850.000 Jahre alt sind. Sie wurden Homo antecessor zugeordnet. Besonders interessant ist die Gesichtsanatomie. Einige Merkmale wirken überraschend modern, andere sind deutlich ursprünglicher. Die Forscher, die diese Art beschrieben, sahen in ihr eine mögliche frühe Form, die mit der späteren Entwicklung der Neandertaler und des modernen Menschen zusammenhängen könnte. Andere Wissenschaftler sind vorsichtiger. Möglicherweise handelt es sich um eine Seitenlinie, die keine direkten Nachkommen hinterlassen hat.
+In der spanischen Sierra de Atapuerca wurden Fossilien gefunden, die ungefähr 850.000 Jahre alt sind. Sie wurden Homo antecessor zugeordnet. Einige Merkmale des Gesichts wirken überraschend modern, andere sind deutlich ursprünglicher. Die Forscher, die diese Art beschrieben, sahen in ihr eine mögliche frühe Form, die mit der späteren Entwicklung der Neandertaler und des modernen Menschen zusammenhängen könnte. Andere Wissenschaftler sind vorsichtiger. Möglicherweise handelt es sich um eine Seitenlinie, die keine direkten Nachkommen hinterlassen hat.
 
 ### Homo heidelbergensis – der große Stammbaum-Kandidat
 
-Eine weitere wichtige Bezeichnung ist Homo heidelbergensis. Die entsprechenden Fossilien stammen ungefähr aus der Zeit zwischen 700.000 und 200.000 Jahren vor heute, wobei die zeitliche und taxonomische Abgrenzung stark von der jeweiligen Definition abhängt. Besonders bekannt ist der Unterkiefer von Mauer bei Heidelberg, der 1907 entdeckt wurde. Die Vertreter dieser Gruppe hatten ein deutlich größeres Gehirn als Homo erectus. Sie waren körperlich kräftig gebaut und verfügten über eine beachtliche Werkzeugkultur.
+Eine weitere wichtige Bezeichnung ist Homo heidelbergensis. Die entsprechenden Fossilien stammen ungefähr aus der Zeit zwischen 700.000 und 200.000 Jahren vor heute, wobei die zeitliche und taxonomische Abgrenzung stark von der jeweiligen Definition abhängt. Bekannt ist der Unterkiefer von Mauer bei Heidelberg, der 1907 entdeckt wurde. Die Vertreter dieser Gruppe hatten ein deutlich größeres Gehirn als Homo erectus. Sie waren körperlich kräftig gebaut und verfügten über eine beachtliche Werkzeugkultur.
 
-In Europa finden wir beispielsweise beeindruckende Holzspeere aus Schöningen. Lange hielt man sie für 300.000 Jahre alt, eine [Neudatierung von 2025](https://www.york.ac.uk/news-and-events/news/2025/research/age-schoningen-spears/) kommt auf rund 200.000. Diese Funde zeigen, dass damalige Menschen bereits hochentwickelte Jagdtechniken besaßen. Aber was war Homo heidelbergensis eigentlich? Hier wird es schwierig. Traditionell wurde die Art als gemeinsamer Vorfahr von Neandertalern und modernen Menschen betrachtet. Eine europäische Entwicklungslinie führte zu den Neandertalern, eine afrikanische zu Homo sapiens.
+Aber was war Homo heidelbergensis eigentlich? Hier wird es schwierig. Traditionell wurde die Art als gemeinsamer Vorfahr von Neandertalern und modernen Menschen betrachtet. Eine europäische Entwicklungslinie führte zu den Neandertalern, eine afrikanische zu Homo sapiens.
 
 Heute ist diese Darstellung umstritten. Einige Forscher verwenden den Namen Homo heidelbergensis weiterhin für eine weit gefasste Gruppe archaischer Menschen. Andere möchten die europäischen und afrikanischen Fossilien stärker voneinander trennen und verwenden dafür unterschiedliche Artbezeichnungen. Manche sehen in europäischen Fossilien eine frühe Entwicklungslinie der Neandertaler. In Afrika werden unter anderem Homo rhodesiensis und Homo bodoensis als alternative Bezeichnungen diskutiert. Das Problem liegt nicht nur darin, dass Fossilien fehlen. Es liegt auch darin, dass die Evolution selbst keine scharfen Grenzen zwischen Populationen erzeugt.
 
@@ -266,15 +264,15 @@ Eine Art entsteht nicht von einem Tag auf den anderen. Wenn zwei Populationen ü
 
 ## Die Neandertaler – unsere nächsten Verwandten
 
-Jetzt kommen wir zu einer Menschenart, die uns besonders nahe ist. Die Neandertaler lebten vor ungefähr 400.000 bis 40.000 Jahren in Europa und Teilen West- und Zentralasiens. Sie waren keine primitiven, geistig zurückgebliebenen Höhlenmenschen, wie man sie sich früher häufig vorstellte. Ihr Körper war kräftig, gedrungen und hervorragend an kalte Klimabedingungen angepasst. Sie hatten einen mächtigen Brustkorb und kräftige Knochen, kurze Unterarme und Unterschenkel, eine große Nase, ein langes Schädeldach, starke Wülste über den Augen und ein großes Gehirn.
+Die Neandertaler lebten vor ungefähr 400.000 bis 40.000 Jahren in Europa und Teilen West- und Zentralasiens. Sie waren keine primitiven, geistig zurückgebliebenen Höhlenmenschen, wie man sie sich früher häufig vorstellte. Ihr Körper war kräftig, gedrungen und hervorragend an kalte Klimabedingungen angepasst. Sie hatten einen mächtigen Brustkorb und kräftige Knochen, kurze Unterarme und Unterschenkel, eine große Nase, ein langes Schädeldach, starke Wülste über den Augen und ein großes Gehirn.
 
 Das durchschnittliche Gehirnvolumen lag häufig sogar etwas über dem heutiger Menschen. Das bedeutet allerdings nicht, dass Neandertaler intelligenter waren. Die Größe allein sagt wenig über die kognitiven Fähigkeiten aus. Entscheidend sind auch die Organisation und die Nutzung des Gehirns.
 
 ### Was konnten Neandertaler?
 
-Sie waren geschickte Werkzeugmacher. Ihre Steinwerkzeuge werden häufig der sogenannten Moustérien-Kultur zugeordnet. Besonders interessant ist die Levallois-Technik, bei der ein Stein so vorbereitet wird, dass anschließend gezielt eine bestimmte Abschlagform gewonnen werden kann. Das erfordert Planung und eine Vorstellung vom gewünschten Ergebnis.
+Sie waren geschickte Werkzeugmacher. Ihre Steinwerkzeuge werden häufig der sogenannten Moustérien-Kultur zugeordnet. Aufschlussreich ist die Levallois-Technik, bei der ein Stein so vorbereitet wird, dass anschließend gezielt eine bestimmte Abschlagform gewonnen werden kann. Das erfordert Planung und eine Vorstellung vom gewünschten Ergebnis.
 
-Neandertaler jagten große Tiere, verwendeten Speere und kannten vermutlich unterschiedliche Formen der Ressourcennutzung. Sie pflegten offenbar auch verletzte und kranke Gruppenmitglieder. Es gibt Funde, die auf die Nutzung von Pigmenten, Schmuckgegenständen und möglicherweise symbolische Verhaltensweisen hinweisen. Allerdings müssen wir vorsichtig sein. Nicht jeder Gegenstand, der als symbolisch interpretiert wird, muss tatsächlich eine symbolische Bedeutung gehabt haben.
+Neandertaler jagten große Tiere. In Schöningen in Niedersachsen haben sich Holzspeere erhalten. Lange hielt man sie für 300.000 Jahre alt, eine [Neudatierung von 2025](https://www.york.ac.uk/news-and-events/news/2025/research/age-schoningen-spears/) kommt auf rund 200.000. Damit fallen sie in die Zeit der Neandertaler, denen sie nun zugeschrieben werden. Die Neandertaler kannten vermutlich unterschiedliche Formen der Ressourcennutzung. Sie pflegten offenbar auch verletzte und kranke Gruppenmitglieder. Es gibt Funde, die auf die Nutzung von Pigmenten, Schmuckgegenständen und möglicherweise symbolische Verhaltensweisen hinweisen. Allerdings müssen wir vorsichtig sein. Nicht jeder Gegenstand, der als symbolisch interpretiert wird, muss tatsächlich eine symbolische Bedeutung gehabt haben.
 
 ### Begruben Neandertaler ihre Toten?
 
@@ -288,7 +286,9 @@ Auch hier gibt es keine direkte Antwort. Ihre Anatomie, insbesondere das Zungenb
 
 2008 wurde in der Denisova-Höhle im Altai-Gebirge in Sibirien ein kleiner Fingerknochen entdeckt. Zunächst schien der Fund nicht besonders spektakulär. Doch die DNA-Analyse brachte eine Überraschung. Der Knochen stammte von einem Menschen, der weder ein moderner Mensch noch ein Neandertaler war. Die Wissenschaftler hatten eine bislang unbekannte Menschengruppe entdeckt. Sie wurde nach der Fundstelle Denisovaner genannt. Das war eine Sensation, denn die Entdeckung gelang zunächst nicht durch die klassische Fossilanatomie, sondern durch die Genetik.
 
-Später kamen weitere Funde hinzu, darunter Zähne und ein Unterkiefer aus Tibet. Die Denisovaner waren offenbar geografisch weit verbreitet. Ihre genetischen Spuren finden sich bei heutigen Menschen in Teilen Asiens und Ozeaniens. Besonders interessant ist, dass verschiedene heutige Populationen offenbar DNA von unterschiedlichen Denisovaner-Gruppen geerbt haben. Eine Forschungsübersicht von 2024 beschreibt Hinweise auf mindestens drei unterschiedliche Vermischungsereignisse zwischen Denisovaner-Populationen und modernen Menschen. Das bedeutet: Auch die Denisovaner waren keine einheitliche Population.
+Später kamen weitere Funde hinzu, darunter Zähne und ein Unterkiefer aus Tibet. Ein Gesicht erhielten die Denisovaner 2025. Damals wurde ein fast vollständiger Schädel aus dem chinesischen Harbin [anhand von Eiweißen und Erbgut den Denisovanern zugeordnet](https://www.eurekalert.org/news-releases/1087905). Er ist mindestens 146.000 Jahre alt. Schon zuvor hatte man ihn als eigene Art beschrieben, als Homo longi; wie dieser Name zu den Denisovanern passt, wird noch geklärt.
+
+Die Denisovaner waren offenbar geografisch weit verbreitet. Ihre genetischen Spuren finden sich bei heutigen Menschen in Teilen Asiens und Ozeaniens. Verschiedene heutige Populationen haben offenbar DNA von unterschiedlichen Denisovaner-Gruppen geerbt. Eine Forschungsübersicht von 2024 beschreibt Hinweise auf mindestens drei unterschiedliche Vermischungsereignisse zwischen Denisovaner-Populationen und modernen Menschen. Das bedeutet: Auch die Denisovaner waren keine einheitliche Population.
 
 ### Die Vermischung der Menschenarten
 
@@ -296,9 +296,17 @@ Hier verändert sich unser Bild der menschlichen Evolution grundlegend. Früher 
 
 Die ersten drei Aussagen beschreiben grob die geografischen Entwicklungsschwerpunkte. Die letzte Aussage ist jedoch unvollständig. Denn die verschiedenen Gruppen trafen aufeinander und zeugten gemeinsame Nachkommen. Das wissen wir heute aus der Analyse des Erbguts. Menschen außerhalb Afrikas tragen im Durchschnitt ungefähr zwei Prozent Neandertaler-DNA in ihrem Genom. Bei manchen Populationen in Ozeanien und Teilen Südostasiens kommt zusätzlich ein deutlich höherer Anteil Denisovaner-Abstammung hinzu. Das bedeutet, dass unsere eigene Abstammungsgeschichte auch Teile der Geschichte anderer Menschenarten enthält. Wir sind nicht einfach die letzten Überlebenden eines evolutionären Wettbewerbs. Wir sind zum Teil auch deren Nachkommen.
 
+## Kleine Menschen auf Inseln und in Höhlen
+
+Im Jahr 2003 stieß ein indonesisch-australisches Team in der Höhle Liang Bua auf der Insel Flores auf das Skelett einer Frau, die nur gut einen Meter groß war. Ihr Gehirn hatte etwa ein Drittel der Größe des unseren. In derselben Höhle lagen auch Steinwerkzeuge und Spuren der Jagd auf Stegodonten, Verwandte der Elefanten. Die neue Art erhielt den Namen [Homo floresiensis](https://humanorigins.si.edu/evidence/human-fossils/species/homo-floresiensis). Ihre Knochen sind etwa 100.000 bis 50.000 Jahre alt.
+
+Auch auf der philippinischen Insel Luzon lebte offenbar eine eigene Art. Aus der Callao-Höhle stammen Zähne und wenige Knochen von [Homo luzonensis](https://www.cnrs.fr/en/node/3752), mit einer ungewöhnlichen Mischung von Merkmalen. Anfangs datierte man sie auf 50.000 bis 67.000 Jahre. Eine [Neubewertung von 2023](https://doi.org/10.1016/j.quascirev.2023.108379) kommt auf mindestens rund 134.000 Jahre. Das Material ist spärlich, und manche Forscher halten die neue Art für voreilig.
+
+In Südafrika schließlich bargen Forscher aus den engen Kammern des Höhlensystems Rising Star mehr als 1.500 Fossilstücke. Sie gehören zu [Homo naledi](https://humanorigins.si.edu/evidence/human-fossils/species/homo-naledi), einer Art, die vor 335.000 bis 236.000 Jahren lebte. Damals gab es in Afrika wohl schon frühe Vertreter unserer eigenen Art. Kaum etwas zeigt den verzweigten Busch so deutlich wie diese drei.
+
 ## Homo sapiens – die Entstehung unserer eigenen Art
 
-Vor ungefähr 300.000 Jahren tauchen in Afrika Fossilien auf, die bereits Homo sapiens zugeordnet werden. Besonders wichtig sind die Funde von Jebel Irhoud in Marokko. Sie sind ungefähr 300.000 Jahre alt und zeigen eine Kombination moderner und ursprünglicher Merkmale. Das Gesicht wirkt bereits erstaunlich modern. Der Hirnschädel dagegen besitzt noch nicht vollständig die typische rundliche Form des heutigen Menschen. Das ist eine wichtige Beobachtung: Die charakteristischen Merkmale unserer Art entwickelten sich nicht gleichzeitig.
+Vor ungefähr 300.000 Jahren tauchen in Afrika Fossilien auf, die bereits Homo sapiens zugeordnet werden. Wichtig sind vor allem die Funde von Jebel Irhoud in Marokko. Sie sind ungefähr 300.000 Jahre alt und zeigen eine Kombination moderner und ursprünglicher Merkmale. Das Gesicht wirkt bereits erstaunlich modern. Der Hirnschädel dagegen besitzt noch nicht vollständig die typische rundliche Form des heutigen Menschen. Das ist eine wichtige Beobachtung: Die charakteristischen Merkmale unserer Art entwickelten sich nicht gleichzeitig.
 
 ![Abguss eines Schädels mit flachem, langgestrecktem Hirnschädel, kräftigen Überaugenwülsten und einem breiten Gesicht.](/bilder/menschwerdung-jebel-irhoud.jpg "Abguss des Schädels Jebel Irhoud 1 aus Marokko im National Museum of Natural History in Washington. Der Hirnschädel ist noch nicht so rund wie bei heutigen Menschen. | Foto: Jonathan Chen, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jebel_Irhoud-1_NMNH.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
@@ -306,79 +314,49 @@ Homo sapiens entstand nicht in einem einzigen evolutionären Augenblick. Die mod
 
 ### Wo entstand der moderne Mensch?
 
-Früher war die Vorstellung einer relativ klar abgegrenzten Entstehung in Ostafrika weit verbreitet. Die Vorstellung eines einzigen Ursprungsortes wird inzwischen zunehmend hinterfragt. Es gibt mehrere konkurrierende Modelle.
+Früher galt eine klar abgegrenzte Entstehung in Ostafrika vielen als ausgemacht. Inzwischen stehen sich vor allem zwei Vorstellungen gegenüber.
 
-### Modell 1: Der afrikanische Ursprung mit einer weitgehend zusammenhängenden Population
+Nach der einen entstand unsere Art in einer einzigen Region Afrikas, aus einer weitgehend zusammenhängenden Bevölkerung, die sich anatomisch und genetisch veränderte und sich von dort ausbreitete. Nach der anderen, oft pan-afrikanisch genannt, gab es keine solche Geburtsstätte. Verschiedene Gruppen lebten in verschiedenen Teilen des Kontinents, waren zeitweise getrennt, trafen wieder aufeinander und tauschten Gene aus. Unsere Merkmale wären demnach in einem Netzwerk zusammengekommen.
 
-Nach dieser Auffassung entstand Homo sapiens in Afrika aus einer Population, die sich im Laufe der Zeit anatomisch und genetisch veränderte. Die spätere Ausbreitung erfolgte von dort aus.
+Die Verbindung von Fossilien, Genetik und Archäologie stützt zunehmend die zweite, vielschichtigere Geschichte. Entschieden ist der Streit nicht.
 
-### Modell 2: Der pan-afrikanische Ursprung
+### Ein umstrittener Zeuge: Florisbad
 
-Dieses Modell geht davon aus, dass sich verschiedene Populationen in unterschiedlichen Regionen Afrikas entwickelten. Sie waren zeitweise voneinander getrennt, hatten aber immer wieder Kontakt und tauschten Gene aus. Im Laufe langer Zeiträume entstand daraus die genetische und anatomische Vielfalt, die schließlich Homo sapiens ausmacht.
-
-### Modell 3: Ein Netzwerk miteinander verbundener Populationen
-
-Eine noch differenziertere Vorstellung betrachtet die afrikanischen Populationen als ein Netzwerk, das sich über sehr lange Zeiträume veränderte. Es gab Phasen der Trennung, Wanderungen, Vermischungen und erneute Isolation. Es wäre demnach falsch, einen einzigen Ort oder eine einzige Ausgangspopulation als Geburtsstätte des modernen Menschen zu bezeichnen. Diese Modelle unterscheiden sich in ihren Details, schließen sich aber nicht in jeder Hinsicht gegenseitig aus. Die Vorstellung einer komplexen afrikanischen Entstehungsgeschichte wird durch die Kombination von Fossilien, Genetik und archäologischen Funden zunehmend gestützt.
-
-### Ein bemerkenswerter Fund: Florisbad
-
-In Südafrika wurde ein ungefähr 260.000 Jahre alter Schädel entdeckt, der ebenfalls eine Mischung unterschiedlicher Merkmale aufweist. Er zeigt, dass die frühe Entwicklung des modernen Menschen geografisch nicht auf eine einzige Region beschränkt gewesen sein muss. Zusammen mit Jebel Irhoud und anderen afrikanischen Fundstellen ergibt sich ein Bild, das viel komplizierter ist als die frühere Vorstellung einer einzigen Wiege der Menschheit.
+Für die vielschichtige Geschichte wird oft ein Schädelbruchstück aus Florisbad in Südafrika angeführt. Es vereint ältere und jüngere Merkmale und wird meist auf rund 260.000 Jahre datiert. Doch dieses Alter stammt von einem Zahn. Zwei Forscher haben 2023 [bezweifelt, dass Zahn und Schädel zusammengehören](https://www.schweizerbart.de//papers/homo/detail/74/102793/Revisiting_the_age_of_the_Florisbad_hominin_material). Damit sei Homo sapiens im südlichen Afrika zu dieser Zeit nicht belegt. Auch welcher Art der Schädel angehört, ist strittig: Manche zählen ihn zu Homo sapiens, andere zu Homo heidelbergensis oder zu einer eigenen Art.
 
 ## Die große Auswanderung – Homo sapiens verlässt Afrika
 
-Unsere Art existierte bereits seit mehreren Hunderttausend Jahren in Afrika, bevor sie sich dauerhaft über andere Kontinente ausbreitete. Allerdings gab es vermutlich mehrere Auswanderungsbewegungen. Fossilien und archäologische Spuren zeigen, dass moderne Menschen bereits vor etwa 180.000 bis 120.000 Jahren zumindest zeitweise außerhalb Afrikas lebten. Besonders wichtig sind Funde aus dem Nahen Osten. Die große Ausbreitung, aus der die meisten heutigen Populationen außerhalb Afrikas hervorgingen, erfolgte wahrscheinlich vor etwa 70.000 bis 60.000 Jahren. Auch diese Datierung ist nicht als exakter Zeitpunkt zu verstehen. Es gab vermutlich mehrere Wanderungsbewegungen, von denen manche keine dauerhaften Nachkommen hinterließen.
+Unsere Art existierte bereits seit mehreren Hunderttausend Jahren in Afrika, bevor sie sich dauerhaft über andere Kontinente ausbreitete. Allerdings gab es vermutlich mehrere Auswanderungsbewegungen. Fossilien und archäologische Spuren zeigen, dass moderne Menschen bereits vor etwa 180.000 bis 120.000 Jahren zumindest zeitweise außerhalb Afrikas lebten. Wichtig sind Funde aus dem Nahen Osten. Die große Ausbreitung, aus der die meisten heutigen Populationen außerhalb Afrikas hervorgingen, erfolgte wahrscheinlich vor etwa 70.000 bis 60.000 Jahren. Erbgut aus Knochen, die in Ranis in Thüringen gefunden wurden, grenzt das neuerdings ein. Die Vermischung mit den Neandertalern, deren Spur alle heutigen Menschen außerhalb Afrikas tragen, geschah demnach [erst vor etwa 45.000 bis 49.000 Jahren](https://www.mpg.de/23820703/oldest-modern-human-genomes-sequenced). Menschen, deren Reste außerhalb Afrikas älter als 50.000 Jahre sind, gehörten also nicht zu dieser gemeinsamen Ausgangsbevölkerung.
 
 ### Die Begegnung mit den Neandertalern
 
 Als Homo sapiens in den Nahen Osten und später nach Europa gelangte, traf er auf Neandertaler. Diese Begegnung war kein kurzes historisches Ereignis. Die beiden Menschenarten lebten über längere Zeiträume in teilweise denselben Regionen. Sie konkurrierten möglicherweise um Nahrung und Lebensräume. Aber sie vermischten sich auch.
 
-Einige der Begegnungen müssen zu gemeinsamen Nachkommen geführt haben, denn wir finden heute Neandertaler-DNA in unserem Erbgut. Das ist eine bemerkenswerte Wendung der Geschichte. Wir haben lange nach dem Moment gesucht, an dem der moderne Mensch den Neandertaler verdrängte. Vielleicht ist die Frage falsch gestellt. Es gab vermutlich Konkurrenz, Verdrängung, klimatische Veränderungen, kleine Populationen und genetische Vermischung. Welche Bedeutung jeder einzelne Faktor hatte, ist bis heute umstritten.
+Einige der Begegnungen müssen zu gemeinsamen Nachkommen geführt haben, denn wir finden heute Neandertaler-DNA in unserem Erbgut. Wir haben lange nach dem Moment gesucht, an dem der moderne Mensch den Neandertaler verdrängte. Vielleicht ist die Frage falsch gestellt. Es gab vermutlich Konkurrenz, Verdrängung, klimatische Veränderungen, kleine Populationen und genetische Vermischung. Welche Bedeutung jeder einzelne Faktor hatte, ist bis heute umstritten.
 
 ### Die Besiedlung der Welt
 
-Von Afrika aus verbreitete sich Homo sapiens schließlich über die ganze Welt. Einige wichtige Stationen:
+Von Afrika aus verbreitete sich Homo sapiens schließlich über die ganze Welt. Den Nahen Osten erreichte unsere Art vor mehr als 100.000 Jahren, Süd- und Südostasien vor etwa 60.000 bis 50.000 Jahren. Nach Australien und Neuguinea, die damals eine Landmasse bildeten, kam sie vor etwa 65.000 bis 50.000 Jahren, nach Europa vor etwa 50.000 bis 45.000 Jahren. In Nordostasien war sie spätestens vor 30.000 Jahren, in Amerika vor mindestens 20.000 Jahren, vielleicht schon früher.
 
-Den Nahen Osten erreichte unsere Art vor mehr als 100.000 Jahren, Süd- und Südostasien vor etwa 60.000 bis 50.000 Jahren. Nach Australien und Neuguinea, die damals eine Landmasse bildeten, kam sie vor etwa 65.000 bis 50.000 Jahren, nach Europa vor etwa 50.000 bis 45.000 Jahren. In Nordostasien war sie spätestens vor 30.000 Jahren, in Amerika vor mindestens 20.000 Jahren, vielleicht schon früher.
-
-Die Zeitangaben sind Näherungswerte und teilweise umstritten. Besonders die Besiedlung Amerikas ist ein interessantes Forschungsfeld. Lange ging man davon aus, dass Menschen erst relativ spät über eine eisfreie Passage zwischen den nordamerikanischen Eisschilden nach Süden gelangten. Heute sprechen archäologische Befunde dafür, dass Menschen möglicherweise schon vor der vollständigen Öffnung dieser Passage auf dem amerikanischen Kontinent waren. Wahrscheinlich spielten Küstenrouten eine wichtige Rolle. Die Ausbreitung des Menschen war also keineswegs ein geradliniger Marsch über die Kontinente.
+Die Zeitangaben sind Näherungswerte. Besonders das frühe Datum für Australien ist umstritten: Es passt schlecht dazu, dass auch die Menschen dort die erst später erworbenen Neandertaler-Gene tragen. Entweder kamen sie später, oder die ersten Ankömmlinge haben in heutigen Menschen kaum Spuren hinterlassen. Auch über die Besiedlung Amerikas wird gestritten. Lange ging man davon aus, dass Menschen erst relativ spät über eine eisfreie Passage zwischen den nordamerikanischen Eisschilden nach Süden gelangten. Heute sprechen archäologische Befunde dafür, dass Menschen möglicherweise schon vor der vollständigen Öffnung dieser Passage auf dem amerikanischen Kontinent waren. Wahrscheinlich spielten Küstenrouten eine wichtige Rolle. Die Ausbreitung des Menschen war also keineswegs ein geradliniger Marsch über die Kontinente.
 
 ## Warum überlebte Homo sapiens?
 
-Vor ungefähr 40.000 Jahren verschwinden die Neandertaler aus dem Fossilbericht. Auch die Denisovaner verschwinden irgendwann als eigenständige Populationen. In Asien und Europa gab es noch andere Menschenformen, über deren genaues Verschwinden wir teilweise wenig wissen. Warum blieb Homo sapiens übrig? Das ist eine der großen Fragen der Paläoanthropologie. Die populäre Antwort lautet häufig: Weil der moderne Mensch intelligenter war. Das ist möglicherweise ein Teil der Erklärung, aber als Gesamtantwort zu einfach. Es gibt mehrere Hypothesen.
+Vor ungefähr 40.000 Jahren verschwinden die Neandertaler aus dem Fossilbericht. Auch die Denisovaner verschwinden irgendwann als eigenständige Populationen. Auch die kleinen Menschen von Flores und Luzon gibt es nicht mehr, und über ihr Ende wissen wir wenig. Warum blieb Homo sapiens übrig? Die populäre Antwort lautet häufig: Weil der moderne Mensch intelligenter war. Das ist möglicherweise ein Teil der Erklärung, aber als Gesamtantwort zu einfach. Vielleicht lag der Vorsprung in größeren sozialen Netzwerken. Gruppen, die über weite Entfernungen Verbindung hielten, konnten Wissen austauschen und in schlechten Jahren teilen. Waren die Gruppen zudem zahlreicher, traf sie ein Unglück weniger hart, denn kleine, isolierte Bevölkerungen leiden besonders unter Umweltwandel, Krankheiten und genetischer Verarmung.
 
-**1. Größere soziale Netzwerke**
+Denkbar ist auch, dass Homo sapiens eine größere Vielfalt an Nahrung nutzte und schneller neue Werkzeuge und Jagdtechniken entwickelte. Dazu kam das Klima. Die Eiszeit veränderte die Lebensräume gewaltig, und Neandertaler und andere Arten waren möglicherweise stärker an bestimmte Bedingungen gebunden.
 
-Homo sapiens könnte über größere soziale Netzwerke verfügt haben. Gruppen konnten möglicherweise über weite Entfernungen miteinander kommunizieren, Informationen austauschen und Ressourcen teilen. Das wäre gerade in Zeiten klimatischer Veränderungen ein erheblicher Vorteil gewesen.
-
-**2. Flexiblere Ernährung**
-
-Vielleicht konnte Homo sapiens eine größere Vielfalt an Nahrungsquellen nutzen und sich schneller auf neue Umweltbedingungen einstellen.
-
-**3. Technologische Innovation**
-
-Möglicherweise entwickelte unsere Art schneller neue Werkzeuge, Jagdtechniken und Methoden der Nahrungsbeschaffung.
-
-**4. Demografische Vorteile**
-
-Vielleicht waren die Populationen von Homo sapiens schlicht größer und besser miteinander vernetzt. Kleine, isolierte Populationen sind besonders anfällig für Umweltveränderungen, Krankheiten und genetische Verarmung.
-
-**5. Klimatische Veränderungen**
-
-Die Eiszeit brachte gewaltige Veränderungen der Lebensräume mit sich. Neandertaler und andere Menschenarten waren möglicherweise stärker von bestimmten ökologischen Bedingungen abhängig.
-
-**6. Vermischung und Assimilation**
-
-Ein Teil der anderen Menschenarten könnte nicht einfach ausgestorben sein, sondern in den Populationen des Homo sapiens aufgegangen sein. Gerade diese letzte Möglichkeit ist wichtig. Die Geschichte war möglicherweise weniger eine vollständige Auslöschung als ein komplexer Prozess aus Konkurrenz, Vermischung und dem Verschwinden eigenständiger Populationen. Wir wissen bis heute nicht, wie groß die jeweiligen Beiträge dieser Faktoren waren.
+Schließlich sind nicht alle anderen einfach ausgestorben. Ein Teil könnte in den Gruppen des Homo sapiens aufgegangen sein. Die Geschichte war dann weniger eine Auslöschung als ein langes Ineinander aus Konkurrenz, Vermischung und Verschwinden. Wie viel jeder dieser Gründe beitrug, wissen wir bis heute nicht.
 
 ## Die kulturelle Entwicklung – wann wurde der Mensch wirklich modern?
 
-Jetzt kommen wir zu einer Frage, die über die reine Anatomie hinausgeht. Wann wurde aus dem anatomisch modernen Menschen auch der Mensch, den wir im kulturellen und geistigen Sinne als modern bezeichnen? Wann begann er, Bilder zu malen, Musik zu machen, Schmuck zu tragen, Geschichten zu erzählen und sich eine Welt vorzustellen, die über das unmittelbar Sichtbare hinausgeht? Früher stellte man sich vor, dass es vor ungefähr 40.000 Jahren eine regelrechte kulturelle Revolution gegeben habe.
+Die Anatomie ist nur ein Teil der Geschichte. Wann wurde aus dem anatomisch modernen Menschen auch der Mensch, den wir im kulturellen und geistigen Sinne als modern bezeichnen? Wann begann er, Bilder zu malen, Musik zu machen, Schmuck zu tragen, Geschichten zu erzählen und sich eine Welt vorzustellen, die über das unmittelbar Sichtbare hinausgeht? Früher stellte man sich vor, dass es vor ungefähr 40.000 Jahren eine regelrechte kulturelle Revolution gegeben habe.
 
 Man sprach von einer „kognitiven Revolution“. Der moderne Mensch habe plötzlich eine neue geistige Fähigkeit entwickelt und sei dadurch den Neandertalern überlegen gewesen. Diese Vorstellung ist heute erheblich umstritten.
 
 ### Die ersten Hinweise auf symbolisches Denken
 
-Bereits vor mehr als 100.000 Jahren finden wir in Afrika Hinweise auf die Verwendung von Pigmenten und möglicherweise auf symbolisches Verhalten. Besonders bekannt ist die Fundstelle Blombos Cave in Südafrika. Dort wurden bearbeitete Ockerstücke gefunden, darunter Stücke mit eingeritzten geometrischen Mustern. Solche Funde sind interessant, weil sie zeigen, dass Menschen schon lange vor der Besiedlung Europas durch Homo sapiens Gegenstände bearbeiteten, die möglicherweise eine symbolische Bedeutung hatten. Aber was bedeuteten diese Zeichen? Waren es Schmuck, Markierungen, Erinnerungszeichen oder etwas ganz anderes? Das können wir nicht wissen.
+Bereits vor mehr als 100.000 Jahren finden wir in Afrika Hinweise auf die Verwendung von Pigmenten und möglicherweise auf symbolisches Verhalten. Bekannt ist die Fundstelle Blombos Cave in Südafrika. Dort wurden bearbeitete Ockerstücke gefunden, darunter Stücke mit eingeritzten geometrischen Mustern. Solche Funde zeigen, dass Menschen schon lange vor der Besiedlung Europas durch Homo sapiens Gegenstände bearbeiteten, die möglicherweise eine symbolische Bedeutung hatten. Aber was bedeuteten diese Zeichen? Waren es Schmuck, Markierungen, Erinnerungszeichen oder etwas ganz anderes? Das können wir nicht wissen.
 
 ### Die Kunst in den Höhlen Europas
 
@@ -386,7 +364,7 @@ Ein Handumriss auf der indonesischen Insel Muna ist nach einer [2026 veröffentl
 
 ### Musik und die Geburt der Kunst
 
-In der Schwäbischen Alb wurden mehrere der ältesten bekannten Musikinstrumente entdeckt. Besonders berühmt ist die Flöte aus dem Geißenklösterle. Sie ist ungefähr 40.000 Jahre alt. Auch die Venusfigurinen dieser Zeit sind bemerkenswert. Die Venus vom Hohle Fels, eine kleine Elfenbeinfigur aus Süddeutschland, ist ungefähr 40.000 Jahre alt und gehört zu den ältesten bekannten figürlichen Darstellungen des Menschen.
+In der Schwäbischen Alb wurden mehrere der ältesten bekannten Musikinstrumente entdeckt. Berühmt ist die Flöte aus dem Geißenklösterle. Sie ist ungefähr 40.000 Jahre alt. Aus derselben Zeit stammen kleine Venusfiguren. Die Venus vom Hohle Fels, eine kleine Elfenbeinfigur aus Süddeutschland, ist ungefähr 40.000 Jahre alt und gehört zu den ältesten bekannten figürlichen Darstellungen des Menschen.
 
 ![Kleine Frauenfigur aus Elfenbein mit großen Brüsten, breiten Hüften und winzigem Kopfansatz.](/bilder/menschwerdung-venus-hohle-fels.jpg "Die Venus vom Hohle Fels, ausgestellt im Urgeschichtlichen Museum Blaubeuren. Anstelle eines Kopfes hat sie eine kleine Öse; wozu die Figur diente, ist unbekannt. | Foto: Catatine, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venus_of_Hohle_Fels_URMU.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
@@ -412,53 +390,13 @@ Warum also dieser Wandel? Es gibt verschiedene Erklärungsansätze. Vielleicht f
 
 Mit der Landwirtschaft entstanden dauerhafte Siedlungen. Aus kleinen Dörfern wurden größere Gemeinschaften. Die Bevölkerung wuchs. Es entstanden Eigentum, Vorratshaltung, spezialisierte Berufe und neue soziale Hierarchien. Schließlich entwickelten sich Städte, Staaten, Schrift und organisierte Religionen. Damit begann ein völlig neues Kapitel der Menschheitsgeschichte. Ein Kapitel, das uns über die ersten Hochkulturen in Mesopotamien und Ägypten schließlich bis in die Gegenwart führt.
 
-## Was wir heute noch nicht wissen – die großen offenen Fragen
+## Was bleibt
 
-Wenn wir die gesamte Entwicklung betrachten, fällt etwas auf: Je weiter wir in die Vergangenheit zurückgehen, desto schwieriger wird es, eine eindeutige Geschichte zu erzählen. Aber auch die jüngeren Abschnitte enthalten noch erhebliche Unsicherheiten. Sieben offene Fragen stechen heraus.
+Vieles ist noch offen. Kein Fossil lässt sich zweifelsfrei als gemeinsamer Vorfahr von Mensch und Schimpanse ausweisen. Warum der aufrechte Gang sich durchsetzte, wer die ersten Werkzeuge schlug, wann die Sprache entstand und wie ähnlich Neandertaler und Denisovaner uns im Denken waren, weiß niemand sicher.
 
-**Wer war der gemeinsame Vorfahr von Mensch und Schimpanse?** Wir besitzen bislang kein Fossil, das sich zweifelsfrei als dieser gemeinsame Vorfahr identifizieren lässt. War er ein baumbewohnender Menschenaffe? Wie bewegte er sich? Und welche seiner Eigenschaften gingen in die beiden Entwicklungslinien ein?
+Einiges steht dennoch fest genug. Unsere Vorfahren gingen aufrecht, lange bevor ihr Gehirn groß wurde. Ihre Entwicklung verlief nicht in einer Linie: Immer wieder lebten verschiedene Arten zur selben Zeit, und viele von ihnen waren nicht unsere Vorfahren. Die Smithsonian Institution rechnet mit [ungefähr 15 bis 20 früheren Menschenarten](https://humanorigins.si.edu/education/introduction-human-evolution), über deren Abgrenzung und Verwandtschaft gestritten wird. Unsere eigene entstand in Afrika, wohl nicht an einem einzigen Ort. Und sie ging nicht allein durch ihre Geschichte: Im Erbgut vieler heutiger Menschen leben Neandertaler und Denisovaner fort.
 
-**Warum entwickelte sich der aufrechte Gang?** War es die Veränderung des Lebensraums, das Tragen von Nahrung, die Thermoregulation oder eine Kombination verschiedener Faktoren? Welche Erklärung beschreibt den entscheidenden evolutionären Vorteil?
-
-**Wer waren die ersten Werkzeugmacher?** Die Werkzeuge von Lomekwi sind 3,3 Millionen Jahre alt. Ihre Hersteller kennen wir nicht. Wann begann die gezielte und systematische Werkzeugherstellung?
-
-**Wann entstand die Sprache?** Wir können Fossilien und Gene untersuchen, aber Sprache hinterlässt kaum direkte Spuren. Hatten Neandertaler eine Sprache? Wie weit reichen ihre Ursprünge zurück? Wann entwickelte sich komplexe Grammatik?
-
-**Was unterscheidet unser Denken von dem anderer Menschenarten?** Waren Neandertaler und Denisovaner kognitiv weitgehend mit uns vergleichbar? Oder gab es wesentliche Unterschiede in Kreativität, Planung und sozialem Verhalten? Die bisherigen Befunde erlauben keine einfache Antwort.
-
-**Wie entstand Homo sapiens in Afrika?** War es eine zusammenhängende Population oder ein Netzwerk verschiedener Populationen, die sich immer wieder vermischten? Welche Regionen Afrikas spielten welche Rolle?
-
-**Warum verschwanden die anderen Menschenarten?** Waren Klima, Konkurrenz, Demografie und Krankheiten entscheidend? Welche Rolle spielte die Vermischung mit Homo sapiens? Und wie viel wissen wir überhaupt über die letzten Populationen der Denisovaner?
-
-## Der Stammbaum – eine vereinfachte Übersicht
-
-Zum Einordnen hilft ein grober Überblick. Er ist ausdrücklich kein gesicherter Stammbaum, sondern zeigt nur, wer ungefähr wann lebte.
-
-Am Anfang stehen vor rund sieben Millionen Jahren Sahelanthropus und eine Million Jahre später Orrorin, dann Ardipithecus bis vor 4,4 Millionen Jahren. Die Australopithecinen lebten vor etwa 4,2 bis 2 Millionen Jahren, die kräftigen Paranthropus-Arten vor 2,7 bis 1,2 Millionen. Die ersten Vertreter der Gattung Homo tauchen vor 2,8 Millionen Jahren auf, Homo habilis vor 2,4 bis 1,4 Millionen, Homo erectus ab 1,9 Millionen Jahren.
-
-Später folgen Homo antecessor vor etwa 850.000 Jahren und, weit gefasst, Homo heidelbergensis vor 700.000 bis 200.000 Jahren. Die Neandertaler lebten vor rund 400.000 bis 40.000 Jahren, die Denisovaner mindestens vor 200.000 bis 50.000 Jahren. Unsere eigene Art gibt es seit etwa 300.000 Jahren.
-
-Die zeitlichen Überschneidungen sind kein Fehler. Sie sind geradezu das zentrale Merkmal unserer Evolutionsgeschichte. Die Smithsonian Institution schätzt, dass heute ungefähr 15 bis 20 ausgestorbene Menschenarten wissenschaftlich unterschieden werden. Ihre genaue Anzahl und ihre Verwandtschaftsverhältnisse bleiben Gegenstand der Forschung.
-
-## Was bleibt von der Geschichte der Menschwerdung?
-
-Wenn ich aus den vergangenen sieben Millionen Jahren fünf Erkenntnisse herausgreifen sollte, wären es diese.
-
-**Erstens:** Der Mensch wurde nicht zuerst intelligent und ging dann aufrecht. Der aufrechte Gang entstand sehr viel früher als das große menschliche Gehirn.
-
-**Zweitens:** Die menschliche Evolution verlief nicht linear. Es gab zahlreiche unterschiedliche Menschenarten, die nebeneinander lebten. Viele waren keine direkten Vorfahren unserer Art.
-
-**Drittens:** Die Entwicklung unserer geistigen Fähigkeiten war ein langer Prozess. Werkzeuggebrauch, Sprache, soziale Intelligenz, Symbolik und Kunst entwickelten sich nicht gleichzeitig und möglicherweise auch nicht ausschließlich in unserer eigenen Art.
-
-**Viertens:** Homo sapiens entstand in Afrika, aber wahrscheinlich nicht an einem einzigen, eindeutig bestimmbaren Ort. Die Entstehung unserer Art könnte das Ergebnis einer langen Geschichte miteinander verbundener Populationen gewesen sein.
-
-**Fünftens:** Wir sind nicht die vollständig getrennten Nachkommen einer einzigen evolutionären Linie. Unser Erbgut enthält Spuren anderer Menschenarten. Die Geschichte der Menschheit ist auch eine Geschichte der Begegnungen und Vermischungen. Vielleicht ist das die bemerkenswerteste Erkenntnis überhaupt.
-
-Über Millionen Jahre hinweg gab es auf diesem Planeten eine Vielzahl unterschiedlicher Wesen, die wir heute als Menschen bezeichnen würden. Sie gingen aufrecht, jagten, sammelten, bauten Werkzeuge, pflegten ihre Verletzten und entwickelten eigene Formen des Zusammenlebens. Manche lebten in Afrika, andere in Europa und Asien. Einige begegneten sich, andere blieben voneinander getrennt. Einige verschwanden vollständig, andere hinterließen Spuren in unserem Erbgut.
-
-Heute ist nur noch eine dieser Menschenarten übrig. Wir nennen sie Homo sapiens. Und wenn wir uns fragen, was den modernen Menschen eigentlich ausmacht, sollten wir nicht nur auf sein Gehirn, seine Sprache oder seine technischen Fähigkeiten schauen. Vielleicht ist es gerade diese besondere Verbindung aus biologischer Anpassungsfähigkeit, sozialer Zusammenarbeit, kulturellem Gedächtnis und der Fähigkeit, Wissen über Generationen hinweg weiterzugeben. Damit haben wir eine Geschichte hinter uns, die sieben Millionen Jahre umfasst – und deren wichtigste Kapitel wir möglicherweise noch gar nicht kennen.
-
-**Ein letzter Gedanke:** Gerade die offene, nicht abgeschlossene Geschichte macht dieses Thema so spannend. Ein neuer Knochenfund, eine DNA-Analyse oder eine verbesserte Datierung kann unser Bild an entscheidenden Stellen verändern. Wir sollten deshalb zwischen gesicherten Erkenntnissen, plausiblen Rekonstruktionen und wissenschaftlichen Hypothesen unterscheiden, statt aus ihnen eine allzu glatte Erzählung zu machen.
+Heute ist nur eine Menschenart übrig. Was sie ausmacht, liegt vielleicht weniger in einer einzelnen Fähigkeit als in der Verbindung von Anpassungsfähigkeit, Zusammenarbeit und der Gabe, Wissen über Generationen weiterzugeben. Ein neuer Knochen, eine DNA-Analyse oder eine bessere Datierung kann dieses Bild an entscheidenden Stellen verändern. Die Fußspuren von Laetoli zeigen, wie weit der Weg war. Wie er im Einzelnen verlief, wird noch erforscht.
 
 # Quellen und weiterführende Literatur
 
@@ -466,7 +404,15 @@ Heute ist nur noch eine dieser Menschenarten übrig. Wir nennen sie Homo sapiens
 - Smithsonian Institution, Human Origins Program: [Homo sapiens](https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens)
 - Harmand et al., „3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya“, *Nature* (2015): [doi:10.1038/nature14464](https://www.nature.com/articles/nature14464)
 - Hublin et al., „New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens“, *Nature* (2017): [doi:10.1038/nature22336](https://www.nature.com/articles/nature22336)
-- Smith et al., „Reappraising the palaeobiology of Australopithecus“, *Nature* (2023): [doi:10.1038/s41586-023-05957-1](https://www.nature.com/articles/s41586-023-05957-1)
+- Alemseged, Z., „Reappraising the palaeobiology of Australopithecus“, *Nature* (2023): [doi:10.1038/s41586-023-05957-1](https://www.nature.com/articles/s41586-023-05957-1)
+- Smithsonian Institution, Human Origins Program: [Homo floresiensis](https://humanorigins.si.edu/evidence/human-fossils/species/homo-floresiensis) und [Homo naledi](https://humanorigins.si.edu/evidence/human-fossils/species/homo-naledi)
+- CNRS, [Mitteilung zu Homo luzonensis](https://www.cnrs.fr/en/node/3752) (2019)
+- Grün und Stringer, Direktdatierung menschlicher Fossilien, *Quaternary Science Reviews* (2023): [doi:10.1016/j.quascirev.2023.108379](https://doi.org/10.1016/j.quascirev.2023.108379)
+- Prang u. a., Untersuchung des Ardipithecus-Sprungbeins, *Communications Biology* (2025): [doi:10.1038/s42003-025-08711-7](https://doi.org/10.1038/s42003-025-08711-7)
+- Williams u. a., „Earliest evidence of hominin bipedalism in Sahelanthropus tchadensis“, *Science Advances* (2026): [doi:10.1126/sciadv.adv0130](https://doi.org/10.1126/sciadv.adv0130)
+- Ongaro und Huerta-Sanchez, Übersicht zur Vermischung mit den Denisovanern, *Nature Genetics* (2024): [doi:10.1038/s41588-024-01960-y](https://doi.org/10.1038/s41588-024-01960-y)
+- Berger und Hawks, „Revisiting the age of the Florisbad hominin material“, *Homo* (2023): [Zusammenfassung](https://www.schweizerbart.de//papers/homo/detail/74/102793/Revisiting_the_age_of_the_Florisbad_hominin_material)
+- Max-Planck-Gesellschaft, [Die ältesten Genome moderner Menschen](https://www.mpg.de/23820703/oldest-modern-human-genomes-sequenced) (2024)
 
 # Prüfpunkte
 
