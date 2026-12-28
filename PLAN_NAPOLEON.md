@@ -1,6 +1,6 @@
 # Plan: Reihe Napoleon
 
-Stand 28. Dezember 2026. **Freigegeben am 28. Dezember 2026 mit 14 Teilen.** Die 14 Langfassungen sind geschrieben und geprüft, die Protokolle liegen in `protokolle/`; Kurzfassungen, Bilder und Vertonung sind noch nicht beauftragt. Titel „Napoleon: Fünfzehn Jahre, die Europa umbauten“, 14 Teile, alle neu. Rubrik: „Umbrüche“.
+Stand 28. Dezember 2026. **Freigegeben am 28. Dezember 2026 mit 14 Teilen.** Die 14 Langfassungen sind geschrieben und geprüft, die Protokolle liegen in `protokolle/`; zu jedem Teil gibt es eine Kurzfassung und Bilder. Die Vertonung ist noch nicht beauftragt. Titel „Napoleon: Fünfzehn Jahre, die Europa umbauten“, 14 Teile, alle neu. Rubrik: „Umbrüche“.
 
 ## Urteil über den Ausgangsentwurf
 
