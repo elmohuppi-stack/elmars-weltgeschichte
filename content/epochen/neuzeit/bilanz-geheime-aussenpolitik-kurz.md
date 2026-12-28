@@ -23,6 +23,8 @@ updated: "2026-12-28"
 
 Herbst 1961, Langley bei Washington. Der Geheimdienst CIA hat ein neues Hauptquartier, und John F. Kennedy kommt, um dessen scheidendem Chef Allen Dulles einen Orden anzuheften. Die Stimmung ist gedrückt, denn im April ist die [Landung in der Schweinebucht](/artikel/kuba-schweinebucht/) kläglich gescheitert. Der Präsident tröstet die Belegschaft: [Von ihren Erfolgen singe niemand, ihre Niederlagen aber würden laut verkündet](https://www.presidency.ucsb.edu/documents/remarks-upon-presenting-award-allen-w-dulles). Zehn Geschichten hat diese Reihe seither erzählt, von der Wahl in Italien bis zu den geheimen Gefängnissen nach 2001. War Kennedys Satz nur Höflichkeit? Oder sieht man von der geheimen Außenpolitik wirklich vor allem die Trümmer? Und woran will man messen, ob sie den Vereinigten Staaten genützt hat?
 
+![Weltkarte mit vierzehn nummerierten Schauplätzen von Italien 1948 bis Venezuela 2026.](/bilder/geheim-schauplaetze-karte.svg "Schauplätze, von denen die Reihe erzählt. Die Punkte markieren meist die Hauptstädte, nicht jeden Ort des Geschehens. | Karte: eigene Darstellung, Küsten: [Natural Earth](https://www.naturalearthdata.com/), gemeinfrei.")
+
 ## Drei Maße
 
 Man kann an drei Dingen messen: am Nutzen für die Ziele Washingtons, an den Folgen für die betroffenen Länder und an den Folgen für die amerikanische Demokratie. Wichtig ist auch der Zeitpunkt, an dem man Bilanz zieht. Was nach einem Jahr wie ein Triumph aussieht, kann eine Generation später als schwere Hypothek gelten. Und niemand weiß sicher, was ohne den Eingriff geschehen wäre.

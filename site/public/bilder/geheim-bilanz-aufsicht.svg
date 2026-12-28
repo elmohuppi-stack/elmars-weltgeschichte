@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 916" width="720" height="916">
+<title>Verdeckte Aktionen und ihre Kontrolle in den USA, 1948 bis 2006</title>
+<style>
+.grund{fill:#fff}.regel{fill:#1f5f8b}.skandal{fill:#9a3324}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:19px}
+.kopf{font-size:24px;font-weight:700}.wann{font-weight:700}.klein{font-size:18px;fill:#566068}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.regel{fill:#7fbbe6}.skandal{fill:#f0957f}text{fill:#f2f4f5}.klein{fill:#aab4ba}}
+</style>
+<rect class="grund" width="720" height="916"/>
+<text class="kopf" x="30" y="36">Kontrolle kam meist nach dem Schaden</text>
+<rect class="regel" x="30" y="56" width="20" height="20" rx="3"/><text class="klein" x="60" y="72">neue Regel zur Kontrolle</text>
+<rect class="skandal" x="330" y="56" width="20" height="20" rx="3"/><text class="klein" x="360" y="72">Geheimnis, Affäre, Aufdeckung</text>
+<rect class="skandal" x="30" y="96" width="10" height="78" rx="3"/><text class="wann" x="56" y="118">Juni 1948</text><text x="56" y="144">Weisung NSC 10/2: Die Regierung soll verdeckte</text><text x="56" y="169">Aktionen leugnen können.</text><rect class="regel" x="30" y="192" width="10" height="78" rx="3"/><text class="wann" x="56" y="214">Ende 1974</text><text x="56" y="240">Der Präsident muss bei jeder CIA-Geheimaktion feststellen,</text><text x="56" y="265">dass sie wichtig ist. Der Kongress muss davon erfahren.</text><rect class="skandal" x="30" y="288" width="10" height="78" rx="3"/><text class="wann" x="56" y="310">1975</text><text x="56" y="336">Der Church-Ausschuss legt Mordpläne gegen</text><text x="56" y="361">ausländische Politiker offen.</text><rect class="regel" x="30" y="384" width="10" height="78" rx="3"/><text class="wann" x="56" y="406">ab 1976</text><text x="56" y="432">Verbot politischer Morde, ständige</text><text x="56" y="457">Geheimdienstausschüsse im Kongress.</text><rect class="regel" x="30" y="480" width="10" height="78" rx="3"/><text class="wann" x="56" y="502">1978</text><text x="56" y="528">Über Abhörmaßnahmen im Land entscheidet</text><text x="56" y="553">fortan ein Gericht.</text><rect class="skandal" x="30" y="576" width="10" height="78" rx="3"/><text class="wann" x="56" y="598">1980er Jahre</text><text x="56" y="624">Contra-Affäre: Ein Stab im Weißen Haus geht an</text><text x="56" y="649">Verbot und Ausschüssen vorbei.</text><rect class="skandal" x="30" y="672" width="10" height="78" rx="3"/><text class="wann" x="56" y="694">1992</text><text x="56" y="720">Präsident George Bush begnadigt</text><text x="56" y="745">sechs Beteiligte.</text><rect class="skandal" x="30" y="768" width="10" height="78" rx="3"/><text class="wann" x="56" y="790">2002 bis 2006</text><text x="56" y="816">Verhörprogramm: Die vollen Ausschüsse erfahren</text><text x="56" y="841">erst 2006 davon.</text>
+<text class="klein" x="30" y="888">Auswahl der im Artikel genannten Stationen, nicht maßstäblich.</text>
+</svg>
