@@ -12,6 +12,7 @@ Vorher lesen:
 - [references/massstab.md](references/massstab.md): Prüffelder, Befundklassen, Schweregrade, Status, Abnahme. Verbindlich.
 - [references/protokoll-vorlage.md](references/protokoll-vorlage.md): das Format des Protokolls
 - `.claude/skills/artikel-schreiben/SKILL.md` und `EDITORIAL_PLAN.md`: was ein guter Artikel ist
+- bei Biografien auch `.claude/skills/biografie-schreiben/SKILL.md`, besonders die „Prüffragen für Biografien“
 - `.claude/skills/artikel-ueberarbeiten/references/lesen-und-hoeren.md` und `befunde.md`: Regeln für das Vorlesen und typische Schwächen
 
 ## Unabhängig prüfen

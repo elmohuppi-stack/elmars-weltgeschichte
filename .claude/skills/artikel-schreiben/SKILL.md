@@ -9,6 +9,8 @@ Ziel ist ein langer Text, den man zu Ende liest: erzählt wie ein gutes Sachbuch
 
 Vorher lesen: `EDITORIAL_PLAN.md`, `TECHNIK.md`, `ARTICLE_TEMPLATE.md`. Als Stilmuster für den Einstieg und die Streitfragen: `content/epochen/neuzeit/das-kurze-20-jahrhundert-1914-1991.md` (Anfang bis Kapitel 2) und `content/querschnitt/islam-und-europa.md`. Ältere Artikel enthalten Gewohnheiten, die hier ausdrücklich nicht gewollt sind (siehe „Was nicht in den Text gehört“).
 
+Geht es um das Leben eines einzelnen Menschen, zusätzlich den Skill `biografie-schreiben` befolgen; wo er abweicht, gilt er.
+
 ## 1. Auftrag klären, ohne zu fragen
 
 In `content/` nachsehen, ob es das Thema schon gibt; eine Datei mit `status: idee` ausarbeiten statt eine zweite anzulegen. Überschneidungen mit veröffentlichten Artikeln feststellen: Dort Erzähltes kurz halten und verlinken.

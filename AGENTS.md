@@ -19,6 +19,8 @@ Nach `.claude/skills/artikel-schreiben/SKILL.md` vorgehen (in Claude Code der Sk
 - Quellen recherchieren und nur nennen, was wirklich gefunden und geprüft wurde. Nichts erfinden. Ist die Recherche nicht möglich, das im Pull Request deutlich sagen und offene Belege unter `# Prüfpunkte` vermerken.
 - Alle Metadaten ausfüllen, auch `fragen` und `stationen`.
 
+Biografien (das Leben eines Menschen, lange Fassung) zusätzlich nach `.claude/skills/biografie-schreiben/SKILL.md` (Skill `biografie-schreiben`).
+
 ## Artikel prüfen und verbessern
 
 Zwei getrennte Schritte, jeder mit eigenem Skill. Jeder Artikel muss sich gut lesen und gut vorlesen lassen.
