@@ -14,7 +14,7 @@ region: ["Europa", "Afrika", "Asien"]
 zeit: "1815 bis 1914"
 related: ["geburt-des-modernen-europa-1700-1815", "der-westen-erobert-die-welt-1750-1914", "das-kurze-20-jahrhundert-1914-1991", "geschichte-der-arbeit"]
 created: "2026-12-26"
-updated: "2026-12-26"
+updated: "2026-12-28"
 erschienen: 2026-12-26T03:30:37+01:00
 fragen:
   - frage: "Warum hielt der Frieden nach 1815 so lange?"
@@ -28,10 +28,10 @@ fragen:
     antwort: "Industrie, Waffen, Dampfschiffe, Medizin und finanzkräftige Staaten verschafften für einige Jahrzehnte einen großen Vorsprung. Ohne Verbündete und Hilfstruppen vor Ort hätte er nicht gereicht."
   - frage: "Wer erfand den Sozialstaat?"
     abschnitt: "Bismarcks Versicherungen und der Sozialstaat"
-    antwort: "Das Deutsche Reich führte ab 1883 Kranken-, Unfall- sowie Alters- und Invalidenversicherung ein, auch um der Sozialdemokratie die Anhänger zu nehmen. Vorläufer gab es in Hilfskassen und Armenfürsorge."
+    antwort: "Das Deutsche Reich führte ab 1883 Kranken-, Unfall- sowie Alters- und Invalidenversicherung ein, auch um der Sozialdemokratie die Anhänger zu nehmen. Wer Beiträge zahlte, erwarb nun einen Rechtsanspruch."
   - frage: "Hätte der Erste Weltkrieg verhindert werden können?"
     abschnitt: "War der Krieg unvermeidlich?"
-    antwort: "Die meisten Fachleute halten ihn nicht für zwangsläufig. Frühere Krisen waren beigelegt worden; im Juli 1914 trafen einzelne Regierungen Entscheidungen, die auch anders hätten ausfallen können."
+    antwort: "Er war möglich, aber nicht zwangsläufig. Frühere Krisen waren beigelegt worden; im Juli 1914 trafen einzelne Regierungen Entscheidungen, die auch anders hätten ausfallen können."
   - frage: "Wer trug die Schuld am Krieg von 1914?"
     abschnitt: "Wer trug die Verantwortung?"
     antwort: "Darüber wird bis heute gestritten. Viele sehen den größten Anteil in Wien und Berlin, andere betonen stärker die Mitverantwortung Russlands, Frankreichs und Serbiens."
@@ -85,7 +85,7 @@ stationen:
 
 # Leitfrage
 
-Wie konnte Europa im 19. Jahrhundert den Höhepunkt seiner globalen Macht erreichen, während gleichzeitig jene politischen, wirtschaftlichen und gesellschaftlichen Spannungen entstanden, die 1914 zur Selbstzerstörung des Kontinents beitrugen?
+Wie konnte ein vergleichsweise kleiner Teil der Erde eine so gewaltige Macht gewinnen und zugleich die Kräfte hervorbringen, die 1914 seine eigene Ordnung sprengten?
 
 # Entwurf
 
@@ -95,11 +95,11 @@ Im Juni 1815 donnern südlich von Brüssel die Kanonen. Bei Waterloo endet die H
 
 Neunundneunzig Jahre später, im Juni 1914, fallen in Sarajevo zwei Schüsse. Die Nachricht ist noch am selben Tag in London, New York und Tokio. Europäer fahren mit der Eisenbahn, telefonieren, gehen ins Kino und lassen sich impfen, ihre Schiffe beherrschen die Meere, und ihre Regierungen gebieten über Gebiete auf allen Kontinenten. Wenige Wochen danach beginnt ein Krieg, der diese Welt zerreißt.
 
-Zwischen diesen beiden Daten liegt das, was Historiker das „lange 19. Jahrhundert“ nennen. Der britische Historiker Eric Hobsbawm, der den Ausdruck bekannt gemacht hat, ließ es 1789 mit der Französischen Revolution beginnen. Diese Darstellung setzt später ein, nämlich 1815: Die Revolution und die napoleonischen Kriege gehören in den geplanten Artikel über die [Geburt des modernen Europa](/artikel/geburt-des-modernen-europa-1700-1815/), hier geht es darum, was die Europäer aus ihrem Erbe machten. Revolution und Napoleon bleiben dabei stets gegenwärtig, als Verheißung für die einen und als Schreckbild für die anderen.
+Zwischen diesen beiden Daten liegt das, was Historiker das „lange 19. Jahrhundert“ nennen. Der britische Historiker Eric Hobsbawm, der den Ausdruck bekannt gemacht hat, ließ es 1789 mit der Französischen Revolution beginnen. Diese Darstellung setzt später ein, nämlich 1815. Die Revolution und die napoleonischen Kriege gehören in den Artikel über die [Geburt des modernen Europa](/artikel/geburt-des-modernen-europa-1700-1815/). Hier geht es darum, was die Europäer aus ihrem Erbe machten. Revolution und Napoleon bleiben dabei stets gegenwärtig, als Verheißung für die einen und als Schreckbild für die anderen.
 
-Die Frage dieses Artikels lautet: Wie konnte ein vergleichsweise kleiner Teil der Erde eine so gewaltige Macht gewinnen und zugleich die Kräfte hervorbringen, die seine eigene Ordnung sprengten? Die Antwort liegt weniger in einzelnen Ländern als in ihren Wechselwirkungen. Fabriken veränderten Armeen, Eisenbahnen veränderten Grenzen, eine Revolution in Paris brachte Throne in Wien ins Wanken, und ein Aufstand auf dem Balkan konnte Minister in London und Sankt Petersburg um den Schlaf bringen.
+Wie konnte ein vergleichsweise kleiner Teil der Erde eine so gewaltige Macht gewinnen und zugleich die Kräfte hervorbringen, die 1914 seine eigene Ordnung sprengten? Die Antwort liegt weniger in einzelnen Ländern als in ihren Wechselwirkungen. Fabriken veränderten Armeen, Eisenbahnen veränderten Grenzen, eine Revolution in Paris brachte Throne in Wien ins Wanken, und ein Aufstand auf dem Balkan konnte Minister in London und Sankt Petersburg um den Schlaf bringen.
 
-Drei Warnungen gehören an den Anfang. „Europa“ war kein einheitlicher Akteur: Ein Bergarbeiter im Ruhrgebiet, ein Bauer in Galizien und eine Fabrikantentochter in Manchester lebten in verschiedenen Welten. Der Fortschritt verlief nicht gleichmäßig, denn ganze Regionen blieben arm und agrarisch. Und das Ende stand nicht fest: Wer 1914 verstehen will, muss das Jahrhundert erzählen, ohne so zu tun, als hätten die Zeitgenossen den Ausgang gekannt.
+Einfach ist das Bild freilich nicht. „Europa“ war kein einheitlicher Akteur: Ein Bergarbeiter im Ruhrgebiet, ein Bauer in Galizien und eine Fabrikantentochter in Manchester lebten in verschiedenen Welten. Der Fortschritt verlief nicht gleichmäßig, denn ganze Regionen blieben arm und agrarisch. Und das Ende stand nicht fest: Wer 1914 verstehen will, muss das Jahrhundert erzählen, ohne so zu tun, als hätten die Zeitgenossen den Ausgang gekannt.
 
 ## Europa im Jahr 1815
 
@@ -111,7 +111,7 @@ Politisch gaben fünf Großmächte den Ton an. Großbritannien war die führende
 
 Daneben stand das Osmanische Reich, das noch immer vom Balkan über Anatolien bis Arabien und Nordafrika reichte. Es gehörte nicht zum engeren Kreis der Mächte, doch sein Schicksal sollte sie das ganze Jahrhundert beschäftigen.
 
-Wichtig ist auch, was es 1815 nicht gab. Es gab kein Deutschland und kein Italien als Staaten, kein unabhängiges Polen, kein Belgien, Griechenland, Serbien, Rumänien oder Bulgarien in ihrer späteren Gestalt. Die politische Landkarte war eine Karte der Dynastien, nicht der Völker.
+Und vieles gab es 1815 noch nicht. Es gab kein Deutschland und kein Italien als Staaten, kein unabhängiges Polen, kein Belgien, Griechenland, Serbien, Rumänien oder Bulgarien in ihrer späteren Gestalt. Die politische Landkarte war eine Karte der Dynastien, nicht der Völker.
 
 ## Die Neuordnung Europas
 
@@ -123,7 +123,7 @@ Die Sieger zogen die Grenzen nach den Regeln des Gleichgewichts. Preußen erhiel
 
 An die Stelle des 1806 untergegangenen Heiligen Römischen Reiches trat der Deutsche Bund, ein lockerer Zusammenschluss von knapp vierzig Staaten und Städten unter österreichischem Vorsitz. Er sollte stark genug sein, um einen Angriff abzuwehren, und schwach genug, um niemanden zu bedrohen. Gemessen an den nationalen Hoffnungen der Befreiungskriege war er eine Enttäuschung.
 
-Bemerkenswert war die Behandlung Frankreichs. Es musste nach Napoleons Rückkehr und der zweiten Niederlage Entschädigungen zahlen und zeitweise Besatzungstruppen dulden, wurde aber nicht zerstückelt. Schon 1818 nahmen die Mächte es auf dem Kongress von Aachen wieder in ihren Kreis auf. Wer den Besiegten an der Ordnung beteiligt, so ließe sich die Lehre formulieren, gibt ihm weniger Grund, sie zu zerstören. Der Vergleich mit 1919 drängt sich auf, hat aber Grenzen, denn die Lage nach dem Ersten Weltkrieg war eine völlig andere.
+Frankreich wurde erstaunlich milde behandelt. Es musste nach Napoleons Rückkehr und der zweiten Niederlage Entschädigungen zahlen und zeitweise Besatzungstruppen dulden, wurde aber nicht zerstückelt. Schon 1818 nahmen die Mächte es auf dem Kongress von Aachen wieder in ihren Kreis auf. Wer den Besiegten an der Ordnung beteiligt, so ließe sich die Lehre formulieren, gibt ihm weniger Grund, sie zu zerstören. Der Vergleich mit 1919 drängt sich auf, hat aber Grenzen, denn die Lage nach dem Ersten Weltkrieg war eine völlig andere.
 
 ### Warum die Ordnung von Wien so lange trug
 
@@ -157,11 +157,11 @@ Daneben entstanden früh die ersten **sozialistischen** Entwürfe, etwa bei Henr
 
 ### Die ersten Erschütterungen
 
-Schon um 1820 erhoben sich Offiziere und Bürger in Spanien, Neapel, Piemont und Portugal. Österreichische Truppen beendeten die Revolution in Neapel, französische 1823 die in Spanien. 1825 scheiterte in Sankt Petersburg der Aufstand der Dekabristen, junger Offiziere, die dem Zaren eine Verfassung abverlangen wollten; fünf wurden hingerichtet, viele nach Sibirien verbannt.
+Schon um 1820 erhoben sich Offiziere und Bürger in Spanien, Neapel, Piemont und Portugal. Österreichische Truppen beendeten die Revolution in Neapel. Französische Soldaten taten 1823 in Spanien dasselbe. 1825 scheiterte in Sankt Petersburg der Aufstand der Dekabristen, junger Offiziere, die dem Zaren eine Verfassung abverlangen wollten; fünf wurden hingerichtet, viele nach Sibirien verbannt.
 
 Erfolgreicher war der Widerstand an den Rändern. In Lateinamerika erkämpften sich die meisten spanischen Kolonien bis Mitte der 1820er-Jahre die Unabhängigkeit, von Großbritannien aus Handelsinteresse geduldet und gefördert. Die Vereinigten Staaten erklärten 1823 mit der Monroe-Doktrin, sie wünschten keine neue europäische Kolonisation in Amerika (mehr dazu in der [Geschichte der Vereinigten Staaten](/artikel/usa/)).
 
-In Griechenland begann 1821 der Aufstand gegen die osmanische Herrschaft. Er wurde auf beiden Seiten mit Massakern geführt und löste in Europa eine Welle der Begeisterung aus, die Philhellenen. Der Dichter Lord Byron starb 1824 im belagerten Mesolongi. Schließlich griffen Großbritannien, Frankreich und Russland ein, versenkten 1827 bei Navarino die osmanisch-ägyptische Flotte, und 1830 wurde Griechenland als unabhängiger Staat anerkannt. Die Mächte hatten damit selbst einen Aufstand gegen einen legitimen Herrscher unterstützt, wenn ihre Interessen und die öffentliche Stimmung es nahelegten.
+In Griechenland begann 1821 der Aufstand gegen die osmanische Herrschaft. Er wurde auf beiden Seiten mit Massakern geführt und löste in Europa eine Welle der Begeisterung aus, die Philhellenen. Der Dichter Lord Byron starb 1824 in Mesolongi an einem Fieber. Schließlich griffen Großbritannien, Frankreich und Russland ein, versenkten 1827 bei Navarino die osmanisch-ägyptische Flotte, und 1830 wurde Griechenland als unabhängiger Staat anerkannt. Die Mächte hatten damit selbst einen Aufstand gegen einen legitimen Herrscher unterstützt, wenn ihre Interessen und die öffentliche Stimmung es nahelegten.
 
 ## Von 1830 bis 1848: Die Ordnung unter Druck
 
@@ -193,7 +193,7 @@ Keine zentrale Organisation steuerte das. Die Nachrichten verbreiteten sich übe
 
 In Frankfurt trat im Mai 1848 in der Paulskirche das erste frei gewählte gesamtdeutsche Parlament zusammen. Die Abgeordneten, viele von ihnen Juristen, Professoren und Beamte, berieten über Grundrechte und eine Reichsverfassung. Zugleich mussten sie eine Frage lösen, die jede Nationalbewegung quälte: Wer gehört dazu? Sollte Österreich mit seinen deutschsprachigen Gebieten Teil des neuen Reiches sein, obwohl das den Vielvölkerstaat zerrissen hätte?
 
-Im selben Februar 1848 erschien in London eine schmale Schrift zweier junger Deutscher, Karl Marx und Friedrich Engels: das *Kommunistische Manifest*. Auf den Verlauf der Revolution hatte es kaum Einfluss. Seine Wirkung entfaltete es erst Jahrzehnte später.
+Schon im Februar 1848 war in London eine schmale Schrift zweier junger Deutscher, Karl Marx und Friedrich Engels, erschienen: das *Kommunistische Manifest*. Auf den Verlauf der Revolution hatte es kaum Einfluss. Seine Wirkung entfaltete es erst Jahrzehnte später.
 
 ### Das Zerbrechen der Bündnisse
 
@@ -207,7 +207,7 @@ Die alten Mächte hatten ihre Armeen behalten. Im Herbst 1848 eroberten sie Wien
 
 ### Gescheitert? Die Bilanz von 1848
 
-Lange galt 1848 als die gescheiterte Revolution, in der deutschen Erinnerung sogar als Ausgangspunkt eines „Sonderwegs“, auf dem das Bürgertum vor der Obrigkeit kapitulierte. Heute fällt das Urteil differenzierter aus. In Österreich blieb die Bauernbefreiung bestehen, Preußen behielt eine Verfassung, wenn auch eine vom König gewährte und mit einem Dreiklassenwahlrecht, und Piemont bewahrte sein Statut, das später zur Verfassung Italiens wurde. Frankreich blieb beim allgemeinen Männerwahlrecht, selbst unter dem Kaiser.
+Lange galt 1848 als die gescheiterte Revolution, in der deutschen Erinnerung sogar als Ausgangspunkt eines „Sonderwegs“, auf dem das Bürgertum vor der Obrigkeit kapitulierte. Heute fällt das Urteil differenzierter aus. In Österreich blieb die Bauernbefreiung bestehen, Preußen behielt eine Verfassung, wenn auch eine vom König gewährte und mit einem Dreiklassenwahlrecht, und Piemont bewahrte sein Statut, das später zur Verfassung Italiens wurde. Auch Frankreich hatte am Ende das allgemeine Männerwahlrecht, selbst unter dem Kaiser. 1850 war es stark eingeschränkt worden, doch Louis-Napoléon stellte es mit seinem Staatsstreich wieder her.
 
 Der Historiker Christopher Clark hat in *Frühling der Revolution* dem Wort vom Scheitern ausdrücklich widersprochen: Die Revolutionen hätten Europa verändert, auch dort, wo ihre Regierungen stürzten. Sicher ist, dass die Sieger ihre Lehren zogen. Sie bauten Eisenbahnen, förderten die Wirtschaft, reformierten Verwaltungen und gründeten Zeitungen. Regieren gegen die Gesellschaft wurde schwieriger, regieren mit Teilen von ihr zur neuen Kunst.
 
@@ -215,17 +215,17 @@ Der Historiker Christopher Clark hat in *Frühling der Revolution* dem Wort vom 
 
 ### Von England auf den Kontinent
 
-Während sich die Politiker um Throne und Verfassungen stritten, veränderte sich das Leben von Grund auf. Die industrielle Revolution hatte im 18. Jahrhundert in Großbritannien begonnen: mit Spinnmaschinen, mechanischen Webstühlen, der Dampfmaschine und der Verhüttung von Eisen mit Steinkohle. Um 1850 war das Land die „Werkstatt der Welt“, und mehr Briten lebten in Städten als auf dem Land.
+Während sich die Politiker um Throne und Verfassungen stritten, veränderte sich das Leben von Grund auf. Die industrielle Revolution hatte im 18. Jahrhundert in Großbritannien begonnen: mit Spinnmaschinen, mechanischen Webstühlen, der Dampfmaschine und der Verhüttung von Eisen mit Steinkohle. Um 1850 war das Land die „Werkstatt der Welt“, und mehr Briten lebten in Städten als auf dem Land. Warum der Anfang gerade dort lag, erzählt ausführlich der Artikel [Kohle, Kattun, Dampf](/artikel/industrielle-revolution/).
 
 ![Gemälde: Arbeiter packen in einer dunklen Halle ein glühendes Eisenstück mit Zangen.](/bilder/neunzehn-walzwerk.jpg "Das Eisenwalzwerk, gemalt 1872 bis 1875 nach Studien in Oberschlesien. | Gemälde: Adolph Menzel, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Adolph_Menzel_-_Eisenwalzwerk_-_Google_Art_Project.jpg), gemeinfrei.")
 
-Warum gerade dort? Die Forschung nennt ein Bündel von Ursachen: leicht zugängliche Kohle, hohe Löhne, die das Sparen von Arbeitskraft lohnend machten, eine produktive Landwirtschaft, gesichertes Eigentum, Kapital, eine neugierige Handwerker- und Gelehrtenkultur und ein weltweiter Handel, zu dem lange auch Sklaverei und Plantagenwirtschaft gehörten. Über das Gewicht der einzelnen Faktoren wird heftig gestritten. Kenneth Pomeranz hat in *The Great Divergence* betont, dass das Jangtse-Delta in China und England noch im 18. Jahrhundert in vielem vergleichbar gewesen seien; den Ausschlag hätten vor allem Kohle und die Rohstoffe der Kolonien und Amerikas gegeben. Andere sehen die entscheidenden Unterschiede in Institutionen, Wissen oder Kultur.
+Warum gerade dort? Die Forschung nennt ein Bündel von Ursachen. Kohle lag leicht zugänglich, und hohe Löhne machten es lohnend, Arbeitskraft zu sparen. Dazu kamen eine produktive Landwirtschaft, gesichertes Eigentum, Kapital und eine neugierige Kultur von Handwerkern und Gelehrten. Und es gab einen weltweiten Handel, zu dem lange auch Sklaverei und Plantagenwirtschaft gehörten. Über das Gewicht der einzelnen Faktoren wird heftig gestritten. Kenneth Pomeranz hat in *The Great Divergence* betont, dass das Jangtse-Delta in China und England noch im 18. Jahrhundert in vielem vergleichbar gewesen seien; den Ausschlag hätten vor allem Kohle und die Rohstoffe der Kolonien und Amerikas gegeben. Andere sehen die entscheidenden Unterschiede in Institutionen, Wissen oder Kultur.
 
 Auf dem Kontinent verlief die Industrialisierung später und sehr ungleich. Belgien machte den Anfang, es folgten Teile Frankreichs, die Schweiz und deutsche Regionen wie das Ruhrgebiet, Sachsen und Schlesien. Norditalien, Böhmen und das westliche Österreich zogen nach, Russland erlebte seinen großen Schub in den 1890er-Jahren. Weite Gebiete Süd- und Südosteuropas blieben bis 1914 überwiegend agrarisch.
 
 ### Eisenbahn, Dampfschiff und Telegraf
 
-Kein Symbol der Epoche ist so stark wie die Eisenbahn. 1825 wurde in Nordengland die Strecke von Stockton nach Darlington eröffnet, 1830 die Verbindung zwischen Liverpool und Manchester, 1835 fuhr zwischen Nürnberg und Fürth der erste deutsche Dampfzug. Bis 1914 umspannten weit über eine Million Kilometer Schienen die Erde.
+Kein Symbol der Epoche ist so stark wie die Eisenbahn. 1825 wurde in Nordengland die Strecke von Stockton nach Darlington eröffnet, 1830 die Verbindung zwischen Liverpool und Manchester. 1835 fuhr zwischen Nürnberg und Fürth der erste deutsche Dampfzug. 1913 lagen auf der Erde [rund 1,1 Millionen Kilometer Schienen](https://www.gutenberg.org/files/53514/old/53514-h/53514-h.htm).
 
 Die Eisenbahn war mehr als ein Verkehrsmittel. Sie verschlang Eisen, Kohle und Kapital und trieb damit die Schwerindustrie an, sie ließ Preise sich angleichen, brachte Lebensmittel in die Städte und machte es nötig, überall nach derselben Uhr zu leben. Und sie konnte Armeen in Tagen dorthin bringen, wohin sie früher Wochen gebraucht hätten. Generalstäbe begannen, in Fahrplänen zu denken. Wie die Welt zu einheitlichen Zeiten kam, erzählt der Artikel über [Kalender und Zeitmessung](/artikel/kalender-und-zeitmessung-lang/).
 
@@ -239,9 +239,9 @@ Neu war die enge Verbindung von Wissenschaft und Wirtschaft. Erfindungen entstan
 
 ### Verschiebungen der Macht
 
-Industrie bedeutete Macht, und die Gewichte verschoben sich. 1850 war Großbritannien ohne ernsthaften Rivalen. 1913 erzeugte das Deutsche Reich rund doppelt so viel Stahl wie das Vereinigte Königreich, und die Vereinigten Staaten produzierten mehr als beide zusammen. Großbritannien blieb die erste Finanz-, Handels- und Seemacht, doch sein Vorsprung schmolz.
+Industrie bedeutete Macht, und die Gewichte verschoben sich. 1850 war Großbritannien ohne ernsthaften Rivalen. 1913 erzeugte das Deutsche Reich rund doppelt so viel Stahl wie das Vereinigte Königreich. Die Vereinigten Staaten produzierten mehr als beide zusammen. Großbritannien blieb die erste Finanz-, Handels- und Seemacht, doch sein Vorsprung schmolz.
 
-Die Kehrseite zeigte sich außerhalb Europas und Nordamerikas. Nach den viel zitierten Berechnungen des Wirtschaftshistorikers Paul Bairoch stammten um 1750 noch weit mehr als die Hälfte der Gewerbeerzeugnisse der Welt aus Asien, um 1900 nur noch ein kleiner Teil. Die Zahlen sind grobe Schätzungen. Die Richtung ist kaum umstritten: Indiens Textilgewerbe etwa geriet unter den Druck britischer Fabrikware und einer Handelspolitik, die London bestimmte.
+Die Kehrseite zeigte sich außerhalb Europas und Nordamerikas. Nach den viel zitierten Berechnungen des Wirtschaftshistorikers Paul Bairoch stammten um 1750 noch weit mehr als die Hälfte der Gewerbeerzeugnisse der Welt aus Asien, um 1900 nur noch ein kleiner Teil. Die [Zahlen](https://warwick.ac.uk/fac/soc/economics/seminars/seminars/conferences/econchange/programme/williamsonvenice.pdf) sind grobe Schätzungen. Die Richtung ist kaum umstritten: Indiens Textilgewerbe etwa geriet unter den Druck britischer Fabrikware und einer Handelspolitik, die London bestimmte.
 
 ## Menschen in Bewegung: Bevölkerung, Städte, Alltag
 
@@ -251,7 +251,7 @@ Um 1900 lebten in Europa gut 400 Millionen Menschen, mehr als doppelt so viele w
 
 ### Der große Auszug
 
-Viele fanden in der Heimat kein Auskommen. Zwischen 1815 und 1930 verließen mehr als 50 Millionen Europäer den Kontinent, die meisten in Richtung Vereinigte Staaten, viele auch nach Kanada, Argentinien, Brasilien, Australien und Neuseeland. Iren, Briten, Deutsche und Skandinavier machten früh den Anfang, später folgten Italiener, Polen, Ukrainer und Juden aus dem Zarenreich. Nicht alle blieben für immer, manche pendelten als Saisonarbeiter sogar zwischen den Kontinenten.
+Viele fanden in der Heimat kein Auskommen. Zwischen 1815 und 1930 verließen [mehr als 50 Millionen Europäer](https://en.wikipedia.org/wiki/European_emigration) den Kontinent, die meisten in Richtung Vereinigte Staaten, viele auch nach Kanada, Argentinien, Brasilien, Australien und Neuseeland. Iren, Briten, Deutsche und Skandinavier machten früh den Anfang, später folgten Italiener, Polen, Ukrainer und Juden aus dem Zarenreich. Nicht alle blieben für immer, manche pendelten als Saisonarbeiter sogar zwischen den Kontinenten.
 
 Die Auswanderung war ein Sicherheitsventil für Europa und eine Katastrophe für viele Menschen, auf deren Land die Neuankömmlinge siedelten. Die indigenen Völker Nordamerikas, Australiens und Argentiniens wurden verdrängt, ihrer Lebensgrundlagen beraubt und vielfach getötet.
 
@@ -263,7 +263,7 @@ London zählte um 1800 rund eine Million Einwohner, um 1900 mit seinen Vorstädt
 
 Anfangs waren diese Städte tödlich. In überfüllten Mietshäusern teilten sich Familien ein einziges Zimmer und vermieteten noch Schlafstellen unter. Seit 1831 suchte die Cholera Europa mehrfach heim. Friedrich Engels beschrieb 1845 das Elend in *Die Lage der arbeitenden Klasse in England*, Charles Dickens und andere Romanautoren machten es einem breiten Publikum sichtbar.
 
-Dann begann der große Umbau. London erhielt nach dem „Großen Gestank“ von 1858 ein modernes Kanalnetz, Paris wurde unter Präfekt Haussmann mit breiten Boulevards neu gestaltet, Wien schleifte seine Mauern und baute die Ringstraße. Dass Hamburg noch 1892 eine Cholera-Epidemie mit mehr als 8.000 Toten erlebte, wurde bereits als Skandal empfunden. Um 1900 boten viele Großstädte Wasserleitungen, Gas und Strom, Straßenbahnen, Parks, Warenhäuser, Cafés und Kinos.
+Dann begann der große Umbau. London erhielt nach dem „Großen Gestank“ von 1858 ein modernes Kanalnetz, Paris wurde unter Präfekt Haussmann mit breiten Boulevards neu gestaltet, Wien schleifte seine Mauern und baute die Ringstraße. Dass Hamburg noch 1892 eine [Cholera-Epidemie mit mehr als 8.000 Toten](https://de.wikipedia.org/wiki/Choleraepidemie_von_1892) erlebte, wurde bereits als Skandal empfunden. Um 1900 boten viele Großstädte Wasserleitungen, Gas und Strom, Straßenbahnen, Parks, Warenhäuser, Cafés und Kinos.
 
 ### Alltag, Schule, Familie
 
@@ -277,7 +277,7 @@ Die Kindheit veränderte sich tiefgreifend. Aus kleinen Arbeitskräften wurden, 
 
 Das bürgerliche Ideal wies dem Mann die Öffentlichkeit und der Frau das Haus zu. Für die meisten Frauen war das reine Theorie, denn sie arbeiteten auf den Höfen, in Fabriken, als Näherinnen in Heimarbeit und in großer Zahl als Dienstmädchen. Rechtlich blieben Ehefrauen vielerorts dem Mann untergeordnet, höhere Schulen und Universitäten öffneten sich ihnen nur zögernd.
 
-Dagegen formierte sich eine Frauenbewegung. Sie forderte Bildung, das Recht auf Berufe, Verfügung über das eigene Vermögen und schließlich das Stimmrecht. John Stuart Mill, der sich auf die Gedanken seiner Frau Harriet Taylor Mill stützte, legte 1869 mit *Die Hörigkeit der Frau* ein berühmtes Plädoyer vor. In Großbritannien griffen die Suffragetten vor 1914 zu spektakulären Aktionen und gingen für ihre Sache ins Gefängnis. In Europa gewährten vor dem Ersten Weltkrieg nur Finnland (1906, damals Teil des Zarenreichs) und Norwegen (1913) den Frauen das nationale Wahlrecht.
+Dagegen formierte sich eine Frauenbewegung. Sie forderte Bildung, das Recht auf Berufe, Verfügung über das eigene Vermögen und schließlich das Stimmrecht. John Stuart Mill, der sich auf die Gedanken seiner Frau Harriet Taylor Mill stützte, legte 1869 mit *Die Hörigkeit der Frau* ein berühmtes Plädoyer vor. In Großbritannien griffen die Suffragetten vor 1914 zu spektakulären Aktionen und gingen für ihre Sache ins Gefängnis. In Europa gewährten vor dem Ersten Weltkrieg nur zwei Länder den Frauen das nationale Wahlrecht: 1906 Finnland, damals Teil des Zarenreichs, und 1913 Norwegen.
 
 ## Arbeiter, Sozialismus und Sozialstaat
 
@@ -289,7 +289,7 @@ Die „Arbeiterklasse“ war nie einheitlich. Gelernte Handwerker sahen auf Tage
 
 ### Marx und die Bewegungen
 
-Karl Marx lieferte die wirkungsmächtigste Deutung. Die Geschichte sei eine Geschichte von Klassenkämpfen, der Kapitalismus entfessle ungeheure Produktivkräfte, beute die Arbeiter aus und erzeuge in seinen Krisen die Bedingungen für den eigenen Untergang. Sein Hauptwerk *Das Kapital* erschien ab 1867. Viele Voraussagen erfüllten sich nicht oder nicht so wie erwartet, doch Marx gab Millionen das Gefühl, dass die Geschichte auf ihrer Seite stehe.
+Karl Marx lieferte die wirkungsmächtigste Deutung. Die Geschichte sei eine Geschichte von Klassenkämpfen, der Kapitalismus entfessle ungeheure Produktivkräfte, beute die Arbeiter aus und erzeuge in seinen Krisen die Bedingungen für den eigenen Untergang. Sein Hauptwerk *Das Kapital* erschien ab 1867. Mehr über beide erzählt [Marx und Engels](/artikel/marx-und-engels/). Viele Voraussagen erfüllten sich nicht oder nicht so wie erwartet, doch Marx gab Millionen das Gefühl, dass die Geschichte auf ihrer Seite stehe.
 
 Er hatte Konkurrenz. Anarchisten wie Michail Bakunin misstrauten jedem Staat, auch einem sozialistischen. In Deutschland gründete Ferdinand Lassalle 1863 den Allgemeinen Deutschen Arbeiterverein, 1869 entstand in Eisenach die Partei um August Bebel und Wilhelm Liebknecht; 1875 schlossen sich beide zusammen. Die erste Internationale von 1864 zerbrach am Streit zwischen Marxisten und Anarchisten, die zweite, 1889 gegründet, vereinte die sozialistischen Parteien vieler Länder und machte den 1. Mai zum Kampftag.
 
@@ -333,13 +333,15 @@ Der Nationalismus wandelte im Lauf des Jahrhunderts sein Gesicht. Er hatte als F
 
 Minderheiten gerieten dadurch unter Druck, Polen in Preußen und Russland, Rumänen und Slowaken in Ungarn, Iren im Vereinigten Königreich. Besonders betraf es die Juden. Im Westen und in der Mitte Europas waren sie rechtlich gleichgestellt worden und hatten an Wirtschaft, Wissenschaft und Kultur großen Anteil. Gerade gegen diese Gleichstellung richtete sich seit den 1870er-Jahren ein neuer Antisemitismus, der nicht mehr allein religiös, sondern „rassisch“ argumentierte. Im Zarenreich kam es zu Pogromen.
 
-In Frankreich spaltete die Dreyfus-Affäre seit 1894 das Land: Ein jüdischer Hauptmann war zu Unrecht wegen Spionage verurteilt worden, und Armee und weite Teile der Rechten wollten den Irrtum nicht zugeben. Émile Zola klagte 1898 öffentlich an. Dreyfus wurde schließlich 1906 rehabilitiert. Unter dem Eindruck des Judenhasses warb der Wiener Journalist Theodor Herzl für einen eigenen Staat der Juden und berief 1897 den ersten Zionistenkongress nach Basel ein.
+In Frankreich spaltete die Dreyfus-Affäre seit 1894 das Land: Ein jüdischer Hauptmann war zu Unrecht wegen Spionage verurteilt worden. Armee und weite Teile der Rechten wollten den Irrtum nicht zugeben. Émile Zola klagte 1898 öffentlich an. Dreyfus wurde schließlich 1906 rehabilitiert. Unter dem Eindruck des Judenhasses warb der Wiener Journalist Theodor Herzl für einen eigenen Staat der Juden und berief 1897 den ersten Zionistenkongress nach Basel ein.
 
 ## Neue Nationalstaaten und alte Reiche
 
+In der zweiten Jahrhunderthälfte stellte sich fast allen Regierungen dieselbe Frage: Wie gewinnt man die Menschen für den Staat, ohne die Macht aus der Hand zu geben? Italien und Deutschland entstanden neu. Die alten Reiche versuchten es mit Reformen, mit Zwang und oft mit beidem. Den Spielraum für all das schuf ein Krieg am Schwarzen Meer.
+
 ### Der Krimkrieg und das Ende des Konzerts
 
-1853 gerieten Russland und das Osmanische Reich in Krieg. Großbritannien und Frankreich traten auf die Seite des Sultans, um den Vorstoß des Zaren zum Mittelmeer zu verhindern. Gekämpft wurde vor allem auf der Krim, um die Festung Sewastopol. Der Krieg kostete Hunderttausende das Leben, die meisten starben an Seuchen und schlechter Versorgung. Florence Nightingale wurde durch ihren Einsatz für die Krankenpflege berühmt, und erstmals berichteten Zeitungskorrespondenten und Fotografen von den Schlachtfeldern.
+1853 gerieten Russland und das Osmanische Reich in Krieg. Großbritannien und Frankreich traten auf die Seite des Sultans, um den Vorstoß des Zaren zum Mittelmeer zu verhindern. Gekämpft wurde vor allem auf der Krim, um die Festung Sewastopol. Der Krieg kostete Hunderttausende das Leben, die meisten starben an Seuchen und schlechter Versorgung. Florence Nightingale wurde durch ihren Einsatz für die Krankenpflege berühmt, und die Öffentlichkeit war nah dabei: Zeitungskorrespondenten berichteten von der Front, und Fotografen wie [Roger Fenton](https://en.wikipedia.org/wiki/Roger_Fenton) schickten Bilder nach Hause.
 
 ![Gemälde: Offiziere jubeln in einem Spiegelsaal einem alten Mann auf einem Podest zu, in der Mitte steht einer in weißem Rock.](/bilder/neunzehn-proklamation.jpg "Die Ausrufung des Kaiserreichs in Versailles 1871, in der Fassung von 1885. Der Maler rückte Bismarck in Weiß ins Licht. | Gemälde: Anton von Werner, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_(3._Fassung_1885).jpg), gemeinfrei.")
 
@@ -349,7 +351,7 @@ Russland verlor. Politisch wichtiger als die Gebietsverluste war, dass die Solid
 
 Italien war nach Metternichs spöttischem Wort nur ein „geographischer Begriff“. Giuseppe Mazzini warb für eine geeinte Republik, seine Aufstände scheiterten. Zum Erfolg führte die nüchterne Politik des piemontesischen Ministerpräsidenten Camillo Cavour, der Napoleon III. als Verbündeten gewann.
 
-1859 besiegten Franzosen und Piemontesen die Österreicher bei Magenta und Solferino. Das Leid der Verwundeten von Solferino bewog den Genfer Henry Dunant, die Gründung des Roten Kreuzes anzustoßen. 1860 segelte Giuseppe Garibaldi mit rund tausend Freiwilligen nach Sizilien und eroberte in wenigen Monaten das Königreich beider Sizilien, das er dem König von Piemont überließ. 1861 wurde das Königreich Italien ausgerufen. Venetien kam 1866 hinzu, Rom 1870.
+1859 besiegten Franzosen und Piemontesen die Österreicher bei Magenta und Solferino. Das Leid der Verwundeten von Solferino bewog den Genfer Henry Dunant, die Gründung des Roten Kreuzes anzustoßen. 1860 segelte Giuseppe Garibaldi mit rund tausend Freiwilligen nach Sizilien und eroberte in wenigen Monaten das Königreich beider Sizilien. Das Land überließ er dem König von Piemont. 1861 wurde das Königreich Italien ausgerufen. Venetien kam 1866 hinzu, Rom 1870.
 
 Die Einheit auf der Karte war noch keine im Alltag. Nur eine kleine Minderheit sprach das Italienisch der Schriftsprache, der Süden fühlte sich vom Norden erobert, und dort führte der Staat jahrelang einen harten Kleinkrieg gegen Aufständische, die er pauschal als Briganten bezeichnete.
 
@@ -359,7 +361,7 @@ In Deutschland hatte der Zollverein seit 1834 die meisten Staaten außer Österr
 
 1862 berief Wilhelm I. im Streit um eine Heeresreform Otto von Bismarck zum Ministerpräsidenten. Bismarck erklärte, die großen Fragen der Zeit würden nicht durch Reden und Mehrheitsbeschlüsse entschieden, sondern durch „Eisen und Blut“, und regierte jahrelang ohne genehmigtes Budget. Er war kein Nationalist im Sinn der Paulskirche. Sein Ziel war die Macht Preußens, und die nationale Bewegung war dafür ein nützlicher Verbündeter.
 
-Drei Kriege brachten die Entscheidung. 1864 nahmen Preußen und Österreich Dänemark die Herzogtümer Schleswig und Holstein ab. 1866 kam es darüber zum Bruch, und Preußen siegte bei Königgrätz in wenigen Wochen. Der Deutsche Bund wurde aufgelöst, Österreich schied aus der deutschen Politik aus, und es entstand der Norddeutsche Bund.
+Drei Kriege brachten die Entscheidung. Den deutschen Weg dorthin, von 1815 bis 1914, verfolgt der Artikel [Einheit und Freiheit](/artikel/deutschland-einheit-und-freiheit/). 1864 nahmen Preußen und Österreich Dänemark die Herzogtümer Schleswig und Holstein ab. 1866 kam es darüber zum Bruch, und Preußen siegte bei Königgrätz in wenigen Wochen. Der Deutsche Bund wurde aufgelöst, Österreich schied aus der deutschen Politik aus, und es entstand der Norddeutsche Bund.
 
 1870 ging es gegen Frankreich. Anlass war der Streit um die Kandidatur eines Hohenzollern für den spanischen Thron. Bismarck kürzte ein Telegramm des Königs, die „Emser Depesche“, so zu, dass es wie eine Brüskierung wirkte, und Frankreich erklärte den Krieg. Die süddeutschen Staaten kämpften an Preußens Seite. Nach der Schlacht von Sedan geriet Napoleon III. in Gefangenschaft, in Paris wurde die Republik ausgerufen. Am 18. Januar 1871 proklamierten die deutschen Fürsten im Spiegelsaal von Versailles Wilhelm I. zum Deutschen Kaiser.
 
@@ -373,9 +375,9 @@ Das Kaiserreich war widersprüchlich. Der Reichstag wurde nach allgemeinem Männ
 
 ### Das Habsburgerreich
 
-Nach der Niederlage von 1866 einigte sich Kaiser Franz Joseph mit den Ungarn. Der „Ausgleich“ von 1867 schuf die Doppelmonarchie Österreich-Ungarn: zwei Staaten mit eigenen Parlamenten, verbunden durch den Monarchen, die Außenpolitik und das Heer. Deutschsprachige Österreicher und Magyaren waren die Gewinner, Tschechen, Polen, Ruthenen, Rumänen, Kroaten, Slowaken, Slowenen, Serben und Italiener fühlten sich in unterschiedlichem Maß zurückgesetzt.
+Nach der Niederlage von 1866 einigte sich Kaiser Franz Joseph mit den Ungarn. Der „Ausgleich“ von 1867 schuf die Doppelmonarchie Österreich-Ungarn: zwei Staaten mit eigenen Parlamenten, verbunden durch den Monarchen, die Außenpolitik und das Heer. Gewinner waren die deutschsprachigen Österreicher und die Magyaren. Die vielen anderen, von den Tschechen bis zu den Italienern, fühlten sich in unterschiedlichem Maß zurückgesetzt.
 
-Das Bild vom morschen „Völkerkerker“, der ohnehin zerfallen musste, halten viele Historiker heute für überzeichnet. Die Wirtschaft wuchs, die Rechtsordnung funktionierte, Wien, Budapest und Prag erlebten eine glänzende kulturelle Blüte, und die meisten Nationalbewegungen forderten vor 1914 mehr Rechte innerhalb des Reiches, nicht dessen Ende. Der Streit zwischen den Nationalitäten lähmte aber immer wieder das politische Leben, und mit dem benachbarten Serbien stellte ein Staat die Zugehörigkeit der südslawischen Gebiete offen infrage.
+Das Bild vom morschen „Völkerkerker“, der ohnehin zerfallen musste, halten viele Historiker heute für überzeichnet. Die Wirtschaft wuchs, die Rechtsordnung funktionierte, und Wien, Budapest und Prag erlebten eine glänzende kulturelle Blüte. Die meisten Nationalbewegungen forderten vor 1914 mehr Rechte innerhalb des Reiches, nicht dessen Ende. Der Streit zwischen den Nationalitäten lähmte aber immer wieder das politische Leben, und mit dem benachbarten Serbien stellte ein Staat die Zugehörigkeit der südslawischen Gebiete offen infrage.
 
 ### Russland zwischen Reform und Revolution
 
@@ -383,11 +385,11 @@ Die Niederlage auf der Krim hatte die Rückständigkeit des Zarenreichs bloßgel
 
 Eine Verfassung gab es nicht. Radikale Gruppen griffen zum Terror, und 1881 wurde Alexander II. durch eine Bombe getötet. Sein Nachfolger setzte auf Polizei, Zensur und Russifizierung. Zugleich trieb der Staat die Industrialisierung voran, unter dem Finanzminister Sergei Witte mit ausländischem, vor allem französischem Kapital, und begann 1891 den Bau der Transsibirischen Eisenbahn.
 
-1905 brach der Sturm los. Die Niederlagen gegen Japan und der „Blutsonntag“, an dem Truppen in Sankt Petersburg in eine friedliche Menge schossen, lösten Streiks, Meutereien und Bauernaufstände aus. Nikolaus II. versprach im Oktobermanifest Grundrechte und ein gewähltes Parlament, die Duma. Kaum war die Gefahr gebannt, beschnitt er ihre Befugnisse. Ministerpräsident Pjotr Stolypin verband harte Unterdrückung mit einer Agrarreform, die selbstständige Bauern schaffen sollte, und wurde 1911 erschossen. Russland wuchs vor 1914 wirtschaftlich rasch, und gerade dieses Wachstum beunruhigte die Generalstäbe in Berlin und Wien.
+1905 brach der Sturm los. An einem Sonntag im Januar führte der Priester [Georgi Gapon](https://en.wikipedia.org/wiki/Bloody_Sunday_(1905)) in Sankt Petersburg Arbeiter zum Winterpalast, um dem Zaren eine Bittschrift zu überreichen. Die Menschen trugen Ikonen und Bilder des Zaren und sangen. Dann schossen die Truppen. Dieser „Blutsonntag“ und die Niederlagen gegen Japan lösten Streiks, Meutereien und Bauernaufstände aus. Nikolaus II. versprach im Oktobermanifest Grundrechte und ein gewähltes Parlament, die Duma. Kaum war die Gefahr gebannt, beschnitt er ihre Befugnisse. Ministerpräsident Pjotr Stolypin verband harte Unterdrückung mit einer Agrarreform, die selbstständige Bauern schaffen sollte, und wurde 1911 erschossen. Russland wuchs vor 1914 wirtschaftlich rasch, und gerade dieses Wachstum beunruhigte die Generalstäbe in Berlin und Wien. Das ganze Bild zeichnet [Das Zarenreich 1815 bis 1917](/artikel/russland-19-jahrhundert/).
 
 ### Großbritannien und Frankreich
 
-Großbritannien bewältigte den Wandel ohne Revolution. Die Wahlrechtsreformen von 1867 und 1884 erweiterten den Kreis der Wähler auf einen Großteil der Männer, die Abschaffung der Getreidezölle 1846 machte den Freihandel zum Glaubenssatz, und Liberale und Konservative wechselten sich an der Regierung ab. Ungelöst blieb Irland: Am Vorabend des Krieges stand das Land wegen der geplanten Selbstverwaltung, der *Home Rule*, am Rand eines Bürgerkriegs.
+Großbritannien bewältigte den Wandel ohne Revolution. Die Wahlrechtsreformen von 1867 und 1884 erweiterten den Kreis der Wähler auf einen Großteil der Männer. Die Abschaffung der Getreidezölle 1846 machte den Freihandel zum Glaubenssatz. Liberale und Konservative wechselten sich an der Regierung ab. Ungelöst blieb Irland: Am Vorabend des Krieges stand das Land wegen der geplanten Selbstverwaltung, der *Home Rule*, am Rand eines Bürgerkriegs.
 
 Frankreich hatte seit 1789 mehrere Monarchien, Republiken und zwei Kaiserreiche erlebt. Die Dritte Republik, 1870 aus der Niederlage geboren, galt zunächst als Provisorium und wurde doch das dauerhafteste Regime seit der Revolution. Trotz häufig wechselnder Regierungen und erbitterter Kämpfe zwischen Republikanern, Monarchisten, Katholiken und Sozialisten festigte sie sich, baute Schulen und ein großes Kolonialreich auf.
 
@@ -395,9 +397,11 @@ Frankreich hatte seit 1789 mehrere Monarchien, Republiken und zwei Kaiserreiche 
 
 ### Die Orientalische Frage
 
-Europäische Diplomaten nannten das Osmanische Reich gern den „kranken Mann“. Die Formel war herablassend und unterschlug die Reformen der *Tanzimat*-Zeit seit 1839, mit denen Sultane und Beamte Verwaltung, Recht und Armee zu modernisieren suchten. Richtig ist, dass das Reich Gebiet um Gebiet verlor, durch Aufstände von innen und Eroberungen von außen. Die „Orientalische Frage“ lautete: Wer erbt, wenn es zerfällt? Russland wollte zu den Meerengen, Österreich fürchtete slawische Nationalstaaten an seiner Grenze, Großbritannien sorgte sich um den Weg nach Indien.
+Der gefährlichste Zündstoff lag freilich nicht in Paris oder London, sondern im Südosten.
 
-1875 erhoben sich Christen in Bosnien und der Herzegowina, 1876 schlugen osmanische Truppen und Freischärler einen Aufstand in Bulgarien mit Massakern nieder. 1877 griff Russland ein und stand bald vor Istanbul. Sein Friedensdiktat von San Stefano sah ein großes Bulgarien vor, das London und Wien nicht hinnehmen wollten. Auf dem Berliner Kongress von 1878 vermittelte Bismarck als „ehrlicher Makler“.
+Europäische Diplomaten nannten das Osmanische Reich gern den „kranken Mann“. Die Formel war herablassend und unterschlug die Reformen der *Tanzimat*-Zeit seit 1839, mit denen Sultane und Beamte Verwaltung, Recht und Armee zu modernisieren suchten. Richtig ist, dass das Reich Gebiet um Gebiet verlor, durch Aufstände von innen und Eroberungen von außen. Die „Orientalische Frage“ lautete: Wer erbt, wenn es zerfällt? Russland wollte zu den Meerengen, Österreich fürchtete slawische Nationalstaaten an seiner Grenze, Großbritannien sorgte sich um den Weg nach Indien. Wie das Reich selbst und seine Nachbarn um Reformen rangen, erzählt [Reform auf Kredit](/artikel/nahost-reformen/).
+
+1875 erhoben sich Christen in Bosnien und der Herzegowina, 1876 schlugen osmanische Truppen und Freischärler einen Aufstand in Bulgarien mit Massakern nieder. 1877 griff Russland ein und stand bald vor Istanbul. Sein Friedensdiktat von San Stefano sah ein großes Bulgarien vor, das London und Wien nicht hinnehmen wollten. Auf dem Berliner Kongress von 1878 vermittelte Bismarck als „ehrlicher Makler“. Über den Balkan entschieden dort die Großmächte. Serbien, Montenegro, Rumänien und Griechenland durften zwar Vertreter schicken, doch [Mitglieder des Kongresses](https://en.wikipedia.org/wiki/Congress_of_Berlin) waren sie nicht: Sie kamen nur hinzu, wenn es um ihre eigenen Länder ging.
 
 Serbien, Montenegro und Rumänien wurden als unabhängig anerkannt, Bulgarien verkleinert und geteilt, Österreich-Ungarn durfte Bosnien-Herzegowina besetzen, Großbritannien erhielt die Verwaltung Zyperns. Russland fühlte sich um seinen Sieg gebracht, Serbien sah Landsleute unter österreichischer Herrschaft, und die vertriebenen und getöteten Muslime des Balkans, Hunderttausende Menschen, kamen in Europas Bewusstsein kaum vor.
 
@@ -407,7 +411,7 @@ Die neuen Staaten waren mit ihren Grenzen nicht zufrieden. Jeder berief sich auf
 
 ### Vom Handelsstützpunkt zum Imperium
 
-Europäer hatten schon seit Jahrhunderten Kolonien besessen. Doch um 1800 beschränkte sich ihre Herrschaft in Afrika und Asien, abgesehen von Teilen Indiens und Südostasiens, weitgehend auf Küsten und Inseln. Im 19. Jahrhundert änderte sich das grundlegend. Nach einer oft zitierten Zählung des Wirtschaftshistorikers Philip Hoffman hatten Europäer zwischen 1492 und 1914 rund 84 Prozent der Erdoberfläche unter ihre Kontrolle gebracht, wobei auch Gebiete mitzählen, die sich wie große Teile Amerikas längst wieder gelöst hatten.
+Europäer hatten schon seit Jahrhunderten Kolonien besessen. Doch um 1800 beschränkte sich ihre Herrschaft in Afrika und Asien, abgesehen von Teilen Indiens und Südostasiens, weitgehend auf Küsten und Inseln. Im 19. Jahrhundert änderte sich das grundlegend. Nach einer oft zitierten Zählung des Wirtschaftshistorikers Philip Hoffman hatten Europäer zwischen 1492 und 1914 [rund 84 Prozent der Erdoberfläche](https://press.princeton.edu/isbn/9780691175843) unter ihre Kontrolle gebracht. Mitgezählt sind dabei auch Gebiete, die sich wie große Teile Amerikas längst wieder gelöst hatten.
 
 ![Holzstich: Herren sitzen an einem Tisch, hinter ihnen hängt eine große Karte Afrikas.](/bilder/neunzehn-kongo.jpg "Die Berliner Konferenz 1884 über Afrika. Kein Afrikaner saß am Tisch. | Bild: Adalbert von Rößler, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg), gemeinfrei.")
 
@@ -415,47 +419,53 @@ Die Motive waren vielfältig: Rohstoffe und Absatzmärkte, Anlagemöglichkeiten 
 
 ### Indien
 
-Britisch-Indien war das Herzstück des Empire. Bis 1857 herrschte dort die Ostindische Kompanie, ein Handelsunternehmen mit eigener Armee. In jenem Jahr meuterten indische Soldaten, und aus der Meuterei wurde in Nordindien ein breiter Aufstand. Er wurde mit großer Brutalität niedergeschlagen. 1858 übernahm die Krone die Herrschaft, 1877 wurde Königin Victoria zur Kaiserin von Indien ausgerufen.
+Britisch-Indien war das Herzstück des Empire. Bis 1857 herrschte dort die Ostindische Kompanie, ein Handelsunternehmen mit eigener Armee. In jenem Jahr meuterten indische Soldaten, und aus der Meuterei wurde in Nordindien ein breiter Aufstand. Er wurde mit großer Brutalität niedergeschlagen. 1858 übernahm die Krone die Herrschaft, 1877 wurde Königin Victoria zur Kaiserin von Indien ausgerufen. Mehr dazu in [Unter britischer Herrschaft](/artikel/britisch-indien/).
 
 Die Briten bauten Eisenbahnen, Kanäle, Gerichte und Universitäten. Indien zahlte dafür selbst, finanzierte eine Armee, die auch anderswo eingesetzt wurde, und blieb arm. In den Hungersnöten der späten 1870er- und 1890er-Jahre starben Millionen Menschen; die Politik der Kolonialverwaltung verschärfte die Not. 1885 entstand der Indische Nationalkongress. Seine Führer beriefen sich auf genau jene Ideen von Recht und Selbstregierung, die Europa für sich in Anspruch nahm.
 
 ### China und Japan
 
-China war im 18. Jahrhundert eine der reichsten und mächtigsten Gesellschaften der Erde. Britische Händler bezahlten den begehrten Tee zunehmend mit Opium aus Indien. Als die chinesische Regierung 1839 gegen den Schmuggel vorging, antwortete Großbritannien mit Krieg. Der Vertrag von Nanjing 1842 öffnete Häfen und überließ den Briten Hongkong. Es folgten ein zweiter Opiumkrieg, in dem Briten und Franzosen 1860 den kaiserlichen Sommerpalast zerstörten, und weitere „ungleiche Verträge“.
+China war im 18. Jahrhundert eine der reichsten und mächtigsten Gesellschaften der Erde. Britische Händler bezahlten den begehrten Tee zunehmend mit Opium aus Indien. 1839 schickte der chinesische Kaiser den Beamten [Lin Zexu](https://en.wikipedia.org/wiki/Lin_Zexu) nach Kanton, um den Schmuggel zu beenden. Lin ließ mehr als tausend Tonnen Opium vernichten und forderte Königin Victoria in einem offenen Brief auf, dem Handel ein Ende zu machen: China liefere Tee und Seide und bekomme dafür Gift. Eine Antwort erhielt er nicht, vermutlich erreichte der Brief sie nie. Großbritannien antwortete mit Krieg. Der Vertrag von Nanjing 1842 öffnete Häfen und überließ den Briten Hongkong. Es folgten ein zweiter Opiumkrieg, in dem Briten und Franzosen 1860 den kaiserlichen Sommerpalast zerstörten, und weitere „ungleiche Verträge“.
 
-Von innen erschütterten Aufstände das Reich, vor allem der Taiping-Krieg von 1850 bis 1864, der vermutlich über 20 Millionen Menschenleben kostete. Am Ende des Jahrhunderts steckten die Mächte Einflusszonen ab. Die Boxerbewegung, die sich gegen Ausländer und Missionare richtete, wurde 1900/1901 von einer Armee aus acht Staaten niedergeworfen. China wurde nie vollständig zur Kolonie, verlor aber einen großen Teil seiner Handlungsfreiheit. 1911 und 1912 stürzte die Kaiserherrschaft (ausführlich in der [Geschichte Chinas](/artikel/china/)).
+Von innen erschütterten Aufstände das Reich, vor allem der Taiping-Krieg von 1850 bis 1864, der vermutlich über 20 Millionen Menschenleben kostete. Am Ende des Jahrhunderts steckten die Mächte Einflusszonen ab. Die Boxerbewegung, die sich gegen Ausländer und Missionare richtete, wurde 1900 und 1901 von einer Armee aus acht Staaten niedergeworfen. China wurde nie vollständig zur Kolonie, verlor aber einen großen Teil seiner Handlungsfreiheit. 1911 und 1912 stürzte die Kaiserherrschaft (ausführlich in der [Geschichte Chinas](/artikel/china/)).
 
 [Japan](/artikel/japan/) ging einen anderen Weg. 1853 erzwang eine amerikanische Flotte die Öffnung des Landes. Nach 1868 übernahm die Meiji-Führung in atemberaubendem Tempo Technik, Verfassungsformen, Schulwesen und Militär nach westlichen Vorbildern, besiegte 1894 und 1895 China, verbündete sich 1902 mit Großbritannien und schlug 1904 und 1905 Russland. Zum ersten Mal in der Epoche hatte eine asiatische Macht eine europäische Großmacht in einem großen Krieg besiegt. Von Kairo bis Kalkutta wurde das aufmerksam registriert: Europas Überlegenheit war kein Naturgesetz.
 
+### Das Ende der Sklaverei
+
+In dasselbe Jahrhundert fällt ein Einschnitt, der Millionen Menschen unmittelbar betraf. 1807 verbot Großbritannien den Sklavenhandel, [1833 die Sklaverei](https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833) in den meisten seiner Kolonien. Entschädigt wurden die Besitzer, mit 20 Millionen Pfund, nicht die Versklavten. Viele von diesen mussten noch jahrelang als „Lehrlinge“ weiterarbeiten. Frankreich [schaffte die Sklaverei 1848 endgültig ab](https://en.wikipedia.org/wiki/Abolitionism), die Vereinigten Staaten 1865 nach einem Bürgerkrieg, Brasilien 1888 als letztes Land Amerikas. Den britischen Weg dorthin erzählt [Liverpools Schiffe](/artikel/britannien-sklaverei/).
+
+Der Kampf gegen die Sklaverei diente bald auch der Eroberung. Auf einer [Konferenz in Brüssel](https://en.wikipedia.org/wiki/Brussels_Anti-Slavery_Conference_1889%E2%80%9390) beschlossen die Mächte 1889 und 1890, den Sklavenhandel in Afrika zu bekämpfen. Das beste Mittel dafür sahen sie im Ausbau ihrer eigenen Kolonialherrschaft.
+
 ### Der Wettlauf um Afrika
 
-Noch um 1870 war der größte Teil Afrikas von afrikanischen Staaten und Gemeinschaften regiert. Frankreich hatte seit 1830 Algerien in einem langen, grausamen Krieg erobert, Briten und Buren saßen im Süden, sonst waren die Europäer vor allem an den Küsten. Binnen weniger Jahrzehnte änderte sich das fast vollständig.
+Noch um 1870 war der größte Teil Afrikas von afrikanischen Staaten und Gemeinschaften regiert. Frankreich hatte seit 1830 Algerien in einem langen, grausamen Krieg erobert, Briten und Buren saßen im Süden, sonst waren die Europäer vor allem an den Küsten. Binnen weniger Jahrzehnte änderte sich das fast vollständig. Wie die Afrikaner selbst dieses Jahrhundert erlebten und gestalteten, erzählt [Das afrikanische Jahrhundert](/artikel/afrika-19-jahrhundert/).
 
 1882 besetzten die Briten Ägypten, um den Suezkanal und ihre Geldanlagen zu sichern. 1884 und 1885 lud Bismarck zur Afrika-Konferenz nach Berlin. Dort wurde der Kontinent nicht, wie oft gesagt, am grünen Tisch vollständig aufgeteilt. Die Mächte vereinbarten Regeln, nach denen Ansprüche anerkannt werden sollten, und beschleunigten damit den Wettlauf. Afrikaner saßen nicht am Tisch.
 
 Besonders verheerend war die Herrschaft im Kongo. König Leopold II. von Belgien hatte sich das riesige Gebiet als persönlichen Besitz gesichert. Um Kautschuk zu erpressen, nahmen seine Leute Geiseln, brannten Dörfer nieder, töteten und verstümmelten. Die Bevölkerung schrumpfte dramatisch; die Schätzungen der Opfer gehen weit auseinander, weil es keine verlässlichen Zählungen gibt, und reichen in die Millionen. Eine internationale Protestbewegung zwang 1908 zur Übergabe an den belgischen Staat.
 
-In Deutsch-Südwestafrika führte die deutsche Kolonialtruppe seit 1904 einen Vernichtungskrieg gegen Herero und Nama. Menschen wurden in die Wüste getrieben, wo sie verdursteten, andere starben in Lagern. Zehntausende kamen um. Es war ein Völkermord, den die Bundesregierung 2021 als solchen aus heutiger Sicht anerkannt hat. Auch im Südafrikanischen Krieg von 1899 bis 1902 starben in britischen Lagern Zehntausende, burische Frauen und Kinder ebenso wie schwarze Afrikaner.
+In Deutsch-Südwestafrika führte die deutsche Kolonialtruppe seit 1904 einen Vernichtungskrieg gegen Herero und Nama. Menschen wurden in die Wüste getrieben, wo sie verdursteten, andere starben in Lagern. [Zehntausende kamen um](https://www.bpb.de/kurz-knapp/hintergrund-aktuell/335257/voelkermord-an-herero-und-nama-abkommen-zwischen-deutschland-und-namibia/). Es war ein Völkermord, den die Bundesregierung 2021 als solchen aus heutiger Sicht anerkannt hat. Auch im Südafrikanischen Krieg von 1899 bis 1902 starben in britischen Lagern Zehntausende, burische Frauen und Kinder ebenso wie schwarze Afrikaner.
 
-Afrikaner waren nicht nur Opfer. Sie verhandelten, verbündeten sich, wichen aus und kämpften. 1896 schlug das Heer des äthiopischen Kaisers Menelik II. bei Adua eine italienische Armee vernichtend. 1914 waren dennoch nur noch Äthiopien und Liberia unabhängig.
+Afrikaner waren nicht nur Opfer. Sie verhandelten, verbündeten sich, wichen aus und kämpften. Der äthiopische Kaiser Menelik II. ließ die europäischen Herrscher 1891 wissen, er habe [keineswegs die Absicht](https://books.openedition.org/cfee/1311), ein gleichgültiger Zuschauer zu bleiben, während ferne Mächte Afrika unter sich aufteilten. 1896 schlug sein Heer bei Adua eine italienische Armee vernichtend. 1914 waren dennoch nur noch Äthiopien und Liberia unabhängig.
 
 ### Warum Europa so überlegen war
 
-Die Überlegenheit hatte handfeste Gründe. Dampfboote fuhren Flüsse hinauf, Chinin senkte die Gefahr der Malaria, Hinterladergewehre und Maschinengewehre verschafften kleinen Truppen eine mörderische Feuerkraft. 1898 bei Omdurman im Sudan fielen rund zehntausend Kämpfer der Mahdisten, auf britisch-ägyptischer Seite waren es weniger als fünfzig. Telegrafen, Staatsfinanzen und Verwaltung erlaubten es, Kriege über Tausende Kilometer zu führen.
+Die Überlegenheit hatte handfeste Gründe. Dampfboote fuhren Flüsse hinauf, und Chinin senkte die Gefahr der Malaria. Hinterladergewehre und Maschinengewehre verschafften kleinen Truppen eine mörderische Feuerkraft. 1898 bei Omdurman im Sudan fielen rund zehntausend Kämpfer der Mahdisten, auf britisch-ägyptischer Seite waren es weniger als fünfzig. Telegrafen, Staatsfinanzen und Verwaltung erlaubten es, Kriege über Tausende Kilometer zu führen.
 
 Technik allein erklärt es aber nicht. Die Kolonialheere bestanden zum großen Teil aus einheimischen Soldaten, die Verwaltung stützte sich auf lokale Eliten, und die Europäer nutzten Rivalitäten zwischen Staaten und Gruppen. Ihre Herrschaft war häufig dünn und beruhte auf der Drohung mit Gewalt. Sie dauerte, gemessen an der Geschichte der betroffenen Länder, oft nur wenige Generationen, hinterließ aber Grenzen, Wirtschaftsstrukturen und Verletzungen, die bis heute nachwirken.
 
-Auch Europa selbst veränderte sich dadurch. Kaffee, Kakao, Kautschuk und Palmöl wurden Alltagswaren, Völkerschauen stellten Menschen wie Ausstellungsstücke zur Schau, und Schulbücher lehrten die Überlegenheit der „weißen Rasse“. Den weltweiten Zusammenhang behandelt der geplante Artikel [Der Westen erobert die Welt](/artikel/der-westen-erobert-die-welt-1750-1914/).
+Auch Europa selbst veränderte sich dadurch. Kaffee, Kakao, Kautschuk und Palmöl wurden Alltagswaren, Völkerschauen stellten Menschen wie Ausstellungsstücke zur Schau, und Schulbücher lehrten die Überlegenheit der „weißen Rasse“. Den weltweiten Zusammenhang behandelt der Artikel [Der Westen erobert die Welt](/artikel/der-westen-erobert-die-welt-1750-1914/).
 
 ## Die erste Globalisierung
 
-Nie zuvor war die Welt so eng verflochten wie um 1900. Waren, Kapital, Nachrichten und Menschen überquerten die Grenzen in einem Ausmaß, das nach 1914 erst Jahrzehnte später wieder erreicht wurde. Getreide aus Nordamerika, Argentinien und Russland, Wolle aus Australien und Fleisch in Kühlschiffen versorgten die europäischen Städte.
+Kolonien waren nur ein Teil des Netzes, das Europa über die Erde legte. Nie zuvor war die Welt so eng verflochten wie um 1900. Waren, Kapital, Nachrichten und Menschen überquerten die Grenzen in einem Ausmaß, das nach 1914 erst Jahrzehnte später wieder erreicht wurde. Getreide aus Nordamerika, Argentinien und Russland, Wolle aus Australien und Fleisch in Kühlschiffen versorgten die europäischen Städte.
 
 Das Rückgrat bildete der Goldstandard. Weil die wichtigen Währungen in festen Mengen Gold definiert waren, blieben die Wechselkurse stabil, und London war die Drehscheibe des Kreditwesens. Britische Anleger finanzierten Eisenbahnen in Argentinien, französische die in Russland. Wie aus Münzen und Banknoten ein weltweites Finanzsystem wurde, erzählt die [Geschichte des Geldes](/artikel/geschichte-des-geldes/).
 
 Die Gewinne waren ungleich verteilt. Europäische Bauern gerieten durch billiges Überseegetreide unter Druck, besonders in der langen Phase fallender Preise nach dem Börsenkrach von 1873. Viele Staaten kehrten zum Schutzzoll zurück, das Deutsche Reich 1879, während Großbritannien am Freihandel festhielt. Rohstoffländer wurden abhängig von wenigen Exportgütern und von Preisen, die anderswo entstanden.
 
-Manche Zeitgenossen schlossen aus der Verflechtung, ein großer Krieg sei sinnlos geworden. Der britische Autor Norman Angell argumentierte 1910 in *The Great Illusion*, selbst der Sieger würde sich dabei ruinieren. Er behauptete nicht, ein Krieg sei unmöglich, wurde aber oft so verstanden. Handel schafft Gründe für den Frieden, er erzwingt ihn nicht: Deutschland und Großbritannien waren füreinander wichtige Kunden und wurden dennoch Feinde.
+Manche Zeitgenossen schlossen aus der Verflechtung, ein großer Krieg sei sinnlos geworden. Der britische Autor Norman Angell argumentierte 1910 in *The Great Illusion*, selbst der Sieger würde sich dabei ruinieren. Er behauptete nicht, ein Krieg sei unmöglich, wurde aber oft so verstanden. Handel schafft Gründe für den Frieden, er erzwingt ihn nicht: Deutschland und Großbritannien waren füreinander wichtige Kunden und wurden dennoch Feinde. Wie es dazu kam, zeigt ein Blick auf die Diplomatie.
 
 ## Der Weg in die Konfrontation
 
@@ -475,7 +485,7 @@ Noch 1898 hatten Briten und Franzosen bei Faschoda im Sudan am Rand eines Kriege
 
 ### Die Krisen
 
-Ab 1905 jagte eine Krise die nächste. In der ersten Marokkokrise 1905 und 1906 wollte Berlin die Entente sprengen und schweißte sie enger zusammen. 1908 annektierte Österreich-Ungarn Bosnien-Herzegowina; Serbien tobte, Russland musste unter deutschem Druck zurückweichen und nahm sich vor, das nicht noch einmal zu tun. 1911 schickte Deutschland ein Kanonenboot nach Agadir, wieder endete es mit einem Kompromiss und verschärftem Misstrauen.
+Ab 1905 jagte eine Krise die nächste. In der ersten Marokkokrise 1905 und 1906 wollte Berlin die Entente sprengen und schweißte sie enger zusammen. 1908 annektierte Österreich-Ungarn Bosnien-Herzegowina. Serbien tobte, Russland musste unter deutschem Druck zurückweichen und nahm sich vor, das nicht noch einmal zu tun. 1911 schickte Deutschland ein Kanonenboot nach Agadir. Wieder endete es mit einem Kompromiss und verschärftem Misstrauen.
 
 Im selben Jahr griff Italien das Osmanische Reich in Libyen an. Dessen Schwäche ermutigte Serbien, Bulgarien, Griechenland und Montenegro, 1912 gemeinsam loszuschlagen. Sie vertrieben die Osmanen aus fast allen europäischen Gebieten und gerieten 1913 über die Beute selbst in Krieg. Serbien ging gewaltig vergrößert daraus hervor. Die Kriege waren von Massakern und Vertreibungen begleitet.
 
@@ -485,9 +495,9 @@ Die Großmächte hatten die Lage 1912 und 1913 noch einmal gemeinsam eingehegt, 
 
 Alle Mächte rüsteten. Die 1906 vom Stapel gelaufene britische *Dreadnought* machte ältere Schlachtschiffe veraltet und löste ein neues Wettbauen aus, das Großbritannien bis etwa 1912 klar für sich entschied. Nun verlagerte sich der Wettlauf auf die Landheere: 1913 vergrößerte Deutschland seine Armee, Frankreich verlängerte den Wehrdienst auf drei Jahre, und Russland beschloss ein großes Rüstungsprogramm.
 
-Die Generalstäbe arbeiteten Pläne aus, die auf raschen Angriff setzten. Der deutsche Plan, mit dem Namen Alfred von Schlieffens verbunden und von Helmuth von Moltke abgewandelt, sah für einen Zweifrontenkrieg vor, zuerst Frankreich durch das neutrale Belgien hindurch zu schlagen und sich dann gegen Russland zu wenden. Er ließ der Politik im Ernstfall fast keine Zeit.
+Die Generalstäbe arbeiteten Pläne aus, die auf raschen Angriff setzten. Der deutsche Plan, mit dem Namen Alfred von Schlieffens verbunden und von Helmuth von Moltke abgewandelt, war für einen Zweifrontenkrieg gedacht. Zuerst sollte Frankreich durch das neutrale Belgien hindurch geschlagen werden, dann wollte man sich gegen Russland wenden. Er ließ der Politik im Ernstfall fast keine Zeit. Wie fest dieser [Schlieffen-Plan](https://en.wikipedia.org/wiki/Schlieffen_Plan) war, ist allerdings umstritten. Der Historiker Terence Zuber hält ihn sogar für eine Erfindung der Nachkriegszeit, was viele Fachleute zurückweisen.
 
-Militarismus war mehr als Rüstung. Uniform und Dienstgrad verliehen Ansehen, Flotten- und Wehrvereine hatten viele Mitglieder, und manche sehnten sich nach dem Krieg als Befreiung aus einem als satt empfundenen Frieden. Andere warnten. Bertha von Suttner rief *Die Waffen nieder!* und erhielt 1905 den Friedensnobelpreis, die Haager Konferenzen von 1899 und 1907 suchten den Krieg durch Regeln zu begrenzen, und die Sozialisten bekannten sich zum Frieden der Völker. Begeisterung für den Krieg war keineswegs allgemein. Zur längeren Geschichte dieses Verhältnisses siehe [Militär und Zivilisation](/artikel/militaer-und-zivilisation/).
+Militarismus war mehr als Rüstung. Uniform und Dienstgrad verliehen Ansehen, Flotten- und Wehrvereine hatten viele Mitglieder, und manche sehnten sich nach dem Krieg als Befreiung aus einem als satt empfundenen Frieden. Andere warnten. Bertha von Suttner rief *Die Waffen nieder!* und erhielt 1905 den Friedensnobelpreis. Die Haager Konferenzen von 1899 und 1907 suchten den Krieg durch Regeln zu begrenzen, und die Sozialisten bekannten sich zum Frieden der Völker. Begeisterung für den Krieg war keineswegs allgemein. Zur längeren Geschichte dieses Verhältnisses siehe [Militär und Zivilisation](/artikel/militaer-und-zivilisation/).
 
 ## 1914: Die Ordnung zerbricht
 
@@ -541,6 +551,11 @@ Als 1914 die Soldaten an die Front fuhren, glaubten viele, sie seien zu Weihnach
 - Christopher Clark: *Die Schlafwandler. Wie Europa in den Ersten Weltkrieg zog*. DVA, München 2013.
 - Kenneth Pomeranz: *The Great Divergence. China, Europe, and the Making of the Modern World Economy*. Princeton University Press 2000.
 - Philip T. Hoffman: *Why Did Europe Conquer the World?* Princeton University Press 2015.
+- Paul W. Schroeder: *The Transformation of European Politics 1763–1848*. Oxford University Press 1994.
+- Benedict Anderson: *Imagined Communities. Reflections on the Origin and Spread of Nationalism*. Verso, London 1983.
+- John A. Hobson: *Imperialism. A Study*. 1902.
+- Norman Angell: *The Great Illusion*. Heinemann, London 1910.
+- Holger Afflerbach und David Stevenson (Hrsg.): *An Improbable War? The Outbreak of World War I and European Political Culture before 1914*. Berghahn Books 2007.
 - Annika Mombauer: [Julikrise und Kriegsschuld – Thesen und Stand der Forschung](https://www.bpb.de/apuz/182558/julikrise-und-kriegsschuld-thesen-und-stand-der-forschung). Aus Politik und Zeitgeschichte, Bundeszentrale für politische Bildung 2014.
 - Jörn Leonhard: *Die Büchse der Pandora. Geschichte des Ersten Weltkriegs*. C.H. Beck, München 2014.
 - Ian Kershaw: *Höllensturz. Europa 1914 bis 1949*. DVA, München 2016. Die Fortsetzung der Erzählung.
@@ -550,7 +565,9 @@ Die Daten und Ereignisse im Text geben überwiegend Handbuchwissen wieder und wu
 # Prüfpunkte
 
 - Die Bücher wurden nicht gelesen; ihre Angaben und Thesen beruhen auf Suchauszügen und allgemeinem Fachwissen. Auch der Aufsatz von Mombauer wurde nur in Auszügen geprüft.
-- Ohne eigene Recherche genannt: Schroeder, Anderson, Afflerbach, Hobson, Angell, Disraelis Unterhausrede, Bairochs Anteile an der Weltgewerbeerzeugung.
+- Zu Schroeder, Anderson, Afflerbach, Hobson und Angell sind nur die bibliografischen Angaben geprüft, nicht ihre Thesen. Bairochs Anteile wurden nur in einer Wiedergabe durch andere Forscher gelesen.
+- Die Schienenlänge stammt aus einem zeitgenössischen Sachbuch (Artur Fürst, *Die Welt auf Schienen*), nicht aus einer amtlichen Statistik.
+- Meneliks Satz von 1891 ist aus einer Wiedergabe in der Forschungsliteratur übersetzt, nicht am Original geprüft.
 - Auswanderung: Schätzungen reichen je nach Zählweise von etwa 40 bis 65 Millionen.
 - Opferzahlen (Irland, Taiping, Kongo, Südwestafrika, Omdurman) sind Schätzungen; der Kongo ist besonders umstritten.
 - Kaum behandelt: Skandinavien, die Iberische Halbinsel, die Niederlande und die Schweiz; Kunst, Musik und Literatur.
