@@ -14,7 +14,7 @@ von: -800
 bis: -146
 zeit: "Von den frühen Poleis bis zum Hellenismus"
 created: "2026-12-26"
-updated: "2026-12-26"
+updated: "2026-12-28"
 erschienen: 2026-12-26T23:58:00+01:00
 ---
 
@@ -24,7 +24,7 @@ Vor etwa 2600 Jahren behauptete ein Mann in der Hafenstadt Milet, am Anfang alle
 
 Genau das taten die Nächsten.
 
-Anaximander hielt nichts vom Wasser und setzte ein Grenzenloses an den Anfang. Andere nannten die Luft, Heraklit sah überall Wandel, Parmenides bestritt, dass sich überhaupt etwas ändert. Pythagoras und seine Anhänger fanden in den Zahlen die Ordnung der Welt. Keiner konnte sich auf ein Amt oder eine heilige Schrift berufen. Er musste Gründe nennen.
+Anaximander hielt nichts vom Wasser und setzte ein Grenzenloses an den Anfang. Andere nannten die Luft, Heraklit dachte über Wandel und Ordnung nach, Parmenides bestritt, dass sich überhaupt etwas ändert. Die Anhänger des Pythagoras fanden in den Zahlen die Ordnung der Welt. Keiner konnte sich auf ein Amt oder eine heilige Schrift berufen. Er musste Gründe nennen.
 
 ## Viele Städte, viele Meinungen
 
@@ -60,4 +60,4 @@ Die Griechen haben uns selten die richtige Antwort hinterlassen. Aber sie haben 
 
 ## Weiterlesen
 
-Wie aus den alten Erzählungen die ersten Erklärungen wurden, steht im Kapitel über [die Geburt der Philosophie](/artikel/griechenland-kristallisationspunkt/#kapitel-3). Und was Sokrates das Leben kostete, erzählt [sein Kapitel](/artikel/griechenland-kristallisationspunkt/#kapitel-7).
+Wie aus den alten Erzählungen die ersten Erklärungen wurden, steht im Kapitel über [die Geburt der Philosophie](/artikel/griechenland-kristallisationspunkt/#kapitel-3). Und was Sokrates das Leben kostete, erzählt [sein Kapitel](/artikel/griechenland-kristallisationspunkt/#kapitel-6).
