@@ -110,6 +110,8 @@ Wie kommt eine Republik dazu, die Geheimdiensten gründlich misstraut? Die Antwo
 
 Die Vereinigten Staaten hatten vor 1941 keinen zentralen Auslandsgeheimdienst. Heer, Marine und Außenministerium sammelten ihre Nachrichten jeweils selbst. Erst der Krieg änderte das. Im Juni 1942 entstand das Office of Strategic Services, kurz OSS. An seiner Spitze stand William Donovan, ein New Yorker Anwalt mit dem Spitznamen „Wild Bill“, der im Ersten Weltkrieg hoch dekoriert worden war.
 
+![Schwarz-Weiß-Foto: Ein Offizier in Uniform mit Stern auf der Schulter sitzt mit verschränkten Armen an einem Schreibtisch, rechts steht ein Globus.](/bilder/geheim-donovan.jpg "William Donovan, der Leiter des OSS, um 1945. | Foto: US-Nationalarchiv, Fotograf nicht genannt, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:William_Joseph_%28Wild_Bill%29_Donovan,_Head_of_the_OSS.jpg), gemeinfrei (US-Bundesbehörde), verkleinert.")
+
 Das OSS tat vieles auf einmal. Es wertete Berichte aus, warb Agenten an, setzte Saboteure ab und unterstützte Widerstandsgruppen in besetzten Ländern. Auf dem Höhepunkt hatte es [rund 13.000 Beschäftigte](https://en.wikipedia.org/wiki/Office_of_Strategic_Services). Für viele von ihnen war es eine prägende Zeit. Sie hatten gelernt, dass man hinter den Linien etwas bewirken kann, mit Geld, Sendern, Sprengstoff und den richtigen Freunden.
 
 Dabei lernten die Amerikaner viel von den Briten, die auf diesem Feld länger geübt waren. Und sie arbeiteten mit Partnern, die sie nach dem Krieg als Gegner ansehen sollten. Im Untergrund gegen die deutschen und italienischen Besatzer kämpften vielerorts Kommunisten an vorderster Stelle. Wer ihnen damals Waffen lieferte, dachte an den Sieg über Hitler, nicht an die Ordnung danach.
@@ -143,6 +145,8 @@ Kennan leitete den Planungsstab des Außenministeriums. Er kannte Russland aus l
 ## Italien: Die Wahl wird zur Schlacht
 
 Der erste große Ernstfall kam schnell. Seit Mai 1947 saßen die italienischen Kommunisten nicht mehr in der Regierung. Sie waren aber eine Massenpartei, gut organisiert, in Fabriken und Dörfern verwurzelt, getragen auch vom Ansehen des Widerstands gegen den Faschismus. Viele, die sie wählten, waren Landarbeiter, die endlich Land wollten, oder Arbeiter, die Lohn und Würde verlangten. Für sie war die Volksfront keine Marionette Moskaus, sondern ihre eigene Sache.
+
+![Verblasste rote Wandparole auf einer Hauswand in Rom: VOTA GARIBALDI LISTA N° 1, daneben eine kleine Gedenktafel.](/bilder/geheim-italien-wahlparole.jpg "Eine Wahlparole von 1948 im römischen Viertel Garbatella, später vom Bezirk restauriert: „Wählt Garibaldi, Liste Nr. 1“. Sie warb für die Volksfront. | Foto: Luciano, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Roma_-_Garbatella_-_Graffito_restaurato_dal_Municipio_-_Fronte_popolare_alle_elezioni_del_18_aprile_1948.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.de), verkleinert.")
 
 In Washington sah man vor allem die Gefahr. Ein Papier des Sicherheitsrats vom 8. März 1948, [NSC 1/3](https://history.state.gov/historicaldocuments/frus1948v03/d475), fasste sie zusammen. Die Kommunisten hätten reichlich Geld und könnten die armen nichtkommunistischen Parteien im Wahlkampf überrollen. Sechs Wochen blieben, um mit rechtzeitiger Hilfe für die gemäßigten Parteien den Trend zu bremsen oder umzukehren. Für den Fall, dass die Kommunisten trotzdem an die Macht kämen, dachte das Papier weiter: Eine feste Haltung der USA könne Nichtkommunisten dann zu einer letzten Anstrengung ermutigen, selbst auf die Gefahr eines Bürgerkriegs. Man solle außerdem öffentlich ankündigen, dass Italien keine Hilfe bekomme, falls Kommunisten in die Regierung einzögen. Als Sofortmaßnahmen nennt es unter anderem Reden und Briefaktionen zur italienischen Politik und die Zusage, für die Rückkehr Triests einzutreten. Diesen Abschnitt billigte Truman wenige Tage später. Die Liste der Hilfen für die italienische Regierung ist in der veröffentlichten Ausgabe ausgelassen.
 
@@ -188,6 +192,8 @@ Er begann mit Clausewitz. Krieg sei die Fortsetzung der Politik mit anderen Mitt
 
 Kennan wollte das ändern. Das Außenministerium sollte führen. Er dachte an Befreiungskomitees von Emigranten aus den sowjetisch beherrschten Ländern und an Unterstützung für antikommunistische Kräfte, wo sie bedroht waren. Einige Zeilen des Memorandums sind bis heute nicht freigegeben.
 
+![Schwarz-Weiß-Porträt eines jüngeren Mannes im Anzug mit Krawatte.](/bilder/geheim-kennan.jpg "George F. Kennan im Jahr 1947. | Foto: Harris & Ewing, Library of Congress, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:George_F._Kennan_1947.jpg), keine bekannten Beschränkungen (gemeinfrei), verkleinert.")
+
 Wenige Wochen später, am 17. Juni 1948, beschloss der Nationale Sicherheitsrat die Richtlinie [NSC 10/2](https://history.state.gov/historicaldocuments/frus1945-50Intel/d292). Sie begründete alles mit den „bösartigen verdeckten Aktivitäten“ der Sowjetunion. Die offene Außenpolitik müsse durch verdeckte Operationen ergänzt werden. Dafür wurde in der CIA ein neues Büro geschaffen, dessen Leiter der Außenminister vorschlug.
 
 Die Liste der erlaubten Mittel ist lang: Propaganda, Wirtschaftskrieg, vorbeugende direkte Aktionen einschließlich Sabotage und Sprengungen, Unterwanderung feindlicher Staaten, Hilfe für Untergrundbewegungen, Guerillas und Befreiungsgruppen von Flüchtlingen, außerdem Unterstützung einheimischer Antikommunisten in bedrohten Ländern. Ausdrücklich ausgenommen waren der offene Kampf regulärer Truppen und die Spionage.
@@ -203,6 +209,8 @@ Auffällig ist auch, was die Richtlinie nicht regelt. Sie nennt keine Grenze fü
 ## Wisners Büro
 
 Das neue Büro bekam einen unscheinbaren Namen: Office of Policy Coordination, Büro für Politikkoordinierung, kurz OPC. Der Name sollte ablenken. Am 1. September 1948 begann es seine Arbeit unter Frank Wisner, einem Anwalt, der im Krieg für das OSS in Rumänien gewesen war und dort erlebt hatte, wie die Sowjets ein Land unter ihre Kontrolle brachten.
+
+![Zeitleiste in neun Stationen vom Kriegsgeheimdienst OSS 1942 über die Gründung der CIA und die Aufträge NSC 4-A und NSC 10/2 bis zur Vereinigung von OPC und Spionagebüro 1952.](/bilder/geheim-auftrag-schema.svg "Wie aus einem Kriegsdienst ein geheimer Arm der CIA wurde. Rot sind die Aufträge des Nationalen Sicherheitsrats. | Eigenes Schema nach den Angaben und Quellen dieses Artikels.")
 
 Das OPC wuchs in einem Tempo, das selbst die eigene Leitung beunruhigte. Die [amtliche Geschichte der CIA](https://www.cia.gov/resources/csi/static/CIA-Under-Harry-Truman-CIA-Documents-1994-FrontMatter.pdf) nennt dazu Zahlen. Am Anfang, im Jahr 1949, hatte es etwa 300 Mitarbeiter und knapp fünf Millionen Dollar. Drei Jahre später waren es rund 2.800 Angestellte, dazu gut 3.000 Vertragskräfte im Ausland, und ein Budget von 82 Millionen Dollar. Die verdeckte Aktion war nach drei Jahren der teuerste Auftrag der CIA.
 
