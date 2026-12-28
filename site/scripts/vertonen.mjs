@@ -5,6 +5,7 @@
  *   npm run vertonen                  Aufträge für alle Artikel ohne aktuelle Aufnahme starten
  *   npm run vertonen -- <slug> …      nur für diese
  *   npm run vertonen -- --stimme=peter-yearsley …   andere Stimme
+ *   npm run vertonen -- --neu --stimme=erzaehlerin …   nur Artikel mit aktueller Aufnahme, noch einmal; saubere Stücke kommen aus dem Lager
  *   npm run vertonen -- --holen       fertige Aufnahmen in audio.json eintragen, Stand anzeigen
  *   npm run vertonen -- --veraltete-entfernen   Aufnahmen austragen, deren Artikel seither geändert wurde
  *   npm run vertonen -- --plan        zeigt nur, was zu tun wäre
@@ -41,6 +42,7 @@ const LISTE = join(SITE, 'src', 'daten', 'audio.json');
 const args = process.argv.slice(2);
 const holen = args.includes('--holen');
 const entfernen = args.includes('--veraltete-entfernen');
+const nochmal = args.includes('--neu');
 const nurPlan = args.includes('--plan');
 const STIMME = args.find((a) => a.startsWith('--stimme='))?.slice(9) ?? STANDARD;
 const gewuenscht = args.filter((a) => !a.startsWith('--'));
@@ -74,7 +76,8 @@ function artikelListe() {
       if (gewuenscht.length) console.log(`– ${a.slug}: Status ${a.status}, übersprungen`);
       return false;
     }
-    return !aufnahmen(a.slug).some((e) => e.stimme === STIMME && e.text === textKennung(a.titel, a.body));
+    const vorhanden = aufnahmen(a.slug).some((e) => e.stimme === STIMME && e.text === textKennung(a.titel, a.body));
+    return nochmal ? vorhanden : !vorhanden;
   });
 }
 

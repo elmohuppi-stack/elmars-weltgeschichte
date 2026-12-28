@@ -187,10 +187,11 @@ cd site && npm run vertonen               # alles Fehlende beauftragen (oder: --
 cd site && npm run vertonen -- --holen    # fertige Aufnahmen eintragen, Stand anzeigen
 cd site && npm run vertonen -- --veraltete-entfernen   # Aufnahmen geänderter Artikel austragen
 cd site && npm run vertonen -- --stimme=peter-yearsley   # andere Stimme (ohne Angabe: anna)
+cd site && npm run vertonen -- --neu --stimme=erzaehlerin <slug>   # vorhandene Aufnahme ausbessern
 ```
 
 1. Beauftragt werden veröffentlichte Artikel ohne aktuelle Aufnahme. Der Server arbeitet erst alle Aufträge für Anna ab, dann die für Peter Yearsley, dann die übrigen Stimmen. Innerhalb einer Stimme ist die Reihenfolge zufällig, aber je Artikel fest: Später beauftragte Artikel reihen sich irgendwo zwischen die wartenden ein. Die meiste Zeit braucht dabei die Prüfung mit Whisper; der Server rechnet auch weiter, wenn der Rechner aus ist. Nach einem Neustart des Servers `npm run vertonen` erneut ausführen.
-2. Der Text wird in Stücken gesprochen, mit Whisper mitgeschrieben und verglichen (`site/scripts/tts/arbeiter.py`). Gelingt ein Stück nach mehreren Versuchen nicht, entsteht keine Aufnahme; `--holen` zeigt die Meldung. Die Prüfgrenzen nicht lockern.
+2. Der Text wird in Stücken gesprochen, mit Whisper mitgeschrieben und verglichen (`site/scripts/tts/arbeiter.py`). Gelingt ein Stück nach mehreren Versuchen nicht, entsteht keine Aufnahme; `--holen` zeigt die Meldung. Die Prüfgrenzen nicht lockern. Bei der Erzählerin wird zusätzlich der Anfang jedes Stücks gemessen: Beim Nachsprechen der Vorlage sackt die Stimme im ersten Wort manchmal ab (klingt wie ein Rülpser) oder der erste Laut fehlt, was Whisper nicht bemerkt. Solche Stücke werden neu gesprochen, mit `--neu` auch die in vorhandenen Aufnahmen; saubere Stücke kommen dabei aus dem Lager. Ein laufender Container arbeitet mit dem alten Skript weiter, bis er neu gestartet wird.
 3. Die MP3 liegt in `/var/www/weltgeschichte-audio`, nicht im Git. Modelle und fertige Stücke liegen in `/srv/weltgeschichte-tts`; bei geänderten Artikeln werden nur die betroffenen Stücke neu gesprochen.
 4. `--holen` trägt die Aufnahmen in `site/src/daten/audio.json` ein (nie von Hand ändern). Dabei bestimmt es aus Textlänge und Sprechpausen der Stücke, wann welcher Absatz beginnt (`site/scripts/tts/absatzzeiten.mjs`). Passt der Text nicht mehr zur Aufnahme, entfällt die Markierung; `--veraltete-entfernen` trägt solche Aufnahmen aus, und `--holen` trägt sie nicht wieder ein. Nach `npm run build` committen und pushen, dann erscheint der Player.
 

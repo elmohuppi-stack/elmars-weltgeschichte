@@ -16,12 +16,15 @@ STIMMEN = {
     "peter-yearsley": {"art": "pocket", "modell": "german", "vorlage": "peter_yearsley"},
     "anna": {"art": "pocket", "modell": "german", "vorlage": "anna"},
     "ryan": {"art": "qwen", "modell": "0.6B-CustomVoice", "argumente": ["-s", "ryan"]},
-    "erzaehlerin": {"art": "qwen", "modell": "1.7B-Base", "argumente": ["--load-voice", "/w/stimmen/erzaehlerin.qvoice", "--icl-only"]},
+    "erzaehlerin": {"art": "qwen", "modell": "1.7B-Base", "argumente": ["--load-voice", "/w/stimmen/erzaehlerin.qvoice", "--icl-only"],
+                    "anfang_pruefen": True},
 }
 RATE = 24000
 VERSUCHE = 5
 MIN_TREUE = 0.9
 MAX_LUECKE = 5  # Wörter am Stück
+# Qwen schneidet bei nachgesprochenen Stimmen sonst blind 160 ms vom Anfang ab, oft mitten in den ersten Laut.
+QWEN_UMGEBUNG = {**os.environ, "QWEN_ICL_TRIM_FRAMES": "0"}
 
 for o in ("auftraege", "fertig", "fehler", "lager", "m", "stand", "vorrang"):
     os.makedirs(f"/w/{o}", exist_ok=True)
@@ -109,6 +112,43 @@ def fehlende_zahlen(soll, ist):
     return [z for z in ziffern(soll) if z not in gehoert]
 
 
+def anfangsfehler(datei):
+    """Wie stark der Anfang eines Stücks gestört ist, 0 heißt sauber.
+
+    Beim Nachsprechen einer Vorlage sackt die Stimme im ersten Wort manchmal ab, das klingt wie ein Rülpser,
+    oder das Stück beginnt mitten im Laut. Whisper versteht das Wort trotzdem. Gezählt werden die Fenster zu 10 ms
+    in den ersten 0,4 s Sprache, deren Tonhöhe deutlich unter der mittleren des Stücks liegt.
+    """
+    with wave.open(datei) as w:
+        rate = w.getframerate()
+        ton = np.frombuffer(w.readframes(min(w.getnframes(), rate * 12)), "<i2") / 32768
+    schritt, fenster = rate // 100, rate // 20
+    if len(ton) < fenster * 4:
+        return 0
+    f = np.lib.stride_tricks.sliding_window_view(ton, fenster)[::schritt]
+    f = f - f.mean(1, keepdims=True)
+    laut = np.sqrt((f ** 2).mean(1)) > 0.02
+    kurz, lang = rate // 400, rate // 50  # Perioden für 400 bis 50 Hz
+    k = np.fft.irfft(np.abs(np.fft.rfft(f, 4096, axis=1)) ** 2, axis=1)[:, :lang]
+    k = k / (k[:, :1] + 1e-9) / (1 - np.arange(lang) / fenster)
+    hoehe = np.zeros(len(f))
+    for i in np.flatnonzero(laut):
+        a, m = k[i], k[i, kurz:].max()
+        if m < 0.6:  # stimmlos
+            continue
+        # die erste starke Spitze, nicht die höchste: sonst landet die Messung oft eine Oktave zu tief
+        spitzen = np.flatnonzero((a[kurz + 1:-1] > 0.85 * m) & (a[kurz + 1:-1] >= a[kurz:-2]) & (a[kurz + 1:-1] >= a[kurz + 2:]))
+        if len(spitzen):
+            hoehe[i] = rate / (spitzen[0] + kurz + 1)
+    if not hoehe.any():
+        return 0
+    ab = int(np.argmax(laut))
+    kopf = hoehe[ab:ab + 40]
+    tief = int(((kopf > 0) & (kopf < 0.86 * np.median(hoehe[hoehe > 0]))).sum())
+    angeschnitten = np.sqrt((ton[:schritt] ** 2).mean()) > 0.01
+    return (tief if tief >= 3 else 0) + (100 if angeschnitten else 0)
+
+
 def lagername(stimme, text):
     """Wie lagername() in scripts/vertonen.mjs."""
     return hashlib.sha256((text if stimme == "ryan" else f"{stimme}|{text}").encode()).hexdigest()[:20]
@@ -117,7 +157,8 @@ def lagername(stimme, text):
 def spreche(t, stimme):
     """Gibt die WAV-Datei eines geprüften Stücks zurück; fertige Stücke kommen aus dem Lager."""
     datei = f"/w/lager/{lagername(stimme, t['text'])}.wav"
-    if os.path.exists(datei):
+    anfang = anfangsfehler if STIMMEN[stimme].get("anfang_pruefen") else lambda _: 0
+    if os.path.exists(datei) and not anfang(datei):
         return datei
     bestes, meldung = None, ""
     for versuch in range(VERSUCHE):
@@ -125,7 +166,7 @@ def spreche(t, stimme):
         if STIMMEN[stimme]["art"] == "qwen":
             lauf = subprocess.run(["/opt/qwen/qwen_tts", "-d", f"/w/m/{STIMMEN[stimme]['modell']}", *STIMMEN[stimme]["argumente"], "-l", "German", "--int8", "-j", "4",
                                    "--seed", str(42 + versuch), "--text", t["text"], "-o", probe],
-                                  capture_output=True, text=True)
+                                  capture_output=True, text=True, env=QWEN_UMGEBUNG)
             if lauf.returncode:
                 meldung = lauf.stderr[-300:]
                 continue
@@ -137,11 +178,13 @@ def spreche(t, stimme):
         treue, luecke = abgleich(t["soll"], ist)
         kurz = len(worte(t["soll"])) < 20 and luecke <= 2  # ein fremder Name kippt sonst die Quote
         if (treue >= MIN_TREUE or kurz) and luecke <= MAX_LUECKE:
-            rang = (len(fehlende_zahlen(t["soll"], ist)), -treue)
+            rang = (len(fehlende_zahlen(t["soll"], ist)), anfang(probe), -treue)
             if bestes is None or rang < bestes[0]:
                 bestes = (rang, probe)
-            if not rang[0]:
+            if not rang[0] and not rang[1]:
                 break
+            if rang[1]:
+                print("  Anfang gestört, neuer Versuch:", rang[1], t["soll"][:40], flush=True)
         else:
             meldung = f"{round(treue * 100)} % Übereinstimmung, {luecke} Wörter am Stück anders\n Soll: {t['soll'][:200]}\n Ist:  {ist[:200]}"
             print("  verworfen:", meldung, flush=True)
