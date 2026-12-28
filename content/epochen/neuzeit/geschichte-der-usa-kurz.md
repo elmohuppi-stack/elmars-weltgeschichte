@@ -68,4 +68,4 @@ Nach 1989 blieb nur eine Supermacht. Heute ist sie noch immer reich, erfinderisc
 
 ## Weiterlesen
 
-Wie man eine Republik erfindet, erzählt das Kapitel über [die Verfassung](/artikel/usa/#kapitel-5). Und wie Amerika an Europa vorbeizog, steht bei der [Industriemacht](/artikel/usa/#kapitel-9).
+Wie man eine Republik erfindet, erzählt das Kapitel über [die Verfassung](/artikel/usa/#kapitel-5). Und wie Amerika an Europa vorbeizog, steht bei der [Industriemacht](/artikel/usa/#kapitel-8).
