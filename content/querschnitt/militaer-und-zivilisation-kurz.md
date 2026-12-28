@@ -14,7 +14,7 @@ von: -3000
 bis: 2026
 zeit: "5000 Jahre Militärgeschichte"
 created: "2026-12-26"
-updated: "2026-12-26"
+updated: "2026-12-28"
 erschienen: 2026-12-26T21:00:00+01:00
 ---
 
@@ -42,7 +42,7 @@ Und die Mongolen? Sie verwüsteten ganze Landstriche und verbanden danach Eurasi
 
 ## Kanonen, Steuern, Rechner
 
-1453 brachen die Geschütze des Sultans die Mauern von Konstantinopel auf. Feuerwaffen waren teuer. Wer mithalten wollte, brauchte stehende Heere, regelmäßige Steuern und Kredit. Aus dieser Not wuchs ein gutes Stück des modernen Staates.
+1453 brachen die Geschütze des Sultans die Mauern von Konstantinopel auf. Feuerwaffen waren teuer. Wer mithalten wollte, brauchte stehende Heere, regelmäßige Steuern und Kredit. Aus dieser Not wuchs, so sehen es viele Historiker, ein gutes Stück des modernen Staates. Andere halten dagegen, erst der starke Staat habe die großen Heere möglich gemacht.
 
 Die Weltkriege spannten Fabriken und Labore ein. Radar, Raketen, die Atombombe und frühe Rechner wie der britische Colossus entstanden oder reiften unter diesem Druck. Im Kalten Krieg bezahlte das amerikanische Verteidigungsministerium den Vorläufer des Internets und die Satellitennavigation.
 
@@ -60,4 +60,4 @@ Entscheidend war am Ende wohl, was eine Gesellschaft mit diesen Fähigkeiten anf
 
 ## Weiterlesen
 
-Wie die Ruderer Athens zu politischem Gewicht kamen, erzählt das Kapitel über die [griechischen Stadtstaaten](/artikel/militaer-und-zivilisation/#kapitel-5). Und was wäre ohne Kriege aus uns geworden? Der Artikel wagt sich auch an [diese Frage](/artikel/militaer-und-zivilisation/#kapitel-22).
+Wie die Ruderer Athens zu politischem Gewicht kamen, erzählt das Kapitel über die [griechischen Stadtstaaten](/artikel/militaer-und-zivilisation/#kapitel-5). Und was wäre ohne Kriege aus uns geworden? Der Artikel wagt sich auch an [diese Frage](/artikel/militaer-und-zivilisation/#kapitel-16).
