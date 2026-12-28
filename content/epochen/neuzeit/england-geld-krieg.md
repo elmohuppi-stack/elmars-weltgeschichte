@@ -235,7 +235,7 @@ Am 21. Oktober 1805 traf Admiral Horatio Nelson vor dem Kap Trafalgar in Südspa
 
 Der Unterschied lag nicht allein in seinem kühnen Plan. Die britischen Mannschaften waren in Jahren der Blockade auf See geübt worden, die französischen lagen meist im Hafen. Hinter der Übung stand wieder das Geld: für Proviant, Reparaturen, Werften und Sold.
 
-An Land blieb Napoleon überlegen. Er schlug Österreich, Preußen und Russland und versuchte, die Briten über ihre Kasse zu besiegen. 1806 verbot er dem Kontinent jeden Handel mit ihnen. Diese [Kontinentalsperre](https://en.wikipedia.org/wiki/Continental_System) traf hart, vor allem zwischen 1810 und 1812. Aber sie hatte Löcher, so groß wie die Küsten Europas. Geschmuggelt wurde überall, und die Briten verlagerten ihren Handel nach Übersee. Als Russland 1810 seine Häfen wieder öffnete, marschierte Napoleon zwei Jahre später dort ein. Von diesem Feldzug erholte er sich nicht.
+An Land blieb Napoleon überlegen. Er schlug Österreich, Preußen und Russland und versuchte, die Briten über ihre Kasse zu besiegen. 1806 [verbot er dem Kontinent jeden Handel mit ihnen](/artikel/kontinentalsperre/). Diese [Kontinentalsperre](https://en.wikipedia.org/wiki/Continental_System) traf hart, vor allem zwischen 1810 und 1812. Aber sie hatte Löcher, so groß wie die Küsten Europas. Geschmuggelt wurde überall, und die Briten verlagerten ihren Handel nach Übersee. Als Russland 1810 seine Häfen wieder öffnete, marschierte Napoleon zwei Jahre später dort ein. Von diesem Feldzug erholte er sich nicht.
 
 Auch auf See machte sich Großbritannien neue Feinde. Es hielt neutrale Schiffe an, suchte an Bord nach Deserteuren und presste dabei auch Amerikaner in den Dienst. Das trug 1812 zum Krieg mit den Vereinigten Staaten bei.
 

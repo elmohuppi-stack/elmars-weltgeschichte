@@ -1,6 +1,6 @@
 # Plan: Reihe Napoleon
 
-Stand 28. Dezember 2026. **Freigegeben am 28. Dezember 2026 mit 14 Teilen.** Die Langfassungen sind in Arbeit; Kurzfassungen, Bilder und Vertonung sind noch nicht beauftragt. Titel „Napoleon: Fünfzehn Jahre, die Europa umbauten“, 14 Teile, alle neu. Rubrik: „Umbrüche“.
+Stand 28. Dezember 2026. **Freigegeben am 28. Dezember 2026 mit 14 Teilen.** Die 14 Langfassungen sind geschrieben und geprüft, die Protokolle liegen in `protokolle/`; Kurzfassungen, Bilder und Vertonung sind noch nicht beauftragt. Titel „Napoleon: Fünfzehn Jahre, die Europa umbauten“, 14 Teile, alle neu. Rubrik: „Umbrüche“.
 
 ## Urteil über den Ausgangsentwurf
 
@@ -163,7 +163,7 @@ Teil 5 erzählt die Entscheidungen in Paris und Guadeloupe, nicht noch einmal di
 
 ## Stand der Prüfung
 
-Dies ist eine Prüfung des Konzepts, noch keine Artikelrecherche. Per Websuche nachgesehen am 28. Dezember 2026, meist nur anhand der Suchergebnisse:
+Dieser Abschnitt gibt die Prüfung des Konzepts vor dem Schreiben wieder; Belege und offene Punkte der fertigen Teile stehen in den Artikeln und Protokollen. Per Websuche nachgesehen am 28. Dezember 2026, meist nur anhand der Suchergebnisse:
 
 - **Sklaverei 1802:** [Fondation Napoléon](https://www.napoleon.org/histoire-des-2-empires/articles/point-dhistoire-le-retablissement-de-lesclavage-par-napoleon/), [Aufsatz zu Guadeloupe](https://www.erudit.org/revue/bshg/2009/v/n152/1036868ar.pdf)
 - **Code civil:** [Fondation Napoléon zu Cambacérès](https://www.napoleon.org/histoire-des-2-empires/articles/cambaceres-et-le-code/), [Conseil d'État zu Portalis](https://conseil-etat.fr/site/qui-sommes-nous/le-conseil-d-etat/histoire-et-patrimoine/les-grandes-figures-de-la-juridiction-administrative/jean-etienne-marie-portalis). Wie viele Sitzungen Napoleon leitete, wird verschieden angegeben.

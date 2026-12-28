@@ -419,6 +419,40 @@ export const UMBRUECHE: Reihe[] = [
     wirkung: ['rom-untergang-europa-lang', 'china', 'osmanen-safawiden-moguln', 'der-westen-erobert-die-welt-1750-1914', 'die-moderne-welt-seit-1945'],
   },
   {
+    slug: 'napoleon', titel: 'Napoleon', leittitel: 'Fünfzehn Jahre, die Europa umbauten',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Er versprach, die Revolution zu vollenden, und machte sich zum Kaiser. Was brachte er Europa, und wer bezahlte dafür?',
+    bild: '/bilder/geburt-goya.jpg', ausschnitt: '50% 40%',
+    zeit: '1787 bis heute', von: 1787,
+    gruppen: [
+      { titel: 'Aus der Revolution', teile: [
+        { topic: 'franzoesische-revolution', titel: 'Die Republik findet keine Ruhe', zeit: '1787 – 1799', text: 'Vom leeren Staatsschatz zum Staatsstreich: warum Frankreich keinen Halt fand.' },
+        { topic: 'napoleon-aufstieg', titel: 'Der Korse', zeit: '1769 – 1799', text: 'Wie ein Außenseiter durch Krieg, Glück und Selbstdarstellung an die Macht kam.' },
+      ] },
+      { titel: 'Der neue Staat', teile: [
+        { topic: 'napoleon-alleinherrschaft', titel: 'Ordnung statt Freiheit', zeit: '1799 – 1804', text: 'Präfekten, Polizei, Volksabstimmungen und am Ende eine Krone.' },
+        { topic: 'napoleon-reformen', titel: 'Gleiches Recht für alle Männer', zeit: '1800 – 1810', text: 'Gesetzbuch, Bank und Schulen, und was davon Frauen und Arbeiter hatten.' },
+        { topic: 'napoleon-karibik', titel: 'Die Ketten kehren zurück', zeit: '1794 – 1804', text: 'Saint-Domingue, Guadeloupe und die Wiedereinführung der Sklaverei.' },
+      ] },
+      { titel: 'Das Reich der Brüder', teile: [
+        { topic: 'napoleon-mitteleuropa', titel: 'Tausend Jahre in drei Jahren', zeit: '1803 – 1807', text: 'Das alte Reich verschwindet, Preußen zerbricht und beginnt neu.' },
+        { topic: 'napoleon-satelliten', titel: 'Königreiche für Geschwister', zeit: '1804 – 1812', text: 'Befreier oder Besatzer? Italien, Holland, Westphalen und Warschau.' },
+        { topic: 'kontinentalsperre', titel: 'Krieg gegen den Handel', zeit: '1806 – 1812', text: 'Zucker, Schmuggel und der Versuch, England auszuhungern.' },
+        { topic: 'napoleon-alltag', titel: 'Das Los und die Einquartierung', zeit: '1798 – 1814', text: 'Rekruten, Fahnenflüchtige, Frauen und Dörfer im Dauerkrieg.' },
+      ] },
+      { titel: 'Der Sturz', teile: [
+        { topic: 'napoleon-spanien', titel: 'Spanien gibt nicht auf', zeit: '1807 – 1814', text: 'Aufstand, Guerilla und ein Krieg, den niemand beenden konnte.' },
+        { topic: 'napoleon-russland', titel: 'Der Weg nach Moskau', zeit: '1810 – 1812', text: 'Warum der größte Feldzug seiner Zeit im Untergang endete.' },
+        { topic: 'napoleon-sturz', titel: 'Einer gegen alle', zeit: '1813 – 1814', text: 'Leipzig, Paris und die Frage, wer Napoleon wirklich stürzte.' },
+      ] },
+      { titel: 'Danach', teile: [
+        { topic: 'wiener-kongress', titel: 'Der Kongress und die hundert Tage', zeit: '1814 – 1815', text: 'Europa wird neu geordnet, während der Gestürzte zurückkehrt.' },
+        { topic: 'napoleon-erbe', titel: 'Die Legende von St. Helena', zeit: '1815 – heute', text: 'Wie ein Gefangener seinen Ruhm schrieb und was von seinem Werk blieb.' },
+      ] },
+    ],
+    wirkung: ['geburt-des-modernen-europa-1700-1815', 'das-lange-19-jahrhundert-1815-1914', 'deutschland-einheit-und-freiheit', 'amerika-unabhaengigkeit'],
+  },
+  {
     slug: 'kommunismus', titel: 'Kommunismus', leittitel: 'Traum, Revolution und Wirklichkeit',
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Was aus dem Versprechen einer Gesellschaft ohne Herren und Knechte wurde, und warum.',

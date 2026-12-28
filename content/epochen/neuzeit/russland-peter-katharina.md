@@ -223,7 +223,7 @@ Die Behandlung war verschieden. Finnland durfte lange fast wie ein eigener Staat
 
 Katharinas Enkel Alexander der Erste kam 1801 durch die Ermordung seines Vaters auf den Thron. Er schwärmte für Verfassungen und zögerte mit allen. Gegen Napoleon verlor er 1805 bei Austerlitz und schloss 1807 in Tilsit Frieden. Als Russland den Handel mit England wieder aufnahm, entschloss sich Napoleon zum Krieg.
 
-Im Juni 1812 überschritt die Grande Armée die Memel, mehrere hunderttausend Mann aus halb Europa. Die Russen wichen zurück, teils aus Plan, teils aus Not. Bei Borodino stellten sie sich im September. Die Schlacht gehört zu den blutigsten der Zeit, ohne klaren Sieger. Napoleon zog in Moskau ein und fand eine fast leere Stadt, die bald brannte. Alexander verhandelte nicht.
+Im Juni 1812 [überschritt die Grande Armée die Memel](/artikel/napoleon-russland/), mehrere hunderttausend Mann aus halb Europa. Die Russen wichen zurück, teils aus Plan, teils aus Not. Bei Borodino stellten sie sich im September. Die Schlacht gehört zu den blutigsten der Zeit, ohne klaren Sieger. Napoleon zog in Moskau ein und fand eine fast leere Stadt, die bald brannte. Alexander verhandelte nicht.
 
 Im Oktober zog Napoleon ab. Der Rückweg wurde zur Katastrophe: Hunger, Seuchen, Frost, Angriffe von Kosaken und Bauern. Nur ein kleiner Rest erreichte die Grenze. Tolstoi hat daraus die Lehre gemacht, das Volk und nicht die Feldherren hätten gesiegt. Die neuere Forschung, etwa Dominic Lieven, betont dagegen, wie gut Russland Heer, Pferde und Nachschub organisiert hatte, vor allem im Feldzug danach, der bis Paris führte. Im März 1814 ritt Alexander an der Spitze der Verbündeten in die französische Hauptstadt ein.
 

@@ -99,7 +99,7 @@ Die Feier war der Höhepunkt eines Versuchs, der ein Jahrhundert früher begonne
 
 ## Napoleon am Nil
 
-1798 landete ein französisches Heer unter dem jungen General Napoleon Bonaparte bei Alexandria. Er wollte England den Weg nach Indien versperren. Die mamlukischen Reiter, die Ägypten unter osmanischer Oberhoheit beherrschten, griffen ihn bei den Pyramiden an und wurden in geschlossenen Karrees niedergemäht. Napoleon ließ Flugblätter verteilen, er sei ein Freund des Islam. Die Kairoer glaubten ihm wenig. Der Gelehrte al-Dschabarti beschrieb in seiner Chronik, wie fremd ihm die Franzosen vorkamen, und bewunderte zugleich ihre Bibliotheken.
+1798 landete ein französisches Heer unter dem jungen General [Napoleon Bonaparte](/artikel/napoleon-aufstieg/) bei Alexandria. Er wollte England den Weg nach Indien versperren. Die mamlukischen Reiter, die Ägypten unter osmanischer Oberhoheit beherrschten, griffen ihn bei den Pyramiden an und wurden in geschlossenen Karrees niedergemäht. Napoleon ließ Flugblätter verteilen, er sei ein Freund des Islam. Die Kairoer glaubten ihm wenig. Der Gelehrte al-Dschabarti beschrieb in seiner Chronik, wie fremd ihm die Franzosen vorkamen, und bewunderte zugleich ihre Bibliotheken.
 
 Militärisch endete das Unternehmen schlecht. Die britische Flotte zerstörte die französischen Schiffe bei Abukir, Napoleon kehrte 1799 heimlich zurück, 1801 zogen die Franzosen ab. Es blieb ein Werk von Gelehrten, die Denkmäler, Tiere und Sitten beschrieben, und der Stein von Rosette, mit dem Champollion 1822 die Hieroglyphen entziffern sollte. Für die Herrscher der Region blieb eine Lehre: Die alten Heere genügten nicht.
 

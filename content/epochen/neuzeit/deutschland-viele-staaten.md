@@ -226,7 +226,7 @@ Für die Betroffenen war das ein Umsturz. Was tausend Jahre bestanden hatte, ver
 
 ## Das Ende eines Reiches
 
-1805 schlug Napoleon Österreich und Russland bei Austerlitz. Im Juli 1806 schlossen sich sechzehn süd- und westdeutsche Fürsten unter seinem Schutz zum Rheinbund zusammen und erklärten ihren Austritt aus dem Reich. Franz II., der sich schon 1804 vorsorglich zum Kaiser von Österreich erklärt hatte, legte am 6. August 1806 die römische Kaiserkrone nieder und löste das Reich auf.
+1805 [schlug Napoleon Österreich und Russland](/artikel/napoleon-mitteleuropa/) bei Austerlitz. Im Juli 1806 schlossen sich sechzehn süd- und westdeutsche Fürsten unter seinem Schutz [zum Rheinbund zusammen](/artikel/napoleon-satelliten/) und erklärten ihren Austritt aus dem Reich. Franz II., der sich schon 1804 vorsorglich zum Kaiser von Österreich erklärt hatte, legte am 6. August 1806 die römische Kaiserkrone nieder und löste das Reich auf.
 
 Goethe notierte auf der Reise, sein Diener und sein Kutscher hätten sich auf dem Bock gezankt, und das habe die Reisenden mehr beschäftigt als die Nachricht. Ob das Gleichgültigkeit zeigt oder eine nachträgliche Pointe ist, lässt sich nicht sagen. Andere Zeitgenossen beklagten den Verlust tief. Nach mehr als tausend Jahren, gerechnet seit Karl, gab es keinen Kaiser des Westens mehr.
 
@@ -244,7 +244,7 @@ Die Bauernbefreiung hatte ihren Preis: Viele Bauern mussten Land abtreten und wu
 
 ![Gemälde: Ein Reiter überbringt drei Monarchen auf freiem Feld eine Meldung, ringsum Offiziere und Verwundete.](/bilder/deutschland-staaten-leipzig.jpg "Die Siegesmeldung an die verbündeten Monarchen bei Leipzig 1813, gemalt von Johann Peter Krafft. Das Bild stellt die Fürsten in den Mittelpunkt. | Bild: Johann Peter Krafft, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HGM_Krafft_Sigesmeldung_bei_Leipzig_1813.jpg), gemeinfrei, verkleinert.")
 
-Im Oktober 1813 siegten Russen, Preußen, Österreicher und Schweden bei Leipzig in der größten Schlacht, die Europa bis dahin gesehen hatte. 1815 wurde Napoleon bei Waterloo endgültig geschlagen, auch durch preußische Truppen unter Blücher.
+Im Oktober 1813 [siegten Russen, Preußen, Österreicher und Schweden bei Leipzig](/artikel/napoleon-sturz/) in der größten Schlacht, die Europa bis dahin gesehen hatte. 1815 wurde Napoleon bei Waterloo endgültig geschlagen, auch durch preußische Truppen unter Blücher.
 
 War das ein Volkskrieg? Die Begeisterung war vorhanden, besonders in Preußen, aber vor allem entschieden reguläre Armeen und die Bündnisse der Fürsten. Die Erzählung vom ganzen Volk, das sich erhob, wurde im 19. Jahrhundert zum Gründungsmythos, auf den sich Liberale und Nationale beriefen. Wie es danach weiterging, erzählt der [nächste Teil](/artikel/deutschland-einheit-und-freiheit/).
 

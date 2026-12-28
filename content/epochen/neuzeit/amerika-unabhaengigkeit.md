@@ -93,7 +93,7 @@ Die Sieger schufen eine Republik mit gewählten Vertretern, getrennten Gewalten 
 
 ## Als der König verschwand
 
-In Spanisch-Amerika kam der Anstoß von außen. 1808 marschierte Napoleon in Spanien ein und setzte seinen Bruder auf den Thron. Wer regierte jetzt? In den Städten bildeten sich Räte, die vorläufig für den gefangenen König Ferdinand handeln wollten und bald mehr wollten. Die Kreolen, die amerikanischen Spanier, forderten Gleichstellung, dann Selbstregierung.
+In Spanisch-Amerika kam der Anstoß von außen. 1808 [marschierte Napoleon in Spanien ein](/artikel/napoleon-spanien/) und setzte seinen Bruder auf den Thron. Wer regierte jetzt? In den Städten bildeten sich Räte, die vorläufig für den gefangenen König Ferdinand handeln wollten und bald mehr wollten. Die Kreolen, die amerikanischen Spanier, forderten Gleichstellung, dann Selbstregierung.
 
 Der Weg dahin war lang und blutig. In Mexiko rief 1810 der Priester Miguel Hidalgo die armen Bauern zum Aufstand, die alten Eliten bekamen Angst vor einer Revolution von unten. Mexiko wurde erst 1821 unabhängig, unter Führern, die gerade diese Furcht teilten. Im Norden Südamerikas führte Simón Bolívar, im Süden José de San Martín, der 1817 mit einem Heer die Anden überquerte, Chile befreite und 1821 nach Lima kam. 1824 siegten die Patrioten bei Ayacucho.
 

@@ -117,7 +117,7 @@ Und vieles gab es 1815 noch nicht. Es gab kein Deutschland und kein Italien als 
 
 ### Der Wiener Kongress
 
-Vom Herbst 1814 bis zum Juni 1815 trafen sich Monarchen und Minister in Wien. Der österreichische Außenminister Klemens von Metternich, der britische Außenminister Lord Castlereagh, Zar Alexander I., die preußische Delegation um Hardenberg und für das besiegte Frankreich der wendige Talleyrand verhandelten über die Zukunft des Kontinents. Der Kongress wurde berühmt für seine Bälle und Empfänge, seine eigentliche Arbeit geschah in Ausschüssen und vertraulichen Runden.
+Vom Herbst 1814 bis zum Juni 1815 [trafen sich Monarchen und Minister in Wien](/artikel/wiener-kongress/). Der österreichische Außenminister Klemens von Metternich, der britische Außenminister Lord Castlereagh, Zar Alexander I., die preußische Delegation um Hardenberg und für das besiegte Frankreich der wendige Talleyrand verhandelten über die Zukunft des Kontinents. Der Kongress wurde berühmt für seine Bälle und Empfänge, seine eigentliche Arbeit geschah in Ausschüssen und vertraulichen Runden.
 
 Die Sieger zogen die Grenzen nach den Regeln des Gleichgewichts. Preußen erhielt das Rheinland, Westfalen und Teile Sachsens und rückte damit nach Westen. Österreich gewann in Norditalien die Lombardei und Venetien. Russland sicherte sich den größten Teil Polens, das als „Königreich Polen“ mit dem Zarenreich verbunden wurde. Die nördlichen und südlichen Niederlande wurden zu einem Königreich vereint, Norwegen kam in eine Union mit Schweden, und die Neutralität der Schweiz wurde anerkannt. Großbritannien begnügte sich in Europa mit wenig und behielt dafür strategische Stützpunkte wie Malta, das Kap der Guten Hoffnung und Ceylon.
 
