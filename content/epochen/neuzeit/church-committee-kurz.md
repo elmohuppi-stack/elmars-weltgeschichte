@@ -47,6 +47,8 @@ In diesem Drogenprogramm, es hieß MKULTRA, hatten Menschen LSD bekommen, ohne d
 
 Das FBI wollte Martin Luther King als Führungsfigur vernichten. Es verwanzte seine Hotelzimmer und schickte ihm ein Tonband mit einem anonymen Brief. King und sein Mitstreiter Andrew Young verstanden ihn als Aufforderung zum Selbstmord. Ein FBI-Mann erklärte dagegen, der Brief habe King nur zum Rücktritt bewegen sollen.
 
+![Schreibmaschinenseite in englischer Sprache, adressiert an King, mit mehreren geschwärzten Blöcken.](/bilder/geheim-cointelpro-king-brief.jpg "Der anonyme Brief an King, hier in einer Fassung mit geschwärzten Stellen. Gegen Ende nennt er eine Frist von 34 Tagen. | Bild: Federal Bureau of Investigation, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mlk-suicide-letter.JPG), gemeinfrei.")
+
 ## Mordpläne ohne Absender
 
 Im November 1975 legte der Ausschuss seinen Bericht über Attentate vor. Die CIA hatte Mordpläne gegen Fidel Castro geschmiedet, teils mit Leuten aus der Mafia. Für den Regierungschef des Kongo, [Patrice Lumumba](/artikel/kongo-lumumba/), hatte sie Gift schicken lassen. Erschossen wurde er dann auf Befehl kongolesischer Gegner, unter Führung belgischer Offiziere.

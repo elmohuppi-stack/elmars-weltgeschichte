@@ -138,6 +138,8 @@ Dabei handelte das FBI nicht völlig allein. Im Oktober 1963 genehmigte Justizmi
 
 Kurz vor der Verleihung des Friedensnobelpreises 1964 schickte die Behörde ein Tonband aus diesen Mitschnitten an seine Organisation, zusammen mit einem anonymen Brief. Er gab sich als Stimme eines enttäuschten Schwarzen aus. In einer Fassung, die später in den Akten des FBI-Abteilungsleiters William Sullivan lag, stand der Satz, King bleibe nur noch eines zu tun, er wisse, was. Er habe dafür 34 Tage.
 
+![Schreibmaschinenseite in englischer Sprache, adressiert an King, mit mehreren geschwärzten Blöcken.](/bilder/geheim-cointelpro-king-brief.jpg "Der anonyme Brief an King, hier in einer Fassung mit geschwärzten Stellen. Gegen Ende nennt er eine Frist von 34 Tagen. | Bild: Federal Bureau of Investigation, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mlk-suicide-letter.JPG), gemeinfrei.")
+
 Andrew Young, einer von Kings engsten Mitstreitern, sagte dem Ausschuss, er und King hätten das als Aufforderung zum Selbstmord verstanden. Ralph Abernathy las es genauso. Sullivan erklärte, er könne sich an den Brief nicht erinnern. Ziel sei nur gewesen, King zum Rücktritt zu bewegen. Ein anderer FBI-Mann deutete die 34 Tage als Frist bis Weihnachten. Was die Verfasser wirklich wollten, bleibt damit umstritten. Dass die Bundespolizei einen Friedensnobelpreisträger mit seinem Privatleben erpresste, ist belegt.
 
 Im April 1971, wenige Wochen nach Media, stellte das FBI das Programm ein, ausdrücklich aus Gründen der Sicherheit: Man fürchtete die Enthüllung. Einzelne Aktionen sollten weiter möglich bleiben, und der Ausschuss fand später zwei, die nach dem Ende liefen.
@@ -161,6 +163,8 @@ Dann verplapperte sich der Präsident. Bei einem Essen mit Redakteuren erklärte
 ## Wie ein Ausschuss an Akten kommt
 
 Der Senatsausschuss wurde am 27. Januar 1975 eingesetzt. Den Vorsitz bekam Frank Church, ein Demokrat aus Idaho mit Ambitionen auf das Weiße Haus. Stellvertreter war der Republikaner John Tower aus Texas. Unter den elf Mitgliedern waren der konservative Barry Goldwater, der spätere Vizepräsident Walter Mondale und der junge Gary Hart. Das [Gremium war parteiübergreifend besetzt](https://archive.org/details/finalreportofsel01unit), und seine Berichte sollten es auch bleiben.
+
+![Jimmy Carter und Frank Church stehen einander gegenüber und sprechen miteinander; Church hebt die Hand.](/bilder/geheim-church-carter-1977.jpg "Frank Church (rechts) im Gespräch mit Präsident Jimmy Carter am 12. August 1977, gut zwei Jahre nach der Einsetzung seines Ausschusses. | Bild: Fotografen des Weißen Hauses, National Archives, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jimmy_Carter_with_Senator_Frank_Church_-_NARA_-_175897.jpg), gemeinfrei, verkleinert.")
 
 Ein Parlament kann Akten nur untersuchen, die es bekommt. Die Regierung wusste das. Im Weißen Haus übernahm Richard Cheney, damals Stellvertreter des Stabschefs, die Steuerung. Listen mit angeforderten Unterlagen gingen zur Prüfung an ihn. Die CIA sollte vorschlagen, wie der Ausschuss Zugang erhält. Die Regeln waren nach Auswertung des National Security Archive [ausdrücklich darauf angelegt](https://nsarchive.gwu.edu/NSAEBB/NSAEBB522-Church-Committee-Faced-White-House-Attempts-to-Curb-CIA-Probe), die Ermittler von den wichtigsten Papieren fernzuhalten.
 
@@ -223,6 +227,8 @@ Noch weniger sichtbar war die NSA. Seit August 1945 ließen ihre Vorläufer sich
 Dazu kamen Namenslisten. Andere Behörden nannten der NSA Personen, deren Auslandsverbindungen sie mitlesen sollte. Ab 1967 standen darauf auch Gegner des Vietnamkriegs und Bürgerrechtler, darunter [King, die Sängerin Joan Baez und die Schauspielerin Jane Fonda](https://www.pbs.org/wgbh/pages/frontline/homefront/preemption/churchfisa.html). 1969 bekam die Liste den Decknamen MINARET. Die NSA wies an, ihren Namen auf den weitergegebenen Meldungen wegzulassen. 1973 hielten Justizminister Elliot Richardson und sein Mitarbeiter die Listen für rechtlich fragwürdig. SHAMROCK endete erst im Mai 1975, als der Ausschuss schon arbeitete.
 
 Die Bilanz reichte weiter. Der militärische Nachrichtendienst hatte Akten über rund 100.000 Amerikaner geführt, die Steuerbehörde über mehr als 11.000 Personen und Gruppen. Mindestens 26.000 Menschen standen zeitweise auf einer Liste des FBI, die im Notfall festgenommen werden sollten. Auch die Frauenbewegung war unterwandert worden.
+
+![Übersicht, welche Stellen Amerikaner ausforschten: CIA, FBI, NSA, Armee und Steuerbehörde, jeweils mit Zahlen.](/bilder/geheim-church-ausforschung.svg "Die Ausforschung im Inland in Zahlen. Die Angaben zählen Verschiedenes, Briefe, Telegramme, Namen und Akten, und lassen sich nicht addieren. | Eigene Darstellung nach Church Committee, [Final Report, Book II](https://archive.org/details/finalreportofsel02unit).")
 
 Wer hatte das gewollt? Der Ausschuss fand beides: Behörden, die von sich aus zu weit gingen und es verschwiegen, und hohe Politiker, die Druck machten und Ergebnisse verlangten. Das geschah unter Regierungen beider Parteien, über vier Jahrzehnte. Die Rechte der Bürger seien vor allem deshalb ausgehöhlt worden, schrieb er, weil die von der Verfassung vorgesehene [gegenseitige Kontrolle](https://archive.org/details/finalreportofsel02unit) nicht angewandt worden sei.
 
