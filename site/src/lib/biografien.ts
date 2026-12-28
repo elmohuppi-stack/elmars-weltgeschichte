@@ -9,5 +9,6 @@ export const BIOGRAFIEN: Biografie[] = [
   { topic: 'cecil-rhodes', name: 'Cecil Rhodes', ordnen: 'Rhodes' },
   { topic: 'martin-luther', name: 'Martin Luther', ordnen: 'Luther' },
   { topic: 'mohammed', name: 'Mohammed', ordnen: 'Mohammed', bild: '/bilder/mohammed-koranblatt.jpg' },
+  { topic: 'napoleon-bonaparte', name: 'Napoleon Bonaparte', ordnen: 'Napoleon' },
   { topic: 'talleyrand', name: 'Talleyrand', ordnen: 'Talleyrand' },
 ];
