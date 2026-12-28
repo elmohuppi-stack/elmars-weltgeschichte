@@ -39,6 +39,8 @@ Verschwörer planten seine Entführung. Die CIA stellte einer Gruppe 50.000 Doll
 
 Allende verstaatlichte den Kupferbergbau, mit den Stimmen auch der Opposition. Die USA antworteten mit dem Entzug von Hilfe und Krediten. Banken und Entwicklungsbanken zogen sich zurück. Gerade für Ersatzteile aus den USA brauchte Chile diese Kredite. Bald fehlten die Teile, und Lastwagen und Busse standen still. Die Militärhilfe lief dagegen weiter.
 
+![Farbporträt von Salvador Allende mit Brille und Schnurrbart.](/bilder/geheim-chile-allende.jpg "Salvador Allende als Präsident Chiles, aufgenommen bei den Vereinten Nationen in New York. | Bild: Bernard Gotfryd, Library of Congress, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Salvador_Allende,_President_of_Chile,_gtfy.00154.jpg), gemeinfrei, verkleinert.")
+
 Aber die Krise hatte auch hausgemachte Gründe. Die Regierung erhöhte die Löhne, band die Preise und ließ Geld drucken, um die Lücken zu füllen. Die Inflation geriet außer Kontrolle, Waren verschwanden auf den Schwarzmarkt. Wie schwer Washington und wie schwer die eigene Politik wogen, ist bis heute umstritten.
 
 Zugleich floss Geld an die Opposition, an Parteien und an die Zeitung „El Mercurio“. Streiks der Fuhrunternehmer legten das Land lahm, und Frauen zogen mit leeren Töpfen durch die Straßen. Die Christdemokraten rückten von der Regierung ab. Die Wahl im Frühjahr 1973 brachte der Opposition zwar die Mehrheit, aber nicht genug Stimmen, um Allende abzusetzen. Am 22. August 1973 warf die Abgeordnetenkammer ihr vor, die Verfassung zu brechen.

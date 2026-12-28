@@ -150,6 +150,8 @@ Am 4. September 1970 bekam Allende 36,3 Prozent der Stimmen, Alessandri 34,9 und
 
 Am 15. September, elf Tage nach der Wahl, entschied Nixon. Nach Helms' Notizen und nach der [Aktennotiz vom folgenden Tag](https://history.state.gov/historicaldocuments/frus1969-76v21/d94) hieß der Auftrag: Eine Regierung Allende sei nicht hinnehmbar. Man solle seinen Amtsantritt verhindern oder ihn stürzen. Außenministerium, Verteidigungsministerium und Botschafter sollten nichts davon erfahren.
 
+![Maschinengeschriebene Aktennotiz der CIA mit dem Titel Genesis of Project FUBELT vom September 1970.](/bilder/geheim-chile-fubelt.jpg "Die Aktennotiz der CIA vom 16. September 1970 über den Auftrag vom Vortag. Das Vorhaben erhielt den Decknamen FUBELT. | Bild: William V. Broe, CIA, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CIA,_Genesis_of_Project_FUBELT,_September_16,_1970.pdf), gemeinfrei, verkleinert.")
+
 Was fürchtete Washington eigentlich? Kissinger nannte Journalisten am 16. September die Sorge vor einer kommunistischen Regierung neben Argentinien, Peru und Bolivien. Die Analysten der Geheimdienste sahen die Gefahr nüchterner. Eine nennenswerte sowjetische Militärpräsenz erwarteten sie nicht, und auch den Export der Revolution hielten sie für begrenzt.
 
 Kissinger erklärte dem Senatsausschuss später, die zehn Millionen Dollar hätten nur die Bedeutung der Sache zeigen sollen. Ausgegeben wurde diese Summe nie. Der Auftrag aber wurde ernst genommen, und er lief auf zwei Gleisen.
@@ -165,6 +167,8 @@ Botschafter Edward Korry drängte Frei und ließ ihm, wie er später berichtete,
 Frei war damit in einer Zwickmühle. Ein Sturz der Verfassung hätte sein eigenes Lebenswerk zerstört, denn er war durch Wahlen groß geworden. Am Ende tat er nichts von dem, was Washington von ihm wollte. Seine Partei stimmte im Kongress für Allende, nachdem dieser sich auf Garantien für Pluralismus und Grundrechte eingelassen hatte.
 
 Das zweite Gleis, „Track Two“, lief ohne Botschafter und ohne 40 Committee. Die CIA sollte in Chiles Militär Offiziere finden, die putschten. Zwischen dem 5. und dem 20. Oktober nahm sie nach dem Church-Bericht 21 Mal Kontakt zu Offizieren der Streitkräfte und der Polizei auf. Sie ließ ausrichten, die USA würden einen Putsch unterstützen.
+
+![Schema: Von Nixons Auftrag am 15. September 1970 führen zwei Pfeile zu Track One und Track Two mit ihren Mitteln.](/bilder/geheim-chile-zwei-gleise.svg "Der Auftrag lief auf zwei Gleisen. Vom zweiten sollten Botschafter und 40 Committee nichts wissen. | Schema: eigene Darstellung nach den im Artikel genannten Quellen.")
 
 Auch Zivilisten halfen. Agustín Edwards, Besitzer von „El Mercurio“, sprach am 15. September in Washington mit Helms und riet, was geschehen müsse. Nach einem [Dossier des National Security Archive](https://nsarchive.gwu.edu/briefing-book/chile/2020-10-22/cia-chile-anatomy-assassination) sagte er, der Schlüssel liege darin, General Schneider auszuschalten. Die rechtsextreme Gruppe Patria y Libertad bekam während „Track Two“ 38.500 Dollar von der CIA über Dritte, später noch etwa 7.000.
 
@@ -195,6 +199,8 @@ Der Plan ging nicht auf. An die Spitze des Heeres trat Carlos Prats, ein Offizie
 ## Kredite, die ausbleiben
 
 Allende begann mit Schwung. Im Juli 1971 verstaatlichte Chile den großen Kupferbergbau, und zwar durch eine Verfassungsänderung, für die der Kongress ohne Gegenstimme stimmte. Auch Christdemokraten und Rechte trugen sie mit. Kupfer lieferte damals etwa vier Fünftel der Devisen, und US-Firmen beherrschten rund 80 Prozent der Förderung.
+
+![Farbporträt von Salvador Allende mit Brille und Schnurrbart.](/bilder/geheim-chile-allende.jpg "Salvador Allende als Präsident Chiles, aufgenommen bei den Vereinten Nationen in New York. | Bild: Bernard Gotfryd, Library of Congress, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Salvador_Allende,_President_of_Chile,_gtfy.00154.jpg), gemeinfrei, verkleinert.")
 
 Streit entstand um die Entschädigung. Die Regierung zog von ihr die Gewinne ab, die sie als übermäßig einstufte. Nach dieser Rechnung schuldeten die US-Konzerne Chile sogar Geld. Nixon kündigte im Januar 1972 an, in solchen Fällen die bilaterale Hilfe zu streichen und Kredite der Entwicklungsbanken nicht mehr zu unterstützen.
 
@@ -305,6 +311,8 @@ Die Verfolgung endete nicht an Chiles Grenzen. Carlos Prats, der General, der de
 Die DINA leitete Manuel Contreras. Aus ihrer Zusammenarbeit mit den Geheimdiensten Argentiniens, Brasiliens, Paraguays und Uruguays entstand 1975 die Operation Condor. Die Beteiligten tauschten Informationen aus und jagten Exilanten in den Nachbarländern. In Washington wusste man früh von den Vorformen dieser Zusammenarbeit.
 
 Orlando Letelier war Allendes Botschafter in Washington und Minister gewesen. Am Morgen des 11. September hatte man ihn im Verteidigungsministerium verhaftet. Nach Haft und Exil arbeitete er in Washington gegen die Diktatur. Am 21. September 1976 zerriss dort eine Autobombe seinen Wagen. Er starb, ebenso seine Mitarbeiterin Ronni Moffitt.
+
+![Gedenkstein mit dem Relief zweier Köpfe und den Namen Orlando Letelier und Ronni Moffitt.](/bilder/geheim-chile-letelier.jpg "Das Denkmal für Orlando Letelier und Ronni Moffitt am Sheridan Circle in Washington, dem Ort des Anschlags. | Bild: Institute for Policy Studies, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Memorial_Letelier_Moffitt_%28cropped%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), verkleinert.")
 
 Die CIA hatte zu Contreras nach dem Putsch eine Arbeitsbeziehung aufgebaut. Schon im April 1975 wusste sie nach eigenem Bericht, dass er das größte Hindernis für eine Menschenrechtspolitik war. Trotzdem lief die Beziehung weiter, und es gab einmal auch eine Zahlung an ihn. Erst nach seiner Versetzung im November 1977 brach sie den Kontakt ab.
 

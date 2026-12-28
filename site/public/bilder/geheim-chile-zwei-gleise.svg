@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 516" width="720" height="516">
+<title>Die zwei Gleise der amerikanischen Chile-Politik im Herbst 1970</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.kopf{fill:#9a3324}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{fill:#fff;font-size:22px;font-weight:700}.art{font-style:italic;fill:#9a3324}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.name{fill:#fff}.art{fill:#f0957f}.pfeil{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="516"/>
+<rect class="kasten" x="160" y="10" width="400" height="110"/><path class="kopf" d="M160 10h400v40H160z"/>
+<text class="name" x="360" y="38" text-anchor="middle">Nixon, 15. September 1970</text>
+<text x="360" y="80" text-anchor="middle">Allendes Amtsantritt verhindern</text>
+<text x="360" y="106" text-anchor="middle">oder ihn stürzen</text>
+<path class="pfeil" d="M250 120L175 178" marker-end="url(#s)"/><path class="pfeil" d="M470 120L545 178" marker-end="url(#s)"/>
+<rect class="kasten" x="10" y="182" width="340" height="326"/><path class="kopf" d="M10 182h340v40H10z"/>
+<text class="name" x="180" y="210" text-anchor="middle">Erstes Gleis: Track One</text>
+<text class="art" x="180" y="252" text-anchor="middle">das 40 Committee ist informiert</text>
+<text x="180" y="294" text-anchor="middle">wirtschaftlicher Druck</text>
+<text x="180" y="320" text-anchor="middle">und Propaganda</text>
+<text x="180" y="364" text-anchor="middle">Gespräche mit</text>
+<text x="180" y="390" text-anchor="middle">Chiles Politikern</text>
+<text x="180" y="434" text-anchor="middle">Ziel im Kongress:</text>
+<text x="180" y="460" text-anchor="middle">Allende nicht wählen</text>
+<rect class="kasten" x="370" y="182" width="340" height="326"/><path class="kopf" d="M370 182h340v40H370z"/>
+<text class="name" x="540" y="210" text-anchor="middle">Zweites Gleis: Track Two</text>
+<text class="art" x="540" y="252" text-anchor="middle">ohne Botschafter, ohne 40 Committee</text>
+<text x="540" y="294" text-anchor="middle">Die CIA sucht Offiziere,</text>
+<text x="540" y="320" text-anchor="middle">die putschen sollen</text>
+<text x="540" y="364" text-anchor="middle">5. bis 20. Oktober:</text>
+<text x="540" y="390" text-anchor="middle">21 Kontakte zu Offizieren</text>
+<text x="540" y="416" text-anchor="middle">von Militär und Polizei</text>
+<text x="540" y="460" text-anchor="middle">Botschaft: Die USA würden</text>
+<text x="540" y="486" text-anchor="middle">einen Putsch unterstützen</text>
+</svg>
