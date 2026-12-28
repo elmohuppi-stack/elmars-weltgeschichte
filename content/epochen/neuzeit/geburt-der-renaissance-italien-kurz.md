@@ -14,7 +14,7 @@ von: 1300
 bis: 1600
 zeit: "Etwa 1300–1600"
 created: "2026-12-26"
-updated: "2026-12-26"
+updated: "2026-12-28"
 erschienen: "2026-12-26T23:50:00+01:00"
 ---
 
@@ -52,11 +52,11 @@ Leonardo da Vinci zeichnete Wasserwirbel, Flugmaschinen und den Bau des menschli
 
 ![Zeichnung: Eine männliche Figur mit ausgebreiteten Armen und Beinen in einem Kreis und einem Quadrat.](/bilder/renaissance-vitruv.jpg "Der Mensch als Maß: Leonardos Studie nach dem römischen Baumeister Vitruv, um 1490. | Zeichnung: Leonardo da Vinci, Foto: Luc Viatour, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg), gemeinfrei.")
 
-Michelangelo schlug aus einem Marmorblock den David, den die Florentiner vor ihr Rathaus stellten, und malte in Rom die Decke der Sixtinischen Kapelle. Raffael schmückte die Räume des Papstes. In solchen Werken erscheint der Mensch würdig, schön und zu Großem fähig. Der Gelehrte Pico della Mirandola sagte es in Worten: Der Mensch könne selbst bestimmen, was aus ihm werde.
+Michelangelo schlug aus einem Marmorblock den David, den die Florentiner vor ihr Rathaus stellten, und malte in Rom die Decke der Sixtinischen Kapelle. Raffael schmückte die Räume des Papstes. In solchen Werken erscheint der Mensch würdig, schön und zu Großem fähig. Beim Gelehrten Pico della Mirandola haben spätere Leser den passenden Gedanken gefunden: Der Mensch könne selbst bestimmen, was aus ihm werde. Wie Pico das meinte, ist allerdings umstritten.
 
 ## Die Schattenseiten
 
-Der Glanz gehörte wenigen. Die meisten Menschen arbeiteten hart und hatten von all dem wenig. Die Kirche war die größte Auftraggeberin und zugleich Wächterin über das, was gedacht werden durfte. Und die zerstrittenen Staaten wurden leichte Beute, als ab 1494 fremde Heere ins Land zogen. Ein Schriftsteller aus Florenz, Niccolò Machiavelli, fragte nun nüchtern, wie Macht wirklich funktioniert.
+Der Glanz gehörte wenigen. Die meisten Menschen arbeiteten hart und hatten von all dem wenig. Die Kirche war eine der wichtigsten Auftraggeberinnen und zugleich Wächterin über das, was gedacht werden durfte. Und die zerstrittenen Staaten wurden leichte Beute, als ab 1494 fremde Heere ins Land zogen. Ein Schriftsteller aus Florenz, Niccolò Machiavelli, fragte nun nüchtern, wie Macht wirklich funktioniert.
 
 ## Weiterlesen
 
