@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/china-staat-heute.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit Szenen (Nagelhaus, Shekou, Dengs Reise), danach überwiegt die erklärende Entwicklung von Zusammenhängen mit Fakten und Vergleichen; der Ton bleibt bis zum Schluss erklärend.",
+  "ton_zitat": "Dennoch hat dieses System etwas, das man in Deutschland selten findet.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Nagel, den man nicht aus dem Brett bekommt.",
+    "grund": "Das Wort Nagelhaus wird im Bild erklärt, und der Einstieg mit einer Szene trägt den Text bis zur Leitfrage."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Interessant sind die Gründe, die sie nennt.",
+      "problem": "Ansage, die der Leser nicht braucht: Der nächste Satz zeigt das Interesse schon am Inhalt. Sie verzögert den Übergang zur Begründung der Schnellbahn."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Hier liegt der erste große Teil der Erklärung.",
+      "problem": "Merksatz am Absatzende, der das Gesagte noch einmal zusammenfasst. Ähnlich bei „Wer schneller werden will, muss erst messen.“ Häufen sich solche Sätze, wirkt der Text belehrend."
+    },
+    {
+      "feld": "stil",
+      "zitat": "die Schulden der Gebietskörperschaften und dieser Gesellschaften",
+      "problem": "Bürokratendeutsch. Der Begriff steht direkt nach der Erklärung „Provinzen und Kommunen“ und wirkt deshalb nur wie ein Fachwort, das nichts Neues bringt."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Für Europa bleibt eine unbequeme Lehre.",
+      "problem": "Eine Lehre für heute am Ende, obwohl der Text vorher abwägt, was sich übernehmen lässt und was nicht. Die Schlussfolgerung wirkt aufgesetzt, weil sie nach mehreren ähnlichen Lehren kommt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, weil die Geschichte vom Nagelhaus bis zum Stuttgarter Bahnhof den Text trägt und die Erklärung nachvollziehbar bleibt; die Mahnungen am Ende und einige Merksätze schwächen ihn ein wenig.",
+  "datum": "2026-12-28",
+  "stand": "595102662685"
+}

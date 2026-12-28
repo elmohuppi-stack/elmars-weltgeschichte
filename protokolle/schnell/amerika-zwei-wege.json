@@ -1,0 +1,47 @@
+{
+  "datei": "content/epochen/neuzeit/amerika-zwei-wege.md",
+  "ton": 3,
+  "ton_grund": "Szenen mit Humboldt am Anfang und im Schluss rahmen einen Text, der sonst Zusammenhänge erklärt; Spannung entsteht vor allem in den Prüffällen, und der Ton ändert sich dazwischen kaum.",
+  "ton_zitat": "Der Gedanke ist stark, weil er nicht von Nationalcharakter spricht.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Ob daraus Reichtum oder Rückstand wurde, entschied sich später in Kriegen, Verfassungen, Schulen und Handelsregeln.",
+    "grund": "Die Antwort auf die Leitfrage ist differenziert, ohne auszuweichen, und sie wird erst im Schluss ausgesprochen, nachdem die Fälle durchgespielt sind."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Zweihundert Jahre später lag die USA weit vorn.",
+      "problem": "In der Zusammenfassung (summary) stimmt der Bezug zwischen Verb und Subjekt nicht: „lag“ passt nicht zu „die USA“, es muss „lagen“ heißen."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Der Norden wird ein Bundesstaat, der Süden zerfällt in viele.",
+      "problem": "Die Station von 1776 nennt mit „Süden“ das spanische Amerika. Im Artikel bezeichnet „Süden“ sonst die Südstaaten der USA (Prüffälle), und „Norden“ meint durchgehend die USA. Ein Leser muss hier raten, worauf sich der Satz bezieht."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Kritiker zweifeln an den historischen Daten, etwa zur Sterblichkeit der Kolonisten, die einer ihrer Messansätze nutzt.",
+      "problem": "Unklar bleibt, wessen Messansatz gemeint ist: „ihrer“ kann auf die Kritiker oder auf die Theorie von Acemoglu, Johnson und Robinson zeigen, und die Sterblichkeitsdaten werden nicht erklärt."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Der Historiker John Coatsworth wandte sich gegen die Vorstellung, die koloniale Ungleichheit habe die Wirtschaft schon damals gebremst.",
+      "problem": "Der Absatz zur Kritik an der Theorie hält drei Forscher, mehrere Einwände und Jahreszahlen (1850) zusammen. Man muss zurücklesen, um zu sehen, welcher Einwand zu welchem Forscher gehört."
+    },
+    {
+      "feld": "form",
+      "zitat": "Wofür gab es 2024 den Nobelpreis?",
+      "problem": "Die Metadaten passen nicht zusammen: „bis: 2000“ steht im Kopf, während die Stationen bis 2024 reichen und „zeit“ mit „Von 1700 bis heute“ angibt."
+    }
+  ],
+  "urteil": "Ein lesenswerter Längsschnitt mit klarer Leitfrage und einer abgewogenen Antwort; die Lesbarkeit leidet an wenigen unklaren Bezügen (Süden, Messansatz) und an den Metadaten, die der Text nicht einhält.",
+  "datum": "2026-12-28",
+  "stand": "dfe5e4decb35"
+}

@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/afrika-19-jahrhundert.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Usman dan Fodio, Shaka und Tewodros tragen den Text; in den Abschnitten zu Madagaskar, zur Küste im Westen und zu den Reisenden sinkt er stellenweise zum Bericht mit Namen und Daten, bleibt aber insgesamt eine Erzählung mit Substanz.",
+  "ton_zitat": "Europa erfuhr vom Inneren vor allem durch Reisende.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Als Stanley 1877 den Fluss hinabfuhr, traf er auf eine dicht vernetzte Welt, nicht auf eine Wildnis.",
+    "grund": "Der Satz nimmt den Einstieg mit der leeren Karte wieder auf und setzt ihm ein konkretes Bild entgegen. So wird die Gegenthese des Textes greifbar, bevor er sie ausführt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1881 erklärte sich der Sudanese Muhammad Ahmad zum Mahdi, und seine Bewegung vertrieb die Ägypter und die Briten.",
+      "problem": "Ein Absatz wie „Der Nil und die Reformen“ bringt in wenigen Sätzen Jahreszahlen (1805, 1820, 1881, 1882, 1885) und fünf oder mehr Namen; man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "In Dahomey standen die Agojie noch immer im Feld.",
+      "problem": "Die Agojie, die Kriegerinnen von Dahomey, werden nicht erklärt; ebenso bleiben „Mahdisten“, „Fulbe“, „Khoisan“ und „Dey“ ohne Erläuterung."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Antwort auf die Leitfrage lautet: Afrika veränderte sich schnell, aus eigenen Kräften und im Austausch mit der Welt.",
+      "problem": "Der Schluss beantwortet die Leitfrage in der Art einer Auswertung, und die Formel „Das sollte man im Kopf behalten“ folgt gleich danach; beides wirkt wie ein Merksatz am Ende, nicht wie eine Szene."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "1881 erklärte sich der Sudanese Muhammad Ahmad zum Mahdi, und seine Bewegung vertrieb die Ägypter und die Briten.",
+      "problem": "Verdacht: Britische Truppen standen 1881 nicht im Sudan; die Vertreibung der Briten fällt eher in die Jahre bis 1885. Der Satz verwechselt wohl die Reihenfolge der Ereignisse, was zu prüfen ist."
+    }
+  ],
+  "urteil": "Ja, lesenswert: Die Geschichten von Usman, Shaka und Tewodros tragen den Text, während die dichte Folge von Namen und Daten in den Abschnitten zu Sahel, Nil und Küste die Aufmerksamkeit beansprucht.",
+  "datum": "2026-12-28",
+  "stand": "610f8a102daf"
+}

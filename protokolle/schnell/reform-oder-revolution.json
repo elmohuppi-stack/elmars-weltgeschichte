@@ -1,0 +1,47 @@
+{
+  "datei": "content/epochen/neuzeit/reform-oder-revolution.md",
+  "ton": 4,
+  "ton_grund": "Menschen und Konflikte tragen fast jeden Abschnitt, Szenen wie Haases Erklärung und die Nacht im Hotel Eden setzen den Ton; nur die Zahlen- und Parteiabschnitte (1912, Lenins Partei) werden kurz berichthaft, der Ton bleibt im Verlauf stabil.",
+  "ton_zitat": "Ihm ging es um mehr Demokratie in Staat und Betrieb, Schritt für Schritt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Die Witwe bekam Hilfe aus der Unterstützungskasse, und beim Begräbnis wehte die rote Fahne.",
+    "grund": "Die Welt der Partei wird an einem konkreten Alltag sichtbar, ohne Pathos, und erklärt so, warum die Bindung an die Partei so stark war."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In ihr fanden sich Haase, Kautsky, Bernstein und vorerst auch die kleine Spartakusgruppe um Luxemburg und Liebknecht.",
+      "problem": "Der Absatz reiht Zimmerwald, Lenin, USPD und sieben Namen aneinander; wer ohne Vorwissen liest, muss zurückblättern, um zu sehen, wer wo steht."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Gewerkschaften hatten im Namen des Burgfriedens auf Streiks verzichtet.",
+      "problem": "„Burgfrieden“ wird nirgends erklärt; an dieser Stelle, wo der Streik von 1918 vorbereitet wird, fehlt dem Leser der Begriff für das Verständnis."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Gerade dieser Erfolg machte vorsichtig. Wer Gebäude, Kassen und Angestellte hat, wagt ungern, alles zu verlieren.",
+      "problem": "Der Satzbau „Wer …, …“ kehrt in mehreren Abschnitten wieder (Wer um 1900, Wer die Reform, Wer die Spaltung, Wer ihr beitreten wollte); durch die Wiederholung wirkt er wie ein Muster und nicht wie ein gewähltes Mittel."
+    },
+    {
+      "feld": "form",
+      "zitat": "Er nannte das das eherne Gesetz der Oligarchie.",
+      "problem": "Doppeltes „das das“; außerdem „In Zwölf Jahren Verfolgung“ mit unnötiger Großschreibung von „Zwölf“. Zwei kleine Fehler, die beim Vorlesen stolpern lassen."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Dreizehn Jahre später sollte er Lenins wichtigster Mitstreiter sein.",
+      "problem": "Verdacht: 1903 plus dreizehn Jahre ergibt 1916; Trotzki stieß aber erst 1917 zu den Bolschewiki. Die Zeitangabe passt nicht zur Behauptung."
+    }
+  ],
+  "urteil": "Lesenswert, weil Menschen und Konflikte den Text tragen und die Schlussfragen klar gestellt sind; die Schwächen sind der unerklärte Burgfrieden, der Wer-Satzbau, zwei Tippfehler und die Jahreszahl bei Trotzki.",
+  "datum": "2026-12-28",
+  "stand": "1430366edf49"
+}

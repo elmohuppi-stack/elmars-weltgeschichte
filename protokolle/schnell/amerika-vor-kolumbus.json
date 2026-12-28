@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/amerika-vor-kolumbus.md",
+  "ton": 3,
+  "ton_grund": "Erklärung, die mit erzählten Szenen einsetzt (Spur am See, Cahokia, Tenochtitlán, Bernal Díaz) und im Verlauf in Abschnitte mit Namen und Daten übergeht, die lexikalisch klingen.",
+  "ton_zitat": "Die Mapuche im heutigen Südchile und Westargentinien lebten in eigenständigen Gemeinschaften ohne Zentralgewalt",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer damals am See entlangging und ein Kind trug, konnte von keiner dieser Möglichkeiten etwas ahnen.",
+    "grund": "Der Schluss greift die Szene vom Anfang wieder auf und bringt die Leitfrage zu einem Bild, ohne zusammenzufassen."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Irgendwann am Ende der Eiszeit ging ein junger Mensch",
+      "problem": "Der Einstieg setzt die Spur an das Ende der Eiszeit, der Abschnitt „Wann kamen sie?“ dagegen sagt, Menschen seien dort „schon auf dem Höhepunkt der Eiszeit“ gewesen. Ein Leser bleibt mit zwei Zeitpunkten zurück; der Einstieg sollte angeglichen werden."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Die Person trug zumindest auf einem Teil des Weges ein Kleinkind",
+      "problem": "Verdacht: Die Spur mit dem Kleinkind wird wie eine bestimmte Fundstelle erzählt, und die Station datiert sie auf etwa 21.000 Jahre. Die Prüfpunkte sagen aber, diese Spur sei nicht dieselbe wie die datierten Abdrücke. Die Verbindung sollte im Text geklärt oder die Station angepasst werden."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ein Reich war das nicht, sondern ein Netz regionaler Gemeinschaften",
+      "problem": "Die Form „Ein X war das nicht“ kehrt bei Hopewell, Amazonien, den Maya und Chavín wieder. Nach dem dritten Mal wirkt sie wie ein Muster, das den Gedanken eher verwaltet als erklärt."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Zwischen etwa 900 und 200 v. Chr. zog das Heiligtum von Chavín de Huántar im Hochland Menschen aus vielen Regionen an.",
+      "problem": "Der Anden-Abschnitt reiht in kurzer Folge Chavín, Nazca, Moche, Tiwanaku, Wari, Chimú und Inka mit jeweils eigenen Zeiträumen. Man muss zurückblättern, um die Reihenfolge zu behalten; eine Zeitleiste oder weniger Kulturen je Absatz würden helfen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, dank klarer Gliederung, starker Einstiege und sauberer Vorbehalte; die Mitte wird durch Namen- und Datenreihen mühsam, und der Einstieg muss zum Eiszeit-Zeitpunkt passen.",
+  "datum": "2026-12-28",
+  "stand": "a9f8bc6d299b"
+}

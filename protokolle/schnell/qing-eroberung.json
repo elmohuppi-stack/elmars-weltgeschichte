@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/qing-eroberung.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg am Shanhai-Pass und die Gewalt in Yangzhou und gegen die Dsungaren tragen den Text; die Mitte über Banner, Verwaltung und Steppenpolitik wird stellenweise trockener, bleibt aber erzählerisch geführt.",
+  "ton_zitat": "Männer wurden getötet, Frauen und Kinder als Sklaven verteilt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sie helfen. Dann bleiben sie. Aus einem Bündnis für einen Feldzug wurde eine Dynastie, die 268 Jahre regierte",
+    "grund": "Zwei kurze Sätze schlagen einen Bogen von der Bitte um Hilfe zur Dynastie und machen die Fallhöhe des Artikels sofort klar."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Wie also konnte eine Minderheit so weit kommen? Sie nutzte den Zusammenbruch der Ming, holte sich Verbündete, ließ die Verwaltung bestehen und unterwarf dort, wo es ihr nötig schien, mit großer Härte.",
+      "problem": "Der Schluss „Was blieb“ fasst die Argumente des Artikels noch einmal in einer Reihe zusammen und wiederholt die Leitfrage. Das kostet den Schluss Wirkung, weil der Leser alles schon kennt. Der Absatz über den Vertrag von Nertschinsk steht zudem als Nebenbemerkung im Kapitel über die Steppe und unterbricht dessen Faden."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Was bedeutete die neue Ordnung im Alltag?",
+      "problem": "Rhetorische Fragen tauchen immer wieder als Gliederung auf („Wie ging das?“, „War das noch China?“, „Warum, ist oft ausgemalt worden.“). Das Muster fällt auf und bremst den Lesefluss ein wenig, weil jede Frage gleich beantwortet wird."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich: Die Eroberung ist konkret erzählt, mit Menschen, Gewalt und offenen Deutungsfragen; die Schwächen liegen im Schluss und in den Fragen-Mustern, nicht im Stoff.",
+  "datum": "2026-12-28",
+  "stand": "ad1f435a0f8e"
+}

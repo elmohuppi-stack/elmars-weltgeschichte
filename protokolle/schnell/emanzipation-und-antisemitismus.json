@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/emanzipation-und-antisemitismus.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Szenen am Anfang, bei Damaskus, Dreyfus und am Ende; dazwischen oft Bericht mit Namen in Reihe, der Ton wird im Verlauf nicht wirklich erzählerischer.",
+  "ton_zitat": "In Hamburg eröffneten 1818 Juden einen „Neuen Israelitischen Tempel“ mit deutschen Gebeten, Orgel und Predigt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 27. Juli 1656 wird in der Synagoge von Amsterdam ein Text verlesen, der an Härte kaum zu überbieten ist.",
+    "grund": "Eine konkrete Szene öffnet den Artikel und stellt die Leitfrage über Gleichheit und Sicherheit schon im Bild: Der Leser will wissen, wie es weitergeht."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Zacharias Frankel vertrat eine dritte Position, die die Tradition historisch erforschte und behutsam bewahren wollte, der Ausgangspunkt des konservativen Judentums.",
+      "problem": "Im Abschnitt „Reform und Rechtgläubigkeit“ reihen sich drei Richtungen mit je eigenem Gründer und eigener Position aneinander; dazu kommt die Wissenschaft des Judentums. Man muss hier innehalten und zurücklesen, um die Positionen auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Emanzipation war also kein Geschenk an einem Tag.",
+      "problem": "Der Merksatz mit „also“ steht am Ende eines Absatzes, den der Leser schon verstanden hat. Solche Schlusssätze wiederholen sich in vielen Abschnitten und wirken wie eine Lehre, die man selbst ziehen soll."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist keine Geschichte des Unvermeidlichen.",
+      "problem": "Die Formel „Das ist keine …“ kehrt im Schluss und an anderen Stellen wieder. Der Gegensatz zum Unvermeidlichen steht vor einer Begründung, die sie nicht braucht; der Ausklang wirkt dadurch formelhaft."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Artikel ist gut lesbar und erzählt konkret, seine Schwäche liegt in den dicht gepackten Namenreihen der Mitte und einigen formelhaften Schlusssätzen.",
+  "datum": "2026-12-28",
+  "stand": "5082db549b21"
+}

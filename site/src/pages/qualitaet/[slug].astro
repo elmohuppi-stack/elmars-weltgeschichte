@@ -1,0 +1,114 @@
+---
+import '../../styles/qualitaet.css';
+import Base from '../../layouts/Base.astro';
+import { artikelLink } from '../../lib/artikel';
+import { alleBerichte, AMPEL, datum, DICHTE, FELD, orte, TON, type Bericht, type Feld } from '../../lib/qualitaet';
+
+export async function getStaticPaths() {
+  const { berichte } = await alleBerichte();
+  return berichte.map((b, i) => ({ params: { slug: b.a.id }, props: { b, danach: berichte[i + 1] } }));
+}
+interface Props { b: Bericht; danach?: Bericht }
+const { b, danach } = Astro.props;
+const { a, e } = b;
+const { orte: stellen, grenzen } = orte(b);
+const wert = (f: Feld) => (f === 'ton' ? TON[e.ton] : f === 'dichte' ? DICHTE[e.dichte] : e[f]);
+const stufe = (w: string) => (['schwach', 'dünn', 'überladen'].includes(w) ? 'stark' : ['teils', 'dicht'].includes(w) ? 'mittel' : '');
+const innen = (z: string) => z.replaceAll('„', '‚').replaceAll('“', '‘');
+
+// Marken abwechselnd über und unter dem Balken; liegen sie auf dem Handy zu nah beieinander, weiter weg vom Balken.
+const EBENEN = [-28, 28, -60, 60, -92];
+const belegt: number[] = [];
+const marken = stellen.flatMap((o, i) => (o ? [{ nr: i + 1, prozent: o.prozent }] : [])).sort((x, y) => x.prozent - y.prozent).map((m, i) => {
+  const frei = [...EBENEN.keys()].filter((n) => belegt[n] === undefined || m.prozent - belegt[n] >= 12);
+  const n = frei.includes(i % 2) ? i % 2 : frei[0];
+  belegt[n] = m.prozent;
+  return { ...m, y: EBENEN[n] };
+});
+const oben = 14 - Math.min(-28, ...marken.map((m) => m.y));
+const unten = 14 + Math.max(28, ...marken.map((m) => m.y));
+---
+<Base title={`Qualität: ${a.data.title}`} description={`Ergebnis der Schnellprüfung: ${e.urteil}`}>
+  <div class="innen qualitaet">
+    <nav class="pfad" aria-label="Du bist hier"><a href="/qualitaet/">Qualität</a></nav>
+    <h1 class="q-artikel">{a.data.title}</h1>
+    <p class="q-leise">{b.f.bereich.titel}, lange Fassung, {b.woerter.toLocaleString('de-DE')} Wörter. Schnellprüfung vom {datum(e.datum)}</p>
+    {b.veraltet && <p class="q-hinweis">Der Artikel wurde nach dieser Sichtung geändert. Einzelne Befunde können schon erledigt sein.</p>}
+
+    <div class={`q-urteil ${b.ampel}`}>
+      <div>
+        <p class="q-ampel"><span class={`q-licht ${b.ampel}`} aria-hidden="true" />{AMPEL[b.ampel].name}</p>
+        <p>{b.grund}</p>
+      </div>
+      <p class="q-lese">{e.urteil}</p>
+    </div>
+
+    <div class="q-spalten">
+      <div>
+        <section>
+          <h2>Ton</h2>
+          <ol class="q-skala">
+            {Object.entries(TON).map(([n, name]) => (
+              <li class:list={{ ziel: n === '4' }} aria-current={Number(n) === e.ton ? 'true' : undefined}><b>{n}</b><span>{name}{n === '4' && ' (Ziel)'}</span></li>
+            ))}
+          </ol>
+          <p>{e.ton_grund}</p>
+        </section>
+
+        {marken.length > 0 && (
+          <section>
+            <h2>Wo die Befunde sitzen</h2>
+            <p class="q-leise">Der Balken ist der ganze Artikel vom Anfang bis zum Schluss, geteilt nach Kapiteln.</p>
+            <div class="q-verlauf" style={`--oben:${oben}px;--unten:${unten}px`}>
+              <div aria-hidden="true">{grenzen.map((g) => <i style={`left:${g.toFixed(1)}%`} />)}</div>
+              {marken.map((m) => <a class="q-nummer" href={`#befund-${m.nr}`} aria-label={`Zu Befund ${m.nr}`} style={`left:${m.prozent.toFixed(1)}%;--y:${m.y}px`}>{m.nr}</a>)}
+            </div>
+          </section>
+        )}
+
+        <section>
+          <h2>{e.befunde.length === 0 ? 'Keine Befunde' : e.befunde.length === 1 ? '1 Befund' : `${e.befunde.length} Befunde`}</h2>
+          <ol class="q-befunde">
+            {e.befunde.map((x, i) => (
+              <li id={`befund-${i + 1}`}>
+                <span class="q-nummer" aria-hidden="true">{i + 1}</span>
+                <div>
+                  <h3>{FELD[x.feld]}: {wert(x.feld)}</h3>
+                  <blockquote>„{innen(x.zitat)}“</blockquote>
+                  <p>{x.problem}</p>
+                  <p class="q-leise">
+                    {stellen[i]
+                      ? <><a href={`${artikelLink(a)}${stellen[i].anker}`}>Kapitel im Artikel öffnen</a> {stellen[i].kapitel ? `„${innen(stellen[i].kapitel)}“` : 'Anfang'}</>
+                      : 'Steht in den Angaben zum Artikel: Zusammenfassung, Fragen oder Stationen'}
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section class="q-staerke">
+          <h2>Was gelingt</h2>
+          <p class="q-lese">„{innen(e.staerke.zitat)}“</p>
+          <p>{e.staerke.grund}</p>
+        </section>
+      </div>
+
+      <aside>
+        <h2>Alle Felder</h2>
+        <dl class="q-felder">
+          {(Object.keys(FELD) as Feld[]).filter((f) => f !== 'ton').map((f) => <div><dt>{FELD[f]}</dt><dd class={stufe(wert(f))}>{wert(f)}</dd></div>)}
+        </dl>
+        <h2>Nächster Schritt</h2>
+        <p>{b.gruendlich ? 'Zu diesem Artikel gibt es auch eine gründliche Prüfung mit Quellen.' : 'Eine gründliche Prüfung mit Quellen gibt es zu diesem Artikel noch nicht.'}</p>
+        <a class="q-knopf" href={artikelLink(a)}>Artikel lesen</a>
+        <p class="q-leise q-klein">Gesichtet vom Haiku-Modell, ohne Internet. Einzelne Befunde können falsch sein: Vor jeder Änderung am Text nachprüfen.</p>
+      </aside>
+    </div>
+
+    <nav class="weiter block" aria-label="Weiter in der Prüfliste">
+      <a href="/qualitaet/"><span>Zurück</span>Alle Artikel</a>
+      {danach && <a class="danach" href={`/qualitaet/${danach.a.id}/`}><span>Nächster nach Bedarf ({AMPEL[danach.ampel].name})</span>{danach.a.data.title}</a>}
+    </nav>
+  </div>
+</Base>

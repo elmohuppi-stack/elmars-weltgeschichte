@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/amerikanischer-buergerkrieg.md",
+  "ton": 3,
+  "ton_grund": "Sachlich räsonierender Essay mit Erzählung nur am Rand (Einstieg, Lincoln-Wahl, Fort Sumter); der Ton bleibt von Anfang bis Ende gleich.",
+  "ton_zitat": "Die Sklaverei war nicht die moralische Verkleidung eines eigentlich ganz anderen Krieges.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Die Sezession war keine spontane Reaktion auf einen einzelnen politischen Beschluss.",
+    "grund": "Die Ursachen werden mit Austrittserklärungen und der Konföderationsverfassung belegt; sichere Aussagen und Deutung bleiben getrennt."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Die Unionsblockade erschwerte dem Süden zusätzlich den Zugang zu Waffen und anderen wichtigen Gütern. Office of the Historian+1",
+      "problem": "Ein Rest aus einer Quellenangabe mitten im Fließtext, ohne Quelle davor. Das stört den Lesefluss und sieht nach ungeprüfter KI-Ausgabe aus; der Hinweis gehört als Verweis in die Quellen oder gestrichen."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Das Gegenbild der Geschichte: Was wäre geschehen, wenn der Süden gewonnen hätte?",
+      "problem": "Die Gedankenspiele (Gegenbild, Erster und Zweiter Weltkrieg, Nachkriegsordnung) nehmen gut die Hälfte des Textes ein, bevor die Folgen des Sieges folgen. Der Faden zur Geschichte von 1865 reißt dabei lange ab, und die Schlussbetrachtung wiederholt viel davon."
+    },
+    {
+      "feld": "stil",
+      "zitat": "An dieser Stelle wird die Geschichte besonders interessant.",
+      "problem": "Ansage statt Inhalt. Mit „besonders aufschlussreich“, „besonders interessant“ und „spannendste Frage überhaupt“ kündigt der Text Stellen an, statt sie wirken zu lassen. Die Wirkung: Der Leser wird aufgefordert, Interesse zu haben, statt es zu bekommen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, die Ursachen des Krieges sind klar und gut belegt; die langen Gedankenspiele im Mittelteil ziehen den Text in die Länge und sind das eigentliche Problem.",
+  "datum": "2026-12-28",
+  "stand": "fb3757c5a5db"
+}

@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/china-revolution.md",
+  "ton": 3,
+  "ton_grund": "Anfang und Schluss erzählen szenisch mit Menschen und einer Frage, die Mitte zwischen 1911 und 1928 ist ein sachlicher Bericht mit vielen Namen und Jahreszahlen.",
+  "ton_zitat": "Werkzeuge ließen sich kaufen, aber Finanzen, Ausbildung und Befehlswege blieben alt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Am 1. Oktober 1949 steht Mao Zedong auf dem Tor des Himmlischen Friedens und spricht in ein Mikrofon.",
+    "grund": "Der Einstieg holt den Leser mit einer konkreten Szene und einer Frage herein, die der Artikel am Ende über die Gewalt beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1919 gingen in Peking Studenten auf die Straße, weil der Vertrag von Versailles deutsche Rechte in Shandong an Japan gab.",
+      "problem": "Der Abschnitt „Die Zeit der Generäle“ bringt in zwei Absätzen Yuans Tod, Versailles, den 4. Mai, die Parteigründung, die Guomindang und Chiang mit vielen Jahreszahlen; man muss zurückblättern, um den Faden zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer überlebte, lernte zu schweigen.",
+      "problem": "Mehrere Abschnitte enden mit einem Merksatz (dazu auch „Damit war die Deutung gesetzt“ und „Seither gilt die Lehre“); das wirkt nach Formel und nimmt dem Schluss die Wirkung, weil der Leser die Pointe schon kennt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der Niedergang der Qing hatte mehrere Gesichter",
+      "problem": "Die Qing, das Kaiserhaus, werden nie erklärt, und auch „Viererbande“ und „Volkskommunen“ bleiben ohne Erläuterung; ein Leser ohne Vorwissen muss raten."
+    },
+    {
+      "feld": "form",
+      "zitat": "Ein Prüfungsversager, ein Arzt, ein General und ein Bauernsohn",
+      "problem": "Die Zusammenfassung nennt einen Prüfungsversager, im Text wird Hong Xiuquan aber nur als Anführer des Taiping-Aufstands vorgestellt, ohne dass seine gescheiterten Prüfungen vorkommen."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, Anfang, Schluss und die Frage nach der Gewalt tragen den Text, die dichte Mitte mit den Namen und Jahreszahlen aus den Zwanzigerjahren verlangt aber konzentriertes Lesen und ungeklärte Begriffe wie Qing und Viererbande bremsen.",
+  "datum": "2026-12-28",
+  "stand": "fc007f1e9c14"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/russland-sowjetzeit.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit dem Trinkspruch von 1945, danach überwiegend Erklärung in Abschnitten mit Zusammenhängen und Gegenüberstellungen; die Mitte wird argumentativer, die Menschen treten vor allem im Kirchen-, Dorf- und Terrorkapitel hervor und tragen den Text nur stellenweise.",
+  "ton_zitat": "Zugleich tötete sein Terror russische Bauern, Priester, Offiziere und Gelehrte in riesiger Zahl.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der alte Staat ließ Eigentum, Kirche, Vereine und eine Presse bestehen, wenn auch begrenzt.",
+    "grund": "Der Vergleich mit dem Zarenreich ist konkret und sachlich, und er hält die Leitfrage offen, statt sie vorschnell zu beantworten."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das war eine Entscheidung, die in der Geschichte der Imperien selten ist.",
+      "problem": "Dieser Satz steht am Ende eines Absatzes und fasst ihn als Merksatz zusammen. Das geschieht häufiger, und der Text wirkt dadurch an mehreren Stellen belehrend statt erzählend."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Raketen und Bomben gaben dem Land einen Rang, den kein Zar gehabt hatte.",
+      "problem": "Der Vergleich mit „kein Zar“ kehrt im Text mehrfach wieder und wird zum Refrain. Beim dritten Mal verliert er seine Wirkung."
+    }
+  ],
+  "urteil": "Lohnenswert: Die Leitfrage wird mit Gewicht beantwortet und die Urteile sind gerecht verteilt; die Mitte bleibt sachlich statt lebendig, und ein paar Merksätze und Wiederholungen bremsen das Lesen.",
+  "datum": "2026-12-28",
+  "stand": "d7739bfe80c6"
+}

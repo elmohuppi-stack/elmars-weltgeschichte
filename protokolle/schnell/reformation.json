@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/reformation.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit dem Brief und die Szenen um Hus, Worms und England tragen den Text; in den Abschnitten Trient und Von Schweden bis Siebenbürgen wird es eher Bericht und Erklärung.",
+  "ton_zitat": "Erst 1545 trat in Trient ein Konzil zusammen, das mit Unterbrechungen bis 1563 tagte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er hatte, was Hus nicht hatte: einen Fürsten, der ihn schützte, und die Druckerpresse.",
+    "grund": "Die Frage aus dem Vorspann, warum Luther Erfolg hatte und Hus nicht, wird knapp und konkret beantwortet, und der Abschnitt Worms führt darauf zu."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Siebenbürgen erklärte der Landtag 1568 in Torda, dass Prediger nach ihrem Verständnis predigen dürften.",
+      "problem": "Im Abschnitt Von Schweden bis Siebenbürgen folgen in zwei Absätzen acht Länder, Herrscher, Jahreszahlen und Orte in Reihe. Ohne Vorwissen bleibt davon kaum etwas haften, weil die Stränge nicht an Menschen hängen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der Kaiser verhängte die Acht.",
+      "problem": "Die Reichsacht wird nicht erklärt, obwohl sie der Wendepunkt in Worms ist. Der Satz danach zeigt nur die Folge, nicht, was die Acht bedeutet. Ähnlich unerklärt bleiben das Stichjahr im Westfälischen Frieden und die Konstantinische Schenkung."
+    },
+    {
+      "feld": "ton",
+      "zitat": "Erst 1545 trat in Trient ein Konzil zusammen, das mit Unterbrechungen bis 1563 tagte.",
+      "problem": "Der Abschnitt Trient liest sich wie ein Lexikon. Die Erzählung aus Worms und England wird hier nicht fortgeführt, obwohl Menschen wie Teresa von Ávila oder die Jesuiten dafür Stoff geben."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Brief im Oktober und die Erzählung um Worms und England tragen, die Länder-Übersicht und der Trient-Abschnitt fallen dagegen ab.",
+  "datum": "2026-12-28",
+  "stand": "74785af632c4"
+}

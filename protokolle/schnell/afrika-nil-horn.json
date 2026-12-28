@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/antike/afrika-nil-horn.md",
+  "ton": 4,
+  "ton_grund": "Der Anfang mit dem Augustuskopf und das Ende tragen als Szene, der Mittelteil wird über weite Strecken erklärend, bleibt aber an Herrschern wie Pije, Amanirenas und Kaleb festgemacht.",
+  "ton_zitat": "Die Könige von Kusch wählten aus, was ihnen nutzte: den Gott, die Schrift, die Zeichen der Herrschaft.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Zurück zum Kopf des Augustus. Er zeigt, was die Frage vom Anfang verlangt.",
+    "grund": "Der Einstieg mit einem konkreten Fund stellt die Leitfrage, und der letzte Abschnitt kehrt zu diesem Kopf zurück, sodass der Text zusammengeschlossen wirkt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wer nur nach dem Einfluss Ägyptens, Roms oder Arabiens suchte, fand genau den.",
+      "problem": "Der Schlusssatz eines Abschnitts setzt eine Pointe in Serie, die wie eine Merkformel wirkt; ähnlich gebaute Sätze wie „Sie ahnten nicht, was sie damit anrichteten.“ oder „Wer eine alte Geschichte braucht, greift eben nach ihr.“ kommen mehrfach vor und machen den Ton am Ende der Abschnitte gleichförmig."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut gebauter Überblick, der mit dem Augustuskopf anfängt und mit ihm endet; der Mittelteil ist sachlich dicht, aber der Faden bleibt erhalten.",
+  "datum": "2026-12-28",
+  "stand": "53e697f791ed"
+}

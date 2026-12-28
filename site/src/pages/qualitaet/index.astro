@@ -1,0 +1,159 @@
+---
+import '../../styles/qualitaet.css';
+import Base from '../../layouts/Base.astro';
+import { alleBerichte, AMPEL, datum, DICHTE, FELD, TON, type Ampel, type Feld } from '../../lib/qualitaet';
+
+const { berichte, offen } = await alleBerichte();
+const zahl = (passt: (b: (typeof berichte)[number]) => boolean) => berichte.filter(passt).length;
+const tage = berichte.map((b) => b.e.datum).sort();
+const zeitraum = tage[0] === tage.at(-1) ? `vom ${datum(tage[0])}` : `vom ${datum(tage[0])} bis ${datum(tage.at(-1)!)}`;
+const ampeln = (Object.keys(AMPEL) as Ampel[]).map((id) => ({ id, ...AMPEL[id], zahl: zahl((b) => b.ampel === id) }));
+const felder = (Object.keys(FELD) as Feld[]).map((id) => ({ id, name: FELD[id], zahl: zahl((b) => b.felder.includes(id)) })).sort((x, y) => y.zahl - x.zahl);
+const hoechste = Math.max(1, ...felder.map((f) => f.zahl));
+const toene = Object.entries(TON).map(([n, name]) => ({ n: Number(n), name }));
+const zeilen = Object.entries(DICHTE).map(([id, name]) => ({
+  name, zellen: toene.map((t) => ({ id: `${t.n}-${id}`, ton: t, drin: berichte.filter((b) => b.e.ton === t.n && b.e.dichte === id) })),
+}));
+const ERSTE = 12;
+---
+<Base title="Qualität" description="Wie gut sich die Artikel lesen: Ergebnisse der Schnellprüfung aller langen Fassungen.">
+  <div class="innen qualitaet">
+    <h1>Qualität</h1>
+    <p class="vorspann">Wie gut lesen sich die Artikel? {berichte.length} lange Fassungen, einmal ganz gelesen und beurteilt. Tatsachen wurden dabei nicht geprüft, auch nicht bei grüner Ampel.</p>
+    <p class="q-leise">Schnellprüfung {zeitraum} mit dem Haiku-Modell{offen > 0 && `, ${offen} noch nicht gesichtet`}</p>
+
+    <div class="q-ampeln" role="group" aria-label="Nach Ampel filtern">
+      {ampeln.map((a) => (
+        <button type="button" data-filter="ampel" data-wert={a.id} aria-pressed="false">
+          <span class={`q-licht ${a.id}`} aria-hidden="true" />
+          <span><b>{a.zahl} {a.name}</b>{a.text}</span>
+        </button>
+      ))}
+    </div>
+
+    <div class="q-spalten">
+      <section>
+        <h2>Wo die Artikel stehen</h2>
+        <p class="q-leise">Jedes Kästchen ist ein Artikel. Ziel ist das umrandete Feld: lebendig erzählt und je Absatz nur so viel Neues, wie man behalten kann. Dort stehen {zahl((b) => b.e.ton === 4 && b.e.dichte === 'passend')} von {berichte.length}.</p>
+        <div class="q-raster">
+          {zeilen.map((z) => (
+            <>
+              <div class="q-kopf">{z.name}</div>
+              {z.zellen.map((c) => (
+                <button type="button" class:list={{ ziel: c.id === '4-passend' }} data-filter="zelle" data-wert={c.id} aria-pressed="false"
+                  aria-label={`Ton ${c.ton.n} ${c.ton.name}, Dichte ${z.name}: ${c.drin.length} Artikel${c.id === '4-passend' ? ' (Ziel)' : ''}`}>
+                  {c.drin.map((b) => <span class={b.ampel} />)}
+                </button>
+              ))}
+            </>
+          ))}
+          <div class="q-kopf">Ton</div>
+          {toene.map((t) => <div class="q-ton"><b>{t.n}</b><span>{t.name}</span></div>)}
+        </div>
+        <p class="q-legende q-leise">Ton: {toene.map((t) => `${t.n} ${t.name}`).join(', ')}</p>
+      </section>
+
+      <section>
+        <h2>Woran es hängt</h2>
+        <p class="q-leise">Artikel mit einem Befund je Feld. Ein Klick filtert die Liste.</p>
+        <div class="q-balken">
+          {felder.map((f) => (
+            <button type="button" data-filter="feld" data-wert={f.id} aria-pressed="false">
+              <span>{f.name}</span>
+              <span aria-hidden="true"><i style={`width:${(100 * f.zahl) / hoechste}%`} /></span>
+              <b>{f.zahl}</b>
+            </button>
+          ))}
+        </div>
+      </section>
+    </div>
+
+    <section>
+      <h2 id="alle">Alle Artikel</h2>
+      <div class="q-suche">
+        <input type="search" id="q" aria-label="Artikel suchen" placeholder="Zum Beispiel China, Russland oder Geld" autocomplete="off" />
+        <select id="sort" aria-label="Sortierung">
+          <option value="bedarf">Größter Bedarf zuerst</option>
+          <option value="gut">Beste zuerst</option>
+          <option value="lang">Längste zuerst</option>
+          <option value="az">Titel A bis Z</option>
+        </select>
+      </div>
+      <div class="q-stand"><p id="zahl" role="status">{berichte.length} Artikel</p><button type="button" id="leeren" hidden>Filter zurücksetzen</button></div>
+      <ul class="q-liste">
+        {berichte.map((b, i) => (
+          <li hidden={i >= ERSTE} data-ampel={b.ampel} data-zelle={`${b.e.ton}-${b.e.dichte}`} data-feld={b.felder.join(' ')} data-woerter={b.woerter} data-titel={b.a.data.title}>
+            <span class={`q-licht ${b.ampel}`} aria-hidden="true" />
+            <div>
+              <a class="titel" href={`/qualitaet/${b.a.id}/`}>{b.a.data.title}</a>
+              <p class="q-leise">{b.e.urteil}</p>
+            </div>
+            <div class="q-daten">
+              <b>{AMPEL[b.ampel].name}, {TON[b.e.ton]}, {DICHTE[b.e.dichte]}</b>
+              <span>{b.felder.length ? `Befunde: ${b.felder.map((f) => FELD[f]).join(', ')}` : 'Keine Befunde'}</span>
+              <span>{b.f.bereich.titel}, {b.woerter.toLocaleString('de-DE')} Wörter</span>
+              {b.veraltet && <span>Artikel seither geändert</span>}
+            </div>
+          </li>
+        ))}
+      </ul>
+      <p id="leer" class="q-leise" hidden>Kein Artikel passt zu dieser Auswahl.</p>
+      <button type="button" class="q-knopf" id="mehr" hidden={berichte.length <= ERSTE}>Weitere Artikel zeigen</button>
+    </section>
+  </div>
+</Base>
+
+<script>
+  const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+  const liste = $('.q-liste');
+  // Reihenfolge aus dem Build: größter Bedarf zuerst.
+  const alle = [...liste.children] as HTMLElement[];
+  const texte = new Map(alle.map((li) => [li, li.textContent!.toLowerCase()]));
+  const rang = new Map(alle.map((li, i) => [li, i]));
+  const knoepfe = [...document.querySelectorAll<HTMLElement>('[data-filter]')];
+  const suche = $<HTMLInputElement>('#q');
+  const sortierung = $<HTMLSelectElement>('#sort');
+  const ERSTE = 12;
+
+  const stand = JSON.parse(sessionStorage.getItem('qualitaet') ?? '{}');
+  const wahl: Record<string, string | undefined> = stand.wahl ?? {};
+  let grenze: number = stand.grenze ?? ERSTE;
+  suche.value = stand.q ?? '';
+  sortierung.value = stand.sort ?? 'bedarf';
+
+  const folgen: Record<string, (x: HTMLElement, y: HTMLElement) => number> = {
+    bedarf: (x, y) => rang.get(x)! - rang.get(y)!,
+    gut: (x, y) => rang.get(y)! - rang.get(x)!,
+    lang: (x, y) => Number(y.dataset.woerter) - Number(x.dataset.woerter),
+    az: (x, y) => x.dataset.titel!.localeCompare(y.dataset.titel!, 'de'),
+  };
+
+  function zeigen() {
+    const q = suche.value.trim().toLowerCase();
+    let n = 0;
+    for (const li of alle.sort(folgen[sortierung.value])) {
+      const passt = (!wahl.ampel || li.dataset.ampel === wahl.ampel) && (!wahl.zelle || li.dataset.zelle === wahl.zelle)
+        && (!wahl.feld || li.dataset.feld!.split(' ').includes(wahl.feld)) && (!q || texte.get(li)!.includes(q));
+      li.hidden = !passt || ++n > grenze;
+      liste.append(li);
+    }
+    for (const k of knoepfe) k.setAttribute('aria-pressed', String(wahl[k.dataset.filter!] === k.dataset.wert));
+    $('#zahl').textContent = `${n} Artikel`;
+    $('#leeren').hidden = !q && !Object.values(wahl).some(Boolean);
+    $('#leer').hidden = n > 0;
+    $('#mehr').hidden = n <= grenze;
+    sessionStorage.setItem('qualitaet', JSON.stringify({ wahl, grenze, q: suche.value, sort: sortierung.value }));
+  }
+  const neu = () => { grenze = ERSTE; zeigen(); };
+
+  for (const k of knoepfe) k.addEventListener('click', () => {
+    const { filter, wert } = k.dataset as { filter: string; wert: string };
+    wahl[filter] = wahl[filter] === wert ? undefined : wert;
+    neu();
+  });
+  suche.addEventListener('input', neu);
+  sortierung.addEventListener('change', neu);
+  $('#leeren').addEventListener('click', () => { for (const k in wahl) delete wahl[k]; suche.value = ''; neu(); suche.focus(); });
+  $('#mehr').addEventListener('click', () => { grenze += 24; zeigen(); });
+  zeigen();
+</script>

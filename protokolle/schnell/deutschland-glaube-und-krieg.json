@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/deutschland-glaube-und-krieg.md",
+  "ton": 3,
+  "ton_grund": "Der Text erklärt Zusammenhänge, trägt aber in Luther-, Bauern-, Fenstersturz- und Kriegskapiteln Menschen und Szenen, während die späteren Abschnitte zunehmend essayistisch argumentieren; der Ton bleibt über den Verlauf stabil.",
+  "ton_zitat": "Der Krieg kam nicht an einem Tag, er kam immer wieder.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Er zählte, wie oft er mit seiner Familie in die Stadt fliehen musste, und kam auf viele Male.",
+    "grund": "Ein Tagebuch aus Ulm macht den Krieg über einen einzelnen Menschen fassbar, bevor die Zahlen kommen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "War Müntzer ein Sozialrevolutionär, wie Friedrich Engels ihn 1850 darstellte",
+      "problem": "Fragen werden zum Gliederungsmittel: Ganze Abschnitte fragen „War …?“ oder „Warum …?“ und antworten erst danach. Das hält den Leser in der Schwebe, wiederholt sich über viele Kapitel und verlangsamt den Erzählfluss."
+    },
+    {
+      "feld": "form",
+      "zitat": "Am Anfang stand die Hoffnung auf eine eine Kirche unter einem Kaiser",
+      "problem": "Doppeltes „eine“ im Schlusskapitel, ein Tippfehler, der in einem sonst sauberen Text auffällt."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, gut recherchierter Überblick mit starken Menschenbildern, der durch die vielen rhetorischen Fragen und ein Tippfehler im Schluss etwas an Glanz verliert.",
+  "datum": "2026-12-28",
+  "stand": "d35389ec9cc6"
+}

@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/antike/buddha-und-ashoka.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg im Kalkutta von 1837 und die Szenen mit dem Buddha und Ashoka erzählen, die Kapitel über Aussteiger, Jainas, Alexander und die Maurya erklären dagegen überwiegend; der Ton bleibt also zwischen Erklärung und Erzählung.",
+  "ton_zitat": "Die Städte, in denen diese Lehrer wirkten, lagen in Staaten, die sich gegenseitig verschlangen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Kalinga wurde nicht zurückgegeben, die Verschleppten kehren in keinem Edikt heim.",
+    "grund": "Der Artikel liest die Reue des Königs kritisch gegen seine eigenen Worte, ohne zu verurteilen, und macht daraus die Spannung zwischen Gewissen und Macht."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Nach ihm regierte in Magadha die Familie der Nandas, angeblich niedriger Herkunft, mit einem Heer und einem Schatz.",
+      "problem": "Das Kapitel „Ein Makedone am Indus“ endet bei Magadha, den Nandas und Bimbisara; die Überschrift passt nur zum Anfang. Dazu schiebt sich das Jaina-Kapitel zwischen Buddha-Leben und Maurya, und der Leser verliert kurz den Faden der Herrschaftsgeschichte."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "König Bimbisara von Magadha, ein Gönner des Buddha, soll von seinem eigenen Sohn Ajatashatru gestürzt und zu Tode gehungert worden sein.",
+      "problem": "Im Abschnitt über Magadha folgen Städte, Könige, Söhne, Kriege und Dynastien dicht aufeinander; man muss mehrmals zurücklesen, wer gegen wen kämpfte und welche Dynastie wann regierte."
+    },
+    {
+      "feld": "stil",
+      "zitat": "In Indien jedenfalls entstanden damals Fragen, die nie mehr verstummten.",
+      "problem": "Ein pathetischer Merksatz am Ende des Abschnitts, wie er sich in mehreren Kapiteln wiederholt („Man sollte genau lesen.“). Das wirkt als Ansage, ist aber nicht falsch."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Das Reich zerfällt bald darauf, die Inschriften werden vergessen.",
+      "problem": "Die Stationen-Notiz sagt „bald darauf“, der Fließtext dagegen: „Schon ein halbes Jahrhundert später war das Reich zerfallen.“ Das ist kein harter Widerspruch, aber eine ungenaue Zeitangabe, die auffällt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text hat eine klare Leitfrage, sichere und umstrittene Aussagen werden getrennt, und er erzählt von Buddha und Ashoka lebendig; die Mitte mit Jainismus, Alexander und den Dynastien ist dichter und erklärender und trägt den Faden schwächer.",
+  "datum": "2026-12-28",
+  "stand": "304b08a922e3"
+}

@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/nahost-bilanz.md",
+  "ton": 3,
+  "ton_grund": "Die Erzählung beginnt mit einer Museumsszene in Berlin, danach folgt eine Argumentation in Abschnitten; Menschen treten kaum als Figuren auf, und der Ton bleibt bis zum Schluss gleich.",
+  "ton_zitat": "Öl zog fremde Mächte an und gab Herrschern Geld, um ohne Zustimmung zu regieren.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Museum in Berlin steht ein Tor aus blau glasierten Ziegeln, das einmal in Babylon stand.",
+    "grund": "Ein konkretes Bild führt in die Frage, die der Text dann Abschnitt für Abschnitt an den bequemen Antworten prüft."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Linien von Sykes und Picot von 1916 sind berühmt, so wurden sie freilich nie umgesetzt.",
+      "problem": "Das „so“ ist als Gegensatz falsch gewählt; der Satz kippt, und der Leser muss zurücklesen, um zu verstehen, was gemeint ist."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "der Sturz Mossadeghs 1953, die Kriege 2003 und 2026",
+      "problem": "Mossadegh, Assad und der Unterschied zwischen Sunniten und Schiiten werden im Artikel nicht vorgestellt; wer die Reihe nicht kennt, kommt an diesen Stellen nicht mit."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Religion ist Zündstoff und manchmal Brücke, selten allein die Ursache.",
+      "problem": "Fast jeder Abschnitt schließt mit einem Merksatz, etwa „Öl verstärkt, was an Institutionen da ist oder fehlt.“ Das wirkt nach einer festen Formel und nimmt den Abschnitten das Offene."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Die Linien von Sykes und Picot von 1916 sind berühmt, so wurden sie freilich nie umgesetzt.",
+      "problem": "Verdacht, nicht geprüft: Die Aussage, das Abkommen sei nie umgesetzt worden, ist vermutlich zu hart, weil die Mandatsgrenzen der 1920er-Jahre dem Abkommen teils folgten. Der Folgesatz relativiert dies nur zum Teil."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, denn die fünf Antworten werden sauber gegeneinander geprüft; Abzüge gibt es bei Begriffen ohne Erklärung, einem holprigen Satz im Abschnitt über die Grenzen und den Merksätzen am Ende der Abschnitte.",
+  "datum": "2026-12-28",
+  "stand": "2d08397ed08d"
+}

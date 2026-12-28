@@ -1,0 +1,47 @@
+{
+  "datei": "content/querschnitt/militaer-und-zivilisation.md",
+  "ton": 3,
+  "ton_grund": "Ein erklärender Essay, der Zusammenhänge an Beispielen entwickelt; echte Szenen gibt es kaum (Konstantinopel, Qin), und im letzten Drittel wird aus der Argumentation eine Reihe von Lehrsätzen.",
+  "ton_zitat": "Der Streitwagen war deshalb nicht einfach eine Waffe, sondern ein komplexes technologisches System.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "schwach",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Wer kontrollierte die Getreidespeicher? Wer durfte Wasser aus einem Bewässerungskanal entnehmen?",
+    "grund": "Konkrete Fragen aus dem Alltag einer Stadt machen aus einer abstrakten These einen anschaulichen Konflikt, und der Text bleibt dabei an den Dingen, nicht an Begriffen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Interessant ist dabei, dass die militärische Expansion unmittelbare wirtschaftliche Folgen hatte.",
+      "problem": "Ansage statt Inhalt, und sie steht nicht allein: „Ein besonders interessanter Punkt“, „Hier liegt eine wichtige Erkenntnis“, „Eine interessante alternative Betrachtung“. Dazu kommt ein Merksatz fast am Ende jedes Abschnitts („Das Militär war damit ein wichtiger Motor der Urbanisierung.“, „Militärische Macht war somit ein Instrument …“). Die Muster prägen den Text und machen aus einer Erzählung eine Folge von Thesen."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Die Aufgabe moderner Gesellschaften besteht deshalb darin, die technologischen und organisatorischen Leistungen",
+      "problem": "Aufgesetzte Lehre für heute, und sie wird als Gewissheit formuliert, obwohl die Prüfpunkte die Grundthese als umstritten bezeichnen. Ähnlich die „historische Lehre“ zum Militär in der Demokratie. Der Text sollte solche Schlüsse als Deutung kennzeichnen, nicht als Ergebnis der Geschichte."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Wenn man die Geschichte der letzten 5.000 Jahre betrachtet, erkennt man, dass Militär und Zivilisation kaum voneinander zu trennen sind.",
+      "problem": "Am Ende stehen drei Abschlüsse, die dasselbe sagen: „Was lernen wir aus 5.000 Jahren Militärgeschichte?“ mit den fünf Einsichten, „Die vielleicht wichtigste Frage“ und die Schlussbetrachtung. Dazu kommt das Kapitel „Große Generäle“, das Hannibal, Caesar, Dschingis Khan und Napoleon noch einmal nennt, die schon in eigenen Kapiteln vorkamen. Der Text sollte an einer Stelle schließen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die berühmten Sternfestungen der frühen Neuzeit waren eine unmittelbare Antwort auf die veränderte Waffenwirkung.",
+      "problem": "Die Sternfestungen werden nie beschrieben; ein Leser ohne Vorwissen erfährt nur, dass es sie gab. Ähnlich ungeklärt bleiben die Kompositbögen der Mongolen und die Trieren, die nur als Schiffstyp genannt werden. Ein kurzer Halbsatz je Begriff würde genügen."
+    },
+    {
+      "feld": "form",
+      "zitat": "Hat militärische Forschung auch zivile Technik hervorgebracht?",
+      "problem": "Die Frage trägt im Kopf den Abschnitt „Zweite Weltkrieg“, die Überschrift heißt aber „Der Zweite Weltkrieg: …“. Das Feld `abschnitt` sollte genau zur Überschrift passen, damit der Verweis auf der Website funktioniert."
+    }
+  ],
+  "urteil": "Gut gebaut und lesenswert, mit klaren Beispielen aus fünf Jahrtausenden; die vielen Ansagen, Merksätze und drei Schlüsse, die dasselbe sagen, drücken den Text aber spürbar nach unten.",
+  "datum": "2026-12-28",
+  "stand": "a7c8f60cd4d5"
+}

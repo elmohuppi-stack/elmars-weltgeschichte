@@ -1,0 +1,47 @@
+{
+  "datei": "content/epochen/antike/entstehung-des-hinduismus.md",
+  "ton": 4,
+  "ton_grund": "Menschen und Szenen tragen den Text durchgehend (Heliodoros, Arjuna, Sita, Shankara); nur die Passagen über Denker und Südostasien erklären stärker, ohne abzusinken.",
+  "ton_zitat": "Ein örtlicher Gott wurde zur Erscheinung eines mächtigeren erklärt, eine Dorfgöttin zur Gemahlin Shivas.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Um das Jahr 100 v. Chr. ließ ein Mann namens Heliodoros in Besnagar, in Zentralindien, eine steinerne Säule aufstellen.",
+    "grund": "Der Text beginnt mit einer konkreten Szene, die die Leitfrage vorbereitet, und kehrt am Ende mit Heliodoros zu ihr zurück. Der Rahmen trägt den ganzen Längsschnitt."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Daneben entstand eine Strömung, die Tantra heißt.",
+      "problem": "Das Kapitel „Der verbannte Prinz“ handelt vom Ramayana und wechselt dann zu Tantra, Schwellenfeiern und Lebenszielen. Die Abschnitte sind dadurch nicht mehr klar voneinander getrennt, der Faden des Kapitels reißt ab."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Er lehrte, dass im Grunde nur das Brahman wirklich sei, eines ohne ein Zweites.",
+      "problem": "Brahman und Upanishaden werden im Denker-Kapitel nicht erklärt. Die Stelle ist zentral für Shankara, ein Leser ohne Vorwissen bleibt hier unsicher."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "seine klassische Gestalt hatte es ungefähr um die Mitte des ersten Jahrtausends",
+      "problem": "Die Station datiert die klassische Gestalt von Mahabharata und Ramayana auf „um 400“, der Text nennt dagegen die Mitte des ersten Jahrtausends. Das ist ein Unterschied von etwa hundert Jahren, und er fällt auf, wenn man beide Stellen liest. Verdacht: Eine der beiden Angaben sollte angeglichen werden."
+    },
+    {
+      "feld": "stil",
+      "zitat": "In diesen Liedern zählt nicht Geburt oder Gelehrsamkeit, sondern das Herz.",
+      "problem": "Die Formel „nicht X, sondern Y“ ist hier ein Merksatz am Ende eines Gedankens. Einzeln wirkt sie stark, doch der Text setzt sie an mehreren Stellen so ein, und der Ton wird dadurch etwas glatt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Besonders anschaulich ist Puri an der Ostküste.",
+      "problem": "Die Ansage kündigt nur an, was gleich ohnehin zu sehen ist. Solche Wendungen verlangsamen den Lesefluss und gehören zu den Mustern, die sich im Text häufen."
+    }
+  ],
+  "urteil": "Lohnt sich: ein gut gebauter Längsschnitt mit starken Szenen, der an zwei Stellen (Kapitelaufbau und Begriffserklärung) Gewicht verliert.",
+  "datum": "2026-12-28",
+  "stand": "3c4313606192"
+}

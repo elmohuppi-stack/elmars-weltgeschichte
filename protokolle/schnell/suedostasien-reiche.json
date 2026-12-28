@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/mittelalter/suedostasien-reiche.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit der Szene aus Ayutthaya erzählt, danach überwiegt die Erklärung von Zusammenhängen, unterbrochen von einzelnen Menschen wie Zhou Daguan und Naresuan; der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Die Sieger zerstörten weniger um der Zerstörung willen, als dass sie die Bevölkerung mitnahmen und neu ansiedelten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Was die Sieger wollten, war nicht nur die Stadt. Sie wollten die Menschen.",
+    "grund": "Der Einstieg verdichtet die Leitthese in einer Szene, und die Leitfrage im zweiten Absatz greift sie direkt auf; der Text weiß von Anfang an, worum es geht."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Truppen aus Ayutthaya nehmen die Stadt ein.",
+      "problem": "Die Station „Angkor fällt“ im Kopf setzt den alten Ablauf als Tatsache, den der Abschnitt „Warum Angkor verlassen wurde“ ausdrücklich bezweifelt („Die Forschung sieht heute eher einen langen Abstieg“). Leser bekommen zwei verschiedene Versionen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "nachdem es den Mongolen gelungen war, die alte Ordnung zu stören, und ihr Heer selbst von Java vertrieben worden war",
+      "problem": "Ein verschachtelter Satz, in dem unklar bleibt, wer was getan hat: Das „es“ und das „ihr Heer“ muss man erst zuordnen. Die Gründung Majapahits geht dabei unter."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Auf Java entstanden mit Borobudur die größte buddhistische Anlage der Welt und mit Prambanan ein Heiligtum der Hindugötter.",
+      "problem": "Der Abschnitt „Die Reiche des Meeres“ springt in wenigen Absätzen von Sumatra über Yijing und Java zu den Mongolen, dem Gedicht von 1365 und Malakka. Um die Orte und Jahreszahlen zu behalten, muss man zurücklesen."
+    }
+  ],
+  "urteil": "Lohnt sich: starker Einstieg, klare Leitfrage und ein Schluss, der sie beantwortet; die Schwächen liegen in der Dichte des Meeres-Abschnitts, einer Verständlichkeitsstelle und der Station „Angkor fällt“.",
+  "datum": "2026-12-28",
+  "stand": "97d7c068665b"
+}

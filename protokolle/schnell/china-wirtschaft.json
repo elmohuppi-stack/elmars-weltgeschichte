@@ -1,0 +1,47 @@
+{
+  "datei": "content/querschnitt/china-wirtschaft.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Zusammenhängen und einzelnen Szenen (Stadtgemälde, Porzellanstadt, Kupfermünzen); der Ton ändert sich im Verlauf kaum und bleibt sachlich.",
+  "ton_zitat": "Antworten gibt es viele: Die Prüfungen belohnten das Wissen der Klassiker, nicht das Experiment.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Kupfermünzen waren schwer. Wer große Geschäfte machte, schleppte Säcke voll.",
+    "grund": "Ein konkretes Bild erklärt, warum man Papiergeld brauchte, bevor der Begriff fällt."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Pomeranz selbst rückte den Beginn des Abstands später in die Mitte des 18. Jahrhunderts oder früher.",
+      "problem": "Der Abschnitt davor sagt, die beiden Regionen seien bis etwa 1800 ähnlich gewesen. „Später“ passt nicht zu „Mitte des 18. Jahrhunderts oder früher“, das liegt vor 1800. Vermutlich ist „später“ falsch, ich habe die Datierung nicht an Quellen geprüft (Verdacht). Der Leser stolpert an dieser Stelle."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Sie lehrt Bescheidenheit: Wer vorn liegt, liegt nicht sicher vorn.",
+      "problem": "Die Frage wird als aufgesetzte Lehre für heute zugespitzt. Der Abschnitt „Lehren für heute“ und dieser Satz wirken wie ein Merksatz am Ende, der sich vom bisher abgewogenen Befund löst."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer daraus schließt, China nehme nur seinen natürlichen Platz wieder ein, vereinfacht.",
+      "problem": "Das Muster „Wer …“ kehrt mehrfach wieder („Wer meint, China habe sich immer abgeschlossen, übersieht …“, „Wer vorn liegt …“). Das wirkt schematisch und nimmt den Sätzen die Eigenheit."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Aufstände wie der der Taiping verwüsteten dazu die reichsten Gegenden.",
+      "problem": "Die Taiping-Aufstände werden nicht erklärt. Auch die Dynastien Song, Ming und Qing sind im Text nie erläutert; ein Leser ohne Vorwissen findet sich nur mit Mühe zurecht."
+    },
+    {
+      "feld": "form",
+      "zitat": "Die Frage nach England hat keine eine Antwort.",
+      "problem": "Doppeltes „keine eine“ ist ein Fehler, im Schlussabsatz besonders auffällig."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut erzählter Längsschnitt, dessen Schluss mit Merksatz und Lehre für heute schwächer ist als der Rest und der eine Datierung widersprüchlich formuliert.",
+  "datum": "2026-12-28",
+  "stand": "063052c4df8f"
+}

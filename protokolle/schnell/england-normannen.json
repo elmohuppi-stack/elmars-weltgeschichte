@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/mittelalter/england-normannen.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Wilhelm, Becket und Johann tragen die Kapitel, und die Fakten kommen dort, wo die Geschichte sie braucht; nur das Dorf-Kapitel und der Walesteil berichten eher, der Ton ändert sich sonst kaum.",
+  "ton_zitat": "Sein Neffe Arthur, ein Rivale um die Krone, verschwand in seiner Haft, und vieles spricht dafür, dass Johann ihn töten ließ.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Nicht einmal ein Ochse, eine Kuh oder ein Schwein sei in seiner Schrift ausgelassen worden.",
+    "grund": "Der empörte Chronist macht aus einer Verwaltungsliste eine Szene, und die Zählung bekommt sofort Gewicht."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1277 rückte ein englisches Heer von 15500 Mann ein, darunter 9000 Waliser.",
+      "problem": "Im Walesteil folgen Zahlen, Jahre und Ereignisse dicht aufeinander, der Leser muss zurücklesen, wer wann was war."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "soll ihr Erbe und ihr Wittum ohne Zahlung bekommen",
+      "problem": "Das Wittum, die Witwenversorgung, wird nirgends erklärt; ohne Vorwissen fehlt hier ein Begriff, der für die Magna Carta wichtig ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Dass Recht auch den schützen soll, der nichts zu bieten hat, stand auf keiner Wiese.",
+      "problem": "Der Schluss setzt Merksätze in Serie („Freiheit für die einen war selten Freiheit für alle“, „Es musste später erkämpft werden“), das wirkt wie eine fertige Lehre und nicht wie ein Ergebnis aus der Erzählung."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Damit lässt sich die Frage vom Anfang beantworten.",
+      "problem": "Der Schluss fasst die Leitfrage noch einmal zusammen, obwohl die Vertreibung sie schon zeigt; das Kapitel „Ein Stein aus Scone“ über Wales und Schottland liegt außerhalb der Leitfrage und steht vor dem Schlusskapitel."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, eine starke Geschichte mit klaren Figuren, deren Schwächen bei Dichte, Fachbegriffen und Schluss liegen, nicht beim Erzählen.",
+  "datum": "2026-12-28",
+  "stand": "aa0618e26ce6"
+}

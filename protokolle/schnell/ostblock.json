@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/ostblock.md",
+  "ton": 4,
+  "ton_grund": "Die Szenen vom Stalindenkmal, vom 17. Juni und vom Prager Frühling tragen den Text; die Abschnitte zu Alltag und Ländervergleich werden berichtender.",
+  "ton_zitat": "Sowjetische Panzer beendeten den Tag.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Budapest, 23. Oktober 1956. Zehntausende Studenten und Arbeiter ziehen durch die Stadt.",
+    "grund": "Ein konkreter Anfang mit Menschen und Ort, der die Leitfrage nach dem Wandel von Befreiern zu Besatzern aufwirft."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Schauprozessen wurden führende Kommunisten verurteilt und hingerichtet, in Prag 1952 der Parteisekretär Rudolf Slánský mit zehn weiteren.",
+      "problem": "Im Abschnitt „Ein Riss im Lager“ wechseln Jugoslawien, Moskau, Prag, Polen und Goli Otok in kurzer Folge; man muss zurücklesen, um Schauplatz und Personen auseinanderzuhalten."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Gemeinsam war allen: Eine Partei behielt das letzte Wort.",
+      "problem": "Der Schluss fasst in einem Merksatz zusammen und kehrt nicht zur Budapester Szene vom Anfang zurück; der Länderüberblick wirkt angehängt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Der Aufstand zeigte, was später immer wieder galt: Die Arbeiter, in deren Namen regiert wurde, waren unter den ersten, die sich erhoben.",
+      "problem": "Der Merksatz mit „was später immer wieder galt“ erklärt dem Leser die Lehre, die die Szene schon gezeigt hat; das wirkt belehrend."
+    },
+    {
+      "feld": "form",
+      "zitat": "Die Kirchen wurden unter Druck gesetzt, in Polen wurde Kardinal Stefan Wyszynski jahrelang festgehalten.",
+      "problem": "Der Name lautet korrekt Wyszyński; das ń fehlt. Einzelne Stelle, aber ein sichtbarer Fehler."
+    }
+  ],
+  "urteil": "Lohnt sich: eine gut erzählte, dichte Übersicht mit starken Szenen; die Schwächen liegen in Merksätzen und im angehängten Schluss.",
+  "datum": "2026-12-28",
+  "stand": "9d6cee9fc3ad"
+}

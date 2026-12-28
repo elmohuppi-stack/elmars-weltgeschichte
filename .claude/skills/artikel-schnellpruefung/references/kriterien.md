@@ -100,4 +100,4 @@ Genau dieses JSON, UTF-8, mit echten Umlauten in den Texten. Anführungszeichen 
 
 - `befunde`: null bis fünf, die wichtigsten zuerst. `feld` ist eines von `ton`, `dichte`, `verstaendlichkeit`, `stil`, `inhalt`, `deutung`, `aufbau`, `form`.
 - Zu jedem Feld mit `teils`, `schwach`, `duenn`, `dicht` oder `ueberladen` und zu Ton 1, 2 oder 5 gehört ein Befund. Reichen fünf nicht, die schwersten nehmen.
-- Den Schlüssel `stand` ergänzt das Prüfskript selbst. Stehen lassen.
+- Die Schlüssel `datum` und `stand` ergänzt das Prüfskript selbst. Stehen lassen.

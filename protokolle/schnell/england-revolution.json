@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/england-revolution.md",
+  "ton": 4,
+  "ton_grund": "Szenischer Anfang und Schluss mit Menschen wie Karl, Lenthall, Rainsborough und Hopkins tragen den Text; in der Mitte und beim Lordprotektorat wird es stellenweise sachlich berichtend, bleibt aber erzählerisch getragen.",
+  "ton_zitat": "Im Januar 1642 marschierte Karl mit Bewaffneten ins Unterhaus, um fünf Abgeordnete zu verhaften.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Gefangene verlangte ein zweites Hemd.",
+    "grund": "Ein kleines, konkretes Detail führt mitten in die Hinrichtung und macht neugierig, ohne etwas vorwegzunehmen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Politisch kehrte die alte Angst wieder, als sich zeigte, dass der Thronfolger, Karls Bruder Jakob, katholisch geworden war.",
+      "problem": "Im Abschnitt „Ein protestantischer Wind“ folgen Monck, Pepys, Bunyan, Pest, Brand, Royal Society, Whigs, Tories, Monmouth und die Blutigen Assisen dicht hintereinander. Der Leser muss sich viele Stränge auf einmal merken, und die Wendung zur Thronfolge kommt nach der Pest- und Brandbeschreibung fast unvermittelt."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "mit rund 15.000 Mann waren mehr, als die spanische Armada hundert Jahre zuvor insgesamt gezählt hatte.",
+      "problem": "Der Vergleich ist unklar: Der Satz kann so gelesen werden, dass 15.000 Mann mehr waren als die Armada insgesamt, was zu bezweifeln ist (Verdacht). Die Zahl der Schiffe und die der Männer sollten getrennt und eindeutig angegeben werden."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Hopkins und sein Gehilfe brachten mehr Menschen an den Galgen als alle englischen Hexenjäger der 160 Jahre davor.",
+      "problem": "Die Behauptung steht ohne Beleg und ohne Einschränkung im Ton des Wissens, obwohl der Artikel die Zahlen an anderer Stelle als unsicher kennzeichnet (Verdacht, bitte am Beleg prüfen)."
+    }
+  ],
+  "urteil": "Ja, der Text liest sich gut und hat einen klaren Bogen von 1603 bis 1689; die Mitte über den Lordprotektor und die Restauration ist dichter und sachlicher, und zwei Zahlenvergleiche brauchen Prüfung.",
+  "datum": "2026-12-28",
+  "stand": "47aa6a0765d9"
+}

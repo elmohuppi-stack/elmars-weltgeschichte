@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/mittelalter/afrika-sahel.md",
+  "ton": 4,
+  "ton_grund": "Menschen und Szenen tragen die Kapitel über Mansa Musa, Ibn Battuta und Tondibi; die Abschnitte zu Bornu und zum Schluss werden sachlicher und erklärender.",
+  "ton_zitat": "Gebracht werden Brot, ein Stück gebratenes Fleisch und ein Kürbisgefäß mit saurer Milch.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Sommer 1324 lagert vor Kairo eine Karawane, wie sie die Stadt selten gesehen hat.",
+    "grund": "Der Einstieg zeigt eine konkrete Szene mit einer klaren Frage, und die Quellenlage (Gold, Preis, Legende) wird danach sauber getrennt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Ein Bauwerk aus Lehm bleibt nur, solange eine Gemeinschaft es pflegt.",
+      "problem": "Dieser Merksatz steht am Ende eines Absatzes wie viele andere auch (etwa „Er zog eine Grenze, wen sie treffen durfte.“ oder „Das zeigt ein Muster, das lange hielt.“). Die Wiederholung macht die Lehren vorhersehbar und nimmt den Absätzen den Schwung."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "1577 schickte er eine Gesandtschaft nach Istanbul",
+      "problem": "Im Bornu-Kapitel stehen in wenigen Sätzen Idris, Ahmad ibn Furtu, die Sayfawa, Osmanen, Fessan und Marokko nebeneinander. Man muss zurücklesen, um die Akteure auseinanderzuhalten."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Weiter östlich, rund um den Tschadsee, lag eine Herrschaft, die alle genannten überdauerte.",
+      "problem": "Das Bornu-Kapitel steht nach dem Songhai-Ende und der Sklaverei wie angehängt; der Sprung an den Tschadsee wird nicht vorbereitet. Der Schluss „Was das Gold nicht kaufte“ fasst danach noch einmal zusammen, was der Text bereits gezeigt hat."
+    }
+  ],
+  "urteil": "Lesenswert: eine lebendige, gut belegte und ehrlich vorbehaltene Geschichte; das letzte Drittel wird sachlicher und dichter, und Bornu wirkt wie ein Zusatzkapitel.",
+  "datum": "2026-12-28",
+  "stand": "37437c6b3473"
+}

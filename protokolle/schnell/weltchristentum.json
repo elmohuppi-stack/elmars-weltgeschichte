@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/weltchristentum.md",
+  "ton": 3,
+  "ton_grund": "Erklärung, die immer wieder in kurze Szenen springt (Montesinos, Ricci, Azusa, Kimbangu); die Szenen tragen, zwischen ihnen wird viel erklärt, ohne dass der Ton sich im Verlauf wesentlich ändert.",
+  "ton_zitat": "Während das Christentum im Süden wuchs, verlor es in Westeuropa an Boden.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Versklavten hörten anderes. Sie entdeckten die Geschichte vom Auszug aus Ägypten, sangen von Mose und vom gelobten Land",
+    "grund": "Der Abschnitt zeigt an einem konkreten Beispiel, wie Menschen einen aufgezwungenen Glauben in eigene Bedeutung verwandeln, ohne die Lage zu beschönigen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Bekehrt wurde am Ende auch die Vorstellung davon, wem dieser Glaube gehört.",
+      "problem": "Der Schlusssatz ist eine Pointe im Merksatz-Stil. Ähnlich enden mehrere Absätze („Ein wachsender Glaube ist noch kein friedlicher Glaube.“, „Das gilt für den Süden heute so wie für Europa in den Jahrhunderten davor.“). Die Serie macht den Text an dieser Stelle vorhersehbar und nimmt den Absätzen den Schluss, den sie selbst tragen könnten."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Das Christentum wuchs oft dort am stärksten, wo die herrschende Kultur wenig zu verlieren hatte, wo man bisher nicht dazugehörte.",
+      "problem": "Ein Muster, das „in vielen Ländern“ zu finden sei, wird als allgemeine Regel formuliert, ohne Beleg und ohne Gegenbeispiel. Das liest sich wie gesichertes Wissen, ist aber eine Deutung, die als solche gekennzeichnet werden müsste."
+    }
+  ],
+  "urteil": "Ja, ein lesenswerter Längsschnitt mit starken Szenen; die Pointen am Absatzende und die verallgemeinernde Deutung in der Mitte schwächen ihn etwas.",
+  "datum": "2026-12-28",
+  "stand": "87a3e2b52ace"
+}

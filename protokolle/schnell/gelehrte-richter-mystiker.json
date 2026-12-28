@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/mittelalter/gelehrte-richter-mystiker.md",
+  "ton": 3,
+  "ton_grund": "Überwiegend Erklärung mit Szenen am Anfang, bei der Mihna, bei Halladsch und bei Ghazali; die thematische Mitte (Recht, Geld, Ehe, Schulen) bleibt erklärend und wird nicht mehr szenisch.",
+  "ton_zitat": "Das Recht, das Herrscher tatsächlich anwandten, war wieder etwas anderes.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er soll einen einzigen Satz sagen: dass der Koran erschaffen sei.",
+    "grund": "Der Einstieg stellt in einer Szene einen Menschen in eine Zwangslage, und die Leitfrage des Textes wird daraus entwickelt. Am Ende kehrt der Text mit Ibn Hanbal zu dieser Szene zurück."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Knapp zwei Jahrzehnte später gab ein späterer Kalif das Verfahren auf",
+      "problem": "Die Mihna beginnt im Text 833 und endet unter al-Mutawakkil um 848, also gut anderthalb Jahrzehnte später. Die Zahl „knapp zwei Jahrzehnte“ passt nicht zu den eigenen Angaben und fällt auf, weil der Einstieg genau diese Zeitspanne erzählt."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Im klassischen Recht ist die Ehe ein Vertrag.",
+      "problem": "Die Mitte besteht aus thematischen Kapiteln (Richter, Geld, Ehe, Sklaverei, Schia), die das Recht beschreiben, ohne die Leitfrage von Ibn Hanbal weiterzuführen. Der erzählte Faden um Ibn Hanbal und die Mihna setzt sich erst nach mehr als der Hälfte des Textes wieder fort. Das ist kein Bruch, aber die Mitte liest sich wie eine Liste von Themen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Der Preis zeigt sich dort, wo heute jeder, der ein Mikrofon hat, im Namen des Glaubens spricht",
+      "problem": "Der Text schließt mehrfach mit Gegenüberstellungen und Merksätzen: „Der Gewinn ist Vielfalt. Der Preis zeigt sich …“ und „Niemand kann es von oben ändern. Niemand kann es von oben festhalten.“ Dazu kommen Ansagen wie „Die Szene enthält die Antwort auf eine Frage“. Das Muster fällt am Schluss am stärksten auf."
+    }
+  ],
+  "urteil": "Lesenswert: Der Einstieg und die Leitfrage tragen, die Mitte ist eher ein Themenkatalog, und die Zahlenangabe zur Mihna sollte korrigiert werden.",
+  "datum": "2026-12-28",
+  "stand": "5af85777a413"
+}

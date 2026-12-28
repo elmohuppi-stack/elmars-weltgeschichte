@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/britische-denker.md",
+  "ton": 4,
+  "ton_grund": "Hobbes, Locke, Cugoano, Wollstonecraft und Mill tragen die Abschnitte, und die Fakten kommen dort, wo die Frage sie braucht; die Abschnitte zu Smith, zur Ökonomie und zu den Ämtern Mills erklären stärker, bleiben aber im Ton gleich.",
+  "ton_zitat": "Das klang nach Unterwerfung und gefiel trotzdem kaum jemandem.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Religiöse Duldung und schrankenlose Gewalt stehen in diesem Dokument also fast Zeile an Zeile.",
+    "grund": "Der Einstieg setzt die Leitfrage in einer konkreten Szene: Zwei Sätze derselben Verfassung widersprechen einander, und der Text bleibt bei diesem Widerspruch, bis er die Frage am Ende wieder aufnimmt."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Noch vor Paine hatte jemand anderes Burke geantwortet, zunächst ohne Namen auf dem Titel.",
+      "problem": "Der Abschnitt „Leser in der Werkstatt“ reicht bis 1799, dann springt der Text mit diesem Satz zurück ins Jahr 1790. Der Macaulay-Absatz in der Mitte wirkt wie ein Nachtrag ohne Bezug zu den Londoner Vereinen und bremst den Faden."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "sollte das Werk der Utilitaristen fortsetzen",
+      "problem": "Der Begriff Utilitarismus steht in der Überschrift und hier, wird aber nie erklärt. Der Bentham-Abschnitt nennt zwar den Maßstab des größten Glücks, verbindet ihn aber nicht mit dem Wort, sodass ein Leser ohne Vorwissen an dieser Stelle hängen bleibt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "In diesem Halbsatz steckt eine ganze Gesellschaftsordnung.",
+      "problem": "Merksätze am Ende von Absätzen kehren oft wieder, etwa bei Burke („Das war keine beiläufige Bemerkung“ und ähnlich). Der Satz ist gut, wirkt aber wie eine Ansage, wenn er in fast jedem Abschnitt vorkommt."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Bei Hobbes war es der Raum, den ein Herrscher jedem Untertan ließ, ohne ihn an der Macht zu beteiligen.",
+      "problem": "Der Schluss fasst die Antworten der einzelnen Abschnitte noch einmal zusammen. Das ist kein Mangel, doch der Absatz wiederholt, was der Leser gerade gelesen hat, statt eine neue Einsicht zu bringen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, die Leitfrage „Freiheit für wen?“ trägt durch den ganzen Text, und die Schwächen (ein Rücksprung in der Mitte, ein unerklärter Begriff, wiederkehrende Merksätze) sind überschaubar.",
+  "datum": "2026-12-28",
+  "stand": "ef2e61021061"
+}

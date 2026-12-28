@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/mittelalter/moguln-in-indien.md",
+  "ton": 4,
+  "ton_grund": "Szenisch im Einstieg und bei Babur, Akbar und Dara, in den Kapiteln Die Gegner und Der Zerfall eher Erklärung; insgesamt Erzählung mit Substanz.",
+  "ton_zitat": "Er war ein unruhiger, körperlich starker Mann, der wilde Elefanten ritt, nachts wenig schlief und in Werkstätten selbst Hand anlegte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Er selbst konnte vermutlich nicht lesen, ließ sich aber vorlesen und fragte unermüdlich.",
+    "grund": "Ein konkretes Bild eröffnet den Text und verbindet Akbar mit der Leitfrage, ohne sie zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "1398 traf es die Stadt dennoch: Timur plünderte sie und ließ die Menschen massenweise töten.",
+      "problem": "Timurs Plünderung Delhis 1398 wird im Kapitel Sklaven als Sultane zweimal erzählt, und der Zerfall wiederholt den Zug Nadir Shahs von 1739. Der Leser stolpert über dieselben Ereignisse und fragt sich, ob er etwas überlesen hat."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Die Sultane des 14. Jahrhunderts versuchten erstaunlich viel.",
+      "problem": "Der Absatz über Ala-ud-din, Muhammad bin Tughluq, die Kupfermünzen und Ibn Battuta bringt in kurzer Folge vier Namen und mehrere Maßnahmen. Man muss zurücklesen, wer was getan hat."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Der Streit dreht sich um einen Toten und meint die Lebenden.",
+      "problem": "Viele Abschnitte enden mit einem Merksatz (Eine einzige Ursache gibt es nicht; Wer nur das eine sieht, muss das andere weglassen). Das wirkt bald als Muster und nimmt dem Schluss die Wirkung."
+    },
+    {
+      "feld": "form",
+      "zitat": "1739 marschierte der persische Herrscher Nadir Shah nach Delhi",
+      "problem": "Die Schreibweise schwankt: Im Abschnitt Der Zerfall steht zuerst Nadir Schah, im zweiten Absatz derselben Stelle Nadir Shah. Sonst steht überall Shah; eine Form genügt."
+    }
+  ],
+  "urteil": "Lesenswert, mit starkem Einstieg, klarer Leitfrage und einem Schluss, der die Frage offen lässt; Doppelungen im 14. Jahrhundert und im Zerfall bremsen den Fluss.",
+  "datum": "2026-12-28",
+  "stand": "6928bb55859d"
+}

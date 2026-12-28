@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/spanisch-amerika.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene um Guaman Poma und hält Menschen wie Las Casas und Túpac Amaru im Blick, bleibt aber in den Verwaltungs- und Silberkapiteln im erklärenden Ton; der Verlauf ist ausgeglichen.",
+  "ton_zitat": "Die Krone dachte die Bevölkerung in zwei Gemeinwesen, der Republik der Spanier und der Republik der Indigenen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er bittet den König um Gerechtigkeit und nennt ihn seinen Herrn.",
+    "grund": "Ein Mensch mit einer offenen Frage trägt den Einstieg und kehrt im Schluss wieder, sodass der Bogen des Artikels trägt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das Reich war nicht bloß Raubzug, es war eine Verwaltung mit Juristen, Notaren und Archiven.",
+      "problem": "Das Muster „es war kein X, es war ein Y“ kommt im Text mehrfach vor und wirkt als Ansage statt als Beleg."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "und die Encomienda auslaufen lassen sollten",
+      "problem": "Die Encomienda wird nirgends erklärt; ohne Vorwissen fehlt der Grund, warum das Auslaufen so schwer wiegt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer in dieser Zeit klagte, klagte oft mit guten Gründen.",
+      "problem": "Der Merksatz am Ende des Absatzes wiederholt, was der Absatz schon gezeigt hat, und wirkt wie eine Lehre."
+    }
+  ],
+  "urteil": "Lohnenswert: ein starker Einstieg und ein klarer Bogen über Verwaltung, Silber und Aufstand; die Sprache wird an einigen Stellen durch Gedankenmuster und unerklärte Fachbegriffe steif.",
+  "datum": "2026-12-28",
+  "stand": "05df5e59e6ef"
+}

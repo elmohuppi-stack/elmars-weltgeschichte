@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/mittelalter/das-werden-europas-800-1300.md",
+  "ton": 4,
+  "ton_grund": "Erzählung mit Substanz: Paris 845, Rom 1300, Canossa, Rubruk und Abaelard tragen den Text; die Abschnitte zu Wirtschaft und Städten laufen stellenweise als Erklärung, bleiben aber bei Menschen und Konflikten.",
+  "ton_zitat": "Die Gewalt von außen machte die Gewalt im Inneren stärker.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Januar 1077 steht ein 26-jähriger König vor den Toren einer Burg im Apennin, barfuß und im Büßergewand",
+    "grund": "Die Szene steht an der richtigen Stelle, konkret und mit Gegenstimme (so berichtet es jedenfalls der Gegner). Der Abschnitt führt danach sauber von der Reformbewegung über den Bann zum Wormser Konkordat."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Philipp II. nahm den Engländern um 1204 die Normandie ab.",
+      "problem": "Im Abschnitt „Vier Wege zum Staat“ folgen in kurzer Reihe Philipp II., Ludwig IX., Philipp IV., die Reconquista mit 1212, 1248 und 1492 sowie die Staufer. Jeder Satz bringt einen Namen und eine Jahreszahl, sodass man beim Lesen mehrfach zurückblättert, wer wann was tat."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Dass er glaubhaft schien, sagt genug.",
+      "problem": "Merksatz am Ende eines Absatzes. Solche Schlusssätze, die den Gedanken noch einmal bestätigen, stehen in fast jedem Kapitel (etwa „Ein Zehntel ist viel, aber eben nicht alles.“ oder „Dass in Europa keine Macht die ganze Ordnung beherrschte, hat hier eine seiner Wurzeln.“). Am Stück gelesen wirkt das wie ein wiederkehrendes Muster."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ein Zehntel ist viel, aber eben nicht alles.",
+      "problem": "Derselbe Griff in einem Abschnitt über die Landwirtschaft: Eine Zahl wird genannt, dann kommt ein Zusatz, der das Gesagte relativiert. Das ist schlüssig, wiederholt sich aber zu oft, um noch aufzufallen."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, ein über weite Strecken lebendig erzählter Gesamtbogen von Verdun bis zum Heiligen Jahr 1300; die Kapitel über Ständeordnung, Wirtschaft und Städte verlangen mehr Aufmerksamkeit, und die Merksätze am Absatzende nutzen sich über die Länge ab.",
+  "datum": "2026-12-28",
+  "stand": "ca2f3606f814"
+}

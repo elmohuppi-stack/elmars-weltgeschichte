@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/england-anfaenge.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen die Kapitel; in den Gen- und Steinabschnitten wird der Ton zeitweise erklärender, kippt aber nicht.",
+  "ton_zitat": "Die Welt war außerdem weiter offen, als man dachte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Da schickt jemand einem Soldaten Socken, Sandalen und zwei Paar Unterhosen.",
+    "grund": "Ein Alltagsdokument aus Vindolanda macht die römische Zeit greifbar, ohne dass der Text es erklären muss."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "865 aber landete ein großes Heer in Ostanglien, das nicht mehr ging.",
+      "problem": "Der Abschnitt über die Wikingerzeit reiht Jahreszahlen und Königreiche in kurzer Folge aneinander (865, 867, 873/874, 878); man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das war eine Wanderung von Gewicht.",
+      "problem": "Ein Merksatz nach einem Befund, den der Absatz schon gezeigt hat; wiederholt sich in ähnlicher Form mehrfach und wirkt als Ansage."
+    }
+  ],
+  "urteil": "Lohnt sich: ein gut gebauter, lebendiger Längsschnitt, dessen dichteste Stellen die Königskapitel des 9. und 10. Jahrhunderts sind.",
+  "datum": "2026-12-28",
+  "stand": "b9d7da954311"
+}

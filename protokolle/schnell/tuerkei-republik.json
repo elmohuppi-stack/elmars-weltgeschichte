@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/tuerkei-republik.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit der Schrifttafel im Park ist szenisch, die Mitte hält sich an Daten und Ereignisse und wird erst im Gecekondu-Abschnitt und am Schluss wieder konkret.",
+  "ton_zitat": "Die Generäle sahen sich als Wächter der Republik.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Millionen, die eben erst lesen gelernt hatten, mussten von vorn beginnen.",
+    "grund": "Der Einstieg verbindet ein konkretes Bild mit einer Folge für ganze Generationen und trägt bis zum Schlussbild der Briefe der Großeltern."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Sie griff 1971 und 1980 erneut ein, 1997 zwang sie eine islamisch geführte Regierung mit Druck aus dem Amt.",
+      "problem": "Der Abschnitt Demokratie und Generäle reiht Putsche, Jahreszahlen und Namen in kurzer Folge; man muss zurücklesen, um den Faden zu behalten."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text hat einen klaren Bogen von der Schrifttafel bis zur Frage nach der Nation; seine Stärke liegt in den Menschen und Folgen, die er zwischen die Daten setzt, seine Schwäche sind die dichten Politikabschnitte in der Mitte.",
+  "datum": "2026-12-28",
+  "stand": "2a751f8db11f"
+}

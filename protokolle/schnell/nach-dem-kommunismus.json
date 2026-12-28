@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/nach-dem-kommunismus.md",
+  "ton": 3,
+  "ton_grund": "Überwiegend erklärend mit Zusammenhängen und Vergleichen; die Eingangsszene in Sachsen und einzelne Szenen wie das Russland-Kapitel tragen Spannung, bleiben aber Ausnahmen, und der Ton bleibt im Verlauf gleich.",
+  "ton_zitat": "Die Erfahrung spricht dafür, dass es weniger auf die Geschwindigkeit ankam als darauf, ob es funktionierende Gerichte, Banken und Verwaltungen gab.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Vor dem Tor eines Werkes, in dem gestern noch Tausende arbeiteten, hängen Zettel mit Kündigungen.",
+    "grund": "Die Eingangsszene macht den Umbruch über einen konkreten Ort greifbar und führt die Frage des Artikels ein, ohne Vorwissen vorauszusetzen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Rohstoffe konnten helfen oder, wie in manchen Ländern, die Herrschaft weniger festigen.",
+      "problem": "Der Satz bleibt unklar, was mit Rohstoffen gemeint ist und wie sie die Herrschaft festigen oder nicht festigen. Dazu kommt der unerklärte Begriff „Kredite gegen Aktien“ im Privatisierungskapitel."
+    },
+    {
+      "feld": "form",
+      "zitat": "Ob Tempo oder Schrittweise besser war",
+      "problem": "„schrittweise“ ist ein Adverb und wird kleingeschrieben; das ist ein Rechtschreibfehler, der beim Lesen auffällt."
+    }
+  ],
+  "urteil": "Lohnt sich: klarer Aufbau und eine Leitfrage, die über den ganzen Artikel beantwortet wird; die Schwächen sind Einzelstellen im Ausdruck und ein Rechtschreibfehler.",
+  "datum": "2026-12-28",
+  "stand": "81cde423f7b1"
+}

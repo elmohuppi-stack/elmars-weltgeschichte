@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/irland-england.md",
+  "ton": 4,
+  "ton_grund": "Anfang, Hungerkapitel und Mitte erzählen mit Menschen und Konflikten; in den letzten Kapiteln (Unruhen, Karfreitag) wird der Ton chronikhafter und sinkt Richtung Erklärung.",
+  "ton_zitat": "Ein Verwalter namens Charles Boycott wurde 1880 so konsequent gemieden, dass sein Name zum Wort wurde.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine barfüßige Frau in Lumpen steht mit zwei Kindern da und sieht den Betrachter an.",
+    "grund": "Ein Bild, dann eine Person mit Namen: Der Einstieg holt den Leser sofort in die Geschichte, und die Frage nach der Schuld wird aus dieser Lage heraus gestellt."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Die Antwort beginnt sieben Jahrhunderte früher, mit einem König, der seine Krone verloren hatte.",
+      "problem": "Die Bridget-Szene aus dem Einstieg kehrt nach dem Hungerkapitel nicht zurück; der Rahmen bleibt offen, und der Schluss wirkt dadurch etwas losgelöst vom Anfang."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Ian Paisley, der unnachgiebige Prediger der Unionisten, und Martin McGuinness, einst ein Führer der IRA.",
+      "problem": "Die Kapitel Unruhen und Karfreitag reihen Abkommen, Jahre, Gruppen und Namen dicht aneinander (Sinn Féin, IRA, Loyalisten, Unionisten); an mehreren Stellen muss man zurücklesen, wer wer ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Gelöst ist die Frage nicht. Aber sie wird heute an Wahlurnen gestellt und nicht an Barrikaden.",
+      "problem": "Der Schlussabsatz endet mit einem Merksatz; dazu kommt das wiederkehrende „bis heute“ (etwa sechsmal, bei Umstrittenem, Gedenken und Erinnerung), das den Text stellenweise nach Formel klingen lässt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Peel schaffte 1846 die Kornzölle ab, verlor darüber seine Mehrheit und wurde von den Whigs unter John Russell abgelöst.",
+      "problem": "Whigs, Sinn Féin und Paramilitärs werden nicht erklärt, ebenso das Flächenmaß „Viertel Morgen“; ohne Vorwissen fehlen dafür ein paar Einordnungen."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Hunger- und Schuldteil trägt stark, die Chronik der letzten Kapitel ist dichter, aber der Faden hält.",
+  "datum": "2026-12-28",
+  "stand": "dc102cb03db7"
+}

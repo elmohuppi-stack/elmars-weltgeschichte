@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/nahost-mandate.md",
+  "ton": 3,
+  "ton_grund": "Szenischer Einstieg in Bagdad und einzelne Bilder wie die Kapelle oder die verschleierten Frauen, danach überwiegend Erklärung und Bericht mit vielen Namen; der Ton bleibt in den Ländersektionen gleich sachlich.",
+  "ton_zitat": "Die Briten setzten lieber auf einheimische Herrscher, die sie beeinflussen konnten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Kapelle spielte in Bagdad eine fremde Hymne, weil es noch keine eigene gab.",
+    "grund": "Der Schluss greift das Bild vom Anfang wieder auf und verbindet die Szene mit der Frage, wie aus Verwaltungsgebieten Länder wurden, ohne den Text zu belehren."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1922 erklärte London Ägypten für unabhängig, behielt sich aber den Suezkanal, die Verteidigung, den Schutz der Ausländer und den Sudan vor.",
+      "problem": "Der Ägypten-Abschnitt drängt in wenigen Absätzen acht Jahreszahlen, Namen wie Fuad, Faruk und Huda Schaarawi und Vorbehalte aneinander; man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "König Fuad und später Faruk standen zwischen Briten und der Wafd-Partei, die Wahlen gewann.",
+      "problem": "Die Wafd-Partei wird nie erklärt. Ohne Vorwissen bleibt offen, wer sie war und warum sie Wahlen gewann, obwohl der Satz davon abhängt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Aus einem Provisorium wurde eines der stabilsten Länder der Region.",
+      "problem": "Der Merksatz am Absatzende steht in einer Reihe mit „Aus einem Ausgleich wurde ein System, das Konflikte festschrieb.“ und „Die Demütigung wurde nie vergessen.“; die Absätze schließen so alle gleich und wirken vorgefertigt."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, ein klar gebauter Überblick mit guter Rahmung; die Ägypten- und Syrien-Abschnitte sind dicht und an einigen Stellen trocken.",
+  "datum": "2026-12-28",
+  "stand": "ff641c5d4017"
+}

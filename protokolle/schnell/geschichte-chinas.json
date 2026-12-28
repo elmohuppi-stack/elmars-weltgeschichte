@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/geschichte-chinas.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Zhu Yuanzhang, Hong Xiuquan und Deng tragen die Abschnitte, nur die Analysen zu Erfolg, Eroberung und Staatswesen bleiben Erklärung; der Ton bleibt über den ganzen Text gleich.",
+  "ton_zitat": "Hong Xiuquan war mehrfach durch die Beamtenprüfung gefallen, las christliche Traktate und hielt sich für den jüngeren Bruder Jesu.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Als der britische Gesandte George Macartney 1793 am Hof des Kaisers Qianlong erschien, brachte er Teleskope, Uhren und ein Planetarium mit.",
+    "grund": "Ein konkreter Gegenstand und ein Auftrag reichen für einen Einstieg, der sofort einen Konflikt zeigt und danach die Sicht des Kaisers erklärt, ohne den Faden zu verlieren."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das faire Urteil lautet also: China war ein Landimperium wie Russland oder das Osmanische Reich.",
+      "problem": "Ansage und Merksatz in einem: Ähnliche Wendungen stehen am Ende vieler Abschnitte („Das dunkelste Kapitel ist wenig bekannt.“, „Ein Muster ist aber keine Vorhersage.“). Die Wendung ist klar, wird aber so oft gebraucht, dass sie nach Schema klingt."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Am weitesten gingen die Qing: Sie nahmen 1683 Taiwan, gewannen bis 1691 die Mongolei, ab 1720 Tibet und bis 1759 das Gebiet des heutigen Xinjiang.",
+      "problem": "Eine Reihe aus Jahreszahlen und Gebieten in einem Satz. Man muss zurücklesen, um zu behalten, was wann an wen fiel. Die Abschnitte zur Expansion und zu den Dynastien vor den Song sind insgesamt ähnlich dicht."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Eine einzelne Ursache gibt es nicht.",
+      "problem": "Die Kapitel zu Erfolg und Eroberung stehen zwischen dem Qing-Kapitel und dem Absturz und unterbrechen die Zeitfolge. Die Eroberungen der Qing werden im Qing-Kapitel nur angedeutet und dann im Eroberungskapitel noch einmal erzählt."
+    },
+    {
+      "feld": "form",
+      "zitat": "Die Mandschu erobern Peking",
+      "problem": "Der Stationstitel zu 1644 passt nicht zum Stationstext, der von der größten Ausdehnung der Qing im 18. Jahrhundert spricht. Titel und Text sollten zusammenpassen."
+    }
+  ],
+  "urteil": "Lesenswert: Der Einstieg zieht hinein und die Erzählung trägt über weite Strecken, doch die Einschübe zu Erfolg und Eroberung unterbrechen die Zeitfolge und die Datendichte in den Expansionsabschnitten verlangt Zurücklesen.",
+  "datum": "2026-12-28",
+  "stand": "99474edddda3"
+}

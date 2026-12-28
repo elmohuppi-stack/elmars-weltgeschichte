@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/afrika-kolonialzeit.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Szenen: Adwa, Omdurman und der Krieg der Frauen setzen Bilder, der Großteil des Textes entwickelt Zusammenhänge über Wirtschaft, Verwaltung und Widerstand; der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Der Preis der Güter wurde in London, Paris oder Hamburg bestimmt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Kolonialherrschaft lebte von Vermittlern.",
+    "grund": "Der Text zeigt Häuptlinge, Dolmetscher und Schreiber als Kern der Herrschaft statt nur der Europäer und verbindet so Eroberung und Alltag."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Samori Touré verlegte sein Reich Stück für Stück nach Osten, ließ Gewehre nachbauen und hielt die Franzosen jahrelang hin",
+      "problem": "Der Absatz zum Widerstand reiht in wenigen Zeilen Samori Touré, Asante, Shona und Ndebele, Mohammed Abdullah Hassan und die Tswana-Könige aneinander; man muss zurücklesen, um die Lage in jedem Gebiet zu behalten."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "1935 griff Italien Äthiopien erneut an, diesmal mit Flugzeugen und Giftgas.",
+      "problem": "Nach dem Kapitel „Zwei Kriege“, das bis 1944 reicht, springt der Text mit „Äthiopien und der Völkerbund“ zurück ins Jahr 1935; die Chronologie der Weltkriegskapitel wird dadurch unruhig."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "In Ostafrika zog der deutsche Offizier Paul von Lettow-Vorbeck jahrelang durch das Land, mit Askari und Trägern.",
+      "problem": "Das Wort „Askari“ wird nirgends erklärt; ohne Vorwissen bleibt offen, wer diese Soldaten waren und in welchem Verhältnis sie zu den Trägern standen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Überall standen wenige Europäer über Millionen.",
+      "problem": "Die Dreierreihe „Überall … Überall … Und überall“ im Verwaltungsabschnitt wirkt als Formel, die sich in mehreren Abschnitten wiederholt und den Rhythmus gleichmacht."
+    }
+  ],
+  "urteil": "Lesenswert, weil der Text Eroberung, Gewalt und Alltag der Herrschaft zusammenbringt und Widerstand nicht übergeht; die Lesbarkeit leidet an dichten Namenreihen und an der Kapitelfolge der Weltkriege.",
+  "datum": "2026-12-28",
+  "stand": "cf491609129f"
+}

@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/nahost-kriege-aufstaende.md",
+  "ton": 3,
+  "ton_grund": "Szenen tragen Anfang und Mitte, die Abschnitte zu Libanon und Jemen werden aber zum Lexikonton; der Schluss kehrt zur Szene zurück.",
+  "ton_zitat": "Ein Bündnis aus Irakern, Kurden, Syrern, USA und Iran nahm ihm bis 2019 die Gebiete.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Wer 2011 auf dem Tahrir-Platz in Kairo stand, beschreibt Tage, in denen Fremde Essen teilten",
+    "grund": "Der Abschnitt „Stimmen auf dem Platz“ erzählt von Menschen statt von Ereignissen und verknüpft Stimmung mit den Machtfragen, um die es danach geht."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Ägypten siegte bei den ersten freien Wahlen 2012 der Muslimbruder Mohammed Mursi.",
+      "problem": "Der Abschnitt „2011: Die Revolten“ reiht in wenigen Absätzen Tunesien, Ägypten, Bahrain, die Golfstaaten, Jordanien, Marokko und Algerien mit Namen und Jahren aneinander; man muss zurücklesen, um den Faden zu behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "entließ Funktionäre der Baath-Partei aus dem Staatsdienst.",
+      "problem": "Die Baath-Partei wird nie erklärt; ohne Vorwissen bleibt unklar, warum ihre Entlassung den Staat so stark traf. Ähnlich ungeklärt bleiben Taif und Alawiten, Drusen oder Fassbomben."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Mehr als sechs Millionen Syrer flohen ins Ausland, weitere Millionen innerhalb des Landes.",
+      "problem": "Das Kapitel „Die Geflüchteten“ hängt nach den Länderabschnitten an und wiederholt Vertriebenenzahlen und Deutschland-Angaben aus dem Syrien-Kapitel, statt den Gedankengang zu tragen."
+    },
+    {
+      "feld": "form",
+      "zitat": "Der Libanon hatte seinen Bürgerkrieg 1975 bis 1990.",
+      "problem": "Der Satz ist holprig gebaut; „erlebte 1975 bis 1990 einen Bürgerkrieg“ läse sich glatter."
+    }
+  ],
+  "urteil": "Lesenswert wegen der Szenen und der klaren Leitfrage, die Schwächen liegen in unerklärten Begriffen, dichten Aufzählungen und einem Anhangkapitel.",
+  "datum": "2026-12-28",
+  "stand": "fa6db2bdc83a"
+}

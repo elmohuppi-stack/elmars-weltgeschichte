@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/zentralasien.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Oasen und Konflikte tragen den Text; zum Ende hin wird er mehrfach summarischer und trockener (Grenzen, Was blieb), bleibt aber bei Erzählung mit Substanz.",
+  "ton_zitat": "Die Verfolgung der Fliehenden kostete Tausende das Leben, auch Frauen und Kinder.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Man handelte auch Menschen: Persische Gefangene, von turkmenischen Reitern auf Raubzügen verschleppt, wurden auf dem Markt verkauft.",
+    "grund": "Der Basar macht die Oasen fassbar und zeigt Menschen zugleich als Handelnde und als Gehandelte, ohne dass der Erzählfluss stockt."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Russland und Britannien teilen Persien, Afghanistan und Tibet in Zonen.",
+      "problem": "Die Stationenleiste sagt, Afghanistan werde 1907 in Zonen geteilt. Der Text dagegen sagt, Afghanistan blieb im britischen Einfluss und war gerade nicht Teil der Teilung. Ein aufmerksamer Leser stutzt an dieser Stelle."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Die Sowjetmacht siegte, schaffte Buchara und Chiwa ab und zog 1924 neue Grenzen nach Sprachen und Völkern",
+      "problem": "Der Absatz reiht Bürgerkrieg, Kokand, Basmatschi, das Ende der Khanate, die Grenzziehung und eine Historikerdebatte in einem Zug aneinander. Wer ohne Vorwissen liest, muss zurückblättern, um den Faden zu halten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "In den Bergen kämpften die Basmatschi bis in die 1920er und 1930er Jahre.",
+      "problem": "Basmatschi wird nie erklärt, ebenso wenig Dschungaren, Horde oder Khansämter. Ohne Vorwissen weiß man nicht, wer diese Gruppen waren."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Herrscher waren keine bloßen Kulissen.",
+      "problem": "Das Muster „kein X, sondern Y“ kehrt mehrfach wieder (Afghanistan war kein Niemandsland, Doch sie waren keine Statisten). Einzeln wirkt es pointiert, in der Reihe wird es zur Masche."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Einstieg mit Brydon und die Kapitel über Basar und Gök-Tepe tragen, die Schwächen sind Erklärungen und ein Widerspruch in der Stationenleiste, die sich leicht beheben lassen.",
+  "datum": "2026-12-28",
+  "stand": "385e63c3e73f"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/china-innovation.md",
+  "ton": 3,
+  "ton_grund": "Sachlich-erzählend mit eingestreuten Szenen (Santana, Huawei, Jack Ma); der Ton ändert sich im Verlauf kaum und bleibt bis zum Schluss erklärend.",
+  "ton_zitat": "Das Entscheidende ist vielleicht die Mischung aus Förderung und Kampf.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Deutschen hatten den Markt geschaffen, und China hatte die Fabrik gebaut.",
+    "grund": "Das Solarbeispiel macht die Arbeitsteilung zwischen Deutschland und China an einem konkreten Fall anschaulich und trägt die Kernthese des Kapitels in einem Satz."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wer Chinas Tempo bewundert, sollte fragen, ob er selbst so arbeiten wollte.",
+      "problem": "Viele Absätze enden mit einem zugespitzten Merksatz über „wer“ oder „die Europäer“ (etwa auch „Wer Chinas Aufholjagd nur als Raub sieht, vergisst die eigene Geschichte.“). Die Wiederholung macht die Lehren vorgekaut und glättet den Schluss der einzelnen Kapitel."
+    }
+  ],
+  "urteil": "Ja, der Artikel ist klar gebaut, hat einen starken Einstieg und einen Schluss, der nicht nur zusammenfasst; die Merksätze am Absatzende sind das Einzige, was ihn etwas glatt macht.",
+  "datum": "2026-12-28",
+  "stand": "5bd24beb5981"
+}

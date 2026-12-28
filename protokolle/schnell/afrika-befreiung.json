@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/afrika-befreiung.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit starken Szenen in Ghana, Kongo und Südafrika; die Abschnitte dazwischen (Nach dem Krieg, Frankreichs Afrika, 1960) sind lexikonartiger, der Ton wechselt also im Verlauf.",
+  "ton_zitat": "Die Streitigkeiten im Land selbst, zwischen Küste, Asante und Norden, waren damit nicht gelöst.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Lumumbas Name wurde in ganz Afrika zum Zeichen. Er hatte keine zwölf Wochen regiert.",
+    "grund": "Der Kongo-Abschnitt verbindet Person, Machtinteressen und Folgen zu einem klaren Bogen und zeigt, was Unabhängigkeit bedeutete, wo große Interessen im Spiel waren."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1976 erhoben sich Schüler in Soweto gegen den Unterricht in Afrikaans, Hunderte starben.",
+      "problem": "Im Südafrika-Abschnitt und im Abschnitt 1960 folgen Jahreszahlen, Namen und Ereignisse dicht aufeinander; man muss oft zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Man sieht: Verhandeln bedeutete nicht für alle dasselbe.",
+      "problem": "Die Ansage „Man sieht“ und die Merksätze am Ende mehrerer Abschnitte wirken formelhaft und nehmen dem Schluss der Abschnitte etwas von ihrer Wirkung."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Freiheit von fremder Herrschaft war noch nicht Freiheit im eigenen Land.",
+      "problem": "Ein Merksatz zum Abschluss des Schlussabschnitts, der die Einsicht schon vorher erklärt hat; er wiederholt, statt weiterzuführen."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Die Antwort auf die Leitfrage lautet also",
+      "problem": "Der Schluss fasst die Leitfrage nur noch zusammen, statt sie aus dem Vorherigen zu entwickeln; die Abschnitte „Die Waffen des Verhandelns“ und „Frauen, Arbeiter, Lieder“ wirken dazu angehängt und dünn."
+    }
+  ],
+  "urteil": "Lohnenswert, vor allem wegen der starken Kongo- und Südafrika-Abschnitte; in der Mitte wird der Text dichter und lexikonartiger, und die Merksätze am Ende bremsen.",
+  "datum": "2026-12-28",
+  "stand": "bbe3761b5a88"
+}

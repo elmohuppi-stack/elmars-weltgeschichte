@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/vor-und-fruehgeschichte/afrika-anfaenge.md",
+  "ton": 3,
+  "ton_grund": "Der Anfang erzählt mit der Frau von Takarkori und dem Grab von Gobero, danach überwiegen Erklärungen und Zusammenhänge, und ab der Mitte treten kaum noch einzelne Menschen auf.",
+  "ton_zitat": "Die Fliege war eine Grenze, aber keine starre Mauer.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine Frau liegt auf der Seite, ihr gegenüber zwei Kinder, die Hände ineinander.",
+    "grund": "Ein einzelnes Grab wird als Szene erzählt, die ohne Erklärung trägt, und führt dann zu den Fakten über das Klima zurück."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Afrika ist größer als China, Indien, die Vereinigten Staaten und Europa zusammen.",
+      "problem": "Verdacht: Nach gängigen Flächenangaben (Afrika rund 30 Mio. km², die vier genannten Gebiete zusammen rund 33 Mio. km²) stimmt der Vergleich nicht. Üblich ist die Aussage, dass sie in Afrika hineinpassen. Der Satz steht früh und wirkt wie ein Fakt, ein Leser ohne Vorwissen prüft ihn nicht nach."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist kein Zustand des Noch-nicht.",
+      "problem": "Gehört zu einem Muster: Viele Abschnitte enden mit einem Merksatz oder einer Gegenthese („Das heißt nicht, dass man nichts weiß. Man muss nur anders lesen.“, „Daraus entstand keine Einheit, sondern eine außerordentliche Vielfalt.“). Die Wendung ist gut, kommt aber so oft vor, dass sie an Schluss und Ansage erinnert."
+    }
+  ],
+  "urteil": "Lesenswert und sauber gebaut: Der Einstieg zieht hinein und der Schluss führt zurück zur Frau von Takarkori, aber die Mitte erklärt mehr, als sie erzählt, und eine Größenangabe im Einstieg stimmt nicht.",
+  "datum": "2026-12-28",
+  "stand": "b551f931c77e"
+}

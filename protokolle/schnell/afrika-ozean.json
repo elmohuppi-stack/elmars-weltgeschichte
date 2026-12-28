@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/mittelalter/afrika-ozean.md",
+  "ton": 4,
+  "ton_grund": "Die Eröffnung mit Ibn Battuta vor Kilwa ist szenisch, die Erklärkapitel über Monsun, Hinterland und Madagaskar sind sachlich, und Kanonen sowie Fort Jesus werden wieder erzählt, getragen von Menschen wie Liyongo und Fatuma.",
+  "ton_zitat": "Aus Besuchern wurden Verwandte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Gastfreundschaft war hier also zugleich Zollaufsicht, Versicherung und Verdienst.",
+    "grund": "Ein fremder Kaufmann wird in einer Szene mit Essensschüsseln vorgestellt, und aus dieser Sitte erklärt sich das ganze Handelssystem, ohne dass ein Lexikonsatz nötig wäre."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Bauweise war also weder einmalig noch verloren.",
+      "problem": "Das „also“ kehrt in der zweiten Hälfte in fast jedem Abschnitt als Schlusswort wieder („Die Chronik hatte also einen wahren Kern“, „Die Mauern sind also inzwischen anerkannt“). Die Absätze enden dadurch oft mit einem Merksatz, und die Wirkung wird gleichförmig."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Gegenüber der Küste liegt Madagaskar, größer als Frankreich.",
+      "problem": "Das Kapitel über Madagaskar steht zwischen dem Goldweg und Mapungubwe und kehrt nicht zum Thema der Küste zurück. Es wirkt wie ein angehängter Exkurs, obwohl es zum Bild der Hafenorte passt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, vor allem wegen der Ibn-Battuta-Szene, der Giraffe, Mapungubwe und Groß-Simbabwe; die wiederkehrenden „also“-Schlüsse und der Madagaskar-Exkurs bremsen den Lesefluss ein wenig.",
+  "datum": "2026-12-28",
+  "stand": "d25a2fb05773"
+}

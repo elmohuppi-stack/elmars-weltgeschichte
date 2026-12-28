@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/moenchtum.md",
+  "ton": 4,
+  "ton_grund": "Der Anfang mit Antonius, der Abschnitt über den Tag im Kloster und die Gestalten Benedikt, Franziskus und Hildegard tragen den Text; im Mittelteil und zum Schluss (Wissen und Handwerk, Der Osten, Heute) wird eher erklärt als erzählt.",
+  "ton_zitat": "Die Strenge hatte Erfolg, und der Erfolg untergrub die Strenge.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer vor der Welt flieht, zieht sie offenbar hinter sich her.",
+    "grund": "Der Einstieg verbindet die Szene mit der Leitfrage des Artikels und trägt bis in den Abschnitt über Antonius."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das Ende war es nicht.",
+      "problem": "Solche Ansagen mit Gegensatzbau kehren mehrfach wieder (etwa „Freiheit war das freilich nur in Grenzen“); sie wirken als Muster und nehmen dem Satz den Schwung, wenn sie oft kommen."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Im Westen änderten sich die Formen mehrfach, im Osten blieb die Linie stetiger.",
+      "problem": "Der Abschnitt „Der Osten“ steht nach Aufklärung und Säkularisation und springt in der Zeit zurück; „Kritiker von innen“ greift danach wieder ins 11. bis 16. Jahrhundert zurück, bevor „Heute“ folgt. Die thematische Ordnung ist sinnvoll, die Zeitsprünge am Ende aber spürbar."
+    }
+  ],
+  "urteil": "Ein lesenswerter Längsschnitt mit starkem Einstieg und klaren Fragen, dessen Mittel- und Schlussteil etwas mehr Erzählung und eine straffere Abfolge vertragen könnte.",
+  "datum": "2026-12-28",
+  "stand": "2841112797e3"
+}

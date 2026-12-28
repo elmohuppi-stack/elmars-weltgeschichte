@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/antike/perserreich.md",
+  "ton": 4,
+  "ton_grund": "Die Szenen am Anfang (Bisotun, Zylinder, Hof) und die Mitte um Gaben, Straßen und Briefe tragen den Text; die Abschnitte zu Verwaltung und Heer werden sachlicher, bleiben aber Erklärung mit Menschen darin.",
+  "ton_zitat": "Der Hof wanderte. Im Winter saß er in Babylon oder Susa, im Sommer im kühlen Ekbatana, zu Festen in der Persis.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer den König anerkannte, durfte seinen Gott behalten.",
+    "grund": "Die Milde und ihre Grenze stehen im selben Absatz nebeneinander und tragen die Arbeitsthese, ohne dass der Text sie erklären muss."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "So sah die Kehrseite der Toleranz aus.",
+      "problem": "Ein Merksatz am Absatzende, der die Pointe nochmals ausspricht, die die Schilderung gerade gezeigt hat. Das kommt im Text mehrmals vor (etwa auch „Man sieht: Die Obrigkeit schlichtete zwischen Religionen“) und wirkt belehrend."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, anschaulich erzählter Artikel mit klarer These; er lohnt sich, und die Merksätze am Ende mancher Abschnitte sind das Einzige, was ihn stört.",
+  "datum": "2026-12-28",
+  "stand": "2a4252195c40"
+}

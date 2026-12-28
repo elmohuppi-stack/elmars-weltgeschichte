@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/industrielle-revolution.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt als Erzählung mit Arkwright und der Spinnerei und trägt die Kapitel über Kinder, Ludditen und Manchester mit Namen und Schicksalen; die Abschnitte über Technik, Kohle und Wirtschaft bleiben aber Erklärung, und der Schluss ist eine Abwägung.",
+  "ton_zitat": "Ein Weber kann nur so schnell weben, wie Garn da ist.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer zu spät kam, wurde mit dem Riemen geschlagen.",
+    "grund": "Die Härte steht als konkreter Satz ohne Kommentar. Menschen mit Namen und Lebensläufen (Arkwright, Bentley, Blincoe, Byron) tragen die Kapitel, und die Fakten kommen dort, wo die Geschichte sie braucht."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1838 überquerte die Great Western, ein Dampfer nach Plänen von Isambard Kingdom Brunel, zum ersten Mal den Atlantik von Bristol nach New York",
+      "problem": "Im Abschnitt „Schienen, Schiffe, Drähte“ folgen in wenigen Absätzen Strecken, Schiffe, Patente, Kabel und Jahreszahlen mit vielen Namen dicht aufeinander. Man muss an mehreren Stellen zurücklesen, um den Faden zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Alle gehören zur selben Geschichte.",
+      "problem": "Mehrere Abschnitte enden mit einem Merksatz („Beides gehört dazu.“, „Es half wenig.“, „Es half nicht.“). Das wirkt bei einem so starken Text wie ein wiederkehrendes Muster und nimmt dem Schluss etwas von seinem Gewicht."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, eine kluge und gut belegte Darstellung mit starken Menschen; die Schwächen sind die dichten Zeitstrecken und die Merksätze am Ende der Abschnitte.",
+  "datum": "2026-12-28",
+  "stand": "e4570991f43b"
+}

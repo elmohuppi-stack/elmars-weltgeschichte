@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/hellenismus-parther.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit der Szene bei Karrhae und trägt Menschen und Konflikte durch die Abschnitte; die Passagen zu Handel und Religion werden etwas erklärender, der Ton bleibt aber durchgehend erzählend.",
+  "ton_zitat": "Der entscheidende König war Mithridates I. Er eroberte Medien und Babylonien und zog 141 v. Chr. in Seleukia ein.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sie hatten ihren Glanz unter Decken verborgen, dann warfen sie diese ab, berichtet Plutarch, und das Feld blitzte von Stahl.",
+    "grund": "Die Szene zeigt gleich zu Beginn den Schock der Römer und macht die Parther als Gegner fassbar, bevor der Text ihre Geschichte erklärt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Einige Familien, etwa die Surena, besaßen eigene Heere.",
+      "problem": "„Surena“ taucht zweimal auf, zuerst als Familienname, dann als Befehlsbezeichnung („führte ein Surena“), ohne dass klar erklärt wird, was das Wort bedeutet. Ein Leser ohne Vorwissen stolpert an dieser Stelle über einen Begriff, der für das Verständnis von Karrhae wichtig ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Reiter von Karrhae haben Rom gelehrt, wo seine Macht endete.",
+      "problem": "Der Schluss greift die Merksätze der Abschnitte wieder auf („Karrhae war eine Lehre“, „Das war Propaganda“, „Das verzerrt“). Das gibt dem Text am Ende eine Lehre, die er nicht braucht, und wirkt wie ein Muster, das sich durch den Text zieht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: Ja, eine gut erzählte Geschichte mit starkem Auftakt und klarem Faden; Schwächen liegen nur in einzelnen Begriffen und in den Merksätzen am Ende mancher Abschnitte.",
+  "datum": "2026-12-28",
+  "stand": "22c1c27dcabe"
+}

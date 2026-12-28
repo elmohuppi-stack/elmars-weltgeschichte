@@ -1,0 +1,47 @@
+{
+  "datei": "content/epochen/antike/welt-jesu.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit starkem Auftakt (Pompeius im leeren Allerheiligsten) und eingestreuten Szenen wie Babatha und der Talmud-Anekdote; die Abschnitte zu Herodes und den Statthaltern lesen sich stellenweise wie Bericht.",
+  "ton_zitat": "Zugleich war er ein misstrauischer und grausamer Herrscher.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Hier findet er nichts. Der Raum ist leer.",
+    "grund": "Die Eröffnung setzt eine konkrete Szene mit Gewicht; der leere Raum trägt das Thema des ganzen Artikels und wird im Text wieder aufgenommen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Der römische Statthalter in Syrien, Publius Quinctilius Varus, schlug die Aufstände nieder und ließ nach Josephus zweitausend Menschen kreuzigen.",
+      "problem": "Im Abschnitt „Nach Herodes“ folgen Aufstände, Teilung, Archelaos, Zensus und Judas der Galiläer in kurzer Reihe, jeweils mit Namen und Jahreszahlen. Man muss mehrfach zurücklesen, wer wann was tat."
+    },
+    {
+      "feld": "form",
+      "zitat": "Latin sprachen vor allem die Römer selbst.",
+      "problem": "Schreibfehler: „Latin“ statt „Latein“. Dazu „Beide wollten Hoherpriester sein“ (sonst überall „Hohepriester“) und „Sie wird Jesus später wie eine Falle gestellt“, wo die Konstruktion nicht stimmt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ähnlichkeit allein beweist noch keine Übernahme.",
+      "problem": "Der Merksatz am Absatzende taucht in mehreren Kapiteln auf („Die Befreier waren nun selbst Eroberer“, „Entschieden ist die Frage nicht“). Das wirkt wie ein wiederkehrendes Muster und nimmt den Absätzen die Eigenständigkeit."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Der Streit entzündete sich nicht an der Sprache, sondern an der Frage, wo die Anpassung aufhört.",
+      "problem": "Die Formel „nicht … sondern“ und ähnliche Gegenüberstellungen kehren oft wieder (etwa „nicht nur in Furcht“, „nicht einfach gegenüber“). Das fällt auf, wenn man den Text am Stück liest."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Es gab einen Tempel, der alle verband und viele entzweite.",
+      "problem": "Der Schlussabschnitt „In welche Welt also?“ fasst die Kapitel noch einmal zusammen, bevor der Ausblick auf Rom folgt. Die Zusammenfassung wiederholt, was der Leser schon kennt."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, ein dichter, gut erzählter Einstieg in eine verwickelte Zeit; die Sachabschnitte in der Mitte verlangen Aufmerksamkeit, und einige Muster und Schreibfehler nutzen sich über die Länge ab.",
+  "datum": "2026-12-28",
+  "stand": "7f24a0c64366"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/wissen-das-bleibt.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt szenisch mit Imo am Bach und bleibt in den Tierabschnitten erzählerisch; ab der Mitte überwiegt die Erklärung von Studien und Zusammenhängen.",
+  "ton_zitat": "Spielgefährten lernten voneinander, Geschwister von Geschwistern, und manchmal eine Mutter von ihrem Kind.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Niemand hat ihr das gezeigt. Bald tut es ein Spielgefährte, dann ihre Mutter, nach einigen Jahren der größte Teil der Jungen.",
+    "grund": "Die Anfangsszene trägt die ganze Reihe: Ein Verhalten wandert von einem Tier zum nächsten, und der Leser sieht es geschehen, bevor die Erklärung beginnt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Erbgutproben von mehr als 1.700 Menschen taucht die Variante erst um 4700 bis 4600 vor Christus auf.",
+      "problem": "Der Milch-Abschnitt stapelt Proben-, Scherben-, Fundplatz- und Jahreszahlen in kurzer Folge, so dass man für die eigentliche Aussage (die Variante kam spät, die Milch früh) immer wieder zurücklesen muss."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Sicher ist weniger, aber auch das ist viel.",
+      "problem": "Viele Abschnitte schließen mit einem Merksatz dieser Art („Das ist mehr als eine Fußnote“, „Die Kurve der Werkzeuge ist nicht die Kurve der Klugheit“). Das wirkt ab der Mitte wie ein Muster und nimmt den Absätzen den Schwung."
+    },
+    {
+      "feld": "form",
+      "zitat": "Von der späten Altsteinzeit bis zur Schrift",
+      "problem": "Der Kopf nennt als Zeitraum „bis zur Schrift“ (bis: -3000), der Text und die Stationen reichen aber bis 1953 (Imo), 1861 (Burke und Wills) und 1818 (Inughuit). Der Kopf passt nicht zum Inhalt."
+    }
+  ],
+  "urteil": "Ja, die Geschichte um Imo und die Frage, was Lernen von Nachmachen unterscheidet, trägt die Reihe; die Zahlenketten in der Mitte und die Merksätze am Ende der Abschnitte bremsen das Lesen.",
+  "datum": "2026-12-28",
+  "stand": "7e0988ef6b4b"
+}

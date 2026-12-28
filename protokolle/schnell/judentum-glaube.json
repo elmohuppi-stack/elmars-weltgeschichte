@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/judentum-glaube.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit szenischem Einstieg und einzelnen Geschichten (Talmud-Streit, Hillel, Chassidismus); der Ton bleibt im Verlauf sachlich erklärend.",
+  "ton_zitat": "Die rabbinische Überlieferung zählt 613 Gebote und Verbote in der Tora.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Das Erstaunliche am Talmud ist, dass er Widerspruch aufbewahrt.",
+    "grund": "Die Kernthese des Textes, dass Widerspruch zur Tradition gehört, wird an einer konkreten Erzählung vom Streit der Rabbinen greifbar und trägt den Abschnitt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Aschkenasim heißen die Nachkommen der Juden Mittel- und Osteuropas, die jahrhundertelang Jiddisch sprachen.",
+      "problem": "Im Abschnitt „Viele Arten, jüdisch zu sein“ folgen in wenigen Absätzen über ein Dutzend Richtungen, Herkunftsgruppen und Zahlen aufeinander; jede Gruppe bleibt nur ein Name mit einem Halbsatz, und man muss zurücklesen, um sie zu ordnen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist ein Ideal und keine Beschreibung.",
+      "problem": "Muster prägen die Schlüsse: „Es ist kein X, sondern Y“ und Merksätze am Absatzende wie „So ist das jüdische Jahr ein Gedächtnis.“ Das wirkt nach einer Formel, die jeden Abschnitt abschließt."
+    },
+    {
+      "feld": "form",
+      "zitat": "Weil viele Juden das Schalten als eine am Sabbat verbotene Tätigkeit verstehen.",
+      "problem": "Die Antwort im Kopf der Frage „Warum darf man am Sabbat kein Licht anschalten?“ wiederholt nur das Verbot und erklärt nicht den Grund. Der Text selbst erklärt ihn im Abschnitt „Der siebte Tag“ mit den Arbeiten am Wüstenheiligtum."
+    }
+  ],
+  "urteil": "Lohnt sich: ein klar gegliederter Überblick mit guten Beispielen (Talmud, Hillel, Prosbul); Abzüge für die Namensreihung im Abschnitt über die Richtungen und die Merksätze am Absatzende.",
+  "datum": "2026-12-28",
+  "stand": "68eb92a5089e"
+}

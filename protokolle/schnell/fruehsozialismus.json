@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/fruehsozialismus.md",
+  "ton": 4,
+  "ton_grund": "Owen, Fourier und Saint-Simon tragen den Text als Menschen mit Plänen und Rückschlägen; die Abschnitte zu Cabet, Proudhon und Weitling werden stellenweise zum Bericht mit Namen und Daten, bleiben aber insgesamt eine Erzählung mit Substanz.",
+  "ton_zitat": "Die Regierung klagte ihn an, die Geschworenen sprachen ihn frei.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Über den Fleiß jedes Arbeiters wachte ein vierseitiger Holzklotz neben seinem Platz",
+    "grund": "Das Bild des Holzklotzes zeigt Owens Fürsorge und ihre Kontrolle zugleich. Der Satz danach, „Auch Owens Wohltaten hatten eine Aufsicht.“, zieht das Urteil, ohne es auszusprechen."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "Die frühen Sozialisten hinterließen Fragen, die blieben.",
+      "problem": "Die Leitfrage fragt auch, warum sie sich nicht durchsetzten. Diese Antwort steht nur verstreut: Owens Gemeinschaft zerfiel, Fouriers Gönner kamen nicht, Saint-Simons Anhänger wurden Bankiers. Der Schluss wechselt dann zu offenen Fragen, statt die Leitfrage zusammenzuführen."
+    }
+  ],
+  "urteil": "Ja, lesenswert: Owen, Fourier und Saint-Simon tragen den Text mit ihren Versuchen und Rückschlägen, offen bleibt am Schluss allein das Warum des Scheiterns.",
+  "datum": "2026-12-28",
+  "stand": "82d3aec0f069"
+}

@@ -1,0 +1,47 @@
+{
+  "datei": "content/epochen/neuzeit/eine-alte-welt-zerbricht-1300-1600.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit starken Szenen am Anfang und an Schlüsselstellen (Siena, Jeanne d’Arc, Konstantinopel, Luther); in den Abschnitten zu Staat, Handel und Wissen wird dagegen mehr referiert und eingeordnet, der Ton wechselt also im Verlauf.",
+  "ton_zitat": "Die Schiffe waren dabei das Ergebnis vieler Entlehnungen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Sommer 1348 sitzt in Siena ein Mann namens Agnolo di Tura und schreibt auf, was er nicht begreift.",
+    "grund": "Der Einstieg holt die Pest über einen Augenzeugen in ein Bild und verbindet ihn mit Bruno am Ende zu einem Rahmen, der die ganze Frage trägt."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "Sicher ist: Die Grundlage des späteren Vorsprungs, Amerika, Flotten, konkurrierende Staaten, wurde in diesen Jahren gelegt, ohne dass er schon sichtbar war.",
+      "problem": "Derselbe Absatz nennt die Forschung zum Zeitpunkt des Vorsprungs strittig, die Behauptung eines gelegten Fundaments steht aber als Gewissheit da. Das verwischt die Grenze zwischen Gesichertem und Umstrittenem, die der Artikel sonst sauber zieht."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Dieselbe Epoche, die die Antike las und Kontinente vermaß, verbrannte Frauen als Hexen.",
+      "problem": "Der Abschnitt „Hexen, Sterne, Körper“ fasst Hexenverfolgung, Astronomie und Anatomie unter einer Überschrift zusammen, die nur zum letzten Wort passt. Danach kehrt mit „Die neuen Staaten“ das Thema Staatsbildung zurück, das schon in „Hundert Jahre Krieg“ behandelt wurde."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Es war keine Niederlage, sondern eine Entscheidung.",
+      "problem": "Das Muster „nicht …, sondern …“ und „Es war kein X, sondern ein Y“ kehrt im Artikel mehrfach wieder, etwa bei der Leibeigenschaft, beim Rückgang des Handels mit Asien und bei den Entdeckungsfahrten. Wiederholt, nimmt es dem Gedanken die Schärfe."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Dass derselbe Weltmarkt die einen freier und die anderen unfreier machen konnte, gehört zu den wichtigsten Lehren dieser Jahrhunderte.",
+      "problem": "Ein Merksatz am Ende eines Abschnitts, der die Lehre ausspricht, statt sie aus dem Text folgen zu lassen. Die Formel „gehört zu den wichtigsten“ erscheint ähnlich auch an anderen Stellen, etwa bei den Merkwürdigkeiten der Zeit."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "1516 und 1517 eroberten sie Syrien und Ägypten, 1526 schlugen sie das ungarische Heer bei Mohács, 1529 standen sie vor Wien.",
+      "problem": "Im Osmanen-Abschnitt und in den Listen der Wissenskultur und der Entdeckungen reihen sich Jahreszahlen, Schlachten und Namen in einer Kette. Man muss zurücklesen, um den Faden zu halten."
+    }
+  ],
+  "urteil": "Lohnt sich: Ein kluger, szenisch begonnener Überblick mit starken Kapiteln zu Pest, Konstantinopel und Luther, dem es an Ordnung in Teilen des Mittelteils und an Vorsicht in der Deutung fehlt.",
+  "datum": "2026-12-28",
+  "stand": "df106a43e892"
+}

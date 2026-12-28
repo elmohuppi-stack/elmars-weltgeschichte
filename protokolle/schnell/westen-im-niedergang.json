@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/westen-im-niedergang.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg im Gesandtschaftszelt ist szenisch, danach überwiegt Erklärung und Abwägung; die Mitte bleibt sachlich und zieht den Ton nicht an, erst der Schluss kehrt zur Szene zurück.",
+  "ton_zitat": "Solche Bilder sagen oft mehr über die Ängste des Betrachters als über den Rivalen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Macartney reiste mit der Gewissheit ab, dass China sich irrte. Qianlong entließ ihn mit der Gewissheit, dass sein Reich nichts brauche.",
+    "grund": "Die Szene vom Anfang kehrt am Ende zurück und trägt die Schlussfolgerung, ohne dass ein Lehrsatz nötig ist."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Ob sie zu einem Verfall führen, hängt davon ab, was Regierungen und Bürger daraus machen.",
+      "problem": "Das Muster „Ob … hängt davon ab“ kehrt in den Abschnitten zur Verschiebung, zu den inneren Fragen, zu Historikern und zum Schluss wieder. Als Schlussformel wirkt es vorhersehbar und nimmt den Sätzen etwas von ihrer Schärfe."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Nach 1918 lasen die Europäer Spengler.",
+      "problem": "Spengler ist die Figur, an der die ganze Abgesang-Debatte hängt, aber der Text sagt nie, was er geschrieben hat. Ohne Vorwissen fehlt der Bezugspunkt; ähnlich unerklärt bleiben Ibn Chaldun und Polybios."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Zwischen den Abgesängen liegt eine Phase, die man leicht vergisst.",
+      "problem": "Der Abschnitt über den Triumph nach 1989 steht hinter der Überdehnung, die die 1990er schon erzählt hat. Die Zeit springt zurück und dann wieder vor. Die Mitte besteht außerdem aus kurzen Themenabschnitten, die sich kaum aneinander anschließen."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, ein abgewogener Längsschnitt mit einer klaren Leitfrage; die Mitte zerfällt in lose Themen, und die Schlussformeln wiederholen sich.",
+  "datum": "2026-12-28",
+  "stand": "06a687c1805c"
+}

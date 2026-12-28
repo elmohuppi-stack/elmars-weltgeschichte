@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/china-beamte.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene mit Fan Jin, danach überwiegen Erklärung und Einordnung, unterbrochen von Szenen wie den Prüfungszellen und Hai Rui; zum Schluss wird wieder erklärt.",
+  "ton_zitat": "Für die höchste Stufe schätzt der Historiker Benjamin Elman, dass in der Qing-Zeit nur etwa einer von sechstausend Anwärtern alle Hürden nahm.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "teils",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Als die Nachricht kommt, klatscht er in die Hände, lacht, rennt hinaus und verliert den Verstand.",
+    "grund": "Der Einstieg setzt mit einer Szene, Körper und Pointe ein und macht die Frage nach Prüfung und Verstand sofort spürbar."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Wie beide Lehren zu ihrem Ansehen kamen, gehört in den Teil über Himmel, Ahnen und Lehren.",
+      "problem": "Der Verweis führt ins Leere: Es gibt keinen Teil über Ahnen und Lehren, und die Frage, wie Konfuzius und der Legalismus zu ihrem Ansehen kamen, wird nirgends beantwortet. Der Leser wartet vergeblich."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Neu ist, dass über allem eine Partei steht, deren oberste Führung niemand prüft.",
+      "problem": "Eine zugespitzte Wertung über die Gegenwart steht als Tatsache ohne Beleg und ohne Kennzeichnung als Deutung. Die Schlussfrage „Wer prüft die, die prüfen?“ macht daraus eine aufgesetzte Lehre für heute, obwohl der Text sonst Gesichertes und Umstrittenes trennt."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Europa hat nach dem Ende Roms nie wieder ein Reich von ähnlicher Dauer hervorgebracht.",
+      "problem": "Verdacht: Das Byzantinische Reich hielt rund tausend Jahre nach dem Westen. Ob „ähnliche Dauer“ gemeint ist, bleibt offen, und der Satz steht ohne Einschränkung da, was einen aufmerksamen Leser stutzen lässt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die alte Frage kehrt damit wieder: Wer prüft die, die prüfen?",
+      "problem": "Merksätze am Ende von Abschnitten und das Muster „X, aber Y“ („Die Mahner hatten Mut, aber keine Rechte.“, „Aufstieg war möglich, aber selten.“) kehren oft wieder und wirken wie Formel, nicht wie eigene Sprache."
+    }
+  ],
+  "urteil": "Lesenswert und gut erzählt, mit einem starken Einstieg und klarem Faden; die Schwächen liegen in einem ins Leere führenden Verweis und in zugespitzten Schlussurteilen über die Gegenwart.",
+  "datum": "2026-12-28",
+  "stand": "239597f7456f"
+}

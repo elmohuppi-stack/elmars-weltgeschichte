@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/mittelalter/islamische-weltzivilisation.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Ibn Battuta in Tanger erzählt mit Menschen und Konflikten, doch die Mitte (Papier, Medizin, Sternwarten, Dichtung) fällt oft in eine Folge von Sachabschnitten ab, und erst die letzten Kapitel gewinnen wieder Erzählfluss.",
+  "ton_zitat": "Abu Bakr al-Razi beschrieb, wie man Pocken von Masern unterscheidet.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Mann aus Tanger konnte in Delhi Richter sein, weil er dieselben Bücher gelernt hatte wie die Juristen dort.",
+    "grund": "Der Schluss nimmt den Einstieg mit Ibn Battuta auf und macht aus den vielen Stationen eine Antwort auf die Leitfrage."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "in Tunis und Kairo schrieb Ibn Chaldun, 1406 gestorben, seine Einleitung zur Weltgeschichte",
+      "problem": "Der Abschnitt „Ein Denker fragt“ sagt, die Muqaddima sei um 1377 in einer Burg in Algerien entstanden. Hier heißt es, sie sei in Tunis und Kairo geschrieben worden. Ein Leser merkt den Widerspruch, und er schwächt die Glaubwürdigkeit der sonst genauen Angaben."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Pauschal tolerant oder pauschal unterdrückend war diese Ordnung nicht.",
+      "problem": "Die Formel „nicht so, sondern so“ kehrt oft wieder („Beides stimmt.“, „Beides ging zusammen.“, „Das ist eine Lesart aus moderner Sicht.“). Sie klingt nach einem Schema und bremst den Text, weil man jedes Mal auf die Auflösung wartet."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Am Ende des Jahrhunderts kamen die Kreuzfahrer und nahmen 1099 Jerusalem, mit einem Blutbad unter Muslimen und Juden.",
+      "problem": "Der Abschnitt „Im Osten: Buchara und die Türken“ reiht in wenigen Zeilen Samaniden, Seldschuken, Manzikert, Anatolien, Osmanen und Kreuzfahrer aneinander. Zu viele Ereignisse in kurzer Folge; man müsste zurückblättern, um den Faden zu behalten."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Ibn Battuta reiste durch diese Welt nach den Mongolen.",
+      "problem": "Der Reisende, der den Text eröffnet, verschwindet über gut die Hälfte des Artikels. Die Mitte von „Markt, Bad und Wasser“ bis „Bauen für Gott und Ruhm“ ist ein Themenkatalog, dessen Abschnitte sich ohne Verlust vertauschen ließen. „Bis nach China“ und „Der Dichter von Konya“ springen zudem zeitlich zurück."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen? Ja: Der Rahmen mit Ibn Battuta und viele konkrete Menschen und Zahlen tragen den Artikel, doch in der Mitte wird er zur Themenliste und hat einen Widerspruch zur Muqaddima.",
+  "datum": "2026-12-28",
+  "stand": "dda7e27972e3"
+}

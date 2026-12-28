@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/kalender-und-zeitmessung-lang.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit wenigen Szenen (Nebra, Ostern, Caesars Reformjahr, Greenwich), die den Text auflockern; der Ton bleibt über alle Kapitel gleich und wird nicht spannender oder trockener.",
+  "ton_zitat": "Die Ägypter beobachteten, dass die Überschwemmung ungefähr mit dem heliakischen Aufgang des Sterns Sirius zusammenfiel.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Auf Donnerstag, den 4. Oktober 1582, folgte unmittelbar Freitag, der 15. Oktober.",
+    "grund": "Eine konkrete Zahl und ein Datum machen die Kalenderreform greifbar; der Leser sieht den Sprung sofort."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Die Siebentagewoche war im Römischen Reich bereits vor der Einführung des Christentums bekannt.",
+      "problem": "Die Woche wird schon im Kapitel „Warum hat die Woche sieben Tage?“ erklärt. Dieser Abschnitt erzählt sie noch einmal und steht zwischen Gregorianischem Kalender und Uhrzeit, sodass der römische Faden aus dem Rom-Kapitel abreißt und erst nach der Reform wieder aufgenommen wird."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Die Babylonier verwendeten das Sexagesimalsystem, also ein Zahlensystem mit der Basis 60.",
+      "problem": "Der Abschnitt „Die Babylonier und die 60 Minuten“ wiederholt die Basis-60-Erklärung aus dem Babylon-Kapitel. Neu ist nur die Herleitung von Minute und Sekunde; die hätte kürzer gereicht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist eine interessante Frage, denn es hätte durchaus anders kommen können.",
+      "problem": "Die Ansage „ist eine interessante Frage“ nimmt der Frage den Reiz, die sie von allein hat. „Durchaus“ taucht viermal auf (Numa-Reform, mechanische Uhr, Tagesbeginn, Ortszeit) und wirkt dort als Füllwort."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine klare und gut erklärte Reise durch die Zeitrechnung; die Wiederholungen in der Mitte und einige Floskeln bremsen sie etwas.",
+  "datum": "2026-12-28",
+  "stand": "d2164407432d"
+}

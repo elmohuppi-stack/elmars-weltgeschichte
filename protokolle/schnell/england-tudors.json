@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/england-tudors.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit einer Szene im Dorf Sampford Courtenay und bleibt erzählerisch; in den Mittelkapiteln wechseln Namen und Gesetze stärker zur Erklärung, am Ende kehrt die Erzählung zurück.",
+  "ton_zitat": "Die Königin schaute auch in die eigene Kirche genau hinein.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Am Pfingstsonntag 1549 lasen die Pfarrer in England zum ersten Mal aus einem neuen Buch.",
+    "grund": "Der Einstieg setzt einen konkreten Moment und einen Ort an, und die Frage des Artikels ergibt sich aus der Szene, nicht aus einer Ankündigung."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Es gab Kritik am Klerus, es gab die Reste der Lollarden",
+      "problem": "Die Lollarden werden nirgends erklärt. Wer die Bewegung nicht kennt, verliert an dieser Stelle den Faden, obwohl der Satz nur eine Vorgeschichte andeutet. Eine Halbzeile mit dem Namen (Anhänger John Wycliffes im 14. und 15. Jahrhundert) würde genügen. Auch „Legaten“ und „Kartause“ bleiben unerklärt, sind aber aus dem Zusammenhang zu erschließen."
+    },
+    {
+      "feld": "form",
+      "zitat": "War die Reformation beim Volk beliebt?",
+      "problem": "Die Frage im Kopf verweist auf den Abschnitt „Der Knabenkönig“, der von Eduards Regierung und dem Gebetbuch handelt. Die Antwort über die lebendige alte Frömmigkeit steht dagegen im Abschnitt „Die Kirche im Dorf“. Die Zuordnung sollte auf diesen Abschnitt zeigen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Der oberste Geistliche des Landes war ein Diener der Krone.",
+      "problem": "Ein Merksatz am Ende des Absatzes, der den Gedanken schon ausgesprochen hat. Der Absatz über Grindal trägt ohne ihn, und ähnliche Schlusssätze (etwa „Morus ist kein bequemer Heiliger.“) häufen sich in den späteren Kapiteln."
+    }
+  ],
+  "urteil": "Lesenswert: eine klare Szene, ein durchgehender Leitgedanke und sauber markierte Unsicherheiten; die Schwächen liegen in einzelnen unerklärten Begriffen, einer falsch zugeordneten Frage und ein paar Schlusssätzen, nicht im Aufbau.",
+  "datum": "2026-12-28",
+  "stand": "7539b742499e"
+}

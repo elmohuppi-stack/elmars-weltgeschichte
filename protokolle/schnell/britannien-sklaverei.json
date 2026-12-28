@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/britannien-sklaverei.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Vassa, Clarkson und Sharpe tragen die Kapitel; die Abschnitte über Zahlen und Verdienst sind sachlicher, der Schluss kehrt zur Abwägung zurück.",
+  "ton_zitat": "Die Gewinne schwankten stark. Manche Fahrt brachte ein Vermögen, andere endete mit Verlust.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 19. März 1783 bringt ein Mann, den London als Gustavus Vassa kennt, dem Reformer Granville Sharp eine Nachricht.",
+    "grund": "Der Einstieg setzt eine konkrete Szene mit einem Menschen, der selbst versklavt war, und stellt die Frage des Textes, bevor die Vorgeschichte beginnt. Der Bogen von der Zong über Hawkins, Liverpool und Jamaika bis zum Schluss hält zusammen."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Liverpooler Kaufleute verschleppten zwischen 1696 und 1807 ungefähr 1,3 Millionen Menschen.",
+      "problem": "Der Abschnitt nennt 1696 als Beginn des Liverpooler Handels, der Abschnitt davor aber 1699 als die erste bekannte Sklavenfahrt der Stadt. Beides lässt sich nicht gleichzeitig halten. Ein Leser bleibt bei der Frage stehen, welches Jahr gilt."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "In den sechzig Jahren bis 1731 verschiffte die Gesellschaft fast 187.000 Menschen, mehr als 16.000 von ihnen starben auf der Überfahrt.",
+      "problem": "Der Absatz über die Royal African Company reiht in kurzer Folge Jahre, Monopol, Herzog, Kompanie, Zahlen und Colston aneinander. Wer das behalten will, muss zurücklesen, und die Gegenüberstellung von Denkmal und Verbrechen geht darin unter."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Not war damit nicht vorbei.",
+      "problem": "Viele Abschnitte enden mit einem kurzen Merksatz, etwa „Man schämte sich nicht.“ oder „Damals war es ein starkes Zeichen.“. Die Wirkung nutzt sich ab, wenn fast jeder Absatz so schließt. Dazu kehren „Ob … weiß niemand“-Sätze mehrfach wieder."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, weil der Text Menschen erzählen lässt und die Antwort auf seine Leitfrage abwägt; die Schwächen liegen in einer Datumsfrage, dichten Zahlenabsätzen und einigen wiederkehrenden Schlusssätzen.",
+  "datum": "2026-12-28",
+  "stand": "d07631f8ad6e"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/die-idee-vom-untergang.md",
+  "ton": 3,
+  "ton_grund": "Überwiegend Erklärung und Einordnung entlang der Denker; Ibn Chaldun, Spengler, Condorcet und Toynbee tragen einzelne Abschnitte als Menschen, der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Ibn Chaldun fragt nach Verwandtschaft, Geld, Heer und Lebensweise.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Die Antwort Athens war die fruchtbarste, die Spartas führte in die Erstarrung.",
+    "grund": "Toynbees Lehre von Herausforderung und Antwort wird an einem konkreten Vergleich vorgeführt, den man sofort versteht."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Wie dehnbar die Lehre war, zeigte das Jahr 1644.",
+      "problem": "Der Absatz über die Mandschu steht mitten im Ibn-Chaldun-Abschnitt, knüpft aber an das Himmelsmandat an. Er gehört zu „Das Mandat des Himmels“ oder an dessen Ende, sonst springt der Faden hier."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer Spengler liest, liest keinen neutralen Beobachter.",
+      "problem": "Am Ende mehrerer Absätze steht ein Merksatz, der das Gesagte noch einmal zuspitzt, etwa auch „Wer heute fragt, ob einer Gesellschaft der Gemeinsinn abhandenkommt, stellt seine Frage, meist ohne ihn zu kennen.“ Das wirkt bei wenigen Stellen stark, bei vielen wie eine Ansage."
+    },
+    {
+      "feld": "form",
+      "zitat": "Scipio denkt vor der brennenden Stadt an das Schicksal Roms.",
+      "problem": "Die Station „Tränen in Karthago“ verweist auf den Abschnitt „Der Kreis der Verfassungen“. Die Szene steht aber im Einstieg vor dem ersten Zwischentitel, und dort gibt es keinen Abschnitt dieses Namens."
+    }
+  ],
+  "urteil": "Ja, der Text ist eine lesenswerte Längsschnitt-Erzählung mit starken Figuren; was ihn bremst, sind ein fehlplatzierter Absatz und die Merksätze am Ende mancher Absätze.",
+  "datum": "2026-12-28",
+  "stand": "847fa02217bd"
+}

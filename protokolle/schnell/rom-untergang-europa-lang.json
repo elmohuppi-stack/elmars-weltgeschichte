@@ -1,0 +1,47 @@
+{
+  "datei": "content/epochen/antike/rom-untergang-europa-lang.md",
+  "ton": 3,
+  "ton_grund": "Erklärender Ton mit erzählenden Einsprengseln (Bauer, Händler, Stilicho, Boethius, Trier); er bleibt im Verlauf erklärend und wird im Schlussteil mahnend.",
+  "ton_zitat": "Die Bezeichnung Dunkles Zeitalter ist problematisch.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "teils",
+  "form": "schwach",
+  "staerke": {
+    "zitat": "Ein Bauer, dessen Dorf nahe einer wichtigen Verkehrsverbindung lag, konnte plötzlich mit Plünderungen und militärischen Durchzügen konfrontiert werden.",
+    "grund": "Alltagsszenen wie diese machen den Zerfall greifbar, ohne ihn zu dramatisieren, und verbinden die großen Ereignisse mit dem Leben der Menschen."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Sie verfügte über. Die Kirche war über Länder hinweg organisiert",
+      "problem": "Abgebrochene Sätze stehen an vielen Stellen, etwa auch „Weitere Reformen betrafen. Große Provinzen wurden in kleinere zerlegt“, „Dazu gehörten.“ und „Sie überlebte in.“. Der Satz bricht ab, der Leser stolpert, und beim Vorlesen fällt es sofort auf. Das beschädigt den Text als Ganzes."
+    },
+    {
+      "feld": "form",
+      "zitat": "als zentrale Elemente der karolingischen Epoche. The Metropolitan Museum of Art+1",
+      "problem": "Rest einer Quellenrecherche: Ein englischer Satz mit einem Link-Zusatz „+1“ steht im deutschen Fließtext. Dazu kommen ähnliche Reste bei Cambridge und De Gruyter Brill. Das gehört in die Quellenliste oder gestrichen."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Die zentrale Lehre lautet: Ein Staat kann seine wirtschaftliche Grundlage nicht beliebig belasten",
+      "problem": "Die Lehren aus Rom werden als Gewissheit formuliert und dann auf die heutige EU und Europa übertragen, etwa bei Energie, Migration und Verteidigung. Der Abschnitt „Und Europa heute?“ ist eine aufgesetzte politische Lehre. Die Prüfpunkte merken das an, der Text selbst nicht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Besonders interessant ist Trier. Trier war in der Spätantike eine bedeutende Kaiserresidenz.",
+      "problem": "Ansagen wie „besonders interessant“, „bemerkenswert“ und „ein entscheidender Unterschied“ stehen oft vor den Sätzen, die den Gedanken tragen. Dazu kommt die Reihe „Das war …“/„Das ist …“. Das bremst den Lesefluss, obwohl die konkreten Passagen gut sind."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Lässt sich aus dem Untergang Roms etwas über die gegenwärtige Entwicklung Europas ableiten?",
+      "problem": "Nach den Erkenntnissen folgt ein angehängter Gegenwartsteil „Und Europa heute?“, und die Schlussbetrachtung wiederholt dessen Gedanken, etwa die Frage nach Legitimität und Zusammenhalt. Der Schluss fasst eher zusammen, als dass er etwas Neues bringt."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Alltags- und Figurenszenen tragen den Text, doch die abgebrochenen Sätze und die angehängte Gegenwartslehre sollten vor dem Vorlesen überarbeitet werden.",
+  "datum": "2026-12-28",
+  "stand": "b4fc8685c76e"
+}

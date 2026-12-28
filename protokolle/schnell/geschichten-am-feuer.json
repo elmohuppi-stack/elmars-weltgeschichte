@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/geschichten-am-feuer.md",
+  "ton": 3,
+  "ton_grund": "Anfang und Weihnachtsochse erzählen mit Menschen und Szenen, die Mitte überwiegt als Erklärung mit Studien und Zahlen, deshalb bleibt der Ton bei 3.",
+  "ton_zitat": "Der Spott ist außerdem eine sparsame Waffe.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Jemand beginnt zu erzählen. Die Stimme hebt und senkt sich, die Hände machen einen Mann nach, der aus der Ferne kommt.",
+    "grund": "Die Szene am Feuer holt Leser in die Nacht von 1974 und zeigt, was Erzählen konkret ist, bevor die Zahlen kommen."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Vor etwa 33.000 Jahren trennen sich die Stile",
+      "problem": "Im Kopf stehen für die Stationen Jahreszahlen, die nicht zu den Angaben im Text passen: -31000 zu „vor etwa 33.000 Jahren“, -48000 zu „vor etwa 50.000 Jahren“, -5000 zu „vor mehr als 7.000 Jahren“. Das fällt auf, wenn man die Zeitleiste liest."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Auch Religion soll Fremde verbinden.",
+      "problem": "Der Abschnitt „Wir und die anderen“ reiht Tajfel, Sherif, Perry, Balliet, Choi und Bowles, Fry und Söderberg, Purzycki und die Zurückziehung von 2021 in kurzer Folge aneinander. Man muss sich viele Namen und Jahre merken, bevor der Faden wieder greifbar wird."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist ein Vorschlag, kein Beweis.",
+      "problem": "Der Satzbau „Das ist ... kein ...“ kehrt im Text mehrfach wieder, etwa bei Hypothese, Simulation und Deutung. Als Vorbehalt richtig, durch die Wiederholung aber als Formel spürbar."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Bevor es Geschichten gab, gab es vermutlich das gemeinsame Lachen.",
+      "problem": "Das Kapitel „Lachen, Singen, im Takt“ hängt als eigene Frage an und führt von der Herkunft des Lachens zurück zu den Ju/'hoansi. Der Schluss wiederholt danach Bekanntes wie Xaro und die Kalahari."
+    }
+  ],
+  "urteil": "Lesenswert und mit einer starken Szene am Anfang; die Mitte ist dicht mit Studien, und die Stationen-Jahre müssen zu den Angaben im Text passen.",
+  "datum": "2026-12-28",
+  "stand": "c223074fcbe2"
+}

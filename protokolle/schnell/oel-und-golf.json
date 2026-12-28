@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/oel-und-golf.md",
+  "ton": 3,
+  "ton_grund": "Ein erzählender Einstieg mit der Reynolds-Szene, danach überwiegend erklärende Abschnitte mit Zusammenhängen und Zahlen; die Erzählung kehrt im Schluss nur kurz zurück.",
+  "ton_zitat": "Damals entstand das, was Ökonomen einen Rentierstaat nennen: Die Regierung lebt von den Erlösen eines Rohstoffs, nicht von Steuern.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Reynolds wartete auf den schriftlichen Befehl, und der Brief kam zu spät.",
+    "grund": "Die Szene am Bohrloch macht den Einstieg konkret: Ein Mann wartet, und die Entscheidung fällt ohne ihn. Das trägt den Text bis in die Konzessionen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "2017 bis 2021 blockierten Saudi-Arabien, die Emirate, Bahrain und Ägypten Katar, das sie der Nähe zu Islamisten und zu Iran beschuldigten.",
+      "problem": "Ein Satz verbindet fünf Staaten, eine Blockade, einen Vorwurf und zwei Jahreszahlen; danach folgt der Jemen-Krieg mit weiteren Akteuren. Man muss zurücklesen, um wer gegen wen steht. Der Absatz braucht einen Gedanken weniger."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Im Jemen führten Saudis und Emirate seit 2015 Krieg gegen die Huthi und verfolgten dabei zunehmend verschiedene Ziele.",
+      "problem": "Die Huthi werden nie erklärt, und auch Aramco (In Saudi-Arabien fanden amerikanische Ingenieure 1938 Öl und gründeten später die Aramco.) und der Golfkooperationsrat bleiben ohne Erklärung. Ohne Vorwissen bleibt offen, wer diese Gruppen sind."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Dubai lebt von Handel und Dienstleistungen, Katar von Gas. Alle brauchen Frieden und freie Schifffahrtswege.",
+      "problem": "Mehrere Abschnitte enden mit einem Merksatz, etwa „Die Fontäne von 1908 ist längst versiegt. Ihre Folgen nicht.“ Die Pointe am Ende ist gelungen, wird aber durch das Muster vorhersehbar, und in den letzten Abschnitten häufen sich gleich kurze Sätze."
+    },
+    {
+      "feld": "form",
+      "zitat": "Gründung nach dem britischen Abzug.",
+      "problem": "In den stationen steht 1971 nach 1973; sonst folgen die Einträge den Jahren. Die Reihenfolge sollte stimmen, damit die Zeitleiste im Kopf zum Text passt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Einstieg und der Faden über Öl, Herrschaft und Arbeit tragen den Text; Dichte in einzelnen Absätzen und wiederkehrende Merksätze bremsen ihn.",
+  "datum": "2026-12-28",
+  "stand": "43b125176e2b"
+}

@@ -7,6 +7,7 @@
 """
 import hashlib, json, re, sys
 from collections import Counter
+from datetime import date
 from pathlib import Path
 
 ZIEL = Path("protokolle/schnell")
@@ -113,6 +114,8 @@ def main(a):
         m = maengel(e, p, t)
         if m:
             sys.exit("\n".join(m))
+        if e.get("stand") != stand(t) or "datum" not in e:
+            e["datum"] = date.today().isoformat()
         e["stand"] = stand(t)
         (ZIEL / (p.stem + ".json")).write_text(json.dumps(e, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print("in Ordnung")

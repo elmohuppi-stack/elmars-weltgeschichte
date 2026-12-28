@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/empire-abschied.md",
+  "ton": 4,
+  "ton_grund": "Szenen aus Malaya, Kenia, Hola und Port Said tragen den Text und lassen einen wissen wollen, wie es weitergeht; die Abschnitte zu Indien, zum Commonwealth und zu den Chagos-Inseln bleiben dagegen eher berichtend, der Ton ändert sich also im Verlauf, bleibt aber erzählend.",
+  "ton_zitat": "Die Briten hinterließen weder eine Regierung noch eine anerkannte Grenze.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Es fehlen darin die umzäunten Dörfer in Malaya, die Internierungslager in Kenia, die Toten am Sueskanal",
+    "grund": "Die offizielle Hongkong-Zeremonie wird im Einstieg als Bild gezeigt, das die Gewalt des Rückzugs ausspart; dieser Gegensatz trägt den ganzen Artikel und wird im Verlauf eingelöst."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Südafrika selbst hatte das Commonwealth 1961 verlassen, als andere Mitglieder die Apartheid nicht länger hinnehmen wollten.",
+      "problem": "Im Abschnitt „Siedler, die nicht gehen wollten“ folgen Rhodesien, Sanktionen, Südafrika, Mosambik, das Commonwealth, zwei Führer, Lancaster House und der Gouverneur von 1980 dicht aufeinander; der Faden bleibt, aber man muss an mehreren Stellen zurücklesen."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut gebauter Überblick über das Ende des Empire, der mit einem Bild einsetzt und mit einer offenen Frage schließt; die Dichte des Siedler-Abschnitts kostet etwas Tempo.",
+  "datum": "2026-12-28",
+  "stand": "f3eacac52203"
+}

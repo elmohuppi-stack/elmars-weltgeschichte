@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/britische-wissenschaft.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Boyle, Hooke, Anning, Harrison und Wallace tragen die Kapitel, die Erklärungen zu Mokyr und Allen bleiben sachlich; der Ton ändert sich kaum.",
+  "ton_zitat": "Wer Newton nur als kühlen Rechner kennt, übersieht zwei Seiten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein weißer Vogel flattert in einer gläsernen Kugel.",
+    "grund": "Das Bild am Anfang führt Gerät, Publikum und die Frage nach Nutzen und Kosten ein und kehrt am Schluss wieder, sodass der Artikel rund wirkt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Insgesamt hatte er rund 23.000 Pfund erhalten, den eigentlichen Preis aber hat niemand je bekommen.",
+      "problem": "Im Kapitel „Der Preis für die Länge“ stehen Jahreszahlen, Summen und Namen dicht hintereinander. Die Gesamtsumme von 23.000 Pfund wirkt neben dem Höchstpreis von 20.000 Pfund widersprüchlich, ohne dass der Text erklärt, woher der Unterschied kommt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Gerade das war die neue Art, etwas zu wissen.",
+      "problem": "Der Schlusssatz ist eine Merkformel nach dem Muster „Alle im Zimmer sehen zu“. Solche Pointen am Ende stehen in mehreren Kapiteln und nehmen dem Schluss etwas von seiner Wirkung."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Es gab ein Programm, das Wissen aus Versuchen für nützlich erklärte.",
+      "problem": "Der Abschnitt „Was die Antwort ist“ reiht Sätze mit „Es gab“ auf, was wie eine Liste zum Abhaken klingt, obwohl der Gedanke dahinter gut begründet ist."
+    }
+  ],
+  "urteil": "Ja, eine dichte, aber gut geführte Längsschnitt-Erzählung; ihre Stärke sind die Menschen hinter den Erfindungen, und die Zahlenketten in den Kapiteln zu Newton und Harrison verlangen Aufmerksamkeit.",
+  "datum": "2026-12-28",
+  "stand": "7236cfb5e8fb"
+}

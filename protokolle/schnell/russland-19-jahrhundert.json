@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/russland-19-jahrhundert.md",
+  "ton": 4,
+  "ton_grund": "Der Artikel beginnt mit einer Szene auf dem Senatsplatz und hält Menschen und Konflikte bis zum Blutsonntag und zur Zeit des Krieges durch; in den Passagen zu Duma, Kaukasus und Reformen wird er sachlicher, bleibt aber erzählend.",
+  "ton_zitat": "Das Parlament blieb, aber der Zar behielt das Veto, ernannte die Minister und konnte ohne Duma Verordnungen erlassen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Als am Internationalen Frauentag des Jahres 1917 die Textilarbeiterinnen die Fabriken verließen, hatte niemand eine Revolution geplant.",
+    "grund": "Der Schluss holt die Revolution aus dem Alltag der Frauen und Fabrikarbeiter, statt nur Hof und Politik zu zeigen; das trägt die Frage nach der Unvermeidlichkeit."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In derselben Zeit eroberte Russland Zentralasien: Taschkent fiel 1865, Buchara und Chiwa wurden Protektorate.",
+      "problem": "Im Kaukasus- und Zentralasien-Absatz folgen Schamil, Tscherkessen, Taschkent, Buchara und Chiwa dicht aufeinander; der Leser muss sich bei jedem Namen neu orientieren. Ein Absatz, ein Gedanke würde reichen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "die meisten im Ansiedlungsrayon im Westen.",
+      "problem": "„Ansiedlungsrayon“ wird nicht erklärt. Ohne Vorwissen weiß man nicht, dass dies das Gebiet war, in dem Juden leben durften. Ähnlich ungeklärt sind „Goldrubel“ und „Schwarze Hundertschaften“."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das Kleingedruckte sah anders aus.",
+      "problem": "Die Ansage mit Pointe kommt in mehreren Kapiteln vor, etwa auch „Das Zarenreich endete fast ohne Verteidiger“ und „Das zeigt, wie dünn sie geworden war.“ Die Wirkung nutzt sich ab, wenn jeder Abschnitt mit einem Merksatz schließt."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, ein lebendiger, gut gebauter Lang-Artikel mit starken Szenen und einem klaren Schluss; die Mitte ist an einigen Stellen zu dicht, und ein paar Begriffe bleiben unerklärt.",
+  "datum": "2026-12-28",
+  "stand": "41fbaca7feb2"
+}

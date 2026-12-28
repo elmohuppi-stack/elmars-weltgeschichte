@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/marx-und-engels.md",
+  "ton": 4,
+  "ton_grund": "Szenen aus Soho, Manchester und der Kommune tragen den Text und bringen Menschen mit Konflikten ins Bild; die Abschnitte zu Mehrwert und Arbeitswertlehre werden dagegen zur Erklärung, der Ton wechselt also im Verlauf.",
+  "ton_zitat": "Engels kehrte nach Manchester in das Geschäft zurück, das er verachtete, und schickte jahrzehntelang Geld.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Familie wohnte in zwei Zimmern in Soho.",
+    "grund": "Der Abschnitt Armut in Soho macht Marx' Lage mit wenigen konkreten Details spürbar, und die Lücke zwischen Theorie über Ausbeutung und eigener Armut wird im Text selbst benannt."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Marx gründete in Köln eine neue Zeitung, wurde angeklagt, freigesprochen und schließlich ausgewiesen.",
+      "problem": "Der Abschnitt Armut in Soho beginnt mit Dingen, die das Kapitel Das Jahr der Barrikaden schon erzählt hat (Köln, die gescheiterte Revolution von 1848). Der Einstieg wirkt dadurch wiederholt, bis das Thema Armut endlich kommt. Außerdem steht die Auseinandersetzung mit den Anarchisten (1864 bis 1872) nach der Kommune von 1871, was die Zeitfolge kurz verwirrt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "erklärt Preise aus Angebot, Nachfrage und Grenznutzen.",
+      "problem": "Grenznutzen wird nicht erklärt. Ohne Vorwissen bleibt ein Begriff stehen, der für den Vergleich mit Marx' Arbeitswertlehre wichtig wäre."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Überraschend ist, wie begeistert das Heft die Leistungen der Gegner schildert.",
+      "problem": "Die Ansage „Überraschend ist“ kündigt eine Beobachtung an, die der Satz danach ohnehin zeigt. Zusammen mit Sätzen wie „Was war damit gemeint?“ und „Der Gedanke lässt sich so erzählen“ entsteht ein wiederkehrendes Muster, das die Erzählung ein wenig lehrerhaft macht."
+    }
+  ],
+  "urteil": "Lesenswert, weil Marx und Engels als Menschen mit Geldnöten, Streit und Verantwortung erscheinen; die Theorieabschnitte sind trockener, und an zwei Stellen stolpert der Faden.",
+  "datum": "2026-12-28",
+  "stand": "4f41d5be9dee"
+}

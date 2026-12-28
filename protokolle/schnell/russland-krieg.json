@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/russland-krieg.md",
+  "ton": 3,
+  "ton_grund": "Sachliche Erklärung mit szenischen Einstiegen in Moskau, Kiew und bei Butscha; der Ton bleibt bis zum Schluss gleich und wird nicht erzählerischer.",
+  "ton_zitat": "Im April 2022, als die Russen aus der Umgebung Kiews abzogen, fand man in der Stadt Butscha Leichen auf den Straßen, viele Gefesselte und Erschossene.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Putin sagte erst, es seien keine russischen Soldaten gewesen, später, es seien welche gewesen.",
+    "grund": "Ein konkreter, belegbarer Widerspruch der Führung, der die Lüge ohne Kommentar sichtbar macht."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Gemeinsam mit dem Medium Meduza schätzt es, dass bis September 2026 rund 720.000 Menschen auf russischer Seite gestorben sind",
+      "problem": "Der Abschnitt „Der Preis“ stellt in wenigen Absätzen fünf Zahlen aus drei Quellen mit unterschiedlichen Stichtagen nebeneinander. Man muss sich merken, welche Zahl was misst und bis wann sie gilt; das überfordert beim Lesen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Jede dieser Zahlen ist eine Schätzung.",
+      "problem": "Am Ende mehrerer Absätze steht ein Merksatz wie „Keine der Erklärungen rechtfertigt den Angriff“ oder „Das Ausmaß ist aber nicht gleich“. Das wiederholt sich und wirkt wie eine Ansage, die der Text schon durch seine Fakten gemacht hat."
+    }
+  ],
+  "urteil": "Lohnenswert und gut belegt, weil der Text die Gründe nebeneinander stellt und Unsicherheiten benennt; die Zahlenabsätze im letzten Drittel verlangen aber viel Konzentration.",
+  "datum": "2026-12-28",
+  "stand": "b33eeb9d5f4f"
+}

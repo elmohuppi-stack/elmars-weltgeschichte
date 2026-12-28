@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/russland-seit-1991.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit der Szene am Weißen Haus und trägt Menschen wie Jelzin, die Pendler mit Taschen und den Kursk-Angehörigen; die Abschnitte über Ordnung und Tandem werden sachlicher und mehr berichtend.",
+  "ton_zitat": "Die Oligarchen erhielten ein Angebot: Geschäfte ja, Politik nein.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Am 4. Oktober 1993 standen Schaulustige auf einer Moskauer Brücke und sahen zu, wie Panzer auf das Parlamentsgebäude schossen.",
+    "grund": "Die Eröffnungsszene ist konkret, und die Leitfrage wird daraus entwickelt, ohne dass der Text die Antwort vorwegnimmt. Die Deutungen am Schluss werden sauber gegeneinandergestellt."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Freiheit, Absturz, starke Hand: Russland 1991 bis 2012",
+      "problem": "Titel, „bis: 2012“ und „zeit“ versprechen den Zeitraum bis 2012, aber der Text endet mit dem Georgienkrieg 2008, und 2012 kommt im Artikel nicht vor. Die Rückkehr Putins 2012 fehlt, obwohl die Schlussfrage sie meint. Wer dem Titel folgt, wartet vergeblich."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "2003 begann der Irakkrieg, 2004 traten sieben weitere Staaten der NATO bei",
+      "problem": "Der Absatz „Mit dem Westen ging es zunächst gut“ reiht Raketenabwehr, Irakkrieg, NATO-Osterweiterung, Farbige Revolutionen und einen Mord aneinander. Jede Stelle verlangt, dass man zurückliest, um die Ereignisse zu behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "In der ersten Duma, gewählt im Dezember 1993, wurde die Partei des Nationalisten",
+      "problem": "Das Wort „Duma“ wird nie erklärt, und der Text wechselt von „das Parlament“ zur „Duma“, ohne zu sagen, dass das neue Parlament ein anderes als das alte sowjetische ist. Ohne Vorwissen ist unklar, welche Kammer gemeint ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Im Nachhinein wirkt sie wie ein Programm.",
+      "problem": "Der Satz steht als Merksatz am Ende des Abschnitts zur Rede von 2007. Ähnlich enden viele Abschnitte („Diese zwei Erinnerungen an dasselbe Jahrzehnt stehen bis heute nebeneinander.“), und die Lehre wird so vorhersehbar."
+    }
+  ],
+  "urteil": "Lesenswert: starke Szenen und eine ehrliche Gegenüberstellung der Deutungen; die Schwächen sind ein dichter Absatz zur Außenpolitik, wiederkehrende Merksätze und ein Titel, der bis 2012 verspricht, den Text aber 2008 enden lässt.",
+  "datum": "2026-12-28",
+  "stand": "9bf21b53280b"
+}

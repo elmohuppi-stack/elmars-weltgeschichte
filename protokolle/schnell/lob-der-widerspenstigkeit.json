@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/lob-der-widerspenstigkeit.md",
+  "ton": 4,
+  "ton_grund": "Der Text trägt sich über Szenen und Menschen (Galilei in Leiden, die Spatzen, Rjasan, Xiaogang), wird im letzten Drittel argumentativer, bleibt aber an konkreten Fällen wie der Entwaldungsverordnung.",
+  "ton_zitat": "Die Planwirtschaft konnte Stahlwerke aus dem Boden stampfen und Raketen ins All schießen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sicher ist: Die mächtigste geistliche Behörde Europas konnte das Buch in ihrem Bereich verhindern, aber nicht auf der Welt.",
+    "grund": "Ein konkreter Fall (Galileis Buch in Leiden) trägt die abstrakte These, und der Text trennt dabei, was sicher und was unklar ist."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "Jede Krise ist ein Grund für mehr Europa. Gelingt etwas, zeigt das den Wert Europas.",
+      "problem": "Diese Sätze stehen als Pauschalurteil da, ohne Beleg und ohne Gegenbeispiel. Der Abschnitt „Die stumpfe Bremse“ und das „Sperrrad“ wirken dadurch eher wie Polemik als wie belegte Wertung."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Berichten muss nun nur noch, wer mehr als tausend Beschäftigte und mehr als 450 Millionen Euro Umsatz hat.",
+      "problem": "Im Omnibus-Absatz und in den EU-Kapiteln stehen Schwellen, Summen und Prozentwerte dicht hintereinander. Man muss zurücklesen, um den Faden zu halten; wenige Zahlen je Absatz würden genügen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Europa war nicht klüger regiert. Es war so regiert, dass Dummheit Konkurrenz hatte.",
+      "problem": "Der Text setzt oft auf die Formel „nicht X, sondern Y“ und auf Merksätze am Ende von Absätzen („Das ist mit Selbstgerechtigkeit gemeint.“). Das wirkt in Serie gesetzt und nimmt den guten Pointen etwas von ihrer Kraft."
+    }
+  ],
+  "urteil": "Lohnt sich: Die historischen Kapitel sind stark erzählt und tragen eine klare These; im EU-Teil wird die Argumentation dünner und lauter, was die Lesbarkeit mindert, aber nicht den Gedanken.",
+  "datum": "2026-12-28",
+  "stand": "059bb054e76b"
+}

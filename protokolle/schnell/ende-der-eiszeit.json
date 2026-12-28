@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/vor-und-fruehgeschichte/ende-der-eiszeit.md",
+  "ton": 3,
+  "ton_grund": "Überwiegend Erklärung mit Zusammenhängen und einzelnen Szenen (Mammutjäger, Doggerland, Natufier), die Menschen bleiben aber meist Gruppen; der Ton bleibt über den ganzen Text gleich.",
+  "ton_zitat": "Viele Forscher sehen deshalb ein Zusammenwirken: Das Klima verkleinerte die Lebensräume, die Jagd gab geschwächten Beständen den Rest.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Doggerland heißt die heute versunkene Landschaft in der südlichen und mittleren Nordsee, die Großbritannien mit dem Festland verband.",
+    "grund": "Eine konkrete, nahe Landschaft macht das steigende Meer greifbar; der Leser sieht die verlorene Landkarte vor sich, bevor die Ursachen erklärt werden."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Sie waren keine primitiven Höhlenbewohner, sondern Fachleute für eine schwierige Umwelt.",
+      "problem": "Das Muster „keine X, sondern Y“ kehrt mehrfach wieder („Eine neue Eiszeit war das nicht, sondern …“, „Die Erwärmung machte nicht alle zu Bauern“). Wiederholt, wirkt es wie eine Formel und nimmt Sätzen die Wucht, weil die Gegenüberstellung immer gleich gebaut ist."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Funde aus dem Jungpaläolithikum belegen, dass Menschen schon während der Kältephasen in Mitteleuropa waren.",
+      "problem": "Der Fachbegriff Jungpaläolithikum wird weder erklärt noch an anderer Stelle des Artikels eingeführt; ohne Vorwissen bleibt offen, welche Zeit gemeint ist."
+    },
+    {
+      "feld": "form",
+      "zitat": "Als wichtige Rückzugsräume gelten:",
+      "problem": "Der Doppelpunkt kündigt eine Aufzählung an, die dann fehlt; der folgende Absatz beginnt direkt mit „In Südwestfrankreich …“. Vermutlich ist eine Liste beim Überarbeiten verloren gegangen, der Satz hängt in der Luft."
+    }
+  ],
+  "urteil": "Lesenswert: Der Faden ist klar, und Gesichertes, Vermutetes und Umstrittenes werden sauber getrennt; Schwächen sind eine Satzformel, ein unerklärter Fachbegriff und ein verwaister Doppelpunkt.",
+  "datum": "2026-12-28",
+  "stand": "ae617b39f5b8"
+}

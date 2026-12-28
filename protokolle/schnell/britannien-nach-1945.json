@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/britannien-nach-1945.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text durchgehend, vom Krankenhaus bei Manchester über die Windrush bis zum Streik; der Ton bleibt im Verlauf erzählend, nur die Wirtschaftsabschnitte werden sachlicher.",
+  "ton_zitat": "Die Regierung hatte sich vorbereitet. Kohlehalden lagen bereit, die Polizei wurde aus dem ganzen Land zusammengezogen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Es war ein gewöhnlicher Montag in einem gewöhnlichen Krankenhaus, und doch begann an diesem Tag etwas",
+    "grund": "Der Einstieg setzt eine konkrete Szene mit Datum und Ort und führt sofort zur Frage, was damit begann; der Rest des Artikels löst dieses Versprechen ein."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Beide Lesarten bestehen bis heute.",
+      "problem": "Der Merksatz schließt nach fast jedem Abschnitt einen Gedanken noch einmal ab, etwa auch bei „Die Frage, wer dazugehört, die 1948 am Kai von Tilbury begann, war 2016 noch offen.“; die Wiederholung dieses Musters bremst die Lektüre, weil der Leser die Pointe schon kennt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text trägt von der Szene bis zum Schluss und beantwortet die Leitfrage; schwächer wirkt nur das wiederkehrende Schlussurteil am Ende vieler Abschnitte.",
+  "datum": "2026-12-28",
+  "stand": "53aad47bcef9"
+}

@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/die-moderne-welt-seit-1945.md",
+  "ton": 3,
+  "ton_grund": "Der Anfang ist szenisch (Hiroshima, Petrow, Rosa Parks, Leipzig), danach überwiegt Erklärung mit Zusammenhängen; in Mittelteilen wie Südostasien, Lateinamerika und der Pandemie reihen sich Ereignisse und Namen aneinander, der Schluss kehrt zur Einordnung zurück.",
+  "ton_zitat": "Während viele Länder kämpften, stiegen in Asien einige auf.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "In Japan verkauften Familien ihre Kimonos für einen Sack Reis.",
+    "grund": "Ein konkretes Bild macht die Nachkriegszeit greifbar, bevor die großen Zahlen kommen; die Leitfrage wird im Text beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Der oberste Führer Ali Chamenei wurde getötet, sein Sohn folgte ihm nach.",
+      "problem": "Der Absatz zum Jahr 2026 drängt mehrere Ereignisse, Ölpreis und Waffenruhen in wenige Sätze; man muss zurückblättern, um Zeitpunkte und Akteure zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Rückblickend war es eine Ausnahme.",
+      "problem": "Viele Kapitel enden mit einem gleich gebauten Merksatz (etwa „Die Antwort wird nicht nur in Afrika gegeben.“ oder „Nichts davon war Zufall allein“). Das wirkt bald wie ein Muster und nimmt den Absätzen den Schwung, zumal „Zugleich“ und „Wer …“ häufig als Satzanfang wiederkehren."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Er erzählt vier Abschnitte: den Aufbau nach dem Krieg, die Krisen und Umbrüche ab 1973, die Jahre der Globalisierung und die Gegenwart.",
+      "problem": "Der Artikel verspricht vier Abschnitte, gliedert sich aber in über dreißig Kapitel, die nicht chronologisch folgen: nach dem Ostblock und Lateinamerika kommen Religion und Technik, dann wieder 2008, Afrika und Russland. Die Leserin verliert an dieser Stelle den roten Faden der Zeit."
+    },
+    {
+      "feld": "form",
+      "zitat": "Ob man das Krise nennt oder Wandel, hängt auch vom Standpunkt ab",
+      "problem": "Grammatikfehler: Es muss „eine Krise“ heißen. Eine Stelle, also nur teils, aber am Schluss fällt es auf."
+    }
+  ],
+  "urteil": "Ein lesenswerter, faktenreicher Überblick, der mit einer starken Szene beginnt und seine Leitfrage beantwortet; die Gliederung und einige Muster im Stil schwächen ihn, nicht die Substanz.",
+  "datum": "2026-12-28",
+  "stand": "d289724bfac0"
+}

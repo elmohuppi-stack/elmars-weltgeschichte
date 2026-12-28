@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/kirchen-in-ost-und-west.md",
+  "ton": 3,
+  "ton_grund": "Szenen stehen am Anfang und bei 1054, dazwischen wird Zusammenhang erklärt; der Ton bleibt über weite Strecken gleich.",
+  "ton_zitat": "Die Verbindung lief über Konzile, Briefe und Reisende.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Oben ist ein Kreuz eingemeißelt, das aus einer Lotosblüte wächst.",
+    "grund": "Ein konkretes Bild macht den Einstieg anschaulich und weckt die Frage, wie ein solches Christentum aussah."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Germanische Könige waren erst zum Teil der östlich geprägten arianischen Lehre gefolgt und dann zur römischen übergegangen.",
+      "problem": "Die arianische Lehre wird nicht erklärt; ohne Vorwissen bleibt offen, worin der Unterschied bestand und warum er wichtig war."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Ikone ist kein Schmuck, sondern gilt als Fenster zu den Dargestellten, vor dem man sich verbeugt und das man küsst.",
+      "problem": "Die Formel „kein X, sondern Y“ kommt im Text mehrfach vor (auch bei der Vielfalt, die „kein Unfall“ sei); wiederholt wirkt sie wie ein Muster, obwohl der Satz im Einzelfall gut trägt."
+    }
+  ],
+  "urteil": "Lesenswert: Der Text verbindet Szenen mit einer klaren Erklärung der Spaltung; die Schwächen sind klein und betreffen einzelne Begriffe und Formeln.",
+  "datum": "2026-12-28",
+  "stand": "e2722b191301"
+}

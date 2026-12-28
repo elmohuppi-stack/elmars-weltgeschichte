@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/islam-reform-kolonialzeit.md",
+  "ton": 4,
+  "ton_grund": "Menschen und Konflikte tragen den Text, von Napoleons Flugblatt über Abduh bis Khomeini; in den Abschnitten zu Staatsdienst und Nasser wird er sachlicher und reiht mehr Fakten aneinander, bleibt aber lesbar.",
+  "ton_zitat": "Zu Hause regierte er mit Zensur und Spitzeln.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "zerpflückte die fehlerhafte Sprache und hielt die Beteuerungen für Lüge",
+    "grund": "Ein einzelner Leser sieht über al-Dschabartis Augen Napoleons Propaganda, bevor der Text die Politik erklärt. Der Einstieg zieht hinein und hält das Thema des ganzen Artikels fest."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Gamal Abdel Nasser verstaatlichte 1956 den Suezkanal, überstand den Angriff Großbritanniens, Frankreichs und Israels politisch und wurde zum Helden.",
+      "problem": "In den Abschnitten „Nasser und die Nationalisten“ und „Religion im Staatsdienst“ folgen Länder, Jahre und Namen dicht aufeinander (Ägypten 1952, 1956, 1954, 1966; Algerien, Syrien, Irak, Tunesien, Sowjetunion, China). Man muss zurücklesen, um den Faden zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer nur auf Revolutionen und Anschläge blickt, übersieht diesen Alltag, der die Mehrheit ausmacht.",
+      "problem": "Ein Merksatz am Ende eines Abschnitts, der den Leser belehrt. Ähnlich gebaut ist „Das Jahrhundert brachte also nicht nur Säkularisierung oder Rückkehr, sondern viele Arten“. Solche Sätze häufen sich im letzten Drittel und wirken wie Formeln."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "1948 wurde der Ministerpräsident von einem Bruder ermordet",
+      "problem": "„Bruder“ meint ein Mitglied der Muslimbruderschaft, liest sich aber ohne Vorwissen wie ein Familienangehöriger. Auch „Mandate“ und „Azhar“ werden nicht erklärt."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Davon handelt der letzte Teil.",
+      "problem": "Der Artikel steht als eine Datei, verweist aber auf „Dieser Teil“ und „der letzte Teil“. Ohne Vorwissen weiß der Leser nicht, welcher andere Text gemeint ist, und das Verweisen auf eine Reihe ist nirgends erklärt (Verdacht)."
+    }
+  ],
+  "urteil": "Ja, der Artikel lohnt sich: Er erzählt von Menschen und Konflikten und behält die Fakten im Griff; die Mitte mit Staatsdienst und Nasser ist dichter und trockener.",
+  "datum": "2026-12-28",
+  "stand": "85af32c37b7c"
+}

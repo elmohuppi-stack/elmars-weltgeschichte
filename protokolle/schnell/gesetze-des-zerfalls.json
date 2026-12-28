@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/gesetze-des-zerfalls.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Glubb, Turchin, Tainter und die Bauern im Westroms tragen den Text, Fakten kommen dort, wo die Geschichte sie braucht; die Abschnitte über Datenstudien werden analytischer, bleiben aber konkret.",
+  "ton_zitat": "Es gibt zehn Stühle und erst zehn, dann zwanzig, dann dreißig Spieler.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer zwanzigmal keine Sechs geworfen hat, ist beim einundzwanzigsten Wurf nicht näher an ihr.",
+    "grund": "Ein Bild aus dem Alltag macht den Denkfehler der Lebensdauer-Zahl anschaulich, ohne Vorwissen vorauszusetzen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Daran wird gearbeitet. Gelungen ist es noch nicht.",
+      "problem": "Viele Absätze schließen mit einem knappen Merksatz, der die Aussage nur wiederholt. Das wirkt in Serie gleichförmig und nimmt dem Schluss einzelner Abschnitte etwas Gewicht."
+    }
+  ],
+  "urteil": "Lohnt sich: klar aufgebaut, mit Menschen und Belegen, die die abstrakte Frage tragen; die Schwäche sind Merksätze am Absatzende, die sich in der Länge wiederholen.",
+  "datum": "2026-12-28",
+  "stand": "228cd23c9be8"
+}

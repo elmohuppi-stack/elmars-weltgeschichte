@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/kaste-und-gesellschaft.md",
+  "ton": 4,
+  "ton_grund": "Mahad und Ambedkar tragen den Text mit Menschen und Konflikten; im Abschnitt „Gleichheit auf dem Papier“ wird er für einige Absätze sachlicher, bleibt aber bei Erklärung mit Substanz.",
+  "ton_zitat": "Ambedkar wollte für sie eigene politische Vertretung.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er beugte sich hinunter, schöpfte Wasser mit der Hand und trank.",
+    "grund": "Die Szene am Teich von Mahad steht gleich am Anfang, konkret und ohne Ausschmückung, und verbindet sich mit der Leitfrage nach der Ordnung."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "das Gesetzbuch des Manu, entstanden etwa um die Zeitenwende",
+      "problem": "Die Stationen-Angabe steht auf jahr: -200 (rund 200 v. Chr.), der Text im Abschnitt „Das Buch der Regeln“ datiert auf die Zeitenwende. Ein Leser sieht hier zwei verschiedene Jahrhunderte. Die Datierung im Text ist das Ungefähre; die Zahl im Kopf sollte dazu passen."
+    }
+  ],
+  "urteil": "Ein dichter, gut geschriebener Längsschnitt, der mit Mahad einsetzt und die Ordnung ohne Pauschalurteil erklärt; der Leser folgt ihm gern bis zum Schluss, nur die Manu-Datierung im Kopf passt nicht zum Text.",
+  "datum": "2026-12-28",
+  "stand": "df32f75e9897"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/antike/indus-und-veda.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Streitfragen und Alltagsszenen tragen den Text durchgehend; im Mittelteil wird die Erklärung dichter, der erzählende Ton bleibt aber erhalten.",
+  "ton_zitat": "Darin klagt ein Spieler, wie die Würfel ihn nicht loslassen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Menschen blieben, neue kamen hinzu, und beide prägten, was folgte.",
+    "grund": "Der Schluss nimmt den Anfang vom Bruch und der Mischung wieder auf und führt die Mitte mit dem Mohenjo-Daro-Bild zusammen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Man sollte aus diesem Vers nicht zu viel schließen.",
+      "problem": "Wiederkehrende Mahnungen und Ansagen (Man sollte …, Wir wissen es nicht, Das macht die Sache so heikel) rahmen die Erklärungen ein wenig belehrend; einzelne Stellen wirken dadurch etwas gleichförmig."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich: Die Fragen und die Menschen tragen den Text, die Schwäche liegt nur in einigen formelhaften Wendungen.",
+  "datum": "2026-12-28",
+  "stand": "ee8cb28bdb4b"
+}

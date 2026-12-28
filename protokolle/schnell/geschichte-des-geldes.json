@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/geschichte-des-geldes.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit eingestreuten Szenen (Brot 1923, Yap, Mansa Musa, Kerbholz); die Mitte bleibt sachlich und entwickelt Zusammenhänge, ohne dass der Ton kippt.",
+  "ton_zitat": "Doch die Versuchung war größer als beim Silber, denn Papier kostet fast nichts.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Löhne werden mehrmals die Woche ausgezahlt, und wer sein Geld bekommt, läuft sofort los, weil es am Nachmittag schon weniger wert ist.",
+    "grund": "Die Eröffnungsszene macht die Inflation von 1923 greifbar, bevor der Text die Begriffe einführt, und der Schluss greift die Kinder mit den Geldbündeln wieder auf."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In der Schuldenkrise ab 2010 stand er auf der Kippe, und 2012 genügte der Satz des Notenbankchefs Mario Draghi",
+      "problem": "Der Absatz über Währungen reiht Jahreszahlen, Länder und Ereignisse in kurzer Folge; man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Selten war so deutlich zu sehen, was ein glaubwürdiges Wort wert ist.",
+      "problem": "Am Ende mehrerer Abschnitte steht ein Merksatz, der die Pointe nochmals ausspricht; das wiederholt sich und wirkt bei jedem Absatz etwas belehrend."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Christen fanden Umwege: den Rentenkauf, den Wechsel, Gewinnbeteiligungen.",
+      "problem": "Der Rentenkauf wird nicht erklärt; wer ihn nicht kennt, kann das Beispiel nicht nachvollziehen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: Der Text erzählt die Geschichte des Geldes klar und mit Substanz; die Schwächen liegen in den zahlenreichen Absätzen der Neuzeit und in wiederkehrenden Merksätzen.",
+  "datum": "2026-12-28",
+  "stand": "9b66cc80149a"
+}

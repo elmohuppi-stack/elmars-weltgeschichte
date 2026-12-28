@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/china-alltag.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit dem Dammbruch von 1887 ist eine Szene, danach werden Zusammenhänge nach Themen erklärt; der Ton bleibt bis zum Schluss sachlich-erklärend und wird nicht wesentlich erzählender.",
+  "ton_zitat": "Der Klan besaß Land, aus dessen Ertrag er Schulen, Ahnenhallen und Hilfe für Arme bezahlte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Es kam nicht als Welle, sondern als ein großes, langsames Meer.",
+    "grund": "Ein konkretes Bild, das die Flut als Lage statt als Ereignis beschreibt und den Einstieg trägt."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "über eine flache Ebene, in der Dorf an Dorf lag",
+      "problem": "Grammatikfehler: „Dorf“ ist sächlich, es muss „in dem Dorf an Dorf lag“ heißen. Der Fehler steht gleich im Einstieg und fällt auf."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Um 610 verbanden die Sui den Süden mit dem Norden durch den Kaiserkanal.",
+      "problem": "Die Dynastien Sui, Tang, Song und Qing werden nie als Herrscherhäuser vorgestellt, obwohl sie den ganzen Text tragen. Ohne Vorwissen weiß man bei „seit der Song-Zeit“ nicht, wann das war. Ein kurzer Satz zur Zeitleiste im Kopf des Artikels würde genügen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Was auf dem Tisch stand, war auch eine politische Frage.",
+      "problem": "Ein Merksatz am Ende eines Absatzes, wie er im Text mehrfach vorkommt. Er wiederholt, was der Absatz schon gezeigt hat, und wirkt dadurch belehrend."
+    }
+  ],
+  "urteil": "Lesenswert und gut erzählt, mit einer klaren Leitfrage und einem starken Einstieg; die Dynastien einzuführen und den Satzfehler im Einstieg zu beheben würde ihn sauberer machen.",
+  "datum": "2026-12-28",
+  "stand": "45abcda9fcf8"
+}

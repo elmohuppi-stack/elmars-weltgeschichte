@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/britisch-indien.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit der Schlacht von Plassey ist szenisch, danach wechseln Menschen, Konflikte und Erklärung; zum Schluss wird der Ton etwas berichtender, bleibt aber eine Erzählung mit Substanz.",
+  "ton_zitat": "Der Mann der Kompanie, der die Steuer festsetzte, kannte oft die Sprache kaum und war auf einheimische Schreiber angewiesen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Kompanie hatte etwas, was ihren Gegnern oft fehlte: Kredit.",
+    "grund": "Ein knapper Satz erklärt, warum eine Handelsfirma Indien erobern konnte, und führt im Folgeabsatz zur These, dass sie mit Indern und indischem Geld eroberte."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Reformer gründeten Gesellschaften, die den Eingottglauben, die Bildung der Frauen oder die Rückkehr zu den Veden predigten.",
+      "problem": "Im Absatz „Eine neue Elite“ folgen in kurzer Strecke Phule, Arya Samaj, Sayyid Ahmad Khan, Tilak und Muslimliga mit Orten und Strömungen; der Absatz verlangt zurücklesen und ist der dichteste Teil des Textes."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ein Land, das sich bereisen ließ, ließ sich auch als eines denken.",
+      "problem": "Ein Merksatz am Ende des Absatzes wiederholt, was die Beispiele schon zeigen; das Muster kehrt in mehreren Absätzen wieder und wirkt belehrend."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Sie eroberte Indien also mit Indern, für indisches Geld.",
+      "problem": "Die Pointe am Absatzende ist treffend, steht aber wie ein Merksatz in Serie mit weiteren Schlusssätzen wie „Das eine hebt das andere nicht auf“; das Schema nutzt sich ab."
+    }
+  ],
+  "urteil": "Lohnt sich: ein klar gegliederter, erzählerisch starker Überblick mit einer Leitfrage, die am Ende beantwortet wird; der Abschnitt „Eine neue Elite“ und die Merksätze am Absatzende bremsen.",
+  "datum": "2026-12-28",
+  "stand": "a9827ccc59f9"
+}

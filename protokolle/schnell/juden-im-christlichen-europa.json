@@ -1,0 +1,47 @@
+{
+  "datei": "content/epochen/mittelalter/juden-im-christlichen-europa.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit szenischen Einsprengseln (Mainz 1096, Straßburg 1349, Josel, Glückel); die Kapitel Vertreibungen, Polen und Prag werden dagegen oft zur Reihung von Daten und Namen, der Ton bleibt aber durchgehend sachlich-ernst.",
+  "ton_zitat": "Die Haltung der mittelalterlichen Kirche zu den Juden war widersprüchlich.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Mai 1096 liegen in Mainz die Tore des erzbischöflichen Hofes unter Beschuss.",
+    "grund": "Eine konkrete Szene mit Ort, Datum und Bedrohung eröffnet den Text und hält den Faden bis zum Schluss des Einstiegs; die Spannung zwischen Schutzversprechen und Gewalt trägt die Einleitung."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Vierzehn Jahre zuvor, 1084, hatte ein anderer Kirchenfürst, der Bischof von Speyer, Juden ausdrücklich in seine Stadt eingeladen.",
+      "problem": "Zwischen 1084 und 1096 liegen zwölf Jahre, nicht vierzehn. Der Fehler fällt auf, weil der Absatz den Gegensatz zwischen beiden Augenblicken zuspitzt; die Stationen nennen ebenfalls 1084."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Frankreich vertrieb sie 1306, holte sie zurück und vertrieb sie 1394 endgültig.",
+      "problem": "Der Absatz im Kapitel Vertreibungen reiht Jahreszahlen und Länder dicht hintereinander; wer das behalten will, muss zurückblättern. Die Stationen tragen davon nur einen Teil."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "die Enkel führten die Auslegung als Tossafisten weiter",
+      "problem": "Der Begriff Tossafisten wird nirgends erklärt; ohne Vorwissen bleibt offen, wer gemeint ist. Eine Halbsatz-Erklärung würde genügen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Der Zusammenhang von Aberglaube und Vorteil ist hier mit Händen zu greifen.",
+      "problem": "Eine abgegriffene Wendung, die den Gedanken nur wiederholt. Der Text hat davor mit den Schulden und dem Vermögen bereits gezeigt, worum es geht; das Bild verdeckt das eher."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Auch 1744 wurde die Prager Gemeinde noch auf Befehl Maria Theresias aus der Stadt vertrieben",
+      "problem": "Im Kapitel Prag springt der Text von 1600 auf 1744, im nächsten Kapitel Polen zurück ins dreizehnte Jahrhundert. Das Kapitelgefüge ist thematisch, nicht chronologisch; das ist vertretbar, doch die Sprünge bremsen den Lesefluss in der zweiten Hälfte."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text hat starke Szenen, Menschen und einen klaren Schluss, verliert aber in der zweiten Hälfte an Zug, weil die Kapitel stärker reihen und einige Zahlen und Begriffe ungeklärt lassen.",
+  "datum": "2026-12-28",
+  "stand": "d59a5ac089d3"
+}

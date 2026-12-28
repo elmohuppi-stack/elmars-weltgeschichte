@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/asien-nach-den-reichen.md",
+  "ton": 3,
+  "ton_grund": "Die Eröffnung mit Sukarno und die Flucht über den Punjab erzählen, der Mittelteil ist Erklärung mit Überblick, und der Schluss fasst zusammen; der Ton bleibt im Ganzen gleich.",
+  "ton_zitat": "Die Einigkeit war brüchig, denn Staaten mit Verträgen mit dem Westen saßen neben Neutralen und dem kommunistischen China.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Und doch gibt es auch die anderen Geschichten: Nachbarn, die Verfolgte im Haus versteckten, Fremde, die Kinder über die Grenze brachten.",
+    "grund": "Die Flucht über den Punjab zeigt Gewalt und Menschlichkeit mit konkreten Bildern, ohne dass der Text die Zahlen gegen die Menschen ausspielt."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Die Niederländer, die fünf Jahre zuvor noch geherrscht hatten",
+      "problem": "Verdacht: Die Niederländer herrschten bis 1942, also drei Jahre vor 1945, nicht fünf; das passt auch nicht zum Abschnitt „Die Masken fallen“, wo die Eroberung durch Japan in Monaten erfolgt. Der Leser stolpert im Einstieg, und ein Datum wirkt ungenau."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "die Führer des Kongresses und der Muslimliga konnten sich nicht auf einen Staat einigen",
+      "problem": "Kongress und Muslimliga werden nie erklärt; ein Leser ohne Vorwissen weiß nicht, dass es sich um die großen Parteien der Unabhängigkeitsbewegung handelt. Die Muslimliga taucht später nicht wieder auf, die Erklärung fehlt also ganz."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Die Roten Khmer unter Pol Pot übernahmen 1975 die Macht, leerten die Städte",
+      "problem": "Der Abschnitt „Der Kalte Krieg wird heiß“ hat in wenigen Absätzen Korea, Vietnam, Kambodscha, Indonesien und Osttimor mit je mehreren Jahreszahlen; man muss öfter zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Nach den Reichen kamen Staaten. Manche wurden stark und wohlhabend, andere zerrissen.",
+      "problem": "Das Muster „Manche … andere …“ und die kurzen Merksätze am Ende fallen auf; der Schluss wirkt dadurch etwas formelhaft, obwohl der Rest des Textes eigene Bilder hat."
+    }
+  ],
+  "urteil": "Lohnt sich: Eröffnung und Flucht- und Teilungskapitel tragen den Text, während der Kalte-Krieg-Teil dichter und trockener ist und der Schluss formelhaft wird.",
+  "datum": "2026-12-28",
+  "stand": "4e97930dd4d5"
+}

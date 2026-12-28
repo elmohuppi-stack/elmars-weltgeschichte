@@ -1,0 +1,47 @@
+{
+  "datei": "content/epochen/antike/griechenland-kristallisationspunkt.md",
+  "ton": 3,
+  "ton_grund": "Überwiegend Erklärung, die Zusammenhänge entwickelt; zum Ende hin rücken Denkerreihen und Aufzählungen in den Vordergrund, ohne dass Spannung entsteht.",
+  "ton_zitat": "Die griechische Philosophie entwickelte sich nicht isoliert von der Mathematik und den Naturwissenschaften.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Lässt sich die Welt aus ihr selbst heraus erklären, ohne für jede Erscheinung auf das Eingreifen eines Gottes zurückgreifen zu müssen?",
+    "grund": "Die Leitfrage wird früh klar gestellt und zieht sich durch den Text; die Vorsokratiker beantworten sie Schritt für Schritt."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Hier arbeiteten unter anderem. Herophilos von Chalkedon erforschte das Gehirn und die Nerven",
+      "problem": "Der Satz bricht ab, bevor die Namen kommen. Dazu kommen weitere Reste einer Überarbeitung: „Dazu gehören. Dazu zählen die Suche nach allgemeinen Naturgesetzen“, „Zu ihnen gehören“ direkt nach „gehören.“, eine Bildbeschreibung mit „um ihn trauern Freunde“, „weil er steht für“ und zwei Quellenvermerke aus einer Websuche (Cambridge University Press & Assessment) mitten im Text. Das stört den Lesefluss an mehreren Stellen."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Polybios ist für die politische Geistesgeschichte besonders interessant.",
+      "problem": "Die Kapitel „Die unterschätzten Denker“, „Die vergessenen Frauen“ und „Die griechischen Denkschulen“ hängen am Ende an und wiederholen Epikur, Demokrit, Aristarchos, Anaximander, Pyrrhon, die Sophisten und Polybios, die schon in früheren Kapiteln vorkamen. Die Schlussbetrachtung fasst dann noch einmal die ganze Reihe der Denker zusammen."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Gerade deshalb ist es wichtig, diese Frauen heute stärker in die Geschichte der Philosophie aufzunehmen.",
+      "problem": "Im Kapitel über die unterschätzten Denker und die Frauen wird wiederholt festgestellt, wer mehr Beachtung verdient. Das ist eine Lehre für heute, die der Text vorher nicht begründet hat. Die sonstige Unterscheidung von Gesichertem und Vermutetem ist dagegen gut gemacht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist eine bemerkenswert moderne Analyse politischer Radikalisierung.",
+      "problem": "„bemerkenswert“ kehrt sehr oft wieder, dazu Ansagen wie „Besonders interessant“ und Merksätze am Absatzende („Griechenland hat Europa nicht einfach bestimmte Antworten hinterlassen.“). Das wirkt in der Schlussphase formelhaft."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Pythagoras suchte die mathematische Harmonie der Welt. Demokrit entwickelte eine materialistische Naturphilosophie.",
+      "problem": "In der Schlussbetrachtung folgen zwei Absätze lang Denker auf Denker, jeweils mit einem Satz; ohne Vorwissen verliert man beim Lesen den Faden, ob man es mit Einführung oder Wiederholung zu tun hat."
+    }
+  ],
+  "urteil": "Der Text lohnt sich, weil er Fragen stellt und Gedankengänge bis zur Antwort führt; störend sind die stehen gebliebenen Reste der Überarbeitung und die angehängten, wiederholenden Kapitel am Ende.",
+  "datum": "2026-12-28",
+  "stand": "c99602cdb7eb"
+}

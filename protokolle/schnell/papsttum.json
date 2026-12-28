@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/papsttum.md",
+  "ton": 4,
+  "ton_grund": "Menschen und Konflikte tragen den Text, vor allem in Canossa, bei Leo und Gregor; die Abschnitte über Kanzlei, Briefe und Kirchenrecht werden sachlicher und der Schluss wird zur Zusammenfassung.",
+  "ton_zitat": "Gregor übernahm die Stadt in Not: Überschwemmungen, eine Seuche, die Langobarden vor den Mauern.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Gregor saß in einer Zwickmühle. Ein Priester darf einem Büßer die Vergebung kaum verweigern.",
+    "grund": "Das Dilemma des Papstes wird mit wenigen Worten als echte Zwickmühle gezeigt, und der Leser sieht sofort, warum Canossa mehr ist als eine Geste."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Kirche beanspruchte nun nicht mehr nur, rein zu sein. Sie wollte frei sein.",
+      "problem": "Merksatz am Ende des Abschnitts. Solche Pointen stehen mehrfach am Absatzende („Macht über Heere hatte er fast nie.“, „Ihr Anspruch aber war unerhört.“) und wirken gesetzt, nicht erarbeitet."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Aus einem Wort, an das Millionen glaubten. Aus der Lücke, die die Kaiser in Rom hinterließen.",
+      "problem": "Der Schluss zählt die Antworten auf, die der Text vorher schon gegeben hat. Das wirkt wie eine Zusammenfassung und nimmt dem Ende etwas von seiner Kraft."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "In seine Zeit fällt auch 1054 der Bruch mit dem Patriarchen von Konstantinopel, von dem der siebte Teil erzählt.",
+      "problem": "Verweis auf „der siebte Teil“ ohne Link oder Titel. Ein Leser ohne Reihenvorwissen weiß nicht, was gemeint ist, und „seine Zeit“ lässt offen, ob Leo IX. oder Heinrich III. gemeint ist."
+    }
+  ],
+  "urteil": "Ja, ein dichter und gut erzählter Längsschnitt, dessen Stärke in Canossa und in den Sätzen über Leo und Gregor liegt; der Schluss und einige gesetzte Pointen schwächen ihn etwas.",
+  "datum": "2026-12-28",
+  "stand": "2c801354f72f"
+}

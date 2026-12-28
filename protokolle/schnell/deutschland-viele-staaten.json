@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/deutschland-viele-staaten.md",
+  "ton": 3,
+  "ton_grund": "Szenischer Einstieg und einzelne Szenen wie die Belagerung Wiens tragen den Text, sonst wird überwiegend erklärt und abgewogen; im Schlussdrittel wird der Ton eher essayistisch und bleibt bei Erklärung.",
+  "ton_zitat": "Zwei Monate lang gruben die Belagerer Gänge unter die Mauern",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Sommer 1747 kommt ein Komponist aus Leipzig nach Potsdam.",
+    "grund": "Der Einstieg mit einer konkreten Szene führt in die Leitfrage und hält die Aufmerksamkeit bis zum Ende des ersten Abschnitts."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "War er ein Menschenfreund oder ein Bevormunder? Beides.",
+      "problem": "Rhetorische Frage mit knappem Schlusswort kehrt im Text mehrfach wieder (auch bei Befreiungskriegen und Französischer Herrschaft); beim vierten Mal wirkt das Muster eher als Rezept denn als Erkenntnis."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "beseitigten die Erbuntertänigkeit der Bauern",
+      "problem": "Der Begriff wird nicht erklärt; wer die Leibeigenschaft nicht kennt, versteht den Satz nur halb. Ähnlich bleiben Zunftzwang und Personalunion an einzelnen Stellen ohne Erklärung."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Schon zu Lebzeiten nannte man ihn den Großen.",
+      "problem": "Das Kapitel über Friedrich im Urteil der Zeiten und das Kapitel Darüber lässt sich streiten hängen nach dem Ende von 1815 an. Das wiederholt Bekanntes und lenkt den Schluss vom Erzählbogen ab; Was blieb trägt den Abschluss dann allein."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut gebauter Überblick mit starken Szenen und klaren Fragen; die Schwächen sind Muster in Frage und Antwort, einige unerklärte Begriffe und zwei angehängte Kapitel nach 1815.",
+  "datum": "2026-12-28",
+  "stand": "a1fa4166c17b"
+}

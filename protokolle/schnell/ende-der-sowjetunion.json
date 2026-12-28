@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/ende-der-sowjetunion.md",
+  "ton": 4,
+  "ton_grund": "Gorbatschow, Jelzin und konkrete Szenen tragen den Text, und man will wissen, wie es weitergeht; im Wirtschafts- und Republikenteil wird er nüchterner, bleibt aber im Zug.",
+  "ton_zitat": "Gorbatschow glaubte an den Sozialismus. Er wollte zurück zu Lenins angeblich lebendigem Geist, mit Offenheit, Diskussion und Anreizen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Sowjetunion konnte Raketen und Raumschiffe bauen und scheiterte an Kühlschränken und Schuhen.",
+    "grund": "Ein knapper Satz erklärt das Grundproblem der Wirtschaft so, dass man es sofort versteht."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Polen verhandelte die Regierung mit der verbotenen Gewerkschaft Solidarność am Runden Tisch.",
+      "problem": "Der Abschnitt „1989“ reiht in kurzer Folge Polen, Ungarn, die DDR, Prag und Rumänien mit Daten und Namen aneinander; man muss sich mehrere Länder und Ereignisse gleichzeitig merken. Die Verbindung zur Mauer trägt, die übrigen Stationen könnten knapper sein."
+    }
+  ],
+  "urteil": "Ein gut erzählter, verständlicher Artikel mit klarer Leitfrage und einer ehrlichen Antwort; das Lesen lohnt sich, nur der Abschnitt 1989 ist dicht.",
+  "datum": "2026-12-28",
+  "stand": "5499b1bf5aec"
+}

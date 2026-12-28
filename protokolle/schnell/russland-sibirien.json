@@ -1,0 +1,47 @@
+{
+  "datei": "content/epochen/neuzeit/russland-sibirien.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit einer Szene und trägt Menschen wie Jermak, die Jäger und die Itelmenen; im China-Teil und im Siedlerkapitel wird er sachlicher, bleibt aber erzählend.",
+  "ton_zitat": "Die Jäger, die ihre Kunst in den Dienst der Eroberer stellen mussten, jagten bald zu viel.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer kaum Besitz hat und mit den Tieren zieht, kann dem Steuereintreiber lange entgehen.",
+    "grund": "Ein konkreter Gedanke über die Lebensweise der Ewenken und Jakuten, der die Frage nach Widerstand ohne Pathos beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Sie belagerten das russische Fort Albasin zweimal, 1685 und 1686.",
+      "problem": "Im Abschnitt über die Grenze mit China folgen in kurzer Strecke Jahreszahlen, Verträge und Orte aufeinander (1640er, 1644, 1685, 1689, 1858, 1860, 1969). Man muss zurücklesen, um die Reihenfolge zu behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "zahlten teils Abgaben an die Mongolen und Kalmücken oder an den Khan von Sibir",
+      "problem": "Die Kalmücken werden nirgends erklärt. Ebenso bleiben Strelitzen, Altgläubige und der Ussuri ohne Erklärung; für Leser ohne Vorwissen bleibt die Lage dort unklar."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Was geschah mit den Menschen?",
+      "problem": "Der Schluss reiht Leitfragen im Frage-Antwort-Muster aneinander (Warum ging es so schnell? Warum gelang das so rasch? Was geschah mit den Menschen?). Das wirkt nach einer Gliederung in Serie und nimmt dem Fazit etwas von seiner Wirkung."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Eingeborenen ließen sich nicht alles gefallen.",
+      "problem": "Der Begriff „Eingeborene“ ist veraltet und kolonial gefärbt. Der Artikel verwendet sonst „Indigene“ und „Völker“; das passt nicht zu der Sorgfalt, mit der er sonst benennt."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Die Regierung behandelte die Menschen als Gruppen, nach ihrer Lebensweise und ihrer Religion",
+      "problem": "Die Überschrift „Bekehrung, Pass und Stamm“ verspricht Pässe und Stämme, im Abschnitt geht es aber um Taufen und Gruppenrecht. Das Wort „Pass“ kommt im Abschnitt nicht vor; die Überschrift sollte zum Inhalt passen."
+    }
+  ],
+  "urteil": "Lohnt sich: starker Einstieg, konkrete Menschen und klare Antworten; der China-Teil ist dicht, der Schluss wiederholt zu sehr die Leitfragen.",
+  "datum": "2026-12-28",
+  "stand": "74a3e8d2eaeb"
+}

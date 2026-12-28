@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/es-braucht-eine-gruppe.md",
+  "ton": 3,
+  "ton_grund": "Ein Erklärstück mit eingestreuten Szenen (Dmanisi, Benjamina, Shanidar, der Welpe von Oberkassel), das im Verlauf nicht merklich die Lage wechselt; die Mitte argumentiert, bleibt aber dicht an Befunden.",
+  "ton_zitat": "Nicht: Warum töten Affen Kinder? Sondern: Warum geben Menschenmütter ihre Kinder überhaupt her?",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Jemand muss es tragen, Tag und Nacht, und dieser Jemand braucht die andere Hand zum Essen.",
+    "grund": "Ein greifbares Bild macht die Frage nach der Hilfe sofort anschaulich, bevor die Forschung ins Spiel kommt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die Mutter der Mutter half den Enkeln in neun von dreizehn Fällen, die Mutter des Vaters nur in neun von siebzehn.",
+      "problem": "Der Absatz setzt zwei Zahlenpaare, dazu 45 Bevölkerungen, Aché und Hiwi in einen Zug. Man muss zurücklesen, welche Zahl zu welcher Großmutter gehört."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Sicher ist: Wo jemand alt wurde, gab es Wissen, das sonst niemand hatte.",
+      "problem": "„Sicher ist“ leitet im Text mehrfach einen Merksatz ein (auch bei den Kinderfunden und in „Sicher ist, dass kein Kind“). Das Muster verlangsamt den Text, weil die Aussage immer nach demselben Schema kommt."
+    },
+    {
+      "feld": "form",
+      "zitat": "2026 beschrieb ein Team um Emma Pomeroy einen weiteren älteren Neandertaler aus Shanidar, etwa 75.000 Jahre alt",
+      "problem": "Die Station „Shanidar A“ (vor etwa 75.000 Jahren) nennt diesen Menschen beim Namen, der Text selbst nicht. Ob das derselbe Fund ist, wird im Fließtext nicht gesagt; ein Verdacht, kein Fehler."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine klare Frage, konkrete Funde und ein stimmiger Schluss; die Schwäche liegt im wiederkehrenden Satzbau und in dichten Zahlenabsätzen.",
+  "datum": "2026-12-28",
+  "stand": "6bfc4fcda43b"
+}

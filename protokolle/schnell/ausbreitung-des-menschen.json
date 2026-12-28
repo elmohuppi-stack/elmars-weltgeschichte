@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/ausbreitung-des-menschen.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit dem Fingerknochen und die Szenen um Lucy, Dmanisi und die Speere tragen den Text; die Mitte, besonders die Abschnitte 10, 12 und 13, reiht Fundorte und Datierungen dagegen fast wie ein Lexikon aneinander.",
+  "ton_zitat": "Die Datierungen reichen von etwa 65.000 bis 47.000 Jahren vor heute.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Es war Teil einer Menschengruppe, von der bis dahin niemand etwas geahnt hatte.",
+    "grund": "Der Text beginnt mit einer konkreten Szene und einer klaren Frage, und der Schluss nimmt den Fingerknochen wieder auf. Die Unsicherheit der Forschung wird in jedem Kapitel ehrlich benannt, ohne den Faden zu verlieren."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In der Höhle Misliya in Israel fand sich ein Oberkiefer mit modernen Merkmalen",
+      "problem": "In den Abschnitten 10, 12 und 13 folgen Fundorte, Jahreszahlen und Namen in dichter Reihe, oft mehrere Datierungen pro Absatz. Die Ausbreitung verliert dort ihren Zusammenhang, und der Leser muss sich die Orte einzeln merken."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ob dieser Unterschied überall bestand, ist offen.",
+      "problem": "Das Muster „ist offen“ und „ist umstritten“ kehrt in fast jedem Abschnitt wieder, oft als Merksatz am Ende. Die Vorsicht ist richtig, wirkt aber mit der Zeit formelhaft."
+    },
+    {
+      "feld": "form",
+      "zitat": "Vor etwa 50.000 bis 65.000 Jahren",
+      "problem": "Die Station zur Besiedlung Australiens hat als Jahr -50000, der Text nennt aber eine Spanne von 65.000 bis 47.000 Jahren. Das Jahr passt nicht zur Angabe, die im Text steht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: Der Einstieg und der Schluss tragen, die Mitte mit den Fundlisten ist trocken, und die Stationen brauchen eine Korrektur.",
+  "datum": "2026-12-28",
+  "stand": "36beaa76e5f7"
+}

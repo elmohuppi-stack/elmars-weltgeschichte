@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/japans-imperium.md",
+  "ton": 4,
+  "ton_grund": "Studenten in Seoul, Mona Rudao, John Rabe und die Zwangsarbeiter tragen den Text; in den Kapiteln zu Verwaltung und Wirtschaft wird er nüchterner, bleibt aber bei Menschen und ändert sich nicht grundlegend.",
+  "ton_zitat": "Ein Name ist eine Familiengeschichte. Ihn zu verlieren, traf viele tief.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Keiner dieser Gründe entschuldigt etwas, und keiner erklärt alles.",
+    "grund": "Die Erklärung der Gewalt bleibt differenziert: Gründe werden genannt, ohne sie als Entschuldigung zu benutzen, und die Gegenstimmen von Offizieren und Beamten werden nicht verschwiegen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Zusammen mit schlechten Ernten, alliierten Bombenangriffen auf Verkehrswege und Requisitionen durch Japaner und Franzosen starben sehr viele Menschen",
+      "problem": "Ein Satz reiht vier Ursachen und zwei Besatzungsmächte aneinander, bevor die Opferzahl folgt. Man muss zurücklesen, um zu wissen, was wozu gehört."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Beides ist wahr: Die Verbrechen waren wirklich, und ihre Erinnerung wird benutzt.",
+      "problem": "Ein Merksatz nach dem Muster „beides ist wahr“, der die Passage abrundet. Solche Schlusssätze kehren an mehreren Stellen wieder und wirken wie eine Formel, nicht wie eine Beobachtung."
+    },
+    {
+      "feld": "form",
+      "zitat": "Zahlen zum Massaker von Nanjing",
+      "problem": "Der Quellenlink führt auf „en.wikipedia.com“ statt „en.wikipedia.org“. Vermutlich ist die Domain falsch, das lässt sich ohne Internet nicht prüfen."
+    }
+  ],
+  "urteil": "Lesenswert, weil Menschen, Orte und Konflikte den Text tragen und die Gewalt nicht geschönt wird; gebremst wird er nur durch einige dichte Sätze und einen fehlerhaften Quellenlink.",
+  "datum": "2026-12-28",
+  "stand": "f7e2b5f717fb"
+}

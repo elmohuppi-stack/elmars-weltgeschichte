@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/mittelalter/afrika-menschenhandel.md",
+  "ton": 4,
+  "ton_grund": "Szenischer Anfang und Schluss mit Kossola, dazwischen Erklärung mit Zahlen und Begriffen; die Mitte sinkt in Abschnitten wie „Was man zählen kann“ zum Bericht, bleibt aber insgesamt eine Erzählung mit Substanz.",
+  "ton_zitat": "Wie ein Dorf Menschen verlor, lässt sich nur aus wenigen Zeugnissen rekonstruieren, denn wer verschleppt wurde, schrieb selten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Jahr 1927 sitzt die junge Anthropologin Zora Neale Hurston in Alabama auf der Veranda eines alten Mannes.",
+    "grund": "Ein konkreter Einstieg mit Person, Ort und Zeit, der die Leser mitnimmt und mit Kossola die Frage nach dem Handel persönlich macht. Der Schluss greift ihn wieder auf, sodass der Bogen sich schließt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Orakel, Gerichte und Geheimbünde konnten in Maschinen für die Lieferung Verurteilter verwandelt werden.",
+      "problem": "Das Bild der Maschine passt nicht zu Orakeln und Gerichten und wirkt aufgesetzt; der Satz bleibt im Kopf, ohne etwas Neues zu sagen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "So wurde der Hafen zur Waffe.",
+      "problem": "Ein Merksatz am Ende des Absatzes, wie er in mehreren Abschnitten vorkommt. Er wirkt eher als Pointe denn als Folgerung aus dem Vorangegangenen."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Womit wurde bezahlt? Vor allem mit Stoffen, oft aus Indien, mit Metall, mit Kaurimuscheln",
+      "problem": "Der Abschnitt „Kredit, Gewehre, Waren“ wiederholt die Warenliste aus „Die Schiffe kommen“ (Stoffe, Eisen, Kauris, Gewehre) und bringt danach nur wenig Neues; die beiden Stellen könnten zusammengelegt werden."
+    }
+  ],
+  "urteil": "Ja, lesenswert: Ein konkreter Bogen von Kossola zu Kossola trägt den Text, geschwächt wird er durch einige aufgesetzte Bilder und eine Warenliste, die doppelt auftaucht.",
+  "datum": "2026-12-28",
+  "stand": "7c320f0bfb31"
+}

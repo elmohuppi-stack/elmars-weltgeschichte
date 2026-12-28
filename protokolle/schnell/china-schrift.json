@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/china-schrift.md",
+  "ton": 4,
+  "ton_grund": "Szenen und Menschen tragen den Text, vor allem Li Bai, Du Fu und die Frauen; in den Abschnitten Papier und Druck, Die Klassiker und Die Zeichen sollen weg kippt er zeitweise in Lexikonton.",
+  "ton_zitat": "Kaum ein Kind in China, das diese vier Zeilen nicht kennt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "hob den Kopf, sah den Mond und senkte ihn wieder, weil er an die Heimat dachte.",
+    "grund": "Ein Gedicht wird in einer einzigen Bewegung zur Szene; der Leser versteht sofort, warum es bis heute bekannt ist."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "dem Buch der Lieder, den Aufzeichnungen der Geschichte, dem Buch der Wandlungen, den Riten, den Frühling-und-Herbst-Annalen",
+      "problem": "Im Abschnitt Die Klassiker folgen Titel auf Titel, ohne dass jeder einen Gedanken trägt. Man muss sich mehrere Werke merken, bevor der Abschnitt zur Sache kommt; ein Titel mit einem Satz Erklärung hätte gereicht."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "schrieben die Qin eine einheitliche Form vor",
+      "problem": "Shang, Qin, Han, Tang und Song werden als bekannt vorausgesetzt. Ohne Vorwissen weiß man nicht, dass es Dynastien sind und in welcher Reihenfolge sie stehen; eine kurze Einordnung beim ersten Auftreten würde genügen."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Ein Händler aus Kanton und ein Beamter aus Peking sitzen im 18. Jahrhundert an einem Tisch.",
+      "problem": "Die Eröffnungsszene wird im Ton des Wissens erzählt, ist aber erfunden und nirgends als Veranschaulichung gekennzeichnet. Ein Leser hält sie für einen belegten Vorfall; das wäre ein Verdacht, den die Prüfpunkte nicht erwähnen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Welt ist groß, der Mensch klein, und doch ist er da.",
+      "problem": "Der Satz ist ein Merksatz mit Pathos, wie er sich am Ende mehrerer Absätze wiederholt (etwa Aber wer das Gedicht vom Mond kennt, ist in diesem Kreis). Die Muster fallen auf, sie nehmen dem Schluss etwas von seiner Wirkung."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, der Text wird von Menschen und Gedichten getragen und findet am Ende eine klare Antwort auf die Leitfrage; Abzüge gibt es für eine überladene Titelreihe, eine nicht gekennzeichnete Eröffnungsszene und einige Merksätze.",
+  "datum": "2026-12-28",
+  "stand": "26aadca2f7fd"
+}

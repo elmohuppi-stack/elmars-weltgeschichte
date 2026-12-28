@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/antike/rom-und-sassaniden.md",
+  "ton": 4,
+  "ton_grund": "Kaiser, Königin und Könige tragen den Text; in den Abschnitten über Grenze, Christen und Seide wird er kurz sachlich, bleibt aber insgesamt eine Erzählung mit Substanz.",
+  "ton_zitat": "Chosrau reformierte Steuern und Heer, stützte den niederen Adel gegen die großen Familien und förderte Wissenschaft.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sein Reich kniete selbst, als vierhundert Jahre später neue Heere kamen.",
+    "grund": "Der Schluss greift das Anfangsbild des Reiters und der knienden Kaiser auf und beantwortet die Leitfrage, ohne eine Lehre anzuhängen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "die Lachmiden hatten die Perser schon um 602 selbst abgeschafft",
+      "problem": "Der Satz liest sich, als hätten die Lachmiden die Perser abgeschafft; gemeint ist das Gegenteil. Die Lachmiden sind außerdem nur als Verbündete Persiens genannt, nicht erklärt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "der Chosrau II. einst zum Thron verholfen hatte",
+      "problem": "Chosrau II. erscheint hier, ohne dass gesagt wird, wer er ist und in welcher Beziehung er zu Chosrau I. steht. Der Leser hat zwei Chosraus im Kopf und muss raten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der Zoroastrismus wurde zur Religion des Staates, heilige Feuer brannten in Tempeln",
+      "problem": "Die Religion wird nicht erklärt. Ohne Vorwissen bleibt offen, was sie von anderen Glauben unterscheidet, obwohl der Artikel sie zum Schlüssel der sassanidischen Politik macht."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "619 fiel Ägypten, die Kornkammer Konstantinopels. 626 standen Perser am Bosporus, während Awaren und Slawen die Stadt von Europa her belagerten.",
+      "problem": "Im Abschnitt über den letzten Krieg folgen Jahreszahlen, Herrscher und Orte dicht aufeinander. Man muss zurücklesen, wer wann was war; hier würde eine Zeile Orientierung oder eine Auswahl helfen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine starke Erzählung mit Figuren, Bildern und einem klaren Schluss; die Schwächen liegen in wenigen unerklärten Begriffen und in der Dichte des Kriegsabschnitts.",
+  "datum": "2026-12-28",
+  "stand": "6f4d1e904555"
+}

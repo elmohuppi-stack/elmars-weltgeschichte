@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/freiheit-und-teilung.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Gandhi, Dyer, Jinnah und die Bauern tragen den Text, und die Fakten kommen dort, wo die Geschichte sie braucht; in den Abschnitten über Liga, Krieg und Hunger wird er zwischendurch dichter und sachlicher, bleibt aber erzählend.",
+  "ton_zitat": "Die Geste verstand jeder Bauer. Überall begannen Menschen Salz zu sieden.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Mann, den viele den Vater dieser Freiheit nannten, war nicht dabei.",
+    "grund": "Der Anfang setzt die Nehru-Rede mit der Nacht der Unabhängigkeit gegen einen abwesenden Gandhi; daraus folgt die Leitfrage sofort, und der Leser will wissen, wie beides zusammenpasst."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Regierung verbot vorübergehend die Organisation RSS, in deren Umfeld Godse gestanden hatte.",
+      "problem": "Die RSS wird nirgends erklärt, weder als Organisation noch als Teil der hindu-nationalistischen Bewegung. Ohne Vorwissen bleibt offen, was verboten wurde und warum es für Godse wichtig ist."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Fürstenstaaten mussten sich für eine Seite entscheiden.",
+      "problem": "Der Begriff Fürstenstaaten wird nicht erklärt. Der Leser muss raten, dass es sich um die halbunabhängigen Königreiche unter britischer Oberhoheit handelt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Vertrieben wurden je nach Schätzung mehr als zehn bis achtzehn Millionen Menschen.",
+      "problem": "Die Angabe „mehr als zehn bis achtzehn Millionen“ ist sprachlich schief: „mehr als“ und eine Spanne passen nicht zusammen. Gemeint ist wohl etwa zehn bis achtzehn Millionen; die Frage im Kopf nennt dagegen „mehr als zehn Millionen“."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Aber die Frage war nicht mehr, ob Indien sich regieren würde, sondern wann und wie.",
+      "problem": "Die Formel „nicht mehr …, sondern …“ kehrt im Text oft wieder, etwa bei „Das war keine Passivität“ und bei „nicht vernichtet, sondern beschämt und gewonnen“. Einzeln wirkt sie treffend, in Serie wird sie zum Muster."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich: Gandhi, Jinnah und die Menschen in Amritsar, am Salzwerk und in den Zügen tragen den langen Text; ein paar unerklärte Begriffe und die Formel „nicht mehr … sondern“ bremsen ihn nur leicht.",
+  "datum": "2026-12-28",
+  "stand": "3cb957948230"
+}

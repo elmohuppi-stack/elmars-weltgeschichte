@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/amerika-grosses-sterben.md",
+  "ton": 3,
+  "ton_grund": "Eine Szene am Anfang (der Fragebogen von 1570) und das Dorf im Fieber setzen Menschen ins Bild; die Mitte entwickelt Zahlen und Zusammenhänge sachlich und bleibt im gleichen erklärenden Ton bis zum Schluss.",
+  "ton_zitat": "Seuchen allein erklären nicht, warum sich die Bevölkerung über ein Jahrhundert nicht erholte, denn nach Epidemien wächst sie gewöhnlich wieder.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "In Amerika folgten auf die Krankheit Abgaben, Zwangsarbeit und Landverlust.",
+    "grund": "Das Gedankenexperiment mit der Pest in Europa macht die Kette aus Krankheit und Zwang greifbar und begründet die Antwort auf die Leitfrage, ohne sie zu behaupten."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wer die Kette an einer einzigen Stelle abschneidet, versteht sie nicht.",
+      "problem": "Am Ende mehrerer Abschnitte steht ein Merksatz, der die Aussage des Abschnitts noch einmal zuspitzt („Kein Volk ist von Natur aus schwächer“, „Die Bedingungen entschieden mit, wie viele starben“). Das wirkt bei einem so langen Text nach einem Muster, nicht nach Entwicklung."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "In Peru trieb die Mita Arbeiter in die Silberminen.",
+      "problem": "Die Mita ist ein Begriff, den der Text nicht erklärt. Ohne Vorwissen weiß man nicht, dass es ein Zwangsdienst in Rotation war; die Stelle bleibt an dieser Stelle unklar."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Frage wird Schritt für Schritt beantwortet, und die Kette aus Seuche, Arbeit und Landverlust trägt den Text; unerklärte Begriffe wie die Mita und die Merksätze am Ende der Abschnitte bremsen etwas.",
+  "datum": "2026-12-28",
+  "stand": "a77b7ed1d0e3"
+}

@@ -1,0 +1,47 @@
+{
+  "datei": "content/querschnitt/vom-fruehen-menschen-zu-zivilisationen.md",
+  "ton": 3,
+  "ton_grund": "Überwiegend Erklärung mit Zusammenhängen und eingestreuten Szenen (Natufier-Häuser, Çatalhöyük-Alltag, Göbekli Tepe); der Ton ändert sich im Verlauf kaum, das Schlusskapitel fasst eher zusammen, als dass es eine Spannung weiterführt.",
+  "ton_zitat": "Die Antwort liegt vermutlich in der Fähigkeit, größere Gruppen zu organisieren.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Mensch musste nicht zuerst Landwirtschaft erfinden, um sesshaft zu werden.",
+    "grund": "Die Kernthese des Artikels ist klar formuliert und wird an den Natufiern belegt; die Frage, ob Sesshaftigkeit die Landwirtschaft voraussetzt, wird im Text beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Besonders wichtig war, dass manche Wildgetreidebestände in bestimmten Gebieten in großen Mengen vorkamen.",
+      "problem": "Ansagen wie „Besonders wichtig“, „Besonders interessant“, „Eine der spannendsten Fragen“ und „Die große Erkenntnis“ kehren in fast jedem Kapitel wieder. Das nimmt dem Text die Überraschung, weil der Leser vorab gesagt bekommt, dass gleich etwas Wichtiges kommt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Menschen des späten Paläolithikums waren anatomisch moderne Menschen.",
+      "problem": "Paläolithikum, Jungpaläolithikum, Neolithikum und Neolithisierung werden nirgends erklärt. Ein Leser ohne Vorwissen muss diese Fachbegriffe raten; eine Kurzerklärung beim ersten Auftreten würde genügen."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Sie existierte ungefähr zwischen 12.500 und 9.500 v. Chr. in der südlichen Levante.",
+      "problem": "Die Zeitleiste im Kopf nennt für die Natufier „Ab etwa 13.000 v. Chr.“, der Text nennt 12.500 als Beginn. Eine der beiden Angaben sollte angeglichen werden."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Die ersten Zivilisationen gehen auf keine einzelne Erfindung zurück.",
+      "problem": "Das Schlusskapitel wiederholt sich: Die Kette von Veränderungen, die drei Erkenntnisse und der letzte Gedanke fassen dieselben Punkte drei Mal zusammen. Dazu kommt, dass die Unterkapitel „Was gilt als weitgehend gesichert?“ und „Was ist weiterhin umstritten?“ Gesagtes aus den Kapiteln davor noch einmal aufzählen."
+    },
+    {
+      "feld": "form",
+      "zitat": "Man findet unter anderem vielen Darstellungen.",
+      "problem": "Grammatikfehler: Es muss „viele Darstellungen“ heißen. Ein Einzelfall, sonst ist die Form sauber."
+    }
+  ],
+  "urteil": "Ein gut lesbarer Längsschnitt mit starker Kernthese, dessen Stil stellenweise nach Ansagen-Schema läuft und dessen Schluss sich zu oft wiederholt; das Lesen lohnt sich, vor allem wegen der Natufier und Göbekli Tepe.",
+  "datum": "2026-12-28",
+  "stand": "4d74ad32e008"
+}

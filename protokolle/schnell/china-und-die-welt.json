@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/china-und-die-welt.md",
+  "ton": 4,
+  "ton_grund": "Erzählt mit Menschen wie Zhang Qian, Zheng He und Macartney, die den Text tragen; in den Kapiteln zu Tribut, Seehandel und Verträgen wird er erklärender, der Ton ändert sich aber nicht grundlegend.",
+  "ton_zitat": "Die Briten fanden eine andere Ware, die China nicht wollte, aber kaufte: Opium aus Indien.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "das Reich sei wie ein altes, morsches Kriegsschiff",
+    "grund": "Macartneys Bild macht in einem Satz sichtbar, warum die Begegnung von 1793 für China kein Zufall war, und verbindet die Szene mit der Frage des Artikels."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "um Verbündete gegen die Xiongnu zu finden",
+      "problem": "Die Xiongnu werden nie als Steppenvolk erklärt; ohne Vorwissen bleibt offen, wer die Gegner waren und warum Verbündete nötig waren. Dasselbe gilt für Dschungaren, Ritenwesen und die Dynastien Song, Liao, Jin, Yuan, Ming und Qing, die nur genannt, nicht eingeordnet werden."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Unter den Song, die den Norden nicht halten konnten, zahlte der Hof an die Liao und später an die Jin jährlich Silber und Seide.",
+      "problem": "In diesem Kapitel folgen Song, Liao, Jin, Mongolen, Yuan, Ming und Marco Polo in kurzem Abstand aufeinander. Wer die Reihe nicht schon kennt, muss zurückblättern, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Von da an fragte man nicht mehr, ob China sich ändern müsse, sondern wie.",
+      "problem": "Die Formel „nicht ..., sondern“ kehrt im Text oft wieder („Das Reich lebte nicht nur vom Land“, „nicht nur Hochmut, sondern auch Sorgen“, „nicht aus Europa, sondern von einem Nachbarn“). Das wirkt wie ein Muster und nimmt den Sätzen ihre Wucht."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "1793 kniet ein Engländer, oder er kniet nicht.",
+      "problem": "Der Einstieg stellt die Frage, ob Macartney kniet, und beantwortet sie nicht. „Man einigt sich“ lässt offen, was geschah, und der Text kehrt später nicht dorthin zurück. Die Szene verliert dadurch ihren Schluss."
+    }
+  ],
+  "urteil": "Lohnt sich: eine starke Geschichte über zweieinhalb Jahrtausende mit klaren Szenen, deren Mitte allerdings dichter und trockener wird und deren Dynastien ohne Rahmen bleiben.",
+  "datum": "2026-12-28",
+  "stand": "7844c04be8e4"
+}

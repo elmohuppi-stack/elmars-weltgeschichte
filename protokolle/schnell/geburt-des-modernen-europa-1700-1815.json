@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/geburt-des-modernen-europa-1700-1815.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit szenischen Stellen (Lissabon, das Dorf, der Russlandfeldzug, die Bastille); die Kapitel über Herrscher, Staaten und Kriege reihen dagegen Namen und Daten, und der Ton bleibt über den ganzen Text gleich.",
+  "ton_zitat": "Friedrich II. nannte sich den ersten Diener seines Staates, korrespondierte mit Voltaire, schrieb Bücher und spielte Flöte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Hinter jeder Tasse gesüßten Tees standen Plantagen, auf denen Menschen unter der Peitsche arbeiteten.",
+    "grund": "Der Zuckerabschnitt zeigt an einem Alltagsgegenstand, wie Europas Wohlstand auf Sklaverei beruhte, und lässt den Leser die Verbindung selbst ziehen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Europa erlebte, dass Vernunft an den Grenzen der Macht endete.",
+      "problem": "Der Satz ist ein Merksatz am Ende eines Absatzes. Solche Schlusssätze stehen in vielen Abschnitten (etwa auch: „Solche Zeugnisse zeigen, was Strategiebücher nicht zeigen.“). Der Text wirkt dadurch belehrend, und die Schlusspointe nutzt sich ab."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "1756 begann ein Krieg, den Winston Churchill später den ersten Weltkrieg nannte.",
+      "problem": "Das Kapitel springt nach dem Sklavenhandel bis 1807 zurück in den Siebenjährigen Krieg. Die Zeitlinie, die der Text sonst einhält, ist dort kurz unterbrochen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Er regierte mit Gesetzen und Plebisziten, aber auch mit Zensur und Geheimpolizei.",
+      "problem": "„Plebiszit“ wird nicht erklärt. Ohne Vorwissen bleibt unklar, dass es sich um Abstimmungen des Volkes über die Herrschaft handelt."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Religionstoleranz für Protestanten, Aufhebung vieler Klöster, Ende der persönlichen Leibeigenschaft, Deutsch als Amtssprache.",
+      "problem": "Im Abschnitt über die Herrscher folgen Maria Theresia, Joseph II., Katharina II. und Friedrich II. mit Reformen, Widerständen und Aufständen dicht aufeinander. Man muss zurückblättern, wer was wollte."
+    }
+  ],
+  "urteil": "Ja, der Artikel ist ein dichter, gut belegter Überblick, der Alltag, Ideen und Krieg verbindet; die Zeitsprünge im Mittelteil und die Merksätze am Ende vieler Absätze kosten etwas davon.",
+  "datum": "2026-12-28",
+  "stand": "2a436aefd830"
+}

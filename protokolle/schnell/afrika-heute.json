@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/afrika-heute.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit Szenen in Nairobi und Gallabat und schließt mit einer Antwort auf die Leitfrage; dazwischen überwiegt in den Länderabschnitten der erklärende Bericht mit Jahreszahlen, der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Die Zahl der Vertriebenen auf dem Kontinent ist so hoch wie nie.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine Marktfrau in Nairobi hält ein einfaches Telefon in der Hand.",
+    "grund": "Der Einstieg zeigt eine konkrete Szene aus dem Alltag, und die Leitfrage kehrt am Ende zurück, sodass der Text einen Bogen hat."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im Juni 2026 gewann die Regierungspartei die Wahl mit großer Mehrheit, und seit September 2026 wird wieder gekämpft.",
+      "problem": "In den Länderabschnitten der Acht Wege folgen Wahlen, Kriege, Schulden und Namen dicht aufeinander; man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Im Sudan kämpfen seit April 2023 die Armee und die Miliz RSF um die Macht.",
+      "problem": "Die Abkürzung RSF wird nirgends erklärt, ebenso wenig der Begriff Oba im Abschnitt über die Benin-Bronzen; ohne Vorwissen bleibt dort ein Teil unklar."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ein Vorbild ohne Vorbehalt ist es nicht.",
+      "problem": "Der Satz steht fast wortgleich in der Antwort auf die Frage nach Ruanda und am Ende des Ruanda-Abschnitts; die Merksatz-Form am Absatzende wiederholt sich auch bei Nigeria, Kenia und den Schlussabsätzen und wirkt gleichförmig."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, die Reihe hat starke Szenen am Anfang und Schluss und eine klare Leitfrage; die Länderabschnitte und der Kriegsteil sind dagegen dichter, mit vielen Namen und Jahreszahlen, und verlangen mehr Aufmerksamkeit.",
+  "datum": "2026-12-28",
+  "stand": "8c9b300f9915"
+}

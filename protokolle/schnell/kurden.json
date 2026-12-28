@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/kurden.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg in Halabja, danach überwiegend Bericht und Erklärung, in dem Menschen meist nur als Namen auftauchen; der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Sprache war deshalb immer auch Politik.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Dann roch die Luft nach Äpfeln und Zwiebeln, so berichten Überlebende.",
+    "grund": "Der Einstieg setzt eine konkrete Szene in Halabja und führt mit einem Sinneseindruck ohne Vorrede in das Thema ein."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Zwei Parteien, die KDP der Familie Barzani und die PUK, stritten und kämpften in den 1990er Jahren gegeneinander.",
+      "problem": "KDP und PUK werden nicht erklärt, ebenso wenig die Anfal-Kampagne, die Safawiden oder die Sprachgruppen Zazaki und Gorani. Ohne Vorwissen bleiben hier Namen stehen, die man nicht einordnen kann."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "mit Hilfe des Schahs und der USA, die ihn 1975 fallen ließen, als Iran und Irak sich einigten",
+      "problem": "Der Abschnitt Iran und Irak drängt Mahabad, Barzani, Anfal, Golfkrieg, Schutzzone, KDP, PUK, Referendum und Kirkuk in zwei Absätze. Man muss oft zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Äußere Mächte unterstützten sie, wenn es nützte, und ließen sie dann fallen, 1975, 2017, 2019 und 2026.",
+      "problem": "2019 wird in der Liste genannt, im Text aber nie erzählt. Der Leser erfährt nicht, was 2019 geschah, und die Aufzählung bleibt an dieser Stelle leer."
+    },
+    {
+      "feld": "form",
+      "zitat": "SDF und Verwaltung gehen in den syrischen Staat über.",
+      "problem": "Die Station im Kopf stellt die Eingliederung als vollzogen dar. Der Text sagt nur, sie sei vereinbart worden und wie viel Eigenständigkeit bleibe, sei offen. Kopf und Text passen hier nicht genau zusammen."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, eine dicht erzählte und gut geordnete Geschichte mit starkem Einstieg; Lücken bei Begriffen, bei 2019 und in den Iran-und-Irak-Absätzen bremsen das Lesen.",
+  "datum": "2026-12-28",
+  "stand": "1527dd96b281"
+}

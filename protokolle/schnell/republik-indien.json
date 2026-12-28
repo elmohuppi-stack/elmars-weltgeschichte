@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/republik-indien.md",
+  "ton": 4,
+  "ton_grund": "Die Eröffnung mit der Wahl von 1951 und die Szenen aus dem Notstand und um Mayawati tragen Menschen und Konflikte; in den Kapiteln über Nachbarn und Hindutva wird der Text vorübergehend zum Bericht mit Jahreszahlen.",
+  "ton_zitat": "Sie ließ Parks mit Statuen Ambedkars und ihrer selbst errichten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Beamte reisten mit Elefanten, Booten und zu Fuß in entlegene Dörfer.",
+    "grund": "Ein konkretes Bild am Anfang, das den Leser sofort in die Wahl von 1951 hineinzieht und zugleich zeigt, wie aufwendig die Demokratie damals war."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Damit endete die Zeit, in der der Kongress fast selbstverständlich regierte.",
+      "problem": "Der Kongress wird nie erklärt, weder als Partei noch als die Kongresspartei, die fast die ganze Zeit nach 1947 regierte. Auch Ambedkar erscheint ohne Vornamen und ohne Einordnung, und „Dalit“ bleibt unerklärt. Ein Leser ohne Vorwissen verliert hier den Faden."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das Neue hebt das Alte nicht einfach auf.",
+      "problem": "Mehrere Absätze enden mit einem Merksatz, der die Lehre ausspricht, die der Absatz schon gezeigt hat, etwa „Die Vielfalt ist also kein Selbstläufer.“ oder „Die Teilung ist in diesem Sinn nie ganz zu Ende gegangen.“ Das wirkt belehrend, und der Schluss tut es am Ende noch einmal."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "2014 gewann die BJP unter Modi die absolute Mehrheit, 2019 erneut.",
+      "problem": "Im Kapitel Hindutva reihen sich Jahreszahlen, Ereignisse und Namen (1923, 1925, 1992, 2002, 2014, 2019, 2024 zweimal, 2026) in kurzer Folge. Man muss beim Lesen zurückblättern, um zu sehen, welche Partei wann was war."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich: Die Eröffnung zieht hinein, und der Schluss fragt ehrlich nach dem Heute; das Kapitel über Hindutva verlangt Geduld, und ohne Vorwissen fehlen einige Begriffe.",
+  "datum": "2026-12-28",
+  "stand": "620271f57831"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/england-bilanz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit szenischem Einstieg (Voltaire an der Börse) und einzelnen Menschen wie Arkwright und Equiano; der Ton bleibt abwägend bis zum Schluss und wird nicht spannender.",
+  "ton_zitat": "Das Meer half jedem, der schon stark genug war, es zu nutzen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Frage lautet darum genauer: Warum hörte das Wachstum hier nicht auf, als es in den Niederlanden stockte?",
+    "grund": "Der Vergleich mit den Niederlanden schärft die Leitfrage, und alle folgenden Kapitel arbeiten an dieser engeren Frage weiter."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Stephan Heblich, Stephen Redding und Hans-Joachim Voth verfolgten, wohin das Geld der Sklavenhalter floss.",
+      "problem": "Im Kapitel „Jenseits des Atlantiks“ folgen in kurzer Folge zehn Forscher mit Thesen und Zahlen aufeinander; wer die Positionen behalten will, muss mehrmals zurücklesen. Zwei oder drei davon würden für den Absatz reichen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das hat für die Frage Folgen.",
+      "problem": "Überleitungen wie „Das hat …“, „Das zeigt …“, „Das ist …“ und Merksätze am Absatzende kehren oft wieder und machen die Gedankenführung vorhersehbar."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Im August 1726 kam ein Franzose in London an, der zu Hause im Gefängnis gesessen hatte.",
+      "problem": "Verdacht: Die Datierung und die Dauer des Englandaufenthalts (etwa drei Jahre) passen nach meiner Kenntnis nicht genau zu Voltaires Biografie, die von etwa 1726 bis 1728 reicht. Vor der Veröffentlichung gegen die Quelle prüfen."
+    }
+  ],
+  "urteil": "Lesenswert und gut gebaut; die Abwägung trägt bis zum Schluss, doch die Zahlen- und Namenabschnitte verlangen stellenweise Zurücklesen.",
+  "datum": "2026-12-28",
+  "stand": "fb0c8f7dcc72"
+}

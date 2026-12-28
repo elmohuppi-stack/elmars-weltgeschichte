@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/zionismus-und-staatsgruendung.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text von der Ouvertüre bis zum Schluss; in den Mittelteilen (Unter britischer Herrschaft, Der Teilungsplan) wird der Ton stellenweise sachlicher und rückt in Richtung Erklärung.",
+  "ton_zitat": "Die Briten fingen die meisten ab und hielten sie in Lagern auf Zypern fest.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Fakten der einzelnen Orte sind oft gut belegt, die Gesamtdeutung bleibt umstritten.",
+    "grund": "Der Artikel trennt sichere Fakten, Deutungen und umstrittene Gesamtbilder und lässt beide Erzählungen gelten, ohne ein falsches Gleichgewicht zu erfinden."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das Verhältnis war zunächst nicht nur feindlich.",
+      "problem": "Die Formel „nicht nur … sondern“ und ähnliche Gegenüberstellungen wiederholen sich in den Kapiteln; das fällt auf, weil der Text sonst eigene Sätze hat."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Die Sehnsucht, die der Zionismus in Politik verwandelte, war alt. Der Staat war neu.",
+      "problem": "Der Schlussabschnitt „Was man mitnehmen kann“ fasst vor allem zusammen und setzt Merksätze; die letzte Pointe hätte aus dem Verlauf kommen können."
+    }
+  ],
+  "urteil": "Lohnenswert: eine dichte, ausgewogene Erzählung mit starken Szenen am Anfang und Ende, deren Mittelteile etwas trockener und stellenweise nach Merksätzen klingen.",
+  "datum": "2026-12-28",
+  "stand": "cc41faee8828"
+}

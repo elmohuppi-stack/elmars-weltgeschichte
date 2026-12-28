@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/deutschland-einheit-und-freiheit.md",
+  "ton": 3,
+  "ton_grund": "Szenen stehen am Anfang (Hambach, Versailles), bei den Barrikaden und in den Kapiteln über Weber und Köpenick; dazwischen überwiegen erklärende Zusammenhänge, und dieser Wechsel bleibt bis zum Schluss gleich.",
+  "ton_zitat": "Dann regierte er vier Jahre ohne bewilligten Haushalt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Keine vierzig Jahre später, am 18. Januar 1871, stehen in einem anderen Schloss andere Menschen.",
+    "grund": "Die beiden Szenen von Hambach und Versailles stellen die Leitfrage schon im Einstieg, und der Leser will wissen, wie man von der einen zur anderen kommt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "War das Verrat an der Freiheit? Oder die kluge Einsicht, dass Einheit zuerst komme und Freiheit folgen werde?",
+      "problem": "Rhetorische Fragen kehren in fast jedem Kapitel wieder („War das eine schlechte Ordnung?“, „War das Fürsorge oder Bestechung?“, „War das eine Verfassung mit Zukunft?“). Sie wirken nach einigen Kapiteln wie ein Griff, der die Antwort schon vorwegnimmt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Auch das gehört in jede Bilanz des Kaiserreichs.",
+      "problem": "Am Ende mehrerer Abschnitte steht ein Merksatz nach demselben Muster („Auch das gehört zur deutschen Geschichte“, „Auch das gehört in jede Bilanz“). Die Wiederholung macht den Text formelhaft."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Wer im Vormärz politisch lernen wollte, konnte es in Karlsruhe oder Stuttgart eher als in Berlin oder Wien.",
+      "problem": "Der Begriff Vormärz wird nirgends erklärt, ebenso wenig Restauration, Landwehr und Demagogen. Ein Leser ohne Vorwissen muss hier raten; die Erklärung könnte in einem Satz stehen."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Um Schleswig geriet das Parlament in Streit mit Dänemark und erlebte, dass es keine eigene Armee besaß, sondern auf Preußen angewiesen war.",
+      "problem": "Der Absatz über die Nationalversammlung bringt in kurzer Folge Posen, Schleswig, Wien, Blum, die Reichsverfassung und Rastatt. Man muss sich mehrere Ereignisse gleichzeitig merken, bevor der Faden wieder aufgenommen wird."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: Ja, der Text zieht mit zwei Szenen hinein und beantwortet seine Leitfrage ehrlich mit Für und Wider; er wird aber an einigen Stellen durch rhetorische Fragen, Merksätze und unerklärte Fachbegriffe gebremst. Zusätzlich zeigt die Bildunterschrift zur Kaiserproklamation einen kaputten Quellenlink als Rohtext (Formfehler).",
+  "datum": "2026-12-28",
+  "stand": "4232e78dddaa"
+}

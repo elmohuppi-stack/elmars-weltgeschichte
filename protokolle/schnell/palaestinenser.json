@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/palaestinenser.md",
+  "ton": 4,
+  "ton_grund": "Ein szenischer Einstieg mit dem Schlüssel trägt den Text, die Kapitel zu Mandat, Oslo und Spaltung werden dagegen streckenweise zur Chronik, und das Ende kehrt zur Erzählung zurück.",
+  "ton_zitat": "Arafat und Jitzchak Rabin reichten sich in Washington die Hand.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "In vielen palästinensischen Familien hängt ein alter Schlüssel an der Wand oder liegt in einer Schublade.",
+    "grund": "Ein konkretes Bild führt in das Thema ein und kehrt am Ende wieder, sodass der Text einen Bogen hat."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1993 schlossen Israel und die PLO in Oslo ein Abkommen: gegenseitige Anerkennung, eine Palästinensische Autonomiebehörde, offene Endstatusfragen.",
+      "problem": "Im Absatz zu Oslo folgen Rabin-Mord, Hamas-Anschläge, Siedlungsbau, Camp David und die zweite Intifada in wenigen Sätzen aufeinander. Man muss zurücklesen, um Ursache und Folge zu trennen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Sicher ist: Auch ohne Staat wurde aus der Bevölkerung eines Landes ein Volk.",
+      "problem": "Der Schlusssatz ist ein Merksatz nach dem Muster, das am Ende fast jedes Kapitels steht. Das wirkt auffällig und nimmt dem Schluss etwas von seiner Wucht."
+    }
+  ],
+  "urteil": "Lohnt sich: ein klar aufgebauter, ausgewogener Text mit starkem Einstieg, dessen dichte Mittelkapitel zum Mitdenken zwingen.",
+  "datum": "2026-12-28",
+  "stand": "c3fdd8e39375"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/antike/christentum-reichsreligion.md",
+  "ton": 4,
+  "ton_grund": "Erzählung mit Substanz: Zettel, Lyon, Konstantins Sieg, Nicäa und Julian tragen den Text; Kanon- und Gründe-Kapitel werden sachlicher, bleiben aber lesbar.",
+  "ton_zitat": "Der Streit blieb nicht unter Gelehrten. Er ging auf die Straße, mit Spottliedern und Schlägereien.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Frau nimmt den Zettel und geht nach Hause.",
+    "grund": "Der Einstieg zeigt einen Menschen und ein Dokument, das den ganzen Bogen vorwegnimmt; der Schluss greift es wieder auf und macht daraus das Ergebnis."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Von ihnen handelt der sechste Teil.",
+      "problem": "Der Text verspricht einen späteren Teil über die Wüstenmönche, nennt weder Titel noch Link, und der Artikel behandelt sie selbst nur in einem Satz. Ein Leser ohne die Reihe weiß nicht, wohin er gehen soll."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Vieles wurde nicht ausgerottet, sondern überformt",
+      "problem": "Die Formel „nicht … sondern“ kehrt im Text mehrfach wieder (auch bei „nicht nur … sie erklären“ und „Stattdessen spaltete sie“). Jedes Mal wirkt sie wie eine gesetzte Pointe, und die Wirkung nutzt sich ab."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Formel sollte versöhnen. Stattdessen spaltete sie.",
+      "problem": "Kurzer Gegensatz als Abschluss eines Absatzes; zusammen mit den anderen Kontrastsätzen gerät er zum Muster, das der Text nicht braucht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine gut erzählte und fair gewichtete Religionsgeschichte, deren Schwächen in Stil und Verweisen liegen, nicht im Inhalt.",
+  "datum": "2026-12-28",
+  "stand": "8dd1a6a3d8ea"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/antike/geburt-europas-300-800.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text, und Fakten kommen dort, wo die Geschichte sie braucht; in den Kapiteln zu Kirche und Wirtschaft wird der Ton sachlicher, kippt aber nicht in die Aufzählung.",
+  "ton_zitat": "Die Bekehrung war selten ein einzelner Augenblick der Erleuchtung.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Im April des Jahres 643 bekommen zwei Beamte der ägyptischen Stadt Herakleopolis, Christophoros und Theodorakios, eine Quittung.",
+    "grund": "Der Text beginnt mit einem konkreten Dokument, an dem die Leitfrage sichtbar wird, bevor die Geschichte in die großen Linien geht; die Quittung trägt den ganzen Artikel."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Keiner von ihnen wollte Europa bauen.",
+      "problem": "Am Ende vieler Absätze steht eine kurze Pointe, etwa „Auf Latein ging es.“ oder „Vorerst hatte Konstantinopel ganz andere Sorgen.“. Einzeln wirken sie gut, in Serie werden sie zum Muster und nehmen dem Text das Nachklingen, das er sich sonst erarbeitet."
+    },
+    {
+      "feld": "form",
+      "zitat": "Er teilte die Herrschaft unter vier Kaiser auf",
+      "problem": "Kasusfehler: Nach „unter“ mit Dativ muss es „unter vier Kaisern“ heißen. Fällt beim Vorlesen auf."
+    },
+    {
+      "feld": "form",
+      "zitat": "Auch geboren ist ein irreführendes Wort, wenn man dabei an einen Tag denkt.",
+      "problem": "Das Wort „geboren“ steht ohne Anführungszeichen als Subjekt. Der Satz stolpert, weil man zuerst nicht erkennt, dass hier nur ein Wort gemeint ist."
+    }
+  ],
+  "urteil": "Ja, ein lohnender, gut erzählter Überblick, dessen Stärke die offen benannten Streitfragen sind; die Merksätze und der Kasusfehler kosten etwas Glanz, aber nichts Wesentliches.",
+  "datum": "2026-12-28",
+  "stand": "2254efff93b9"
+}

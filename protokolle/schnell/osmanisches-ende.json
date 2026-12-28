@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/osmanisches-ende.md",
+  "ton": 4,
+  "ton_grund": "Ein szenischer Einstieg mit Menschen und Konflikten trägt den Text; die Abschnitte zu Sieger und Besiegten wechseln stellenweise in den Erklärungston, bleiben aber bei Personen.",
+  "ton_zitat": "Das Reich war nicht so schwach, wie seine Gegner gedacht hatten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Abend des 24. April 1915 klopfte die Polizei in Istanbul an Türen.",
+    "grund": "Ein konkreter Moment mit Datum und Ort führt in das Thema, und die Schlusssätze greifen die Leitfrage wieder auf."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im Juli schlug die französische Armee Faisals kleines Heer bei Maysalun.",
+      "problem": "Im Abschnitt Der Sieger und die Besiegten folgen in wenigen Absätzen Waffenstillstand, Pariser Verhandlungen, King-Crane-Kommission, Damaskus, San Remo, Maysalun, Irak und Sèvres aufeinander. Man muss mehrfach zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "half bei Überfällen auf die Hedschasbahn und wurde später zur Legende",
+      "problem": "Hedschasbahn, Mudros und Hatay (1939) werden nicht erklärt. Die Sätze bleiben verständlich, aber Leser ohne Vorwissen müssen raten."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Sieben Jahre später war das Reich, das einmal von Ungarn bis zum Jemen reichte, von der Landkarte verschwunden.",
+      "problem": "Verdacht: Sieben Jahre nach 1915 ist 1922, doch der Text nennt die Abschaffung des Sultanats im November 1922 und Lausanne erst 1923. Die Formulierung sollte genauer sein."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, der Einstieg und die Menschen tragen den Text; die Mitte ist dicht gepackt und an einzelnen Stellen erklärungsbedürftig.",
+  "datum": "2026-12-28",
+  "stand": "3cc8db6d6eac"
+}

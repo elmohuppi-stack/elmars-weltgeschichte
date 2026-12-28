@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/ursprung-der-sprache.md",
+  "ton": 3,
+  "ton_grund": "Eine Szene aus Managua eröffnet den Text und taucht später in Einzelbildern wieder auf; der Mittelteil ist überwiegend Erklärung und Abwägung, mit eingeschobenen Anekdoten wie Herodot und Friedrich II.",
+  "ton_zitat": "Die Zahlen sind klein, aber sie zeigen die Richtung.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Niemand hatte diese Sprache entworfen. Kein Kind hatte sich vorgenommen, Regeln aufzustellen.",
+    "grund": "Die Eröffnungsszene wird zur Frage des Textes: Ein Befund aus Managua trägt das ganze Stück, und die These steht unaufdringlich im Text."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Ein Team um den Sprachforscher Shigeru Miyagawa hat 2025 fünfzehn genetische Studien zur ältesten Trennung zusammengestellt",
+      "problem": "Im Abschnitt „Wann begann es“ folgen Zahlen und Jahre fast satzweise aufeinander (50.000 bis 210.000, 135.000, 2017 mit 350.000 bis 260.000, 2023 mit 120.000 bis 135.000). Man muss mehrmals zurückblättern, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Man muss sich diese Lage vorstellen.",
+      "problem": "Ansagen wie „Man muss sich vorstellen“ und „Vorweg eine Warnung“ stehen neben Merksätzen am Absatzende („Der Satz stimmt nur halb“, „mehr nicht“). Das wiederholt sich oft genug, dass es als Muster auffällt, ohne den Text zu verderben."
+    },
+    {
+      "feld": "form",
+      "zitat": "Aus der ersten Aufspaltung heutiger Menschengruppen schließt ein Forscherteam, dass die Sprachfähigkeit damals schon da war.",
+      "problem": "Die Metadaten passen nicht ganz zum Text: Die Station „Eine Grenze aus den Genen“ hat jahr -133000, aber wann „vor etwa 135.000 Jahren“; „Hararis Umbruch“ hat jahr -68000 bei wann „vor etwa 70.000 Jahren“. Die Frage „Gab es eine kognitive Revolution?“ nennt 70.000, der Text 70.000 bis 30.000."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein gut gebauter Längsschnitt, der Gesichertes, Vermutetes und Umstrittenes sauber trennt; die Zahlenketten im Datierungsabschnitt und die Metadaten brauchen Nacharbeit.",
+  "datum": "2026-12-28",
+  "stand": "5474783a44ef"
+}

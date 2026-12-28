@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/geschichte-des-rechnens.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit eingestreuten Szenen (Kaufmann, Speicherverwalter, Friseure, ENIAC-Programmiererinnen); der Ton bleibt von Anfang bis Ende gleich, ohne echte Spannung über die Abschnitte hinweg.",
+  "ton_zitat": "Damit ließ sich das Brett auf Papier übertragen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "So ist das alte Problem des Speicherverwalters gelöst: Addieren kostet nichts mehr.",
+    "grund": "Die Figur vom Anfang kehrt am Ende zurück und trägt den Bogen vom Steinchen bis zum Telefon. Der Schluss fasst nicht nur zusammen, sondern stellt eine neue Frage."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Noch bis in die 1960er Jahre ratterten in Büros mechanische Vierspeziesmaschinen, die man kurbelte.",
+      "problem": "„Vierspezies“ (die vier Grundrechenarten) wird nicht erklärt. Ohne Vorwissen bleibt unklar, was diese Maschinen konnten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die neuen Ziffern setzten sich langsam durch.",
+      "problem": "Die Zwischenüberschrift „Abakisten gegen Algoristen“ nennt zwei Lager, die der Text nie erklärt. Wer sie nicht kennt, versteht den Abschnitt nur halb."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Besonders schwer war die geografische Länge.",
+      "problem": "Der Abschnitt „Rechnen auf See und am Himmel“ spielt im 18. Jahrhundert, steht aber vor Schickards Rechenuhr von 1623. Die Zeit springt zurück, und der Leser muss neu einordnen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Schon damals wusste man, dass Rechnen Kontrolle braucht.",
+      "problem": "Merksatz am Ende eines Absatzes, der den Gedanken schon ausgeführt hat. Dasselbe Muster kehrt bei „Gerade das zwang zum Überschlagen.“ wieder und stört den Lesefluss, wenn es sich häuft."
+    }
+  ],
+  "urteil": "Ja, eine klare und gut lesbare Geschichte vom Rechenbrett bis zum Chip; die Schwächen sind wenige unerklärte Fachwörter, ein Zeitsprung in der Mitte und einige Merksätze am Absatzende.",
+  "datum": "2026-12-28",
+  "stand": "108ce7bb0e9c"
+}

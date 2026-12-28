@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/antike/mesopotamien-staedte.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Kushim, Puabi, Sargon und Ur-Namma tragen den Text; in der Mitte wird er stellenweise erklärend und diskutiert die Deutungen, bleibt aber am Stoff und fällt nicht in Aufzählung.",
+  "ton_zitat": "Wer aber war der Mann vor der Göttin?",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er war kein König und kein Held. Er führte Buch.",
+    "grund": "Der Einstieg mit Kushim und seiner Gerstetafel stellt eine konkrete Person vor und macht die Frage nach den Anfängen der Schrift sofort greifbar."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Es hielt ungefähr anderthalb Jahrhunderte.",
+      "problem": "Die Fragen-Antwort sagt, das Reich von Akkad habe etwa anderthalb Jahrhunderte gehalten. Die Stationen datieren den Beginn auf etwa 2334 und das Ende auf etwa 2150 v. Chr., also gut 180 Jahre. Das ist ein Widerspruch innerhalb des Artikels, auch wenn „ungefähr“ ihn abfedert."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Über den Golf fuhren Boote nach Dilmun, meist mit dem heutigen Bahrain gleichgesetzt, nach Magan",
+      "problem": "Im Abschnitt „Boote bis zum Indus“ folgen Handelspartner, Regionen und Waren dicht aufeinander: Dilmun, Magan, Meluhha, Iran, Anatolien, Afghanistan, Ur. Man muss beim Lesen oft zurückblättern, um zu behalten, wer was geliefert hat."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Jeder dieser Schritte machte den nächsten leichter.",
+      "problem": "Ein Merksatz am Ende des Schlussabschnitts, der die Pointe ausspricht, die der Text schon gezeigt hat. Solche Sätze stehen auch am Ende mehrerer anderer Absätze, etwa bei „Man riss nicht fort, man baute darauf“ oder „Die Bewässerung half dem Staat, sie erschuf ihn nicht allein.“ Der Text wirkt dadurch etwas belehrend."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Die Tafel hält eine sehr große Menge Gerste fest, weit über hunderttausend Liter",
+      "problem": "Verdacht, nicht geprüft: Die Mengenangabe der Kushim-Tafel wirkt mir zu hoch. Nach meiner Erinnerung nennt die Tafel eine deutlich kleinere Menge. Die Prüfpunkte am Ende vermerken nur, dass die Menge gerundet ist."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich: Kushim, Puabi, Sargon und der Fluch über Akkad tragen den Text, die Namenreihen im Mittelteil verlangen Aufmerksamkeit, und zwei Zahlen sind zu prüfen.",
+  "datum": "2026-12-28",
+  "stand": "d103e306fc01"
+}

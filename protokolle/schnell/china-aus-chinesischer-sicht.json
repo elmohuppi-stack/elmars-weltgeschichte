@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/china-aus-chinesischer-sicht.md",
+  "ton": 4,
+  "ton_grund": "Die persönliche Briefstimme mit Großmutter, Tante, Vater und Tochter trägt den Text durchgehend, die Kapitel zu Mandat und Gewaltenteilung sind dagegen stärker Erklärung, und der Ton wird bei Opiumkrieg und Großem Sprung spürbar schwerer.",
+  "ton_zitat": "Deshalb ist Unordnung für uns das schlimmste Wort der Politik.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ich bin nicht der Anfang von irgendetwas. Ich stehe in einer Reihe.",
+    "grund": "Der Erzähler begründet seine Sicht aus Herkunft und Familie: Das Gedicht, die Schriftzeichen, das Grab der Ahnen und die Großmutter verbinden Argument und Erinnerung, so dass die fremde Position von innen verständlich wird."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1895 besiegte uns Japan und nahm Taiwan. 1900 zogen acht Mächte in Peking ein.",
+      "problem": "Der Absatz zum Jahrhundert der Demütigung reiht in kurzer Folge Kriege, Plünderungen und Besatzungen aneinander; Nanjing steht als letzter Schlag in einer Liste, und man muss zurücklesen, um die Stationen auseinanderzuhalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Impfungen und Barfußärzte erreichten die Dörfer",
+      "problem": "„Barfußärzte“ wird nirgends erklärt; ein Leser ohne Vorwissen kann sich darunter nichts vorstellen, obwohl der Satz eine Stärke der Mao-Zeit belegen soll."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Sie werden sagen, in einem Land ohne freie Rede antworte man vorsichtig.",
+      "problem": "„Sie werden sagen“ kehrt in fast jedem Argumentabschnitt als Einwand-Formel wieder, dazu „Sehen Sie“, „Verstehen Sie“ und „Ich bin ehrlich mit Ihnen“; das gibt dem Brief einen festen Takt, der nach einigen Kapiteln vorhersehbar wird."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Chen Ming ist eine mögliche Stimme unter vielen.",
+      "problem": "Der Brief endet mit Unterschrift und Einladung „Kommen Sie nach Chengdu“, danach folgt der Anhang „Was dieser Brief auslässt“ in der Außenperspektive. Die vorab angekündigte Gegenstimme ist gewollt, aber der Anhang liest sich wie ein zweiter Text und schwächt den Briefschluss."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, es ist eine der stärksten Stimmen der Reihe, weil die Briefform echte Fragen trägt; Dichte in der Opiumkrieg-Passage und der angehängte Schluss kosten etwas, nicht viel.",
+  "datum": "2026-12-28",
+  "stand": "cacdbd671d06"
+}

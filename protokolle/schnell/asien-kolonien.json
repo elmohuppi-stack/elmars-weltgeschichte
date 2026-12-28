@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/asien-kolonien.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit einem szenischen Einstieg in Malakka und einzelnen Szenen wie Banda, Plassey und Lin Zexu; die Abschnitte bleiben überwiegend erklärend, der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Der Beamte Lin Zexu ließ 1839 große Mengen Opium in Kanton vernichten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Und doch wird von hier an kein Jahrhundert vergehen, ohne dass Europäer irgendwo in Asien einen Hafen, eine Insel oder ein Land nehmen.",
+    "grund": "Der Einstieg setzt eine konkrete Szene und spannt in einem Satz den Bogen über vier Jahrhunderte, ohne Vorwissen vorauszusetzen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Vietnam kämpften Gelehrte und Bauern gegen Frankreich, in Burma nach der Eroberung weiter in den Dörfern.",
+      "problem": "Der Abschnitt Widerstand reiht Java, Indien, Vietnam, Burma und die Philippinen in einen Zug. Vietnam und Burma bleiben ohne Namen und Ereignis, und ohne Vorwissen merkt man sich wenig davon."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Fürsten behielten ihre Höfe und gehorchten einem Residenten.",
+      "problem": "Das Amt des Residenten wird nicht erklärt; ohne Vorwissen bleibt offen, wer er war und welche Macht er hatte. Ähnlich ungeklärt bleiben die Manila-Galeonen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Womit sollte Europa bezahlen?",
+      "problem": "Rhetorische Fragen eröffnen mehrere Abschnitte („Wie kam es dazu?“, „Was änderte sich zwischen 1750 und 1850?“), und mehrere Absätze enden mit einem Merksatz wie „Sicher ist, wer entschied und wer die Kosten trug.“ Das wirkt bald wie ein wiederkehrendes Muster."
+    }
+  ],
+  "urteil": "Ja, ein klarer und gut gebauter Überblick mit starkem Einstieg; die Mitte wird dichter und stellenweise mit Namen überladen, und die Merksätze am Absatzende nutzen sich ab.",
+  "datum": "2026-12-28",
+  "stand": "1cad60266b92"
+}

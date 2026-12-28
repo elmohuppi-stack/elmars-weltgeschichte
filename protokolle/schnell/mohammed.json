@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/mittelalter/mohammed.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt szenisch mit der Flucht aus Mekka und bleibt in Höhle, Auszug und der Umar-Episode erzählerisch; Quellenkapitel und Deutungsabsätze kühlen ihn ab, ohne ihn kippen zu lassen.",
+  "ton_zitat": "Für stolze Männer, die vor keinem Stammesfürsten das Knie beugten, war das eine Zumutung, und gerade darin lag der Sinn.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Vieles, was nach nüchterner Nachricht klingt, ist in Wahrheit Deutung.",
+    "grund": "Der Text sagt offen, wo die Quellen erzählen statt berichten, und trennt so Gesichertes von Überliefertem, ohne deshalb die Erzählung abzubrechen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das rechtfertigt keine Gewalt, erklärt aber die Verletzung.",
+      "problem": "Am Ende vieler Absätze steht eine Merksatz-Formel aus Satz und „aber“-Gegensatz (ähnlich „Das erklärt es, macht es aber nicht harmlos.“). Beim dritten oder vierten Mal wirkt sie wie ein Muster und nimmt dem Absatzschluss die Wucht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Man sollte sich das nicht als Staat mit Verwaltung vorstellen.",
+      "problem": "Das Muster „Es war kein X, es war ein Y“ kehrt im Kapitel über Arabien unter einem Vertrag und an anderen Stellen wieder. Die Abgrenzung ist richtig, klingt aber bei jeder Wiederholung nach Ansage."
+    },
+    {
+      "feld": "form",
+      "zitat": "das fast ganz Arabien umfasst",
+      "problem": "Die Zusammenfassung spricht von „fast ganz Arabien“, der Entwurf von „den größten Teil Arabiens“. Das ist eine kleine Abweichung im Anspruch, die man angleichen könnte."
+    }
+  ],
+  "urteil": "Lohnt sich: ein quellenkritisch sauber erzählter Text mit starken Szenen; die Schwäche sind wiederkehrende Merksatz-Formeln am Absatzende und ein Muster, das sich wiederholt.",
+  "datum": "2026-12-28",
+  "stand": "671bfd4b6174"
+}

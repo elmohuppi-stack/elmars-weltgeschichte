@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/komintern.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Szenen am Anfang, im Hotel Lux und beim Pakt; die Menschen tragen die Abschnitte, aber viele Kapitel entwickeln nur Zusammenhänge, und der Ton bleibt von Anfang bis Ende gleich.",
+  "ton_zitat": "In Frankreich ging die Mehrheit der Sozialisten 1920 in die neue Kommunistische Partei.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er hatte in Paris erlebt, dass Sozialisten von Freiheit sprachen und die Kolonien vergaßen.",
+    "grund": "Ein Mensch, eine konkrete Erfahrung und daraus die Erklärung, warum Ho Chi Minh zur Komintern kam, ohne belehrenden Ton."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Sie zeigen auch Menschen, die vor Ort aus eigenen Gründen kämpften, für Streikende, für Kolonisierte, gegen Hitler. Beides gehört zu dieser Geschichte.",
+      "problem": "Der Schluss setzt auf eine Dreierreihung und einen Merksatz, der im Text schon mehrfach vorkommt (Beides geschah, oft mit denselben Menschen). Das Muster wirkt routiniert und nimmt dem Schluss etwas von seiner Schärfe."
+    }
+  ],
+  "urteil": "Ja, lesenswert: klare Geschichte mit starken Personen und einem sauberen Faden; die Schlusskadenzen sind etwas glatt.",
+  "datum": "2026-12-28",
+  "stand": "a88edc5cfc89"
+}

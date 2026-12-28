@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/russland-und-der-westen.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit Baker und Gorbatschow, danach überwiegend abwägende Erklärung der drei Lesarten; der Ton bleibt im Verlauf gleich, nur die Anekdoten werden seltener.",
+  "ton_zitat": "Wer selbst Regeln bricht, verliert die Autorität, sie anderen vorzuhalten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Dieser Satz hat drei Jahrzehnte später eine Karriere gemacht, die niemand am Tisch ahnte.",
+    "grund": "Der Einstieg verbindet eine konkrete Szene mit der Leitfrage des Artikels und macht neugierig, ohne zu übertreiben."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Der Kosovo-Krieg 1999 wurde ohne Mandat des Sicherheitsrats geführt und brachte Russland in eine Lage, in der sein Veto nichts wert war.",
+      "problem": "Im Abschnitt „Die Fehler des Westens im Einzelnen“ folgen Kosovo, Irak, Libyen, Georgien, Ukraine und Nord Stream 2 dicht aufeinander; jede Station hat eine Jahreszahl und eine Wertung, und man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Nachbarn waren keine Bauern auf einem Schachbrett, sie hatten eigene Gründe.",
+      "problem": "Das Muster „keine X, sondern Y“ kehrt mehrfach wieder (Vorhöfe, Bauern, Waffe); die Gegenüberstellung wirkt bei jedem Auftreten etwas mehr wie eine Formel."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "bombardierten 1999 ohne Mandat des Sicherheitsrats Jugoslawien",
+      "problem": "Die Ereignisse Kosovo, Irak, Libyen und die Anerkennung des Kosovo 2008 stehen zuerst in der „Ersten Erklärung“ und werden dann im Abschnitt „Die Fehler des Westens im Einzelnen“ noch einmal aufgezählt; das wiederholt sich und verlangsamt die Mitte."
+    }
+  ],
+  "urteil": "Ein klar gebauter, gut lesbarer Längsschnitt, der die drei Erklärungen fair gegeneinanderstellt und sein eigenes Urteil kennzeichnet; die Mitte ist dichter und wiederholt sich stellenweise.",
+  "datum": "2026-12-28",
+  "stand": "72cfb340f74e"
+}

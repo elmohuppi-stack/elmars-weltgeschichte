@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/kuba-und-lateinamerika.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit Castro vor Gericht und Porträts von Guevara und Allende, sonst sachlich erklärend; der Ton bleibt im Verlauf gleich.",
+  "ton_zitat": "Er war Arzt und marxistischer Sozialist, sein Bündnis Unidad Popular schloss die Kommunisten ein.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Vor Morgengrauen versuchen gut hundert junge Männer und zwei Frauen, die Moncada-Kaserne zu stürmen.",
+    "grund": "Der Einstieg setzt eine konkrete Szene mit Personen und Gefahr, und die Zahlen stehen dort, wo die Geschichte sie braucht."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Fidel Castro übergab das Amt 2008 an seinen Bruder Raúl und starb 2016.",
+      "problem": "Die Kopfdaten sagen „zeit: 1953 bis 1990“ und „bis: 1990“, der Text reicht aber bis 2016 (Castros Tod) und zu Ortega 2007. Das passt im Kopf nicht zum Text; wahrscheinlich sollte der Zeitraum bis mindestens 2016 reichen."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, ausgewogener Überblick mit klarer Leitfrage, der sich lohnt; der einzige Mangel ist der Zeitraum im Kopf.",
+  "datum": "2026-12-28",
+  "stand": "b097db64cd7f"
+}

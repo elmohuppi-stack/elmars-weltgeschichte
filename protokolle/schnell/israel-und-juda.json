@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/israel-und-juda.md",
+  "ton": 4,
+  "ton_grund": "Petries Fund und die Abschnitte über David, Amos und Jeremia tragen den Text; in „Zwei Reiche, ungleiche Brüder“ und „Samaria fällt“ rücken Herrscherlisten und Daten nach vorn, bevor die Erzählung wieder einsetzt.",
+  "ton_zitat": "Dass Menschen aus Kanaan nach Ägypten kamen, ist dagegen gut bezeugt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Die Leitfrage hat damit eine Antwort, die weder die fromme Nacherzählung noch den schnellen Zweifel bestätigt.",
+    "grund": "Der Schluss nimmt die Leitfrage aus dem Einstieg auf und beantwortet sie, ohne die Lücken zu glätten."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Frage ist schwieriger, als sie klingt.",
+      "problem": "Die Ansage „Die Frage ist …“ kehrt mehrfach wieder („Die Frage ist zu grob.“, „Die Frage ist schwieriger, als sie klingt.“) und kündigt Gedanken an, statt sie zu entwickeln. Das fällt auf, schadet aber dem Lesefluss kaum."
+    },
+    {
+      "feld": "form",
+      "zitat": "Quellen und Parallelen zum Auszug",
+      "problem": "Mehrere Links im Quellenteil führen auf die Domain „wikipedia.com“ statt „wikipedia.org“ (etwa Tel-Dan-Stele, Mescha-Stele, Quellen zum Auszug, Kuntillet-Adschrud-Inschriften). Diese Links sind wahrscheinlich kaputt. Außerdem beginnt der Absatz zum Jehu-Obelisken mit einem Leerzeichen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text trägt von Petries Stein bis zu den Briefen von Lachisch; die Schwächen sind Stilmuster und zwei kaputte Quellenlinks, die sich leicht beheben lassen.",
+  "datum": "2026-12-28",
+  "stand": "4a8dea463d55"
+}

@@ -1,0 +1,47 @@
+{
+  "datei": "content/epochen/antike/rom-reich-recht-infrastruktur.md",
+  "ton": 3,
+  "ton_grund": "Überwiegend Erklärung: Zusammenhänge zu Republik, Recht, Infrastruktur und Erbe werden entwickelt, nur einzelne Szenen wie Cannae oder der Pont du Gard setzen Akzente; der Ton bleibt über den ganzen Text gleich.",
+  "ton_zitat": "Die römische Republik war keine moderne Verfassungsdemokratie.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "schwach",
+  "staerke": {
+    "zitat": "Ein Amt war nicht einfach eine persönliche Position, sondern eine Funktion innerhalb einer übergeordneten Ordnung.",
+    "grund": "Der Abschnitt zur Republik erklärt einen Begriff aus dem Denken der Zeit und zeigt daran, wie sich Politik anders verstehen lässt. Das ist Erklärung, die einen Gedanken entwickelt."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "0 wurde Rom von den Westgoten unter Alarich geplündert. 5 folgte die Plünderung durch die Vandalen.",
+      "problem": "Die Jahreszahlen 410 und 455 fehlen. Im Abschnitt zum Untergang, also an der Stelle, auf die der Titel zielt, stehen nur Ziffern am Satzanfang. Der Leser kann die Ereignisse nicht einordnen."
+    },
+    {
+      "feld": "form",
+      "zitat": "Seneca beschäftigte sich mit Fragen wie. Was ist ein gutes Leben?",
+      "problem": "Der Satz bricht vor den Fragen ab. Dazu kommen Stellen mit doppelten Sätzen (etwa „Hinzu kamen. Dazu kamen Basiliken“), Abbrüche wie „Die Zwölf Tafeln regelten unter anderem.“ und ein Rest aus einer Quelle („Fachbereich Rechtswissenschaft+2“). Das stört den Lesefluss und wirkt ungeprüft."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Besonders interessant ist, dass Rom ehemalige Gegner in das eigene politische System aufnehmen konnte.",
+      "problem": "Die Ansage „besonders interessant ist“ kündigt an, was der Satz selbst zeigen müsste. Dazu kommt das häufige „bemerkenswert“ und „bemerkenswerte“ über den ganzen Text. Die Wörter ersetzen die Begründung."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Das Pantheon in Rom ist ein herausragendes Beispiel.",
+      "problem": "Pantheon, Kolosseum und die Wirkung des Bürgerrechts von 212 werden jeweils zweimal behandelt, und die Schlussabschnitte wiederholen die Thesen der Kapitel davor. Der Text könnte an diesen Stellen kürzer und straffer sein."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Wohlhabende Familien konnten immer größere Latifundien erwerben",
+      "problem": "„Latifundien“ wird nicht erklärt. Ebenso bleiben Begriffe wie Usurpationen, Tetrarchie und dediticii ohne kurze Erläuterung. Ein Leser ohne Vorwissen stolpert an diesen Stellen."
+    }
+  ],
+  "urteil": "Ein gut erzählter Überblick mit klarem Faden und verständlichem Erklärungston, der aber durch fehlende Jahreszahlen, Satzbrüche und Wiederholungen an Schärfe verliert.",
+  "datum": "2026-12-28",
+  "stand": "15078c098ca4"
+}

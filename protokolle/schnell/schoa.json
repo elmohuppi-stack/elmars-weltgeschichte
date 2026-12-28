@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/schoa.md",
+  "ton": 4,
+  "ton_grund": "Szenen wie Michael Siegel, Klemperer, Łódź und Wannsee tragen den Text und lassen Menschen handeln; die Abschnitte über Länder und Täter fallen stellenweise in den Lexikonton, am Ende kehrt die Erzählung zurück.",
+  "ton_zitat": "Die Konferenz hat den Mord nicht beschlossen, er lief längst.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Jeder am Tisch verstand, was gemeint war. Danach gab es Frühstück.",
+    "grund": "Die Szene am Wannsee wirkt durch Kälte und Verzicht auf Kommentar; der Leser ergänzt selbst, was es bedeutet."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Schoa war kein Ausbruch aus dem Nichts und kein Schicksal.",
+      "problem": "Das Muster „kein X und kein Y“ steht am Ende des Schlusskapitels und gehört zu einer Reihe von Merksätzen am Absatzende („Viel folgte daraus zunächst nicht.“, „Zusammen zerstörten sie ein Leben.“). Die Sätze sind richtig, wirken aber am Schluss wie vorgegebene Lehren und nehmen dem Ende etwas von seiner Wucht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, weil die Erzählung über den ganzen Text trägt und die Fakten dort stehen, wo die Geschichte sie braucht; die Merksätze am Ende sind das Einzige, was man glättet.",
+  "datum": "2026-12-28",
+  "stand": "ebb82469381a"
+}

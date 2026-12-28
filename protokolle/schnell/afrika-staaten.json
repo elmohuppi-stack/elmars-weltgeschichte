@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/afrika-staaten.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Nkrumah im Flugzeug ist Erzählung, der Schluss kehrt zu ihm zurück; dazwischen überwiegen Kapitel, die Ereignisse und Zahlen erklärend aneinanderreihen, mit einzelnen Menschen wie Nyerere, Mobutu oder Sankara.",
+  "ton_zitat": "Mobutu nannte sein Land Zaire, verschob Milliarden ins Ausland und hielt sich mit westlicher Unterstützung.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 24. Februar 1966 sitzt Kwame Nkrumah im Flugzeug nach China.",
+    "grund": "Eine konkrete Szene mit Datum und Ort führt in das Thema, und der Schluss greift die Figur wieder auf, sodass der Text einen Bogen hat."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Liberias früherer Präsident Charles Taylor wurde 2012 von einem Sondergericht für Verbrechen in Sierra Leone verurteilt.",
+      "problem": "Der Absatz zu Zerfall und Heilung reiht Liberia, Sierra Leone, Taylor, Gbowee und den Sudan in wenigen Sätzen aneinander; man muss zurücklesen, wer wo was tat."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Es gibt kein Rezept, wie eine Gesellschaft mit solcher Gewalt weiterlebt.",
+      "problem": "Am Ende mehrerer Abschnitte steht ein Merksatz, dazu kommen rhetorische Fragen wie „Sind sie deshalb schuld?“; das wirkt nach Muster und nimmt dem Schluss der Kapitel etwas Gewicht."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Die Kolonialherrschaft hinterließ schwache Verwaltungen, wenig ausgebildete Menschen, Exportwirtschaften und willkürliche Grenzen.",
+      "problem": "Der Schlussabschnitt fasst die Ursachen noch einmal zusammen, obwohl sie einzeln behandelt wurden; zugleich wiederholen sich Stoffe, etwa das Sondergericht in Sierra Leone in zwei Kapiteln und Mobutu in zwei Abschnitten."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Einstieg und die Fragen tragen, aber die Mitte verliert sich stellenweise in Namen, Daten und Wiederholungen, besonders in den Abschnitten zu Somalia und zu Ruanda.",
+  "datum": "2026-12-28",
+  "stand": "69cc6b0ff5a0"
+}

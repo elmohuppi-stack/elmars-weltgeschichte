@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/kommunismus-bilanz.md",
+  "ton": 3,
+  "ton_grund": "Der Text ist überwiegend Argumentation mit Erklärung und Abwägung; nur der Einstieg in Highgate ist szenisch, und danach kommen Menschen kaum noch als Figuren vor.",
+  "ton_zitat": "Erstens ein Machtmonopol, das sich niemand abwählen konnte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer widerlegt sagt, muss erklären, warum die Fragen, die Marx stellte, nicht verschwunden sind.",
+    "grund": "Jede der drei Antworten wird nicht nur vorgestellt, sondern an ihrer Schwäche gemessen; das gibt dem Mittelteil Spannung und Maßstab."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Nach achtzehn Teilen lässt sich eine Antwort wagen, die nicht einfach ist.",
+      "problem": "Der Text kündigt eine Antwort an und verspricht, die drei Deutungen aus „Drei Antworten“ zu prüfen. Am Schluss kehrt er aber nicht zu ihnen zurück; „Was bleibt von Marx“ stellt die Frage nach Marx neu, und die Leitfrage bleibt halb offen. Der Leser wartet vergeblich auf das Urteil."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Entscheidend ist, wer ihn verwalten darf und wer ihn abwählen kann.",
+      "problem": "Fast jeder Absatz endet mit einem Merksatz („Die Wahl war nie nur zwischen …“, „Die Frage, was Menschen Sinn gibt, ließ sich nicht verstaatlichen.“). Das wirkt gegen Ende ermüdend und nimmt dem Schluss Gewicht, weil alles gleich zugespitzt klingt."
+    }
+  ],
+  "urteil": "Lesenswert als Abschluss der Reihe und als klare Abwägung von Idee und Staatsordnung; geschwächt wird er durch den offen gelassenen Schluss und die vielen Merksätze am Absatzende.",
+  "datum": "2026-12-28",
+  "stand": "2fcca65e7cd1"
+}

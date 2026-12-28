@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/eroberung-perus.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text; die Passagen über Tawantinsuyu und die Verwaltung sind erklärender, der Ton bleibt aber erzählend bis zum Schluss.",
+  "ton_zitat": "Monatelang trugen Trägerkolonnen Gefäße, Platten und Figuren aus Tempeln heran.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine Stunde später ist Atahualpa gefangen, und auf dem Platz liegen Tausende Tote. Kein Spanier ist gefallen.",
+    "grund": "Ein knapper Schnitt, der die Ungleichheit des Angriffs in zwei Sätzen zeigt und die Szene sofort spannend macht."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "machte aus dem alten Arbeitsdienst der Mita eine Pflicht zur Arbeit in den Bergwerken von Potosí",
+      "problem": "Die Mita wird nirgends erklärt. Der Abschnitt davor beschreibt nur die Arbeit für den Herrscher, nicht den Begriff. Ein Leser ohne Vorwissen erfährt nicht, was die Mita war; ein Halbsatz zur Erklärung würde genügen."
+    }
+  ],
+  "urteil": "Lesenswert: eine szenische Erzählung mit klarer Leitfrage und einem Schluss, der sie beantwortet; die Erklärung der Mita fehlt noch.",
+  "datum": "2026-12-28",
+  "stand": "565bacc884a0"
+}

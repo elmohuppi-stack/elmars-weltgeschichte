@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/britisches-weltreich.md",
+  "ton": 4,
+  "ton_grund": "Erzählung mit Menschen und Orten, die den Text tragen, dazwischen sachliche Erklärung der Zusammenhänge; der Ton bleibt ruhig und verliert sich im Verlauf nicht.",
+  "ton_zitat": "Der Krieg war ungleich. Eiserne Dampfschiffe fuhren die Flüsse hinauf, wohin keine chinesische Waffe ihnen wirksam folgen konnte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Gehängt und gepeitscht wurde öffentlich, einer der Verurteilten vor seinem eigenen Haus und vor den Augen der Familie.",
+    "grund": "Ein konkreter Fall macht aus der Herrschaftsfrage eine Erfahrung, ohne dass der Text den Leser dafür belehren muss."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Westafrika führten die Aschanti mehrere Kriege gegen die Briten, 1897 zerstörte eine Expedition die Stadt Benin und nahm ihre Bronzen mit.",
+      "problem": "Der Absatz reiht in wenigen Zeilen Aschanti, Benin, den Mahdi, Khartum und Omdurman aneinander, jedes nur angerissen. Man muss zurücklesen, um die Schauplätze auseinanderzuhalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Millionen Menschen aus Indien, den Dominions, Afrika und der Karibik kämpften und schufteten darin.",
+      "problem": "„Dominions“ wird nirgends erklärt. Ohne Vorwissen bleibt offen, dass damit die sich selbst regierenden Siedlerstaaten wie Kanada und Australien gemeint sind. Auch „Protektorat“ steht unerklärt im Text."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Ein Verteidigungsausschuss rechnete 1911 vor, dass ein Feind 49 Kabel kappen müsste, um das Mutterland abzuschneiden, 15 für Kanada und 5 für Südafrika.",
+      "problem": "Der Satz ist elliptisch. Die Angaben „15 für Kanada und 5 für Südafrika“ hängen an keinem Verb, man muss raten, dass es um Kabel geht, die dort zu kappen wären."
+    },
+    {
+      "feld": "stil",
+      "zitat": "aus einer Zwischenstation nach Indien wurde ein Preis eigenen Ranges.",
+      "problem": "Das Bild ist schief: Ein Preis hat keinen „Rang“ im gemeinten Sinn. Die Stelle stolpert, ohne dass etwas Bewusstes dahintersteckt."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, ein kluger, gut gebauter Überblick mit starken Szenen; die Schwächen sind die dichten Kriegsabschnitte und einzelne unerklärte oder schief formulierte Stellen.",
+  "datum": "2026-12-28",
+  "stand": "6ae57d82865f"
+}

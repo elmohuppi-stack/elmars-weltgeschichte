@@ -152,6 +152,7 @@ Der Build bricht mit einer Meldung ab bei doppeltem `slug`, unbekanntem Status, 
 - Der Artikeltext steht unter `# Entwurf`, auch wenn er fertig ist. Zwischenüberschriften beginnen mit `##`.
 - Die Überschriften `## Einstieg`, `## Hauptteil` und `## Schluss` werden entfernt, ihr Text bleibt.
 - Links auf andere Artikel als `[Text](/artikel/<slug>/)` schreiben, nicht als Pfad zur `.md`-Datei.
+- Unter `/qualitaet/` steht für jede gesichtete lange Fassung das Ergebnis der Schnellprüfung, mit Zitaten und Befunden. Wurde der Artikel danach geändert, steht das dabei. Die gründlichen Protokolle `protokolle/<slug>.md` erscheinen nicht.
 - Bilder liegen in `site/public/bilder/` (JPEG, PNG oder SVG, lange Seite höchstens etwa 1500 Pixel) und stehen in einem eigenen Absatz: `![Beschreibung für Blinde](/bilder/datei.jpg "Bildunterschrift | Nachweis mit Link")`. Fehlen Datei, Beschreibung oder Nachweis, bricht der Build ab.
 - Nur Bilder mit geprüfter freier Lizenz (gemeinfrei, CC0, CC BY, CC BY-SA). Karten und Schemata als eigenes SVG mit Quellenangabe; Beispiel: `site/scripts/karte-rom.mjs`. Keine KI-Bilder, die historische Szenen vortäuschen. Den ganzen Ablauf beschreibt der Skill [artikel-bebildern](.claude/skills/artikel-bebildern/SKILL.md).
 
@@ -161,7 +162,7 @@ Die Website ist eine statische [Astro](https://astro.build)-Seite in `site/`. `n
 
 1. Astro liest alle Dateien aus `content/` und prüft die Metadaten (`site/src/content.config.ts`).
 2. `site/src/lib/artikel.ts` bildet die Themen, `site/src/lib/text.ts` entfernt interne Abschnitte und wandelt den Rest in HTML um.
-3. Die Vorlagen in `site/src/pages/` erzeugen Startseite, Epochen, Themen, Artikel, Verzeichnis und Schlagworte.
+3. Die Vorlagen in `site/src/pages/` erzeugen Startseite, Epochen, Themen, Artikel, Verzeichnis und Schlagworte. Die Rubrik „Qualität“ (`/qualitaet/`) entsteht aus den Ergebnissen der Schnellprüfung in `protokolle/schnell/` (`site/src/lib/qualitaet.ts`).
 4. Pagefind erstellt den Suchindex.
 
 Das Ergebnis liegt in `site/dist/` und wird nicht committet.

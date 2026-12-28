@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/leben-im-plan.md",
+  "ton": 3,
+  "ton_grund": "Der Text erklärt die Planwirtschaft, Schlangen, Wohnungsbau und Stagnation; nur die Eröffnung mit Galina und einzelne Szenen (Küchentisch, Witz über Staat und Arbeiter) sind erzählt, und die Figur kehrt nicht zurück, daher bleibt der Ton im Verlauf gleich.",
+  "ton_zitat": "Man kaufte, was man sah, ob man es brauchte oder nicht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Für Millionen war es dennoch das erste eigene Bad und die erste Tür, die man hinter sich zumachen konnte.",
+    "grund": "Der Abschnitt zur Wohnungsnot hält Vorteil und Mangel zusammen, ohne ihn zu beschönigen, und macht die Zumutung wie das Versprechen fassbar."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Eines Tages wird sie den Schlüssel bekommen.",
+      "problem": "Der Einstieg führt Galina mit einer Wohnungsliste ein und verspricht damit einen roten Faden, den der Text nie wieder aufnimmt. Die Figur taucht danach nicht mehr auf, und der Schluss fasst eher zusammen und verweist auf den nächsten Block, als dass er zur Schlange oder zur Liste zurückkehrt."
+    }
+  ],
+  "urteil": "Ein gut verständlicher, sorgfältig belegter Längsschnitt, der die Planwirtschaft klar erklärt; das Lesen lohnt sich, auch wenn der erzählerische Faden mit Galina nach dem Einstieg verloren geht.",
+  "datum": "2026-12-28",
+  "stand": "995af464ce40"
+}

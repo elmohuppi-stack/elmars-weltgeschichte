@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/vor-dem-ersten-wort.md",
+  "ton": 3,
+  "ton_grund": "Fast jedes Kapitel öffnet mit einer kleinen Szene, dazwischen folgen aber lange Forschungsreferate; die Spannung hält vor allem bei den Versuchen (Meerkatzen, Nim, Kanzi).",
+  "ton_zitat": "Nim, so lautete Terraces Schluss, hatte gelernt, mit Gebärden zu bekommen, was er wollte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Die Affen rennen trotzdem in die Bäume.",
+    "grund": "Der Einstieg stellt eine klare Frage an einer konkreten Szene, und der Text löst sie in kleinen Schritten ein, bis zum letzten Kapitel."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Dietrich Stout und Kollegen haben erfahrene Steinschläger gebeten, einfache und aufwendige Werkzeuge herzustellen",
+      "problem": "Im Absatz über Werkzeugbau und Hirn folgen in kurzer Reihe drei Studien mit Namen, Jahren und Hirnregionen. Man muss zurücklesen, um zu sehen, was wer gefunden hat und was daraus folgt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Angabe der Entfernung blieb ein Leben lang verstellt.",
+      "problem": "Der Satz ist unklar: Es bleibt offen, ob die Tiere die Entfernung nicht lernen oder ob die Angabe falsch ist. Beim Lesen stolpert man an dieser Stelle über den Begriff ‚verstellt‘."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Manchmal ist weniger eben mehr.",
+      "problem": "Merksätze stehen am Ende vieler Absätze, etwa „Ein Fenster in die Vergangenheit ist es nicht“ oder „Das ist eine Deutung, aber eine gut begründete“. Wiederholt, wirken sie wie Pointen, die den Absatz nur zusammenfassen."
+    },
+    {
+      "feld": "form",
+      "zitat": "habe wenig Ähnlichkeit mit der menschlicher Wörter",
+      "problem": "Falsche Beugung: „der menschlicher Wörter“ muss „menschlicher Wörter“ heißen. Außerdem stimmen die Angaben zu Abschnitten in `fragen` und `stationen` nicht mit den Überschriften überein, etwa „Das Gehirn, die Hand und der Stein“."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Szenen und die Versuche tragen durch den Text, verlangen aber in den dichten Forschungsabschnitten Geduld und Zurücklesen.",
+  "datum": "2026-12-28",
+  "stand": "f37b3060f3be"
+}

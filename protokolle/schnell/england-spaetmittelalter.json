@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/mittelalter/england-spaetmittelalter.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt szenisch mit den Schiffen in Melcombe und trägt Menschen wie Bauern, Margery Kempe und die Paston-Briefe; in den Kapiteln zu Krieg und Rosenkriegen wird er zeitweise zur Namens- und Datenkette, die Erzählung kehrt aber mit dem Aufstand zurück.",
+  "ton_zitat": "Die Gerichte setzten das Gesetz besonders in den ersten Jahren eifrig durch.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Pest hatte das Dorf geschwächt, getötet hat es am Ende die Rechnung mit der Wolle.",
+    "grund": "Der Schlusssatz zu Wharram Percy verdichtet Ursache und Folge eines langen Niedergangs in einem Bild, das man behält."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Heinrich VI. starb 1471 im Tower, möglicherweise auf Eduards Befehl.",
+      "problem": "Im Kapitel über die Rosen folgen Könige, Häuser, Schlachten und Jahreszahlen so dicht aufeinander, dass man ständig zurückblättern muss, wer mit wem verwandt ist und wer wann regierte."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Für die Menschen auf den englischen Höfen heißt sie ungefähr: Die Pest gab ihnen eine Gelegenheit, nutzen mussten sie sie selbst.",
+      "problem": "Mehrere Kapitel enden mit einer Lehre in Merksatzform (Ansage, Zusammenfassung, Pointe), was den Schluss jedes Abschnitts vorhersehbar macht."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der französische König zog die Gascogne ein, für die der englische König ihm als Lehnsmann huldigen musste.",
+      "problem": "Lehnsmann und huldigen bleiben unerklärt; ein Leser ohne Vorwissen erfährt nicht, was das Lehnsverhältnis zwischen König und Krone bedeutete, und der Kriegsgrund wird dadurch unklar."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Was bedeutete die neue Knappheit für Frauen?",
+      "problem": "Das Kapitel über Frauen steht zwischen Sprache und Rosenkriegen und greift die Leitfrage nur am Rand auf; es wirkt wie eingeschoben, und der Sprung zurück in die Politik ist unvermittelt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein lebendig erzählter Überblick mit starken Szenen wie Melcombe, dem Bauernaufstand und Margery Kempe; die Schwächen liegen in der dichten Rosenkriege-Strecke und im eingeschobenen Frauenkapitel.",
+  "datum": "2026-12-28",
+  "stand": "07c209119c99"
+}

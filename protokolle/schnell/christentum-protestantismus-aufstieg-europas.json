@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/christentum-protestantismus-aufstieg-europas.md",
+  "ton": 3,
+  "ton_grund": "Szenen stehen am Anfang und an den Wendepunkten (Ricci, Canossa, Luther, Amsterdam), dazwischen erklärende Abschnitte; der Ton bleibt im Ganzen bei der Erklärung.",
+  "ton_zitat": "Europa führte fast ununterbrochen Krieg, Zölle zerschnitten die Flüsse, und religiöse Abweichler wurden verbrannt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ricci kam mit Uhren nach Peking, um von Gott zu sprechen.",
+    "grund": "Der Schluss greift die Eröffnungsszene wieder auf und gibt der Geschichte eine Pointe, ohne sie zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Einig ist man sich darin, dass es kein einzelner Schalter war.",
+      "problem": "Die Pointe am Ende eines Absatzes kehrt oft wieder (etwa auch „Die Idee allein kann also den Unterschied nicht erklären.“). Am Ende vieler Abschnitte wirkt sie wie ein Merksatz und nimmt dem Argument den Schwung."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Mit Gleichheit im heutigen Sinn hatte das wenig zu tun.",
+      "problem": "Dasselbe Muster („Mit Theologie hatte das wenig zu tun“, „Neu war vor allem …“, „Neu war auch …“) wiederholt sich. Die Formeln sind verständlich, werden aber zu einem sichtbaren Gerüst."
+    }
+  ],
+  "urteil": "Ja, der Text führt durch Szenen und hält die offenen Fragen ehrlich offen; die wiederkehrenden Pointen am Absatzende nutzen sich allerdings ab.",
+  "datum": "2026-12-28",
+  "stand": "847396073759"
+}

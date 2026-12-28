@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/islam-und-europa.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit einem erzählenden Einstieg (Hidschra, Schlachten, Konstantinopel 1453); die späteren Kapitel reihen Daten und Ereignisse eher auf, der Ton bleibt aber bis zum Schluss erklärend.",
+  "ton_zitat": "Die Frage setzt eine Trennung voraus, die den Beteiligten fremd gewesen sein dürfte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eroberung konnte dem Islam den Weg bahnen, war aber weder nötig noch ausreichend.",
+    "grund": "Der Abschnitt trennt Eroberung und Ausbreitung des Glaubens sauber und belegt die Trennung mit Beispielen aus Spanien, dem Balkan und Indonesien."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Feindschaft, Handel, Lernen und Bündnisse liefen oft gleichzeitig. Wer nur eines davon sieht, sieht die Hälfte.",
+      "problem": "Der Schlusssatz ist ein Merksatz, und solche Sätze stehen am Ende vieler Abschnitte. Das wirkt im Ganzen gleichförmig, obwohl der Text sonst konkret erzählt."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "1538 siegte die osmanische Flotte bei Preveza, 1565 scheiterte die Belagerung Maltas, 1571 folgte Lepanto, 1669 fiel Kreta nach langem Krieg an die Osmanen.",
+      "problem": "Vier Jahreszahlen mit Ereignissen in einem Absatz. Man muss sie behalten, um dem Mittelmeer-Kapitel zu folgen, und es gibt wenig Gelegenheit, sich zu erholen."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Im 18. und 19. Jahrhundert wurde das Mittelmeer zu einem europäisch beherrschten Meer",
+      "problem": "Das Kapitel „Der Kampf um das Mittelmeer“ reicht bis ins 19. Jahrhundert, danach springt „Der Islam jenseits der Schlachtfelder“ zurück in die Zeit vor 1683, und Epoche 6 setzt wieder 1683 ein. Die Zeit läuft so zweimal rückwärts und erschwert den Faden."
+    },
+    {
+      "feld": "form",
+      "zitat": "Sultan von 1520 bis 1566,, in Europa",
+      "problem": "Doppeltes Komma. Kleiner Fehler, der am Lesefluss nichts ändert, aber sichtbar ist."
+    }
+  ],
+  "urteil": "Ein gründlich gebauter Längsschnitt, der Gesichertes und Umstrittenes auseinanderhält und den Faden über sieben Epochen hält; er leidet etwas an Merksätzen am Schluss und an den dichten Datenreihen in den späten Kapiteln.",
+  "datum": "2026-12-28",
+  "stand": "92cf920f05f7"
+}

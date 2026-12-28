@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/kommunismus-im-westen.md",
+  "ton": 3,
+  "ton_grund": "Ein Festplatz-Einstieg und ein Schluss mit Sommerfesten tragen die Erzählung, dazwischen überwiegt die Erklärung von Zusammenhängen; Menschen kommen nur kurz vor, der Ton bleibt ruhig und sachlich.",
+  "ton_zitat": "Warum blieben so viele? Die Partei war Heimat, Bildungsweg und Hoffnung.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "teils",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer dort wohnte, erlebte die Partei vor allem als Verwaltung und Nachbarschaft, weniger als Lehre.",
+    "grund": "Ein einzelner Satz erklärt, warum der Kommunismus im Alltag anziehend war, ohne die Ideologie zu beschönigen."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Die italienischen Kommunisten regierten in vielen Städten Mittelitaliens.",
+      "problem": "Der Abschnitt über die roten Rathäuser (1970er) steht zwischen den Kapiteln von 1956; danach springt der Text zurück zu „Der Riss von 1956“ und dann zu 1968 und 1976. Die Chronologie wird dadurch unruhig."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Chruschtschows Geheimrede und die Panzer in Budapest trafen die westlichen Parteien hart.",
+      "problem": "Die Geheimrede wird nicht erklärt. Ähnlich ohne Erklärung: Bernstein, der später nur über einen Link eingeordnet wird, sowie „Spontaneisten“ und die „Ära McCarthy“."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Stalin wollte keine Revolution im westlichen Einflussgebiet.",
+      "problem": "Eine Deutung der sowjetischen Absichten steht als gesichertes Faktum da, ohne dass sie als Lesart oder Forschungsmeinung gekennzeichnet wird."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "In Frankreich und Italien wählte jeder vierte oder dritte Bürger kommunistisch.",
+      "problem": "Die Zahlen (28 Prozent 1946, 34,4 Prozent 1976) sind Stimmenanteile der Wähler, nicht Anteile aller Bürger. „Wähler“ wäre genauer."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, Einstieg, Schluss und die Abschnitte über Ungarn und Bologna tragen; die Mitte wirkt stellenweise wie eine Aufzählung von Namen und Ereignissen, und einige Begriffe bleiben ungeklärt.",
+  "datum": "2026-12-28",
+  "stand": "43beb4def9d0"
+}

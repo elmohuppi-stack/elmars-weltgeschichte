@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/china-glaube.md",
+  "ton": 3,
+  "ton_grund": "Der Text erklärt Zusammenhänge, öffnet mit einer Szene am Küchengott und kehrt am Ende dorthin zurück; Szenen wie Zhuangzis Traum bleiben Einschübe, der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Der Kaiser war selbst oberster Opferpriester und duldete keine Instanz neben sich.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Ein Gelehrter konnte im Amt Konfuzianer sein, im Ruhestand Daoist und am Sterbebett Buddhist rufen.",
+    "grund": "Ein konkretes Bild macht aus dem Nebeneinander der Lehren eine verständliche Arbeitsteilung und beantwortet die Leitfrage ohne Lehrbuchton."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "ein Buddha mit chinesischem Gesicht und ein Mann, der sich für Jesu Bruder hielt",
+      "problem": "Die Kurzfassung verspricht einen Buddha mit chinesischem Gesicht, den der Text nie beschreibt; das Bild aus den Longmen-Grotten wird nur als Vairocana vorgestellt. Die Zusammenfassung passt an dieser Stelle nicht zum Text."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist kein Unglaube, sondern eine Verschiebung des Gewichts auf das Diesseits.",
+      "problem": "Die Formel „kein X, sondern Y“ kehrt mehrfach wieder (auch bei „keine Gottesbotschaft, sondern Anstand“ und „keine Verlegenheit, sondern Arbeitsteilung“). Als Muster fällt sie auf und wirkt wie eine Argumentation nach Schema."
+    }
+  ],
+  "urteil": "Der Artikel lohnt sich: Er beantwortet seine Leitfrage klar und hat einen runden Bogen, leidet aber an der wiederholten „kein X, sondern Y“-Wendung und an einer Kurzfassung, die ein Motiv verspricht, das im Text fehlt.",
+  "datum": "2026-12-28",
+  "stand": "ad055c94673a"
+}

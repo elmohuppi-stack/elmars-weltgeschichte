@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/mittelalter/mongolen.md",
+  "ton": 4,
+  "ton_grund": "Szenen aus Buchara, Otrar und Bagdad tragen den Text; die Kapitel von „Regieren mit fremden Händen“ bis „Unter dem Frieden der Khane“ werden erklärender und rücken nahe an Ton 3, bleiben aber bei Menschen und Konflikten.",
+  "ton_zitat": "Muhammad verteilte sein Heer auf die Städte, statt eine Feldschlacht zu suchen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Er sei, so soll er den Reichen der Stadt gesagt haben, die Strafe Gottes: Hätten sie nicht große Sünden begangen, hätte Gott nicht jemanden wie ihn geschickt.",
+    "grund": "Der Eröffnungsszene gelingt es, eine Quelle und ihre Deutung zu zeigen, ohne die Frage nach der Echtheit zu verschweigen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Sieger waren zu wenige, um ihre Lebensweise aufzuzwingen.",
+      "problem": "Vor allem ab dem Kapitel „Regieren mit fremden Händen“ schließen fast alle Absätze mit einem Merksatz, etwa auch „Seine Verbindungen wirkten länger.“ Das wirkt belehrend und nimmt dem Schluss etwas von seiner Kraft."
+    },
+    {
+      "feld": "form",
+      "zitat": "Dschingis Khan zog 1221 bis an den Indus und kehrte dann um. Er starb 1227 im Krieg gegen die Xi Xia, die ihm die Truppen für den Westen verweigert hatten.",
+      "problem": "Die Station „Tod Dschingis Khans“ hängt am Abschnitt „Gesandtenmord“, der Tod wird aber im Abschnitt „Wie eine Stadt fiel“ erzählt. Die Station „Ain Dschalut“ nennt den Abschnitt „Wo die Reiter“, die Überschrift lautet „Wo die Reiter hielten“. Beides führt Leser an die falsche Stelle."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, dank starker Szenen und einer klaren Gliederung; die Merksätze am Absatzende und die falschen Abschnittsnamen in den Stationen fallen aber auf.",
+  "datum": "2026-12-28",
+  "stand": "032974c2784b"
+}

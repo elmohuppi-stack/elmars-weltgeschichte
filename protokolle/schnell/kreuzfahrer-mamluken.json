@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/mittelalter/kreuzfahrer-mamluken.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt szenisch am Morgen von Hattin und trägt Menschen wie Saladin und Ibn Dschubair; in den Abschnitten zu Ajjubiden, Baibars und Pest wird er trockener und reiht Daten aneinander.",
+  "ton_zitat": "Ein Kaiser hatte Söldner erbeten, er bekam eine Bewegung von Zehntausenden.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Der Kalif segnete, herrschen taten andere.",
+    "grund": "Ein knapper, pointierter Satz, der die Lage des Kalifats um 1050 in zwei Gliedern erklärt, ohne Vorwissen vorauszusetzen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Sein Sohn Nur ad-Din vereinte Syrien und sandte Truppen nach Ägypten",
+      "problem": "Im Saladin-Abschnitt folgen in kurzer Abfolge Zengi, Nur ad-Din, Fatimiden, Wesir, Kalifat, Damaskus, Aleppo und Mossul. Wer ohne Vorwissen liest, muss hier mehrmals zurückblättern."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer die Kreuzzüge allein betrachtet, sieht zwei Lager.",
+      "problem": "Der Schlusssatz ist ein Merksatz nach dem Muster „Wer … sieht …“, der die Aussage des Abschnitts noch einmal ausspricht. Das wirkt belehrend und wiederholt, was der Text schon gezeigt hat."
+    },
+    {
+      "feld": "form",
+      "zitat": "Es war der erste große Halt der mongolischen Vormarsche im Westen.",
+      "problem": "Die Form ist falsch: Der Genitiv von „Vormarsch“ lautet „Vormarschs“, die Pluralform „Vormärsche“. Gemeint ist „des mongolischen Vormarschs“ oder „der mongolischen Vormärsche“."
+    }
+  ],
+  "urteil": "Lesenswert: Der Einstieg bei Hattin und die klare Leitthese tragen den Text, die Mitte mit Ajjubiden, Mamluken und Mongolen verlangt aber dichte Aufmerksamkeit für viele Namen und Daten.",
+  "datum": "2026-12-28",
+  "stand": "50acdf728806"
+}

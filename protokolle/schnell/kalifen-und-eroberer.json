@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/mittelalter/kalifen-und-eroberer.md",
+  "ton": 4,
+  "ton_grund": "Szenen wie die Halle der Banu Saida, Mukhtar und Kerbela tragen den Text, die letzten Kapitel werden erklärender und häufen Namen und Richtungen.",
+  "ton_zitat": "Dann stellte sich Muawiya, der Statthalter Syriens, gegen ihn und forderte Rache für seinen Verwandten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Aus Scham, Trauer und Treue wuchs eine Frömmigkeit des Leidens.",
+    "grund": "Der Satz verbindet Schuld, Trauer und Glauben in einem Bild, ohne zu belehren, und trägt das Kapitel Kerbela."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "keine zwanzig Jahre nach der Auswanderung nach Medina",
+      "problem": "Die Inschrift ist im Jahr vierundzwanzig datiert, das ist 22 Jahre nach der Auswanderung und passt nicht zu „keine zwanzig Jahre“ im selben Absatz. Ein Leser bleibt an der Zahl hängen."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Umar II., Kalif von 717 bis 720, versuchte, die Bekehrten besserzustellen",
+      "problem": "Umar II. wird im Kapitel „Umar der Zweite“ schon vorgestellt und im Kapitel „Das Ende der Umayyaden“ noch einmal. Ähnlich werden Zaiditen, Ismailiten und Zwölferschia zuerst im Kapitel „Die Imame nach Husain“ und dann in „Aus Parteien werden Glaubensrichtungen“ erklärt. Die Mitte wirkt dadurch aufgebläht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Besonders aufschlussreich ist der Süden Ägyptens.",
+      "problem": "Eine Ansage, die der Leser nicht braucht, weil der Satz den Inhalt schon zeigt. Zusammen mit Merksätzen am Absatzende wie „Beides kann zugleich wahr sein.“ fällt das Muster auf."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Als die schwarzen Banner 749 den Irak erreichten, stellte sich heraus,",
+      "problem": "Im Kapitel „Das Ende der Umayyaden“ folgen Chorasan, die schwarzen Banner, die Abbasiden, al-Abbas, Zab und Abd ar-Rahman dicht aufeinander. Man muss zurücklesen, um den Faden zu halten."
+    }
+  ],
+  "urteil": "Ja, der Text erzählt die Spaltung des Kalifats mit Menschen und Konflikten, nur gegen Ende drängen Namen und Richtungen den Faden zurück.",
+  "datum": "2026-12-28",
+  "stand": "6ac1f5449662"
+}

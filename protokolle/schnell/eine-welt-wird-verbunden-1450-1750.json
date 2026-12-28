@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/eine-welt-wird-verbunden-1450-1750.md",
+  "ton": 3,
+  "ton_grund": "Der Anfang ist eine Szene in Potosí, danach überwiegt Erklärung mit einzelnen Erzählstücken; der Ton bleibt im Ganzen gleich, wird aber zum Schluss hin überblicksartiger.",
+  "ton_zitat": "Auf den Zuckerplantagen war die Arbeit so hart, dass die Sterblichkeit die Geburten überstieg",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Geschenke, Tuche, Hüte und Honig, wirkten auf die Höfe in Asien wie Krämerware.",
+    "grund": "Ein knapper, konkreter Satz zeigt in einem Bild, wie Europas Angebot an Asiens Höfen ankam, ohne Vorwurf und ohne Pathos."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "In Asien blieben die großen Reiche stärker, reicher und volkreicher.",
+      "problem": "Der Abschnitt „Warum nicht sofort?“ wiederholt, was „Zwischen Indien und China“ und „Indiens Mogulreich“ schon gezeigt haben. Zusammen mit „Wer sah, was geschah?“ und „Was blieb“ wird das letzte Drittel zu einer Reihe von Überblicken, in denen die Erzählung kaum noch vorankommt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer etwas sah, sah es meist aus dem Fenster seines eigenen Vorteils.",
+      "problem": "Am Ende vieler Absätze steht ein Merksatz mit „Wer …“ (etwa „Wer sich davon unberührt glaubte, irrte sich oft“, „Wer genießen konnte, sah meist nicht“). Die Serie macht die Schlüsse vorhersehbar und nimmt den Abschnitten die Wirkung."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "ein griechischer Abenteurer namens Phaulkon stieg unter König Narai zum mächtigen Berater auf",
+      "problem": "Der Abschnitt „Zwischen Indien und China“ reiht auf kurzem Raum Aceh, Siam, Ayutthaya, Mataram, Vietnam und die VOC mit je eigenen Herrschern und Ereignissen. Man muss zurücklesen, um die Akteure auseinanderzuhalten."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Japan lieferte aus eigenen Bergwerken ähnlich viel.",
+      "problem": "Verdacht: „ähnlich viel“ wie Potosí wirkt zu hoch angesetzt und ist ohne Beleg im Text. Die Quellenliste nennt dafür keine Zahl."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, dank der Potosí-Szene, der klaren Leitfrage und der Fragen am Kopf; die Mitte wird dichter, und die letzten Abschnitte wiederholen die Einsicht, dass Europa nicht allein herrschte.",
+  "datum": "2026-12-28",
+  "stand": "88bc24aa8e0e"
+}

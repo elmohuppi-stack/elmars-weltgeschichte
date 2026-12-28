@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/rote-khmer.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit den Soldaten in Phnom Penh und die Überlebenden-Kapitel tragen Menschen und Konflikte; die Kapitel „Krieg, der den Boden bereitete“ und „Was folgte aus der Idee?“ werden sachlicher, ohne den Faden zu verlieren.",
+  "ton_zitat": "Die Menschen arbeiteten von vor Sonnenaufgang bis in die Nacht, auf Rationen aus dünner Reissuppe.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Junge Soldaten in schwarzen Kleidern, viele keine zwanzig Jahre alt, ziehen in die Hauptstadt ein.",
+    "grund": "Der Einstieg zeigt in einem Satz Täter, Ort und Moment, und die Frage, warum die Bewohner winken, legt den Schrecken offen, bevor er erklärt wird."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Die Schätzungen liegen meist zwischen 1,5 und 2 Millionen",
+      "problem": "Die Antwort im Kopf nennt 1,5 bis 2 Millionen, der Text unter „Reis für die Fremde“ 1,5 bis 2,2 Millionen Tote. Ein aufmerksamer Leser bemerkt die Abweichung und fragt sich, welche Zahl gilt. Eine Angleichung wäre nötig."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Örtliche Kader meldeten Erfolge, die es nicht gab",
+      "problem": "„Kader“ wird nie erklärt, auch nicht bei der späteren Erwähnung in „Die Schule, die ein Gefängnis wurde“. Ohne Vorwissen bleibt offen, wer diese Funktionäre waren. Ein kurzer Halbsatz würde reichen."
+    }
+  ],
+  "urteil": "Ein dichter, gut lesbarer Artikel mit starkem Einstieg, der sich lohnt; die Zahlenangabe und ein unerklärter Begriff sind die einzigen spürbaren Stellen.",
+  "datum": "2026-12-28",
+  "stand": "f8f8d22bf34c"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/mittelalter/deutschland-reich-im-mittelalter.md",
+  "ton": 4,
+  "ton_grund": "Szenen wie Karl in Rom, Otto III. und Canossa tragen den Text und lassen die Frage nach dem Ausgang offen; die Kapitel über Städte, Wege, Münzen und Ostsiedlung werden dagegen zur Erklärung, dort fällt der Ton auf 3.",
+  "ton_zitat": "Der Knabe sprang in den Rhein und musste herausgezogen werden.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Graf oder Herzog war nicht bloß ein Vertreter des Königs, er hatte eigene Güter, eigene Leute und eigene Ehre.",
+    "grund": "Ein kurzer Absatz erklärt, warum Macht im Reich anders funktionierte als in einem Staat, und macht es an Personen anschaulich."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "1096, beim Aufbruch zum Ersten Kreuzzug, ermordeten Banden dort Hunderte",
+      "problem": "Nach dem Kapitel über Bücher und Gelehrte (Ende 15. Jahrhundert) springt der Text im Abschnitt „Die Pest und die Verfolgung“ zurück ins Jahr 1096. Auch die Kapitel Städte, Dorf, Wege und Ostsiedlung sind thematisch statt chronologisch geordnet, sodass die Zeitlinie beim Lesen mehrfach zurückspringt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Es war kein Staat, aber der Anfang einer Ordnung, die sich auf Recht statt auf den König allein stützte.",
+      "problem": "Die Formel „Es war kein X, aber …“ und die Serie rhetorischer Fragen am Abschnittsanfang („Wem gehört Karl?“, „Und die Menschen selbst?“) wiederholen sich. Das Muster fällt auf und nimmt dem Schluss etwas von seinem Gewicht."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Klöster und die Gemeinschaften der Beginen eine der wenigen Möglichkeiten zu lesen, zu lehren und zu leiten",
+      "problem": "„Beginen“ wird nicht erklärt. Ohne Vorwissen bleibt offen, was diese Gemeinschaften waren. Ähnlich ist es bei „Kummet“ und „Kulturkampf“, die ebenfalls ohne Erklärung stehen."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut gebauter Überblick mit starken Szenen und klarer Leitfrage; er verliert sich in den Wirtschafts- und Alltagskapiteln in der Mitte und springt dort in der Chronologie.",
+  "datum": "2026-12-28",
+  "stand": "3507a665633e"
+}

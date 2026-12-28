@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/brexit-und-union.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene im Parlament, danach überwiegen Zusammenhänge und Zahlen; Menschen wie Heath, Wilson, Cameron und Burnham tragen einzelne Abschnitte, bleiben aber meist knapp.",
+  "ton_zitat": "Die Gemeinschaft, über die man 1975 abgestimmt hatte, war vor allem ein Zollgebiet mit gemeinsamer Agrarpolitik.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer das Austrittslager fair beschreiben will, muss diese Antworten ernst nehmen.",
+    "grund": "Die Gründe beider Lager werden mit ihren stärksten Argumenten dargestellt, bevor der Text urteilt, und die Deutungen sind als Deutungen gekennzeichnet."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "in Belfast, gemeinsam mit den Unionisten, Sinn Féin.",
+      "problem": "Der Satz zählt Parteien auf, die das Königreich verlassen wollen, und nennt dabei auch die Unionisten, die das Gegenteil wollen. Man muss zweimal lesen, um zu erkennen, dass nur Sinn Féin gemeint ist und die Unionisten nur mitregieren."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Das schottische Parlament hatte im Mai mit 72 zu 55 Stimmen",
+      "problem": "Im Abschnitt „Nach den Wahlen von 2026“ und im Burnham-Absatz folgen Ergebnisse, Namen, Parteien und Daten dicht hintereinander. Der Leser muss sich viele Zahlen und Personen gleichzeitig merken, obwohl nur wenige davon für die Leitfrage tragen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ob das geschieht, weiß heute niemand.",
+      "problem": "Das Schlusswort des Absatzes über ein künftiges Parlament ist ein Merksatz, wie er im Text mehrfach am Absatzende steht („Erledigt war sie nicht.“, „So etwas hatte es noch nie gegeben.“). Die Wiederholung macht die Abschlüsse vorhersehbar."
+    }
+  ],
+  "urteil": "Ein gut erzählter, ausgewogener Überblick mit einem klaren Schluss, der an dichten Wahlabschnitten und an wiederkehrenden Merksätzen an Schwung verliert.",
+  "datum": "2026-12-28",
+  "stand": "224b4ca8b2c9"
+}

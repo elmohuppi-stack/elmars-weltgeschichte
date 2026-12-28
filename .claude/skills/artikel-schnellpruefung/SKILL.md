@@ -18,7 +18,7 @@ Das Skript liegt unter `.claude/skills/artikel-schnellpruefung/scripts/schnell.p
 
    > Arbeitsverzeichnis: `<absoluter Pfad>`. Lies `.claude/skills/artikel-schnellpruefung/references/kriterien.md` und danach den ganzen Artikel `<pfad>` (bei langen Dateien in mehreren Teilen, bis zum Ende). Beurteile ihn nach den Kriterien und schreibe das Ergebnis nach `protokolle/schnell/<dateiname ohne .md>.json`. Führe dann `python3 .claude/skills/artikel-schnellpruefung/scripts/schnell.py pruefe <pfad>` aus und berichtige, was es bemängelt. Kein Internet. Ändere keine andere Datei. Antworte nur mit „fertig“.
 
-3. **Übersicht bauen:** `python3 <skript> uebersicht`. Sie steht danach in `protokolle/schnellpruefung.md`.
+3. **Übersicht bauen:** `python3 <skript> uebersicht`. Sie steht danach in `protokolle/schnellpruefung.md`. Die Ergebnisse der langen Fassungen erscheinen beim nächsten Build auch auf der Website unter `/qualitaet/`.
 4. **Stichprobe:** Fünf Ergebnisse, darunter zwei rote und zwei grüne, selbst am Artikel nachsehen. Tragen die Zitate das Urteil? Wenn nicht, das im Bericht sagen.
 
 Die Ampel vergibt das Skript nach festen Regeln, nicht das Modell. Das Skript prüft auch, ob jedes Zitat wörtlich im Artikel steht.

@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/arabien-vor-dem-islam.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit der Nadschran-Szene und die Erzählung von Mekka, Yathrib und den Suchenden tragen den Text mit Menschen und Konflikten; in den Abschnitten zu Kamel, Wallfahrt und Religion wird er stellenweise erklärender, bleibt aber im Ganzen bei Stufe 4.",
+  "ton_zitat": "Wer ausgestoßen wurde, war fast schutzlos, denn niemand würde ihn rächen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Berichte sind parteiisch, und ihre Einzelheiten lassen sich nicht alle prüfen.",
+    "grund": "Der Artikel sagt früh, wie sicher seine Quellen sind, und der Einstieg mit der Szene aus Nadschran zieht trotzdem hinein. Die spätere Rückkehr zur Szene schließt den Bogen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Byzanz nahm 581 den Ghassanidenfürsten al-Mundhir gefangen, weil man ihm misstraute.",
+      "problem": "Im Abschnitt „Zwei Riesen erschöpfen sich“ folgen Herrscher, Jahreszahlen und Schauplätze in kurzer Folge aufeinander (Ghassaniden, Lachmiden, Dhu Qar, Maurikios, Chosrau, Herakleios). Man muss mehrmals zurücklesen, um den Faden des Krieges zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Er begann nicht bei null.",
+      "problem": "Am Ende vieler Abschnitte steht ein Merksatz (ähnlich „Mehr sollte man aus den Quellen nicht herauslesen“ und „Das ändert den Blick auf die Leitfrage“). In Serie wirkt das belehrend und nimmt dem Schluss einzelner Abschnitte die Wirkung."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine starke, gut belegte Erzählung mit klarer Quellenlage; die dichte Kriegsschilderung und die wiederkehrenden Merksätze bremsen sie etwas.",
+  "datum": "2026-12-28",
+  "stand": "ee2f6596c39e"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/afrika-nord.md",
+  "ton": 4,
+  "ton_grund": "Menschen und Konflikte tragen den Text, Fakten kommen dort, wo die Geschichte sie braucht; im Mittelteil über die Dynastien des Maghreb wird er vorübergehend zur Aufzählung.",
+  "ton_zitat": "Massinissa bekam ein großes Königreich und regierte es über fünfzig Jahre.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sie weigerte sich, weil sie Christin war.",
+    "grund": "Ein kurzer Satz, der die Fallhöhe der Perpetua-Szene sofort klarmacht und den Leser in den Text zieht."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Ihre Gelehrten reisten weit; Ibn Battuta aus Tanger kam bis China und bis Mali.",
+      "problem": "In der Passage „Die Küste und die Wüste“ reihen sich Dynastien, Städte, Handelspartner und Gelehrte fast ohne Pause aneinander (Meriniden, Zayyaniden, Hafsiden, Genua, Pisa, Barcelona, Fès, Sidschilmasa, Portugiesen). Man muss beim Lesen oft zurückblättern, um den Faden wiederzufinden."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Es ist ein gutes Beispiel dafür, dass auch naturwissenschaftliche Befunde gedeutet werden müssen.",
+      "problem": "Ein Merksatz am Ende eines Absatzes, der die Lehre ausspricht, die der Absatz schon gezeigt hat. Das wirkt belehrend und kommt mehrfach vor, etwa bei „Die nächste Zeit würde vom Meer her kommen“ oder „Beides“."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich: Perpetua, Augustinus und Ibn Chaldun tragen den Text; die Dynastienreihen im Mittelteil verlangen Geduld.",
+  "datum": "2026-12-28",
+  "stand": "3cc2ac5bfcf8"
+}

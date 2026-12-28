@@ -1,0 +1,47 @@
+{
+  "datei": "content/querschnitt/vietnam.md",
+  "ton": 3,
+  "ton_grund": "Zusammenhänge werden erklärt, Szenen stehen vor allem am Anfang und bei den Trưng-Schwestern; in den Herrscherwechseln der Mitte rutscht der Text stellenweise in eine Reihe von Daten.",
+  "ton_zitat": "Die Herrschaft war nicht immer gleich dicht.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Um das Jahr 40 unserer Zeit reiten zwei Frauen an der Spitze eines Aufstands, so erzählt die Überlieferung, auf Elefanten.",
+    "grund": "Die Szene steht gleich am Anfang und wird sofort mit dem Quellenvorbehalt verbunden; die spätere Erinnerung an die Schwestern wird im eigenen Kapitel nüchtern eingeordnet."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Dreizehnhundert Jahre später steht ein vietnamesisches Heer tief im Süden",
+      "problem": "Die Zahl passt nicht zu den eigenen Daten: Vom Aufstand um 40 bis zum Fall von Vijaya 1471 sind es etwa 1430 Jahre, nicht 1300. Wer die Stationen im Kopf hat, stutzt an dieser Stelle."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Die Rebellion der Brüder aus Tây Sơn, die 1771 begann, verdient mehr als einen Satz.",
+      "problem": "Das Kapitel wiederholt, was „Ein Land, zwei Höfe“ schon erzählt hat: 1771 die Erhebung, die Siege über Siam und China, Nguyễn Ánh als Sieger. Es hängt nach Gia Long an, und der Satz kündigt die Wiederholung selbst an. Die Erzählung würde gewinnen, wenn beide Abschnitte zusammengeführt würden."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Er schlug 1785 eine siamesische Flotte im Mekongdelta und 1789 ein chinesisches Heer",
+      "problem": "In den beiden Abschnitten zu den Höfen folgen Familien, Brüder, Kaiser und Schlachten mit Jahreszahlen in dichter Folge. Auch der Name Nguyễn steht für eine Familie und für mehrere Personen. An diesen Stellen muss man zurücklesen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer Vietnam nur als Opfer sieht, unterschätzt es. Wer nur den Eroberer sieht, vergisst, woher er kam.",
+      "problem": "Der Schluss setzt einen zweiteiligen Merksatz, der so auch am Ende vieler Artikel steht. Dazu kommen Muster wie „Das ist die Antwort auf die Frage“ und „endete nicht in Hochmut, sondern in“. Das wirkt eher wie eine Formel als wie eine Beobachtung aus dem Text."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Im 13. Jahrhundert griffen die Mongolen Đại Việt dreimal an.",
+      "problem": "Der Name Đại Việt für den vietnamesischen Staat wird nirgends erklärt, und auch der Konfuzianismus, der den ganzen Text prägt, bleibt ohne Erläuterung. Für Leser ohne Vorwissen ist das an einzelnen Stellen hinderlich."
+    }
+  ],
+  "urteil": "Ja, das lohnt sich: eine gut erzählte Geschichte von Eroberung und Befreiung, die ihre Quellen ehrlich einordnet; die Schwächen sind die doppelte Erzählung der Tây-Sơn-Brüder, eine falsche Jahreszahl und ein paar Schlussmuster.",
+  "datum": "2026-12-28",
+  "stand": "cfc8b4cf2678"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/geschichte-der-lebensmittelversorgung.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit eingestreuten Szenen (Dorf, Agora, Tlatelolco, Kairo, Supermarkt am Anfang und Ende), die Mitte wird zwischen den Kapiteln etwas aufzählender, bleibt aber insgesamt im Erklärton.",
+  "ton_zitat": "Der Staat ließ die Versorgung nicht dem Zufall.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Blieb er aus, wurde es ernst: Die Handwerker der Königsgräber legten um 1157 vor Christus deshalb die Arbeit nieder.",
+    "grund": "Ein konkreter Konflikt mit namenlosen, aber greifbaren Menschen macht aus einer Wirtschaftsfrage eine Geschichte, und die Zahl steht dort, wo sie gebraucht wird."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Vom 11. Jahrhundert an wuchsen in Europa Bevölkerung und Städte wieder.",
+      "problem": "Nach dem Inkareich von 1519 springt der Text zurück ins 11. Jahrhundert. Dazwischen stehen die Kapitel „Salz, Rauch und Eis“ und „Basare, Garküchen und Marktaufseher“, die ohne klare Zeitlinie zwischen Antike, Mittelalter und 19. Jahrhundert wechseln. Wer die Jahrhunderte mitzählt, verliert hier den Faden."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Unter den Qing wurde daraus im 18. Jahrhundert ein weit gespanntes Netz.",
+      "problem": "Die Dynastie der Qing wird nirgends eingeführt, und auch „Großen Sprungs“ und die „südlichen Song“ bleiben ohne Erklärung. Ein Leser ohne Vorwissen muss hier raten, was gemeint ist."
+    }
+  ],
+  "urteil": "Lesenswert: Der Text führt konkret von Dorfvorrat über Athen und Rom bis zum Supermarkt und kehrt am Ende zur Szene am Kühlregal zurück. Der Zeitsprung im Mittelteil und ein paar unerklärte Begriffe kosten etwas, nicht den Faden.",
+  "datum": "2026-12-28",
+  "stand": "cd29a6b7ebd2"
+}

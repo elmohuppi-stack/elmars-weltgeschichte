@@ -1,11 +1,12 @@
 # Zwei Stufen: bauen (node), ausliefern (nginx). Muster wie app-template.
-# Kontext ist die Repo-Wurzel, weil die Website aus content/ gebaut wird.
+# Kontext ist die Repo-Wurzel, weil die Website aus content/ und protokolle/ gebaut wird.
 FROM node:22-alpine AS build
 WORKDIR /src/site
 COPY site/package.json site/package-lock.json ./
 RUN npm ci --no-audit --no-fund
 COPY site/ ./
 COPY content/ ../content/
+COPY protokolle/ ../protokolle/
 RUN npm run build
 
 FROM nginx:alpine

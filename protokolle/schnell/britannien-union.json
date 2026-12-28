@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/britannien-union.md",
+  "ton": 4,
+  "ton_grund": "Menschen und Konflikte tragen die vier Kapitel (Llywelyn, Gwenllian, Glyndŵr, Flora MacDonald, die Strathnaver-Familien); in den Parlamentskapiteln wird stärker erklärt, der Schluss kehrt zur Synthese zurück, ohne den Ton zu wechseln.",
+  "ton_zitat": "Wie kam dann die Mehrheit zustande? Geld spielte eine Rolle.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Staat hatte zwei Völker vereint, ohne sie gleich zu machen.",
+    "grund": "Ein Satz fasst das Wales-Kapitel zusammen, ohne zu urteilen und ohne Pathos; die Sprache der Gerichte und die Bibel stehen dafür konkret im Text."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Sie sollte ausgleichen, dass die Schotten künftig die englischen Staatsschulden von rund 18 Millionen Pfund mittrugen.",
+      "problem": "Im Thronfolge- und Parlamentsteil häufen sich Summen und Zahlen (398.085 Pfund, 20.000 Pfund, 18 Millionen, 110 zu 69, 45 Abgeordnete) in wenigen Absätzen; man muss zurücklesen, um 'Equivalent' und die Zahlungen auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Betroffenen waren nicht nur Opfer.",
+      "problem": "Das Muster 'nicht nur ... sondern' steht in mehreren Kapiteln (etwa auch bei 'Es war ein Schreiben von Adligen, nicht eine Stimme des ganzen Volkes.'); es wirkt wie eine wiederkehrende Gegenüberstellung, die das Abwägen vorgibt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Es war ein Schreiben von Adligen, nicht eine Stimme des ganzen Volkes.",
+      "problem": "Gleich mehrere Absätze enden mit einem kurzen Merksatz oder einer Gegenüberstellung; das wirkt im Verlauf formelhaft, obwohl die Aussagen selbst sachlich sind."
+    }
+  ],
+  "urteil": "Lohnt sich: starke Eröffnung in Darién, Figuren, die die Kapitel tragen, und ein Schluss, der die Frage offen lässt; die Mitte über Parlament und Thronfolge ist dichter und sachlicher, und die Gegenüberstellungen sollten etwas seltener werden.",
+  "datum": "2026-12-28",
+  "stand": "ad30dffcacbb"
+}

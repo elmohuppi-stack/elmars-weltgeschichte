@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/antike/bronzezeit-maechte.md",
+  "ton": 4,
+  "ton_grund": "Ein Schiffswrack und Szenen mit Königen, Schreibern und Arbeitern tragen den Text; im Abschnitt „Vier Mächte und ein Vasall“ wird er vorübergehend erklärender und bleibt dann bei den Menschen.",
+  "ton_zitat": "Der König von Babylon klagt, der Pharao habe ihm zu wenig Gold geschickt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ramses hielt, nach seiner eigenen Darstellung fast allein, stand, bis Verstärkung kam.",
+    "grund": "Die Schlacht von Kadesch wird über eine konkrete Lage erzählt, und die Quellenlage (Ramses’ Selbstdarstellung) wird gleich mitgeliefert."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Mit Menschen, Waren und Schrift reisten auch Vorstellungen.",
+      "problem": "Der Abschnitt „Die Götter im Gepäck“ steht nach „Nach dem Sturm“ und vor „Die Lehre des Wracks“. Er unterbricht den Weg vom Zusammenbruch zum Schluss, und sein Thema hängt nur lose am Rest."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Andere Proxydaten deuten auf längere Trockenheit im östlichen Mittelmeer.",
+      "problem": "„Proxydaten“ wird nicht erklärt. Auch „Kassiten“ taucht ohne Erklärung auf; ein Leser ohne Vorwissen muss hier raten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "So wirken die Händler von Tyros bis in jeden Text, den wir lesen.",
+      "problem": "Der Schlusssatz eines Absatzes ist ein Merksatz. Solche Sätze am Ende fast jedes Absatzes (etwa „Diplomatie war Familiensache.“) machen den Text belehrend."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, vor allem wegen des Wracks, der Briefe und der Schlacht von Kadesch; die Abschnitte über Götter und der Schluss bremsen etwas.",
+  "datum": "2026-12-28",
+  "stand": "c1431b894eab"
+}

@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/islam-heute.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit einer Szene am Anfang und einzelnen Menschen in den Länderabschnitten; der Ton bleibt sachlich und ändert sich im Verlauf kaum.",
+  "ton_zitat": "Saudi-Arabien und Iran werden oft als sunnitisch-schiitischer Gegensatz beschrieben.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sonst verbindet sie oft wenig. In Kabul dürfen Mädchen keine weiterführende Schule besuchen, in Jakarta leiten Frauen Universitäten.",
+    "grund": "Der Einstieg mit Jakarta und dem Kontrast zu Kabul trägt die Leitfrage in konkreten Bildern ein."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Am 28. Februar 2026 begannen die USA und Israel einen Krieg gegen Iran, Chamenei wurde bei Angriffen getötet.",
+      "problem": "Der Iran-Abschnitt drängt in einem Absatz Jahre, Zahlen und Ereignisse von 1980 bis 2026 zusammen; man muss zurücklesen, um die Reihenfolge zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die ehrlichere Frage lautet: Welche Menschen, wo, wann, und was tun sie daraus?",
+      "problem": "Der Schluss ist eine Ansage mit Merksatz; ähnlich enden viele Abschnitte („Die alte Vielstimmigkeit ist lauter geworden.“, „Wer die eine Seite erzählt, sollte die andere nicht weglassen.“), was den Text belehrender klingen lässt, als er ist."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Taliban berufen sich auf ihre Auslegung der hanafitischen Schule und auf Bräuche der paschtunischen Dörfer",
+      "problem": "„hanafitische Schule“ wird nicht erklärt; ohne Vorwissen bleibt offen, was die Auslegung der Taliban von anderen unterscheidet."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Nach dem Global Terrorism Index war es 2025 das am stärksten getroffene Land der Welt.",
+      "problem": "Verdacht, kein Fehler: Die Platzierung Pakistans ist nicht geprüft, und der Satz steht ohne Einschränkung im Text; die Angabe sollte am Index selbst nachgesehen werden."
+    }
+  ],
+  "urteil": "Ja, es lohnt sich: ein klar gebauter Überblick mit gutem Einstieg, dessen Dichte in den Iran-Passagen und ein paar Merksätze am Ende der Abschnitte die Lektüre bremsen.",
+  "datum": "2026-12-28",
+  "stand": "600c3e575b70"
+}

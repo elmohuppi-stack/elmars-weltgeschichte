@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/feuer-und-stein.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit erzählenden Inseln: Harmands Irrweg, Barnham, die Speere am Seeufer und die Lehrzeit in Pincevent tragen Szenen, die Kapitel zu Feuer und Ernährung wägen dagegen Forschungsstreite ab, ohne Szene.",
+  "ton_zitat": "Wrangham setzt das Kochen an den Anfang, vor fast zwei Millionen Jahren.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Wer so arbeitet, ohne Hast, war vor den Hyänen am Tier.",
+    "grund": "Die Boxgrove-Szene wird konkret und in ruhigem Tempo erzählt; Menschen werden als Handelnde sichtbar, und die Fakten ergeben sich aus der Handlung."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im Dezember 2025 veröffentlichte das Team um Rob Davis und Nick Ashton vom British Museum seine Ergebnisse aus Barnham in der Zeitschrift Nature.",
+      "problem": "Im Kapitel Feuer folgen Fundorte, Jahreszahlen, Forscher und Gegenthesen im Takt von zwei bis drei Sätzen aufeinander; wer die Daten behalten will, muss zurückblättern. Die Zeitleiste im Kopf hilft, aber der Text selbst trägt wenig Bild."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ein Feuer hütet niemand allein.",
+      "problem": "Der Schluss setzt Merksätze in Serie, und „Die Funde sagen etwas anderes“ oder „Es gibt dafür keinen Tag“ kehren als Ansagen wieder. Das wirkt wie ein Muster, nicht wie ein Gedanke, der aus dem Stoff kommt."
+    },
+    {
+      "feld": "form",
+      "zitat": "Weiter östlich, in der Felsnische Sibudu in Südafrika, liegen kleine Splitter aus Quarz, rund 64.000 Jahre alt.",
+      "problem": "Im Kopf passt die Station „Pfeile in Südafrika“ nicht: Das Jahr steht bei -62000, der Zeittext bei „vor etwa 64.000 Jahren“. Die Zahlen sollten zu einer Angabe gebracht werden."
+    }
+  ],
+  "urteil": "Lesenswert und sauber belegt; die Dichte aus Namen und Jahreszahlen im Feuer-Kapitel verlangt Aufmerksamkeit, und der Schluss sagt mehr in Merksätzen, als der Stoff hergibt.",
+  "datum": "2026-12-28",
+  "stand": "3438cc77549a"
+}

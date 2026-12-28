@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/arabischer-nationalismus.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene am Balkon in Alexandria und kehrt am Ende dorthin zurück, dazwischen überwiegt die Erklärung von Zusammenhängen, die Spannung bleibt aber zurückhaltend.",
+  "ton_zitat": "Nach 1958 teilte sich die arabische Welt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Oberst auf dem Balkon versprach Würde.",
+    "grund": "Der Schluss greift die Eröffnungsszene auf und verbindet Anfang und Ende, ohne den Text zu verlängern."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Im selben Jahr 1958 stürzten in Bagdad Offiziere die Monarchie",
+      "problem": "Der Satz steht hinter dem Irak-Versuch von 1963 und nennt doch 1958 als „selben Jahr“. Entweder ist die Jahreszahl falsch oder der Bezug, ein Leser stolpert hier und muss zurückblättern."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "In Libyen regierte ab 1969 der Oberst Muammar al-Gaddafi.",
+      "problem": "Der Abschnitt „Die Generäle bleiben“ reiht Länder, Jahre und Namen aneinander. Am Ende des Textes wird es dadurch dicht, und die Linie des Artikels geht in der Aufzählung verloren."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Was nicht gelang, war ein Staat.",
+      "problem": "Mehrere Abschnitte enden mit einem Merksatz in gleicher Form (etwa „Die Parole Einheit blieb, die Grenzen auch.“). Die Wiederholung wirkt schematisch und nimmt den Schlüssen etwas Gewicht."
+    }
+  ],
+  "urteil": "Lohnt sich: Ja, der Text ist klar aufgebaut, mit Szene, Leitfrage und Schluss, und die Schwächen liegen in einer Jahreszahl im Abschnitt über den Kalten Krieg und in den dichten Länderaufzählungen am Ende.",
+  "datum": "2026-12-28",
+  "stand": "af1ce98dfd73"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/amerika-norden.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit szenischen Einsprengseln: Der Einstieg in Jamestown und die Anekdoten um Pocahontas tragen, dazwischen werden Zusammenhänge sachlich entwickelt; der Schluss bleibt reflektierend.",
+  "ton_zitat": "Die Kolonisten drängten vor, verlangten Unterwerfung unter englisches Recht und kauften Boden zu Bedingungen, die ihre Nachbarn kaum durchschauten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Frühjahr 1610 verlassen die letzten Bewohner von Jamestown die Stadt.",
+    "grund": "Der Text beginnt mitten in einer Szene mit einem klaren Bild und stellt damit die Leitfrage, warum die Kolonie überhaupt überlebte."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Die britischen Kolonien zählten weit über eine Million Menschen, Weiße und Versklavte.",
+      "problem": "Die Frage „Warum siegte England über Frankreich?“ in den Kopfdaten wird mit Seemacht, Mitteln aus dem Mutterland und indigenen Bündnissen beantwortet; im Entwurf steht davon nur die Bevölkerungszahl. Der Abschnitt „Der große Krieg“ lässt die Antwort offen, und das fällt einem Leser auf, der sie gerade erwartet."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Funde an einem Mädchenskelett belegen, dass es zum Kannibalismus kam.",
+      "problem": "Die Deutung wird als sicher formuliert, dabei ist sie in der Forschung umstritten. Ein Hinweis wie „nach Auswertung der Funde“ oder eine Angabe, was gesichert und was vermutet ist, würde den Satz fassen."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, ein klar gebauter Text mit starken Szenen; schwächer ist vor allem die Antwort auf die Frage nach dem Sieg über Frankreich, die der Entwurf nicht trägt.",
+  "datum": "2026-12-28",
+  "stand": "31bb1f486939"
+}

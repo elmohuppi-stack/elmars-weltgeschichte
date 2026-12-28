@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/britische-kultur.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Chaucer, Shakespeare, Dickens und die Beatles tragen die Abschnitte; in „Die Stadt redet“ und „Die Regeln des Spiels“ rutscht der Text zeitweise in Bericht und Aufzählung ab.",
+  "ton_zitat": "Für alle anderen gab es das Pub.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Ein großer Name für ein rundes Holzgebäude von etwa dreißig Metern Durchmesser",
+    "grund": "Der Name Globe wird gleich mit dem Bau verbunden; das Bild vom Anfang kehrt am Ende zurück und trägt den Schluss."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Ein Theater brennt, ein Schuljunge klebt Etiketten, vier Musiker fliegen nach New York.",
+      "problem": "Der Vorspann verspricht einen Schuljungen, der Etiketten klebt. Im Text verpackt Dickens dagegen Schuhwichse; von Etiketten steht dort nichts. Der Vorspann sollte an den Text angepasst werden."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "August Wilhelm Schlegel begann eine Übersetzung, die unter Ludwig Tieck von Dorothea Tieck und Wolf Heinrich von Baudissin",
+      "problem": "Im Kapitel „Ein Empire liest mit“ folgen Macaulay, James, Kipling, Worrell, Herder, Goethe, Schlegel, Tieck, Aldridge und Jones fast ohne Atempause aufeinander. Jeder Name ist kurz erklärt, aber man muss beim Lesen zurückblättern, um den roten Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Spott über die eigenen Institutionen wurde zum Exportartikel.",
+      "problem": "Die Merksätze am Ende von Absätzen häufen sich, etwa bei „Aus der Handschrift für wenige wurde Ware“ oder „Vieles von dem, was heute als britischer Pop gilt, ist ohne diese Einwanderer nicht zu denken“. Sie sprechen die Lehre aus, die der Absatz schon gezeigt hat, und wirken dadurch belehrend."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich: Dickens, Shakespeare und die Beatles tragen den Text und die Deutung ist sauber belegt; die Namensketten im Kapitel über das Empire und die Merksätze am Absatzende bremsen den Lesefluss.",
+  "datum": "2026-12-28",
+  "stand": "e77acdd822ec"
+}

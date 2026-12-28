@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/osmanen-safawiden-moguln.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit dem Sultan in Konstantinopel und die Mitte mit Ismail, Babur und Akbar tragen Menschen und Konflikte; im Abschnitt zwischen Kaffee und Tulpen werden Ereignisse dagegen nur aneinandergereiht.",
+  "ton_zitat": "Sein Tagebuch ist eines der lebendigsten Herrscherzeugnisse der Zeit: Er beschreibt Melonen, Gärten, Zechgelage, die Pflanzen Indiens und sein Heimweh.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein muslimischer Herrscher nahm die berühmteste Kirche der Christenheit für seinen Glauben und gab zugleich den Christen ein Oberhaupt.",
+    "grund": "Der Einstieg zeigt in einer Szene zwei Gesten zugleich und stellt damit die Leitfrage, bevor die Erklärung beginnt."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "In Istanbul nannte man später die Jahre von 1718 bis 1730 die Tulpenzeit.",
+      "problem": "Die letzten Kapitel springen zwischen Jahrhunderten hin und her: Kaffee um 1550, Druckerei 1727, dann Tulpenzeit, Selim, Frauen, und erst danach wieder das 18. Jahrhundert. Der Faden trägt, aber der Leser verliert die Zeitlinie, die die Mitte des Textes gehalten hatte."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Die Janitscharen stürzten ihn 1807. Sein Nachfolger Mahmud II. löste sie 1826 mit Kanonen auf.",
+      "problem": "Im Abschnitt „Tulpen und Reformer“ folgen Jahreszahlen und Namen dicht aufeinander (1718, 1727, 1730, Selim III., 1807, 1826, Müteferrika). Man muss zurücklesen, um zu behalten, wer wann was tat."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Überall gab es ein Recht der Herrscher neben dem Recht der Gelehrten. Überall zählte die Dynastie.",
+      "problem": "Die Schlussabschnitte setzen auf Dreiergruppen und Anaphern („Überall …“, „Und überall …“) und enden mit Merksätzen. Das wirkt wie ein Muster, das den Schluss festlegt, statt die Antwort aus dem Stoff zu entwickeln."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Ismail stammte aus einem Sufiorden, dem der Safawiden, dessen Anhänger, türkische Stammeskrieger mit roten Kopfbedeckungen, in ihm beinahe ein übermenschliches Wesen sahen.",
+      "problem": "Ein Schachtelsatz mit drei eingeschobenen Relativkonstruktionen. Beim ersten Lesen ist unklar, ob „dem der Safawiden“ zum Orden oder zu den Anhängern gehört, und die Herkunft der Safawiden wird so nur angedeutet."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text hat einen starken Einstieg und trägt Menschen durch die Mitte, doch die späten Kapitel verlieren an Zeitlinie und Klarheit, und die Schlüsse folgen einem Muster.",
+  "datum": "2026-12-28",
+  "stand": "476b49a7a8de"
+}

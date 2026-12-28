@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/china-und-europa.md",
+  "ton": 3,
+  "ton_grund": "Essayistische Erklärung mit einer Messe-Szene am Anfang und Gegenüberstellungen; der Ton bleibt über den ganzen Text sachlich-erklärend und ändert sich kaum.",
+  "ton_zitat": "Wer früher nur Markt sah, sieht jetzt auch Macht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Rechnung ging nur zur Hälfte auf.",
+    "grund": "Die Wette-Geschichte wird als Gegenüberstellung von Erwartung und Ergebnis erzählt und gibt dem Abschnitt eine Pointe, die den Leser weiterlesen lässt."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Die ehrliche Antwort auf die Frage dieses Artikels lautet:",
+      "problem": "Der Schluss fasst die Antwort auf die Leitfrage noch einmal zusammen und hängt einen Merksatz an. Das ist nicht falsch, wiederholt aber, was der Text schon gesagt hat, und wirkt dadurch etwas glatt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der Große Sprung in den Hunger war ein Extremfall, die strenge Ein-Kind-Politik und die lange Zero-Covid-Strategie jüngere Beispiele.",
+      "problem": "Der Große Sprung wird nirgends erklärt. Ohne Vorwissen bleibt offen, was damit gemeint ist; ähnlich knapp kommt Zero-Covid vor. Ein kurzer Halbsatz würde reichen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Der Streit ist nicht technisch, sondern politisch.",
+      "problem": "Das Muster „nicht X, sondern Y“ und die Ansagen „Wer … sieht“ kehren mehrfach wieder und machen einige Absätze vorhersehbar."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text prüft die Erzählung vom Aufstieg Chinas und Abstieg Europas mit Zahlen, Geschichte und Gegenargumenten und bleibt gut gegliedert; gegen Ende wird er etwas glatt und wiederholt sich.",
+  "datum": "2026-12-28",
+  "stand": "459118fcc025"
+}

@@ -1,0 +1,47 @@
+{
+  "datei": "content/epochen/neuzeit/geschichte-der-usa.md",
+  "ton": 3,
+  "ton_grund": "Sachliche Erklärung mit einzelnen szenischen Inseln wie Boston, Saratoga und Yorktown; Einleitung und Schluss kommentieren stärker, und die Ereignisabschnitte der Mitte reihen stellenweise nur Daten aneinander.",
+  "ton_zitat": "Das war ein schwerer Fehler. Statt die Opposition einzuschüchtern, stärkte er den Zusammenhalt der Kolonien.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Rechte erhielten sie dadurch nicht. Im Gegenteil: Ihre bloße Existenz vergrößerte das politische Gewicht der Staaten, die sie versklavten.",
+    "grund": "Der Abschnitt zur Verfassung denkt einen Gedanken zu Ende: Die Dreifünftelklausel wird erklärt und sofort in ihrer Wirkung gedeutet. Fakten und Urteil sind klar getrennt."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Die indigene Bevölkerung war politisch und kulturell äußerst vielfältig. Zu den bedeutenden Gesellschaften gehörten.",
+      "problem": "Der Satz endet nach „gehörten“ mit einem Punkt, die Aufzählung folgt erst im nächsten Satz. Ebenso bricht „Die wichtigsten Konkurrenten waren.“ im Abschnitt über die europäischen Mächte ab, bevor Spanien, Frankreich und England genannt werden. Das wirkt wie ein Rest aus einer Vorlage und sollte geglättet werden."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Die Unabhängigkeitsbewegung wurde wesentlich von wohlhabenden und politisch einflussreichen Männern getragen",
+      "problem": "Der Gedanke steht schon im Kapitel zur Revolution (Kaufleute, Plantagenbesitzer), und „Nicht allein durch den freien Markt“ kommt mehrfach vor. Die Abschnitte unter „Was Europäer häufig falsch verstehen“ und der Schluss wiederholen diese Thesen noch einmal, das bremst das Ende."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "1845 trat Texas der Union bei, 1846 wurde das Oregon-Gebiet vertraglich geteilt, und 1848 brachte der Krieg gegen Mexiko Kalifornien und den Südwesten.",
+      "problem": "Im Expansionsabschnitt und bei der Staatenliste folgen Jahreszahlen und Namen dicht aufeinander. Man muss an mehreren Stellen zurücklesen; eine Auswahl der wichtigsten Schritte hätte gereicht."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Nun ließ er sich viel schneller durchqueren",
+      "problem": "Das „er“ bezieht sich auf den Kontinent aus dem Satz davor, doch die Konstruktion stolpert. Eine klare Fassung wie „Nun ließ sich der Kontinent viel schneller durchqueren“ würde den Faden halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Besonders aufschlussreich ist der Streit zwischen Hamilton und Jefferson.",
+      "problem": "Ansagen wie „Das ist ein wichtiger Punkt“, „Pikant ist, dass“ und „Hier liegt ein wichtiger Schlüssel“ kündigen eine Bedeutung an, statt sie zu zeigen. Sie kommen über den ganzen Text verteilt vor und lassen den Text stellenweise belehrend klingen."
+    }
+  ],
+  "urteil": "Lesenswert und in der Deutung ausgewogen; die Mitte braucht Straffung bei Daten und Wiederholungen, und die zwei Satzbrüche und die Ansagen sollten raus.",
+  "datum": "2026-12-28",
+  "stand": "408bf93e984f"
+}

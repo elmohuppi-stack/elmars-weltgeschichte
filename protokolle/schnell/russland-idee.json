@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/russland-idee.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit dem Brief und dem Arzt ist szenisch, danach überwiegen Zusammenhänge und Einordnung, und zum Schluss wird wieder eine Szene aufgegriffen.",
+  "ton_zitat": "Die Slawophilen waren keine Verteidiger der Tyrannei. Sie wollten die Leibeigenschaft abschaffen und Redefreiheit.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "der Brief sei wie ein Pistolenschuss in dunkler Nacht gewesen.",
+    "grund": "Ein konkretes Bild aus Herzens Erinnerung führt in das Thema und hält den Streit über den ganzen Text hinweg greifbar."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Dieser Teil erzählt diesen Streit, nicht als Zeitleiste, sondern als Gespräch, das über Generationen weitergeht.",
+      "problem": "Die Formel „nicht X, sondern Y“ kündigt den Aufbau an, statt ihn zu zeigen. Dazu kommen Merksätze am Ende mehrerer Absätze wie „Die Kategorien waren nie sauber.“ oder „Er ist ein schöner Vers und eine schlechte Methode.“, die den Leser jedes Mal kurz aus der Erzählung holen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Dichterin Anna Achmatowa stand im Terrorjahr siebzehn Monate lang in Schlangen",
+      "problem": "„Terrorjahr“ wird nicht erklärt; ohne Vorwissen bleibt offen, welches Jahr gemeint ist. Ähnlich unerklärt sind „Volkstümler“ und „Ethnogenese“, die der Text nur kurz umschreibt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text trägt über seine Strecke einen klaren Gedankenfaden; die Schwächen liegen in einzelnen Formeln und wenigen unerklärten Begriffen.",
+  "datum": "2026-12-28",
+  "stand": "b8b47f9bcdf4"
+}

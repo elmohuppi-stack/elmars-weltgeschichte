@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/der-westen-erobert-die-welt-1750-1914.md",
+  "ton": 3,
+  "ton_grund": "Die Szenen am Anfang und in der Mitte (Macartney, Lin Zexu, Manchester, Adua, Tsushima) erzählen mit Menschen und Konflikten, doch ab „Draht, Dampf und Gold“ und in den Themenkapiteln „Frauen“, „Sammeln, messen, benennen“ oder „Rechtfertigungen“ sinkt der Text in Erklärung und Aufzählung.",
+  "ton_zitat": "Der Kaiser hatte aus seiner Sicht gute Gründe.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Fabrik brauchte Baumwolle, der Pflücker bezahlte sie mit seinem Körper, der Weber verlor seinen Markt.",
+    "grund": "Der Satz verbindet Spinnerin, Pflücker und Weber zu einem Zusammenhang, den keiner von ihnen kennt. So wird aus einer Wirtschaftsstruktur ein Schicksal, und der Abschnitt bekommt Gewicht, ohne Pathos zu brauchen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Auf Java hatten die Niederländer nach einem großen Krieg von 1825 bis 1830 leere Kassen.",
+      "problem": "Der Abschnitt Südostasien und die Abschnitte Ozeanien und Lateinamerika reihen in kurzer Folge Inseln, Kolonien, Verträge, Jahreszahlen und Namen wie Multatuli, Rizal oder Liliuokalani aneinander. Je Absatz kommen drei bis fünf Gedanken, man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Kämpfer des Mahdi-Staates, auf britisch-ägyptischer Seite starben wenige Dutzend.",
+      "problem": "Der Mahdi und sein Staat werden im ganzen Artikel nicht erklärt; ohne Vorwissen weiß man nicht, wer hier kämpft. Ähnlich unerklärt bleiben „Erlass von Gülhane“ und die „Donghak-Lehre“, deren Inhalt sich nur erahnen lässt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das war keine Naturgesetzlichkeit. Es war das Ergebnis von Entscheidungen, Zufällen, Gewalt und Erfindungen",
+      "problem": "Die Formel „Es war kein X, es war ein Y“ kehrt in dieser Form und in ähnlichen Wendungen wie „nicht nur … sondern auch“ oder „Man sollte sich … nicht nur als … vorstellen“ mehrfach wieder. Die Sätze klingen dadurch nach Ansage und Einordnung statt nach eigenem Ton."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Die Eroberung veränderte auch das Leben der Frauen, auf beiden Seiten.",
+      "problem": "Nach dem China-Kapitel folgen mehrere Themenkapitel, die zeitlich und räumlich kaum an die Erzählung anschließen: Frauen, Plantagenarbeiter, Vermessung, Natur, Rechtfertigungen, Mission. Dazu kommt ein zweites Kapitel „Die Antworten“ nach einem ersten „Die Antworten im Osmanischen Reich“. Der Schluss wirkt so eher angehängt als aus dem Verlauf entwickelt."
+    }
+  ],
+  "urteil": "Lesenswert: Die Szenen vom Vertrag von Nanjing bis zum Russisch-Japanischen Krieg tragen den Text, doch die späteren Themenkapitel werden trockener und setzen Namen und Daten in Reihe, wodurch die Spannung nachlässt.",
+  "datum": "2026-12-28",
+  "stand": "9aed7f573513"
+}

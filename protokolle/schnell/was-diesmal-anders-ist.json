@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/was-diesmal-anders-ist.md",
+  "ton": 3,
+  "ton_grund": "Der Text ist überwiegend Erklärung: Er entwickelt Zusammenhänge und Gegenbeispiele, die Eröffnungsszene im Suezkanal wird nicht fortgeführt, der Ton bleibt sachlich-argumentierend bis zum Schluss.",
+  "ton_zitat": "Der Bruch erklärt auch, warum Malthus zunächst recht behalten zu haben schien und dann nicht mehr.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Die Ursache lag nicht allein in zu vielen Menschen und zu wenig Land, sondern auch in Eigentum und Politik.",
+    "grund": "Der Text prüft die Malthus-Regel am Irland-Beispiel und zeigt, dass Hunger nicht nur eine Frage der Bevölkerungszahl ist. So wird aus einem Zitat eine Argumentation."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wer aus Krisen lernt, muss auch die Fälle zählen, in denen es gut ging.",
+      "problem": "Viele Abschnitte enden mit einem Merksatz in dieser Form („Sicher ist nur …“, „Was man daraus macht, ist offen“). In Serie wirken sie wie Ansagen und nehmen dem Schluss der Abschnitte die Spannung."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Kein Reich der Vergangenheit hat so etwas erreicht.",
+      "problem": "Die Abgrenzung von der Vergangenheit („Kein Reich“, „Nie zuvor“, „kein römischer Kaiser“) kehrt in vielen Abschnitten wieder. Beim vierten oder fünften Mal wirkt sie wie ein Muster, nicht wie ein neuer Befund."
+    },
+    {
+      "feld": "form",
+      "zitat": "Sie sind auch mehr Forscherinnen, Erfinder, Handwerker und Lehrerinnen als je zuvor",
+      "problem": "Die Aufzählung wechselt die Form: Zwei Berufe stehen in weiblicher Form, zwei in männlicher. Nach der Vorgabe, keine Genderformen zu verwenden, sollte die generische Form stehen, etwa „Forschende, Erfinder, Handwerker und Lehrende“."
+    },
+    {
+      "feld": "form",
+      "zitat": "rechneten damit, dass Bevölkerungen zum Wachsen neigen und dass Enge Konflikte schürt",
+      "problem": "„Enge“ steht ohne Artikel groß geschrieben und liest sich wie ein Tippfehler. Gemeint ist wohl „enge Verhältnisse“ oder „die Enge“."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein kluger, gut belegter Längsschnitt mit Abwägung; die Schwächen sind Merksätze am Ende der Abschnitte und wiederkehrende Abgrenzungen zur Vergangenheit.",
+  "datum": "2026-12-28",
+  "stand": "85c5fd2fbecc"
+}

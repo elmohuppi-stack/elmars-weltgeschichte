@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/amerika-erbe.md",
+  "ton": 3,
+  "ton_grund": "Ein Szenenbild am Anfang und eine Erzählfigur am Ende rahmen einen erklärenden Text; die Mitte entwickelt Zusammenhänge sachlich und bleibt im Ton gleich.",
+  "ton_zitat": "Ein verbreiteter Irrtum lautet, die indigenen Völker seien verschwunden.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Austausch war das, aber kein gerechter: Die Pflanzen gingen über die Meere, die Krankheiten gingen vor allem in eine Richtung.",
+    "grund": "Der Text verbindet Fakten mit einer Wertung, die er begründet, und lässt die Ungleichheit des Austauschs konkret werden."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Was hat 1492 gemacht? Aus getrennten Welten wurde eine verbundene.",
+      "problem": "Rhetorische Fragen kehren an mehreren Stellen wieder (Eingang, Europa-Kapitel, Schluss) und werden jedes Mal mit einem Merksatz beantwortet. Das wirkt nach einem Muster, nicht nach Entwicklung."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Diese Reihe hat versucht, beides zu erzählen: was geschah und wer dabei handelte, litt und überlebte.",
+      "problem": "Der Schluss fasst die Leitfrage noch einmal zusammen und spricht über die Reihe selbst; er fügt wenig hinzu, was nicht schon im Text stand."
+    }
+  ],
+  "urteil": "Lohnt sich, weil Kartoffel, Pferd und Denkmal als roter Faden durch alle Kapitel tragen; der Schluss und die wiederkehrenden Fragen schwächen den Ausklang etwas.",
+  "datum": "2026-12-28",
+  "stand": "513335557797"
+}

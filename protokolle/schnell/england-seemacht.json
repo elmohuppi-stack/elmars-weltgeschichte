@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/england-seemacht.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Pepys, Diego und Barlow tragen den Text, in den Kapiteln über Kompanien und Flottenordnung wird dagegen eher erklärt, und der Schluss fasst zusammen.",
+  "ton_zitat": "Die Zettel der Matrosen waren dabei keine Kleinigkeit.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am schlimmsten trifft ihn, was ein Augenzeuge berichtet.",
+    "grund": "Die Eröffnung holt den Leser mit einer konkreten Szene in den Medway-Überfall, und die Frage nach der Seemacht entsteht aus den Zetteln der Matrosen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Ungefähr 122 spanische Schiffe standen rund 226 englischen gegenüber, von denen nur 34 der Krone gehörten.",
+      "problem": "Drei Zahlen in einem Satz, und der Absatz davor zählt Schiffe und Verluste ebenso dicht. Man muss zurücklesen, um Flottenstärke und Verluste auseinanderzuhalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Schiffe blieben zwei oder drei Jahre draußen, weil das Geld fürs Abmustern fehlte.",
+      "problem": "„Abmustern“ wird nicht erklärt. Ohne Vorwissen bleibt unklar, dass die Besatzungen entlassen und abgerechnet werden mussten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Antwort auf die Frage vom Anfang lautet also",
+      "problem": "Der Schluss kündigt eine Formel an und fasst dann noch einmal zusammen. Das ist ein Merksatz am Ende, den der Text an dieser Stelle nicht braucht."
+    }
+  ],
+  "urteil": "Lesenswert: ein gut gebauter, mit Menschen erzählter Text, den die dichten Zahlenpassagen und ein formelhafter Schluss etwas bremsen.",
+  "datum": "2026-12-28",
+  "stand": "d3a4b7df3e25"
+}

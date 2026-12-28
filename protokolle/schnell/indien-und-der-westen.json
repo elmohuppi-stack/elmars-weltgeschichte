@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/indien-und-der-westen.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene am Frankfurter Schreibtisch und entwickelt dann Zusammenhänge; die Abschnitte über Morgenlandfahrer und die neuen Inder werden zur Namenreihe, sodass der Ton im letzten Drittel eher erklärend als erzählend bleibt.",
+  "ton_zitat": "Der Philosoph Hermann Graf Keyserling reiste um die Welt und pries in einem viel verkauften Reisetagebuch die indische Innerlichkeit.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Beatles reisten nacheinander ab, im Streit und mit Gerüchten über das Verhalten des Lehrers, aber mit einem Koffer voller neuer Lieder.",
+    "grund": "Ein konkretes Bild mit Gegensatz zwischen Streit und Ertrag; der Abschnitt über Rishikesh erzählt die Begegnung mit Menschen statt mit Thesen."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Er las die Texte aus dritter Hand, vom Sanskrit ins Persische und vom Persischen ins Latein",
+      "problem": "Im Kapitel steht „dritter Hand“, die Frage im Kopf nennt dagegen „eine Übersetzung aus zweiter Hand“. Der Leser bekommt zwei verschiedene Angaben zur selben Lektüre."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Als Jones die Verwandtschaft des Sanskrit mit den europäischen Sprachen beschrieb",
+      "problem": "William Jones wird hier als „Jones“ eingeführt, ohne Vornamen oder Erklärung; erst zwei Abschnitte später heißt es „William Jones übertrug“. Auch „Vedanta“ und „Schleier der Maja“ bleiben ohne Erklärung."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Der Schriftsteller Romain Rolland schrieb Biografien über Gandhi, Ramakrishna und Vivekananda, die in viele Sprachen übersetzt wurden.",
+      "problem": "Die Abschnitte ab „Die Morgenlandfahrer“ reihen Dutzende Namen, Jahreszahlen und Werke aneinander (Hesse, Tagore, Ginsberg, Paz, Grass, Yeats, Huxley). Wer das liest, muss sich kaum etwas merken, was über die Namen hinausgeht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ein Fenster war Indien trotzdem.",
+      "problem": "Am Ende fast jedes Abschnitts steht ein kurzer Merksatz („Das stimmt nur halb.“, „Man sprach über Indien und meinte Europa.“, „Indien war oft ein Spiegel.“). Das Muster wiederholt sich so oft, dass es die Sätze eher ankündigt als trägt."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, die Geschichte von Schopenhauer über Vivekananda bis zu den Beatles trägt; die Namenreihen in der zweiten Hälfte, der Widerspruch zur Quelle und die Merksätze am Absatzende bremsen.",
+  "datum": "2026-12-28",
+  "stand": "f2818e15b523"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/amerika-aufbruch.md",
+  "ton": 4,
+  "ton_grund": "Erzählt wird mit Menschen und Konflikten, etwa Kolumbus am Strand, Montesinos' Predigt und Hatuey; die Kapitel über Halbinsel und Kanaren fallen dagegen ins Berichtshafte ab, so dass der Ton zwischen 3 und 4 schwankt.",
+  "ton_zitat": "Im Advent 1511 stieg in Santo Domingo ein Dominikaner namens Antonio de Montesinos auf die Kanzel.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Las Casas berichtet, ein Priester habe ihm vor dem Tod das Paradies versprochen, und Hatuey habe gefragt, ob dort auch Christen seien.",
+    "grund": "Der Text zeigt, wie eine Anekdote über den Widerstand zugleich als Quelle und als Erinnerung eines Spaniers kenntlich gemacht wird; das ist Deutung mit Vorsicht, ohne den Leser zu belehren."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Christoph Kolumbus, um 1451 in Genua geboren, war Seemann und Händler.",
+      "problem": "Nach der Landungsszene am Anfang springt der Text über vier Kapitel zu Halbinsel, Afrika, Kanaren und Rechenfehler, bevor er bei der Überfahrt wieder ansetzt. Der Leser muss Kolumbus ein zweites Mal kennenlernen; der Faden aus dem Einstieg hängt in der Zwischenzeit."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Bartolomeu Dias umrundete 1488 die Südspitze Afrikas, und zehn Jahre später erreichte Vasco da Gama Indien.",
+      "problem": "In den Abschnitten über Afrika und die Karibik folgen Namen, Jahre und Orte dicht aufeinander (Kap Bojador, Gil Eanes 1434, Elmina 1482, Dias 1488, da Gama). Man muss mehrfach zurücklesen, um den Zusammenhang zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Nun war es kein Erkunden mehr, sondern eine Ansiedlung.",
+      "problem": "Das Muster „kein X, sondern Y“ kehrt mehrfach wieder, dazu Merksätze am Ende vieler Absätze („Sie zeigen, wie ein Spanier sich den Widerstand erinnern wollte.“). Das bremst den erzählerischen Schwung und wirkt wie eine Bestätigung des Gesagten."
+    }
+  ],
+  "urteil": "Lohnt sich: ein gut geschriebener, inhaltlich sicherer Text mit klarer Leitfrage und einem starken Schluss; die Schwächen liegen im Umweg zwischen Landung und Überfahrt, nicht in der Substanz.",
+  "datum": "2026-12-28",
+  "stand": "18eb2c52a31d"
+}

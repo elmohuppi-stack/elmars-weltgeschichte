@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/antike/jesus-von-nazareth.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text, von der Kreuzigung-Szene am Anfang bis zum Verhör; in den Kapiteln zu Quellen und Forschung wird er stellenweise erklärender (3), bleibt aber insgesamt bei 4.",
+  "ton_zitat": "Wer in die Quellen schaut wie in einen Brunnen, erblickt leicht sein eigenes Spiegelbild.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer nach dem Menschen dahinter sucht, muss deshalb lesen wie ein Ermittler",
+    "grund": "Der Einstieg stellt die Quellenfrage als Arbeitsmethode dar, und dieser Ermittler-Blick trägt die folgenden Kapitel über Briefe, Evangelien und Zeugen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das bedeutet nicht, dass alles erfunden wäre. Es bedeutet, dass Erinnerung und Deutung von Anfang an verwoben sind.",
+      "problem": "Die Formel „nicht X, sondern Y“ mit anschließendem Merksatz kehrt in mehreren Kapiteln wieder („Die Frage klingt einfach, sie ist es aber nicht.“, „Ein sicherer Schluss ist das freilich nicht.“). Gelegentlich wirkt das wie eine Ansage, die den Leser an die Hand nimmt, obwohl der Gedanke schon klar ist."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text argumentiert sauber zwischen sicher, wahrscheinlich und umstritten; er wird nur an einigen Stellen durch Muster in der Formulierung gebremst.",
+  "datum": "2026-12-28",
+  "stand": "5304df47e9ac"
+}

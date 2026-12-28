@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/antike/exil-und-zweiter-tempel.md",
+  "ton": 4,
+  "ton_grund": "Menschen und Orte tragen den Text, vom Tontafel-Dorf bis zum Gerüst des Esra; die Abschnitte über Hasmonäer und Quellen werden sachlicher, bleiben aber erzählend.",
+  "ton_zitat": "Auf einem Platz am Wassertor steigt er auf ein hölzernes Gerüst und liest aus der Weisung vor, vom Morgen bis zum Mittag.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "liegt ein Dorf, das die Schreiber Al-Jahudu nennen, die Stadt Judas.",
+    "grund": "Der Einstieg verbindet einen konkreten Alltagsort mit der großen Frage des Artikels und zieht sofort hinein."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Gut hundert Jahre nach Pompeius wird auch der Tempel fallen.",
+      "problem": "Verdacht: Pompeius nahm Jerusalem 63 v. Chr., der Tempel fiel 70 n. Chr. Das sind über 130 Jahre, nicht gut hundert. Der Satz am Schluss wirkt dadurch ungenau."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Um 180 schrieb ein Mann namens Jesus Ben Sira in Jerusalem ein Buch mit Ratschlägen für junge Männer",
+      "problem": "Das Kapitel über Weisheit und Apokalypsen springt nach den Priesterkönigen (ab 104 v. Chr.) zeitlich zurück. Der Abschnitt über die Hasmonäer und ihre Gruppen folgt danach, so dass die Chronologie der letzten Kapitel unruhig wirkt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Es gab nicht das Judentum, es gab viele Arten, jüdisch zu sein, die alle um dieselben Fragen kreisten",
+      "problem": "Das Muster „Es war kein X, es war ein Y“ und der Merksatz am Ende vieler Absätze wiederholen sich, etwa bei „nicht ein König verkündet Befehle, sondern ein Buch wird vorgelesen“. Die Sätze verlieren dadurch etwas von ihrer Wirkung."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Judas fiel, seine Brüder Jonathan und Simon setzten den Kampf fort, nutzten die Thronstreitigkeiten in Syrien",
+      "problem": "In den Abschnitten über Hasmonäer und Priesterkönige folgen Brüder, Könige, Jahreszahlen und Orte dicht aufeinander. Man muss an mehreren Stellen zurücklesen, um den Faden zu behalten."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, weil Szenen wie Al-Jahudu, Kyros, Esra und Elephantine tragen; die Hasmonäerzeit ist dichter, und die Chronologie am Ende wackelt.",
+  "datum": "2026-12-28",
+  "stand": "42a888427afb"
+}

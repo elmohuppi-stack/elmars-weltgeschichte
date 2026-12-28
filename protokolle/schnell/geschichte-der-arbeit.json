@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/geschichte-der-arbeit.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt szenisch mit dem Streik von Deir el-Medina und hält einzelne Bilder durch. Die Kapitel über Zünfte, Haushalt und Ferne sind jedoch überwiegend erklärend, und die Mitte wirkt eher wie ein Überblick.",
+  "ton_zitat": "Der Kaufmann Francesco Datini aus Prato leitete um 1400 ein Netz von Niederlassungen zwischen Italien, Spanien und Südfrankreich.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Männer arbeiteten in Schichten und wohnten während mehrerer Tage nahe der Baustelle, dann gingen sie zu ihren Familien zurück.",
+    "grund": "Der Streik wird über ein konkretes Dorf, seine Listen und Papyri erzählt, sodass man die Arbeitswelt von innen sieht. Das trägt den Einstieg bis weit in den Text."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Arbeit soll ernähren, Sinn geben und sagen, wer man ist. Das ist viel verlangt.",
+      "problem": "Am Ende vieler Abschnitte steht ein kurzer Merksatz, etwa „Eine Garantie, dass es wieder so kommt … ist das nicht.“ Die Wiederholung dieses Griffs macht die Schlüsse vorhersehbar und lässt die Abschnitte gleich enden."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Heinrich Heine machte daraus ein Gedicht, Gerhart Hauptmann später ein Drama.",
+      "problem": "Der Abschnitt über die industrielle Revolution reiht in kurzer Folge Ludditen, Schlesien 1844, Heine, Hauptmann, Thompson, Preußen 1839 und die britischen Fabrikgesetze von 1833. Man muss dort öfter zurücklesen, um den Faden zu behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der Widerstand der Versklavten, allen voran die Revolution auf Haiti, und die Kampagnen der Abolitionisten beendeten diese Ordnung schrittweise.",
+      "problem": "„Abolitionisten“ wird nicht erklärt; der Leser ohne Vorwissen muss selbst erschließen, dass es um die Gegner der Sklaverei geht. Ähnlich unerklärt bleiben „Allmende“ und „Mita“."
+    }
+  ],
+  "urteil": "Lesenswert, weil der Streik von Deir el-Medina den Faden trägt und das Thema bis heute spannt; die dichten Fabrik-Kapitel und die Merksätze am Absatzende bremsen aber.",
+  "datum": "2026-12-28",
+  "stand": "90f6065ce9c0"
+}

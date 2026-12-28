@@ -1,0 +1,47 @@
+{
+  "datei": "content/epochen/neuzeit/russland-voelker.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit der Deportation von 1944 und der Familienabschnitt tragen den Text, die Mitte mit Kasan, Polen und Kaukasus erzählt mit Menschen; Sibirien, Finnland und die Sowjetzeit fallen stellenweise in Erklärung zurück.",
+  "ton_zitat": "Schamil ergab sich 1859 und lebte danach als angesehener Gefangener in Kaluga.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 23. Februar 1944, dem Tag der Roten Armee, wurden die Einwohner der Dörfer in Tschetschenien und Inguschetien auf die Plätze gerufen.",
+    "grund": "Ein konkreter Tag, ein Ort und eine Szene führen direkt in die Frage, wie ein Reich Völker regiert, und der Text hält diese Frage bis zum Schluss."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Wer die Tschetschenienkriege der 1990er Jahre verstehen will, muss hier beginnen",
+      "problem": "Der Einstieg verspricht, den Krieg der 1990er Jahre zu erklären, doch der Text kehrt nie dorthin zurück. Tschetschenien kommt später nur als Republik in einer Aufzählung vor. Das Versprechen bleibt offen."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Kein anderes europäisches Kontinentalreich hat ganze Völker in dieser Zahl verschleppt.",
+      "problem": "Ein Pauschalvergleich ohne Beleg und ohne Quelle im Text. Er klingt wie gesichertes Wissen, ist aber eine Wertung, die der Leser nicht prüfen kann."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "manche verließen das Land später mit der Anders-Armee über Persien",
+      "problem": "Die Anders-Armee wird nicht erklärt. Ohne Vorwissen weiß der Leser nicht, dass es sich um die polnische Armee im Exil handelt. Ähnlich ungeklärt bleiben die Mescheten im Abschnitt zur Deportation."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "1943 und 1944 folgten Karatschaier, Kalmücken, Tschetschenen, Inguschen, Balkaren, Krimtataren und türkische Mescheten.",
+      "problem": "Der Abschnitt Ganze Völker in Güterwagen reiht Völker, Jahreszahlen und Ereignisse dicht aneinander. Die Namen tragen kaum Gewicht, und man muss mehrmals zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Tataren zeigen, dass Untertanen nicht nur litten, sondern ihren Platz verhandelten.",
+      "problem": "Die Formel nicht nur …, sondern … und der Merksatz am Ende des Abschnitts gehören zu den wiederkehrenden Mustern. Der Satz verallgemeinert außerdem von den Tataren auf alle Untertanen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, weil der Text Menschen und Orte in den Mittelpunkt stellt. Am Ende schwächt ihn das offene Versprechen zu den Tschetschenienkriegen und eine Stelle mit dichter Namensreihe.",
+  "datum": "2026-12-28",
+  "stand": "5ecf980605a0"
+}

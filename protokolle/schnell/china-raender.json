@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/china-raender.md",
+  "ton": 3,
+  "ton_grund": "Überwiegend Erklärung, die Zusammenhänge entwickelt, mit eingestreuten Szenen (Mauer, Flucht des Dalai Lama, Sun Yat-sen); der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Unter den Qing gab es eine Oberherrschaft, die mal stärker, mal schwächer war.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Beides schließt sich nicht aus: Wohlstand kann wachsen, während Freiheit schrumpft.",
+    "grund": "Der Text hält beide Seiten nebeneinander, ohne vorschnelles Urteil, und lässt die Leser die Spannung selbst sehen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1895 fiel sie nach einem verlorenen Krieg an Japan, 1945 an die Republik China, und 1949 flüchtete deren Regierung nach dem Bürgerkrieg auf die Insel.",
+      "problem": "Im Taiwan-Abschnitt folgen Niederländer, Zheng Chenggong, Qing, Japan, Republik China und Bürgerkrieg in dichter Reihe; man muss zurücklesen, um die Akteure auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Sprachverlust geschieht nicht nur durch Befehl, sondern auch durch den Alltag.",
+      "problem": "Die Formel „nicht nur … sondern auch“ mit angehängtem Merksatz wirkt wie eine Lehre am Absatzende; mehrere Abschnitte schließen so, was den Text an einigen Stellen vorhersehbar macht."
+    }
+  ],
+  "urteil": "Lohnt sich: ein fair abwägender, gut lesbarer Überblick, der vor allem durch Tibet und Xinjiang trägt; der Taiwan-Abschnitt ist zu dicht.",
+  "datum": "2026-12-28",
+  "stand": "366d79b0c4a5"
+}

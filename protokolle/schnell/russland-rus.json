@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/mittelalter/russland-rus.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Olga, Wladimir und die Schreiber der Birkenrindenbriefe tragen den Text, Fakten kommen dort, wo die Geschichte sie braucht; der Ton bleibt über alle Kapitel gleich, nur die Herrschaftsfolgen im Mittelteil werden stellenweise lexikalischer.",
+  "ton_zitat": "Aus dem Raubzug wurde allmählich Verwaltung.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Die Rus waren zuerst Fremde mit Rudern und wurden dann ein Land, dessen Menschen sich durch Glauben, Schrift und eine Herrscherfamilie verbunden sahen.",
+    "grund": "Die Antwort auf die Leitfrage ist zugleich der Schluss, der den Bogen vom Anfang mit den Booten Konstantins zu den heutigen drei Staaten schließt, ohne zu belehren."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Wladimir Monomach, ein Enkel Jaroslaws, hielt das Ganze ab 1113 noch einmal zusammen, auch durch seine Feldzüge gegen die Polowzer, die neuen Herren der Steppe.",
+      "problem": "In diesem Kapitel folgen Jaroslaw, Ljubetsch 1097, Monomach, Moskau 1147 und 1169 dicht aufeinander; wer die Fürstenfolge behalten will, muss zurücklesen. Eine Jahreszahl oder ein Name weniger würde die Linie klarer machen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ein Bild kann wandern und mit ihm der Anspruch, Erbe zu sein.",
+      "problem": "Am Ende vieler Absätze steht ein Merksatz (Das hatte einen Preis. Die Steppe war also nicht nur Feind. Das war keine Demokratie im modernen Sinn.). Das wirkt bei wenigen Absätzen pointiert, bei dieser Häufung wie ein Muster und nimmt dem Schluss etwas von seiner Wirkung."
+    },
+    {
+      "feld": "form",
+      "zitat": "Kiews erster Kirchenoberhaupt aus dem eigenen Land",
+      "problem": "Fehler in der Kongruenz: „Kirchenoberhaupt“ ist sächlich, also „Kiews erstes Kirchenoberhaupt“."
+    },
+    {
+      "feld": "form",
+      "zitat": "Byzanz war der wichtigste Handelspartner und bot mit der Kaiserschwester Anna eine Heirat",
+      "problem": "Die Antwort in den fragen passt nicht zum Text: Dort verlangt Wladimir Anna als Gegenleistung für die Hilfe, Byzanz bietet sie nicht an."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut erzählter Artikel mit starker Mitte und Schluss; er verliert sich nur in den Fürstenkapiteln im Mittelteil und in einigen Merksätzen.",
+  "datum": "2026-12-28",
+  "stand": "78cd6dcf1ec1"
+}

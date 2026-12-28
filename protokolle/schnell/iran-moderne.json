@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/iran-moderne.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit der Ankunft Chomeinis am Flughafen und trägt Menschen und Konflikte durch die Geschichte; in den Abschnitten zu Wirtschaft und Krieg wird er sachlicher und lexikalischer.",
+  "ton_zitat": "Die Jahre vor der Revolution brachten Gegensätze, die man in Teheran sehen konnte: Miniröcke und Tschadors, amerikanische Berater und Basare",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 1. Februar 1979 landete in Teheran eine Maschine der Air France.",
+    "grund": "Der Einstieg setzt eine konkrete Szene mit Datum, Ort und einer Frage, die den ganzen Artikel trägt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Am 28. Februar 2026 begannen die USA und Israel einen neuen Krieg.",
+      "problem": "Der Absatz reiht in wenigen Zeilen Tötung, Nachfolge, Sperrung der Straße von Hormus, Vermittlung, Waffenruhe und Absichtserklärung aneinander. Man muss hier zurücklesen, um die Abfolge zu behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "doch Wächterrat und Führer begrenzten sie",
+      "problem": "Der Wächterrat wird nirgends erklärt. Ohne Vorwissen bleibt unklar, welches Gremium Kandidaten prüft und Gesetze stoppen kann."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text erzählt mit Substanz und klarer Frage; die Schwäche liegt in der Dichte der Ereignisse seit 2025 und in wenigen unerklärten Begriffen.",
+  "datum": "2026-12-28",
+  "stand": "97adc989008f"
+}

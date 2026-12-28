@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/mittelalter/russland-moskau.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit der Gesandtschaft in Nowgorod und die Schlussbilder tragen Menschen und Konflikte; die Mitte wird stellenweise erklärt, bleibt aber durch Figuren wie Kurbski, Filipp und Herberstein lebendig.",
+  "ton_zitat": "Die Klöster banden das Land an die Kirche, und die Kirche stand an der Seite Moskaus.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Januar 1478 trat eine Delegation aus Nowgorod vor Iwan den Dritten, den Großfürsten von Moskau.",
+    "grund": "Die Szene setzt sofort einen Konflikt und konkrete Menschen ins Bild; der Leser will wissen, wie Moskau dorthin kam."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Es folgten ein Bojarenzar, ein Aufstand unter dem früheren Sklaven Iwan Bolotnikow, ein zweiter falscher Dmitri und schwedische und polnische Truppen.",
+      "problem": "Der Absatz reiht vier Ereignisse und mehrere Namen ohne Pause aneinander; ohne Vorwissen muss man zurücklesen, wer wann was war. Die Wirren sind insgesamt der dichteste Abschnitt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Nach fünfzehn Jahren Chaos erschien Ordnung wichtiger als Kontrolle.",
+      "problem": "Am Ende vieler Absätze steht ein Merksatz in gleicher Bauart (Preis, Einsicht, Fazit), und Formeln wie „Nicht alles verlief glatt“ wiederholen sich. Das wirkt im Schlussteil eher wie ein Muster als wie eine eigene Stimme."
+    }
+  ],
+  "urteil": "Lohnt sich, weil der Text Menschen, Konflikte und Deutungsstreit verbindet; die Wirren und die Merksätze am Ende der Absätze bremsen etwas.",
+  "datum": "2026-12-28",
+  "stand": "b8eb104ebcd1"
+}

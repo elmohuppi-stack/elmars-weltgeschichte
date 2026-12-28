@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/stalinismus.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit einzelnen Szenen: Eröffnung und Anekdoten tragen, die Mitte (Archipel, Krieg, letzte Jahre) läuft eher als Bericht mit Zahlen; der Ton wird im Verlauf nicht lebendiger.",
+  "ton_zitat": "Wie hoch das Wachstum wirklich war, lässt sich nur schätzen, weil die amtlichen Zahlen übertrieben.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wo vor drei Jahren Steppe war, ragen Hochöfen in den Himmel.",
+    "grund": "Eine konkrete Szene mit Ort und Jahr setzt das Paradox des Textes gleich am Anfang: Aufbau und Hunger gehören zusammen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "ein weniger gewaltsamer Weg, etwa mit der NEP fortgesetzt, ähnliche Ergebnisse hätte bringen können",
+      "problem": "Die NEP wird im ganzen Artikel nicht erklärt. Wer sie nicht kennt, versteht den Gegenvorschlag der Kritiker nicht."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Er verbündete sich zuerst mit Sinowjew und Kamenew gegen Trotzki, dann mit Bucharin gegen die beiden, schließlich wandte er sich gegen Bucharin.",
+      "problem": "Drei Bündnisse in einem Satz, mit vier Namen, die kaum eingeführt sind. Hier muss man zurücklesen, um den Machtkampf zu verfolgen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ihre Wirkung war echt: Misstrauen drang bis in die Familie.",
+      "problem": "Merksatz am Ende des Absatzes, wie an mehreren Stellen (etwa auch „Die Lager waren Strafe und Wirtschaft zugleich.“). Die Muster häufen sich leicht und nehmen dem Schluss der Absätze die Wirkung."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, eine klare und gut gegliederte Gesamtdarstellung mit starker Eröffnung; die Mitte wird stellenweise trockener, und der Machtkampf der 1920er Jahre verlangt Aufmerksamkeit.",
+  "datum": "2026-12-28",
+  "stand": "c7846180b0d9"
+}

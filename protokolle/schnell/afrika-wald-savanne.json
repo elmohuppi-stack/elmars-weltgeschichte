@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/mittelalter/afrika-wald-savanne.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Njinga, Kimpa Vita und Osei Tutu tragen die Abschnitte; in den Kapiteln über Herrschaft ohne König und über Orakel wird der Text sachlicher, bleibt aber insgesamt gleich.",
+  "ton_zitat": "Ein Europäer sieht darauf ein Kunstwerk, ein Höfling sah darauf, wer vor wem stand und warum.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Njinga war eine Herrscherin ihrer Zeit: tapfer, klug, grausam, und sie wusste sehr genau, wie man Macht zeigt.",
+    "grund": "Die Figur wird mit Widersprüchen gezeigt, ohne Urteil in Serie, und der Abschnitt verbindet Person und Machtfrage."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das zeigt, dass ein starker Staat entscheiden konnte, womit er handelte.",
+      "problem": "Die Merksätze am Absatzende kehren wieder, etwa das Muster „Das zeigt“ und „Das war ein kluger Gedanke“. Der Text erklärt dann, was der Leser schon verstanden hat."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Zwischen den großen Seen Ostafrikas, weit von jeder Küste, wuchsen Bunyoro, Buganda und Ruanda.",
+      "problem": "Im Abschnitt „Zwischen den Großen Seen und am Niger“ reihen sich auf wenigen Zeilen viele Reiche und Städte (Bunyoro, Buganda, Ruanda, Mossi, Mali, Songhai, Dyula, Kong). Man muss zurückblättern, um den Faden zu halten."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Im Gebiet der Igbo gewann ein Orakel in der Stadt Arochukwu einen weiten Ruf.",
+      "problem": "Orakel stehen in zwei Abschnitten hintereinander („Orakel, Geheimbünde, Priester“ und „Ahnen, Orakel, Gedächtnis“), und beide greifen dasselbe Thema auf. Der zweite Abschnitt wiederholt, was der erste schon sagt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, die Geschichten um Benin, Njinga und den Kongo tragen den Text; an Dichte und Wiederholungen in den Kapiteln über Ordnung ohne König und Orakel hängt es, ob man dranbleibt.",
+  "datum": "2026-12-28",
+  "stand": "e0d2b67c7df5"
+}

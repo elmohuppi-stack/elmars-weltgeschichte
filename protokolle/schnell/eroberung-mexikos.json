@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/eroberung-mexikos.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text durchgehend, Szenen wie der Damm von 1519 und die Nacht zum 1. Juli wechseln mit Erklärung; nur die Abschnitte zu Quellen und Forschung werden trockener.",
+  "ton_zitat": "Die Führung Tlaxcalas lehnte ab, ließ sich ihre Treue aber bezahlen: mit Beuteanteilen, Herrschaftsrechten und der Aussicht auf Befreiung von Abgaben.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Wer genauer hinsieht, bemerkt die Menschen dahinter",
+    "grund": "Die Schlussszene greift den Anfang auf und verschiebt den Blick von Cortés auf die Dolmetscherin und die Krieger aus Tlaxcala; so wird die Leitfrage beantwortet, ohne sie als Formel zu wiederholen."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Eine wenige Jahre später in Tlatelolco verfasste Klage beginnt mit zerbrochenen Speeren",
+      "problem": "Grammatisch falsch: „Eine wenige“ passt nicht zusammen. „Wenige Jahre später“ ohne Artikel wäre richtig. Ein Wort, kein Schaden am Ganzen."
+    },
+    {
+      "feld": "form",
+      "zitat": "Gesiegt hat vor allem, wer in den Geschichtsbüchern meist nur am Rand steht.",
+      "problem": "Der Vorspann stellt die Verbündeten als eigentliche Sieger hin, der Text endet aber mit dem Befund, dass die Spanier am Ende die Herrschaft gewannen. Der Vorspann kündigt eine einseitigere These an, als der Artikel vertritt."
+    }
+  ],
+  "urteil": "Ja, lesenswert: eine dichte, gut erzählte Darstellung, die die Verbündeten ins Zentrum rückt; der Vorspann verkürzt die Pointe etwas.",
+  "datum": "2026-12-28",
+  "stand": "aa91136a1db8"
+}

@@ -1,0 +1,47 @@
+{
+  "datei": "content/epochen/neuzeit/england-geld-krieg.md",
+  "ton": 4,
+  "ton_grund": "Konkrete Menschen und Konflikte tragen den Text (Paine, Newton, Nelson, Pitt, die Meuterer); die Abschnitte über Verfassung und Kriegsfinanzen werden erklärender, der Ton bleibt aber durchgehend erzählend.",
+  "ton_zitat": "Die Steuer war verhasst, weil sie dem Staat Einblick in die Vermögen gab.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Am 27. August 1765 verlor ein Steuerbeamter im Städtchen Alford in Lincolnshire seine Stelle.",
+    "grund": "Ein konkreter Ort, ein Datum und ein Mensch öffnen den Text; Paine kehrt später im Amerika-Kapitel zurück und hält so den Faden über den ganzen Artikel."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die Zahlen, die North und Weingast nennen, sind eindrucksvoll.",
+      "problem": "Der Abschnitt „Lag es am Parlament?“ reiht Forscher, Jahreszahlen und Zinssätze (14, 6,3 und 3 Prozent, 69 Prozent) dicht aneinander. Wer nicht mitzählt, verliert beim Lesen den Gedanken, der am Ende steht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Nicht, weil er reicher an Menschen oder seine Untertanen geschont gewesen wären.",
+      "problem": "Die Formel „Nicht, weil … Er gewann, weil …“ und ähnliche Gegenüberstellungen („weniger … als ihre Form“, „Es zerstört ein altes Selbstbild“) kehren oft wieder und machen die Schlussabschnitte etwas musterhaft."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das konnte nur ein Staat durchhalten, der nach jedem Fehlschlag wieder Kredit bekam.",
+      "problem": "Mehrere Absätze enden mit einer Merksatz-Pointe (etwa „Die Unruhe der folgenden Jahrzehnte hat auch hier eine Wurzel“). Einzeln wirken sie, in Serie werden sie zur Gewohnheit."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "und machte Karriere als Maat, denn das Essen an Bord war nach damaligen Maßstäben reichlich.",
+      "problem": "„Maat“ wird nicht erklärt; ein Leser ohne Seefahrtsvorwissen weiß nicht, dass es ein Unteroffiziersrang ist. Ähnlich unerklärt bleiben „Linienschiffe“ im Trafalgar-Abschnitt."
+    },
+    {
+      "feld": "form",
+      "zitat": "weil auch viele Verbrauchsteuern auf Dinge zielten, die vor allem sie kauften",
+      "problem": "Die Schreibung „Verbrauchsteuern“ weicht vom sonst durchgehend verwendeten „Verbrauchssteuern“ ab; es ist ein Schreibfehler."
+    }
+  ],
+  "urteil": "Ein gut erzählter, konkreter Artikel mit starkem Einstieg, der das Lesen lohnt; die Mitte über Parlament und Zinsen verlangt Aufmerksamkeit, und die Schlussabschnitte könnten etwas weniger nach Schema klingen.",
+  "datum": "2026-12-28",
+  "stand": "b89840697d33"
+}

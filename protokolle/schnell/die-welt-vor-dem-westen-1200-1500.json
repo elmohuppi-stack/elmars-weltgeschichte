@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/mittelalter/die-welt-vor-dem-westen-1200-1500.md",
+  "ton": 3,
+  "ton_grund": "Szenen aus Hangzhou, Kairo und vom Hof in Karakorum tragen den Text, doch die letzten Kapitel von „Zwischen zwei Meeren“ an werden aufzählender und fallen zeitweise in Lexikonton zurück.",
+  "ton_zitat": "Die Stärke ihres Reiches lag auch darin, Fachleute zu verschleppen und zu nutzen, von wo immer sie kamen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Garküchen verkauften gebratenes Fleisch und Linsen, denn viele Wohnungen hatten keinen Herd.",
+    "grund": "Ein konkretes Alltagsdetail zeigt die Millionenstadt Kairo mehr als jede Zahl, und der Leser versteht die Lage ohne Erklärung."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Auch Pflanzen reisten: Zuckerrohr aus Asien wurde im Mittelmeerraum angebaut, später auf den Atlantikinseln und in Amerika.",
+      "problem": "Im letzten Drittel, von „Zwischen zwei Meeren“ bis „Glaube unterwegs“, reihen sich thematische Kurzabschnitte aneinander (Städte, Lebensverhältnisse, Wanderungen, Glaube). Sie verlieren den Faden der Reisen und Herrscher, den der Text vorher hatte, und Amerika kommt in zwei Kapiteln getrennt vor."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer isst, isst Geschichte mit.",
+      "problem": "Der Merksatz steht am Ende eines Abschnitts; solche Schlusspointen kehren mehrfach wieder („Das ist die unsichtbare Seite der alten Weltwirtschaft.“, „Es wäre falsch, es klein zu reden.“). Sie wirken nach einer Weile wie ein Muster und nehmen dem Text den Schwung."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Den Norden hatte sie schon 1127 an die Jurchen verloren.",
+      "problem": "Die Jurchen werden nicht erklärt, ebenso wenig die Medresen in Samarkand. Ohne Vorwissen bleiben das leere Namen."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, die Rubrukszene, Hangzhou, Kairo und Ibn Battuta tragen den Text; die Schwäche liegt im aufzählenden Schlussdrittel und in einigen Schlusspointen.",
+  "datum": "2026-12-28",
+  "stand": "3b22b84b0464"
+}

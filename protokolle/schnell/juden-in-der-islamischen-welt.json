@@ -1,0 +1,47 @@
+{
+  "datei": "content/epochen/mittelalter/juden-in-der-islamischen-welt.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Substanz: Einstieg, Geniza-Kapitel und der Brief des Maimonides tragen Menschen, die Kapitel über Schutzordnung, Recht und Gemeinde bleiben erklärend und ohne Szene; der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Die Schutzordnung bestand, aber sie hing am Willen der Macht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Eine Frau verlangt in ihrem Ehevertrag, dass ihr Mann keine zweite Frau nimmt und keine Sklavin ohne ihre Zustimmung kauft.",
+    "grund": "Ein Dokument aus der Geniza bringt einen Menschen mit konkretem Anliegen in den Text und zeigt die Rechtslage am Alltag, ohne dass der Artikel es erklären muss."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Leitfrage verlangt eine Antwort ohne Schablone.",
+      "problem": "Der Satz kommentiert die eigene Frage, wie es auch die Merksätze am Ende vieler Absätze tun (etwa „Man darf diese Gemeinschaften nicht zu einem Block zusammenfassen.“). Diese Muster wiederholen sich so oft, dass der Leser ihnen vor den eigentlichen Befunden nicht mehr traut."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Welt der Sephardim in Saloniki überlebte Jahrhunderte, Kriege und den Übergang an Griechenland 1912.",
+      "problem": "Sephardim, ebenso die Aschkenasen und die Fatimiden, werden nirgends erklärt. Ein Leser ohne Vorwissen muss raten, wer gemeint ist, obwohl die Begriffe den Text tragen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Maimonides, der beide Seiten nicht kannte wie wir, klagte allerdings, keine Nation habe die Juden so erniedrigt wie die Muslime.",
+      "problem": "Der Nebensatz ist unklar: Man weiß nicht, welche beiden Seiten gemeint sind und was „wie wir“ hier bedeutet. Der Leser muss rätseln, ob Maimonides die Lage nur nicht überblickte oder die Muslime meint."
+    },
+    {
+      "feld": "form",
+      "zitat": "weil er sein eigenes Land arm und das osmanische reich mache",
+      "problem": "Kleinschreibung in „das osmanische reich“, obwohl der Artikel an anderen Stellen „Osmanische Reich“ groß schreibt. Ein Fehler, der beim Lesen auffällt."
+    },
+    {
+      "feld": "form",
+      "zitat": "Sie endete 1943, als die deutschen Besatzer fast die gesamte jüdische Bevölkerung der Stadt nach Auschwitz deportierten.",
+      "problem": "Der Kopf passt nicht zum Text: Die Metadaten setzen „bis: 1800“, der Artikel reicht aber bis ins zwanzigste Jahrhundert (1912, 1943, Alliance). Die Epoche im Kopf sollte stimmen oder der Text den Rahmen erklären."
+    }
+  ],
+  "urteil": "Lohnt sich: ein dicht gebauter, gut erzählter Überblick mit starken Geniza-Szenen; die Muster am Ende vieler Absätze und die fehlenden Erklärungen zu Sephardim und Aschkenasen bremsen, nicht die Substanz.",
+  "datum": "2026-12-28",
+  "stand": "5ab1509c03ce"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/russische-revolution.md",
+  "ton": 4,
+  "ton_grund": "Szenen an den Wendepunkten, dazwischen sachliche Erklärung; der Ton bleibt über den ganzen Text gleich, und man will wissen, wie es weitergeht.",
+  "ton_zitat": "Die Regierung hatte die Ämter, der Rat hatte die Gewehre.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der berühmte Sturm, den später ein Film von Sergei Eisenstein zeigte, war viel kleiner als sein Bild.",
+    "grund": "Ein Satz entzaubert ein Bild, das fast jeder kennt, und bleibt dabei anschaulich."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Im Zentralkomitee widersprachen Sinowjew und Kamenew und machten ihre Bedenken sogar in einer Zeitung öffentlich.",
+      "problem": "Weder das Zentralkomitee noch Sinowjew und Kamenew werden vorgestellt; ein Leser ohne Vorwissen weiß nicht, wer hier spricht und welche Rolle diese Gremien und Personen haben."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Zehn Jahre später würde sie das Land wieder zurückfordern.",
+      "problem": "Verdacht: Die Zwangskollektivierung begann 1929/30, also gut zwölf Jahre nach 1917. „Zehn Jahre“ wirkt ungenau."
+    }
+  ],
+  "urteil": "Ja: klar erzählt, mit Szenen an den Wendepunkten und einer begründeten Deutung; die Lektüre stockt nur an wenigen Stellen mit unvorgestellten Namen und Gremien.",
+  "datum": "2026-12-28",
+  "stand": "e9fab13496fe"
+}

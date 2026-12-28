@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/deutschland-seit-1945.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Schabowski ist szenisch, danach überwiegen Erklärung und Abwägung, und Szenen tauchen nur punktuell auf (Brandt in Warschau, Nacht an der Mauer).",
+  "ton_zitat": "Im Dezember 1970 sank Brandt in Warschau vor dem Denkmal für den Ghettoaufstand auf die Knie, ein Bild, das um die Welt ging.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Offizier in der Bornholmer Straße öffnet schließlich den Schlagbaum.",
+    "grund": "Der Text beginnt mit einer konkreten Szene, Ort und Handlung sind klar, und die Leitfrage ergibt sich daraus, ohne dass sie vorweggenommen wird."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "War die Ostpolitik eine Voraussetzung für 1989, weil sie Kontakte und Vertrauen schuf, oder hat sie die Führung in der DDR stabilisiert?",
+      "problem": "Rhetorische Fragen und Schlussformeln wie „Beides wird vertreten“ oder „Ob er heute passt, ist eine offene Frage“ kehren in vielen Abschnitten wieder. Die Abwägung ist richtig, aber das Muster macht den Text vorhersehbar und bremst beim Lesen."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Für die Chance sprechen die Angebote einer Neutralität und die Möglichkeit, sie wenigstens zu prüfen.",
+      "problem": "Der Abschnitt „Verpasste Einheit 1952?“ am Ende wiederholt die Frage und die Abwägung aus „Das Angebot aus Moskau“. Auch „Ist die innere Einheit erreicht?“ greift Stoff aus „Umbruch im Osten“ noch einmal auf. Der Schluss zieht dadurch an Länge an, ohne neue Gedanken zu bringen."
+    }
+  ],
+  "urteil": "Lesenswert: ein starker Einstieg, eine klare Chronik und faire Abwägung; gegen Ende wiederholen sich Fragen und Streitpunkte, und die Formeln des Abwägens ermüden etwas.",
+  "datum": "2026-12-28",
+  "stand": "cb213d3db61d"
+}

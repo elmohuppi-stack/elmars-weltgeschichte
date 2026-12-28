@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/israel-und-diaspora.md",
+  "ton": 3,
+  "ton_grund": "Überwiegend Erklärung mit Zusammenhängen und einzelnen Szenen, etwa Lod, die Westmauer und Sadat in der Knesset; die Spannung kommt aus den Ereignissen, und das letzte Drittel wird nüchterner, ohne ganz in Bericht zu kippen.",
+  "ton_zitat": "Am 5. Juni griff Israel an und zerstörte die ägyptische Luftwaffe am Boden.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Juni 1950 rollt in Lod, nahe Tel Aviv, ein Flugzeug aus Bagdad zum Stehen.",
+    "grund": "Der Einstieg setzt eine konkrete Szene mit einem Ort und einem Datum, die die Frage des Artikels greifbar macht und den Bogen zur Gegenwart am 7. Oktober 2023 aufspannt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1982 marschierte Israel in den Libanon ein, um die PLO zu vertreiben.",
+      "problem": "Der Abschnitt „Camp David und danach“ drängt Frieden, Sadat, den Libanonkrieg, Sabra und Schatila, Scharon und die Hisbollah in wenige Absätze. Man muss zurücklesen, um die Reihenfolge und die Akteure auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Beide Verluste sind wirklich, und keiner macht den anderen ungeschehen.",
+      "problem": "Der Satz ist ein Merksatz nach dem Muster „sowohl … als auch“ und steht am Ende des Absatzes. Dasselbe Muster kehrt am Schluss wieder („Beides ist wahr, und keines hebt das andere auf.“) und wirkt dann wie eine Formel."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut aufgebauter Überblick mit starken Szenen am Anfang und Ende; die Mitte ist in den Kriegsabschnitten dicht und die Schlussformeln wiederholen sich.",
+  "datum": "2026-12-28",
+  "stand": "ae4e953b5cdc"
+}

@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/korea.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene an der Meerenge von Myeongnyang und entwickelt dann Zusammenhänge; ab „Die Öffnung“ wird er lexikonartiger, mit Ereignis auf Ereignis.",
+  "ton_zitat": "1897 rief König Gojong das Kaiserreich Korea aus und bemühte sich, das Land zu modernisieren.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Am Ende des Tages sind Dutzende japanische Schiffe versenkt, die koreanischen noch alle da.",
+    "grund": "Die Eröffnungsszene zeigt in wenigen Sätzen Ort, Gegner, Ausgang und den Geist des Textes; sie trägt den ganzen Artikel."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Silla kämpfte weiter, bis die Chinesen sich 676 nach Norden zurückzogen.",
+      "problem": "Die Station von 668 trägt den Titel „Silla einigt die Halbinsel“, der Text aber lässt die Halbinsel erst nach 676 unter einem Herrn vereint sein. Ein Leser sieht hier einen Widerspruch zwischen Kopf und Text; die Station sollte 676 nennen oder den Titel anpassen."
+    },
+    {
+      "feld": "form",
+      "zitat": "musste 1637 vor dem neuen Herrscher niederknien",
+      "problem": "Die Station von 1636 verlegt die Huldigung in das Jahr der Belagerung, der Text in das Folgejahr 1637. Das ist ein kleiner Widerspruch im Kopf des Artikels, der sich leicht beheben lässt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Tributordnung war also kein Gefängnis, sondern ein Werkzeug.",
+      "problem": "Die Formel „kein X, sondern Y“ kehrt mit Merksatzcharakter wieder, auch in „Kultur zu übernehmen hieß nicht, sich aufzugeben“ und im Schluss; in der Häufung wirkt das wie eine Schablone."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "1895 drangen japanische Agenten in den Palast ein und ermordeten die Königin Min, die auf Russland setzte.",
+      "problem": "Die Abschnitte „Die Öffnung“ und „Die letzten Jahre“ reihen Jahr auf Jahr, Vertrag auf Vertrag und Namen auf Namen; man muss mehrfach zurücklesen, um Ursache und Folge zu halten."
+    }
+  ],
+  "urteil": "Ja, lesenswert: eine starke Eröffnung und eine klare Leitfrage; die letzten Abschnitte verdichten sich zu sehr, und der Kopf des Artikels passt an zwei Stellen nicht genau zum Text.",
+  "datum": "2026-12-28",
+  "stand": "c9479444f367"
+}

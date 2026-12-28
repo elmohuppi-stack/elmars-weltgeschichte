@@ -1,0 +1,47 @@
+{
+  "datei": "content/epochen/neuzeit/deutschland-1914-1945.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit Bethmann Hollweg und dem Kreidezug, danach überwiegend Erklärung mit einzelnen Menschen wie Papen, Wels oder Bonhoeffer, die den Ton hält, ohne Spannung zu erzeugen.",
+  "ton_zitat": "Die Demokratie wurde also nicht durch eine Wahlmehrheit beseitigt und auch nicht durch einen Putsch.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Juli 1914 sitzt in Berlin der Reichskanzler Bethmann Hollweg bis spät über Telegrammen.",
+    "grund": "Das Bild am Anfang trägt den ganzen Artikel: Kriegsbeginn und Ende 1945 kommen in denselben Städten zusammen, und man will wissen, wie es dazwischen weiterging."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die einen sehen eine lange Linie von Obrigkeitsstaat, Militarismus und Antisemitismus bis 1933.",
+      "problem": "Die Gegenüberstellung „die einen … die anderen“ kehrt in fast jedem Kapitel wieder, von der Kriegsschuld bis zur Erinnerung. Das Schema nimmt den Kapiteln Spannung, weil man die Antwort schon vor dem zweiten Satz ahnt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "War der Vertrag zu hart? Manche sagen, er habe die Republik von Beginn an vergiftet.",
+      "problem": "Rhetorische Fragen eröffnen viele Abschnitte („Wie beliebt war das Regime?“, „Wie konnte es dazu kommen?“) und folgen oft auf ein Gegensatzpaar. Das Muster ist gut gemeint, wirkt aber beim Lesen gleichförmig."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Gewerkschaften wurden zerschlagen, Parteien verboten oder lösten sich auf, Länder gleichgeschaltet, Bücher verbrannt.",
+      "problem": "Der Abschnitt „Sechs Monate“ reiht Reichstagsbrand, Wahl, Ermächtigungsgesetz, Dachau, Gewerkschaften, Länder, Bücher, Beamte, Einheitspartei und den Mord an der SA-Führung aneinander. Jede Station bräuchte einen Satz mehr, sonst bleibt wenig hängen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Eine neue Währung beendete die Inflation, der Dawes-Plan ordnete die Reparationen.",
+      "problem": "Der Dawes-Plan wird nicht erklärt. Ohne Vorwissen erfährt man nicht, was er regelte, und der Satz bleibt eine Angabe ohne Gewicht."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Für das Verhängnis spricht die Last: Niederlage, Versailles, Inflation, Wirtschaftskrise, eine Verfassung mit starkem Präsidenten, antidemokratische Eliten.",
+      "problem": "Der Abschnitt „Darüber lässt sich streiten“ steht nach dem Erinnerungskapitel und wirkt wie ein angehängter Anhang. Die Weimar-Frage war zuvor schon behandelt, der Sonderweg ist neu, und er kommt erst kurz vor dem Schluss."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Bogen von 1914 bis 1945 und die Kapitel zu Ausgrenzung und Vernichtung tragen den Text; er kippt aber oft in Erklärung und Gegenüberstellung, und die Muster bremsen beim Vorlesen.",
+  "datum": "2026-12-28",
+  "stand": "babda4f2364a"
+}

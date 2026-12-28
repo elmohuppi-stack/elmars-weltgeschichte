@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/partei-wird-staat.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg in Kronstadt ist szenisch, danach überwiegt die Erklärung mit einzelnen Bildern; der Ton bleibt gleich, wird aber zum Ende hin eher berichtend.",
+  "ton_zitat": "Die Tscheka verhaftete, ermittelte und urteilte in einem.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Was als Notmaßnahme gedacht war, wurde zur Regel, die jede spätere Opposition ins Unrecht setzte.",
+    "grund": "Der Satz verbindet das Parteiverbot von 1921 mit der späteren Macht und zeigt so den roten Faden der Leitfrage."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "1920 war die Sowjetunion eines der ersten Länder, das Abtreibung erlaubte.",
+      "problem": "Verdacht: Die Sowjetunion entstand erst Ende 1922; 1920 hieß der Staat noch Sowjetrussland. Der Satz wirkt wie ein Anachronismus, den ein Leser ohne Vorwissen nicht bemerkt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Neben Gewalt und Hunger gab es in diesen Jahren einen Aufbruch, den man nicht vergessen darf.",
+      "problem": "Die Ansage „den man nicht vergessen darf“ belehrt den Leser, statt den Aufbruch zu zeigen. Ähnlich ist der Merksatz am Ende des Absatzes über die Kunst gebaut."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Nationale Bewegungen in der Ukraine, im Kaukasus und in Mittelasien kämpften um eigene Staaten.",
+      "problem": "Der Abschnitt „Rot, Weiß und Grün“ reiht Weiße, Grüne, Interventionsmächte, Nationalbewegungen und den Roten Terror in wenigen Absätzen; man muss zurücklesen, um den Faden zu behalten."
+    }
+  ],
+  "urteil": "Lesenswert: Der Einstieg in Kronstadt trägt und der Schluss stellt die Leitfrage gut zusammen, doch die Mitte ist dicht und stellenweise belehrend, und der Anachronismus zu 1920 sollte korrigiert werden.",
+  "datum": "2026-12-28",
+  "stand": "2b65842ec316"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/guetergemeinschaft.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Müntzer im Kellerverlies und die Figuren Morus, Babeuf und Müntzer tragen den Text, in den Abschnitten zu Platon, Sparta, den Mythen und den Kirchenvätern wird er dagegen erklärend und die Figuren verschwinden für einige Absätze.",
+  "ton_zitat": "Das ist kein Kommunismus, wie ihn das 19. Jahrhundert meinte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Geständnis, das Folterknechte aufschreiben, verrät vor allem, was die Sieger hören wollten.",
+    "grund": "Der Satz trennt im Fall Müntzers sauber, was belegt ist und was nicht, und macht die Quelle selbst zum Thema."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Und was Menschen gemacht haben, lässt sich auch ändern.",
+      "problem": "Dieser Merksatz steht am Ende eines Absatzes, der schon alles gesagt hat. Ähnliche Schlusssätze kehren öfter wieder (etwa „Ein Revolutionär war er nicht.“). Das wirkt belehrend und nimmt dem Schluss der Absätze etwas Spannung."
+    }
+  ],
+  "urteil": "Ja, lesenswert: Der Text hat starke Figuren und eine klare Leitfrage, die Mitte aus Antike und Mythen erklärt mehr, als sie erzählt.",
+  "datum": "2026-12-28",
+  "stand": "6bb7e0e731a2"
+}

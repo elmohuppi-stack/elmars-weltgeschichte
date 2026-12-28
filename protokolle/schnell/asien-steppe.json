@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/mittelalter/asien-steppe.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit Baideng und Modu trägt den Text, in den Sachkapiteln wird er sachlicher und erklärender (um 3), und das Ende kehrt zur Erzählung zurück.",
+  "ton_zitat": "Steuern stiegen, Familien verarmten, und der alte Kaiser soll am Ende bedauert haben, wie viel er verlangt hatte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ihr Anführer Modu lockt ihn weiter, lässt schwache Truppen sehen und schließt dann bei Baideng einen Ring.",
+    "grund": "Der Einstieg ist eine echte Szene mit einer handelnden Figur und einem klaren Spannungsbogen. Die Leitfrage wird im letzten Abschnitt „Was bleibt“ beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Ein Jahrtausend später, 1127, nehmen Reiter aus der Mandschurei die prächtigste Stadt der Welt, Kaifeng",
+      "problem": "Die Zeitangabe stimmt nicht: Von 200 v. Chr. bis 1127 liegen gut dreizehn Jahrhunderte, nicht ein Jahrtausend. Das steht gleich im Einstieg und fällt dem Leser auf. Die Superlative „prächtigste Stadt der Welt“ klingen nach einer Behauptung im Ton des Wissens und bräuchten eine Quelle oder eine Abschwächung."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Das war der Vorstellung in China vom Mandat des Himmels nicht unähnlich.",
+      "problem": "„Mandat des Himmels“ wird nirgends erklärt, auch „Khagan“ im Abschnitt über die Tang nicht. Ein Leser ohne Vorwissen kann den Vergleich nicht nachvollziehen. Ein halber Satz Erklärung würde genügen."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Die Türken arbeiteten mit den Sogdern, Kaufleuten aus Städten wie Samarkand, die Seide weiter nach Persien und Byzanz brachten.",
+      "problem": "Der Abschnitt „Die Türken und die Seide“ hält in kurzem Raum Daten, Orte, Völker und Reiche (552, Altai, Sogder, Samarkand, Persien, Byzanz, Steinstelen, Tang 618, 630, 755). Das ist zu viel Neues für einen Absatz, man muss mehrmals zurücklesen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Grenze zwischen Steppe und Feld war keine Linie, sondern eine lange Nachbarschaft",
+      "problem": "Die Formel „keine X, sondern Y“ kommt im Text mehrfach vor, etwa zu Beginn bei „Ein Steppenreich war kein Staat mit festen Grenzen“ und bei „nicht Mauer bedeutete, sondern eine Zone“. Am Schluss wirkt sie wie ein Merksatz, der die Wirkung des Gesagten vorwegnimmt."
+    }
+  ],
+  "urteil": "Lesenswert: Ein starker Einstieg und eine Leitfrage, die am Ende beantwortet wird, tragen den Text; die Namenshäufung in den Tang- und Tibetabschnitten sowie der Zeitfehler im Einstieg bremsen ihn.",
+  "datum": "2026-12-28",
+  "stand": "2c2ace171add"
+}

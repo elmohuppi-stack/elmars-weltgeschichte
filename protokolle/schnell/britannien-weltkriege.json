@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/britannien-weltkriege.md",
+  "ton": 4,
+  "ton_grund": "Menschen und Konflikte tragen den Text vom Hauptmann an der Somme bis zu den Wählern von 1945; im Abschnitt über Schulden und Streik wird er für einige Absätze zum Bericht, bleibt aber im Verlauf erzählerisch.",
+  "ton_zitat": "Wenige Wochen später waren das britische Heer und große Teile der französischen Armee bei Dünkirchen eingeschlossen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Morgen des 1. Juli 1916 lag Hauptmann Wilfred Nevill mit seiner Kompanie in einem Graben in Nordfrankreich und wartete.",
+    "grund": "Ein konkreter Mensch in einer festen Situation mit einem Datum; der Leser weiß sofort, worauf der Text zuläuft, und die Fußbälle im Niemandsland bekommen ein Gewicht, das die spätere Verlustzahl vorwegnimmt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "die Dominions, die keinen Krieg wollten",
+      "problem": "Der Begriff Dominions wird im Text nicht erklärt; erschlossen wird nur, dass es sich um Kanada, Australien und ähnliche Länder handelt. Ähnlich unerklärt bleiben Goldstandard, Bomber Command und Flak. Für Leser ohne Vorwissen stockt der Lesefluss an diesen Stellen."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Wer lange ohne Arbeit war, musste sich einer Bedürftigkeitsprüfung unterziehen, bei der Beamte in der Wohnung nach Erspartem und Nebenverdienst suchten.",
+      "problem": "Der Absatz über die Weltwirtschaftskrise enthält in kurzer Folge Arbeitslosenzahl, Regionen, Bedürftigkeitsprüfung, Jarrow-Marsch mit Abgeordneter und Unterschriftenzahl sowie den Südengland-Kontrast. Der Absatz trägt zu viel auf einmal; man muss zurücklesen, um den Faden zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Beides gehört ins Bild: ein starkes Reich, das trotzdem fürchtete, verlieren zu können.",
+      "problem": "Ein Merksatz am Ende des Absatzes, der ausspricht, was der Absatz schon gezeigt hat. Zusammen mit „Vermutlich stimmt beides“ und den Fragen, die jeweils einen Abschnitt eröffnen („War das der Lohn für Kriegsdienst?“, „War Chamberlain ein Narr?“, „War dieser Preis vermeidbar?“), entsteht ein wiederkehrendes Muster, das die Lehre vorwegnimmt und den Text belehrend wirken lässt."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich: Nevill, die Pals und die Hungernden in Bengalen tragen den Text, und die Streitfragen zu Churchill und Chamberlain sind sauber als umstritten markiert; Schwächen sind Fachbegriffe ohne Erklärung und ein paar überladene Absätze.",
+  "datum": "2026-12-28",
+  "stand": "df8071e63da1"
+}

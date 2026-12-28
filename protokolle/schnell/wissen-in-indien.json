@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/wissen-in-indien.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit eingestreuten Szenen und Menschen wie Aryabhata, Brahmagupta oder Cowasjee; der Ton ändert sich im Verlauf kaum, die Anekdoten bleiben Beispiele für Zusammenhänge.",
+  "ton_zitat": "Wenn die Erde sich drehe, so der Einwand, müssten Vögel ihr Nest verfehlen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Er lehrte, die Erde drehe sich täglich um ihre Achse, und verglich den scheinbaren Lauf der Sterne mit den Bäumen am Ufer",
+    "grund": "Ein konkretes Bild erklärt eine schwer vorstellbare Lehre, ohne dass der Text dafür Fachwörter braucht."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wer eine Zahl aus Wörtern zusammensetzt, hat das Prinzip verstanden, lange bevor man es überall auf Stein findet.",
+      "problem": "Das Muster „Wer … hat …“ kehrt in mehreren Abschnitten wieder und endet oft in einem Merksatz; das klingt nach Schlussformel statt nach Erzählung."
+    },
+    {
+      "feld": "form",
+      "zitat": "Die genaueste Sprachbeschreibung der alten Welt entsteht.",
+      "problem": "Die Station behauptet einen Superlativ, den der Text selbst nicht begründet; im Entwurf steht nur, Paninis Leistung nennt die Leistung „die vielleicht eindrucksvollste“, ohne sie mit anderen Sprachbeschreibungen zu vergleichen. Die Station sollte sich auf das belegte Maß beschränken."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut erklärter Längsschnitt mit starker Mitte; die Stilmuster am Absatzende und ein überzogener Superlativ in den Stationen sind die einzigen greifbaren Mängel.",
+  "datum": "2026-12-28",
+  "stand": "2adeb85c5998"
+}

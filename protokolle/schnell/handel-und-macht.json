@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/handel-und-macht.md",
+  "ton": 4,
+  "ton_grund": "Szenen aus Calicut, Kanesch und dem Netz des Ben Yiju tragen den Text; in den Kapiteln über die Kompanien und das 19. Jahrhundert wird er stellenweise zur Abfolge von Daten, bleibt aber erklärend.",
+  "ton_zitat": "Ein Untertan schrieb so an den mächtigsten Herrscher Europas, und niemand ließ ihn verhaften.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Portugiesen kommen an einem Ort an, an dem Händler aus dem Mittelmeerraum längst zu Hause sind.",
+    "grund": "Die Eingangsszene in Calicut dreht das Bild der Entdeckung um und stellt die Frage des Textes schon vor dem ersten Kapitel."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1886 erhielt die Royal Niger Company in Westafrika ein königliches Privileg, 1889 Cecil Rhodes' British South Africa Company.",
+      "problem": "Gesellschaften, Jahreszahlen und Orte folgen in Reihe, ohne Pause zum Einordnen; in den Kompanie- und 19.-Jahrhundert-Kapiteln muss man oft zurücklesen, um die Akteure auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Aus einem Gläubiger war ein Herr geworden.",
+      "problem": "Viele Absätze enden mit einem zugespitzten Merksatz, etwa auch „Ein Städtebund von Kaufleuten hatte ein Königreich besiegt.“ Das wirkt bei jedem zweiten Absatz gleich und nimmt den Schlüssen die Wirkung."
+    }
+  ],
+  "urteil": "Ein lesenswerter Längsschnitt, der Handel als Vorgeschichte der Kolonialzeit erzählt; die Dichte der Namen und die wiederholten Schlusssätze bremsen ihn in der zweiten Hälfte.",
+  "datum": "2026-12-28",
+  "stand": "a59e9d8db1a1"
+}

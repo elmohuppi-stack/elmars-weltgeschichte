@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/islam-glaube.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene in Kairo und hat einzelne Fallbeispiele, sonst überwiegt die Erklärung; der Ton bleibt bis zum Schluss gleich.",
+  "ton_zitat": "Der Mensch ist im Koran Gottes Stellvertreter auf der Erde.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine Schülerin, die fastet und eine Klassenarbeit schreibt, ein Arzt, dessen Gebetszeit in eine Operation fällt, ein Sportler im Turnier während des Ramadan",
+    "grund": "Konkrete Alltagsfälle machen die Frage, wie sich der Glaube in einen Stundenplan fügt, greifbar, bevor die Lehre dazu erklärt wird."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Er erzählt nicht die Geschichte, sondern erklärt, was Muslime glauben und was dieser Glaube im Alltag verlangt.",
+      "problem": "Das Muster „nicht X, sondern Y“ steht in fast jedem Absatz, etwa bei „Gemeint ist nicht die Zugehörigkeit zu einer Organisation, sondern eine Haltung“. Dazu kommen Merksätze am Absatzende wie „Auch daran sieht man, dass gleiche Wörter Verschiedenes meinen können.“ Die Sätze bleiben konkret, aber der Rhythmus wird vorhersehbar und mit der Zeit ermüdend."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "In der Geschichte gab es angesehene Überlieferinnen von Hadithen und berühmte Mystikerinnen wie Rabia von Basra.",
+      "problem": "„Hadith“ wird nirgends erklärt. Sunniten und Schiiten werden erst im Abschnitt „Eine Religion, viele Richtungen“ eingeordnet, obwohl die Schiiten schon früh vorkommen, etwa mit „Schiiten fügen häufig einen dritten Satz hinzu“. Ein Leser ohne Vorwissen muss hier raten."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Die schönste Kunst wurde die Kalligrafie, denn das Höchste, was man zeigen konnte, war Gottes Wort.",
+      "problem": "Kalligrafie und Bildverzicht kommen im Abschnitt „Nichts neben ihm“ vor und werden im Kapitel „Schrift, Klang und Raum“ noch einmal aufgenommen, mit Schrift, Bildern und Klang. Das wirkt wie zwei Anläufe zum selben Thema, und das zweite Kapitel hätte den ersten Teil ersetzen können."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Das Buch hat 114 Suren und gut sechstausend Verse, etwas weniger Text als das Neue Testament.",
+      "problem": "Verdacht, nicht geprüft: Nach meiner Erinnerung hat der Koran nur etwa halb so viele Wörter wie das griechische Neue Testament. „Etwas weniger“ würde das unterschätzen. Ohne Internet ist das nicht zu belegen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen? Ja: Der Text erklärt den Glauben über Fälle aus dem Alltag und ist durchgehend verständlich. Die Schwächen liegen in den Sprachmustern, in einigen Wiederholungen und in ein paar unerklärten Begriffen.",
+  "datum": "2026-12-28",
+  "stand": "78ff2b474a86"
+}

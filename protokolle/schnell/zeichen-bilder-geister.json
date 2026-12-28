@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/zeichen-bilder-geister.md",
+  "ton": 3,
+  "ton_grund": "Die Abschnitte öffnen oft mit einer Szene (Hand von Muna, Löwenmensch, Perlen), danach überwiegt Erklärung und Einordnung; der Ton bleibt über den Verlauf gleich.",
+  "ton_zitat": "Ocker kann nämlich mehr als färben.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer dieses Ding schuf, hat zwei Bekannte zu einem Unbekannten zusammengefügt.",
+    "grund": "Die Löwenmensch-Passage verbindet einen konkreten Fund mit einer klaren Frage, ohne sich ein Wissen anzumaßen, das es nicht gibt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Sie wiegen 1,3 und 0,7 Gramm, beide zusammen also weniger als ein Eincentstück.",
+      "problem": "Im Abschnitt »Winzige Tiere, eine Frau und Flöten« folgen Vogelfiguren, Frauenfigur, Venus und Flöten mit Maßen, Altern und Fundorten dicht aufeinander; man muss zurücklesen, um die Objekte zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist eine vernünftige Deutung. Sie bleibt aber eine Deutung.",
+      "problem": "Der Satzbau „X ist …, aber …“ kehrt bei Deutungen wiederholt wieder; er wirkt eher wie ein Muster als wie eine eigene Formulierung."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Besonders anschaulich ist ein Fund aus der Blombos-Höhle an der Südküste Afrikas.",
+      "problem": "Die Ansage „besonders anschaulich ist“ kündigt nur an, was der Fund ohnehin zeigt; der Satz könnte ohne sie beginnen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Man muss also nicht jedem roten Krümel einen Gedanken an Geister zuschreiben.",
+      "problem": "Der Merksatz am Ende des Absatzes wiederholt, was der Absatz schon gezeigt hat; das gehört zu den Mustern, die sich über den Text häufen."
+    }
+  ],
+  "urteil": "Ein dichter, gut erzählter und sorgfältig belegter Längsschnitt, der sich lohnt; die Dichte in den Zahlenabschnitten und einige Standardsätze am Absatzende bremsen ihn.",
+  "datum": "2026-12-28",
+  "stand": "4234df6c665f"
+}

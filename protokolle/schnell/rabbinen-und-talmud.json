@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/rabbinen-und-talmud.md",
+  "ton": 4,
+  "ton_grund": "Erzählung mit Substanz: Der Einstieg setzt Szenen (Rauchsäule über Jerusalem, Babatha in der Höhle), die Kapitel über Krieg, Akiva und Bar Kochba tragen Menschen; im hinteren Drittel wird der Ton sachlicher, bleibt aber erzählend.",
+  "ton_zitat": "Die Rabbinen nannten Rom gern „Edom“ oder „Esau“, nach dem Bruder und Rivalen Jakobs.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sie machten das Lernen zum Gottesdienst und den Esstisch zum Altar.",
+    "grund": "Ein Bild, das die Leitfrage des Artikels in einem Satz beantwortet und im Schluss wieder aufgegriffen wird."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Nicht die Mauern und nicht der Tempel hatten überlebt, sondern das Lehrhaus.",
+      "problem": "Die Formel „nicht … sondern“ kehrt im Artikel mehrfach wieder und wirkt dann als Schablone, weil jede Pointe nach demselben Muster gebaut ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Hier schließt sich ein Kreis.",
+      "problem": "Diese Ansage vor einem Absatz erklärt dem Leser, was er gerade gesehen hat, obwohl der Absatz es schon zeigt; sie bremst eher, als dass sie trägt."
+    }
+  ],
+  "urteil": "Lohnt sich: ein klarer Bogen von der Zerstörung bis zum Talmud, mit starkem Einstieg und einem Schluss, der zum Anfang zurückführt; die wiederkehrenden Stilmuster im hinteren Teil dämpfen das Lesevergnügen etwas.",
+  "datum": "2026-12-28",
+  "stand": "60af2450549d"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/das-kurze-20-jahrhundert-1914-1991.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Sarajevo und dem Kreml 1991 erzählt, und einzelne Szenen tragen den Text; im Mittelteil zu Kolonien, Stellvertreterkriegen und Boom wird er aber oft zum Bericht mit Reihen von Ereignissen, und zum Schluss kehrt der erzählende Ton zurück.",
+  "ton_zitat": "Der Krieg zehrte die Regierung Chiang Kai-sheks aus: Inflation, Korruption und Zwangsrekrutierungen kosteten sie das Vertrauen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Am Vormittag des 28. Juni 1914 fährt ein offener Wagen durch Sarajevo.",
+    "grund": "Ein konkreter Einstieg mit einer Szene; der Kreml 1991 bildet dazu eine Klammer, die der Schluss mit „Als 1991 die rote Fahne über dem Kreml eingeholt wurde“ wieder aufnimmt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im Kongo, 1960 von Belgien fast ohne ausgebildete Führungsschicht entlassen, brachen Armee und Staat auseinander, die rohstoffreiche Provinz Katanga spaltete sich ab.",
+      "problem": "Im Absatz über Afrika nach 1960 folgen Kongo, Lumumba, Mobutu, Portugal, Angola, Mosambik, Guinea-Bissau, Apartheid und Mandela in einem einzigen Absatz aufeinander. Jede Station bringt Name und Jahreszahl, und keine bleibt hängen. Ein Teil davon gehört in die Kapitel über die Kolonien oder den Kalten Krieg."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Alle lernten dasselbe: Die alten Herren waren besiegbar, und wer Waffen hatte, konnte Bedingungen stellen.",
+      "problem": "Merksätze am Ende eines Absatzes, die die Lehre aussprechen, die der Absatz schon gezeigt hat; das kommt oft vor, etwa bei „Einfache Erklärungen in eine Richtung greifen zu kurz.“ Dazu tritt „freilich“, sechsmal im Text, meist als Einschub, der den Satz eher bremst als gewichtet."
+    },
+    {
+      "feld": "form",
+      "zitat": "soll der geplante Artikel über",
+      "problem": "Der Schluss kündigt den Artikel über die moderne Welt seit 1945 als geplant an. Der verlinkte Artikel ist aber bereits veröffentlicht; der Satz muss angepasst werden, sonst führt der Link auf einen Text, den der Satz als noch nicht vorhanden beschreibt."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Leitfrage trägt durch den ganzen Text und der Schluss nimmt sie auf, aber die Kapitel zu Kolonien und Stellvertreterkriegen sind dichte Ereignisreihen, durch die man sich arbeiten muss.",
+  "datum": "2026-12-28",
+  "stand": "b29cab641fad"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/europa-zeitalter-der-imperien-1500-1700.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Karl, Luther und Süleyman tragen den Text, und Fakten kommen dort, wo die Geschichte sie braucht; in den Abschnitten zu Wirtschaft, Staat und Wissen wird der Ton sachlicher, bleibt aber erklärend.",
+  "ton_zitat": "Die Osmanen waren keine fremde Macht am Rand, sondern Teil des europäischen Staatensystems.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Juni 1519 sitzen in Frankfurt sieben Kurfürsten beisammen, um einen Kaiser zu wählen.",
+    "grund": "Ein szenischer Einstieg mit Geld, Wahl und Folgen führt direkt zur Leitfrage, und der Schluss greift den Anfang wieder auf."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Ein Weltreich war Europa nicht geworden.",
+      "problem": "Am Ende vieler Abschnitte steht ein Merksatz nach demselben Muster, etwa auch „Stark war diese Monarchie, grenzenlos war sie nicht.“; die Wirkung ist eingängig, wird aber bei jedem Kapitel vorhersehbar."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Karl I. erhob Steuern ohne Parlament, zwang den Schotten ein Gebetbuch auf und verlor 1642 die Kontrolle.",
+      "problem": "In den England-Abschnitten folgen Könige, Parlamente, Lordprotektor, Leveller und Diggers, Irland und Glorreiche Revolution in dichter Reihe, sodass man für einen Absatz mehrere Namen und Daten behalten muss."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, ein gut erzählter Überblick mit starken Szenen, dessen Mitte zu viele Namen und Daten in Reihe stellt und dessen Schlusssätze sich zu oft wiederholen.",
+  "datum": "2026-12-28",
+  "stand": "34844edc14b5"
+}
