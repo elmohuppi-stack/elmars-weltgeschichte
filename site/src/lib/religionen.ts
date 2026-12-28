@@ -540,6 +540,27 @@ export const UMBRUECHE: Reihe[] = [
     ],
     wirkung: ['menschwerdung-drei-millionen-jahre', 'ausbreitung-des-menschen', 'ende-der-eiszeit', 'vom-fruehen-menschen-zu-zivilisationen'],
   },
+  {
+    slug: 'computer', titel: 'Geschichte des Computers', leittitel: 'Von der Zahnradmaschine zur denkenden Maschine?',
+    wirkungTitel: 'Davor und danach',
+    text: 'Wie wurde aus einem Rechengerät eine Maschine für alles, wer hat sie gebaut, und was macht sie mit uns?',
+    zeit: '1791 bis heute', von: 1791,
+    gruppen: [
+      { titel: 'Idee und Maschine', teile: [
+        { topic: 'babbage-und-lovelace', titel: 'Babbage und Lovelace', zeit: '1791 – 1871', text: 'Die Maschine, die nie gebaut wurde, und die Frage nach dem ersten Programm.' },
+        { topic: 'wer-erfand-den-computer', titel: 'Wer hat den Computer erfunden?', zeit: '1928 – 1946', text: 'Turing, Zuse, Atanasoff, Colossus, ENIAC und ein Urteil.' },
+      ] },
+      { titel: 'Programm und Chip', teile: [
+        { topic: 'das-gespeicherte-programm', titel: 'Das Programm zieht in den Speicher', zeit: '1945 – 1970', text: 'Befehle als Zahlen, die Programmiererinnen und die Softwarekrise.' },
+        { topic: 'transistor-und-chip', titel: 'Aus Sand wird Rechenkraft', zeit: '1947 – heute', text: 'Transistor, Chip, Prozessor und die Fabriken, an denen die Welt hängt.' },
+      ] },
+      { titel: 'Im Alltag', teile: [
+        { topic: 'pc-netz-telefon', titel: 'Der Computer kommt nach Hause', zeit: '1962 – heute', text: 'Heimcomputer, Netz, Web und Telefon, und wem das alles gehört.' },
+        { topic: 'koennen-maschinen-denken', titel: 'Können Maschinen denken?', zeit: '1950 – heute', text: 'Turings Frage, zwei Winter der KI und die Sprachmodelle.' },
+      ] },
+    ],
+    wirkung: ['geschichte-des-rechnens', 'industrielle-revolution', 'geschichte-der-arbeit', 'was-diesmal-anders-ist'],
+  },
 ];
 
 export const RUBRIKEN = {
