@@ -28,6 +28,8 @@ Am 30. Juni 1960 wird die belgische Kolonie unabhängig, wie der Artikel über [
 
 Lumumba ist 34 Jahre alt. Er hat bei der Post gearbeitet, Bier verkauft und eine Partei aufgebaut, die keinem einzelnen Volk gehören will. Sein Staat hat kaum ausgebildete Fachleute, und die Offiziere der Armee sind noch immer Belgier.
 
+![Schwarz-Weiß-Foto: Patrice Lumumba sitzt, ein Handgelenk verbunden, und liest ein Blatt; um ihn stehen und sitzen drei Männer.](/bilder/geheim-kongo-lumumba.jpg "Patrice Lumumba am 26. Januar 1960 in Brüssel. | Foto: Harry Pot / Anefo, Nationaal Archief, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:De_Congolese_leider_Patrice_Loemoemba_in_Brussel,_Bestanddeelnr_910-9735.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de), verkleinert.")
+
 Wenige Tage später meutert die Armee. Belgien schickt Truppen, und die kupferreiche Provinz Katanga erklärt sich unter Moïse Tshombe für unabhängig. Belgische Offiziere und Berater halten den neuen Kleinstaat am Leben. Lumumba ruft die Vereinten Nationen zu Hilfe. Als deren Truppen Katanga nicht für ihn zurückerobern, wendet er sich an die Sowjetunion. In Washington gilt er nun als Gefahr. Die CIA meldet, dem Land drohe ein zweites Kuba.
 
 Wohl am 18. August sitzt Präsident Eisenhower mit seinem Sicherheitsrat zusammen. Ein Protokollführer sagt 15 Jahre später aus, der Präsident habe dabei [etwas gesagt, das wie ein Mordbefehl klang](https://www.aarclibrary.org/publib/church/reports/ir/pdf/ChurchIR_3A_Congo.pdf). Andere Teilnehmer bestreiten das, und im Protokoll steht nichts davon. Sicher ist: Der CIA-Chef nennt Lumumbas Entfernung kurz darauf ein vordringliches Ziel.

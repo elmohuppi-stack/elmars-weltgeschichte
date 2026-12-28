@@ -119,6 +119,8 @@ Lumumba war 1925 in der Provinz Kasai geboren. Er hatte als Postangestellter in 
 
 Der Weg dorthin war kurz und turbulent gewesen. Nach Unruhen in Leopoldville Anfang 1959, bei denen nach amtlicher Zählung mindestens 49 Menschen getötet wurden, lud Belgien die kongolesischen Parteiführer im Januar 1960 zu einer Konferenz nach Brüssel. Lumumba saß zu diesem Zeitpunkt wegen Anstiftung zum Aufruhr in Haft und wurde freigelassen, damit er teilnehmen konnte. Zwischen dieser Konferenz und der Unabhängigkeit lagen nur wenige Monate, in denen Wahlen, Verfassungsordnung und Verwaltung vorbereitet werden mussten.
 
+![Schwarz-Weiß-Foto: Patrice Lumumba sitzt, ein Handgelenk verbunden, und liest ein Blatt; um ihn stehen und sitzen drei Männer.](/bilder/geheim-kongo-lumumba.jpg "Patrice Lumumba am 26. Januar 1960 in Brüssel. | Foto: Harry Pot / Anefo, Nationaal Archief, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:De_Congolese_leider_Patrice_Loemoemba_in_Brussel,_Bestanddeelnr_910-9735.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de), verkleinert.")
+
 Deshalb musste die Macht geteilt werden, und Staatspräsident wurde Joseph Kasavubu, der andere große Führer der Unabhängigkeit, der sich mehr Gewicht für die Regionen wünschte. In der Regierung saßen Männer aus verfeindeten Lagern, Belgien hatte kaum Kongolesen auf die Verwaltung eines Staates vorbereitet, und die Armee wurde weiter von belgischen Offizieren befehligt. Wie es zu dieser Ausgangslage kam, erzählt knapp der Artikel über [Afrikas Befreiung](/artikel/afrika-befreiung/).
 
 Lumumba hatte also ein großes Amt und wenig Mittel, eine Armee, die ihm nicht sicher gehorchte, und eine Wirtschaft, die in fremden Händen lag. Wie wenig das war, sollte sich binnen Tagen zeigen.
@@ -130,6 +132,8 @@ Der belgische Oberbefehlshaber der Armee, General Émile Janssens, hielt von der
 Lumumba entließ Janssens und beförderte die Soldaten. Zum Stabschef der umbenannten Armee machte er einen Mann aus seiner Umgebung, den früheren Unteroffizier und Journalisten Joseph Mobutu. Belgien schickte unterdessen Fallschirmjäger, ohne Zustimmung der kongolesischen Regierung. Für Brüssel ging es um den Schutz der eigenen Bürger. Für Lumumba sah es aus wie die Rückkehr der Kolonialmacht.
 
 Am 11. Juli erklärte Moïse Tshombe die Südprovinz Katanga für unabhängig. Dort lagen die Kupferminen, deren wichtigster Betreiber, die belgisch geprägte Union Minière, nun erklärte, seine Steuern nur noch an Katanga zu zahlen. Belgische Offiziere und Berater halfen Tshombe, Verwaltung und Truppen aufzubauen. Im August folgte ein zweiter abtrünniger Staat in der Diamantenregion Süd-Kasai.
+
+![Karte des Kongo mit Léopoldville, Thysville, Port Francqui, Bakwanga, Stanleyville und Elisabethville; die Südprovinz Katanga ist farbig hervorgehoben.](/bilder/geheim-kongo-karte.svg "Der Kongo 1960 mit den Ortsnamen jener Zeit und der abgespaltenen Provinz Katanga. Die Grenzen beruhen auf heutigen Geodaten und sind nur ungefähr. | Eigene Karte. Küsten und Grenzen: [Natural Earth](https://www.naturalearthdata.com/).")
 
 Lumumba und Kasavubu riefen die Vereinten Nationen zu Hilfe. Am 14. Juli forderte der Sicherheitsrat den Abzug der Belgier und schickte eine Truppe. Generalsekretär Dag Hammarskjöld wollte sie aber nicht einsetzen, um Katanga mit Gewalt zurückzuholen. Lumumba verlangte genau das, denn ohne die reiche Provinz war sein Staat kaum lebensfähig.
 
@@ -151,6 +155,8 @@ Eine Woche später, am 25. August, beriet die sogenannte Special Group über ver
 
 Am 26. August schrieb CIA-Direktor Allen Dulles selbst an die Station. Lumumbas Entfernung müsse ein dringendes und vorrangiges Ziel sein. Er stellte dem Stationschef bis zu 100.000 Dollar in Aussicht und sprach auch von noch schärferem Vorgehen, sofern es verdeckt bleibe.
 
+![Schwarz-Weiß-Porträt eines älteren Mannes mit Brille, Schnurrbart und Pfeife.](/bilder/geheim-kongo-allen-dulles.jpg "Allen Dulles, Direktor der CIA, auf einer Aufnahme aus den 1950er Jahren. | Foto: CIA, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Allen_Dulles.jpg), gemeinfrei (US-Bundesbehörde).")
+
 War das ein Befehl? Der Ausschuss des Senats kam 1975 zu einem vorsichtigen Urteil. Es lasse sich vernünftig schließen, dass Eisenhower den Mordplan genehmigt habe. Gegenaussagen und unklare Formulierungen verböten aber eine Feststellung. Die amtliche Aktenedition des Außenministeriums von 2013 ist deutlicher. Ihr zufolge begannen die Planungen zur Ermordung [aufgrund der Ermächtigung durch Äußerungen des Präsidenten](https://history.state.gov/historicaldocuments/frus1964-68v23/d1) in jener Sitzung. Ein Schriftstück mit Eisenhowers Befehl gibt es bis heute nicht.
 
 Solche Unschärfe hatte in der amerikanischen Geheimpolitik Methode. Verdeckte Aktionen sollten so beschlossen werden, dass der Präsident sie glaubhaft abstreiten konnte. Wie diese Regel entstand, erzählt der Artikel über den [ersten geheimen Auftrag der CIA](/artikel/geheimer-auftrag/). Wie gut eine solche Operation in Guatemala zu gelingen schien, zeigt der Artikel über den [Umsturz von 1954](/artikel/guatemala-1954/).
@@ -164,6 +170,8 @@ Am 5. September verkündete Kasavubu im Radio die Entlassung Lumumbas. Als Anlas
 Der Vertreter der Vereinten Nationen vor Ort, der Amerikaner Andrew Cordier, griff in diesen Tagen ein. Seine Maßnahmen erschwerten es Lumumbas Lager, sich Gehör zu verschaffen. Die Organisation, die der Ministerpräsident gerufen hatte, war damit keine neutrale Zuschauerin mehr.
 
 Am 14. September erklärte Mobutu, er neutralisiere die streitenden Politiker und setze ein Kollegium junger Kommissare ein. Es war ein Staatsstreich, nach dem die sowjetischen Berater das Land verlassen mussten. Lumumba behielt seine Anhänger, verlor aber den Zugriff auf den Staat. Er lebte nun in seiner Residenz, bewacht von Soldaten der Vereinten Nationen. Draußen zog sich ein zweiter Ring aus Mobutus Soldaten, die im Oktober vergeblich Einlass verlangten, um ihn zu verhaften.
+
+![Schwarz-Weiß-Foto: Mobutu mit Uniformmütze und Brille telefoniert.](/bilder/geheim-kongo-mobutu.jpg "Oberst Joseph Mobutu am Telefon, ein Bild vom Dezember 1960. | Foto: unbekannt / Anefo, Nationaal Archief, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colonel_Mobutu_using_a_phone,_1960.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 In Washington reichte das nicht. Am 21. September erklärte Dulles im Nationalen Sicherheitsrat, Lumumba bleibe eine ernste Gefahr, solange man sich seiner nicht entledigt habe. Drei Tage später verlangte er von der Station jede nur mögliche Unterstützung dafür, dem Gestürzten jeden Weg zurück in die Regierung zu verbauen.
 
