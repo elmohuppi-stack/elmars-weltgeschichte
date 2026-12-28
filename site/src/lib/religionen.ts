@@ -489,6 +489,35 @@ export const UMBRUECHE: Reihe[] = [
     wirkung: ['das-lange-19-jahrhundert-1815-1914', 'das-kurze-20-jahrhundert-1914-1991', 'deutschland-seit-1945', 'die-moderne-welt-seit-1945'],
   },
   {
+    slug: 'amerika-geheim', titel: 'Im Verborgenen', leittitel: 'Amerikas geheime Außenpolitik',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wie eine Demokratie lernte, im Geheimen Regierungen zu stürzen, wer es aufdeckte und was es bewirkte.',
+    bild: '/bilder/kom-raketen.jpg',
+    zeit: '1942 bis heute', von: 1942,
+    gruppen: [
+      { titel: 'Das Werkzeug entsteht', teile: [
+        { topic: 'geheimer-auftrag', titel: 'Der Auftrag, den es nicht gab', zeit: '1942 – 1953', text: 'Vom Kriegsgeheimdienst zur CIA und zum Wahlkampf in Italien.' },
+        { topic: 'guatemala-1954', titel: 'Das Rezept: Guatemala', zeit: '1944 – 1999', text: 'Ein Putsch aus Radio, Angst und wenigen Soldaten, und seine Folgen.' },
+      ] },
+      { titel: 'Der Schattenkrieg', teile: [
+        { topic: 'kongo-lumumba', titel: 'Gift für Lumumba', zeit: '1960 – 1965', text: 'Der Kongo, ein Mordplan und die Frage, wer die Schuld trägt.' },
+        { topic: 'kuba-schweinebucht', titel: 'Die Bucht und die Mordpläne', zeit: '1959 – 1965', text: 'Eine gescheiterte Landung und der lange Versuch, Castro zu beseitigen.' },
+        { topic: 'geheimer-krieg-laos', titel: 'Der Krieg, der nicht stattfand', zeit: '1960 – 1975', text: 'Die Hmong, eine Stadt ohne Karteneintrag und die Bomben auf Laos.' },
+        { topic: 'chile-allende', titel: 'Chile: Lasst die Wirtschaft schreien', zeit: '1964 – 1990', text: 'Geld, Sabotage und ein Putsch, den Chilenen ausführten.' },
+      ] },
+      { titel: 'Ans Licht und zurück', teile: [
+        { topic: 'church-committee', titel: 'Das Jahr der Enthüllungen', zeit: '1971 – 1978', text: 'Wie Reporter und Senatoren die Geheimdienste vor die Öffentlichkeit brachten.' },
+        { topic: 'cia-in-afghanistan', titel: 'Raketen für die Mudschahedin', zeit: '1978 – 1992', text: 'Der größte verdeckte Krieg der CIA und das Land, das ihn austrug.' },
+        { topic: 'iran-contra', titel: 'Iran-Contra', zeit: '1979 – 1992', text: 'Waffen für Teheran, Geld für die Contras und ein umgangener Kongress.' },
+      ] },
+      { titel: 'Seit dem Kalten Krieg', teile: [
+        { topic: 'geheimer-krieg-gegen-den-terror', titel: 'Die dunkle Seite', zeit: '1991 – 2014', text: 'Geheime Gefängnisse, Folter, Drohnen und die Überwachung der Welt.' },
+        { topic: 'bilanz-geheime-aussenpolitik', titel: 'Hat es genützt?', zeit: 'Bilanz', text: 'Was die verdeckten Eingriffe erreichten, kosteten und hinterließen.' },
+      ] },
+    ],
+    wirkung: ['usa', 'iran-moderne', 'kuba-und-lateinamerika', 'afrika-befreiung', 'nahost-kriege-aufstaende', 'russland-und-der-westen'],
+  },
+  {
     slug: 'menschwerden', titel: 'Wie wir Menschen wurden', leittitel: 'Bevor es Geschichte gab',
     wirkungTitel: 'Davor und danach',
     text: 'Was konnten unsere Vorfahren gemeinsam, was keiner allein konnte?',

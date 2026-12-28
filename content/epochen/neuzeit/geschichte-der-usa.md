@@ -445,7 +445,7 @@ Besonders traumatisch wurde der Vietnamkrieg. Die amerikanische Regierung sah in
 
 In den 1980er Jahren verschärfte Ronald Reagan zunächst den Ton. Er nannte die Sowjetunion ein Reich des Bösen und rüstete auf. Dann fand er in Michail Gorbatschow einen Verhandlungspartner. 1987 schafften beide mit dem INF-Vertrag eine ganze Klasse von Mittelstreckenraketen ab.
 
-Im Kalten Krieg verfestigte sich ein weiteres Merkmal amerikanischer Politik: der Konflikt zwischen dem Anspruch, die freie Welt zu verteidigen, und der Bereitschaft, dafür Gewalt einzusetzen oder mit autoritären Regimen zusammenzuarbeiten.
+Im Kalten Krieg verfestigte sich ein weiteres Merkmal amerikanischer Politik: der Konflikt zwischen dem Anspruch, die freie Welt zu verteidigen, und der Bereitschaft, dafür Gewalt einzusetzen oder mit autoritären Regimen zusammenzuarbeiten. Vieles davon geschah [im Geheimen](/artikel/geheimer-auftrag/).
 
 ### Die Bürgerrechtsbewegung
 

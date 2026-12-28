@@ -88,7 +88,7 @@ Nach einer Amnestie ging Castro nach Mexiko und lernte dort den argentinischen A
 
 Die neue Regierung verteilte Land um und senkte Mieten. Als sie ausländischen Besitz verstaatlichte, kürzten die USA die Zuckerimporte und verhängten später ein Embargo, das bis heute besteht. Castro suchte Hilfe in Moskau, das Zucker kaufte und Öl lieferte.
 
-Im April 1961 landeten von der CIA ausgebildete Exilkubaner in der Schweinebucht. Sie wurden in wenigen Tagen geschlagen. Kurz davor hatte Castro die Revolution sozialistisch genannt, im Dezember bekannte er sich zum Marxismus-Leninismus. Ob er das schon lange gewollt hatte oder durch den Konflikt mit den USA dorthin getrieben wurde, ist unter Historikern umstritten. Vermutlich spielte beides hinein.
+Im April 1961 landeten von der CIA ausgebildete Exilkubaner in der [Schweinebucht](/artikel/kuba-schweinebucht/). Sie wurden in wenigen Tagen geschlagen. Kurz davor hatte Castro die Revolution sozialistisch genannt, im Dezember bekannte er sich zum Marxismus-Leninismus. Ob er das schon lange gewollt hatte oder durch den Konflikt mit den USA dorthin getrieben wurde, ist unter Historikern umstritten. Vermutlich spielte beides hinein.
 
 ## Schulen und Spitäler
 
@@ -116,13 +116,13 @@ Guevara wollte die Revolution exportieren. 1965 kämpfte er im Kongo, ohne Erfol
 
 In Chile wählte 1970 eine Mehrheit keinen der drei Kandidaten, aber Salvador Allende lag mit rund 36 Prozent vorn und wurde vom Kongress zum Präsidenten bestimmt. Er war Arzt und marxistischer Sozialist, sein Bündnis Unidad Popular schloss die Kommunisten ein. Er wollte den Sozialismus auf dem Weg der Verfassung.
 
-Er verstaatlichte den Kupferbergbau, mit Zustimmung des ganzen Parlaments, und trieb die Landreform voran. Es folgten hohe Inflation, Versorgungsengpässe, Streiks und eine scharfe Spaltung des Landes. Die USA arbeiteten offen und verdeckt gegen ihn. Am 11. September 1973 putschte das Militär unter Augusto Pinochet. Allende nahm sich im belagerten Regierungspalast das Leben. In der folgenden Diktatur wurden Tausende ermordet oder verschwanden.
+Er verstaatlichte den Kupferbergbau, mit Zustimmung des ganzen Parlaments, und trieb die Landreform voran. Es folgten hohe Inflation, Versorgungsengpässe, Streiks und eine scharfe Spaltung des Landes. Die USA arbeiteten [offen und verdeckt gegen ihn](/artikel/chile-allende/). Am 11. September 1973 putschte das Militär unter Augusto Pinochet. Allende nahm sich im belagerten Regierungspalast das Leben. In der folgenden Diktatur wurden Tausende ermordet oder verschwanden.
 
 Woran der Versuch scheiterte, ist bis heute Streit: an ausländischer Einmischung, an eigenen Wirtschaftsfehlern oder an der fehlenden Mehrheit für einen so tiefen Umbau.
 
 ## Nicaragua
 
-1979 stürzte die Sandinistische Befreiungsfront die Familiendiktatur der Somozas. In ihrer Regierung saßen Marxisten, Nationalisten und auch katholische Priester. Sie begann eine Alphabetisierungskampagne und ließ die Privatwirtschaft teilweise bestehen. Die USA finanzierten bewaffnete Gegner, die Contras. 1990 verloren die Sandinisten die Wahl gegen Violeta Chamorro und übergaben die Macht. Daniel Ortega kehrte 2007 ins Amt zurück und hat seither eine zunehmend autoritäre Herrschaft errichtet.
+1979 stürzte die Sandinistische Befreiungsfront die Familiendiktatur der Somozas. In ihrer Regierung saßen Marxisten, Nationalisten und auch katholische Priester. Sie begann eine Alphabetisierungskampagne und ließ die Privatwirtschaft teilweise bestehen. Die USA finanzierten bewaffnete Gegner, die [Contras](/artikel/iran-contra/). 1990 verloren die Sandinisten die Wahl gegen Violeta Chamorro und übergaben die Macht. Daniel Ortega kehrte 2007 ins Amt zurück und hat seither eine zunehmend autoritäre Herrschaft errichtet.
 
 ## Christen an der Seite der Armen
 

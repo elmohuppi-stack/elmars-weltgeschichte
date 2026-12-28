@@ -266,7 +266,7 @@ Von da an regierte er mit Sondervollmachten. Seine Freunde sahen darin Notwehr g
 
 ### Vier Tage im August
 
-In London und Washington lag ein Plan bereit. Die Briten, deren Botschaft er geschlossen hatte, gewannen den neuen Präsidenten Dwight D. Eisenhower mit einem Argument, das im [Kalten Krieg](/artikel/russland-sowjetzeit/) zog: Unter Mossadegh drohe der Iran kommunistisch zu werden. Die CIA nannte das Unternehmen „Ajax“. Ihr Mann in Teheran war Kermit Roosevelt, ein Enkel des früheren Präsidenten. Mit britischem Netz und amerikanischem Geld bezahlte er Zeitungsartikel, Offiziere und Straßenführer.
+In London und Washington lag ein Plan bereit. Die Briten, deren Botschaft er geschlossen hatte, gewannen den neuen Präsidenten Dwight D. Eisenhower mit einem Argument, das im [Kalten Krieg](/artikel/russland-sowjetzeit/) zog: Unter Mossadegh drohe der Iran kommunistisch zu werden. Die [CIA](/artikel/geheimer-auftrag/) nannte das Unternehmen „Ajax“. Ihr Mann in Teheran war Kermit Roosevelt, ein Enkel des früheren Präsidenten. Mit britischem Netz und amerikanischem Geld bezahlte er Zeitungsartikel, Offiziere und Straßenführer.
 
 Der zögernde Schah unterschrieb schließlich Erlasse, die Mossadegh absetzten und General Fazlollah Zahedi ernannten. In der Nacht zum 16. August 1953 sollte Oberst Nassiri das Papier überbringen. Mossadegh war gewarnt und ließ ihn verhaften. Der Schah floh mit seinem Flugzeug nach Bagdad und weiter nach Rom. In Teheran stürzte man seine Denkmäler. Die CIA-Zentrale rechnete mit einer Niederlage.
 
