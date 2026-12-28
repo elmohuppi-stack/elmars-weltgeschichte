@@ -1,6 +1,6 @@
 # Plan: Reihe „Kommunismus: Traum, Revolution und Wirklichkeit“
 
-Stand 27. Dezember 2026. Freigegeben am 27. Dezember 2026. Rubrik „Debatten“, 18 Teile, davon 16 neu und 2 vorhanden.
+Stand 27. Dezember 2026. Freigegeben am 27. Dezember 2026. Rubrik „Umbrüche“, 18 Teile, davon 16 neu und 2 vorhanden.
 
 **Auftrag:** lang schreiben, überarbeiten, kurz, beide bebildern, veröffentlichen und ohne weitere Rückfrage live stellen. Keine Vertonung verlangt.
 

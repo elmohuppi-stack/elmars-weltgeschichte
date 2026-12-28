@@ -81,10 +81,6 @@ Zwei Artikel mit gleichem `topic`, `edition: "kurz"` und `edition: "lang"` (und 
 
 `fragen` und `stationen` gehören nur in die lange Fassung.
 
-### Rubrik „Menschheit“
-
-Reihen zur Frühzeit stehen als `MENSCHHEIT` in `site/src/lib/religionen.ts`, unter `/menschheit/`.
-
 ### Rubrik „Religionen“
 
 `site/src/lib/religionen.ts` legt die Reihen fest: Titel, Gruppen und Teile. Die Artikel liegen wie alle anderen unter `content/epochen/…` oder `content/querschnitt/`. Zu einer Reihe gehört ein Artikel, wenn seine `topic`-ID die eines Teils ist (etwa `welt-jesu`), kurze und lange Fassung mit derselben ID. Rubrikseite, Reihenseite, Marke „Teil 1 von 9“, Seitenleiste und Weiterlesen entstehen dann von selbst.
@@ -93,7 +89,9 @@ Reihen zur Frühzeit stehen als `MENSCHHEIT` in `site/src/lib/religionen.ts`, un
 
 Reihen über Kulturräume, zuerst Indien. Sie stehen als `KULTUREN` in derselben Datei `site/src/lib/religionen.ts` und funktionieren wie die Religionsreihen, unter `/kulturen/`. Ein `topic` gehört nur zu einer Reihe.
 
-Ebenso funktionieren die Rubriken „Kulturen“ (`KULTUREN`) und „Debatten“ (`DENKEN`, Seiten aus historischen Gründen unter `/geschichte-denken/`).
+### Rubrik „Umbrüche“
+
+Reihen über große Umbrüche: Anfänge, Revolutionen und Zusammenbrüche. Sie stehen als `UMBRUECHE` in derselben Datei und funktionieren ebenso, unter `/umbrueche/`. Die Rubrik fasst die früheren Rubriken „Menschheit“ (`/menschheit/`) und „Debatten“ (`/geschichte-denken/`) zusammen; deren Adressen leitet `redirects` in `site/astro.config.mjs` weiter.
 
 ### Metadaten
 

@@ -1,5 +1,5 @@
 /**
- * Rubriken „Menschheit“, „Religionen“, „Kulturen“ und „Debatten“: Reihen als Leseweg. Die Artikel liegen weiter in ihrer
+ * Rubriken „Religionen“, „Kulturen“ und „Umbrüche“: Reihen als Leseweg. Die Artikel liegen weiter in ihrer
  * Epoche oder unter content/querschnitt/; zur Reihe gehören sie über ihre `topic`-ID.
  */
 import type { REGIONEN } from './struktur';
@@ -398,11 +398,13 @@ export const KULTUREN: Reihe[] = [
   },
 ];
 
-export const DENKEN: Reihe[] = [
+export const UMBRUECHE: Reihe[] = [
   {
     slug: 'zivilisationen', titel: 'Gehen Zivilisationen unter?', leittitel: 'Eine alte Idee auf dem Prüfstand',
     wirkungTitel: 'Die Fälle zum Nachlesen',
     text: 'Folgen Reiche und Kulturen wiederkehrenden Mustern, und was folgt daraus für unsere Gegenwart?',
+    bild: '/bilder/enden-konstantinopel-1204.jpg', ausschnitt: '50% 45%',
+    zeit: 'Antike bis heute', von: -146,
     gruppen: [
       { titel: 'Die Idee und die Fälle', teile: [
         { topic: 'die-idee-vom-untergang', titel: 'Die Idee vom Untergang', zeit: '150 v. Chr. – heute', text: 'Von Polybios über Ibn Chaldun zu Spengler und Toynbee.' },
@@ -420,6 +422,8 @@ export const DENKEN: Reihe[] = [
     slug: 'kommunismus', titel: 'Kommunismus', leittitel: 'Traum, Revolution und Wirklichkeit',
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Was aus dem Versprechen einer Gesellschaft ohne Herren und Knechte wurde, und warum.',
+    bild: '/bilder/kom-luxemburg.jpg', ausschnitt: '50% 40%',
+    zeit: 'Antike bis heute', von: -380,
     gruppen: [
       { titel: 'Die Idee', teile: [
         { topic: 'guetergemeinschaft', titel: 'Alles gehört allen', zeit: 'Antike – 1797', text: 'Platon, Urchristen, Müntzer, Morus und Babeuf: die lange Vorgeschichte.' },
@@ -450,13 +454,11 @@ export const DENKEN: Reihe[] = [
     ],
     wirkung: ['das-lange-19-jahrhundert-1815-1914', 'das-kurze-20-jahrhundert-1914-1991', 'deutschland-seit-1945', 'die-moderne-welt-seit-1945'],
   },
-];
-
-export const MENSCHHEIT: Reihe[] = [
   {
     slug: 'menschwerden', titel: 'Wie wir Menschen wurden', leittitel: 'Bevor es Geschichte gab',
     wirkungTitel: 'Davor und danach',
     text: 'Was konnten unsere Vorfahren gemeinsam, was keiner allein konnte?',
+    bild: '/bilder/zeichen-loewenmensch.jpg', ausschnitt: '50% 6%',
     zeit: '3,3 Millionen Jahre bis zur Schrift', von: -3300000,
     gruppen: [
       { titel: 'Hand und Gruppe', teile: [
@@ -478,13 +480,12 @@ export const MENSCHHEIT: Reihe[] = [
 ];
 
 export const RUBRIKEN = {
-  menschheit: { slug: 'menschheit', titel: 'Menschheit', farbe: 'ocker', reihen: MENSCHHEIT },
   religionen: { slug: 'religionen', titel: 'Religionen', farbe: 'violett', reihen: REIHEN },
   kulturen: { slug: 'kulturen', titel: 'Kulturen', farbe: 'petrol', reihen: KULTUREN },
-  denken: { slug: 'geschichte-denken', titel: 'Debatten', farbe: 'grau', reihen: DENKEN },
+  umbrueche: { slug: 'umbrueche', titel: 'Umbrüche', farbe: 'ocker', reihen: UMBRUECHE },
 };
-const ALLE = [...MENSCHHEIT, ...REIHEN, ...KULTUREN, ...DENKEN];
-export const rubrik = (r: Reihe) => (MENSCHHEIT.includes(r) ? RUBRIKEN.menschheit : DENKEN.includes(r) ? RUBRIKEN.denken : KULTUREN.includes(r) ? RUBRIKEN.kulturen : RUBRIKEN.religionen);
+const ALLE = [...REIHEN, ...KULTUREN, ...UMBRUECHE];
+export const rubrik = (r: Reihe) => (UMBRUECHE.includes(r) ? RUBRIKEN.umbrueche : KULTUREN.includes(r) ? RUBRIKEN.kulturen : RUBRIKEN.religionen);
 
 export const teile = (r: Reihe) => r.gruppen.flatMap((g) => g.teile);
 

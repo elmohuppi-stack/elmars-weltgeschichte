@@ -1,6 +1,6 @@
 # Plan: Reihe „Wie wir Menschen wurden“
 
-Stand 27. Dezember 2026. Plan freigegeben und umgesetzt. Alle sieben Teile stehen in langer Fassung (je etwa 6000 bis 7700 Wörter Lesetext) und in Kurzfassung, gegengelesen und bebildert; die Rubrik „Menschheit“ ist online. Offen: Vertonung (nur auf Auftrag) und die Belege, die unter „Prüfpunkte“ in den Artikeln stehen.
+Stand 27. Dezember 2026. Plan freigegeben und umgesetzt. Alle sieben Teile stehen in langer Fassung (je etwa 6000 bis 7700 Wörter Lesetext) und in Kurzfassung, gegengelesen und bebildert; die Reihe steht in der Rubrik „Umbrüche“ (bis 28. Dezember 2026 „Menschheit“). Offen: Vertonung (nur auf Auftrag) und die Belege, die unter „Prüfpunkte“ in den Artikeln stehen.
 
 ## 1. Prüfung des ersten Entwurfs
 
@@ -211,7 +211,7 @@ Stand 27. Dezember 2026. Plan freigegeben und umgesetzt. Alle sieben Teile stehe
 
 ## 4. Einordnung auf der Website
 
-Umgesetzt als Rubrik „Menschheit“ unter `/menschheit/` (siehe `TECHNIK.md`). Die ursprünglich erwogenen Wege:
+Seit dem 28. Dezember 2026 in der Rubrik „Umbrüche“ unter `/umbrueche/menschwerden/` (siehe `TECHNIK.md`), davor als eigene Rubrik „Menschheit“. Die ursprünglich erwogenen Wege:
 
 - **Eigene Rubrik „Menschheit“** (Vorschlag): passt am besten, braucht eine kleine Erweiterung der Seite.
 - **Reihe unter „Debatten“:** sofort möglich, passt inhaltlich weniger.

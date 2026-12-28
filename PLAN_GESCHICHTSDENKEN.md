@@ -1,6 +1,6 @@
 # Plan: Reihe „Gehen Zivilisationen unter?“
 
-Stand 26. Dezember 2026. Plan freigegeben, alle fünf Teile lang und kurz bebildert veröffentlicht (Rubrik „Geschichte denken“).
+Stand 26. Dezember 2026. Plan freigegeben, alle fünf Teile lang und kurz bebildert veröffentlicht (Rubrik „Umbrüche“).
 
 | Teil | Slug | lang | kurz |
 |---|---|---|---|
@@ -14,7 +14,7 @@ Offen: Vertonung (nur auf Auftrag); Literatur meist nicht an der Quelle geprüft
 
 ## 1. Rahmen
 
-**Rubrik:** „Geschichte denken“
+**Rubrik:** „Umbrüche“ (ursprünglich „Geschichte denken“)
 **Leitfrage:** Folgen Reiche und Kulturen wiederkehrenden Mustern, und was folgt daraus für unsere Gegenwart?
 
 **These, die sich beim Schreiben bewähren muss:** Es gibt wiederkehrende Belastungen, aber keine feste Lebensuhr. Widerspricht die Recherche, ändert sich die These.

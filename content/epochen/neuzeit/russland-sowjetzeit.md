@@ -79,7 +79,7 @@ War die Sowjetunion die Fortsetzung Russlands oder sein Bruch?
 
 Am 9. Mai 1945 zogen in Moskau Menschen in Scharen auf den Roten Platz. Fremde umarmten sich, Soldaten wurden auf den Schultern getragen. Zwei Wochen später sprach Stalin beim Empfang im Kreml einen Trinkspruch auf das russische Volk. Es sei das führende Volk der Sowjetunion, es habe in diesem Krieg die allgemeine Anerkennung verdient, auch wegen seiner Geduld. Die Regierung habe Fehler gemacht, und dieses Volk habe sie dennoch nicht gestürzt.
 
-Ein seltsamer Satz für einen Führer eines Staates, der einmal die Nationen überwinden wollte. Aus Internationalisten waren Patrioten geworden. Aus der Ablehnung des alten Russland war eine Verbindung mit ihm geworden. Was war diese Sowjetunion also? Die Ereignisse dieser siebzig Jahre erzählen [die Teile der Reihe „Kommunismus“](/geschichte-denken/kommunismus/). Hier geht es nur um die eine Frage.
+Ein seltsamer Satz für einen Führer eines Staates, der einmal die Nationen überwinden wollte. Aus Internationalisten waren Patrioten geworden. Aus der Ablehnung des alten Russland war eine Verbindung mit ihm geworden. Was war diese Sowjetunion also? Die Ereignisse dieser siebzig Jahre erzählen [die Teile der Reihe „Kommunismus“](/umbrueche/kommunismus/). Hier geht es nur um die eine Frage.
 
 ## Ein neues Haus auf altem Grund
 
