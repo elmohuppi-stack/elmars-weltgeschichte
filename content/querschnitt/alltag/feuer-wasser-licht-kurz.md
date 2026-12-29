@@ -38,7 +38,7 @@ Nach Sonnenuntergang saß man am Herd oder zündete ein Öllämpchen oder eine K
 
 Nach Schätzungen für 2023 kochten rund 2,1 Milliarden Menschen mit schmutzigen Brennstoffen, und rund 666 Millionen hatten keinen Strom. Wer Holz sammeln oder Wasser holen muss, hat weniger Zeit für Schule und Arbeit, oft trifft es Frauen und Mädchen. Der warme, helle Abend ist jung und gilt nicht für alle.
 
-Wie man Feuer machte, erzählt [das Kapitel über das Feuer](/artikel/alltag-feuer-wasser-licht/#kapitel-1), wie das Licht in die Häuser kam [das Kapitel über die Lampen](/artikel/alltag-feuer-wasser-licht/#kapitel-4), und alles zusammen [die lange Fassung](/artikel/alltag-feuer-wasser-licht/).
+Wie man Feuer machte, erzählt [das Kapitel über das Feuer](/artikel/alltag-feuer-wasser-licht/#kapitel-1), wie das Licht in die Häuser kam [das Kapitel über die Lampen](/artikel/alltag-feuer-wasser-licht/#kapitel-6), und alles zusammen [die lange Fassung](/artikel/alltag-feuer-wasser-licht/).
 
 # Quellen und weiterführende Literatur
 

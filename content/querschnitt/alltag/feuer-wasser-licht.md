@@ -33,6 +33,9 @@ fragen:
   - frage: "Ist das heute überall gelöst?"
     abschnitt: "Heute noch nicht"
     antwort: "Nein. Etwa 2,1 Milliarden Menschen kochen mit schmutzigen Brennstoffen."
+  - frage: "Seit wann leuchten Straßen mit Gas?"
+    abschnitt: "Licht auf der Straße"
+    antwort: "Seit dem frühen 19. Jahrhundert."
 stationen:
   - jahr: -30000
     wann: "vor über 30.000 Jahren"
@@ -77,13 +80,21 @@ Ein Schalter, ein Hahn, ein Herd. Wir drehen, und es ist warm, hell und nass. F�
 
 Ein Feuer zu entzünden, war eine Kunst. Manche Kulturen rieben Holz auf Holz, andere schlugen Funken. In Europa nahm man Feuerstein, Schwefelkies und Zunder aus einem Baumpilz. Ein abgenutztes Stück Schwefelkies aus der Vogelherdhöhle in Baden-Württemberg ist über 30.000 Jahre alt, und auch Ötzi trug Zunder bei sich. Später ersetzte ein Stück Stahl den Schwefelkies und machte heißere Funken.
 
-Weil das Anzünden mühsam war, ließ man die Glut oft nicht ausgehen. Man deckte sie nachts mit Asche ab und weckte sie morgens, oder man holte Feuer beim Nachbarn. Der Herd war das Herz der Wohnung.
+Weil das Anzünden mühsam war, ließ man die Glut oft nicht ausgehen. Man deckte sie nachts mit Asche ab und weckte sie morgens, oder man holte Feuer beim Nachbarn.
 
 Im 19. Jahrhundert kamen die Zündhölzer. Die ersten waren gefährlich. Weißer Phosphor machte die Arbeiterinnen und Arbeiter in den Fabriken krank; erst 1906 vereinbarten einige europäische Staaten in Bern ein Verbot, andere folgten später. Das Sicherheitszündholz aus Schweden kam ab den 1850er Jahren in den Handel, verdrängte die billigeren Phosphorhölzer aber erst nach Jahrzehnten. Schon 1823 hatte Johann Wolfgang Döbereiner in Jena ein Feuerzeug gebaut, das Wasserstoff entzündete.
 
 ## Wärme
 
-Heizen hieß Brennstoff beschaffen: Holz, Torf, getrockneter Dung, später Kohle. Wo Holz knapp war, war Wärme teuer. In vielen Häusern gab es nur eine warme Stelle, und dort saß man zusammen. Rauch zog oft schlecht ab, Augen und Lungen litten. Wie eng und dunkel ein Raum sein konnte, erzählt [der Artikel über das Wohnen](/artikel/alltag-wohnen/).
+Heizen hieß Brennstoff beschaffen: Holz, Torf, getrockneter Dung, später Kohle. Wo Holz knapp war, war Wärme teuer. In vielen Häusern gab es nur eine warme Stelle, und dort saß man zusammen. Wie eng und dunkel ein Raum sein konnte, erzählt [der Artikel über das Wohnen](/artikel/alltag-wohnen/).
+
+## Rauch unterm Dach
+
+Lange stand das Feuer offen mitten im Raum, und der Rauch zog durch ein Loch im Dach ab. Er zog oft schlecht ab, Augen und Lungen litten. Erst mit festeren Dächern rückte der Herd an die Wand und bekam einen Rauchfang oder Kamin. Er war zugleich Kochstelle, Heizung und Treffpunkt, so sehr, dass das Wort für den Herd in manchen Sprachen auch für das Zuhause steht. Mit der Zentralheizung verlor die offene Feuerstelle diese Rolle. Viele Häuser, die im 20. und 21. Jahrhundert gebaut wurden, haben gar keine offene Feuerstelle mehr.
+
+## Wenn es brennt
+
+Wo überall offene Flammen standen, war Feuer auch eine Gefahr. Häuser mit Holz und Stroh konnten ganze Straßenzüge mitreißen. Städte schrieben deshalb vor, wie Herde gebaut und wann Feuer gelöscht oder abgedeckt werden sollten. Erst nach und nach entstanden organisierte Feuerwehren, mit Freiwilligen oder mit bezahlten Leuten, an festen Wachen mit eigenem Gerät.
 
 ## Wasser tragen
 
@@ -101,9 +112,13 @@ Um 1780 brachte die Argand-Lampe mit ihrem runden Docht ein viel helleres Licht.
 
 ![Dunkles Schabkunstblatt: eine Frau hält eine brennende Kerze, deren Licht nur Gesicht, Hände und Gewand erhellt.](/bilder/alltag-feuer-kerze.jpg "Nicolaas Verkolje nach Godfried Schalcken, junge Frau mit Kerze, um 1690 bis 1715. So weit reicht eine Flamme. | Bild: The Metropolitan Museum of Art, [Sammlung online](https://www.metmuseum.org/art/collection/search/360258), CC0.")
 
+## Licht auf der Straße
+
+Auf der Straße war es nachts meist stockfinster. Wer in Rom nachts ausging, ließ sich von einem Sklaven mit Laterne heimleuchten. Von Bagdad und Córdoba wird erzählt, ihre Straßen seien beleuchtet gewesen; wie weit das stimmt, ist unsicher. Im mittelalterlichen Europa ging man oft mit einem Fackelträger durch die Gassen. Das änderte sich mit dem Gas. Der Schotte William Murdoch zeigte um die Wende zum 19. Jahrhundert, dass sich Kohlengas zum Leuchten eignet, und bald brannten Gaslaternen in den Städten Europas und Nordamerikas, auch in Fabriken und Theatern. Gas brachte allerdings Hitze, Brand- und Explosionsgefahr mit. Berlin hat bis heute das weltweit größte Netz von Gaslaternen.
+
 ## Gas, Leitung, Strom
 
-Im 19. Jahrhundert legten Städte Gasleitungen für Straßen und Häuser, später Wasserleitungen und Kanäle. Strom folgte gegen Ende des Jahrhunderts. Aber der Zugang kam ungleich: zuerst für Reiche und Städte, auf dem Land oft Jahrzehnte später.
+Das Gas kam bald auch in die Häuser, später folgten Wasserleitungen und Kanäle. Strom folgte gegen Ende des Jahrhunderts. Aber der Zugang kam ungleich: zuerst für Reiche und Städte, auf dem Land oft Jahrzehnte später.
 
 Mit dem Anschluss änderte sich der Tag. Wer nicht mehr tragen und schleppen muss, hat Zeit. Wer abends Licht hat, kann lernen, arbeiten oder feiern. Ob die gewonnene Zeit in Freizeit oder in mehr Arbeit floss, war je nach Lage verschieden. [Die Hausarbeit](/artikel/alltag-hausarbeit/) zeigt, wie schwer alles gewesen war.
 
@@ -115,6 +130,10 @@ Ein warmer, heller Abend ist ein großer Luxus, der sich heute wie Luft anfühlt
 
 # Quellen und weiterführende Literatur
 
+- [Hearth](https://en.wikipedia.org/wiki/Hearth), Wikipedia.
+- [Fire department](https://en.wikipedia.org/wiki/Fire_department), Wikipedia.
+- [Street light](https://en.wikipedia.org/wiki/Street_light), Wikipedia.
+- [Gas lighting](https://en.wikipedia.org/wiki/Gas_lighting), Wikipedia.
 - [Feuerzeug](https://de.wikipedia.org/wiki/Feuerzeug), [Streichholz](https://de.wikipedia.org/wiki/Streichholz), deutsche Wikipedia.
 - [Qanat](https://en.wikipedia.org/wiki/Qanat), [Kerosene lamp](https://en.wikipedia.org/wiki/Kerosene_lamp), englische Wikipedia.
 - [WHO: Household air pollution](https://www.who.int/en/news-room/fact-sheets/detail/household-air-pollution-and-health) (Kochen).
@@ -122,4 +141,6 @@ Ein warmer, heller Abend ist ein großer Luxus, der sich heute wie Luft anfühlt
 
 # Prüfpunkte
 
+- Die Straßenbeleuchtung in Bagdad und Córdoba ist nur schwach belegt.
+- Die Bauvorschriften gegen Brände beruhen auf Hintergrundwissen.
 - Glut hüten, Heizmaterial, Wasserträger, römische Leitungen, Talg und Wachs, Argand-Lampe und Walöl, Gas und Strom beruhen auf Hintergrundwissen.

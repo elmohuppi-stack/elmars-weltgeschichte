@@ -80,3 +80,41 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29, nach Ausbau um drei Kapitel)
+
+Websuche: ja. Sparsame Prüfung: pruefe.py lief (988 Wörter, 9 Kapitel, kein FEHLER), keine Sprechprobe, kein Build. B01 bis B03 am Text nachgesehen: **bestätigt**. B04 bis B06 (leicht) bestehen.
+
+| Nr. | Kapitel | Behauptung | Quelle | Ergebnis | Befund |
+|---|---|---|---|---|---|
+| A15 | Rauch unterm Dach | offene Feuerstelle, Rauchloch, später Wandkamin | https://en.wikipedia.org/wiki/Hearth | bestätigt | – |
+| A16 | ebd. | viele neue Häuser haben keinen „Herd“ | ebd. (keine „hearth“; gekocht wird auf dem Küchenherd) | falsch | B07 |
+| A17 | Wenn es brennt | Feuerwehren freiwillig oder bezahlt, Wachen | https://en.wikipedia.org/wiki/Fire_department | bestätigt (Bauvorschriften nur für Rom belegt, steht unter Prüfpunkte) | – |
+| A18 | Licht auf der Straße | Sklave zündete in Rom Lampen an | https://en.wikipedia.org/wiki/Street_light ; dagegen https://cld.bbaw.de/lemma/lat/lanternarius (nur Suchauszug) | umstritten/falsch | B08 |
+| A19 | ebd. | Bagdad und Córdoba hatten beleuchtete Straßen | Street light (nur Zitat eines Architekturkritikers) | umstritten / nicht prüfbar | B08 |
+| A20 | ebd., fragen | Murdoch, Gaslicht ab frühem 19. Jh. (London 1807) | Street light, https://en.wikipedia.org/wiki/Gas_lighting | bestätigt | – |
+| A21 | ebd. | Berlin größtes Gaslaternennetz | Gas lighting | bestätigt | – |
+
+**B07** · Fehler · schwer · Inhalt
+- **Stelle:** Rauch unterm Dach: „Viele Häuser ... haben gar keinen mehr.“
+- **Problem:** „Herd“ heißt auf Deutsch auch der Küchenherd; „hearth“ (offene Feuerstelle) ist falsch übertragen.
+- **Vorschlag:** „haben gar keinen mehr“ → „haben gar keine offene Feuerstelle mehr“; „verlor er diese Rolle“ → „verlor die offene Feuerstelle diese Rolle“.
+- **Status:** offen
+
+**B08** · Fehler · schwer · Inhalt
+- **Stelle:** Licht auf der Straße: „In Rom beleuchteten Öllampen ... beleuchtete Straßen.“
+- **Problem:** „lanternarius“ ist klassisch der Laternenträger, der seinem Herrn voranging, nicht ein Lampenanzünder; die Straßenbeleuchtung in Córdoba/Bagdad ist schlecht belegt und wird als sicher erzählt.
+- **Vorschlag:** → „Wer in Rom nachts ausging, ließ sich von einem Sklaven mit Laterne heimleuchten. Von Bagdad und Córdoba wird erzählt, ihre Straßen seien beleuchtet gewesen; wie weit das stimmt, ist unsicher.“ Unter Prüfpunkte vermerken.
+- **Status:** offen
+
+**B09** · Schwäche · mittel · Aufbau
+- **Stelle:** Rauch unterm Dach / Wärme; Feuer machen / Rauch; Licht auf der Straße / Gas, Leitung, Strom
+- **Problem:** Herd als Mitte zweimal, Rauch zweimal; Kapitel springt zur Zentralheizung, bevor vom Heizen die Rede war; Gas wird zweimal eingeführt.
+- **Vorschlag:** „Wärme“ vor „Rauch unterm Dach“ stellen (Anker #kapitel-6 bleibt richtig). „Der Herd war das Herz der Wohnung.“ streichen. In Wärme „Rauch zog oft schlecht ab, Augen und Lungen litten.“ an den Anfang von Rauch hinter den ersten Satz ziehen. „Im 19. Jahrhundert legten Städte Gasleitungen für Straßen und Häuser, später Wasserleitungen und Kanäle.“ → „Das Gas kam bald auch in die Häuser, später folgten Wasserleitungen und Kanäle.“
+- **Status:** offen
+
+Stand: offen 2 schwer, 1 mittel. 7 Behauptungen neu geprüft, 3 nicht bestätigt. Nicht abgenommen.
+
+## Überarbeitung 2 (2026-12-29)
+
+B07–B09 eingearbeitet. Keine erneute Prüfung.

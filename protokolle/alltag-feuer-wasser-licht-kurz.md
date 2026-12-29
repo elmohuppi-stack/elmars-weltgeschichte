@@ -44,3 +44,7 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Folgeprüfung (2026-12-29, nach Ausbau der langen Fassung)
+
+Einzige Änderung: Kapitelanker #kapitel-4 → #kapitel-6, passt (Das Licht nach der Sonne ist das sechste Kapitel). Die neuen Fehler der langen Fassung (dort B07, B08) stehen nicht in der kurzen. Kein neuer Befund.
