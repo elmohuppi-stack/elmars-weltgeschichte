@@ -50,7 +50,7 @@ Das Register enthält mehr als Ketzerei. Die Menschen sprechen darin über Schaf
 
 Und doch wüssten wir ohne dieses Register fast nichts von Menschen, die nie schrieben. Die Frauen aus unserer Szene wollten vielleicht nur reden.
 
-Wie der Tag im Haus aussah, erzählt [das Kapitel dazu](/artikel/alltag-montaillou/#kapitel-3), was die Akten taugen [das Kapitel zur Kritik](/artikel/alltag-montaillou/#kapitel-9), und alles im Zusammenhang [die lange Fassung](/artikel/alltag-montaillou/).
+Wie der Tag im Haus aussah, erzählt [das Kapitel dazu](/artikel/alltag-montaillou/#kapitel-3), was die Akten taugen [das Kapitel zur Kritik](/artikel/alltag-montaillou/#kapitel-10), und alles im Zusammenhang [die lange Fassung](/artikel/alltag-montaillou/).
 
 # Quellen und weiterführende Literatur
 

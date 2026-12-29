@@ -78,3 +78,38 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29, mit Kurzfassung)
+
+Websuche: ja. Ganz gelesen: ja. Sparauftrag: ohne Skripte, Build und Gliederungsprobe.
+
+Nachprüfung: B01 bestätigt. B02 bestätigt. B03 nicht behoben (Text und fragen geändert, die Station 1308 nicht). B04 offen (leicht).
+
+### Behauptungen (neu oder nachgeprüft)
+
+| Behauptung | Quelle | Ergebnis |
+|---|---|---|
+| Eigenbezeichnung gute Menschen / gute Christen; Katharer als Wort der Gegner | https://en.wikipedia.org/wiki/Catharism (Anfang gelesen) | bestätigt |
+| Zwei Mächte nach Darstellung der Gegner | ebd. | bestätigt |
+| Zweifel an geschlossener Bewegung seit etwa 2000, mit Gegenstimmen | ebd. | bestätigt |
+| Consolamentum meist am Lebensende; ohne Ehe, ohne Fleisch, Lehrer auf Wanderschaft | https://en.wikipedia.org/wiki/Consolamentum | bestätigt |
+| Fasten Sterbender (Endura) | ebd. | bestätigt |
+| Raymond Maurys Wolle; Pierre um 1282, Schwester, Brot, Warnung 1308 | https://en.wikipedia.org/wiki/Pierre_Maury | bestätigt |
+| Béatrice: Verhör 1320, Haft, gelbes Kreuz | https://en.wikipedia.org/wiki/B%C3%A9atrice_de_Planisoles | bestätigt |
+| 250 Einwohner, Register 1318 bis 1325, Kritikpunkte | https://en.wikipedia.org/wiki/Montaillou_(book) | bestätigt |
+
+### Befunde
+
+**B03** (Fortsetzung, mittel): stationen 1308 „Das Dorf wird verhaftet“ → „Verhaftungen im Dorf“; „Die Inquisition nimmt die Bewohner fest.“ → „Die Inquisition lässt die Erwachsenen verhaften.“
+
+**B05 · mittel · Schwäche · offen** (Was die Guten Menschen lehrten) Das Kapitel beginnt mit „dieser Bewegung“ ohne Bezug (davor geht es um den Pfarrer), und es bleibt offen, dass die „Vollkommenen“ des vorigen Kapitels die Geweihten sind. „Die Anhänger dieser Bewegung nannten sich selbst nicht Katharer.“ → „Die Katharer nannten sich selbst nicht so.“; „Wer sie früher empfing, lebte fortan streng“ → „Wer sie früher empfing, gehörte zu den „Vollkommenen“ und lebte fortan streng“.
+
+Kurzfassung: keine schweren oder mittleren Befunde.
+
+### Urteil
+
+Kein schwerer Befund. Nicht abgenommen, solange B03 und B05 offen sind.
+
+## Überarbeitung 2 (2026-12-29)
+
+Mittlere Befunde eingearbeitet (Fustat B04, Kapitel „Frauen“ ohne gelesene Quelle, bleibt offen). Keine erneute Prüfung.

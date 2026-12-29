@@ -33,6 +33,9 @@ fragen:
   - frage: "Kann man den Aussagen trauen?"
     abschnitt: "Wie weit trägt das?"
     antwort: "Nur mit Vorsicht: Sie wurden unter Druck, oft Jahre später und in Zusammenfassungen aufgezeichnet."
+  - frage: "Was war das Consolamentum?"
+    abschnitt: "Was die Guten Menschen lehrten"
+    antwort: "Eine Weihe durch Handauflegung, die die meisten erst kurz vor dem Tod erhielten."
 stationen:
   - jahr: 1282
     wann: "um 1282"
@@ -41,8 +44,8 @@ stationen:
     abschnitt: "Arbeit: Äcker, Schafe, Webstuhl"
   - jahr: 1308
     wann: "1308"
-    titel: "Das Dorf wird verhaftet"
-    text: "Die Inquisition nimmt die Bewohner fest."
+    titel: "Verhaftungen im Dorf"
+    text: "Die Inquisition lässt die Erwachsenen verhaften."
     abschnitt: "Die Verhaftung"
   - jahr: 1320
     wann: "1320"
@@ -103,6 +106,12 @@ Viele in Montaillou neigen zu den Katharern, die die Kirche als Ketzer verfolgt.
 
 Daneben gibt es die Kirche mit Pfarrer, Messe und Zehnten. Der Pfarrer Pierre Clergue ist der mächtigste Mann im Dorf, zusammen mit seinem Bruder Bernard. Er steht der Ketzerei nahe und arbeitet zugleich mit der Inquisition zusammen, je nachdem, was ihm nützt. Man kann in Montaillou beides sein, oder so tun.
 
+## Was die Guten Menschen lehrten
+
+Die Katharer nannten sich selbst nicht so. Sie sprachen von guten Menschen oder guten Christen; das Wort Katharer stammt von ihren Gegnern. Nach dem, was die Kirche über sie festhielt, glaubten sie an zwei Mächte: einen guten Gott, der das Geistige schuf, und einen bösen, der die Welt der Körper beherrscht. Die Seelen galten ihnen als gefangen, bis eine Weihe, das Consolamentum, sie befreie. Diese Weihe, eine Handauflegung mit Worten, erhielten die meisten Gläubigen erst kurz vor dem Tod. Wer sie früher empfing, gehörte zu den „Vollkommenen“ und lebte fortan streng: ohne Ehe, ohne Fleisch, auf Wanderschaft als Lehrer. Manche Sterbende fasteten danach, um nicht wieder zu sündigen.
+
+Fast alles, was wir darüber wissen, stammt von ihren Verfolgern. Manche Historiker bezweifeln seit etwa 2000 sogar, dass es eine geschlossene Bewegung gab, und halten das Bild einer Gegenkirche zum Teil für ein Werk der Ankläger. Dass im Dorf Menschen anders glaubten als die Kirche, steht damit nicht in Frage.
+
 ## Frauen
 
 Eine Ehefrau unterstand in vieler Hinsicht ihrem Mann. Gewalt in der Ehe kam vor. Als der Hirte Pierre Maury sah, wie sein Schwager die achtzehnjährige Schwester schlug, holte er sie heimlich fort und brachte sie zu Katharern. Er verlor darüber seine Stelle.
@@ -131,6 +140,8 @@ Beides bleibt wahr: Ohne Fournier wüssten wir von diesen Menschen fast nichts. 
 
 # Quellen und weiterführende Literatur
 
+- [Catharism](https://en.wikipedia.org/wiki/Catharism), Wikipedia.
+- [Consolamentum](https://en.wikipedia.org/wiki/Consolamentum), Wikipedia.
 - [Montaillou (book)](https://en.wikipedia.org/wiki/Montaillou_(book)), englische Wikipedia (Inhalt und Kritik).
 - [Montaillou](https://en.wikipedia.org/wiki/Montaillou) (Ort), [Pope Benedict XII](https://en.wikipedia.org/wiki/Pope_Benedict_XII).
 - [Pierre Maury](https://en.wikipedia.org/wiki/Pierre_Maury), [Béatrice de Planissoles](https://en.wikipedia.org/wiki/B%C3%A9atrice_de_Planisoles).
