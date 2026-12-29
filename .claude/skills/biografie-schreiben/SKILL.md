@@ -111,4 +111,5 @@ Ergänzen die sechs Prüffelder in `artikel-pruefen`. Keine Punktnoten, sondern 
 - `art: "Epoche & Ereignis"`, bis es eine eigene Art für Biografien gibt.
 - Die Person in `site/src/lib/biografien.ts` eintragen, damit sie in der Rubrik „Biografien“ erscheint.
 - `topic` und `slug` nach dem Namen (`jakob-fugger`), `edition: "lang"`.
-- Kurzfassung nach `artikel-kurzfassung`, nur wenn Elmar sie möchte.
+- Zu jeder Biografie gehören Bilder (nach `artikel-bebildern`), eine Kurzfassung (nach `artikel-kurzfassung`) und die Vertonung beider Fassungen. Das ist Elmars Auftrag für alle Biografien, ohne Rückfrage.
+- Vertonen, wenn der Text fertig ist: `cd site && npm run vertonen -- <slug> <slug>-kurz`, danach dasselbe mit `--stimme=peter-yearsley`.

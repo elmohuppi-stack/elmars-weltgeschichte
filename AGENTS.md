@@ -38,7 +38,7 @@ Nach `.claude/skills/artikel-kurzfassung/SKILL.md` vorgehen (in Claude Code der 
 
 ## Bilder, Karten und Schemata
 
-Nach `.claude/skills/artikel-bebildern/SKILL.md` vorgehen (in Claude Code der Skill `artikel-bebildern`). Neue Artikel nur bebildern, wenn Elmar es möchte.
+Nach `.claude/skills/artikel-bebildern/SKILL.md` vorgehen (in Claude Code der Skill `artikel-bebildern`). Neue Artikel nur bebildern, wenn Elmar es möchte. Biografien bekommen immer Bilder, Kurzfassung und Vertonung (siehe Skill `biografie-schreiben`).
 
 ## Prüfen
 
