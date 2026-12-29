@@ -23,7 +23,7 @@ fragen:
     antwort: "Nein. Im europäischen Mittelalter waren vielerorts zwei Hauptmahlzeiten üblich, vor allem bei den Wohlhabenden; wer hart arbeitete, aß oft schon am Morgen etwas."
   - frage: "Warum heißt das Essen am Mittag in England manchmal „dinner“?"
     abschnitt: "Die Uhr des Essens wandert"
-    antwort: "Weil „dinner“ ursprünglich die Hauptmahlzeit meinte, die lange am Mittag lag. Sie rückte über Jahrhunderte immer später."
+    antwort: "Weil „dinner“ die Hauptmahlzeit meint, und die lag lange am Mittag. Bei den Vornehmen rückte sie immer später. Ursprünglich bezeichnete das Wort das erste Essen nach dem Fasten."
   - frage: "Seit wann benutzt man die Gabel?"
     abschnitt: "Die Gabel"
     antwort: "Tischgabeln sind aus Byzanz und dem Nahen Osten bekannt, in Italien breiteten sie sich ab dem 11. Jahrhundert aus."
@@ -33,6 +33,9 @@ fragen:
   - frage: "Wer aß mit wem?"
     abschnitt: "Wer am Tisch sitzt"
     antwort: "Das hing von Stand, Geschlecht und Alter ab. Gemeinsames Essen war nicht überall selbstverständlich."
+  - frage: "Woher kommt das Wort breakfast?"
+    abschnitt: "Das Frühstück und sein Name"
+    antwort: "Von der Vorstellung, mit dem Essen die Nachtfasten zu brechen."
 stationen:
   - jahr: -1200
     wann: "um 1200 v. Chr."
@@ -85,9 +88,13 @@ Im Lauf der Zeit breiteten sich drei Mahlzeiten aus. In Deutschland geschah das 
 
 ## Schon in der Antike
 
-Auch in Rom hatte das Essen seine Zeiten. Es gab eine Morgenmahlzeit, das ientaculum, mit Brot, Käse, Oliven, manchmal Resten vom Vortag, ein leichtes Mittagessen und am späten Nachmittag die cena, die Hauptmahlzeit. In Homers Dichtungen kommt eine frühe Mahlzeit nach Sonnenaufgang vor, die sich später in den Mittag verschob. Wer in Pompeji unterwegs war, konnte sich an der Theke etwas Warmes holen, wie [der Tag in Pompeji](/artikel/alltag-pompeji/) erzählt.
+Auch in Rom hatte das Essen seine Zeiten. Es gab eine Morgenmahlzeit, das ientaculum, mit Brot, Käse, Oliven, manchmal Resten vom Vortag, ein leichtes Mittagessen und am späten Nachmittag die cena, die Hauptmahlzeit. In Homers Dichtungen kommt eine frühe Mahlzeit nach Sonnenaufgang vor, die sich später in den Mittag verschob. Zu dieser Frühzeit passt auch ein späterer griechischer Brauch: Am Morgen aß man Gerstenbrot, in Wein getunkt. Wer in Pompeji unterwegs war, konnte sich an der Theke etwas Warmes holen, wie [der Tag in Pompeji](/artikel/alltag-pompeji/) erzählt.
 
 Die Reichen lagen beim Gastmahl auf Liegen und wurden bedient. Die meisten Menschen saßen oder standen, und was sie aßen, war schlichter: Getreidebrei, Brot, Hülsenfrüchte, Gemüse, gelegentlich Fisch.
+
+## Das Frühstück und sein Name
+
+Manche Wörter verraten, wie sich die Zeiten verschoben haben. Das englische breakfast heißt so viel wie das Brechen der Nachtfasten, und auch das Wort dinner geht auf ein altes romanisches Wort für das Brechen des Fastens zurück, meinte also ursprünglich die erste Mahlzeit. Auch das indische Wort Tiffin ist an keine feste Stunde gebunden: Es heißt je nach Gegend ein leichtes Frühstück, ein Imbiss oder das verpackte Mittagessen, und in Mumbai tragen Boten tausende solcher Dosen vom Haus zur Arbeit.
 
 ## Die Uhr des Essens wandert
 
@@ -141,6 +148,8 @@ Dreimal am Tag zu essen, ist keine Naturkonstante, sondern eine Gewohnheit, die 
 
 # Quellen und weiterführende Literatur
 
+- [Breakfast](https://en.wikipedia.org/wiki/Breakfast), Wikipedia.
+- [Tiffin](https://en.wikipedia.org/wiki/Tiffin), Wikipedia.
 - [Mahlzeit](https://de.wikipedia.org/wiki/Mahlzeit), [Abendessen](https://de.wikipedia.org/wiki/Abendessen), [Mittagessen](https://de.wikipedia.org/wiki/Mittagessen), [Tischsitte](https://de.wikipedia.org/wiki/Tischsitte), deutsche Wikipedia.
 - [Breakfast](https://en.wikipedia.org/wiki/Breakfast), [Lunch](https://en.wikipedia.org/wiki/Lunch), [Dinner](https://en.wikipedia.org/wiki/Dinner), englische Wikipedia.
 - [Table manners](https://en.wikipedia.org/wiki/Table_manners), [Fork](https://en.wikipedia.org/wiki/Fork), [Chopsticks](https://en.wikipedia.org/wiki/Chopsticks).

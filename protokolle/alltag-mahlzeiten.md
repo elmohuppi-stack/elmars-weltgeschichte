@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | 1235 | 1 | 2 | 0 | 13 | 2 |
+| Prüfung 2 | 2026-12-29 | 1457 | 1 | 1 | 1 | 4 | 0 |
 
 **Abnahme:** offen
 
@@ -75,3 +76,28 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29, Schwerpunkt neue Kapitel; Skript pruefe.py ohne FEHLER, kein Build)
+
+B01, B02, B03: bestätigt.
+
+Behauptungen: dinner aus gallorom. „desjunare“, ientaculum, griechisches Gerstenbrot in Wein (https://en.wikipedia.org/wiki/Breakfast): bestätigt. Tiffin, Dabbawalas (https://en.wikipedia.org/wiki/Tiffin): bestätigt.
+
+**B04** · Fehler · schwer · Form · offen
+- **Stelle:** `fragen` zu „dinner“ gegen Kapitel „Das Frühstück und sein Name“.
+- **Problem:** Die Antwort sagt, dinner habe ursprünglich die Hauptmahlzeit gemeint, das neue Kapitel: die erste Mahlzeit.
+- **Beleg:** https://en.wikipedia.org/wiki/Breakfast
+- **Vorschlag:** „Weil „dinner“ ursprünglich die Hauptmahlzeit meinte, die lange am Mittag lag. Sie rückte über Jahrhunderte immer später.“ → „Weil „dinner“ die Hauptmahlzeit meint, und die lag lange am Mittag. Bei den Vornehmen rückte sie immer später. Ursprünglich bezeichnete das Wort das erste Essen nach dem Fasten.“
+
+**B05** · Schwäche · mittel · Aufbau · offen
+- **Stelle:** „Im alten Rom hieß das Frühstück ientaculum …“ (neues Kapitel).
+- **Problem:** Wiederholt fast wörtlich „Es gab eine Morgenmahlzeit, das ientaculum, mit Brot, Käse, Oliven …“ aus dem Kapitel davor; danach springt der Text unvermittelt nach Indien.
+- **Vorschlag:** „Im alten Rom hieß das Frühstück ientaculum und bestand oft aus Brot, Käse, Oliven, Nüssen und den Resten vom Vorabend. Die Griechen aßen am Morgen Gerstenbrot, in Wein getunkt. In Indien wiederum heißt Tiffin je nach Gegend“ → „Auch das indische Wort Tiffin ist an keine feste Stunde gebunden: Es heißt je nach Gegend“. Den Griechensatz ans Ende des ersten Absatzes von „Schon in der Antike“ setzen.
+
+Leicht: Im Quellenverzeichnis steht die englische Seite „Breakfast“ doppelt.
+
+Urteil: nicht abgenommen (B04, B05).
+
+## Überarbeitung 2 (2026-12-29)
+
+Schwere und mittlere Befunde eingearbeitet. Keine erneute Prüfung.

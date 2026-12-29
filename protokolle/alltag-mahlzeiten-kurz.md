@@ -54,3 +54,7 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29, Schwerpunkt neue Kapitel; Skript pruefe.py ohne FEHLER, kein Build)
+
+B01: bestätigt. Sprungmarken kapitel-4 und kapitel-8 stimmen. Keine neuen schweren oder mittleren Befunde.

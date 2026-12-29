@@ -52,7 +52,7 @@ Nicht alle saßen gleich am Tisch. Die beste Portion bekam, wer die höchste Ste
 
 Heute essen viele am Schreibtisch oder im Zug, und kleine Zwischenmahlzeiten füllen die Lücken. Wer abends zusammen am Tisch sitzt, hat sich dafür verabreden müssen.
 
-Dreimal am Tag zu essen ist eine Gewohnheit aus Arbeit, Licht, Geld und Glauben. Warum Essenszeiten wandern, erzählt [das Kapitel über die Uhr](/artikel/alltag-mahlzeiten/#kapitel-3), die Geschichte der Gabel [das Kapitel dazu](/artikel/alltag-mahlzeiten/#kapitel-7), und alles im Zusammenhang [die lange Fassung](/artikel/alltag-mahlzeiten/).
+Dreimal am Tag zu essen ist eine Gewohnheit aus Arbeit, Licht, Geld und Glauben. Warum Essenszeiten wandern, erzählt [das Kapitel über die Uhr](/artikel/alltag-mahlzeiten/#kapitel-4), die Geschichte der Gabel [das Kapitel dazu](/artikel/alltag-mahlzeiten/#kapitel-8), und alles im Zusammenhang [die lange Fassung](/artikel/alltag-mahlzeiten/).
 
 # Quellen und weiterführende Literatur
 
