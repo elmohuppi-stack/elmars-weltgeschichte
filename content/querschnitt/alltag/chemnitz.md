@@ -9,7 +9,7 @@ topics: ["Alltag", "Industrialisierung", "Fabrikarbeit", "Arbeiterfamilie", "Soz
 themen: ["Arbeit & Alltag", "Wirtschaft & Handel"]
 art: "Epoche & Ereignis"
 region: ["Europa"]
-related: ["alltag-wohnen", "alltag-laichingen", "geschichte-der-arbeit", "was-erfindungen-aus-arbeit-machten"]
+related: ["alltag-wohnen", "alltag-laichingen", "geschichte-der-arbeit"]
 created: "2026-12-29"
 updated: "2026-12-29"
 erschienen: 2026-12-29T15:00:00+01:00
