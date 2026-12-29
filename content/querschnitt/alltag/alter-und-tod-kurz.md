@@ -32,7 +32,7 @@ Früher sei niemand alt geworden, heißt es oft. Das täuscht: Viele Kinder star
 
 Menschen begraben ihre Toten seit sehr langer Zeit; Funde in Israel, rund 90.000 bis 120.000 Jahre alt, gelten als vermutlich bewusste Bestattungen. Griechen gaben manchen Toten eine Münze mit, der Überlieferung nach für den Fährmann Charon. In Europa lag man lange auf dem Kirchhof, möglichst nahe am Altar. Seit dem 16. Jahrhundert wanderten erste Friedhöfe vor die Stadt, oft aus Furcht vor Seuchen. Gestorben wurde meist zu Hause; heute oft in Klinik und Heim.
 
-Mehr über Altenteil und Rente erzählt [das Kapitel über die Versorgung](/artikel/alltag-alter-und-tod/#kapitel-2), über die Gräber [das Kapitel über die Toten](/artikel/alltag-alter-und-tod/#kapitel-3), und alles [die lange Fassung](/artikel/alltag-alter-und-tod/).
+Mehr über Altenteil und Rente erzählt [das Kapitel über die Versorgung](/artikel/alltag-alter-und-tod/#kapitel-2), über die Gräber [das Kapitel über die Toten](/artikel/alltag-alter-und-tod/#kapitel-4), und alles [die lange Fassung](/artikel/alltag-alter-und-tod/).
 
 # Quellen und weiterführende Literatur
 

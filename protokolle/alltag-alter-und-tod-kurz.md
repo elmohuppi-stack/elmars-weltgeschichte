@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | rund 190 | 0 | 4 | 1 | 8 | 4 |
+| Prüfung 2 | 2026-12-29 | rund 190 | 0 | 0 | 1 | 0 | 0 |
 
 **Abnahme:** offen
 
@@ -77,3 +78,7 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29)
+
+Geändert ist nur der Kapitelanker (#kapitel-4, passt zu „Die Toten“). B01 bis B03 und B05: bestätigt. B04: offen (leicht). Keine neuen Behauptungen, keine neuen Befunde; kein Widerspruch zur langen Fassung. Kein Build.

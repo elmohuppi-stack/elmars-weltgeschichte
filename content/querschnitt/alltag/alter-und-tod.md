@@ -33,12 +33,20 @@ fragen:
   - frage: "Wann kam die Rente?"
     abschnitt: "Vom Altenteil bis zur Rente"
     antwort: "In Deutschland 1889 als Invaliditäts- und Altersversicherung."
+  - frage: "Was war die Ars moriendi?"
+    abschnitt: "Die Kunst zu sterben"
+    antwort: "Bücher des 15. Jahrhunderts, die Sterbende und Angehörige auf einen guten Tod vorbereiteten."
 stationen:
   - jahr: -90000
     wann: "vor 90.000 bis 120.000 Jahren"
     titel: "Frühe Gräber"
     text: "In Höhlen in Israel werden vermutlich Tote bewusst bestattet."
     abschnitt: "Die Toten"
+  - jahr: 1415
+    wann: "um 1415"
+    titel: "Ars moriendi"
+    text: "Eine Anleitung zum guten Sterben entsteht."
+    abschnitt: "Die Kunst zu sterben"
   - jahr: 1500
     wann: "16. Jahrhundert"
     titel: "Friedhöfe wandern"
@@ -80,6 +88,10 @@ In bäuerlichen Familien übergab man den Hof oft mit einem Vertrag: Die Jungen 
 
 1889 führte das Deutsche Reich eine Versicherung gegen Invalidität und Alter ein. Sie zahlte zunächst wenig und erst mit 70. 1957 wurde in der Bundesrepublik die Rente an die Lohnentwicklung gekoppelt. Seither ist das Alter für viele ein eigener Lebensabschnitt, weltweit aber bei weitem nicht für alle.
 
+## Die Pflicht der Kinder
+
+In China war die Sorge für alte Eltern eine Tugend mit eigenem Namen, xiao, die Ehrfurcht der Kinder. Sie verlangte Versorgung, Gehorsam und nach dem Tod die Opfer für die Ahnen. Wer keinen Sohn hatte, dem fehlte jemand, der diese Opfer brachte. Ob alle Söhne so handelten, wie die Lehrbücher es wollten, ist eine andere Frage. Dass das Ideal so oft wiederholt wurde, zeigt auch, dass man daran erinnern musste, ähnlich wie bei den schriftlichen Altenteilverträgen Europas.
+
 ## Die Toten
 
 Menschen begraben ihre Toten seit sehr langer Zeit. Funde aus Höhlen in Israel werden auf 90.000 bis 120.000 Jahre datiert und gelten als vermutlich bewusste Bestattungen. Im antiken Griechenland gab man manchen Toten eine Münze mit, der Überlieferung nach für den Fährmann Charon.
@@ -87,6 +99,14 @@ Menschen begraben ihre Toten seit sehr langer Zeit. Funde aus Höhlen in Israel 
 ![Griechisches Salbgefäß mit hellem Grund: ein Fährmann mit Stange im Boot, davor Hermes mit seinem Stab.](/bilder/alltag-alter-lekythos.jpg "Attische Lekythos, um 450 v. Chr.: der Fährmann Charon in seinem Boot, davor Hermes, der die Toten geleitet. | Bild: The Metropolitan Museum of Art, [Sammlung online](https://www.metmuseum.org/art/collection/search/251043), CC0.")
 
 In Europa lagen die Gräber lange auf dem Kirchhof rund um die Kirche. Möglichst nahe am Altar begraben zu werden, war ein Wunsch, den sich nur wenige erfüllen konnten. Seit dem 16. Jahrhundert verlegten manche Städte ihre Friedhöfe vor die Mauern, oft aus Furcht vor Seuchen; vielerorts geschah das erst viel später. Arme kamen in Gemeinschaftsgräber.
+
+Weil der Platz knapp war, ruhten Gebeine oft nicht für immer. Nach Jahren hob man sie aus und legte sie in ein Beinhaus. Eine solche Wiederbeisetzung kannten auch andere: Wohlhabende Juden der Zeit des Zweiten Tempels sammelten die Knochen in Kästen aus Kalkstein, und bei den Zoroastriern Persiens gab es Schächte für die Gebeine.
+
+## Die Kunst zu sterben
+
+Ein guter Tod wollte gelernt sein. Nach den großen Pestzeiten entstand im 15. Jahrhundert eine kleine Gattung von Büchern, die Ars moriendi, die Kunst des Sterbens. Eine erste lange Fassung schrieb um 1415 ein unbekannter Dominikaner. Es folgte eine kurze mit elf Holzschnitten, die auch Leute verstehen konnten, die kaum lasen. Die Bilder ließen sich leicht an die Wand heften. Sie zeigten den Sterbenden im Bett, von Versuchungen bedrängt, und sagten ihm und den Umstehenden, was zu tun und zu beten sei. Bis 1501 wurden etwa 50.000 Exemplare gedruckt.
+
+Was uns heute erschreckt, ein Sterben vor Publikum und mit Anleitung, sollte Halt geben. Gefürchtet war vor allem der plötzliche Tod, der keine Zeit für Reue und Abschied ließ.
 
 ## Abschied und Erinnern
 
@@ -96,6 +116,10 @@ Wie eine Gesellschaft ihre Alten und Toten behandelt, sagt viel über sie. Das g
 
 # Quellen und weiterführende Literatur
 
+- [Life expectancy](https://en.wikipedia.org/wiki/Life_expectancy), Wikipedia.
+- [Ars moriendi](https://en.wikipedia.org/wiki/Ars_moriendi), Wikipedia.
+- [Ossuary](https://en.wikipedia.org/wiki/Ossuary), Wikipedia.
+- [Filial piety](https://en.wikipedia.org/wiki/Filial_piety), Wikipedia.
 - [Bestattung](https://de.wikipedia.org/wiki/Bestattung), deutsche Wikipedia.
 - [Gesetz von 1889](https://de.wikipedia.org/wiki/Gesetz,_betreffend_die_Invalidit%C3%A4ts-_und_Altersversicherung), [bpb zum 1. Januar 1957](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131533/1-januar-1957/).
 - [Friedhof, Historisches Lexikon der Schweiz](https://hls-dhs-dss.ch/de/articles/007864); [Charon's obol](https://en.wikipedia.org/wiki/Charon%27s_obol), englische Wikipedia.
@@ -103,4 +127,5 @@ Wie eine Gesellschaft ihre Alten und Toten behandelt, sagt viel über sie. Das g
 
 # Prüfpunkte
 
+- Die Angaben zur chinesischen Kindespflicht und zur Furcht vor dem plötzlichen Tod beruhen zum Teil auf Hintergrundwissen.
 - Lebenserwartung, Altenteil, Rente 1889 und 1957, Friedhofshygiene, Leichenwäsche beruhen auf Hintergrundwissen.

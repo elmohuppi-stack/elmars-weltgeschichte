@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | rund 450 | 0 | 5 | 3 | 12 | 7 |
+| Prüfung 2 | 2026-12-29 | 740 | 0 | 1 | 4 | 10 | 2 |
 
 **Abnahme:** offen
 
@@ -100,3 +101,46 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29)
+
+Websuche: ja. Ganz gelesen: ja. Gegenstand: Nachprüfung und die neuen Kapitel (Die Pflicht der Kinder, Beinhaus, Die Kunst zu sterben). Sparsam: beide Skripte ohne FEHLER, kein Build. Alle zehn Quellenlinks antworten mit 200.
+
+B01 bis B04: bestätigt. B05: bestätigt (Links ergänzt). B06 bis B08: offen (leicht, nicht erneut bewertet).
+
+### Behauptungen (neu)
+
+| Nr. | Behauptung | Quelle | Ergebnis | Befund |
+|---|---|---|---|---|
+| A13 | Lange Fassung um 1415, anonymer Dominikaner | https://en.wikipedia.org/wiki/Ars_moriendi | bestätigt | – |
+| A14 | Kurze Fassung mit elf Holzschnitten | ebd. | bestätigt | – |
+| A15 | Man heftete die Bilder an die Wand | ebd. („could then easily be pinned“) | ungenau | B09 |
+| A16 | Etwa 50.000 Exemplare bis 1501 | ebd. | bestätigt | – |
+| A17 | Knochenkästen aus Kalkstein, wohlhabende Juden, Zweiter Tempel | https://en.wikipedia.org/wiki/Ossuary | bestätigt | – |
+| A18 | Zoroastrier: Schächte für Gebeine | ebd. (astudan) | bestätigt | – |
+| A19 | xiao: Versorgung, Gehorsam, Ahnenopfer, männliche Erben | https://en.wikipedia.org/wiki/Filial_piety (erste Hälfte gelesen) | bestätigt | – |
+| A20 | Plötzlicher Tod besonders gefürchtet | nur Suchauszug; steht unter Prüfpunkten | nicht prüfbar | – |
+| A21 | Kindersterblichkeit drückt den Durchschnitt | https://en.wikipedia.org/wiki/Life_expectancy (erste Hälfte) | bestätigt | – |
+| A22 | Gebeine nach Jahren ins Beinhaus, Platzmangel | https://en.wikipedia.org/wiki/Ossuary | bestätigt | – |
+
+### Befunde
+
+**B09** · Fehler · mittel · Inhalt
+- **Stelle:** Die Kunst zu sterben: „Man heftete die Bilder an die Wand.“
+- **Problem:** Die Quelle sagt nur, man habe sie leicht anheften können; aus der Möglichkeit wird ein Brauch.
+- **Vorschlag:** „Die Bilder ließen sich leicht an die Wand heften.“
+- **Status:** offen
+
+**B10** · Feinschliff · leicht · Deutung
+- **Stelle:** Die Pflicht der Kinder: „zeigt auch, dass man daran erinnern musste“
+- **Problem:** Deutung als sicher gesetzt.
+- **Vorschlag:** „lässt vermuten, dass man daran erinnern musste“
+- **Status:** offen
+
+### Urteil
+
+Die neuen Kapitel sind belegt und widerspruchsfrei zu den alten; Anker und stationen stimmen. Offen ist eine Überdehnung (B09). Abnahme nach deren Behebung und Build.
+
+## Überarbeitung 2 (2026-12-29)
+
+B09 eingearbeitet.
