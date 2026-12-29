@@ -1,5 +1,5 @@
 /**
- * Rubriken „Religionen“, „Kulturen“ und „Umbrüche“: Reihen als Leseweg. Die Artikel liegen weiter in ihrer
+ * Rubriken „Religionen“, „Kulturen“, „Umbrüche“ und „Entdeckungen“: Reihen als Leseweg. Die Artikel liegen weiter in ihrer
  * Epoche oder unter content/querschnitt/; zur Reihe gehören sie über ihre `topic`-ID.
  */
 import type { REGIONEN } from './struktur';
@@ -648,13 +648,48 @@ export const UMBRUECHE: Reihe[] = [
   },
 ];
 
+export const ENTDECKUNGEN: Reihe[] = [
+  {
+    slug: 'erforschung-der-welt', titel: 'Die Erforschung der Welt', leittitel: 'Wie die Welt sich kennenlernte',
+    zeit: '1000 v. Chr. – 1935', von: -1000,
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wer wusste was von der Welt, wie kam das Wissen zusammen, und wer bezahlte dafür?',
+    gruppen: [
+      { titel: 'Viele Welten', teile: [
+        { topic: 'polynesien-seefahrt', titel: 'Die Meere der Ozeanier', zeit: '1000 v. Chr. – 1300', text: 'Lapita-Leute und Polynesier: Seefahrt ohne Instrumente und Schrift.' },
+        { topic: 'antike-entdecker', titel: 'Am Rand der Karte', zeit: '500 v. Chr. – 150', text: 'Hanno, Pytheas, Zhang Qian und Ptolemäus: was die Antike von der Welt wusste.' },
+        { topic: 'wikinger-atlantik', titel: 'Nordwärts und westwärts', zeit: '800–1450', text: 'Island, Grönland, Vinland und das Ende der Grönländer.' },
+        { topic: 'mongolenzeit-reisende', titel: 'Gesandte bei den Mongolen', zeit: '1240–1370', text: 'Rubruk, Marco Polo und Rabban Sauma, der den Weg andersherum nahm.' },
+        { topic: 'indischer-ozean-reisende', titel: 'Der Ozean mit dem Monsun', zeit: '1300–1500', text: 'Ibn Battuta, Zheng He, Kaufleute und Lotsen auf einem längst befahrenen Meer.' },
+      ] },
+      { titel: 'Die Meere verbinden sich', teile: [
+        { topic: 'portugal-seeweg', titel: 'Um Afrika nach Indien', zeit: '1415–1500', text: 'Schiffe, Karten, Geheimnisse und Gewalt auf dem Weg nach Calicut.' },
+        { topic: 'westfahrt', titel: 'Nach Westen', zeit: '1492–1510', text: 'Kolumbus’ Irrtum und wie „Amerika“ auf die Karte kam.' },
+        { topic: 'weltumsegelung', titel: 'Einmal um die Erde', zeit: '1519–1600', text: 'Fünf Schiffe fahren aus, eines kommt zurück.' },
+        { topic: 'pazifik-suedland', titel: 'Der gesuchte Südkontinent', zeit: '1567–1800', text: 'Tasman, Cook, Tupaia: ein Erdteil verschwindet von den Karten.' },
+      ] },
+      { titel: 'Vermessen und verstehen', teile: [
+        { topic: 'naturforscher-reisen', titel: 'Die Natur als Ganzes', zeit: '1699–1860', text: 'Merian, Humboldt, Darwin, Wallace und ihre Helfer.' },
+        { topic: 'afrika-expeditionen', titel: 'Ins Innere Afrikas', zeit: '1795–1900', text: 'Wer führte die Reisenden, und wie aus Erforschung Eroberung wurde.' },
+        { topic: 'binnenland-expeditionen', titel: 'Berge, Steppen, weiter Westen', zeit: '1800–1935', text: 'Lewis und Clark, Nain Singh, Hedin, Gertrude Bell: Vermessung für Staaten.' },
+      ] },
+      { titel: 'Die letzten Grenzen', teile: [
+        { topic: 'arktis', titel: 'Das Eis im Norden', zeit: '1845–1930', text: 'Franklin, die Inuit, Nansen und der Streit um den Pol.' },
+        { topic: 'antarktis', titel: 'Das Eis im Süden', zeit: '1897–1922', text: 'Amundsen, Scott, Mawson, Shackleton.' },
+      ] },
+    ],
+    wirkung: ['amerika-aufbruch', 'handel-und-macht', 'china-und-die-welt', 'georg-forster', 'leo-africanus', 'britische-wissenschaft'],
+  },
+];
+
 export const RUBRIKEN = {
   religionen: { slug: 'religionen', titel: 'Religionen', farbe: 'violett', reihen: REIHEN },
   kulturen: { slug: 'kulturen', titel: 'Kulturen', farbe: 'petrol', reihen: KULTUREN },
   umbrueche: { slug: 'umbrueche', titel: 'Umbrüche', farbe: 'ocker', reihen: UMBRUECHE },
+  entdeckungen: { slug: 'entdeckungen', titel: 'Entdeckungen', farbe: 'gruen', reihen: ENTDECKUNGEN },
 };
-const ALLE = [...REIHEN, ...KULTUREN, ...UMBRUECHE];
-export const rubrik = (r: Reihe) => (UMBRUECHE.includes(r) ? RUBRIKEN.umbrueche : KULTUREN.includes(r) ? RUBRIKEN.kulturen : RUBRIKEN.religionen);
+const ALLE = [...REIHEN, ...KULTUREN, ...UMBRUECHE, ...ENTDECKUNGEN];
+export const rubrik = (r: Reihe) => (ENTDECKUNGEN.includes(r) ? RUBRIKEN.entdeckungen : UMBRUECHE.includes(r) ? RUBRIKEN.umbrueche : KULTUREN.includes(r) ? RUBRIKEN.kulturen : RUBRIKEN.religionen);
 
 export const teile = (r: Reihe) => r.gruppen.flatMap((g) => g.teile);
 

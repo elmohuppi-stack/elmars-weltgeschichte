@@ -38,10 +38,16 @@ Stand: 29. Dezember 2026. Die Nummern 2 bis 6 sind seit dem 29. Dezember 2026 ve
 | 26 | Abraham Lincoln | 1809–1865 | veröffentlicht |
 | 27 | John D. Rockefeller | 1839–1937 | vorgemerkt |
 | 28 | John F. Kennedy | 1917–1963 | vorgemerkt |
+| 29 | Ibn Battuta | 1304 bis um 1368 | vorgemerkt |
+| 30 | Alexander von Humboldt | 1769–1859 | vorgemerkt |
+| 31 | James Cook | 1728–1779 | vorgemerkt |
+| 32 | Gertrude Bell | 1868–1926 | vorgemerkt |
 
 Die Nummern 7 bis 18 sind am 28. Dezember 2026 dazugekommen. Leitfrage, Wendepunkte und Anschlüsse werden ergänzt, wenn sie an der Reihe sind. Bei Peter dem Großen ist vorher der Artikel `russland-peter-katharina` zu lesen, damit sich beide nicht wiederholen.
 
 Die Nummern 19 bis 28 sind am 29. Dezember 2026 dazugekommen. Zu Jesus und Mohammed gibt es schon Artikel mit rund 6.000 Wörtern (`jesus-von-nazareth`, `mohammed`); „Ausbau“ heißt, sie auf den Umfang einer Biografie zu bringen (12.000 bis 15.000 Wörter, bei schmaler Quellenlage 8.000 bis 10.000), mit Dossier und Kapitelplan. Jesus steht noch nicht in der Rubrik „Biografien“ und kommt mit dem Ausbau dorthin.
+
+Die Nummern 29 bis 32 sind am 29. Dezember 2026 dazugekommen und gehören zur Reihe „Die Erforschung der Welt“ (`PLAN_ENTDECKER.md`). Sie erzählen das ganze Leben; die Teile der Reihe nur das Stück, das zu ihrer Frage gehört.
 
 Vor dem Schreiben sind diese Artikel zu lesen, damit sich nichts wiederholt:
 
@@ -55,6 +61,10 @@ Vor dem Schreiben sind diese Artikel zu lesen, damit sich nichts wiederholt:
 | Lincoln | `amerikanischer-buergerkrieg` |
 | Rockefeller | `industrielle-revolution`, `oel-und-golf`, `geschichte-der-usa` |
 | Kennedy | `kuba-schweinebucht`, `geschichte-der-usa` |
+| Ibn Battuta | `indischer-ozean-reisende`, `islamische-weltzivilisation`, `afrika-ozean`, `afrika-sahel` |
+| Humboldt | `naturforscher-reisen` |
+| Cook | `pazifik-suedland`, `georg-forster` |
+| Gertrude Bell | `binnenland-expeditionen`, `nahost-mandate` |
 
 ## Leo Africanus
 
