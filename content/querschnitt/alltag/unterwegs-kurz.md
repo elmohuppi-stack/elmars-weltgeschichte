@@ -32,7 +32,7 @@ Die meisten Menschen gingen zu Fuß, viele selten weiter als in die nächsten Or
 
 1835 fuhr zwischen Nürnberg und Fürth die erste deutsche Dampfeisenbahn. Sie war schneller und billiger, und nach und nach konnten auch ärmere Leute weit reisen, dicht gedrängt in den billigsten Wagen.
 
-Mehr über [die alten Boten](/artikel/alltag-unterwegs/#kapitel-2), über [die Kutsche](/artikel/alltag-unterwegs/#kapitel-3) und über alles Weitere erzählt [die lange Fassung](/artikel/alltag-unterwegs/).
+Mehr über [die alten Boten](/artikel/alltag-unterwegs/#kapitel-5), über [die Kutsche](/artikel/alltag-unterwegs/#kapitel-7) und über alles Weitere erzählt [die lange Fassung](/artikel/alltag-unterwegs/).
 
 # Quellen und weiterführende Literatur
 
