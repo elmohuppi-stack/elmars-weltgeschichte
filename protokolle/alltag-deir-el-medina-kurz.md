@@ -41,3 +41,7 @@ Nach den zwei Korrekturen am Brunnen und an der Wassermenge in Ordnung.
 ## Überarbeitung 1 (2026-12-29)
 
 Mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29, Schwerpunkt neue Kapitel; Skript pruefe.py ohne FEHLER, kein Build)
+
+B01, B02: bestätigt. Sprungmarken kapitel-6 und kapitel-9 stimmen. Keine neuen schweren oder mittleren Befunde.

@@ -48,7 +48,7 @@ Um 1100 v. Chr. wird die Gegend durch Grabräuber und Krieg unsicher, und das Do
 
 Was wir sehen, ist ein Ausschnitt, denn aufgeschrieben wurden Zahlungen und Streit, nicht der ruhige Morgen. Aber er zeigt Menschen, die nachrechneten, ob man sie richtig bezahlt hatte.
 
-Wie der Ausstand verlief, erzählt [das Kapitel über den Hunger](/artikel/alltag-deir-el-medina/#kapitel-7), was die Scherben verraten [das Kapitel über die Scherben](/artikel/alltag-deir-el-medina/#kapitel-5), und den ganzen Tag [die lange Fassung](/artikel/alltag-deir-el-medina/).
+Wie der Ausstand verlief, erzählt [das Kapitel über den Hunger](/artikel/alltag-deir-el-medina/#kapitel-9), was die Scherben verraten [das Kapitel über die Scherben](/artikel/alltag-deir-el-medina/#kapitel-6), und den ganzen Tag [die lange Fassung](/artikel/alltag-deir-el-medina/).
 
 # Quellen und weiterführende Literatur
 

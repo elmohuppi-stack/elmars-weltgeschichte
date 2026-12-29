@@ -33,6 +33,12 @@ fragen:
   - frage: "Was tat man bei Krankheit?"
     abschnitt: "Krank"
     antwort: "Man ging zum Arzt, sprach Gebete und Zaubersprüche; für Skorpionstiche gab es einen eigenen Fachmann."
+  - frage: "Wie wohnten die Arbeiter?"
+    abschnitt: "Häuser aus Lehmziegeln"
+    antwort: "In etwa 68 Lehmziegelhäusern mit meist vier bis fünf Räumen."
+  - frage: "Konnten Ehen geschieden werden?"
+    abschnitt: "Frauen, Kinder, Scheidung"
+    antwort: "Ja, Trennungen und neue Ehen kamen vor."
 stationen:
   - jahr: -1500
     wann: "um 1500 v. Chr."
@@ -77,11 +83,13 @@ Die Menschen hier haben eine seltsame Aufgabe. Sie bauen Häuser für Tote: die 
 
 ## Wer hier wohnt
 
-In seiner Blütezeit hat das Dorf etwa 68 Häuser, aneinander gebaut entlang einer schmalen Gasse, die man vielleicht gegen die Sonne überdacht hat. Die Wände sind aus Lehmziegeln auf Steinsockeln, außen weiß. Ein Haus hat vier bis fünf Räume: einen Eingang, einen Hauptraum, zwei kleinere Zimmer, eine Küche mit Keller und eine Treppe aufs Dach. Die Fenster sitzen hoch, damit die Sonne nicht hereinprallt. Im Hauptraum steht eine Lehmbank mit Stufen, die wohl als Altar oder als Bett für Geburten diente. In Nischen stehen Götterfiguren.
-
 Die Männer sind Steinhauer, Stuckateure, Zeichner und Maler. Sie sind keine Sklaven. Sie sind Staatsangestellte, bekommen ihren Lohn in Lebensmitteln und verdienen im Verhältnis gut, bis zum Dreifachen eines Feldarbeiters. Viele arbeiten nebenher für Nachbarn und Fremde, fertigen Möbel oder Särge. Die Stellen werden oft vom Vater an den Sohn weitergegeben.
 
 Das Dorf entstand um 1500 v. Chr. und wurde mit Unterbrechung bewohnt; unter Echnaton stand es einige Jahre leer.
+
+## Häuser aus Lehmziegeln
+
+Zur besten Zeit standen hier rund 68 Häuser dicht an dicht auf etwa 5.600 Quadratmetern, entlang einer schmalen Straße, die man vielleicht gegen die Sonne überdacht hat. Ein durchschnittliches Haus hatte um die 70 Quadratmeter: einen Eingang, einen Hauptraum, zwei kleinere Räume, eine Küche mit Keller und eine Treppe auf das Dach. Die Wände waren aus Lehmziegeln auf Steinfundamenten, außen weiß gestrichen. Die Fenster saßen hoch, damit die Sonne nicht hereinbrannte. Im Hauptraum stand ein Podest aus Lehmziegeln, vielleicht ein Hausaltar, vielleicht ein Platz für die Geburt; die Fachleute sind sich nicht sicher. Fast überall gab es Nischen für Figuren und kleine Altäre. Schön war der Ort nicht: Kahle Hänge warfen die Hitze zurück, und ein Hügel hielt den Nordwind ab.
 
 ## Am Morgen: Wasser und Brot
 
@@ -113,6 +121,12 @@ Darauf stehen Rechnungen und Tausch, Briefe, Gerichtsfälle, Gebete, Zaubersprü
 
 Der Franzose Bernard Bruyère begann 1922 mit der Ausgrabung, in dem Jahr, als Howard Carter das Grab Tutanchamuns öffnete. Die Welt schaute auf den König. Bruyère und der Gelehrte Jaroslav Černý sahen sich die Leute an, die für Könige gearbeitet hatten.
 
+## Frauen, Kinder, Scheidung
+
+Die Ehen der einfachen Leute waren dort offenbar Ehen mit je einer Frau. Ehen konnten getrennt und neu geschlossen werden; von einem Mann namens Merymaat heißt es, er habe sich wegen des Verhaltens seiner Schwiegermutter trennen wollen. Liebeslieder, die man fand, zeigen, dass Männer und Frauen einander nicht fremd blieben, und beide tranken in Gesellschaft.
+
+Die Frauen hatten eigene Rechte. Ihr Vermögen gehörte ihnen, dazu ein Drittel des in der Ehe Erworbenen.
+
 ## Recht und Orakel
 
 Im Dorf gibt es ein Gericht aus Vorarbeitern, Stellvertretern, Handwerkern und dem Schreiber. Verhandelt werden vor allem unbezahlte Waren und Dienste, und die Leute vertreten sich selbst. Ein Streit mit einem Polizeichef zog sich elf Jahre hin.
@@ -135,9 +149,7 @@ Frauen wenden sich in der Schwangerschaft an die Göttin Taweret und den Gott Be
 
 ## Feierabend
 
-Auf der Treppe zum Dach wird es endlich kühler. Man sitzt draußen, trinkt Bier, Männer und Frauen. Auf manchen Scherben stehen Liebeslieder, auf anderen Skizzen, die jemand zum Vergnügen machte: ein Tier in einer Pose, die einem Menschen gehört. Ehen waren meist zwischen einem Mann und einer Frau, Scheidungen kamen vor. Ein Mann namens Merimaat wollte sich wegen des Verhaltens seiner Schwiegermutter trennen.
-
-Die Frauen hatten eigene Rechte. Ihr Vermögen gehörte ihnen, dazu ein Drittel des in der Ehe Erworbenen.
+Auf der Treppe zum Dach wird es endlich kühler. Man sitzt draußen, trinkt Bier, Männer und Frauen. Auf manchen Scherben stehen Liebeslieder, auf anderen Skizzen, die jemand zum Vergnügen machte: ein Tier in einer Pose, die einem Menschen gehört.
 
 ## Was bleibt von diesem Tag
 
@@ -149,6 +161,7 @@ Aber es genügt, um zu sehen: Vor mehr als dreitausend Jahren rechneten Menschen
 
 # Quellen und weiterführende Literatur
 
+- [Deir el-Medina (Alltag)](https://en.wikipedia.org/wiki/Deir_el-Medina), Wikipedia.
 - [Deir el-Medina](https://en.wikipedia.org/wiki/Deir_el-Medina), englische Wikipedia (Dorf, Arbeit, Frauen, Gericht, Orakel, Wasser, Ostraka).
 - [Ostracon](https://en.wikipedia.org/wiki/Ostracon), englische Wikipedia (Wasser, Brunnen).
 - [Deir el-Medina](https://de.wikipedia.org/wiki/Deir_el-Medina), deutsche Wikipedia (Bauzeit, Streik).

@@ -7,6 +7,7 @@ Artikel: content/querschnitt/alltag/deir-el-medina.md
 | Runde | Datum | schwer | mittel | leicht | nicht bestätigt / geprüft |
 |---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | 0 | 3 | 2 | 3 / 15 |
+| Prüfung 2 | 2026-12-29 | 0 | 2 | 3 | 0 / 5 |
 
 ## Prüfung 1 (sparsam: ohne Skripte, Build, Gliederungsprobe)
 
@@ -51,3 +52,21 @@ Trägt gut; vor der Abnahme die Brunnenangabe, die Wasserschätzung und den Orak
 ## Überarbeitung 1 (2026-12-29)
 
 Mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29, Schwerpunkt neue Kapitel; Skript pruefe.py ohne FEHLER, kein Build)
+
+B01, B02, B03: bestätigt. B04, B05 (leicht): weiter offen.
+
+Behauptungen (https://en.wikipedia.org/wiki/Deir_el-Medina): 68 Häuser auf 5.600 m²; im Schnitt 70 m², Mudziegel auf Steinsockel; Podest als Altar oder Geburtsbett, Nischen; Einehe, Trennung, Merymaat; Lesefähigkeit und Trinken auch der Frauen. Alle bestätigt.
+
+**B06 · mittel · Aufbau · offen** Das neue Kapitel „Häuser aus Lehmziegeln“ erzählt den ersten Absatz von „Wer hier wohnt“ noch einmal (68 Häuser, Räume, Fenster, Podest, Nischen). Vorschlag: in „Wer hier wohnt“ den Absatz „In seiner Blütezeit … stehen Götterfiguren.“ streichen und im neuen Kapitel „entlang einer schmalen Straße.“ → „entlang einer schmalen Straße, die man vielleicht gegen die Sonne überdacht hat.“
+
+**B07 · mittel · Aufbau · offen** „Frauen, Kinder, Scheidung“ doppelt „Feierabend“ (Einehe, Scheidung, Merimaat), „Am Morgen“ (Kinderzahl) und „Scherben“ (lesende Frauen); der Name steht als „Merymaat“ und „Merimaat“. Vorschlag: In „Feierabend“ „Ehen waren meist zwischen einem Mann und einer Frau, Scheidungen kamen vor. Ein Mann namens Merimaat wollte sich wegen des Verhaltens seiner Schwiegermutter trennen.“ streichen; den Absatz „Die Frauen hatten eigene Rechte. …“ ans Ende von „Frauen, Kinder, Scheidung“ verschieben; dort „Sechs oder sieben Kinder waren nichts Ungewöhnliches, manche Familien hatten zehn.“ und „Ein großer Teil der Gemeinschaft, auch Frauen, konnte offenbar lesen.“ streichen.
+
+Leicht: Quelleneintrag „[Deir el-Medina (Alltag)]“ streichen (kein Seitentitel, gleiche Adresse wie der nächste Eintrag).
+
+Urteil: nicht abgenommen (B06, B07).
+
+## Überarbeitung 2 (2026-12-29)
+
+Schwere und mittlere Befunde eingearbeitet. Keine erneute Prüfung.
