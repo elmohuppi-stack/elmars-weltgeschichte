@@ -640,6 +640,43 @@ export const DENKEN: Reihe[] = [
     wirkung: ['china-staat-heute', 'china-beamte', 'papsttum', 'iran-moderne', 'das-kurze-20-jahrhundert-1914-1991'],
   },
   {
+    slug: 'herrschaft', titel: 'Wer soll herrschen?', leittitel: 'Auslese, Kontrolle und Ablösung',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wie kommen Menschen an die Spitze, was lernen sie dabei, wer prüft sie und wie wird man sie wieder los?',
+    bild: '/bilder/herrschaft-kleroterion.jpg', ausschnitt: '50% 40%',
+    zeit: '406 v. Chr. bis heute', von: -406,
+    gruppen: [
+      { titel: 'Die Ausgangsfrage', teile: [
+        { topic: 'wer-soll-herrschen', titel: 'Warum die Frage falsch gestellt sein könnte', zeit: '406 v. Chr. – heute', text: 'Athen, Platon, Mengzi und Popper.' },
+      ] },
+      { titel: 'Der Weg nach oben', teile: [
+        { topic: 'wer-waehlt-den-chef', titel: 'Wer wählt den Chef?', zeit: 'um 540 – heute', text: 'Piraten, Mönche, Clanmütter und Aufsichtsräte.' },
+        { topic: 'politik-als-beruf', titel: 'Was lernt man in der Politik?', zeit: '1919 – heute', text: 'Ochsentour, Listenplatz und Seiteneinsteiger.' },
+        { topic: 'karriere-im-parteistaat', titel: 'Aufsteigen ohne Wahlkampf', zeit: '1959 – heute', text: 'Wie China und Singapur auswählen.' },
+      ] },
+      { titel: 'Oben angekommen', teile: [
+        { topic: 'ehernes-gesetz', titel: 'Warum Führungen sich verfestigen', zeit: '1911 – heute', text: 'Michels und das eherne Gesetz der Oligarchie.' },
+        { topic: 'aemter-als-beute', titel: 'Wem gehören die Stellen?', zeit: '1854 – heute', text: 'Ämterpatronage und die Prüfung als Gegenmittel.' },
+        { topic: 'macht-der-apparate', titel: 'Regiert die Verwaltung mit?', zeit: '1920 – heute', text: 'Wenn Behörden bremsen, weitermachen oder wachsen.' },
+      ] },
+      { titel: 'Fehler bemerken, Führung ersetzen', teile: [
+        { topic: 'wer-kontrolliert-die-kontrolleure', titel: 'Wer prüft die Prüfer?', zeit: '1962 – heute', text: 'Wirecard, Verfassungsgerichte und die Presse.' },
+        { topic: 'wie-man-regierungen-loswird', titel: 'Eine schlechte Führung loswerden', zeit: '1949 – heute', text: 'Misstrauensvotum, Anklage, Abwahl und Straße.' },
+        { topic: 'wie-klug-ist-die-mehrheit', titel: 'Wie klug ist die Mehrheit?', zeit: '1785 – heute', text: 'Condorcet, Haie und Minderheitenschutz.' },
+      ] },
+      { titel: 'Wie ein Staat lernfähig bleibt', teile: [
+        { topic: 'sonderwirtschaftszonen', titel: 'Erst ausprobieren, dann einführen', zeit: '1980 – heute', text: 'Shenzhen, Polen und die Zonen, die scheitern.' },
+        { topic: 'verwaltungen-die-lernen', titel: 'Bewegliche Verwaltung', zeit: '1960 – heute', text: 'Estland, Dänemark und Singapur.' },
+        { topic: 'macht-nach-unten', titel: 'Näher an den Bürgern', zeit: '1789 – heute', text: 'Schweizer Kantone und französische Zentrale.' },
+        { topic: 'regieren-mit-maschinen', titel: 'Wenn der Computer entscheidet', zeit: '2005 – heute', text: 'Die niederländische Kindergeldaffäre.' },
+      ] },
+      { titel: 'Schluss', teile: [
+        { topic: 'wer-soll-herrschen-schluss', titel: 'Was eine gute Ordnung leisten muss', zeit: 'Gegenwart', text: 'Eine Einschätzung und offene Fragen.' },
+      ] },
+    ],
+    wirkung: ['was-ein-staat-koennen-muss', 'demokratie-ist-kein-selbstzweck', 'zukunft-der-demokratie', 'herrschaft-der-beamten'],
+  },
+  {
     slug: 'demokratie', titel: 'Wer ist das Volk?', leittitel: 'Revolutionen, Demokratie und ihre Grenzen',
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Wie aus dem Gedanken, das Volk solle mitregieren, eine Staatsform wurde, wer draußen blieb und ob sie Zukunft hat.',
