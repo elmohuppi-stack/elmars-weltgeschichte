@@ -40,7 +40,7 @@ Die DDR verstand sich als Staat der berufstätigen Frau. Seit 1952 bekamen verhe
 
 Die Werbung zeigte in beiden Staaten lieber Wünsche als den Abend nach der Schicht. 1979 rügte das Bundesverfassungsgericht, dass in Nordrhein-Westfalen alleinstehende Männer den Haushaltstag nicht bekamen, alleinstehende Frauen aber schon. In Ostdeutschland lief er Ende 1991 aus, die alten westdeutschen Gesetze fielen 1994. Die Geräte sind heute selbstverständlich. Wer nach Feierabend kocht, ist damit nicht entschieden.
 
-Die Zahlen erzählt [das Kapitel über den Abstand](/artikel/alltag-zwei-kuechen/#kapitel-1), wer die Arbeit machte [das Kapitel über die Arbeitsteilung](/artikel/alltag-zwei-kuechen/#kapitel-4), und den ganzen Abend [die lange Fassung](/artikel/alltag-zwei-kuechen/).
+Die Zahlen erzählt [das Kapitel über den Abstand](/artikel/alltag-zwei-kuechen/#kapitel-1), wer die Arbeit machte [das Kapitel über die Arbeitsteilung](/artikel/alltag-zwei-kuechen/#kapitel-7), und den ganzen Abend [die lange Fassung](/artikel/alltag-zwei-kuechen/).
 
 # Quellen und weiterführende Literatur
 

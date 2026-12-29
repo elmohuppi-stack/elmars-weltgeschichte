@@ -33,6 +33,12 @@ fragen:
   - frage: "Was blieb gleich?"
     abschnitt: "Zahlen, die trennen"
     antwort: "Das tägliche Kochen, Abwaschen und Einkaufen neben der Lohnarbeit."
+  - frage: "Wer entwarf die Frankfurter Küche?"
+    abschnitt: "Die Frankfurter Küche"
+    antwort: "Die Architektin Margarete Schütte-Lihotzky."
+  - frage: "Was war die HO?"
+    abschnitt: "Einkaufen ohne Marken"
+    antwort: "Das staatliche Handelsnetz der DDR, das ohne Lebensmittelmarken verkaufte."
 stationen:
   - jahr: 1952
     wann: "1952"
@@ -83,19 +89,31 @@ In der DDR hatten 1960 von hundert Haushalten gerade sechs einen Kühlschrank un
 
 Für die Bundesrepublik lässt sich der Abstand an der Produktion ablesen. 1960 wurden dort gut 2,2 Millionen Haushaltskühlschränke gebaut, in der DDR knapp 140.000. Auf die Einwohnerzahl gerechnet waren das im Westen gut fünfmal so viele. Bei den Waschmaschinen stand das Verhältnis etwa zwei zu eins. Produktion ist nicht Besitz, denn Geräte werden auch exportiert, aber der Unterschied war groß.
 
+## Die Frankfurter Küche
+
+Das Vorbild der Einbauküche stammt aus den 1920er Jahren. Für das Wohnungsbauprogramm „Neues Frankfurt“ entwarf die Wiener Architektin Margarete Schütte-Lihotzky eine Küche von rund sechseinhalb Quadratmetern. Sie sollte wie ein gut geplanter Arbeitsplatz funktionieren: Alles sollte mit einem Griff erreichbar sein, die Wege kurz und kein Platz verschenkt. Dahinter stand die Arbeitswissenschaft, die Handgriffe mit der Stoppuhr maß. Der Herd hatte schon einen Abzug, eine Schiebetür trennte die Küche vom Wohnraum. Sie war für eine Person gedacht. Wie man sich diese Person vorstellte, braucht man nicht lange zu raten.
+
 ## Die Küche im Westen
 
-Das Wirtschaftswunder brachte Geld in viele Haushalte. Kühlschrank, Elektroherd und Waschmaschine wurden zu Zeichen, dass es wieder aufwärtsging. In den neuen Wohnungen setzte sich die Einbauküche durch: genormte Schränke, eine durchgehende Arbeitsfläche. Das Vorbild war älter. Schon in den 1920er Jahren hatte die Frankfurter Küche auf wenigen Quadratmetern kurze Wege geplant und wurde in Tausenden Wohnungen eingebaut.
+Das Wirtschaftswunder brachte Geld in viele Haushalte. Kühlschrank, Elektroherd und Waschmaschine wurden zu Zeichen, dass es wieder aufwärtsging. In den neuen Wohnungen setzte sich die Einbauküche durch: genormte Schränke, eine durchgehende Arbeitsfläche.
 
 ![Weißer Standkühlschrank mit Drehknopf und Hebelgriff, Aufschrift Bosch.](/bilder/alltag-zwei-kuechen-kuehlschrank.jpg "Ein Bosch-Kühlschrank aus den frühen 1950er Jahren, heute im Museum. | Bild: Andreas Praefcke, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:K%C3%BChlschrank_Bosch_1950s.jpg), gemeinfrei.")
 
 Nicht jede Familie hatte das. In vielen Altbauwohnungen stand noch der Kohle- oder Gasherd, der Küchenschrank war ein Buffet aus Holz. Wie teuer die neuen Dinge im Vergleich zum Lohn waren, zwang viele zum Sparen oder zum Ratenkauf.
+
+## Einkaufen ohne Marken
+
+Seit 1948 gab es im Osten die Handelsorganisation, kurz HO, ein staatliches Geschäftsnetz. Wer dort kaufte, brauchte keine Lebensmittelmarken, zahlte aber anfangs viel mehr: Eine Tafel Schokolade kostete 20 Mark, bei einem Monatslohn eines Industriearbeiters von etwa 200 Mark. In den folgenden Jahren senkte die HO ihre Preise. Billigere Preise hießen aber noch nicht, dass immer alles da war.
 
 ## Die Küche im Osten
 
 In der DDR endeten die letzten Lebensmittelkarten 1958. Vieles war billig, aber nicht immer vorhanden. Man stand an, kaufte, wenn etwas da war, und tauschte mit Bekannten. In Altbauten heizte und kochte man oft mit Kohle. Neue Wohnungen in Plattenbauweise, die ab den 1960er Jahren zur vorherrschenden Bauart wurde, brachten Zentralheizung, warmes Wasser und eine kleine Küche.
 
 Die Küche war klein, das Essen oft einfach: Kartoffeln, Suppen, Brot, Wurst. Wer konnte, hatte einen Garten und kochte im Sommer ein.
+
+## Die Platte
+
+Die häufigste Bauserie ab den 1970er Jahren hieß WBS 70. Sie wurde Ende der 1960er Jahre entwickelt, der erste Block war 1973 bezugsfertig. Fertigteile aus dem Plattenwerk machten das Bauen billiger und schneller, mit wenigen Bauteiltypen und überall ähnlichen Grundrissen. Für viele Familien war der Einzug ein großer Sprung.
 
 ## Wer kocht
 
@@ -119,6 +137,10 @@ Die Küchen haben sich angeglichen, die Geräte sind selbstverständlich geworde
 
 # Quellen und weiterführende Literatur
 
+- [Frankfurter Küche](https://de.wikipedia.org/wiki/Frankfurter_K%C3%BCche), Wikipedia.
+- [Handelsorganisation](https://de.wikipedia.org/wiki/Handelsorganisation), Wikipedia.
+- [WBS 70](https://de.wikipedia.org/wiki/WBS_70), Wikipedia.
+- [Haushaltstag](https://de.wikipedia.org/wiki/Haushaltstag), Wikipedia.
 - [Statistisches Jahrbuch der DDR 1979, Tabelle zur Ausstattung der Haushalte](https://www.gvoon.de/art/dokumente/1979/statistisches-jahrbuch-ddr-1979-1/pdf/statistisches-jahrbuch-ddr-1979-1-seite_276.pdf) (Ausstattung 1960 und 1970).
 - [Statistisches Jahrbuch für die Bundesrepublik Deutschland 1962, internationale Übersichten](https://digi.bib.uni-mannheim.de/fileadmin/statjahrb/514402644_1962/pdf/514402644_0653.pdf) (Produktion 1960).
 - [Gleichberechtigungsgesetz](https://de.wikipedia.org/wiki/Gleichberechtigungsgesetz), [Haushaltstag](https://de.wikipedia.org/wiki/Haushaltstag), [Plattenbau](https://de.wikipedia.org/wiki/Plattenbau), [Einbauküche](https://de.wikipedia.org/wiki/Einbauk%C3%BCche), deutsche Wikipedia.
@@ -128,5 +150,6 @@ Die Küchen haben sich angeglichen, die Geräte sind selbstverständlich geworde
 
 # Prüfpunkte
 
+- Das Anstehen und die Lücken im Angebot sind nicht einzeln belegt.
 - Ende der Lebensmittelkarten 1958, Alltag des Anstehens, Speisen, Kindergärten und Kantinen, Werbung und Teilzeit beruhen auf Hintergrundwissen.
 - Eine vergleichbare westdeutsche Zahl zur Ausstattung der Haushalte 1960 wurde nicht gefunden.

@@ -7,6 +7,7 @@ Artikel: `content/querschnitt/alltag/zwei-kuechen.md`
 | Runde | Datum | Schwer | Mittel | Leicht | Behauptungen geprüft / nicht bestätigt |
 |---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | 2 | 1 | 3 | 14 / 4 |
+| Prüfung 2 (mit Kurzfassung) | 2026-12-29 | 1 | 3 | 1 | 9 / 2 |
 
 ## Prüfung 1 (knapp)
 
@@ -55,3 +56,42 @@ Die Zahlen tragen, Links zu den Jahrbüchern funktionieren. Der Schlussabschnitt
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29, nach Erweiterung um drei Kapitel)
+
+Knapp: `pruefe.py` ohne FEHLER für die lange Fassung; keine Sprechprobe, keine Gliederungsprobe, kein Build. Geprüft: neue Kapitel, B01 bis B03, Kurzfassung.
+
+B01, B02, B03: **bestätigt** (auch Station 1979 und Kurzfassung). Kurzfassung: keine Abweichung in Tatsachen, Verweis `#kapitel-7` passt zur neuen Zählung; keine schweren oder mittleren Befunde.
+
+### Behauptungen (neu)
+
+| # | Behauptung | Ergebnis | Gelesene Quelle |
+|---|---|---|---|
+| 15 | Schütte-Lihotzky, Neues Frankfurt, rund 6,5 m² | bestätigt | de.wikipedia.org/wiki/Frankfurter_K%C3%BCche (Maße 1,9 × 3,4 m) |
+| 16 | Für eine Person, Stoppuhr | bestätigt | ebd. |
+| 17 | Schiebetür zum Wohnraum | bestätigt | en.wikipedia.org/wiki/Frankfurt_kitchen |
+| 18 | Herd mit Abzug | nicht prüfbar (nur Suchauszug DHM, Seite 404) | keine |
+| 19 | HO 1948, ohne Marken, Schokolade 20 Mark, Lohn 200 Mark, Preissenkungen | bestätigt | de.wikipedia.org/wiki/Handelsorganisation |
+| 20 | WBS 70 Ende der 1960er entwickelt (Serie ab 1970 ausgearbeitet), erster Block 1973 | bestätigt | de.wikipedia.org/wiki/WBS_70 |
+| 21 | Wohnungen ab den 1970ern „hießen“ WBS 70 | falsch | ebd. (rund 42 Prozent) |
+| 22 | Westdeutsche Regelungen 1994 aufgehoben | bestätigt | de.wikipedia.org/wiki/Haushaltstag |
+| 23 | Verlinkte Belege erreichbar | bestätigt (alle 200) | Quellenverzeichnis |
+
+### Befunde
+
+**B07, Fehler, schwer, offen.** „Die Platte“: „Die Wohnungen, die ab den 1970er Jahren entstanden, hießen nach einer Serie: WBS 70.“ WBS 70 machte nur etwa 42 Prozent der rund 1,52 Millionen Plattenbauwohnungen aus (Nr. 21). Vorschlag: → „Die häufigste Bauserie ab den 1970er Jahren hieß WBS 70.“
+
+**B08, Schwäche, mittel, offen.** „Die Platte“ und „Die Küche im Osten“: Zentralheizung und warmes Wasser stehen zweimal fast wortgleich. Vorschlag: „Für viele Familien war der Einzug ein großer Sprung, mit Zentralheizung und warmem Wasser.“ → „Für viele Familien war der Einzug ein großer Sprung.“
+
+**B09, Fehler (Sprache), mittel, offen.** „Die Frankfurter Küche“: „die Wege kurz, die Flächen wenig.“ Kein korrektes Deutsch. Vorschlag: → „die Wege kurz und kein Platz verschenkt.“
+
+**B10, Mangel, mittel, offen.** „Einkaufen ohne Marken“: „Trotzdem blieb der Weg zur Butter oft länger als der im Westen, weil man nach der Ware fragen und auf sie warten musste.“ Ohne Beleg (die HO-Seite sagt nichts dazu), die Begründung trägt nicht (fragen muss man auch anderswo). Vorschlag: → „Billigere Preise hießen aber noch nicht, dass immer alles da war.“ und unter `# Prüfpunkte` beim Anstehen mitführen.
+
+**B11, leicht, offen.** Quellenverzeichnis: „Haushaltstag“ steht zweimal. Die neue Zeile streichen.
+
+### Urteil
+Die alten Befunde sind behoben. Nicht abgenommen, solange B07 bis B10 offen sind.
+
+## Überarbeitung 2 (2026-12-29)
+
+B07–B10 eingearbeitet. Keine erneute Prüfung.
