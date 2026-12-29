@@ -2,7 +2,7 @@
 title: "Rockefeller: Ordnung um jeden Preis?"
 slug: "john-d-rockefeller-kurz"
 status: veroeffentlicht
-erschienen: 2026-12-29T18:00:00+01:00
+erschienen: 2026-12-29T11:42:00+01:00
 summary: "Er zählte jeden Cent und brachte fast das ganze Ölgeschäft Amerikas in seine Hand. Dann begann er zu verschenken. Wer bezahlte dafür?"
 topic: "john-d-rockefeller"
 edition: "kurz"

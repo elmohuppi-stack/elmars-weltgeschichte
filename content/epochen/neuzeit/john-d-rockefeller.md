@@ -2,7 +2,7 @@
 title: "John D. Rockefeller: Der Herr über das Öl"
 slug: "john-d-rockefeller"
 status: veroeffentlicht
-erschienen: 2026-12-29T13:00:00+01:00
+erschienen: 2026-12-29T11:26:00+01:00
 summary: "Ein sparsamer Buchhalter aus Cleveland bringt innerhalb weniger Jahre fast die gesamte Ölraffinerie der Vereinigten Staaten in seine Hand, wird zum reichsten Mann seiner Zeit und dann zum größten Geber. Die Geschichte John D. Rockefellers und derer, die dafür bezahlten: Konkurrenten, Förderer im Öltal, Arbeiter und die Toten von Ludlow."
 topic: "john-d-rockefeller"
 edition: "lang"
