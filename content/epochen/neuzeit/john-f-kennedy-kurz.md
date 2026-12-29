@@ -28,6 +28,8 @@ Sie will verhindern, dass verbitterte Männer die Geschichte schreiben. White di
 
 John F. Kennedy, genannt Jack, kam 1917 bei Boston zur Welt, als zweites von neun Kindern. Sein Vater Joseph war mit Börsengeschäften, Filmen und Spirituosen sehr reich geworden und wollte seine Söhne ganz oben sehen. Vorgesehen war dafür der Älteste. Jack war der Zweite, dünn, witzig und dauernd krank. Mit 21 Jahren bekam er eine Million Dollar aus dem Familienvermögen.
 
+![Farbfoto: John F. Kennedy lächelt, gebräunt, im dunklen Anzug, hinter ihm ein Vorhang und eine Flagge.](/bilder/john-f-kennedy-portraet.jpg "Kennedy im Juli 1963 im Oval Office. So frisch und gesund kannte ihn die Öffentlichkeit. Wie krank er war, erfuhr sie nicht. | Bild: Cecil Stoughton, Weißes Haus, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de), verkleinert.")
+
 Aufgeweckt hat ihn London, wo sein Vater Botschafter war und auf Zugeständnisse an Hitler setzte. Der Sohn schrieb in Harvard darüber, warum England so lange gezögert hatte. Er widersprach dem Vater nicht laut, folgte ihm aber auch nicht: Wer eine Demokratie schützen wolle, müsse rechtzeitig rüsten. Daraus wurde 1940 ein Bestseller.
 
 Im Krieg kommandierte er ein kleines Holzboot im Pazifik. Ein japanischer Zerstörer rammte es, und Kennedy zog einen verbrannten Kameraden stundenlang schwimmend hinter sich her, den Riemen der Weste zwischen den Zähnen. Gerettet wurde die Mannschaft durch zwei Inselbewohner, die seine Nachricht auf einer Kokosnussschale fortbrachten. Ein Jahr später starb der ältere Bruder im Einsatz. Nun war Jack an der Reihe.
