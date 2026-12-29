@@ -32,7 +32,7 @@ Witwen, Waisen, Alte und Kranke waren besonders gefährdet. Christen galt Almose
 
 Im frühen 19. Jahrhundert wuchs die Bevölkerung schneller als die Arbeit, und man sprach vom Pauperismus, der Armut ganzer Schichten. Später kamen Versicherungen und Sozialhilfe. In reichen Ländern gibt es ein Netz mit Löchern; weltweit leben noch Hunderte Millionen in großer Armut.
 
-Mehr über [Almosen und Stiftungen](/artikel/alltag-armut/#kapitel-2), über [die Massenarmut](/artikel/alltag-armut/#kapitel-4) und über alles Weitere erzählt [die lange Fassung](/artikel/alltag-armut/).
+Mehr über [Almosen und Stiftungen](/artikel/alltag-armut/#kapitel-4), über [die Massenarmut](/artikel/alltag-armut/#kapitel-8) und über alles Weitere erzählt [die lange Fassung](/artikel/alltag-armut/).
 
 # Quellen und weiterführende Literatur
 
