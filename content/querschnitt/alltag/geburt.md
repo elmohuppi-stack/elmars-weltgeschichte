@@ -33,6 +33,12 @@ fragen:
   - frage: "Sterben heute noch Frauen an der Geburt?"
     abschnitt: "Heute"
     antwort: "Ja, rund 260.000 im Jahr 2023, meist in ärmeren Ländern."
+  - frage: "Was tat eine Amme?"
+    abschnitt: "Die Amme"
+    antwort: "Sie stillte das Kind einer anderen Frau."
+  - frage: "Was ist die Couvade?"
+    abschnitt: "Die Väter im Bett"
+    antwort: "Ein Brauch, bei dem der Vater die Geburt nachahmt."
 stationen:
   - jahr: 1452
     wann: "1452"
@@ -87,11 +93,23 @@ Im 12. Jahrhundert schrieb die Ärztin Trota von Salerno über Frauenheilkunde. 
 
 1513 erschien Eucharius Rösslins „Rosengarten“, ein Handbuch für Hebammen mit Holzschnitten von Kindslagen. Später schrieben auch Hebammen selbst, etwa Louise Bourgeois in Frankreich 1608.
 
+## Die Väter im Bett
+
+So fern, wie die Männer in unserer Eingangsszene standen, waren sie nicht überall. Reisende berichteten seit der Antike von einem Brauch, für den ein Ethnologe 1865 den Namen Couvade prägte: Der Vater legte sich während oder nach der Geburt ins Bett, klagte, als hätte er Wehen, oder hielt Fasten und Verbote ein. Die Deutungen gehen auseinander: Manche sahen darin eine List gegen böse Geister oder einen Schutz für das Kind, andere ein Zeichen, mit dem der Mann seine Vaterschaft anerkannte. Ob alle Berichte zuverlässig sind, ist unsicher.
+
+## Die Amme
+
+Nicht jedes Kind trank an der Brust der eigenen Mutter. Starb die Mutter, war sie krank oder hatte sie zu wenig Milch, rettete oft eine Amme das Leben des Säuglings, denn eine sichere Ersatznahrung gab es bis ins 20. Jahrhundert nicht. Manche Frauen aus der Oberschicht wollten auch aus gesellschaftlichen Gründen nicht selbst stillen und gaben das Kind weg. Ammen waren häufig Frauen, deren eigenes Kind gestorben war oder die Geld brauchten. In manchen Kulturen galten Kinder, die dieselbe Milch getrunken hatten, als Milchgeschwister, und ihre Familien waren einander verbunden. Ungefährlich war das nicht: In Paris starb zwischen 1770 und 1776 fast jedes dritte Kind, das über das Ammenbüro in Pflege gegeben wurde. Oft musste auch das eigene Kind der Amme zurückstehen.
+
 ## Das Fieber in der Klinik
 
 Im 18. und 19. Jahrhundert entstanden Gebäranstalten, oft für arme und ledige Frauen. Dort starben viele am Kindbettfieber. In Wien gab es zwei Abteilungen: In der ersten, wo Ärzte und Studenten arbeiteten, starb im Schnitt etwa jede zehnte Frau, in der zweiten mit Hebammenschülerinnen weniger als vier von hundert. Ignaz Semmelweis erkannte 1847, dass Ärzte Stoffe von Leichen an den Händen zu den Frauen trugen, und ließ die Ärzte ihre Hände in einer Chlorkalklösung waschen. Die Sterblichkeit fiel.
 
 Viele Kollegen wollten das nicht glauben. Erst als Pasteur, Lister und Koch Keime nachwiesen, setzte sich die Erkenntnis durch. Semmelweis starb 1865 in einer Anstalt.
+
+## Der Schnitt durch den Bauch
+
+Den Kaiserschnitt machte man lange vor allem, wenn die Mutter tot oder kaum mehr zu retten war. Vor Narkose und keimfreiem Operieren endete er für die Mutter meist tödlich. Betäubung, Desinfektion und eine bessere Naht der Gebärmutter verbesserten die Lage im 19. Jahrhundert, doch noch in den 1880er Jahren starben mehr als acht von zehn Müttern. Erst im 20. Jahrhundert, auch dank Bluttransfusion und Antibiotika, wurde daraus ein Routineeingriff. Heute rät die Weltgesundheitsorganisation, ihn nur zu machen, wenn er medizinisch nötig ist.
 
 ## Heute
 
@@ -103,10 +121,16 @@ Doch die Gefahr ist nicht vorbei. Nach Schätzungen der Vereinten Nationen starb
 
 # Quellen und weiterführende Literatur
 
+- [Wet-nursing](https://www.encyclopedia.com/children/encyclopedias-almanacs-transcripts-and-maps/wet-nursing), encyclopedia.com.
+- [Wet nurse](https://en.wikipedia.org/wiki/Wet_nurse), Wikipedia.
+- [Couvade](https://en.wikipedia.org/wiki/Couvade), Wikipedia.
+- [Caesarean section](https://en.wikipedia.org/wiki/Caesarean_section), Wikipedia.
+- [Ignaz Semmelweis](https://en.wikipedia.org/wiki/Ignaz_Semmelweis), Wikipedia.
 - [Hebamme](https://de.wikipedia.org/wiki/Hebamme), [Kindbettfieber](https://de.wikipedia.org/wiki/Kindbettfieber), [Kaiserschnitt](https://de.wikipedia.org/wiki/Kaiserschnitt), deutsche Wikipedia.
 - [Ignaz Semmelweis](https://en.wikipedia.org/wiki/Ignaz_Semmelweis), englische Wikipedia.
 - [WHO: Maternal mortality](https://www.who.int/news-room/fact-sheets/detail/maternal-mortality) (Zahlen für 2023).
 
 # Prüfpunkte
 
+- Die Geschichte des Kaiserschnitts vor 1900 beruht auf Hintergrundwissen.
 - Gebärhaltungen, häusliche Geburt, Gebäranstalten für arme Frauen und Entwicklungen im 20. Jahrhundert beruhen auf Hintergrundwissen.

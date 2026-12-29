@@ -36,7 +36,7 @@ Als Gebäranstalten entstanden, wurde es zunächst gefährlicher. In Wien starb 
 
 In reichen Ländern wird die Geburt durch Antibiotika, Transfusionen und Kaiserschnitt viel sicherer. Aber weltweit starben 2023 nach Schätzungen rund 260.000 Frauen an Schwangerschaft und Geburt, die meisten in armen Ländern. Vieles davon wäre vermeidbar.
 
-Was Hebammen durften, erzählt [das Kapitel über die Regeln](/artikel/alltag-geburt/#kapitel-2), was in Wien geschah [das Kapitel über das Fieber](/artikel/alltag-geburt/#kapitel-3), und alles [die lange Fassung](/artikel/alltag-geburt/).
+Was Hebammen durften, erzählt [das Kapitel über die Regeln](/artikel/alltag-geburt/#kapitel-2), was in Wien geschah [das Kapitel über das Fieber](/artikel/alltag-geburt/#kapitel-5), und alles [die lange Fassung](/artikel/alltag-geburt/).
 
 # Quellen und weiterführende Literatur
 
