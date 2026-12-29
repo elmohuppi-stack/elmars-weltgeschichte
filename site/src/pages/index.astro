@@ -1,11 +1,14 @@
 ---
 import { Marked } from 'marked';
 import Base from '../layouts/Base.astro';
+import Teileliste from '../komponenten/Teileliste.astro';
 import { alleFamilien } from '../lib/artikel';
 import { eintraege, fragen } from '../lib/einstieg';
-import { BIOGRAFIEN } from '../lib/biografien';
-import { RUBRIKEN, reiheLink } from '../lib/religionen';
+import { biografienliste } from '../lib/biografienliste';
+import { reihenangaben } from '../lib/reihenangaben';
+import { RUBRIKEN, reiheLink, teilstaende } from '../lib/religionen';
 import { BEREICHE, QUERSCHNITT } from '../lib/struktur';
+import '../styles/religionen.css';
 import '../styles/start.css';
 
 const liste = await eintraege();
@@ -14,31 +17,39 @@ const neu = fertig.slice(0, 3);
 /** Ein paar Fragen für die Kachel; welche erscheint, entscheidet der Zufall im Browser. */
 const auswahl = (await fragen()).slice(0, 40).map((q) => ({ frage: q.frage, href: q.href, titel: q.artikelTitel }));
 
-/** Titelbild je Rubrik, jeweils eine Abbildung aus einem ihrer Artikel. */
-const bilder: Record<string, { bild: string; ausschnitt?: string }> = {
-  religionen: { bild: '/bilder/theravada-gal-vihara.jpg' },
-  kulturen: { bild: '/bilder/china-terrakotta.jpg' },
-  umbrueche: { bild: '/bilder/sommer-1789-bastille-thevenin.jpg', ausschnitt: '50% 40%' },
-  entdeckungen: { bild: '/bilder/westfahrt-waldseemueller.jpg' },
-  alltag: { bild: '/bilder/alltag-pompeji-paar.jpg', ausschnitt: '50% 25%' },
-  biografien: { bild: '/bilder/alexander-mosaik.jpg', ausschnitt: '42% 30%' },
-};
-const rubriken = [
-  ...Object.values(RUBRIKEN).map((r) => ({
-    ...r, ...bilder[r.slug],
-    umfang: r.reihen.length === 1 ? '1 Reihe' : `${r.reihen.length} Reihen`,
-    links: [...r.reihen].sort((a, b) => a.titel.localeCompare(b.titel, 'de')).map((x) => ({ text: x.titel, href: reiheLink(x) })),
-  })),
-  { slug: 'biografien', titel: 'Biografien', farbe: 'rosa', ...bilder.biografien, umfang: `${BIOGRAFIEN.length} Menschen`,
-    links: ['julius-caesar', 'martin-luther', 'napoleon-bonaparte', 'abraham-lincoln'].map((t) => ({ text: BIOGRAFIEN.find((b) => b.topic === t)!.name, href: '/biografien/' })) },
-];
+/** Zeitfilter: eine Reihe passt, sobald einer ihrer Teile in die Spanne fällt. */
+const SPANNEN = { antike: [-1e6, 500], mittelalter: [500, 1500], neuzeit: [1500, 1900], seit1900: [1900, 1e6] };
+const zeiten_von = (spannen: { von?: number; bis?: number }[]) => Object.entries(SPANNEN)
+  .filter(([, [a, b]]) => spannen.some(({ von, bis }) => von !== undefined && von < b && Math.max(von + 1, bis ?? von) > a))
+  .map(([id]) => id).join(' ');
+
+const stand = await teilstaende();
+const reihen = Object.values(RUBRIKEN).flatMap((R) => R.reihen
+  .map((r) => reihenangaben(r, stand))
+  .sort((a, b) => a.r.titel.localeCompare(b.r.titel, 'de'))
+  .map(({ r, teile, neu, umfang }) => ({
+    schluessel: `${R.slug}-${r.slug}`, rubrik: R.slug as string, rubrikTitel: R.titel, farbe: R.farbe,
+    titel: r.titel, unterzeile: r.leittitel, link: reiheLink(r), bild: r.bild, ausschnitt: r.ausschnitt,
+    angabe: `${umfang}${r.zeit ? ` · ${r.zeit}` : ''}`, zahl: String(teile.length),
+    von: r.von, neu, umfang: teile.length, zeiten: zeiten_von(teile),
+    suche: `${r.titel} ${r.leittitel} ${teile.map((t) => `${t.titel} ${t.text}`).join(' ')}`.toLowerCase(),
+    reihe: r, mensch: undefined,
+  })));
+const menschen = (await biografienliste()).map((x) => ({
+  schluessel: `biografien-${x.topic}`, rubrik: 'biografien', rubrikTitel: 'Biografien', farbe: 'rosa',
+  titel: x.name, unterzeile: x.unterzeile, link: x.link, bild: x.bild, ausschnitt: x.ausschnitt,
+  angabe: x.zeit, zahl: '', von: x.von, neu: x.neu, umfang: 1, zeiten: zeiten_von([x]),
+  suche: x.suche, reihe: undefined, mensch: x,
+}));
+const katalog = [...reihen, ...menschen];
+const rubriken = [...Object.values(RUBRIKEN), { slug: 'biografien', titel: 'Biografien', farbe: 'rosa' }];
 
 // Nachweise der Titelbilder stehen in den Artikeln, aus denen die Bilder stammen.
 const texte = (await alleFamilien()).flatMap((f) => f.artikel).map((a) => a.body ?? '').join('\n');
-const nachweise = rubriken.map((r) => {
-  const fund = texte.split(`](${r.bild} "`)[1]?.split('")')[0]?.split(' | ')[1];
-  if (!fund) throw new Error(`Titelbild ${r.bild} der Rubrik ${r.titel}: kein Nachweis in einem Artikel`);
-  return { titel: r.titel, html: new Marked().parseInline(fund) as string };
+const nachweise = katalog.filter((x) => x.bild).map((x) => {
+  const fund = texte.split(`](${x.bild} "`)[1]?.split('")')[0]?.split(' | ')[1];
+  if (!fund) throw new Error(`Titelbild ${x.bild} (${x.titel}): kein Nachweis in einem Artikel`);
+  return { titel: x.titel, html: new Marked().parseInline(fund) as string };
 });
 
 /** Zeitband: die vier Epochen, abgesetzt die Querschnitte. */
@@ -50,23 +61,6 @@ const zeiten = BEREICHE.map((b, i) => ({
 <Base>
   <div class="start">
     <h1 class="sprung">Elmars Weltgeschichte</h1>
-    <form class="startsuche" action="/artikel/" role="search">
-      <input type="search" name="q" aria-label="Alle Artikel durchsuchen" placeholder="Suchen: Rom, Feuer, Luther …" />
-      <button type="submit">Suchen</button>
-    </form>
-
-    <ul class="rubriken">
-      {rubriken.map((r) => (
-        <li data-farbe={r.farbe}>
-          <a class="bild" href={`/${r.slug}/`} tabindex="-1" aria-hidden="true"><img src={r.bild} alt="" decoding="async" style={r.ausschnitt && `object-position:${r.ausschnitt}`} /></a>
-          <h2><a href={`/${r.slug}/`}>{r.titel}</a> <small>{r.umfang}</small></h2>
-          <p>
-            {r.links.slice(0, 4).map((l, i) => <>{i > 0 && ' · '}<a href={l.href}>{l.text}</a></>)}
-            {(r.links.length > 4 || r.slug === 'biografien') && <> · <a href={`/${r.slug}/`}>alle ansehen</a></>}
-          </p>
-        </li>
-      ))}
-    </ul>
 
     <section class="alle" aria-labelledby="alle">
       <h2 id="alle"><a href="/artikel/">Alle {fertig.length} Artikel</a></h2>
@@ -75,6 +69,90 @@ const zeiten = BEREICHE.map((b, i) => ({
         {zeiten.map((z) => <a href={`/artikel/?epoche=${z.slug}`} data-farbe={z.farbe}><span>{z.name}</span> <small>{z.anzahl}</small></a>)}
       </div>
     </section>
+  </div>
+
+  <form class="filterleiste" id="filter" action="/artikel/" role="search">
+    <div class="start">
+      <div class="filterzeile">
+        <input type="search" name="q" placeholder="Suchen: Rom, Feuer, Luther …" aria-label="Reihe, Mensch oder Thema suchen" />
+        <label class="mitskript" hidden>Zeit <select id="zeit">
+          <option value="">alle</option>
+          <option value="antike">Antike (bis 500)</option>
+          <option value="mittelalter">Mittelalter (500–1500)</option>
+          <option value="neuzeit">Neuzeit (1500–1900)</option>
+          <option value="seit1900">ab 1900</option>
+        </select></label>
+        <label class="mitskript" hidden>Sortieren <select id="sort">
+          <option value="">Nach Rubrik</option>
+          <option value="name">Name A–Z</option>
+          <option value="alt">Älteste Zeit zuerst</option>
+          <option value="neu">Zuletzt erschienen</option>
+          <option value="umfang">Meiste Teile zuerst</option>
+        </select></label>
+        <span class="umschalter mitskript" role="group" aria-label="Ansicht" hidden>
+          <button type="button" data-ansicht="karten" aria-pressed="true">Karten</button>
+          <button type="button" data-ansicht="leiste" aria-pressed="false">Seitenleiste</button>
+        </span>
+      </div>
+      <div class="filterzeile mitskript" role="group" aria-label="Rubrik" hidden>
+        <button type="button" class="chip" data-rubrik="" aria-pressed="true">Alle</button>
+        {rubriken.map((r) => <button type="button" class="chip" data-rubrik={r.slug} data-farbe={r.farbe} aria-pressed="false">{r.titel}</button>)}
+      </div>
+    </div>
+  </form>
+
+  <div class="start">
+    <p class="stand"><span id="stand" aria-live="polite"></span> <a id="weitersuchen" href="/artikel/" hidden></a></p>
+
+    <ul class="karten" id="karten">
+      {katalog.map((x) => (
+        <li class="karte" data-slug={x.schluessel} data-farbe={x.farbe}>
+          {x.bild
+            ? <img class="titelbild" src={x.bild} alt="" loading="lazy" decoding="async" style={x.ausschnitt && `object-position:${x.ausschnitt}`} />
+            : <span class="titelbild" aria-hidden="true">{x.titel[0]}</span>}
+          <div>
+            <p class="rubrikname">{x.rubrikTitel}</p>
+            <h2><a href={x.link}>{x.titel}</a></h2>
+            <p>{x.unterzeile}</p>
+            <p class="umfang">{x.angabe}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+
+    <div class="zweispaltig" id="zweispaltig" hidden>
+      <div>
+        <select class="reihenwahl" id="wahl" aria-label="Reihe oder Biografie wählen">
+          {katalog.map((x) => <option value={x.schluessel}>{x.titel}</option>)}
+        </select>
+        <nav class="reihenleiste" id="leiste" aria-label="Reihen und Biografien">
+          {katalog.map((x) => (
+            <button type="button" data-slug={x.schluessel} data-farbe={x.farbe} data-rubrik={x.rubrik} data-titel={x.titel}
+              data-von={x.von} data-neu={x.neu} data-umfang={x.umfang} data-zeiten={x.zeiten} data-suche={x.suche} aria-pressed="false">
+              <span>{x.titel}</span><small>{x.zahl}</small>
+            </button>
+          ))}
+        </nav>
+      </div>
+      <div>
+        {katalog.map((x) => (
+          <section class="reihe-inhalt" data-slug={x.schluessel} data-epoche={x.rubrik} hidden>
+            <h2>{x.titel}</h2>
+            <p class="leise">{x.unterzeile} · {x.angabe} · <a href={x.link}>{x.reihe ? 'Reihe ansehen' : 'Lesen'} →</a></p>
+            {x.reihe && <Teileliste r={x.reihe} stand={stand} ebene="h3" />}
+            {x.mensch && (
+              <Fragment>
+                <p>{x.mensch.haupt.data.summary}</p>
+                <p class="fassungen-da">{x.mensch.fassungen.map((f) => <a href={f.link}>{f.name} {f.minuten} Min.</a>)}</p>
+                {x.mensch.haupt.data.stationen && (
+                  <ul class="lebenslauf">{x.mensch.haupt.data.stationen.map((s) => <li><span>{s.wann}</span>{s.titel}</li>)}</ul>
+                )}
+              </Fragment>
+            )}
+          </section>
+        ))}
+      </div>
+    </div>
 
     <div class="drei">
       <section>
@@ -112,5 +190,99 @@ const zeiten = BEREICHE.map((b, i) => ({
       frage.href = q.href;
       document.querySelector('#fragetitel')!.textContent = q.titel;
     }
+  </script>
+
+  <script>
+    const form = document.querySelector<HTMLFormElement>('#filter')!;
+    const el = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+    const suche = form.elements.namedItem('q') as HTMLInputElement;
+    const zeit = el<HTMLSelectElement>('zeit');
+    const sort = el<HTMLSelectElement>('sort');
+    const karten = el('karten');
+    const zweispaltig = el('zweispaltig');
+    const leiste = el('leiste');
+    const wahl = el<HTMLSelectElement>('wahl');
+    const stand = el('stand');
+    const weiter = el<HTMLAnchorElement>('weitersuchen');
+    const knoepfe = [...leiste.querySelectorAll<HTMLButtonElement>('button')];
+    const inhalte = [...zweispaltig.querySelectorAll<HTMLElement>('.reihe-inhalt')];
+    const rubrikKnoepfe = [...form.querySelectorAll<HTMLButtonElement>('[data-rubrik]')];
+    const ansichtKnoepfe = [...form.querySelectorAll<HTMLButtonElement>('[data-ansicht]')];
+
+    const zahl = (e: HTMLElement, name: string, sonst: number) => (e.dataset[name] ? Number(e.dataset[name]) : sonst);
+    // Die Reihenfolge der Seite ist „Nach Rubrik“; bei Gleichstand bleibt sie.
+    const FOLGEN: Record<string, (a: HTMLElement, b: HTMLElement) => number> = {
+      '': () => 0,
+      name: (a, b) => a.dataset.titel!.localeCompare(b.dataset.titel!, 'de'),
+      alt: (a, b) => zahl(a, 'von', 1e9) - zahl(b, 'von', 1e9),
+      neu: (a, b) => zahl(b, 'neu', 0) - zahl(a, 'neu', 0),
+      umfang: (a, b) => zahl(b, 'umfang', 0) - zahl(a, 'umfang', 0),
+    };
+
+    // Karten oder Seitenleiste gilt wie auf den Rubrikseiten.
+    const ANSICHT = 'reihenansicht';
+    const gemerkt = () => { try { return localStorage.getItem(ANSICHT); } catch { return null; } };
+
+    const p = new URLSearchParams(location.search);
+    suche.value = p.get('q') ?? '';
+    zeit.value = p.get('zeit') ?? '';
+    if (zeit.selectedIndex < 0) zeit.value = '';
+    sort.value = p.get('sort') ?? '';
+    if (sort.selectedIndex < 0) sort.value = '';
+    let rubrik = rubrikKnoepfe.some((k) => k.dataset.rubrik === p.get('rubrik')) ? p.get('rubrik')! : '';
+    let reihe = knoepfe.some((k) => k.dataset.slug === p.get('reihe')) ? p.get('reihe')! : '';
+    let ansicht = p.get('ansicht') ?? (reihe ? 'leiste' : gemerkt());
+    if (ansicht !== 'leiste') ansicht = 'karten';
+
+    function zeigen() {
+      const q = suche.value.trim().toLowerCase();
+      const ordnung = [...knoepfe].sort(FOLGEN[sort.value]);
+      const slugs = ordnung.filter((k) => (!rubrik || k.dataset.rubrik === rubrik)
+        && (!zeit.value || k.dataset.zeiten!.split(' ').includes(zeit.value))
+        && (!q || k.dataset.suche!.includes(q))).map((k) => k.dataset.slug!);
+      const gewaehlt = slugs.includes(reihe) ? reihe : slugs[0];
+
+      for (const k of ordnung) {
+        const slug = k.dataset.slug!;
+        const karte = karten.querySelector<HTMLElement>(`[data-slug="${slug}"]`)!;
+        const option = wahl.querySelector<HTMLOptionElement>(`[value="${slug}"]`)!;
+        karte.hidden = k.hidden = option.hidden = option.disabled = !slugs.includes(slug);
+        k.setAttribute('aria-pressed', String(slug === gewaehlt));
+        karten.append(karte);
+        leiste.append(k);
+        wahl.append(option);
+      }
+      wahl.value = gewaehlt ?? '';
+      for (const s of inhalte) s.hidden = s.dataset.slug !== gewaehlt;
+      karten.hidden = ansicht !== 'karten' || !slugs.length;
+      zweispaltig.hidden = ansicht !== 'leiste' || !slugs.length;
+      stand.textContent = slugs.length ? `${slugs.length} von ${knoepfe.length} Reihen und Biografien` : 'Keine Reihe passt.';
+      weiter.hidden = !q;
+      weiter.textContent = `„${suche.value.trim()}“ in allen Artikeln suchen →`;
+      weiter.href = `/artikel/?q=${encodeURIComponent(suche.value.trim())}`;
+      for (const k of rubrikKnoepfe) k.setAttribute('aria-pressed', String(k.dataset.rubrik === rubrik));
+      for (const k of ansichtKnoepfe) k.setAttribute('aria-pressed', String(k.dataset.ansicht === ansicht));
+    }
+
+    /** Die Wahl steht in der Adresse: Zurück-Knopf und geteilte Links behalten sie. */
+    function merken() {
+      const p = new URLSearchParams();
+      for (const [name, wert] of [['q', suche.value], ['rubrik', rubrik], ['zeit', zeit.value], ['sort', sort.value], ['ansicht', ansicht], ['reihe', ansicht === 'leiste' ? reihe : '']]) if (wert) p.set(name, wert);
+      history.replaceState(history.state, '', `${location.pathname}?${p}${location.hash}`);
+      zeigen();
+    }
+
+    // Die Eingabetaste führt wie bisher zur Suche über alle Artikel (action des Formulars).
+    form.addEventListener('input', merken);
+    for (const k of rubrikKnoepfe) k.addEventListener('click', () => { rubrik = k.dataset.rubrik!; merken(); });
+    for (const k of ansichtKnoepfe) k.addEventListener('click', () => {
+      ansicht = k.dataset.ansicht!;
+      try { localStorage.setItem(ANSICHT, ansicht); } catch { /* ohne Speicher gilt die Wahl nur für diese Seite */ }
+      merken();
+    });
+    for (const k of knoepfe) k.addEventListener('click', () => { reihe = k.dataset.slug!; merken(); });
+    wahl.addEventListener('change', () => { reihe = wahl.value; merken(); });
+    for (const e of form.querySelectorAll<HTMLElement>('.mitskript')) e.hidden = false;
+    zeigen();
   </script>
 </Base>

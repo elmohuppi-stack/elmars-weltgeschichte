@@ -2,16 +2,13 @@
 import '@fontsource-variable/archivo/wdth.css';
 import '@fontsource-variable/literata/opsz.css';
 import '../styles/global.css';
-import { RUBRIKEN, reiheLink } from '../lib/religionen';
-import { BIOGRAFIEN } from '../lib/biografien';
+import Themenmenue from '../komponenten/Themenmenue.astro';
 interface Props { title?: string; description?: string; epoche?: string; reiter?: 'zeit' | 'fragen' }
 const { title, epoche, reiter, description = 'Erzählerische Essays über Menschheitsgeschichte, Ideen und historische Deutungen.' } = Astro.props;
 const pfad = Astro.url.pathname;
 const aktuell = (href: string) => (pfad.startsWith(href) ? 'page' : undefined);
 // Die Artikelliste liegt auch unter /artikel/; ein einzelner Artikel zählt nicht dazu.
 const aufListe = pfad === '/artikel/' || pfad === '/artikel' ? 'page' : undefined;
-const themen = Object.values(RUBRIKEN);
-const inThemen = [...themen.map((r) => `/${r.slug}/`), '/biografien/'].some((w) => pfad.startsWith(w));
 ---
 <!doctype html>
 <html lang="de">
@@ -36,21 +33,7 @@ const inThemen = [...themen.map((r) => `/${r.slug}/`), '/biografien/'].some((w) 
     <header class="kopf">
       <a class="name" href="/" aria-label="History: zur Startseite">History</a>
       <nav aria-label="Hauptmenü">
-        <details class="themenmenue">
-          <summary class="punkt" data-aktiv={inThemen ? '' : undefined}>Themen</summary>
-          <div class="themenfeld">
-            {themen.map((r) => (
-              <section data-farbe={r.farbe}>
-                <a class="rubrik" href={`/${r.slug}/`} aria-current={aktuell(`/${r.slug}/`)}>{r.titel}</a>
-                <ul>{[...r.reihen].sort((x, y) => x.titel.localeCompare(y.titel, 'de')).map((x) => <li><a href={reiheLink(x)}>{x.titel}</a></li>)}</ul>
-              </section>
-            ))}
-            <section data-farbe="rosa">
-              <a class="rubrik" href="/biografien/" aria-current={aktuell('/biografien/')}>Biografien</a>
-              <ul><li><a href="/biografien/">{BIOGRAFIEN.length} Menschen</a></li></ul>
-            </section>
-          </div>
-        </details>
+        <Themenmenue />
         <a class="punkt" href="/artikel/" aria-current={aufListe}>Alle Artikel</a>
         <a class="punkt" href="/fragen/" aria-current={aktuell('/fragen/')}>Fragen</a>
       </nav>
@@ -95,16 +78,6 @@ const inThemen = [...themen.map((r) => `/${r.slug}/`), '/biografien/'].some((w) 
       addEventListener('pageshow', () => zeigen());
       addEventListener('storage', () => zeigen());
       zeigen();
-
-      // Das Themenfeld schließt beim Klick daneben, mit Esc und beim Zurückblättern.
-      const themen = document.querySelector<HTMLDetailsElement>('.themenmenue')!;
-      addEventListener('click', (e) => { if (!themen.contains(e.target as Node)) themen.open = false; });
-      addEventListener('keydown', (e) => {
-        if (e.key !== 'Escape' || !themen.open) return;
-        themen.open = false;
-        themen.querySelector('summary')!.focus();
-      });
-      addEventListener('pageshow', () => { themen.open = false; });
     </script>
   </body>
 </html>

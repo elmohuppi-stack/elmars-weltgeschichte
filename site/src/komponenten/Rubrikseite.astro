@@ -3,9 +3,9 @@ import { Marked } from 'marked';
 import Base from '../layouts/Base.astro';
 import Wirkung from './Wirkung.astro';
 import Teileliste from './Teileliste.astro';
-import { RUBRIKEN, reiheLink, teile, teilstaende, type Reihe, type Teil } from '../lib/religionen';
-import { alleFamilien, artikelLink } from '../lib/artikel';
-import { lesetext } from '../lib/text';
+import { RUBRIKEN, reiheLink, teilstaende } from '../lib/religionen';
+import { reihenangaben } from '../lib/reihenangaben';
+import { alleFamilien } from '../lib/artikel';
 import '../styles/religionen.css';
 
 interface Props { rubrik: keyof typeof RUBRIKEN; beschreibung: string; einleitung: string; spaeter?: { titel: string; text: string }[] }
@@ -13,42 +13,9 @@ const { rubrik, beschreibung, einleitung, spaeter = [] } = Astro.props;
 const R = RUBRIKEN[rubrik];
 
 const stand = await teilstaende();
-const heute = new Date().getFullYear();
-
-/** Jahre aus der Zeitangabe der Reihe, falls der Artikel (noch) keine nennt. */
-function jahre(zeit: string): number[] {
-  const teil = zeit.split('v. Chr.');
-  const zahlen = (s: string) => (s.match(/\d+/g) ?? []).map(Number);
-  const j = teil.flatMap((s, i) => zahlen(s).map((n) => (i < teil.length - 1 ? -n : n)));
-  if (zeit.includes('heute')) j.push(heute);
-  return j;
-}
-
-function angaben(t: Teil) {
-  const s = stand.get(t.topic)!;
-  const haupt = s.lang ?? s.kurz;
-  const j = jahre(t.zeit);
-  return {
-    fassungen: ([['Kurz', s.kurz], ['Lang', s.lang]] as const).flatMap(([name, a]) => (a ? [{ name, link: artikelLink(a), minuten: lesetext(a).minuten }] : [])),
-    link: s.link && haupt ? artikelLink(haupt) : undefined,
-    erschienen: !!haupt,
-    von: haupt?.data.von ?? j[0],
-    bis: haupt?.data.bis ?? j.at(-1),
-    neu: haupt?.data.erschienen?.getTime() ?? 0,
-  };
-}
-
-function reihenangaben(r: Reihe) {
-  const liste = teile(r).map((t, i) => ({ ...t, ...angaben(t), nr: i + 1 }));
-  const da = liste.filter((t) => t.erschienen).length;
-  return {
-    r, teile: liste, neu: Math.max(...liste.map((t) => t.neu)),
-    umfang: da === liste.length ? `${da} Teile` : `${liste.length} Teile · ${da} erschienen`,
-  };
-}
 
 // Vorgabe ist A–Z, damit die Reihen auch ohne Skript geordnet stehen.
-const reihen = R.reihen.map(reihenangaben).sort((a, b) => a.r.titel.localeCompare(b.r.titel, 'de'));
+const reihen = R.reihen.map((x) => reihenangaben(x, stand)).sort((a, b) => a.r.titel.localeCompare(b.r.titel, 'de'));
 const mehrere = reihen.length > 1;
 const regionen = [...new Set(reihen.flatMap((x) => x.r.region ?? []))].sort((a, b) => a.localeCompare(b, 'de'));
 

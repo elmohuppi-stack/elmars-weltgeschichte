@@ -131,7 +131,7 @@ Das Leben einzelner Menschen unter `/biografien/`, mit denselben Filtern wie die
 
 ### Startseite, Alle Artikel, Zeitachse, Fragen
 
-Die Startseite (`/`) zeigt alle Rubriken. „Alle Artikel“ (`/artikel/`) zeigt jeden Artikel als Karte, Liste oder Zeitstrahl, filterbar nach `themen`, Epoche (berechnet aus `von`/`bis`, dazu die Querschnitte aus `content/querschnitt/`), `region` und `art`; `?epoche=`, `?region=`, `?thema=` und `?q=` wählen beim Aufruf vor. Zeitachse (`/zeitachse/`) und Fragen (`/fragen/`) entstehen ebenfalls aus den Metadaten. Damit ein Artikel dort gut erscheint:
+Die Startseite (`/`) zeigt oben den Zeitband-Block zu „Alle Artikel“, darunter alle Reihen und Biografien als Karten oder mit Seitenleiste, filterbar nach Rubrik, Zeit und Suchwort, mit Sortierung; `?rubrik=`, `?zeit=`, `?sort=`, `?ansicht=` und `?reihe=` halten die Wahl. „Alle Artikel“ (`/artikel/`) zeigt jeden Artikel als Karte, Liste oder Zeitstrahl, filterbar nach `themen`, Epoche (berechnet aus `von`/`bis`, dazu die Querschnitte aus `content/querschnitt/`), `region` und `art`; `?epoche=`, `?region=`, `?thema=` und `?q=` wählen beim Aufruf vor. Zeitachse (`/zeitachse/`) und Fragen (`/fragen/`) entstehen ebenfalls aus den Metadaten. Damit ein Artikel dort gut erscheint:
 
 ```yaml
 erschienen: 2026-12-25T10:21:22+01:00
@@ -245,4 +245,4 @@ Danach auf dem Mac zuerst `git pull` ausführen.
 
 ### Menü und alte Adressen
 
-`/zeit-und-raum/` und `/epoche/…/` leiten auf „Alle Artikel“ weiter. Oben stehen Themen (alle Rubriken), Alle Artikel und Fragen; Qualität steht in der Fußzeile.
+`/zeit-und-raum/` und `/epoche/…/` leiten auf „Alle Artikel“ weiter. Oben stehen Themen (links die Rubriken, rechts die Reihen oder Menschen der gewählten), Alle Artikel und Fragen; Menü und Startseite entstehen aus `RUBRIKEN` und `BIOGRAFIEN`, neue Reihen erscheinen von selbst. Qualität steht in der Fußzeile.

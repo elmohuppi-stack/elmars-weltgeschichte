@@ -57,10 +57,18 @@ ul, ol { padding: 0; list-style: none; margin: 0; }
 .themenmenue > summary::-webkit-details-marker { display: none; }
 .themenmenue > summary::after { content: "▾"; font-size: .8rem; }
 .themenmenue[open] > summary::after { content: "▴"; }
-.themenfeld { position: absolute; left: 0; right: 0; top: 100%; max-height: min(34rem, calc(100vh - 8rem)); overflow-y: auto; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.2rem; padding: 1.2rem clamp(1.1rem, 4vw, 2.5rem) 1.5rem; background: var(--grund); border-bottom: 1px solid var(--linie); box-shadow: 0 12px 24px rgb(0 0 0 / .25); }
-.themenfeld .rubrik { display: block; font-weight: 750; font-stretch: 85%; font-size: 1.15rem; text-decoration: none; border-top: 4px solid var(--hell); padding: .35rem 0; margin-bottom: .2rem; }
-.themenfeld li a { display: block; padding: .22rem 0; text-decoration: none; color: var(--leise); }
-.themenfeld a:hover { text-decoration: underline; color: var(--text); }
+.themenfeld { position: absolute; left: 0; right: 0; top: 100%; max-height: min(36rem, calc(100vh - 8rem)); overflow-y: auto; display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 2.5rem; align-items: start; padding: 1.2rem clamp(1.1rem, 4vw, 2.5rem) 1.5rem; background: var(--grund); border-bottom: 1px solid var(--linie); box-shadow: 0 12px 24px rgb(0 0 0 / .25); }
+/* Links die Rubriken, rechts die Reihen der gewählten: wächst nach unten, nicht in die Breite. */
+.themenrubriken a { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; padding: .5rem .7rem; border-left: 4px solid var(--hell); border-radius: 0 6px 6px 0; text-decoration: none; font-weight: 750; font-stretch: 85%; font-size: 1.15rem; }
+.themenrubriken small { font: 400 .8rem/1.5 var(--schau); color: var(--leise); }
+.themenrubriken a:hover, .themenrubriken a[data-offen] { background: color-mix(in srgb, var(--leise) 14%, transparent); }
+.themenrubriken a[data-offen] { border-left-width: 10px; }
+.themeninhalt ul { columns: 13rem; column-gap: 1.5rem; }
+.themeninhalt li { break-inside: avoid; }
+.themeninhalt li a { display: block; padding: .35rem 0; text-decoration: none; border-bottom: 1px solid var(--linie); }
+.themeninhalt li small { display: block; color: var(--leise); font-size: .83rem; line-height: 1.35; }
+.themeninhalt li a:hover span { text-decoration: underline; }
+.themeninhalt p { margin: 0 0 .5rem; font-weight: 700; }
 .werkzeuge { display: flex; gap: .25rem; margin-left: auto; }
 .werkzeug { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; color: inherit; background: none; border: 0; border-radius: 8px; cursor: pointer; }
 .werkzeug svg { width: 1.45rem; height: 1.45rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
@@ -187,12 +195,17 @@ input[type=search] { width: 100%; }
 .alphabet.gefiltert h3 { display: none; }
 mark { background: none; color: inherit; font-weight: 700; }
 
-@media (min-width: 52.01rem) and (max-width: 68rem) { .themenfeld { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 52rem) {
   /* Schmal: Das Menü rückt in eine zweite Zeile unter Name und Werkzeuge. */
   .kopf nav { order: 3; width: 100%; justify-content: space-between; }
   .punkt { padding-inline: .6rem; }
-  .themenfeld { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; max-height: calc(100vh - 10rem); }
+  .themenfeld { grid-template-columns: minmax(0, 1fr); gap: 1rem; max-height: calc(100vh - 10rem); }
+  .themenrubriken { display: flex; flex-wrap: wrap; gap: .35rem; }
+  .themenrubriken a { font-size: 1rem; padding: .35rem .6rem; border: 1px solid var(--linie); border-left: 4px solid var(--hell); border-radius: 6px; }
+  .themenrubriken a[data-offen] { border-left-width: 4px; border-color: var(--hell); }
+  .themenrubriken small { display: none; }
+  .themeninhalt ul { columns: 2; }
+  .themeninhalt li small { display: none; }
   .lesen { grid-template-columns: minmax(0, 1fr); }
   aside, .mit-leiste aside { position: static; max-height: none; padding: 1rem 0; }
   /* Schmal gibt es keine Seitenleiste: flacher Streifen am unteren Rand */

@@ -1,0 +1,77 @@
+---
+// Menü „Themen“: links die Rubriken, rechts die Einträge der gewählten.
+// Neue Reihen und Rubriken erscheinen von selbst, die Liste wächst nach unten.
+import { RUBRIKEN, reiheLink } from '../lib/religionen';
+import { BIOGRAFIEN } from '../lib/biografien';
+
+const pfad = Astro.url.pathname;
+const az = (a: { titel: string }, b: { titel: string }) => a.titel.localeCompare(b.titel, 'de');
+const themen = [
+  ...Object.values(RUBRIKEN).map((r) => ({
+    slug: r.slug, titel: r.titel, farbe: r.farbe,
+    eintraege: [...r.reihen].sort(az).map((x) => ({ titel: x.titel, text: x.leittitel as string | undefined, href: reiheLink(x) })),
+  })),
+  {
+    slug: 'biografien', titel: 'Biografien', farbe: 'rosa',
+    eintraege: [...BIOGRAFIEN].sort((a, b) => a.ordnen.localeCompare(b.ordnen, 'de'))
+      .map((b) => ({ titel: b.name, text: undefined, href: `/biografien/?person=${b.topic}` })),
+  },
+];
+const hier = themen.find((t) => pfad.startsWith(`/${t.slug}/`));
+const offen = hier ?? themen[0];
+---
+<details class="themenmenue">
+  <summary class="punkt" data-aktiv={hier ? '' : undefined}>Themen</summary>
+  <div class="themenfeld">
+    <ul class="themenrubriken">
+      {themen.map((t) => (
+        <li data-farbe={t.farbe}>
+          <a href={`/${t.slug}/`} data-rubrik={t.slug} data-offen={t === offen ? '' : undefined} aria-controls={`menue-${t.slug}`} aria-expanded={String(t === offen)} aria-current={t === hier ? 'page' : undefined}>
+            {t.titel} <small>{t.eintraege.length}</small>
+          </a>
+        </li>
+      ))}
+    </ul>
+    {themen.map((t) => (
+      <div class="themeninhalt" id={`menue-${t.slug}`} hidden={t !== offen}>
+        <p><a href={`/${t.slug}/`}>{t.titel}: Übersicht →</a></p>
+        <ul>{t.eintraege.map((e) => <li><a href={e.href}><span>{e.titel}</span>{e.text && <small>{e.text}</small>}</a></li>)}</ul>
+      </div>
+    ))}
+  </div>
+</details>
+
+<script>
+  const menue = document.querySelector<HTMLDetailsElement>('.themenmenue')!;
+  const rubriken = [...menue.querySelectorAll<HTMLAnchorElement>('[data-rubrik]')];
+
+  function waehlen(k: HTMLAnchorElement) {
+    for (const x of rubriken) {
+      const an = x === k;
+      x.toggleAttribute('data-offen', an);
+      x.setAttribute('aria-expanded', String(an));
+      document.getElementById(x.getAttribute('aria-controls')!)!.hidden = !an;
+    }
+  }
+  // Ein Klick zeigt die Einträge; die Rubrikseite selbst steht darüber als „Übersicht“.
+  // Mit der Maus genügt Verweilen; die Verzögerung schont den schrägen Weg nach rechts.
+  let warten: number | undefined;
+  for (const k of rubriken) {
+    k.addEventListener('click', (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      waehlen(k);
+    });
+    k.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') warten = window.setTimeout(() => waehlen(k), 120); });
+    k.addEventListener('pointerleave', () => clearTimeout(warten));
+  }
+
+  // Das Themenfeld schließt beim Klick daneben, mit Esc und beim Zurückblättern.
+  addEventListener('click', (e) => { if (!menue.contains(e.target as Node)) menue.open = false; });
+  addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || !menue.open) return;
+    menue.open = false;
+    menue.querySelector('summary')!.focus();
+  });
+  addEventListener('pageshow', () => { menue.open = false; });
+</script>
