@@ -10,6 +10,7 @@
 | Schritt | Datum | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | 0 | 2 | 3 | 11 | 3 |
+| Prüfung 2 | 2026-12-29 | 0 | 3 | 4 | 7 neu | 2 |
 
 **Abnahme:** offen
 
@@ -82,3 +83,54 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29)
+
+Sparprüfung der erweiterten Fassung (lang und kurz), Websuche ja, ohne Skripte und Build.
+
+**Alte Befunde:** B01, B02 bestätigt. B03, B04, B05 offen (leicht).
+
+### Neu geprüft
+
+| Nr. | Behauptung | Quelle | Ergebnis | Befund |
+|---|---|---|---|---|
+| A12 | Zimri-Lim, Eishaus, Tafel um 1780 v. Chr. | https://en.wikipedia.org/wiki/Ice_house_(building) | bestätigt | – |
+| A13 | Rom, 3. Jahrhundert: Schneeläden | ebd.; Suchauszüge nennen Schneehandel schon bei Seneca (1. Jh.), Text nicht gelesen | bestätigt | B09 |
+| A14 | Stroh/Sägemehl, hält bis zum nächsten Winter | ebd. | bestätigt | – |
+| A15 | 19. Jh.: Eis als Handelsware | https://en.wikipedia.org/wiki/Ice_trade (erste 100.000 Zeichen) | bestätigt | – |
+| A16 | Eis „vor allem für die Wohlhabenden“ | ebd.: in den USA ab den 1820ern weit über die Elite hinaus | ungenau | B07 |
+| A17 | Neue Quellenlinks erreichbar | Ice house, Food preservation, Vorratshaltung | bestätigt | – |
+| A18 | Kurzfassung: Anker #kapitel-1 und #kapitel-4 | site/src/lib/text.ts, Kapitelfolge | bestätigt | – |
+
+### Befunde
+
+**B06** · Fehler · mittel · Sprache
+- **Stelle:** Eis im Sommer: „Kälte hielt auch ohne Maschine.“
+- **Problem:** verunglückter Satz, „hielt“ hat keinen Sinn.
+- **Vorschlag:** → „Kühlen ließ sich auch ohne Maschine.“
+- **Status:** offen
+
+**B07** · Fehler · mittel · Deutung
+- **Stelle:** Eis im Sommer: „Zum Vorrat gehörte es vor allem für die Wohlhabenden, die sich Keller und Eis leisten konnten.“
+- **Problem:** gilt nicht für das gerade genannte 19. Jahrhundert in Nordamerika; Keller hatten auch Arme (vgl. Einstieg).
+- **Beleg:** A16
+- **Vorschlag:** → „Lange war Eis ein Luxus; erst im 19. Jahrhundert kam es, vor allem in den Städten der USA, in viele Haushalte.“
+- **Status:** offen
+
+**B08** · Fehler · mittel · Form
+- **Stelle:** Quellenverzeichnis: „Granary“ steht zweimal.
+- **Vorschlag:** → „- [Nicolas Appert](https://en.wikipedia.org/wiki/Nicolas_Appert), englische Wikipedia.“
+- **Status:** offen
+
+**B09** · Feinschliff · leicht · Inhalt
+- **Stelle:** „In Rom verkaufte man im 3. Jahrhundert Schnee“
+- **Vorschlag:** → „In Rom verkaufte man spätestens im 3. Jahrhundert Schnee“
+- **Status:** offen
+
+### Urteil
+
+Nicht abgenommen, solange B06 bis B08 offen sind. Die Kurzfassung hat keinen schweren oder mittleren Befund.
+
+## Überarbeitung 2 (2026-12-29)
+
+Schwere und mittlere Befunde eingearbeitet. Keine erneute Prüfung.

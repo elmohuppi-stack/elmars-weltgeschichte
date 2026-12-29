@@ -38,7 +38,7 @@ Um 1800 kam ein neuer Weg. Der Franzose Nicolas Appert erhitzte Speisen in versc
 
 Missernten, Krieg und hohe Preise zehrten den Vorrat auf. Dann aß man das Saatgut und das Unübliche, borgte, bettelte oder zog fort. Oft fehlte weniger die Nahrung als das Geld, sie zu kaufen. Heute haben Kühlschrank und Supermarkt den Vorratskeller ersetzt, und wir hängen dafür an Strom und Handel. Der Hunger ist nicht verschwunden.
 
-Wie die ersten Speicher aussahen, erzählt [das Kapitel über den Speicher](/artikel/alltag-vorrat/#kapitel-1), wie die Konserve entstand [das Kapitel über Flasche und Dose](/artikel/alltag-vorrat/#kapitel-3), und alles [die lange Fassung](/artikel/alltag-vorrat/).
+Wie die ersten Speicher aussahen, erzählt [das Kapitel über den Speicher](/artikel/alltag-vorrat/#kapitel-1), wie die Konserve entstand [das Kapitel über Flasche und Dose](/artikel/alltag-vorrat/#kapitel-4), und alles [die lange Fassung](/artikel/alltag-vorrat/).
 
 # Quellen und weiterführende Literatur
 

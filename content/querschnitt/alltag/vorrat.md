@@ -33,6 +33,9 @@ fragen:
   - frage: "Ist Vorratshaltung heute noch nötig?"
     abschnitt: "Vom Keller zum Kühlschrank"
     antwort: "Im Alltag kaum noch für den Winter, Hunger aber bleibt ein Problem vieler Menschen."
+  - frage: "Wie kühlte man ohne Kühlschrank?"
+    abschnitt: "Eis im Sommer"
+    antwort: "Mit Eis und Schnee, die man im Winter in Gruben und Eishäusern lagerte."
 stationen:
   - jahr: -9500
     wann: "um 9500 v. Chr."
@@ -89,6 +92,10 @@ Ohne Kühlung war die Küche eine Werkstatt. Im Herbst wurde geschlachtet, gesal
 
 ![Gemälde: eine Frau steckt Geflügel auf einen Spieß, ein junger Mann mit Eierkorb steht daneben, auf dem Tisch liegen Fleisch und Wild.](/bilder/alltag-vorrat-kueche.jpg "Peter Wtewael, Küchenszene, 1620er Jahre. Solche Fülle zeigt eher Wunsch und Wohlstand als den Alltag der meisten. | Bild: The Metropolitan Museum of Art, [Sammlung online](https://www.metmuseum.org/art/collection/search/437956), CC0.")
 
+## Eis im Sommer
+
+Kühlen ließ sich auch ohne Maschine. Man sammelte im Winter Eis und Schnee und lagerte sie in Gruben oder Eishäusern, dick mit Stroh oder Sägemehl eingepackt, sodass sie bis zum nächsten Winter halten konnten. Eine Keilschrifttafel aus der Zeit um 1780 vor Christus berichtet, dass König Zimri-Lim von Mari ein Eishaus bauen ließ. In Rom verkaufte man im 3. Jahrhundert Schnee aus den Bergen in eigenen Läden. In Europa und Nordamerika wurde Eis im 19. Jahrhundert zur Handelsware, die man von zugefrorenen Seen schnitt. Lange war Eis ein Luxus; erst im 19. Jahrhundert kam es, vor allem in den Städten der USA, in viele Haushalte.
+
 ## Flasche und Dose
 
 Ende des 18. Jahrhunderts schrieb Frankreich einen Preis für ein neues Konservierungsverfahren aus. Der Koch und Konditor Nicolas Appert füllte Speisen in Glasflaschen, verschloss sie und erhitzte sie im Wasser. 1810 bekam er 12.000 Francs, damit er sein Verfahren veröffentlichte. Warum es wirkte, wusste noch niemand; Pasteur erklärte es erst Jahre später. Bald kamen Blechdosen dazu, die für Heer und Marine wertvoll waren.
@@ -109,8 +116,12 @@ Hunger aber ist nicht verschwunden. Viele Menschen auf der Welt haben heute noch
 
 # Quellen und weiterführende Literatur
 
+- [Ice trade](https://en.wikipedia.org/wiki/Ice_trade), Wikipedia.
+- [Ice house (building)](https://en.wikipedia.org/wiki/Ice_house_(building)), Wikipedia.
+- [Food preservation](https://en.wikipedia.org/wiki/Food_preservation), Wikipedia.
+- [Granary](https://en.wikipedia.org/wiki/Granary), Wikipedia.
 - [Vorratshaltung](https://de.wikipedia.org/wiki/Vorratshaltung), [Einkochen](https://de.wikipedia.org/wiki/Einkochen), deutsche Wikipedia.
-- [Granary](https://en.wikipedia.org/wiki/Granary), [Nicolas Appert](https://en.wikipedia.org/wiki/Nicolas_Appert), englische Wikipedia.
+- [Nicolas Appert](https://en.wikipedia.org/wiki/Nicolas_Appert), englische Wikipedia.
 
 # Prüfpunkte
 
