@@ -426,6 +426,26 @@ export const KULTUREN: Reihe[] = [
 
 export const UMBRUECHE: Reihe[] = [
   {
+    slug: 'was-wirklich-geschah', titel: 'Was wirklich geschah?', leittitel: 'Wie wir die Vergangenheit kennen und erzählen',
+    wirkungTitel: 'Die Ereignisse zum Nachlesen',
+    text: 'Jede Erzählung wählt aus und deutet. Was können wir dann über die Vergangenheit wissen, und wann ist eine Darstellung einfach falsch?',
+    bild: '/bilder/papst-schenkung.jpg',
+    zeit: 'Antike bis heute', von: -440,
+    gruppen: [
+      { titel: 'Stimmen und Spuren', teile: [
+        { topic: 'eine-nacht-viele-geschichten', titel: 'Die Nacht, die jeder anders erzählt', zeit: '1989', text: 'Der 9. November in Berlin, Moskau, Washington und Warschau.' },
+        { topic: 'woher-wir-das-wissen', titel: 'Woher wir das wissen', zeit: 'Antike bis heute', text: 'Eine gefälschte Schenkung und das Handwerk, Quellen zu prüfen.' },
+        { topic: '1492-wessen-stimme', titel: '1492, wenn eine Seite schweigt', zeit: '1492 – heute', text: 'Was lässt sich sagen, wenn fast nur eine Seite geschrieben hat?' },
+      ] },
+      { titel: 'Macht, Grenze und Antwort', teile: [
+        { topic: 'wer-schreibt-geschichte', titel: 'Wer schreibt die Geschichte?', zeit: '1861 – heute', text: 'Der amerikanische Bürgerkrieg und die Erinnerung der Verlierer.' },
+        { topic: 'deutung-und-faelschung', titel: 'Wo die Deutung endet', zeit: '1983 – 2000', text: 'Ein Prozess in London und der Unterschied zwischen Sicht und Fälschung.' },
+        { topic: 'objektive-geschichte', titel: 'Gibt es eine objektive Geschichte?', zeit: '1824 – heute', text: 'Historikerstreit, Nietzsche, Carr und das Veto der Quellen.' },
+      ] },
+    ],
+    wirkung: ['demokratie-1989', 'amerikanischer-buergerkrieg', 'westfahrt', 'die-idee-vom-untergang'],
+  },
+  {
     slug: 'zivilisationen', titel: 'Gehen Zivilisationen unter?', leittitel: 'Eine alte Idee auf dem Prüfstand',
     wirkungTitel: 'Die Fälle zum Nachlesen',
     text: 'Folgen Reiche und Kulturen wiederkehrenden Mustern, und was folgt daraus für unsere Gegenwart?',
