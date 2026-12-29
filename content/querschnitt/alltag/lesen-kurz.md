@@ -10,7 +10,7 @@ themen: ["Technik & Wissen", "Arbeit & Alltag"]
 art: "Längsschnitt"
 region: ["Europa", "Welt"]
 von: -3300
-bis: 1919
+bis: 2024
 farbe: "rot"
 zeit: "Antike bis heute"
 created: "2026-12-29"
@@ -30,9 +30,9 @@ Die sumerische Keilschrift entstand um 3300 v. Chr. Schreiben war Arbeit für Fa
 
 ## Druck und Schule
 
-In Ostasien druckte man früh, etwa 868 ein Diamant-Sutra. Um 1440 entwickelte Gutenberg den Druck mit beweglichen Lettern in Europa. Die Reformatoren wollten, dass Christen die Bibel selbst lesen. 1592 führte Pfalz-Zweibrücken eine Schulpflicht für Mädchen und Jungen ein, Österreich folgte 1774, ganz Deutschland mit der Verfassung von 1919. Ob alle wirklich kamen, war eine andere Frage, zumal in der Erntezeit. Weltweit können bis heute Hunderte Millionen Erwachsene nicht lesen.
+In Ostasien druckte man früh, etwa 868 ein Diamant-Sutra. Um 1440 entwickelte Gutenberg den Druck mit beweglichen Lettern in Europa. Die Reformatoren wollten, dass Christen die Bibel selbst lesen. 1592 führte Pfalz-Zweibrücken eine Schulpflicht für Mädchen und Jungen ein, Österreich folgte 1774, ganz Deutschland mit der Verfassung von 1919. Ob alle wirklich kamen, war eine andere Frage, zumal in der Erntezeit. In anderen Ländern gab es Schulen auch ohne Pflicht, etwa die Koranschulen oder die japanischen Terakoya. Manchen wurde das Lesen dagegen verboten: In Teilen der USA durfte man Versklavte nicht unterrichten. Weltweit können bis heute Hunderte Millionen Erwachsene nicht lesen.
 
-Mehr über Schreiber erzählt [das Kapitel über die Anfänge](/artikel/alltag-lesen/#kapitel-1), über die Schule [das Kapitel über die Schulpflicht](/artikel/alltag-lesen/#kapitel-3), und alles [die lange Fassung](/artikel/alltag-lesen/).
+Mehr über Schreiber erzählt [das Kapitel über die Anfänge](/artikel/alltag-lesen/#kapitel-1), über die Schule [das Kapitel über die Schulpflicht](/artikel/alltag-lesen/#kapitel-7), und alles [die lange Fassung](/artikel/alltag-lesen/).
 
 # Quellen und weiterführende Literatur
 

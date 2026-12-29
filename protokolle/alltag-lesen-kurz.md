@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | nicht gemessen | 0 | 1 | 2 | 8 | 2 |
+| Prüfung 2 | 2026-12-29 | 212 | 0 | 0 | 2 | 3 | 0 |
 
 **Abnahme:** offen
 
@@ -67,3 +68,8 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29)
+
+Ganz gelesen, Diff und lange Fassung verglichen. Die Skriptmeldungen zu `fragen`, `stationen` und Quellenzahl betreffen die Kurzform und sind kein Befund. Build nicht gelaufen. B01: bestätigt. B02 und B03: nicht behoben (leicht). Neu geprüft und bestätigt: Koranschulen (https://en.wikipedia.org/wiki/Kuttab), Terakoya (https://en.wikipedia.org/wiki/Terakoya), Verbot in Teilen der USA (https://en.wikipedia.org/wiki/Anti-literacy_laws_in_the_United_States). Kapitelanker stimmen. Keine neuen schweren oder mittleren Befunde. Abnahme: inhaltlich ja, Build noch offen.
+
