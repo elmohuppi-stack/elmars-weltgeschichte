@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | nicht gemessen | 0 | 2 | 1 | 12 | 2 |
+| Prüfung 2 | 2026-12-29 | 1081 | 0 | 6 | 3 | 12 | 3 |
 
 **Abnahme:** offen
 
@@ -71,3 +72,75 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29)
+
+Websuche: ja. Ganz gelesen: ja, lang (rund 1080 Wörter, 7 Kapitel) und kurz. Geprüft vor allem die neuen Kapitel und Absätze. Kein Build. `pruefe.py` gelaufen, Sprechprobe nicht. Mehrere englische Wikipedia-Seiten (Playing card, Mesoamerican ballgame, Cuju, Calcio, Doll, Children's Games) und das Met antworteten mit 429 und wurden dort nicht erneut abgerufen; ihre Links sind nicht als tot oder gültig nachgewiesen.
+
+Nachprüfung: B01 bestätigt, B02 bestätigt, B03 offen (leicht).
+
+### Behauptungen (neu)
+
+| Nr. | Behauptung | Quelle | Ergebnis | Befund |
+|---|---|---|---|---|
+| A13 | Senet: Totenbuch, unsichtbarer Gegner; Regeln unsicher; bis Römerzeit | en.wikipedia.org/wiki/Senet | bestätigt | – |
+| A14 | Ur: 4500 Jahre, Tontafel, alle Schichten, Kochi | en.wikipedia.org/wiki/Royal_Game_of_Ur | bestätigt | – |
+| A15 | Mancala: Sand, Ursprung offen | en.wikipedia.org/wiki/Mancala | bestätigt | – |
+| A16 | Go: über 2500 Jahre, eine der Künste | en.wikipedia.org/wiki/Go_(game) | bestätigt | – |
+| A17 | Chaturanga: 7. Jh., vier Waffengattungen, Vorfahr | en.wikipedia.org/wiki/Chaturanga | bestätigt | B04 (Verständnis) |
+| A18 | Spielkarten: Tang, 9. Jh. | parlettgames.uk/histocs/leafgame.html | umstritten, mit „vermutlich“ ausreichend | leicht |
+| A19 | Bruegel: 1560, mehr als 80 Spiele, Wien | khm.at/en/artworks/children-s-games-321 | bestätigt (83) | leicht: Museum sieht keinen moralisierenden Sinn |
+| A20 | Augustus, Lotterien ohne Steuer | en.wikipedia.org/wiki/Lottery | bestätigt | B07 |
+| A21 | Teddy: Jagd 1902, Michtom, Steiff | en.wikipedia.org/wiki/Teddy_bear | ungenau | B05 |
+| A22 | Sonneberg: Weltspielwarenstadt, Heimarbeit, Kinder | de.wikipedia.org/wiki/Sonneberg | bestätigt | B06 (Satz) |
+| A23 | Cuju: Militär, Hof, Luftball | editorial.fifamuseum.com/en/read/origins-cuju-in-china/ ; Tang-Datierung nur Suchauszug | bestätigt | – |
+| A24 | Mittelamerika 1650 v. Chr., 4 kg; Calcio 1530 | nur Suchauszug (429) | nicht prüfbar, keine Widersprüche | – |
+
+### Befunde
+
+**B04** · Schwäche · mittel · Sprache
+- **Stelle:** Spiele auf Reisen: „wo aus den Ratgebern Damen und aus den Elefanten Läufer wurden“
+- **Problem:** Die Ratgeber wurden nie eingeführt; die eben genannten vier Waffengattungen enthalten sie nicht.
+- **Vorschlag:** → „wo aus dem Ratgeber neben dem König die Dame wurde und aus dem Elefanten der Läufer“
+- **Status:** offen
+
+**B05** · Mangel · mittel · Inhalt
+- **Stelle:** Aus der Werkstatt: „weigerte sich … einen angebundenen Bären zu erschießen“
+- **Problem:** Der Leser hält den Bären für gerettet. Roosevelt ließ ihn töten.
+- **Beleg:** https://en.wikipedia.org/wiki/Teddy_bear
+- **Vorschlag:** nach dem Satz einfügen: „Getötet wurde das verletzte Tier auf seine Anweisung trotzdem.“
+- **Status:** offen
+
+**B06** · Fehler · mittel · Sprache
+- **Stelle:** ebd.: „auch die Kinder, für die das Spielzeug anderer bestimmt war“
+- **Problem:** Satz ergibt keinen Sinn.
+- **Vorschlag:** → „auch die Kinder, die so das Spielzeug für andere Kinder herstellten“
+- **Status:** offen
+
+**B07** · Fehler · mittel · Deutung
+- **Stelle:** Würfel und Verbote: „Aus Würfel und Spielbrett wurde auch ein Geschäft des Staates.“
+- **Problem:** Lotterien entstanden nicht aus Würfel und Spielbrett.
+- **Beleg:** https://en.wikipedia.org/wiki/Lottery
+- **Vorschlag:** → „Mit dem Glücksspiel machte der Staat auch selbst Geschäfte.“
+- **Status:** offen
+
+**B08** · Fehler · mittel · Form (kurz)
+- **Stelle:** spiele-kurz: „[das Kapitel über den Ball](/artikel/alltag-spiele/#kapitel-8)“
+- **Problem:** „Der Ball“ ist das siebte `##`-Kapitel; `#kapitel-8` führt zum Quellenverzeichnis.
+- **Beleg:** `site/src/lib/text.ts`, Zählung der Anker
+- **Vorschlag:** `#kapitel-8` → `#kapitel-7`
+- **Status:** offen
+
+**B09** · Fehler · mittel · Form
+- **Stelle:** Quellen und weiterführende Literatur
+- **Problem:** `pruefe.py` meldet FEHLER „weniger als 5 Einträge“, weil alle Quellen in zwei Listenpunkten stehen; das verhindert die Abnahme.
+- **Vorschlag:** je Quelle ein eigener Listenpunkt.
+- **Status:** offen
+
+### Urteil
+
+Keine schweren Befunde, keine Scheinbelege, kein Widerspruch zwischen alten und neuen Absätzen. `fragen` und `stationen` passen zum Text. Offen sind sechs mittlere Befunde (B04 bis B09).
+
+## Überarbeitung 2 (2026-12-29)
+
+Alle sechs mittleren Befunde eingearbeitet. Keine erneute Prüfung.

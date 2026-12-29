@@ -10,7 +10,7 @@ themen: ["Arbeit & Alltag", "Freiheit & Recht"]
 art: "Längsschnitt"
 region: ["Europa", "Welt"]
 von: -3000
-bis: 1900
+bis: 1902
 farbe: "rot"
 zeit: "Antike bis heute"
 created: "2026-12-29"
@@ -32,7 +32,7 @@ Die Ägypter spielten Senet, ein Brettspiel, das wohl schon um 3000 v. Chr. gesp
 
 In China spielte man ein fußballähnliches Spiel, in Florenz seit dem 15. Jahrhundert den rauen Calcio. Der moderne Fußball entstand im 19. Jahrhundert in Großbritannien, 1863 gab der englische Verband Regeln. Dann ging er um die Welt.
 
-Mehr über Senet erzählt [das Kapitel über die Grabfunde](/artikel/alltag-spiele/#kapitel-1), über den Fußball [das Kapitel über den Ball](/artikel/alltag-spiele/#kapitel-4), und alles [die lange Fassung](/artikel/alltag-spiele/).
+Mehr über Senet erzählt [das Kapitel über die Grabfunde](/artikel/alltag-spiele/#kapitel-1), über den Fußball [das Kapitel über den Ball](/artikel/alltag-spiele/#kapitel-7), und alles [die lange Fassung](/artikel/alltag-spiele/).
 
 # Quellen und weiterführende Literatur
 
