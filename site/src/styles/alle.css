@@ -37,16 +37,14 @@
 .kachel .angaben { padding-top: .2rem; }
 .strahl .spurkopf { justify-content: space-between; margin-top: .5rem; }
 
-.fknopf { display: none; }
+.filterbild:not(.offen) { display: none; }
 @media (max-width: 52rem) {
-  .fknopf { display: block; }
   .saeulen { gap: .2rem; }
   .saeulen span { font-size: .72rem; }
   .filterbild .saeulen button:last-child { margin-left: .5rem; }
   .saeulen button:last-child::before { left: -.4rem; }
   .filterbild .weltkacheln button { font-size: .8rem; }
   .filterbild { grid-template-columns: minmax(0, 1fr); padding: .8rem; }
-  .filterbild:not(.offen) { display: none; }
   .themenkacheln { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .themenkacheln span { font-size: .85rem; line-height: 1.2; }
   .filterbild .themenkacheln button { gap: .4rem; padding: .4rem .5rem; }

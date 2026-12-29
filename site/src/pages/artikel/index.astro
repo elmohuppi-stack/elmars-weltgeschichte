@@ -297,7 +297,7 @@ const daten = liste.map((e) => ({
       for (const t of $$('.zeittext')) t.hidden = !(wahl.epochen.size === 1 && wahl.epochen.has(t.dataset.zeit!));
 
       const marken = (Object.keys(wahl) as Gruppe[]).flatMap((g) => [...wahl[g]].map((w) => ({ g, w })));
-      // Am Handy klappen die grafischen Filter hinter einen Knopf; am großen Bildschirm stehen sie immer da.
+      // Die grafischen Filter klappen hinter einen Knopf; gewählte Filter bleiben darunter als Marken sichtbar.
       $('#filter').classList.toggle('offen', offen);
       $('#fknopf').textContent = `Filter${marken.length ? ` (${marken.length})` : ''} ${offen ? '▴' : '▾'}`;
       $('#fknopf').setAttribute('aria-expanded', String(offen));
