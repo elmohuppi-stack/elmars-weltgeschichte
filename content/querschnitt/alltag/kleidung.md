@@ -33,6 +33,9 @@ fragen:
   - frage: "Warum wurde die Jeans ein Zeichen?"
     abschnitt: "Jeder, wie er will?"
     antwort: "Jugendliche trugen sie in den 1950er Jahren als Protest, in der DDR gab es deshalb Schulverweise."
+  - frage: "Wie wurde Garn gemacht?"
+    abschnitt: "Spinnen ohne Ende"
+    antwort: "Mit der Spindel und später mit dem Spinnrad."
 stationen:
   - jahr: -221
     wann: "ab 221 v. Chr."
@@ -79,11 +82,17 @@ Eine Frau in Frankfurt zieht zum Kirchgang ihr bestes Tuch an. Ein Kaufmann prü
 
 Bis ins 19. Jahrhundert steckte in jedem Stoff viel Handarbeit: Flachs oder Wolle anbauen, spinnen, weben, färben, nähen. Ein gutes Stück war ein Vermögen. Man flickte es, wendete es, trennte es auf und nähte es neu. Kleider wurden vererbt, verpfändet, gestohlen. An Testamenten und Inventaren lässt sich ablesen, wie wenig viele besaßen. In [Laichingen](/artikel/alltag-laichingen/), einem Weberdorf auf der Schwäbischen Alb, trieben im 18. Jahrhundert gerade ärmere Familien auffällig viel Aufwand mit Kleidern, trotz herzoglicher Kleiderordnungen.
 
+## Spinnen ohne Ende
+
+Bevor man Stoff weben konnte, musste man spinnen. Jahrtausendelang geschah das mit der Spindel, einem Stab mit Gewicht, den man drehte, während man mit den Fingern die Fasern auszog. Das Spinnrad machte die Arbeit schneller und das Garn gleichmäßiger, weil ein großes Rad die Spindel antrieb und später ein Tritt es in Bewegung hielt. Erst die Spinnmaschinen der Industrialisierung, etwa die Spinning Jenny, verdrängten es. Bis dahin war Spinnen eine Arbeit, die kaum ein Ende kannte und überall nebenbei getan wurde, meist von Frauen.
+
 ## Gesetze gegen den Prunk
 
 Viele Obrigkeiten regelten, was man tragen durfte. In China gab es seit der Qin-Dynastie Vorschriften gegen Aufwand. Im alten Rom stand bestimmten Amtsträgern ein purpurner Streifen zu. In Europa mehrten sich die Verordnungen seit dem 13. und 14. Jahrhundert; in Speyer und Frankfurt seit 1336. 1530 ordnete der Augsburger Reichstag die Standestrachten im Reich. Besonders genau ging man mit Pelzen um.
 
 Die Gründe waren gemischt: Frömmigkeit, Sorge, dass Leute sich ruinierten, Schutz der eigenen Waren gegen teure Importe und vor allem Ordnung. Dass die Gesetze so oft erneuert wurden, deutet darauf hin, dass sie wenig befolgt wurden. In Japan unter den Tokugawa gab es besonders viele solche Vorschriften, und reiche Kaufleute umgingen sie oft mit Futter und Details, die man erst beim Hinsehen bemerkte.
+
+Solche Gesetze trafen nicht alle gleich. Sie machten Rang sichtbar und halfen, ihn zu verteidigen. In den Städten des späten Mittelalters störte es manche Adlige, dass reiche Bürger sich so prächtig oder prächtiger kleideten als sie selbst, und auch darauf zielten die Verbote.
 
 ## Zeichen, die ausgrenzen
 
@@ -105,8 +114,10 @@ Heute darf man fast alles tragen, und doch liest man Kleidung weiter wie früher
 
 # Quellen und weiterführende Literatur
 
+- [Spinning wheel](https://en.wikipedia.org/wiki/Spinning_wheel), Wikipedia.
+- [Sumptuary law](https://en.wikipedia.org/wiki/Sumptuary_law), Wikipedia.
+- [Sewing machine](https://en.wikipedia.org/wiki/Sewing_machine), Wikipedia.
 - [Kleiderordnung](https://de.wikipedia.org/wiki/Kleiderordnung), [Jeans](https://de.wikipedia.org/wiki/Jeans), deutsche Wikipedia.
-- [Sumptuary law](https://en.wikipedia.org/wiki/Sumptuary_law), [Sewing machine](https://en.wikipedia.org/wiki/Sewing_machine), englische Wikipedia.
 
 # Prüfpunkte
 

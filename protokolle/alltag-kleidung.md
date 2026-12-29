@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | ca. 440 | 1 | 3 | 2 | 15 | 3 |
+| Prüfung 2 | 2026-12-29 | – | 1 | 2 | 1 | 6 neu | 1 |
 
 **Abnahme:** offen
 
@@ -93,3 +94,48 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29)
+
+Sparprüfung der erweiterten Fassung (lang und kurz), Websuche ja, ohne Skripte und Build.
+
+**Alte Befunde:** B01, B02, B03, B04 bestätigt. B05 offen (leicht). B06 erledigt (`armut.md` ist vorhanden).
+
+### Neu geprüft
+
+| Nr. | Behauptung | Quelle | Ergebnis | Befund |
+|---|---|---|---|---|
+| A16 | „Bevor man nähen konnte, musste man spinnen“ | https://en.wikipedia.org/wiki/Sewing_needle (Tierhäute, Sehnen als Faden) | falsch | B07 |
+| A17 | Spinnrad: Antrieb der Spindel, Tritt, gleichmäßigeres Garn | https://en.wikipedia.org/wiki/Spinning_wheel | bestätigt | – |
+| A18 | Spinnmaschinen, Spinning Jenny verdrängen das Spinnrad | ebd. | bestätigt | – |
+| A19 | Adlige stört der Aufwand reicher Bürger | https://en.wikipedia.org/wiki/Sumptuary_law | bestätigt | – |
+| A20 | Kurzfassung: Anker #kapitel-3 und #kapitel-5 | site/src/lib/text.ts, Kapitelfolge | bestätigt | – |
+| A21 | Neue Quellenlinks erreichbar | Spinning wheel, Sumptuary law abgerufen | bestätigt | – |
+
+### Befunde
+
+**B07** · Fehler · schwer · Inhalt
+- **Stelle:** Spinnen ohne Ende: „Bevor man nähen konnte, musste man spinnen.“
+- **Problem:** falsch; genäht wurde Fell und Leder mit Sehnen, ohne gesponnenes Garn.
+- **Beleg:** A16
+- **Vorschlag:** → „Bevor man Stoff weben konnte, musste man spinnen.“
+- **Status:** offen
+
+**B08** · Schwäche · mittel · Aufbau
+- **Stelle:** „## Spinnen ohne Ende“ direkt nach dem Einstieg.
+- **Problem:** Die Technik schiebt sich zwischen die Stand-Szene und ihr Thema; „spinnen“ kommt im Folgekapitel noch einmal.
+- **Vorschlag:** hinter „Kleider waren teuer“ stellen (Anker der Kurzfassung bleiben gültig).
+- **Status:** offen
+
+**B09** · Fehler · mittel · Form
+- **Stelle:** Quellenverzeichnis: „Sumptuary law“ und „Sewing machine“ stehen je zweimal.
+- **Vorschlag:** die Zeile „[Sumptuary law](…), [Sewing machine](…), englische Wikipedia.“ streichen.
+- **Status:** offen
+
+### Urteil
+
+Nicht abgenommen: B07 ist offen. Die Kurzfassung hat keinen schweren oder mittleren Befund.
+
+## Überarbeitung 2 (2026-12-29)
+
+Schwere und mittlere Befunde eingearbeitet. Keine erneute Prüfung.

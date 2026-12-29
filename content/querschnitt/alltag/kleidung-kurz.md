@@ -38,7 +38,7 @@ Obrigkeiten schrieben vor, wer welche Stoffe und Farben tragen durfte: in China 
 
 Heute darf man fast alles tragen. Gelesen wird Kleidung trotzdem.
 
-Was die Gesetze regelten, erzählt [das Kapitel über den Prunk](/artikel/alltag-kleidung/#kapitel-2), was die Maschine änderte [das Kapitel über die Nähmaschine](/artikel/alltag-kleidung/#kapitel-4), und alles [die lange Fassung](/artikel/alltag-kleidung/).
+Was die Gesetze regelten, erzählt [das Kapitel über den Prunk](/artikel/alltag-kleidung/#kapitel-3), was die Maschine änderte [das Kapitel über die Nähmaschine](/artikel/alltag-kleidung/#kapitel-5), und alles [die lange Fassung](/artikel/alltag-kleidung/).
 
 # Quellen und weiterführende Literatur
 
