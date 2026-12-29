@@ -329,7 +329,11 @@
     $('#wortsuche').hidden = ki;
     $('#ki').hidden = !ki;
     history.replaceState(history.state, '', ki ? '?ki' : location.pathname);
-    if (ki) zeige((await fetch('/frage/angemeldet', { cache: 'no-store' }).catch(() => null))?.status === 204);
+    if (!ki) { $<HTMLInputElement>('#suchfeld').focus(); return; }
+    const angemeldet = (await fetch('/frage/angemeldet', { cache: 'no-store' }).catch(() => null))?.status === 204;
+    zeige(angemeldet);
+    // Am Handy würde die Tastatur ungefragt aufklappen.
+    if (angemeldet && matchMedia('(pointer: fine)').matches) feld.focus({ preventScroll: true });
   }
   for (const k of document.querySelectorAll<HTMLButtonElement>('.suchreiter button')) k.addEventListener('click', () => reiter(k.dataset.reiter === 'ki'));
   if (new URLSearchParams(location.search).has('ki')) reiter(true);

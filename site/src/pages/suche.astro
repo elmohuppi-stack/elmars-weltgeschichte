@@ -102,6 +102,8 @@ const buchstaben = [...Map.groupBy(sortiert, ([, { wort }]) => wort[0].normalize
       }));
     }
     feld.addEventListener('input', suche);
+    // autofocus greift nicht überall, etwa beim Kürzel „/“ von einer anderen Seite.
+    if (!new URLSearchParams(location.search).has('ki') && matchMedia('(pointer: fine)').matches) feld.focus();
     // Beim Zurückblättern stellt der Browser die Eingabe wieder her, die Treffer müssen folgen.
     addEventListener('pageshow', () => { if (feld.value) suche(); });
   </script>
@@ -110,5 +112,7 @@ const buchstaben = [...Map.groupBy(sortiert, ([, { wort }]) => wort[0].normalize
   .suchreiter { display: flex; gap: 1.6rem; margin-bottom: 1.2rem; }
   .suchreiter button { font: inherit; color: inherit; background: none; border: 0; border-bottom: 3px solid transparent; padding: .4rem 0; cursor: pointer; }
   .suchreiter button[aria-pressed="true"] { border-bottom-color: currentColor; font-weight: 700; }
+  .suchreiter :global(kbd) { display: none; margin-left: .5rem; padding: 0 .35rem; font: 400 .75rem/1.6 var(--schau); color: var(--leise); border: 1px solid var(--linie); border-radius: 4px; }
+  @media (pointer: fine) { .suchreiter :global(kbd) { display: inline-block; } }
 </style>
 </Base>

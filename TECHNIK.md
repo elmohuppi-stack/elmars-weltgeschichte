@@ -232,7 +232,7 @@ Unter `https://weltgeschichte.elmarhepp.de/mcp` läuft ein MCP-Server: Eine KI w
 
 ## KI-Suche auf der Website
 
-Die Suchseite hat zwei Reiter: die offene Wortsuche (Pagefind) und die **KI-Suche** (`/suche/?ki`) nur für Angemeldete. Der Container `weltgeschichte-frage` (`deploy/mcp/frage.py`) gibt die Frage an DeepSeek; das Modell schlägt mit denselben Werkzeugen wie der MCP-Server nach und antwortet mit Links. Die Fragen gehen an DeepSeek in China, das steht unter dem Eingabefeld. Der Reiter ist wie ein Chatfenster aufgebaut (`site/src/komponenten/KiSuche.astro`); die Gespräche liegen nur im Browser (`localStorage`, höchstens 100) und lassen sich einzeln oder ganz löschen.
+Die Suchseite hat zwei Reiter: die offene Wortsuche (Pagefind) und die **KI-Suche** (`/suche/?ki`) nur für Angemeldete. Der Container `weltgeschichte-frage` (`deploy/mcp/frage.py`) gibt die Frage an DeepSeek; das Modell schlägt mit denselben Werkzeugen wie der MCP-Server nach und antwortet mit Links. Die Fragen gehen an DeepSeek in China, das steht unter dem Eingabefeld. Der Reiter ist wie ein Chatfenster aufgebaut (`site/src/komponenten/KiSuche.astro`); die Gespräche liegen nur im Browser (`localStorage`, höchstens 100) und lassen sich einzeln oder ganz löschen. Tastenkürzel auf jeder Seite: `/` Suche, ⌘K bzw. Strg+K KI-Suche.
 
 Auf dem Server, nie im Git:
 

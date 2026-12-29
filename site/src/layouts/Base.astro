@@ -61,6 +61,24 @@ const aufListe = pfad === '/artikel/' || pfad === '/artikel' ? 'page' : undefine
       new ResizeObserver(() => {
         wurzel.style.setProperty('--kopfhoehe', getComputedStyle(kopf).position === 'sticky' ? `${kopf.offsetHeight}px` : '0px');
       }).observe(kopf);
+      // Tastenkürzel von jeder Seite: „/“ für die Suche, ⌘K (sonst Strg+K) für die KI-Suche.
+      const mac = /Mac|iP(hone|ad)/.test(navigator.platform);
+      const kiTaste = mac ? '⌘K' : 'Strg+K';
+      document.querySelector<HTMLElement>('.werkzeug[href="/suche/"]')!.title = `Suche (/) · KI-Suche (${kiTaste})`;
+      for (const k of document.querySelectorAll('.suchreiter button')) {
+        k.append(Object.assign(document.createElement('kbd'), { textContent: k.getAttribute('data-reiter') === 'ki' ? kiTaste : '/', ariaHidden: 'true' }));
+      }
+      addEventListener('keydown', (e) => {
+        const ki = e.key.toLowerCase() === 'k' && (mac ? e.metaKey && !e.ctrlKey : e.ctrlKey && !e.metaKey) && !e.altKey && !e.shiftKey;
+        const wort = e.key === '/' && !e.metaKey && !e.ctrlKey && !e.altKey
+          && !(e.target instanceof Element && e.target.closest('input, textarea, select, [contenteditable]'));
+        if (!ki && !wort) return;
+        e.preventDefault();
+        if (e.repeat) return;
+        const reiter = document.querySelector<HTMLButtonElement>(`.suchreiter [data-reiter="${ki ? 'ki' : 'wort'}"]`);
+        if (reiter) reiter.click();
+        else location.href = ki ? '/suche/?ki' : '/suche/';
+      });
       const knopf = document.querySelector<HTMLButtonElement>('#thema')!;
       const system = matchMedia('(prefers-color-scheme: dark)');
       const gemerkt = () => { try { return localStorage.getItem('thema'); } catch { return null; } };
