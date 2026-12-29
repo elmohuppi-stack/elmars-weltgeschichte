@@ -1,7 +1,7 @@
 """Warteschlange der Vertonung für die Seite „Qualität, Vertonung“: anzeigen und einen Auftrag vorziehen.
 
 Die Aufträge selbst sind nur lesbar eingebunden. Vorziehen legt allein eine leere Datei in /w/vorrang an,
-nach der sich scripts/tts/arbeiter.py richtet. Die Anmeldung prüft nginx davor (deploy/nginx-container.conf).
+nach der sich scripts/tts/arbeiter.py richtet. Die Anmeldung prüft nginx davor (deploy/nginx/default.conf).
 """
 import json, os, re, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer

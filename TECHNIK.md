@@ -220,8 +220,8 @@ Titel, Überschriften, Absätze, Listen und Zitate. Tabellen, Bilder, Fußnotenz
 
 1. Der Push auf `main` startet `.github/workflows/deploy.yml`.
 2. Der Workflow meldet dem Server per SSH den Commit. Der Schlüssel liegt als Secret bei GitHub.
-3. Der Server baut das `Dockerfile`: Node erzeugt die HTML-Dateien, nginx liefert sie aus.
-4. Der neue Container ersetzt den alten.
+3. Der Server baut das `Dockerfile`: Node erzeugt die HTML-Dateien.
+4. Der Dienst `weltgeschichte-inhalt` kopiert sie ins Volume `weltgeschichte-seiten` und schaltet den Verweis `aktuell` in einem Schritt um. nginx läuft dabei weiter, es gibt keinen Aussetzer. Änderungen an `deploy/nginx/` lädt nginx selbst nach; nur wenn sich `weltgeschichte-web` in `docker-compose.yml` ändert, wird der Container ersetzt (einige Sekunden 502).
 
 Scheitert der Build, bleibt die bisherige Fassung online und der Lauf wird unter [Actions](https://github.com/elmohuppi-stack/elmars-weltgeschichte/actions) rot. Zurückrollen: dort *deploy → Run workflow* mit dem vollständigen SHA eines älteren Commits.
 
