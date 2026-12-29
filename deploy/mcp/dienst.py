@@ -228,12 +228,15 @@ def verzeichnis(
     thema: THEMA = None,
     region: REGION = None,
     ab: Annotated[int, Field(ge=0, description="So viele Einträge überspringen")] = 0,
+    biografien: Annotated[
+        bool, Field(description="Nur die Biografien der Website (Lebensgeschichten, wie auf der Seite Biografien)")
+    ] = False,
 ) -> str:
     """Listet die Artikel chronologisch mit Titel und slug, je Aufruf höchstens 100."""
     with _sperre:
-        liste = [a for a in bestand().artikel if passt(thema, region)(a)]
+        liste = [a for a in bestand().artikel if passt(thema, region)(a) and (not biografien or a.get("biografie"))]
     liste.sort(key=lambda a: (a.get("von") is None, a.get("von") or 0, a["titel"]))
-    zeilen = [f"{len(liste)} Artikel. Gezeigt ab {ab + 1}:"]
+    zeilen = [f"{len(liste)} {'Biografien' if biografien else 'Artikel'}. Gezeigt ab {ab + 1}:"]
     zeilen += [f"- {a['titel']}{jahre(a)} | slug: {a['slug']}" for a in liste[ab : ab + 100]]
     if ab + 100 < len(liste):
         zeilen.append(f"(weiter mit ab={ab + 100})")

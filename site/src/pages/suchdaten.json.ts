@@ -2,6 +2,7 @@
 // Enthält nur, was auch auf der Website steht: keine Entwürfe, keine internen Abschnitte.
 import type { APIRoute } from 'astro';
 import { alleFamilien, artikelLink, istFertig, istKurzfassung } from '../lib/artikel';
+import { BIOGRAFIEN } from '../lib/biografien';
 import { sichtbaresMarkdown } from '../lib/text';
 
 export const GET: APIRoute = async ({ site }) => {
@@ -24,6 +25,8 @@ export const GET: APIRoute = async ({ site }) => {
         von: a.data.von,
         bis: a.data.bis,
         meinung: a.data.meinung || undefined,
+        // Dieselbe Auswahl wie auf der Seite /biografien/ (lib/biografienliste.ts).
+        biografie: (!a.data.perspective && BIOGRAFIEN.some((b) => b.topic === familie.id)) || undefined,
         text: sichtbaresMarkdown(a.body ?? '').replace(/^!\[.*$/gm, '').replace(/\n{3,}/g, '\n\n').trim(),
       };
     });
