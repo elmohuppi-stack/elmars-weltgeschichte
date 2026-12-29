@@ -1,5 +1,5 @@
 /**
- * Rubriken „Religionen“, „Kulturen“, „Umbrüche“ und „Entdeckungen“: Reihen als Leseweg. Die Artikel liegen weiter in ihrer
+ * Rubriken „Religionen“, „Kulturen“, „Umbrüche“, „Entdeckungen“ und „Alltag“: Reihen als Leseweg. Die Artikel liegen weiter in ihrer
  * Epoche oder unter content/querschnitt/; zur Reihe gehören sie über ihre `topic`-ID.
  */
 import type { REGIONEN } from './struktur';
@@ -682,14 +682,84 @@ export const ENTDECKUNGEN: Reihe[] = [
   },
 ];
 
+export const ALLTAG: Reihe[] = [
+  {
+    slug: 'ein-tag-im-leben', titel: 'Ein Tag im Leben', leittitel: 'Neun Fenster in vergangene Welten',
+    bild: '/bilder/alltag-pompeji-paar.jpg', ausschnitt: '50% 25%',
+    zeit: '1200 v. Chr. – 1960', von: -1200,
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wie fühlte sich ein gewöhnlicher Tag an? Neun Orte, neun Zeiten, so nah an den Quellen wie möglich.',
+    gruppen: [
+      { titel: 'Frühe Städte', teile: [
+        { topic: 'alltag-deir-el-medina', titel: 'Die Leute vom Tal der Könige', zeit: 'um 1200 v. Chr.', text: 'Handwerker und ihre Familien in einem Dorf am Rand der Wüste.' },
+        { topic: 'alltag-pompeji', titel: 'Laden, Wohnung, Straße', zeit: '79', text: 'Ein Tag in Pompeji zwischen Theke, Therme und Mietanzeige.' },
+        { topic: 'alltag-fustat', titel: 'Briefe aus der alten Stadt', zeit: 'um 1050', text: 'Alt-Kairo, gelesen in Briefen und Verträgen aus einer Synagoge.' },
+      ] },
+      { titel: 'Dorf, Stadt und Weberstube', teile: [
+        { topic: 'alltag-montaillou', titel: 'Ein Dorf wird verhört', zeit: 'um 1300 – 1320', text: 'Bauern und Hirten in den Pyrenäen, wie die Inquisition sie aufschrieb.' },
+        { topic: 'alltag-nuernberg', titel: 'Handwerk in der Reichsstadt', zeit: 'um 1500', text: 'Werkstatt, Küche und Glocke in Nürnberg.' },
+        { topic: 'alltag-laichingen', titel: 'Die Weber auf der Alb', zeit: 'um 1750', text: 'Ein Dorf, das vom Leinen lebt, mit Inventaren und Gerichtsakten.' },
+      ] },
+      { titel: 'Große Städte, neue Zeiten', teile: [
+        { topic: 'alltag-edo', titel: 'Eine Million Nachbarn', zeit: 'um 1800', text: 'Mietgassen, Garküchen und Badehäuser in Edo.' },
+        { topic: 'alltag-chemnitz', titel: 'Sechs Tage Fabrik, ein Sonntag', zeit: '1890', text: 'Arbeiterleben in Sachsen.' },
+        { topic: 'alltag-zwei-kuechen', titel: 'Zwei Küchen', zeit: 'um 1960', text: 'Ein Abend im Westen und einer im Osten.' },
+      ] },
+    ],
+    wirkung: ['geschichte-der-arbeit', 'geschichte-der-kindheit', 'china-alltag', 'napoleon-alltag', 'leben-im-plan'],
+  },
+  {
+    slug: 'was-sich-aenderte', titel: 'Was sich änderte', leittitel: 'Der Alltag durch die Jahrhunderte',
+    zeit: 'Antike bis heute', von: -1200,
+    wirkungTitel: 'Schon erzählt',
+    text: 'Wohnen, Essen, Schlafen, Arbeiten: was sich änderte, bei wem es ankam und was dabei verloren ging.',
+    gruppen: [
+      { titel: 'Haus', teile: [
+        { topic: 'alltag-wohnen', titel: 'Ein Dach über dem Kopf', zeit: 'Antike bis heute', text: 'Wann bekam man ein eigenes Zimmer?' },
+        { topic: 'alltag-feuer-wasser-licht', titel: 'Feuer, Wasser, Licht', zeit: 'Antike bis heute', text: 'Was ein warmer, heller Abend kostete.' },
+        { topic: 'alltag-nacht', titel: 'Die Nacht', zeit: 'Antike bis heute', text: 'Wie Menschen schliefen, und mit wem.' },
+        { topic: 'alltag-sauberkeit', titel: 'Sauber werden', zeit: 'Antike bis heute', text: 'Bad, Seife, Abort und die Frage, wer als schmutzig galt.' },
+      ] },
+      { titel: 'Essen und Trinken', teile: [
+        { topic: 'alltag-mahlzeiten', titel: 'Zu Tisch', zeit: 'Antike bis heute', text: 'Warum wir dreimal essen, und wann.' },
+        { topic: 'alltag-vorrat', titel: 'Herd, Vorrat, Hunger', zeit: 'Antike bis heute', text: 'Wie man durch den Winter kam.' },
+        { topic: 'alltag-wirtshaus', titel: 'Im Wirtshaus', zeit: 'Antike bis heute', text: 'Was man trank, wo und mit wem.' },
+      ] },
+      { titel: 'Körper und Lebensalter', teile: [
+        { topic: 'alltag-kleidung', titel: 'Was man anzieht', zeit: 'Antike bis heute', text: 'Was ein Rock über den Menschen verriet.' },
+        { topic: 'alltag-geburt', titel: 'Auf die Welt kommen', zeit: 'Antike bis heute', text: 'Wer half, wenn ein Kind kam.' },
+        { topic: 'alltag-krankheit', titel: 'Krank sein', zeit: 'Antike bis heute', text: 'Wen man rief, und wer es bezahlen konnte.' },
+        { topic: 'alltag-alter-und-tod', titel: 'Alt werden, sterben', zeit: 'Antike bis heute', text: 'Wer für die Alten und die Toten sorgte.' },
+      ] },
+      { titel: 'Zusammenleben', teile: [
+        { topic: 'alltag-haus-und-familie', titel: 'Wer gehört zum Haus?', zeit: 'Antike bis heute', text: 'Ehe, Gesinde, Verwandte, Nachbarn.' },
+        { topic: 'alltag-armut', titel: 'Arm sein', zeit: 'Antike bis heute', text: 'Was geschah, wenn es nicht reichte.' },
+        { topic: 'alltag-lesen', titel: 'Lesen lernen', zeit: 'Antike bis heute', text: 'Wer durfte, wer musste, und wozu.' },
+      ] },
+      { titel: 'Arbeit und freie Zeit', teile: [
+        { topic: 'alltag-hausarbeit', titel: 'Die Arbeit, die keiner zählte', zeit: 'Antike bis heute', text: 'Wer wusch, flickte und schleppte, und wie lange.' },
+        { topic: 'alltag-spiele', titel: 'Würfel, Ball und Puppe', zeit: 'Antike bis heute', text: 'Was Kinder und Erwachsene spielten.' },
+        { topic: 'alltag-musik', titel: 'Musik, Tanz, Bühne', zeit: 'Antike bis heute', text: 'Wie ein Leben ohne Aufnahme klang.' },
+        { topic: 'alltag-freie-zeit', titel: 'Nach der Glocke', zeit: 'Antike bis heute', text: 'Feierabend, Sonntag, Fest und Urlaub.' },
+      ] },
+      { titel: 'Verbindung', teile: [
+        { topic: 'alltag-unterwegs', titel: 'Unterwegs', zeit: 'Antike bis heute', text: 'Wie weit ein Mensch im Leben kam.' },
+        { topic: 'alltag-nachrichten', titel: 'Was man sich erzählte', zeit: 'Antike bis heute', text: 'Wie Nachrichten ins Haus kamen.' },
+      ] },
+    ],
+    wirkung: ['geschichte-der-arbeit', 'geschichte-der-kindheit', 'geschichte-der-lebensmittelversorgung', 'geschichte-des-geldes', 'kalender-und-zeitmessung-lang', 'pc-netz-telefon'],
+  },
+];
+
 export const RUBRIKEN = {
   religionen: { slug: 'religionen', titel: 'Religionen', farbe: 'violett', reihen: REIHEN },
   kulturen: { slug: 'kulturen', titel: 'Kulturen', farbe: 'petrol', reihen: KULTUREN },
   umbrueche: { slug: 'umbrueche', titel: 'Umbrüche', farbe: 'ocker', reihen: UMBRUECHE },
   entdeckungen: { slug: 'entdeckungen', titel: 'Entdeckungen', farbe: 'gruen', reihen: ENTDECKUNGEN },
+  alltag: { slug: 'alltag', titel: 'Alltag', farbe: 'rot', reihen: ALLTAG },
 };
-const ALLE = [...REIHEN, ...KULTUREN, ...UMBRUECHE, ...ENTDECKUNGEN];
-export const rubrik = (r: Reihe) => (ENTDECKUNGEN.includes(r) ? RUBRIKEN.entdeckungen : UMBRUECHE.includes(r) ? RUBRIKEN.umbrueche : KULTUREN.includes(r) ? RUBRIKEN.kulturen : RUBRIKEN.religionen);
+const ALLE = [...REIHEN, ...KULTUREN, ...UMBRUECHE, ...ENTDECKUNGEN, ...ALLTAG];
+export const rubrik = (r: Reihe) => (ALLTAG.includes(r) ? RUBRIKEN.alltag : ENTDECKUNGEN.includes(r) ? RUBRIKEN.entdeckungen : UMBRUECHE.includes(r) ? RUBRIKEN.umbrueche : KULTUREN.includes(r) ? RUBRIKEN.kulturen : RUBRIKEN.religionen);
 
 export const teile = (r: Reihe) => r.gruppen.flatMap((g) => g.teile);
 

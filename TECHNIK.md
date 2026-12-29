@@ -97,6 +97,10 @@ Reihen über große Umbrüche: Anfänge, Revolutionen und Zusammenbrüche. Sie s
 
 Reihen über Reisen und Forschungsfahrten. Sie stehen als `ENTDECKUNGEN` in derselben Datei und funktionieren ebenso, unter `/entdeckungen/`.
 
+### Rubrik „Alltag“
+
+Zwei Reihen zur Alltagsgeschichte, als `ALLTAG` in derselben Datei, unter `/alltag/`. Die Artikel liegen in `content/querschnitt/alltag/`, ihre `topic`-ID beginnt mit `alltag-`. Plan: `PLAN_ALLTAG.md`.
+
 ### Rubrik „Biografien“
 
 Das Leben einzelner Menschen unter `/biografien/`, mit denselben Filtern wie die Reihen-Rubriken. Keine Reihen: Jede Person ist ein Eintrag in `site/src/lib/biografien.ts` (Thema, Name, Sortiername, optional Titelbild mit Nachweis im Artikel). Titel, Zeitraum, Zusammenfassung und Lebensstationen kommen aus dem Artikel.
