@@ -4,7 +4,7 @@ Lange Biografien nach dem Skill `biografie-schreiben`. Jedes Leben bekommt zuers
 
 Die fünf Personen der Nummern 2 bis 6 wechseln zwischen Welten, und ihr Leben hat deutliche Wendepunkte.
 
-Stand: 28. Dezember 2026. Die Nummern 2 bis 6 sind seit dem 29. Dezember 2026 veröffentlicht; die Stichpunkte unten sind die Planung von vorher, maßgeblich sind jetzt Dossier und Artikel.
+Stand: 29. Dezember 2026. Die Nummern 2 bis 6 sind seit dem 29. Dezember 2026 veröffentlicht; die Stichpunkte unten sind die Planung von vorher, maßgeblich sind jetzt Dossier und Artikel.
 
 ## Reihenfolge
 
@@ -28,8 +28,33 @@ Stand: 28. Dezember 2026. Die Nummern 2 bis 6 sind seit dem 29. Dezember 2026 ve
 | 16 | Justinian I. | 482–565 | vorgemerkt |
 | 17 | Theoderich der Große | um 454–526 | vorgemerkt |
 | 18 | Peter der Große | 1672–1725 | vorgemerkt |
+| 19 | Jesus von Nazareth (Ausbau) | um 4 v. Chr. – um 30 | vorgemerkt |
+| 20 | Mohammed (Ausbau) | um 570–632 | vorgemerkt |
+| 21 | Alexander der Große | 356–323 v. Chr. | vorgemerkt |
+| 22 | Julius Caesar | 100–44 v. Chr. | vorgemerkt |
+| 23 | William Shakespeare | 1564–1616 | vorgemerkt |
+| 24 | Benjamin Franklin | 1706–1790 | vorgemerkt |
+| 25 | Thomas Jefferson | 1743–1826 | vorgemerkt |
+| 26 | Abraham Lincoln | 1809–1865 | vorgemerkt |
+| 27 | John D. Rockefeller | 1839–1937 | vorgemerkt |
+| 28 | John F. Kennedy | 1917–1963 | vorgemerkt |
 
 Die Nummern 7 bis 18 sind am 28. Dezember 2026 dazugekommen. Leitfrage, Wendepunkte und Anschlüsse werden ergänzt, wenn sie an der Reihe sind. Bei Peter dem Großen ist vorher der Artikel `russland-peter-katharina` zu lesen, damit sich beide nicht wiederholen.
+
+Die Nummern 19 bis 28 sind am 29. Dezember 2026 dazugekommen. Zu Jesus und Mohammed gibt es schon Artikel mit rund 6.000 Wörtern (`jesus-von-nazareth`, `mohammed`); „Ausbau“ heißt, sie auf den Umfang einer Biografie zu bringen (12.000 bis 15.000 Wörter, bei schmaler Quellenlage 8.000 bis 10.000), mit Dossier und Kapitelplan. Jesus steht noch nicht in der Rubrik „Biografien“ und kommt mit dem Ausbau dorthin.
+
+Vor dem Schreiben sind diese Artikel zu lesen, damit sich nichts wiederholt:
+
+| Person | Artikel |
+|---|---|
+| Jesus | `welt-jesu` |
+| Alexander | `griechenland-kristallisationspunkt`, `hellenismus-parther` |
+| Caesar | `rom-reich-recht-infrastruktur` |
+| Shakespeare | `england-tudors`, `britische-kultur` |
+| Franklin, Jefferson | `amerika-unabhaengigkeit`, `amerika-1776`, `verfassung-von-1787` |
+| Lincoln | `amerikanischer-buergerkrieg` |
+| Rockefeller | `industrielle-revolution`, `oel-und-golf`, `geschichte-der-usa` |
+| Kennedy | `kuba-schweinebucht`, `geschichte-der-usa` |
 
 ## Leo Africanus
 
