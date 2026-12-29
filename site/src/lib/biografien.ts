@@ -25,4 +25,5 @@ export const BIOGRAFIEN: Biografie[] = [
   { topic: 'thomas-jefferson', name: 'Thomas Jefferson', ordnen: 'Jefferson', bild: '/bilder/jefferson-portraet-peale.jpg', ausschnitt: '50% 30%' },
   { topic: 'abraham-lincoln', name: 'Abraham Lincoln', ordnen: 'Lincoln', bild: '/bilder/lincoln-portraet-gardner-1865.jpg', ausschnitt: '50% 15%' },
   { topic: 'john-d-rockefeller', name: 'John D. Rockefeller', ordnen: 'Rockefeller', bild: '/bilder/rockefeller-portraet-1895.jpg', ausschnitt: '50% 15%' },
+  { topic: 'john-f-kennedy', name: 'John F. Kennedy', ordnen: 'Kennedy' },
 ];
