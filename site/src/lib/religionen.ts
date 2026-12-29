@@ -103,11 +103,35 @@ export const REIHEN: Reihe[] = [
     ],
     wirkung: ['christentum-eigene-religion', 'islam-und-europa', 'das-kurze-20-jahrhundert-1914-1991'],
   },
+  {
+    slug: 'buddhismus', titel: 'Buddhismus', leittitel: 'Der Weg aus dem Leiden',
+    zeit: '5. Jh. v. Chr. – heute', von: -500,
+    wirkungTitel: 'Was der Buddhismus berührt hat',
+    text: 'Wie aus der Einsicht eines Wanderlehrers eine Religion wurde, die in jedem Land anders aussieht.',
+    gruppen: [
+      { titel: 'Der Anfang', teile: [
+        { topic: 'buddha', titel: 'Der Buddha', zeit: '5. Jahrhundert v. Chr.', text: 'Ein Lehrer, der nichts Schriftliches hinterließ, und eine Lebensgeschichte, die die halbe Welt kennt. Was davon wissen wir?' },
+        { topic: 'buddhismus-lehre', titel: 'Was der Buddha lehrte', zeit: 'Grundlagen', text: 'Leiden, Verlangen, Befreiung: die Lehre in ihren Grundzügen und die Missverständnisse um sie.' },
+        { topic: 'buddhismus-leben', titel: 'Mönche, Nonnen, Laien', zeit: 'Grundlagen', text: 'Vom Almosengang bis zur Totenfeier: wie der Buddhismus gelebt wird.' },
+      ] },
+      { titel: 'Wege durch Asien', teile: [
+        { topic: 'grosses-fahrzeug', titel: 'Das Große Fahrzeug', zeit: '250 v. Chr. – 1200', text: 'Neue Schriften, Retter voller Mitgefühl und die ersten Bilder des Buddha.' },
+        { topic: 'theravada', titel: 'Die Schule der Älteren', zeit: '250 v. Chr. – 1800', text: 'Von Sri Lanka nach Burma und Siam: Könige, Mönche und ein Kanon in der Sprache Pali.' },
+        { topic: 'buddhismus-in-china', titel: 'Der Buddha lernt Chinesisch', zeit: '1–1000', text: 'Händler, Übersetzer und Pilger bringen eine fremde Lehre in ein Land, das sie erst anstößig findet.' },
+        { topic: 'buddhismus-in-ostasien', titel: 'Korea, Japan, Vietnam', zeit: '372–1868', text: 'Staatsschutz und Zen, Reines Land und bewaffnete Mönche.' },
+        { topic: 'tibetischer-buddhismus', titel: 'Tibet und die Mongolei', zeit: '600–1800', text: 'Übersetzer, Einsiedler und wiedergeborene Lehrer, die Staaten regieren.' },
+      ] },
+      { titel: 'Moderne', teile: [
+        { topic: 'buddhismus-und-moderne', titel: 'Kolonie, Nation, Revolution', zeit: '1800 – heute', text: 'Reform, Krieg, Verfolgung und ein Massenübertritt: der Buddhismus Asiens in der Moderne.' },
+        { topic: 'buddhismus-im-westen', titel: 'Buddha im Westen', zeit: '1850 – heute', text: 'Gelehrte, Sucher, Flüchtlinge und eine App für Achtsamkeit.' },
+      ] },
+    ],
+    wirkung: ['buddha-und-ashoka', 'entstehung-des-hinduismus', 'china-glaube', 'suedostasien-reiche', 'korea', 'vietnam', 'japan', 'indien-und-der-westen'],
+  },
 ];
 
 /** Angekündigt ohne Termin. */
 export const SPAETER = [
-  { titel: 'Buddhismus', text: 'Von Indien nach Ostasien' },
   { titel: 'Hinduismus', text: 'Viele Wege, ein Name' },
 ];
 
