@@ -33,6 +33,12 @@ fragen:
   - frage: "Durften Frauen ins Wirtshaus?"
     abschnitt: "Wer darf herein"
     antwort: "Als Wirtinnen und Schankmägde oft, als Gäste je nach Zeit und Ort viel weniger selbstverständlich."
+  - frage: "Was war ein Thermopolium?"
+    abschnitt: "Essen an der Straße"
+    antwort: "Eine römische Garküche mit Theke zur Straße."
+  - frage: "Was ist eine Izakaya?"
+    abschnitt: "Sake und rote Laterne"
+    antwort: "Eine japanische Schenke mit Kleinigkeiten zum Essen."
 stationen:
   - jahr: -1750
     wann: "um 1750 v. Chr."
@@ -58,7 +64,7 @@ stationen:
     wann: "1920"
     titel: "Prohibition"
     text: "Die USA verbieten den Alkoholhandel."
-    abschnitt: "Verdacht und Verbot"
+    abschnitt: "Gegen den Rausch"
 ---
 
 # Leitfrage
@@ -81,13 +87,19 @@ Bier ist alt. Im alten Mesopotamien und in Ägypten gehörte es zum täglichen E
 
 In Europa verdrängte Hopfenbier zwischen dem 13. und 16. Jahrhundert allmählich Kräuterbiere. Lange trank man Bier den ganzen Tag, auch als Suppe zum Frühstück.
 
+## Essen an der Straße
+
+Wer in Rom in einem Mietshaus ohne richtige Küche wohnte, holte sein warmes Essen in einer Garküche und bekam dort oft auch Wein. Diese Garküchen, die die Forschung Thermopolien nennt, lagen oft in einem kleinen Raum an der Straße, mit einer gemauerten Theke, in die große Tongefäße eingelassen waren. In Pompeji, Herculaneum und Ostia sind sie noch zu sehen, manche mit Malereien. Vornehme Römer rümpften darüber die Nase. Für die Leute ohne Herd waren sie schlicht praktisch.
+
 ## Die Herberge am Weg
 
 Wer unterwegs war, brauchte ein Dach. An den Handelswegen Asiens standen Karawansereien, befestigte Häuser mit Hof, Ställen und Zimmern. Die Sultane der Rum-Seldschuken bauten im 13. Jahrhundert in Anatolien ein Netz davon, mit Abständen von 30 bis 40 Kilometern, so weit wie eine Karawane am Tag kam. In Europa boten Gasthäuser und Klöster Schlafplätze.
 
 ![Alte Fotografie: verfallene Karawanserei aus Ziegeln mit einer Reihe von Spitzbögen auf Säulen.](/bilder/alltag-wirtshaus-karawanserei.jpg "Félix Teynard, verfallene Karawanserei in Assiut, Ägypten, 1851 bis 1852. | Bild: The Metropolitan Museum of Art, [Sammlung online](https://www.metmuseum.org/art/collection/search/261815), CC0.")
 
-In China waren Teehäuser Orte der Geselligkeit, wo man zusammensaß und redete.
+## Sake und rote Laterne
+
+Auch Japan kennt seine Schenke, die Izakaya. Aus Läden, die Sake nach Maß verkauften, wurde in der Edo-Zeit allmählich eine Wirtschaft: Die Kunden tranken gleich im Laden, setzten sich auf leere Fässer und bekamen ein paar Kleinigkeiten dazu. Vor vielen Häusern hängt bis heute eine rote Papierlaterne, weshalb man sie auch nach ihr nennt. Gegessen wird dort gemeinsam, Gegrilltes und Frittiertes zum Teilen.
 
 ## Kaffee und Gespräch
 
@@ -95,9 +107,19 @@ Aus der arabischen Welt kam das Kaffeehaus, zuerst in Städten wie Kairo, Damask
 
 Nüchterner als die Schenke war das Café, und darum eine neue Art von Ort: Man las Zeitung, stritt über Politik, schloss Geschäfte.
 
+Ähnliche Orte gab es anderswo auch ohne Kaffee: In China saß man im Teehaus zusammen und redete.
+
+## Das Pub
+
+In England war das Wirtshaus ein öffentliches Haus, ein public house, und daraus wurde das Pub. „Public house“, das öffentliche Haus im Unterschied zum privaten, war im späten 17. Jahrhundert gebräuchlich; die Kurzform „pub“ ist erst um 1859 belegt. Die Form, wie wir sie kennen, mit Theke und Zapfhahn, entstand aber erst im 19. Jahrhundert. Wer dort ausschenken wollte, brauchte eine Lizenz. Für viele Dörfer und Straßenzüge war das Pub der Treffpunkt schlechthin.
+
 ## Verdacht und Verbot
 
-Obrigkeiten schauten misstrauisch auf alle diese Räume. In Schenken wurde getrunken, gespielt und geschimpft, und gelegentlich begann hier ein Aufruhr. Behörden vergaben Lizenzen, legten Sperrstunden fest und setzten Spitzel ein. Kaffeehäuser wurden zeitweise verboten, auch im Osmanischen Reich, und Frauenverbände und Kirchen kämpften im 19. Jahrhundert gegen den Alkohol. In den USA verbot man von 1920 an den Handel mit Alkohol, 1933 hob man das Verbot wieder auf.
+Obrigkeiten schauten misstrauisch auf alle diese Räume. In Schenken wurde getrunken, gespielt und geschimpft, und gelegentlich begann hier ein Aufruhr. Behörden vergaben Lizenzen, legten Sperrstunden fest und setzten Spitzel ein. Kaffeehäuser wurden zeitweise verboten, auch im Osmanischen Reich.
+
+## Gegen den Rausch
+
+Trinken gehörte zum Leben, Betrunkenheit nicht unbedingt. Im 19. Jahrhundert wuchs in vielen Ländern, vor allem den protestantisch geprägten, eine Bewegung für Mäßigung oder völlige Enthaltsamkeit. Sie klärte auf, forderte Gesetze und sah im Alkohol eine Gefahr für Gesundheit und Familie. In einigen Staaten führte das bis zum Verbot: in Finnland von 1919 bis 1932, in den USA von 1920 bis 1933. Dass ein Verbot das Trinken nicht abschafft, sondern oft nur verlegt, wurde eine viel zitierte Lehre daraus.
 
 ## Wer darf herein
 
@@ -107,6 +129,12 @@ Und heute? Viele Dorfwirtshäuser schließen. Was sie leisteten, nämlich Leute 
 
 # Quellen und weiterführende Literatur
 
+- [Popina](https://en.wikipedia.org/wiki/Popina), Wikipedia.
+- [Thermopolium](https://en.wikipedia.org/wiki/Thermopolium), Wikipedia.
+- [Caravanserai](https://en.wikipedia.org/wiki/Caravanserai), Wikipedia.
+- [Izakaya](https://en.wikipedia.org/wiki/Izakaya), Wikipedia.
+- [Pub](https://en.wikipedia.org/wiki/Pub), Wikipedia.
+- [Temperance movement](https://en.wikipedia.org/wiki/Temperance_movement), Wikipedia.
 - [Bier](https://de.wikipedia.org/wiki/Bier), [Kaffeehaus](https://de.wikipedia.org/wiki/Kaffeehaus), [Karawanserei](https://de.wikipedia.org/wiki/Karawanserei), [Teehaus](https://de.wikipedia.org/wiki/Teehaus), deutsche Wikipedia.
 
 # Prüfpunkte

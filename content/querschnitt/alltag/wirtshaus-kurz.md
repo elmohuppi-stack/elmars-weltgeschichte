@@ -38,7 +38,7 @@ Obrigkeiten misstrauten den Räumen, in denen getrunken und geredet wurde. Sie v
 
 Heute schließen viele Dorfwirtshäuser. Wer bringt dann die zusammen, die sich sonst nicht begegnet wären?
 
-Mehr über die alten Schenken erzählt [das Kapitel über das Bier](/artikel/alltag-wirtshaus/#kapitel-1), wie das Kaffeehaus nach Europa kam [das Kapitel über den Kaffee](/artikel/alltag-wirtshaus/#kapitel-3), und alles [die lange Fassung](/artikel/alltag-wirtshaus/).
+Mehr über die alten Schenken erzählt [das Kapitel über das Bier](/artikel/alltag-wirtshaus/#kapitel-1), wie das Kaffeehaus nach Europa kam [das Kapitel über den Kaffee](/artikel/alltag-wirtshaus/#kapitel-5), und alles [die lange Fassung](/artikel/alltag-wirtshaus/).
 
 # Quellen und weiterführende Literatur
 

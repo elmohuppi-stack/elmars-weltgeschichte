@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | nicht gemessen | 2 | 3 | 4 | 14 | 7 |
+| Prüfung 2 | 2026-12-29 | 763 (kurz 266) | 0 | 4 | 2 | 8 neu | 3 |
 
 **Abnahme:** offen
 
@@ -69,3 +70,46 @@ Lesbar und in sich stimmig. Vor der Freigabe müssen der tote Link und das Belgr
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29)
+
+Nach Erweiterung um „Essen an der Straße“, „Sake und rote Laterne“, „Das Pub“, „Gegen den Rausch“. Lang und kurz ganz gelesen, Websuche ja, kein Build. etymonline.com sperrt den Abruf (403): nur Suchauszug, nicht umgangen. Die verlinkten Wikipedia-Seiten antworten alle mit 200.
+
+B01 bis B05: bestätigt (B01: Link entfernt, `related` bereinigt).
+
+### Neu geprüfte Behauptungen
+
+| Nr. | Behauptung | Quelle | Ergebnis | Befund |
+|---|---|---|---|---|
+| A15 | Thermopolien: Theke, Dolia, Kunden ohne Küche, Verachtung der Oberschicht | https://en.wikipedia.org/wiki/Thermopolium | bestätigt | – |
+| A16 | Popinae schenkten Wein aus (fehlt im Text) | https://en.wikipedia.org/wiki/Popina | Lücke | B13 |
+| A17 | Izakaya: Edo-Zeit, Fässer als Sitze, Snacks, rote Laterne, Teilen | https://en.wikipedia.org/wiki/Izakaya | bestätigt | B15 |
+| A18 | „Der Ausdruck“ Pub Ende 17. Jh. | https://en.wikipedia.org/wiki/Pub (so), https://www.dictionary.com/browse/pub (1855–60/1859) | umstritten | B11 |
+| A19 | Pub in heutiger Form erst 19. Jh. | https://en.wikipedia.org/wiki/Pub | bestätigt | – |
+| A20 | Mäßigungsbewegung, protestantisch geprägte Länder | https://en.wikipedia.org/wiki/Temperance_movement | bestätigt | – |
+| A21 | Finnland 1919–1932, USA 1920–1933 | https://en.wikipedia.org/wiki/Prohibition_in_Finland | bestätigt | – |
+| A22 | Station „Prohibition“ verweist auf das Kapitel, das davon erzählt | Artikeltext | falsch | B10 |
+
+### Befunde
+
+**B10 · mittel · Fehler · offen** — Station 1920: `abschnitt: "Verdacht und Verbot"`, die Prohibition steht jetzt in „Gegen den Rausch“. → `abschnitt: "Gegen den Rausch"`.
+
+**B11 · mittel · umstritten · offen** — „Der Ausdruck taucht Ende des 17. Jahrhunderts auf, um solche Häuser von Privathäusern zu unterscheiden.“ Liest sich als Alter des Worts „Pub“; Wörterbücher datieren die Kurzform auf 1859. → „»Public house«, das öffentliche Haus im Unterschied zum privaten, war im späten 17. Jahrhundert gebräuchlich; die Kurzform »pub« ist erst um 1859 belegt.“
+
+**B12 · mittel · Schwäche (Aufbau) · offen** — „In China waren Teehäuser Orte der Geselligkeit, wo man zusammensaß und redete.“ steht im Kapitel über Herbergen am Weg. → ans Ende von „Kaffee und Gespräch“: „Ähnliche Orte gab es anderswo auch ohne Kaffee: In China saß man im Teehaus zusammen und redete.“
+
+**B13 · mittel · Mangel · offen** — „Essen an der Straße“ sagt kein Wort vom Trinken, obwohl die Leitfrage danach fragt; „Diese Garküchen“ hat zudem keinen Bezug. → „holte sein warmes Essen an der Theke.“ wird „holte sein warmes Essen in einer Garküche und bekam dort oft auch Wein.“ (Quelle A16 ins Verzeichnis).
+
+**B14 · leicht** — `fragen`, Kaffeehaus: „über Venedig und England“ → „wohl zuerst in Venedig, bald auch in England“.
+
+**B15 · leicht** — „Vor vielen Häusern hängt bis heute eine rote Papierlaterne, weshalb man sie auch nach ihr nennt.“ → „Vor vielen Izakaya hängt bis heute eine rote Papierlaterne, weshalb man sie auch Akachōchin, rote Laterne, nennt.“
+
+Kurzfassung: keine schweren oder mittleren Befunde; Anker `#kapitel-1` und `#kapitel-5` stimmen.
+
+### Urteil
+
+Nicht abgenommen: vier mittlere Befunde offen, alle mit kleinen Eingriffen zu beheben.
+
+## Überarbeitung 2 (2026-12-29)
+
+B10–B13 eingearbeitet. Keine erneute Prüfung.
