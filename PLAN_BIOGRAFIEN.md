@@ -38,10 +38,10 @@ Stand: 29. Dezember 2026. Die Nummern 2 bis 6 sind seit dem 29. Dezember 2026 ve
 | 26 | Abraham Lincoln | 1809–1865 | veröffentlicht |
 | 27 | John D. Rockefeller | 1839–1937 | veröffentlicht |
 | 28 | John F. Kennedy | 1917–1963 | veröffentlicht |
-| 29 | Ibn Battuta | 1304 bis um 1368 | vorgemerkt |
-| 30 | Alexander von Humboldt | 1769–1859 | vorgemerkt |
-| 31 | James Cook | 1728–1779 | vorgemerkt |
-| 32 | Gertrude Bell | 1868–1926 | vorgemerkt |
+| 29 | Ibn Battuta | 1304 bis um 1368 | veröffentlicht |
+| 30 | Alexander von Humboldt | 1769–1859 | veröffentlicht |
+| 31 | James Cook | 1728–1779 | veröffentlicht |
+| 32 | Gertrude Bell | 1868–1926 | veröffentlicht |
 
 Die Nummern 7 bis 18 sind am 28. Dezember 2026 dazugekommen. Leitfrage, Wendepunkte und Anschlüsse werden ergänzt, wenn sie an der Reihe sind. Bei Peter dem Großen ist vorher der Artikel `russland-peter-katharina` zu lesen, damit sich beide nicht wiederholen.
 

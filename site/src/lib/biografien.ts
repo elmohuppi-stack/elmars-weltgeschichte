@@ -26,4 +26,8 @@ export const BIOGRAFIEN: Biografie[] = [
   { topic: 'abraham-lincoln', name: 'Abraham Lincoln', ordnen: 'Lincoln', bild: '/bilder/lincoln-portraet-gardner-1865.jpg', ausschnitt: '50% 15%' },
   { topic: 'john-d-rockefeller', name: 'John D. Rockefeller', ordnen: 'Rockefeller', bild: '/bilder/rockefeller-portraet-1895.jpg', ausschnitt: '50% 15%' },
   { topic: 'john-f-kennedy', name: 'John F. Kennedy', ordnen: 'Kennedy', bild: '/bilder/john-f-kennedy-portraet.jpg', ausschnitt: '50% 25%' },
+  { topic: 'ibn-battuta', name: 'Ibn Battuta', ordnen: 'Ibn Battuta', bild: '/bilder/ibn-battuta-bio-aegypten-benett.jpg', ausschnitt: '50% 20%' },
+  { topic: 'alexander-von-humboldt', name: 'Alexander von Humboldt', ordnen: 'Humboldt', bild: '/bilder/humboldt-bio-portraet-weitsch-1806.jpg', ausschnitt: '50% 25%' },
+  { topic: 'james-cook', name: 'James Cook', ordnen: 'Cook', bild: '/bilder/cook-bio-portraet-dance.jpg', ausschnitt: '50% 15%' },
+  { topic: 'gertrude-bell', name: 'Gertrude Bell', ordnen: 'Bell', bild: '/bilder/binnenland-bell-1909.jpg', ausschnitt: '50% 25%' },
 ];
