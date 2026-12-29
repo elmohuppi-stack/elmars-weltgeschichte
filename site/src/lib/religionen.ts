@@ -710,6 +710,7 @@ export const ALLTAG: Reihe[] = [
   },
   {
     slug: 'was-sich-aenderte', titel: 'Was sich änderte', leittitel: 'Der Alltag durch die Jahrhunderte',
+    bild: '/bilder/alltag-wohnen-stube.jpg', ausschnitt: '50% 60%',
     zeit: 'Antike bis heute', von: -1200,
     wirkungTitel: 'Schon erzählt',
     text: 'Wohnen, Essen, Schlafen, Arbeiten: was sich änderte, bei wem es ankam und was dabei verloren ging.',
