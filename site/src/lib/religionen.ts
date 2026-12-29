@@ -548,6 +548,28 @@ export const UMBRUECHE: Reihe[] = [
     ],
     wirkung: ['menschwerdung-drei-millionen-jahre', 'ausbreitung-des-menschen', 'ende-der-eiszeit', 'vom-fruehen-menschen-zu-zivilisationen'],
   },
+  {
+    slug: 'wer-zaehmte-wen', titel: 'Wer zähmte wen?', leittitel: 'Vom Wolf am Feuer bis zum Huhn im Maststall',
+    wirkungTitel: 'Davor und daneben',
+    text: 'Was haben Menschen aus Tieren und Pflanzen gemacht, und was haben diese aus den Menschen gemacht?',
+    bild: '/bilder/dom-katze-stuhl.jpg',
+    zeit: 'Eiszeit bis heute', von: -13800,
+    gruppen: [
+      { titel: 'Die ersten Bindungen', teile: [
+        { topic: 'domestizierung-hund', titel: 'Der Wolf, der blieb', zeit: 'seit der Eiszeit', text: 'Wie aus einem Raubtier der erste Gefährte wurde.' },
+        { topic: 'domestizierung-pflanzen', titel: 'Das Korn, das nicht mehr fiel', zeit: 'seit gut 11.000 Jahren', text: 'Wie Ernten aus Wildpflanzen Feldfrüchte machte.' },
+        { topic: 'domestizierung-herdentiere', titel: 'Die Herde', zeit: 'seit gut 10.000 Jahren', text: 'Schaf, Ziege, Rind und Schwein: von der Jagdbeute zum Haustier.' },
+      ] },
+      { titel: 'Träger und Sonderfälle', teile: [
+        { topic: 'domestizierung-pferd-esel-kamel', titel: 'Die Träger', zeit: 'seit rund 7.000 Jahren', text: 'Esel, Pferd, Kamel und Lama verschieben Entfernungen und Macht.' },
+        { topic: 'domestizierung-katze-huhn-seide', titel: 'Die Katze, das Huhn und der Seidenfaden', zeit: 'seit der Jungsteinzeit', text: 'Muss man ein Tier wollen, damit es ein Haustier wird?' },
+      ] },
+      { titel: 'Zucht nach Plan', teile: [
+        { topic: 'domestizierung-zucht', titel: 'Nach Maß', zeit: '18. Jahrhundert – heute', text: 'Vom Zuchtschaf zum Masthuhn: was der Umbau brachte und wer dafür bezahlt.' },
+      ] },
+    ],
+    wirkung: ['vom-fruehen-menschen-zu-zivilisationen', 'ende-der-eiszeit', 'es-braucht-eine-gruppe', 'geschichte-der-lebensmittelversorgung'],
+  },
 ];
 
 /** Denken & Deuten: Fragen an die Geschichte und an das, was wir aus ihr schließen. */
