@@ -56,3 +56,43 @@ Trägt und ist in den geprüften Zahlen weitgehend richtig. Zwei kaputte Stellen
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde wurden eingearbeitet, außer dem fehlenden Beleg zum Kapitel Frauen (offen, in den Prüfpunkten als Hintergrundwissen genannt). Noch nicht nachgeprüft.
+
+## Prüfung 2 (2026-12-29, mit Kurzfassung)
+
+Websuche: ja. Ganz gelesen: ja. Sparauftrag: ohne Skripte, Build und Gliederungsprobe.
+
+Nachprüfung: B01, B02, B03 bestätigt. B04 offen (Kapitel Frauen weiter ohne Quelle; jwa.org sperrt, nicht umgangen). B05, B06 offen (leicht).
+
+### Behauptungen (neu oder nachgeprüft)
+
+| Behauptung | Quelle | Ergebnis |
+|---|---|---|
+| Karäer erkennen nur die geschriebene Bibel als höchste Autorität an, einfacher Sinn | https://en.wikipedia.org/wiki/Karaite_Judaism (erste 100.000 Zeichen) | bestätigt |
+| Entstehung in Bagdad nach rabbanitischer Sicht | ebd. | bestätigt, Formulierung unsinnig (B07) |
+| Karäer im 7. Jahrhundert in Ägypten | ebd. (gestützt auf ein angeblich von Amr gestempeltes Dokument) | umstritten (B07) |
+| Raum ohne Fenster und Tür, Leiter, Zustand | https://en.wikipedia.org/wiki/Cairo_Geniza | bestätigt (für die 1890er Jahre) |
+| Van Gelderen 1752/53, Saphir 1864 zwei Tage | ebd. | bestätigt |
+| Van Gelderen Großonkel Heines | https://en.wikipedia.org/wiki/Simon_von_Geldern | bestätigt |
+| „Vor allem Synagogendiener verkauften“, darum verstreut | Cairo Geniza | ungenau (B08) |
+| 400.000, knapp 193.000, Register 35.000 | ebd. | bestätigt |
+| 200.000 Einwohner, 641, 969, Brand 1168 | https://en.wikipedia.org/wiki/Fustat | bestätigt |
+
+Met-Link: 429 beim Abruf, nicht als tot gewertet.
+
+### Befunde
+
+**B07 · mittel · Fehler · offen** (Zwei Wege) „die die Rabbaniten teilen“ ergibt keinen Sinn; das 7. Jahrhundert steht ohne seinen schwachen Grund da. „Nach der Überlieferung, die die Rabbaniten teilen, entstand diese Bewegung“ → „Nach rabbanitischer Überlieferung entstand diese Bewegung“; „Manche arabische Gelehrte sehen Karäer schon im 7. Jahrhundert in Ägypten.“ → „Manche arabische Gelehrte sehen Karäer schon im 7. Jahrhundert in Ägypten; sie stützen sich auf ein Schriftstück, das Amr ibn al-As 641 gestempelt haben soll.“
+
+**B08 · mittel · Fehler · offen** (Die Kammer selbst) Vermutung als Tatsache und zu einfache Ursache. „Vor allem Synagogendiener verkauften immer wieder einzelne Blätter an Reisende. Darum liegen die Fragmente heute über viele Bibliotheken und Sammlungen der Welt verstreut.“ → „Vermutlich verkauften auch Synagogendiener Blätter an Reisende. Auch so, und durch Sammler und Gelehrte, gelangten Fragmente in viele Bibliotheken der Welt.“
+
+**B09 · mittel · Schwäche · offen** (Das Papier / Die Kammer selbst) Das neue Kapitel springt nach Schechter und Goitein zurück zu 1752 und wiederholt die Verkäufe an Reisende. In „Das Papier“ den Satz „Im 19. Jahrhundert nahmen Reisende und Händler einzelne Stücke mit.“ streichen und die Absätze von „Die Kammer selbst“ (ohne eigene Überschrift) vor „Über Jahrhunderte sammelten sich“ setzen. Danach den Anker #kapitel-10 der Kurzfassung prüfen (bleibt gleich).
+
+Kurzfassung: keine schweren oder mittleren Befunde.
+
+### Urteil
+
+Kein schwerer Befund. Nicht abgenommen, solange B04 (oder mit Grund belassen), B07 bis B09 offen sind.
+
+## Überarbeitung 2 (2026-12-29)
+
+Mittlere Befunde eingearbeitet (Fustat B04, Kapitel „Frauen“ ohne gelesene Quelle, bleibt offen). Keine erneute Prüfung.

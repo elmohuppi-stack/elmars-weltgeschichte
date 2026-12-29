@@ -33,6 +33,9 @@ fragen:
   - frage: "Warum weiß man so viel über Löhne und Preise?"
     abschnitt: "Löhne und Waren"
     antwort: "Die Geniza enthält Verträge, Rechnungen und Lohnzahlungen, die größte Sammlung von Tageslöhnen aus der frühen islamischen Welt."
+  - frage: "Wer waren die Karäer?"
+    abschnitt: "Zwei Wege, jüdisch zu sein"
+    antwort: "Juden, die nur die geschriebene Bibel als höchste Autorität anerkannten."
 stationen:
   - jahr: 641
     wann: "641"
@@ -87,6 +90,10 @@ In Fustat leben Muslime, Christen und Juden nebeneinander. Die Juden haben ihre 
 
 Der Tag beginnt für viele mit dem Gebet. Dann geht man an die Arbeit: Färber, Seidenweber, Glasmacher, Metallarbeiter, Apotheker, Bäcker, Geldwechsler, Makler. Goitein, der die Papiere untersucht hat, zählte in ihnen etwa 450 Berufe und ebenso viele Waren. Mancher Beruf war spezialisierter, als wir denken. Und manche Menschen hatten mehrere.
 
+## Zwei Wege, jüdisch zu sein
+
+Auch innerhalb der jüdischen Gemeinschaft gab es Unterschiede. Neben den Rabbaniten, die der mündlichen Überlieferung des Talmuds folgten, lebten in Ägypten die Karäer. Sie erkannten nur die geschriebene Bibel als höchste Autorität an und lasen sie nach ihrem einfachen Sinn. Nach rabbanitischer Überlieferung entstand diese Bewegung im Bagdad der frühen Abbasidenzeit. Manche arabische Gelehrte sehen Karäer schon im 7. Jahrhundert in Ägypten; sie stützen sich auf ein Schriftstück, das Amr ibn al-As 641 gestempelt haben soll. Die Geniza, in der Papiere vieler Menschen landeten, erlaubt Einblicke in eine Gemeinde, die weniger einheitlich war, als der Sammelbegriff Juden von Fustat klingt.
+
 ## Briefe über das Meer
 
 Die Kaufleute von Fustat sind unterwegs. Ihre Briefe gehen nach Tunesien, Sizilien, Spanien, in den Jemen und bis nach Indien. Ein Kaufmann reist, seine Frau bleibt zurück, verwaltet Haus und Geld, wartet auf Nachricht. Schiffe brauchen Monate. Manche sinken. Ein Brief ist oft die einzige Nachricht, die zählt.
@@ -125,7 +132,9 @@ In der Ben-Esra-Synagoge gab es eine Kammer, eine Geniza. Nach jüdischem Brauch
 
 ![Historisches Foto eines Saals voller Tische und Kisten mit Papierfragmenten, an einem Tisch sitzt ein bärtiger Mann und liest.](/bilder/alltag-fustat-schechter.jpg "Solomon Schechter in Cambridge 1898 zwischen den Fragmenten aus der Geniza. | Bild: unbekannter Fotograf, Cambridge University Library, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Solomon_Schechter_studying_the_fragments_of_the_Cairo_Genizah,_c._1898.jpg), gemeinfrei.")
 
-Über Jahrhunderte sammelten sich rund 400.000 Fragmente an. Im 19. Jahrhundert nahmen Reisende und Händler einzelne Stücke mit. 1896 reiste der Gelehrte Solomon Schechter nach Kairo und brachte 1897 den größten Teil dessen, was noch in der Kammer lag, nach Cambridge; dort liegen heute knapp 193.000 Stücke. Die schottischen Schwestern Agnes Lewis und Margaret Gibson hatten ihn auf die Fragmente aufmerksam gemacht. Ab den 1960er Jahren veröffentlichte Shelomo Dov Goitein sein vielbändiges Werk, in dem er rund 35.000 Menschen aus den Papieren erfasste.
+Die Geniza war ein Raum ohne Fenster und Tür, zugänglich nur über eine Leiter durch eine Öffnung in der Wand. Was man nicht mehr brauchte, wurde hineingeworfen, Jahrhundert um Jahrhundert, bis Blätter aneinanderklebten und von Staub und Ungeziefer durchsetzt waren. Schon 1752 oder 1753 berichtete ein Reisender, Simon von Geldern, ein Großonkel Heinrich Heines, von ihr. 1864 sah sich der Gelehrte Jacob Saphir zwei Tage darin um. Vermutlich verkauften auch Synagogendiener Blätter an Reisende. Auch so, und durch Sammler und Gelehrte, gelangten Fragmente in viele Bibliotheken der Welt.
+
+Über Jahrhunderte sammelten sich rund 400.000 Fragmente an. 1896 reiste der Gelehrte Solomon Schechter nach Kairo und brachte 1897 den größten Teil dessen, was noch in der Kammer lag, nach Cambridge; dort liegen heute knapp 193.000 Stücke. Die schottischen Schwestern Agnes Lewis und Margaret Gibson hatten ihn auf die Fragmente aufmerksam gemacht. Ab den 1960er Jahren veröffentlichte Shelomo Dov Goitein sein vielbändiges Werk, in dem er rund 35.000 Menschen aus den Papieren erfasste.
 
 ## Was bleibt von diesem Tag
 
@@ -135,6 +144,7 @@ Was wir sehen, ist das Leben derer, die schrieben oder für die geschrieben wurd
 
 # Quellen und weiterführende Literatur
 
+- [Karaite Judaism](https://en.wikipedia.org/wiki/Karaite_Judaism), Wikipedia.
 - [Cairo Geniza](https://en.wikipedia.org/wiki/Cairo_Geniza), englische Wikipedia (Umfang, Fund, Goitein, Löhne).
 - [Fustat](https://en.wikipedia.org/wiki/Fustat), englische Wikipedia (Stadtgeschichte, Häuser, Brand).
 - [Shelomo Dov Goitein](https://en.wikipedia.org/wiki/Shelomo_Dov_Goitein), englische Wikipedia.

@@ -46,7 +46,7 @@ Rund 400.000 Fragmente sammelten sich in der Geniza der Ben-Esra-Synagoge an. 18
 
 1168 wurde die Stadt angezündet, um sie den Kreuzfahrern zu entziehen. Die Kammer blieb erhalten. Was sie bewahrt, ist freilich nur ein Teil: die Welt derer, die schrieben, und vor allem einer Gemeinde. Lastenträger, die nie einen Brief sahen, bleiben stumm. Aber wo eine Stimme zu hören ist, klingt sie erstaunlich vertraut.
 
-Wie die Stadt aussah, erzählt [das Kapitel über die Stadt](/artikel/alltag-fustat/#kapitel-1), wie die Kammer entdeckt wurde [das Kapitel über die Geniza](/artikel/alltag-fustat/#kapitel-9), und den Tag im Ganzen [die lange Fassung](/artikel/alltag-fustat/).
+Wie die Stadt aussah, erzählt [das Kapitel über die Stadt](/artikel/alltag-fustat/#kapitel-1), wie die Kammer entdeckt wurde [das Kapitel über die Geniza](/artikel/alltag-fustat/#kapitel-10), und den Tag im Ganzen [die lange Fassung](/artikel/alltag-fustat/).
 
 # Quellen und weiterführende Literatur
 
