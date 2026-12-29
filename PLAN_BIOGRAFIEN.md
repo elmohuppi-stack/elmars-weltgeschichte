@@ -33,7 +33,7 @@ Stand: 29. Dezember 2026. Die Nummern 2 bis 6 sind seit dem 29. Dezember 2026 ve
 | 21 | Alexander der Große | 356–323 v. Chr. | veröffentlicht |
 | 22 | Julius Caesar | 100–44 v. Chr. | veröffentlicht |
 | 23 | William Shakespeare | 1564–1616 | veröffentlicht |
-| 24 | Benjamin Franklin | 1706–1790 | vorgemerkt |
+| 24 | Benjamin Franklin | 1706–1790 | veröffentlicht |
 | 25 | Thomas Jefferson | 1743–1826 | vorgemerkt |
 | 26 | Abraham Lincoln | 1809–1865 | vorgemerkt |
 | 27 | John D. Rockefeller | 1839–1937 | vorgemerkt |
