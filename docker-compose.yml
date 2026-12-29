@@ -52,6 +52,30 @@ services:
     mem_limit: 64m
     restart: unless-stopped
 
+  # Macht die Artikel für eine KI durchsuchbar (MCP unter /mcp). Liest suchdaten.json aus den
+  # gebauten Seiten, hält den Suchindex im Speicher und braucht kein Sprachmodell.
+  weltgeschichte-mcp:
+    container_name: weltgeschichte-mcp
+    build: deploy/mcp
+    depends_on:
+      weltgeschichte-inhalt:
+        condition: service_completed_successfully
+    volumes:
+      - weltgeschichte-seiten:/srv:ro
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 512m
+    cpus: 1.0
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8000/gesund"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+      start_interval: 1s
+    restart: unless-stopped
+
   # Anmeldung mit Passkey (Pocket ID) für das Vorziehen. Zugangsdaten stehen nur auf dem Server;
   # Vorlage: deploy/anmeldung.cfg.example. Fehlen sie, soll das Deploy abbrechen statt Ordner anzulegen.
   weltgeschichte-anmeldung:

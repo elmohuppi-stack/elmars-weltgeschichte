@@ -218,6 +218,18 @@ Nötig sind Node ab 22.18, `rsync` und der SSH-Zugang `elmarhepp`.
 
 Titel, Überschriften, Absätze, Listen und Zitate. Tabellen, Bilder, Fußnotenzeichen wie `[1]` und die Quellen bleiben stumm. Wichtiges aus Tabellen gehört deshalb auch in den Text. Abkürzungen und schwierige Namen stehen mit ihrer Aussprache in `site/aussprache.json`; Zahlen ab 100 schreibt `site/src/lib/zahlen.ts` für die Aufnahme aus.
 
+## Fragen an die Artikel (MCP)
+
+Unter `https://weltgeschichte.elmarhepp.de/mcp` läuft ein MCP-Server: Eine KI wie die Claude-App kann damit die veröffentlichten Artikel durchsuchen, lesen und auflisten. Auf dem Server rechnet kein Sprachmodell, die Antwort formuliert die KI des Benutzers. Der Zugang ist offen und nur lesend; Kosten entstehen keine.
+
+**Einrichten (auch für Freunde):** in claude.ai bei den Connectors „eigenen Connector hinzufügen“, Adresse wie oben, ohne Anmeldung. Danach im Chat etwa: „Suche in Elmars Weltgeschichte: In welchen Artikeln geht es um Demokratie und andere Staatsformen?“
+
+- Der Website-Build schreibt `suchdaten.json` (`site/src/pages/suchdaten.json.ts`): alle veröffentlichten Artikel ohne interne Abschnitte. Kurzfassungen mit langer Fassung werden nur verlinkt.
+- Der Container `weltgeschichte-mcp` (`deploy/mcp/dienst.py`, höchstens 1 Kern und 512 MB) hält daraus einen Suchindex im Speicher und liest ihn nach einem Deploy beim nächsten Aufruf neu ein.
+- Gesucht wird nach Wörtern, nicht nach Bedeutung. Lange Begriffe treffen auch zusammengesetzte Wörter; Synonyme muss die KI selbst mitgeben.
+- `deploy/nginx/default.conf` bremst bei mehr als 10 Anfragen je Sekunde und Adresse.
+- Die Versionen in `deploy/mcp/requirements.txt` sind fest; zum Anheben `mcp` in einer leeren virtuellen Umgebung installieren und `pip freeze` übernehmen.
+
 ## Deployment
 
 1. Der Push auf `main` startet `.github/workflows/deploy.yml`.
