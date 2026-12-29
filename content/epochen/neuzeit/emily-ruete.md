@@ -1,7 +1,8 @@
 ---
 title: "Emily Ruete: Die Prinzessin, die nirgends bleiben konnte"
 slug: "emily-ruete"
-status: entwurf
+status: veroeffentlicht
+erschienen: 2026-12-29T06:02:00+01:00
 summary: "Sie wuchs als Tochter des Sultans von Sansibar auf, floh 1866 mit einem britischen Kriegsschiff und wurde Kaufmannsfrau in Hamburg. Die Geschichte von Sayyida Salme, die Emily Ruete hieß, ihre Erinnerungen schrieb, die Sklaverei verteidigte und zwischen den Mächten keinen Platz fand."
 topic: "emily-ruete"
 edition: "lang"
@@ -15,7 +16,7 @@ bis: 1924
 zeit: "Von 1844 bis 1924"
 farbe: "ocker"
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 fragen:
   - frage: "Warum floh Sayyida Salme 1866 aus Sansibar?"
     abschnitt: "Ein Boot in der Nacht"

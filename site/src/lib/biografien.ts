@@ -11,4 +11,9 @@ export const BIOGRAFIEN: Biografie[] = [
   { topic: 'mohammed', name: 'Mohammed', ordnen: 'Mohammed', bild: '/bilder/mohammed-koranblatt.jpg' },
   { topic: 'napoleon-bonaparte', name: 'Napoleon Bonaparte', ordnen: 'Napoleon', bild: '/bilder/napoleon-bio-david-1797.jpg', ausschnitt: '50% 15%' },
   { topic: 'talleyrand', name: 'Talleyrand', ordnen: 'Talleyrand', bild: '/bilder/talleyrand-portraet-prudhon.jpg', ausschnitt: '50% 10%' },
+  { topic: 'adam-schall-von-bell', name: 'Adam Schall', ordnen: 'Schall' },
+  { topic: 'emily-ruete', name: 'Emily Ruete', ordnen: 'Ruete' },
+  { topic: 'georg-forster', name: 'Georg Forster', ordnen: 'Forster' },
+  { topic: 'leo-africanus', name: 'Leo Africanus', ordnen: 'Leo Africanus' },
+  { topic: 'm-n-roy', name: 'M. N. Roy', ordnen: 'Roy' },
 ];

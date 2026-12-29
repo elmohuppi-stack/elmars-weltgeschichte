@@ -1,8 +1,8 @@
 ---
 title: "Adam Schall: Der Astronom des Kaisers"
 slug: "adam-schall-von-bell"
-status: entwurf
-erschienen: 2026-12-28T20:00:00+01:00
+status: veroeffentlicht
+erschienen: 2026-12-29T06:04:00+01:00
 summary: "Ein Jesuit aus Köln reformiert den Kalender Chinas, gießt Kanonen, wird Vertrauter eines jungen Kaisers und im Alter zum Tod verurteilt. Die Geschichte von Adam Schall und der Frage, wie weit ein Priester einem Herrscher dienen darf."
 topic: "adam-schall-von-bell"
 edition: "lang"
@@ -16,7 +16,7 @@ bis: 1666
 zeit: "Von 1592 bis 1666"
 farbe: "ocker"
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 fragen:
   - frage: "Wie kam ein Kölner Jesuit an die Spitze der kaiserlichen Sternwarte?"
     abschnitt: "Der Stern und der neue Herr"

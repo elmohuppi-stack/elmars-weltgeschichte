@@ -1,7 +1,8 @@
 ---
 title: "M. N. Roy: Der Mann, der seine Überzeugungen wechselte"
 slug: "m-n-roy"
-status: entwurf
+status: veroeffentlicht
+erschienen: 2026-12-29T06:01:00+01:00
 summary: "Er suchte deutsche Waffen für Indien, gründete in Mexiko eine Partei, stritt mit Lenin, sollte Chinas Revolution retten und saß jahrelang in indischer Haft. Am Ende verwarf er Parteien überhaupt. Was blieb bei M. N. Roy eigentlich gleich?"
 topic: "m-n-roy"
 edition: "lang"
@@ -15,7 +16,7 @@ bis: 1954
 zeit: "Von 1887 bis 1954"
 farbe: "rot"
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 fragen:
   - frage: "Warum nannte sich Narendranath Bhattacharya M. N. Roy?"
     abschnitt: "Ein Name aus Stanford"

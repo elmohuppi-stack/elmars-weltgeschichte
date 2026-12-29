@@ -4,18 +4,18 @@ Lange Biografien nach dem Skill `biografie-schreiben`. Jedes Leben bekommt zuers
 
 Die fünf Personen der Nummern 2 bis 6 wechseln zwischen Welten, und ihr Leben hat deutliche Wendepunkte.
 
-Stand: 28. Dezember 2026. Die Nummern 2 bis 6 liegen als Entwurf vor; die Stichpunkte unten sind die Planung von vorher, maßgeblich sind jetzt Dossier und Artikel.
+Stand: 28. Dezember 2026. Die Nummern 2 bis 6 sind seit dem 29. Dezember 2026 veröffentlicht; die Stichpunkte unten sind die Planung von vorher, maßgeblich sind jetzt Dossier und Artikel.
 
 ## Reihenfolge
 
 | Nr. | Person | Lebenszeit | Stand |
 |---|---|---|---|
 | 1 | Talleyrand | 1754–1838 | veröffentlicht |
-| 2 | Leo Africanus | um 1486 bis nach 1527 | Entwurf, geprüft und abgenommen |
-| 3 | Adam Schall von Bell | 1592–1666 | Entwurf, geprüft und abgenommen |
-| 4 | Georg Forster | 1754–1794 | Entwurf, geprüft und abgenommen |
-| 5 | Emily Ruete | 1844–1924 | Entwurf, geprüft und abgenommen |
-| 6 | M. N. Roy | 1887–1954 | Entwurf, geprüft und abgenommen |
+| 2 | Leo Africanus | um 1486 bis nach 1527 | veröffentlicht |
+| 3 | Adam Schall von Bell | 1592–1666 | veröffentlicht |
+| 4 | Georg Forster | 1754–1794 | veröffentlicht |
+| 5 | Emily Ruete | 1844–1924 | veröffentlicht |
+| 6 | M. N. Roy | 1887–1954 | veröffentlicht |
 | 7 | Maimonides | 1138–1204 | vorgemerkt |
 | 8 | Saladin | 1137/38–1193 | vorgemerkt |
 | 9 | Abd ar-Rahman III. | 891–961 | vorgemerkt |

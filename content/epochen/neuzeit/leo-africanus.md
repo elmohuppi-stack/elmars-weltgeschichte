@@ -1,7 +1,8 @@
 ---
 title: "Leo Africanus: Der Reisende mit den zwei Namen"
 slug: "leo-africanus"
-status: entwurf
+status: veroeffentlicht
+erschienen: 2026-12-29T06:05:00+01:00
 summary: "Er kam aus Granada, wuchs in Fès auf, reiste nach Timbuktu und wurde als Gefangener in Rom getauft. Die Geschichte von al-Hasan al-Wazzan, den Europa Leo Africanus nannte, und von der Frage, wie weit er sich wirklich verwandelte."
 topic: "leo-africanus"
 edition: "lang"
@@ -15,7 +16,7 @@ bis: 1527
 zeit: "Um 1494 bis nach 1527"
 farbe: "ocker"
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 fragen:
   - frage: "Wie kam ein Gelehrter aus Fès als Gefangener nach Rom?"
     abschnitt: "Gefangen"

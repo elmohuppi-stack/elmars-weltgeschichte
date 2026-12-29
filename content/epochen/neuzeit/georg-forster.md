@@ -1,8 +1,8 @@
 ---
 title: "Georg Forster: Der Weltumsegler, der Revolutionär wurde"
 slug: "georg-forster"
-status: entwurf
-erschienen: 2026-12-28T12:00:00+01:00
+status: veroeffentlicht
+erschienen: 2026-12-29T06:03:00+01:00
 summary: "Mit siebzehn segelte er mit James Cook in die Südsee, mit achtunddreißig beantragte er in Paris den Anschluss seiner Stadt an Frankreich. Die Geschichte von Georg Forster und von der Frage, wie aus einem Naturforscher ein Revolutionär wurde."
 topic: "georg-forster"
 edition: "lang"
@@ -16,7 +16,7 @@ bis: 1794
 zeit: "Von 1754 bis 1794"
 farbe: "blau"
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 fragen:
   - frage: "Was tat Georg Forster auf der Reise mit James Cook?"
     abschnitt: "Ein Sohn an Bord"
