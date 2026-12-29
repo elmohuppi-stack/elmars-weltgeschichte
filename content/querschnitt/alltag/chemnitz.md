@@ -33,6 +33,9 @@ fragen:
   - frage: "Was taten Arbeiter am Sonntag?"
     abschnitt: "Sonntag"
     antwort: "Sie zogen ihr gutes Zeug an, machten Ausflüge, besuchten Feste und Tanzsäle. Manche arbeiteten nebenbei."
+  - frage: "Was verbot das Sozialistengesetz?"
+    abschnitt: "Abends"
+    antwort: "Von 1878 bis 1890 sozialdemokratische Vereine, Versammlungen und Schriften."
 stationen:
   - jahr: 1890
     wann: "Juni 1890"
@@ -171,7 +174,7 @@ Nach der Arbeit kommen die Kneipen. Die meisten am Ort, sagt Göhre, haben sozia
 
 Was die Männer wollten, war nach Göhres Gesprächen nicht der Umsturz. „Wir Arbeiter wollen keine Revolution“, sagten ihm mehrere, sie wollten auf friedlichem Weg so viel erreichen wie möglich, „und unsre Nachkommen den Rest“. Ein Monteur meinte, es wäre ja albern, die Fabriken zu zerstören, das schade ihnen selbst am meisten.
 
-Es war ein besonderes Jahr. Seit 1878 hatte das Sozialistengesetz die Partei unterdrückt, im Herbst 1890 lief es aus. Göhre erlebte die Sozialdemokratie also in den letzten Wochen, bevor das Gesetz auslief.
+Es war ein besonderes Jahr. Seit 1878 hatte das Sozialistengesetz sozialdemokratische Vereine, Versammlungen und Schriften verboten; der Reichstag hatte es mehrfach verlängert. Viele Sozialdemokraten arbeiteten im Untergrund oder aus dem Ausland weiter, Verhaftungen und Ausweisungen gehörten dazu. Nur die Abgeordneten waren durch ihre Immunität geschützt. Im Herbst 1890 lief das Gesetz aus. Göhre erlebte die Sozialdemokratie also in den letzten Wochen, bevor das Gesetz auslief.
 
 ## Was man glaubt
 
@@ -201,6 +204,7 @@ Die nächste Generation wird anders wohnen und kürzer arbeiten. Aber nicht von 
 
 # Quellen und weiterführende Literatur
 
+- [Sozialistengesetz](https://de.wikipedia.org/wiki/Sozialistengesetz), Wikipedia.
 - Paul Göhre, Drei Monate Fabrikarbeiter und Handwerksbursche, 1891, [Project Gutenberg](https://www.gutenberg.org/ebooks/60357). Alle Angaben über Fabrik, Löhne, Mahlzeiten, Wohnungen und Sonntage stammen daraus.
 - Zu Göhre: [Wikipedia](https://de.wikipedia.org/wiki/Paul_G%C3%B6hre).
 - Zu Popp: [Wikipedia](https://de.wikipedia.org/wiki/Adelheid_Popp).

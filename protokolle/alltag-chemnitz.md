@@ -9,6 +9,7 @@ Sparsame Prüfung auf Auftrag: Tatsachen, Belege, Widersprüche, Sätze. Keine S
 | Prüfung | schwer | mittel | Behauptungen geprüft / nicht bestätigt |
 |---|---|---|---|
 | 1 | 2 | 5 | 15 / 7 |
+| 2 (nur neues Kapitel) | 1 | 2 | 6 / 1 |
 
 ### Behauptungen
 
@@ -51,3 +52,40 @@ Leicht: „Etwa 500 Männer“ (Göhre: vier- bis fünfhundert); Quellenlink Che
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29)
+
+Umfang auf Auftrag begrenzt: nur das neue Kapitel, die neue Frage und ihre Einbindung. Die früheren Befunde wurden nicht systematisch nachgeprüft; kein Build. Kein Kapitelanker der Kurzfassung ist verrutscht.
+
+### Behauptungen (neu)
+
+Gesetz 1878 bis 30.9.1890, Verbot von Vereinen, Versammlungen, Schriften, mehrfach verlängert, Exil, Ausweisungen, Immunität, Kandidaturen: bestätigt (https://de.wikipedia.org/wiki/Sozialistengesetz). „Eben erst ausgelaufen“ bei Göhres Ankunft: falsch.
+
+### Befunde
+
+**B08** · Fehler · schwer · Inhalt
+- **Stelle:** „Verboten und doch da“: „Göhre kam in eine Stadt, in der das Sozialistengesetz eben erst ausgelaufen war.“ und „was das Gesetz eben noch gekostet hatte“.
+- **Problem:** Falsch. Göhre kam im Juni 1890 und ging vor Ende September; das Gesetz galt während seines ganzen Aufenthalts. Widerspricht „Abends“ (früherer B01 neu eingeschleppt). Der Schlusssatz ist zudem ausgemalt.
+- **Beleg:** https://de.wikipedia.org/wiki/Sozialistengesetz („bis zum 30. September 1890“).
+- **Vorschlag:** „Göhre kam in eine Stadt, in der das Sozialistengesetz eben erst ausgelaufen war.“ → „Als Göhre in Chemnitz war, galt das Sozialistengesetz noch, wenn auch nur noch für wenige Wochen.“ Den Satz „Wer in der Werkstatt von Politik sprach, …“ streichen.
+- **Status:** offen
+
+**B09** · Fehler · mittel · Sprache
+- **Stelle:** „… Vereine, Versammlungen und Schriften verboten, mehrfach verlängert. Viele arbeiteten im Untergrund …“
+- **Problem:** „mehrfach verlängert“ hängt in der Luft, „Viele“ hat keinen Bezug (grammatisch die Vereine oder Schriften).
+- **Vorschlag:** „verboten, mehrfach verlängert. Viele arbeiteten“ → „verboten; der Reichstag hatte es mehrfach verlängert. Viele Sozialdemokraten arbeiteten“.
+- **Status:** offen
+
+**B10** · Schwäche · mittel · Aufbau
+- **Stelle:** „Verboten und doch da“ nach „Was man glaubt“; „Abends“, letzter Absatz.
+- **Problem:** Das Gesetz wird zweimal eingeführt, das neue Kapitel unterbricht den Tageslauf.
+- **Vorschlag:** Kapitel auflösen und die (nach B08, B09 berichtigten) Sätze in „Abends“ statt „Seit 1878 hatte das Sozialistengesetz die Partei unterdrückt, …“ einsetzen; `fragen`: abschnitt → „Abends“. Prüfpunkt „beruhen auf Hintergrundwissen“ anpassen.
+- **Status:** offen
+
+### Urteil
+
+Das neue Kapitel bringt einen schweren Fehler zurück. Nicht abgenommen.
+
+## Überarbeitung 2 (2026-12-29)
+
+Schwere und mittlere Befunde zum neuen Kapitel eingearbeitet. Keine erneute Prüfung.
