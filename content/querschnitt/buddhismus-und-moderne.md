@@ -114,6 +114,8 @@ Am 14. Oktober 1956 drängen sich in der indischen Stadt Nagpur Menschen auf ein
 
 Vorn steht ein Mann von 65 Jahren, Jurist, Ökonom und erster Justizminister des unabhängigen Indien: Bhimrao Ramji Ambedkar. Ein buddhistischer Mönch spricht ihm und seiner Frau die alten Formeln vor. Ambedkar nimmt Zuflucht zum Buddha, zur Lehre und zur Gemeinde und gelobt die fünf Regeln des Laien. Dann wendet er sich an die Menge und führt selbst Hunderttausende in den neuen Glauben. Die Schätzungen reichen von 365.000 bis zu einer halben Million.
 
+![Schwarzweißfoto: Ambedkar in weißer Kleidung mit dunkler Brille im Sessel, neben ihm ein alter Mönch, davor und dahinter viele Menschen](/bilder/buddhismus-und-moderne-ambedkar.jpg "Nagpur, 14. Oktober 1956: Ambedkar (im Sessel, mit dunkler Brille) und rechts der Mönch Chandramani, der ihm die Formeln vorsprach. | Foto: unbekannt, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dr._BR_Ambedkar_with_Bhante_Chandramani_during_conversion_at_Deekshabhoomi,_Nagpur_14_October_1956.jpg), gemeinfrei.")
+
 In Indien, wo der Buddha gelehrt hatte, war seine Gemeinde seit Jahrhunderten fast verschwunden. [Wie es dazu kam](/artikel/grosses-fahrzeug/), erzählt der Teil über das Große Fahrzeug. Nun kehrte die Lehre an einem einzigen Tag mit Hunderttausenden zurück, und sie kam als Antwort auf eine Frage des zwanzigsten Jahrhunderts: Wie wird ein Mensch frei, der von Geburt an verachtet wird?
 
 So hatte man den Buddhismus selten gesehen. Und doch ist Nagpur nur eine Antwort unter vielen. In denselben Jahren feierten Regierungen in Burma und Ceylon die Religion als Kern ihrer Nation. In China und der Mongolei hatte der Staat Klöster geschlossen oder war dabei, es zu tun. Erst Jahrzehnte später stritt man in Japan darüber, wie tief die eigenen Zen-Meister in den Krieg verstrickt gewesen waren.
@@ -135,6 +137,8 @@ Wichtiger als der Ausgang war die Form. Ein Mönch hatte die Waffen der Missiona
 Gunananda war kein stiller Gelehrter. Er stammte aus einer wohlhabenden Familie, hatte sich durch den Kontakt mit einem katholischen Priester in die Bibel eingelesen und gab mehrere Zeitschriften heraus. Er lebte in Colombo, wo sich Buddhisten benachteiligt fühlten. Aus dieser Erfahrung heraus suchte er den offenen Streit, den viele ältere Mönche lieber vermieden hätten.
 
 Einer der Leser war Henry Steel Olcott, ein ehemaliger Offizier und Mitgründer der Theosophischen Gesellschaft, die in den Religionen Asiens verborgene Weisheit suchte. Im Mai 1880 kam er mit Helena Blavatsky nach Ceylon. In Galle sprachen beide öffentlich die fünf Regeln des Laien. Ein Amerikaner wurde Buddhist, mitten in einer britischen Kolonie. Das machte großen Eindruck.
+
+![Gruppenfoto: viele Mönche mit geschorenen Köpfen, in ihrer Mitte ein Europäer mit langem Bart](/bilder/buddhismus-und-moderne-olcott.jpg "Buddhisten mit Olcott in Colombo, 1883. Drei Jahre nach seiner Ankunft stand der Amerikaner mitten unter den Mönchen, deren Erneuerung er mit Schulen und Katechismus unterstützte. | Foto: unbekannt, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Olcott_and_Buddhists.jpg), gemeinfrei.")
 
 Olcott half, buddhistische Schulen zu gründen, etwa das Ananda College in Colombo. Er schrieb 1881 einen buddhistischen Katechismus, ein Büchlein mit Fragen und Antworten nach christlichem Vorbild. Er beriet auch bei der buddhistischen Fahne, die noch heute weltweit weht. Die Erneuerung sah also manchmal dem sehr ähnlich, wogegen sie sich wehrte.
 
@@ -187,6 +191,8 @@ Auch Frauen stießen an die neue Ordnung. 1928 ließen sich zwei Töchter des Ge
 In Japan hatte der Buddhismus lange zum Staat gehört. Jeder Haushalt musste bei einem Tempel eingetragen sein, wie der Teil über [Ostasien](/artikel/buddhismus-in-ostasien/) schildert. Dann stürzte 1868 das Regime der Shogune. Die Männer der Meiji-Zeit wollten eine moderne Nation mit dem Kaiser an der Spitze, der als Nachkomme der Götter galt. Der Buddhismus erschien ihnen fremd und mit der alten Herrschaft verfilzt.
 
 Die Regierung befahl, die Götter der einheimischen Religion, des Shinto, von den Buddhas zu trennen. Vielerorts verstanden Beamte und Volk das als Freibrief. Man zertrümmerte Statuen, verbrannte Schriften und riss Gebäude ab. Schätzungen sprechen von rund 40.000 zerstörten Tempeln, in manchen Gegenden von vier Fünfteln. In der südlichen Provinz Satsuma verschwanden sie vollständig. Im berühmten Kofuku-Tempel von Nara wurden Mönche zu Shinto-Priestern, und das Gelände wurde zum Park.
+
+![Holzschnitt: Männer werfen Schriftrollen und Tempelgerät in ein großes Feuer, links klagt ein Mönch, rechts gibt ein Mann mit Fächer Anweisungen](/bilder/buddhismus-und-moderne-meiji.jpg "Schriften und Tempelgerät gehen in Flammen auf, ein Mönch kann nur zusehen. Die Illustration aus einem japanischen Buch der frühen Meiji-Zeit entstand wenige Jahre nach den Zerstörungen. | Aus Yokogawa Shūtō, Kaika no iriguchi, um 1873, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Haibutsu_kishaku_in_the_Meiji.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 1872 folgte ein Erlass, der bis heute nachwirkt. Der Staat hob die Strafen für Geistliche auf, die Fleisch aßen, heirateten oder sich die Haare wachsen ließen. Wenig später galt das auch für Nonnen. Die Schulen waren entsetzt, die Ordensleitungen hielten zunächst dagegen. Doch nach und nach heirateten die meisten Priester, und Tempel gingen oft vom Vater auf den Sohn über. Für die Frauen dieser Priester gab es lange keinen anerkannten Platz. Die Nonnen blieben in der Regel ehelos.
 
@@ -265,6 +271,8 @@ Viele Beobachter rechnen deshalb damit, dass es eines Tages zwei Dalai Lamas geb
 Auch die Mongolei war ein Land der Klöster, seit sich die [tibetische Schule dort durchgesetzt](/artikel/tibetischer-buddhismus/) hatte. Ein großer Teil der Männer lebte als Lama. 1924 entstand eine Volksrepublik, die eng an die Sowjetunion gebunden war. Die neuen Machthaber sahen in den Klöstern einen Gegenstaat.
 
 Unter Marschall Tschoibalsan, angeleitet aus Moskau, kam der Schlag. Von September 1937 bis April 1939 verurteilten Dreiergerichte mehr als 18.000 Lamas zum Tod. 746 Klöster wurden aufgelöst oder zerstört. Wer als Mönch überlebte, musste in die Armee oder ins weltliche Leben. Danach gab es in einem buddhistischen Land fast keinen sichtbaren Buddhismus mehr.
+
+![Verfallene Lehmziegelmauern, dahinter ein grünes Tal mit bewaldeten Hügeln](/bilder/buddhismus-und-moderne-manzushir.jpg "Die Ruinen des Klosters Mandschuschir südlich von Ulaanbaatar, fotografiert 2008. Es wurde in den Säuberungen der 1930er Jahre zerstört. | Foto: Yaan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manzushir.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
 
 Erst nach dem Ende der Parteiherrschaft 1990 konnte man offen sprechen. 1991 fand man Massengräber ermordeter Mönche, 2003 ein weiteres in der Hauptstadt Ulaanbaatar. Seither werden Klöster wiederaufgebaut. Viele Junge mussten die Religion ihrer Urgroßeltern aber erst wieder lernen.
 

@@ -13,7 +13,7 @@ bis: -400
 zeit: "5. Jahrhundert v. Chr."
 region: ["Asien"]
 created: "2026-12-28"
-updated: 2026-12-28
+updated: 2026-12-29
 erschienen: 2026-12-28T12:00:00+01:00
 ---
 
@@ -30,6 +30,8 @@ Der Buddha hat, soweit wir wissen, nichts aufgeschrieben. Seine Schüler sprache
 Selbst das Jahrhundert ist umkämpft. Für die meisten Forscher lebte er im fünften Jahrhundert vor Christus, manche halten auch eine spätere Zeit für möglich. Eine Minderheit meint sogar, seine Existenz sei nie wirklich bewiesen worden. Die große Mehrheit widerspricht: Ein Wanderlehrer namens Gotama habe gelebt und eine Gemeinschaft gegründet. Buddha ist kein Name, sondern ein Titel und bedeutet der Erwachte.
 
 Etwas Handfestes gibt es immerhin. In Lumbini, im Süden Nepals, steht eine Säule des Kaisers Ashoka. Ihre Inschrift nennt den Ort als Geburtsort. Aufgestellt wurde sie allerdings rund anderthalb Jahrhunderte nach seinem Tod.
+
+![Glatte braune Steinsäule in einem Gitter mit bunten Fahnen, dahinter ein weißer Tempelbau mit goldener Spitze](/bilder/buddha-lumbini-saeule.jpg "Die Säule des Kaisers Ashoka in Lumbini. | Foto: Shadow Ayush, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ashoka_Pillar,_Lumbini,_Rupandehi,_Nepal.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 ## Der Sohn, der nicht bleiben wollte
 
@@ -50,6 +52,8 @@ Seine eigene Frau dagegen heißt in den alten Texten meist nur die Mutter seines
 ## Warum man von ihm erzählte
 
 Mit etwa achtzig erkrankte er auf der Wanderschaft. Seinen Körper verglich er mit einem alten Karren, den nur noch Riemen zusammenhalten. In Kushinara starb er, und um die Überreste stritten Fürsten und Städte.
+
+![Steinrelief: Der Buddha liegt auf der Seite auf einem Lager zwischen zwei Bäumen, um ihn Trauernde, einige mit erhobenen Armen](/bilder/buddha-sterbebett-gandhara.jpg "So stellte man sich den Tod des Buddha viele Jahrhunderte später in Gandhara vor, 2. bis 3. Jahrhundert nach Christus. | Bild: [Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/38209), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 Seine Anhänger pilgerten an die Orte seines Lebens. Erzähler füllten die Lücken und erfanden Wunder, Bildhauer gaben ihm Jahrhunderte später ein Gesicht. Vermutlich braucht eine Lehre über das Leiden jemanden, an dem man sie sehen kann. Dass alles Entstandene vergeht, ist ein schwerer Satz. Ein gebrechlicher Alter, der sich einen Karren nennt, bleibt im Kopf.
 

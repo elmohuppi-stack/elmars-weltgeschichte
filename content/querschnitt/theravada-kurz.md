@@ -23,6 +23,8 @@ Um das Jahr 411 kamen einem Mönch aus China die Tränen. Er hieß Faxian und st
 
 Um ihn her lebte eine Mönchsstadt, nach seiner Zählung fünftausend Männer allein in diesem Haus. Wer ernährte so viele Menschen, die ihr Essen nicht selbst anbauen durften? Und was verlangte er dafür?
 
+![Riesige halbkugelförmige Stupa aus braunen Ziegeln mit einem viereckigen Aufsatz und einer Spitze; davor wirkt ein einzelner Mensch winzig.](/bilder/theravada-abhayagiri.jpg "Die große Stupa des Abhayagiri-Klosters in Anuradhapura, in heutiger Gestalt. Wie klein der Mensch davor ist, zeigt, welches Gewicht dieses Haus hatte. | Foto: Nicolas Chadeville, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Abhayagiri_Dagoba_(stupa)_in_Anuradhapura,_Sri_Lanka.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), verkleinert.")
+
 ## Eine volle Schale, ein goldener Pflug
 
 Ein Mönch soll weder säen noch ernten, kein Geld führen und nichts für morgen horten. Für einige wenige reichen die Schalen der Nachbarn. Tausende brauchen Felder, Speicher und Schutz.
@@ -32,6 +34,8 @@ All das hatte der König. Faxian hörte, er lasse in der Stadt Speisen für fün
 Umsonst war das nicht. Wer schenkte, verbesserte nach dieser Lehre sein Karma, auch für künftige Geburten. Ein König konnte sich außerdem vor dem Volk als Hüter des Glaubens zeigen. Die Schule, die so auf der Insel heimisch wurde, heißt Theravada, die „Lehre der Älteren“. Ihre Texte sind in Pali verfasst, und heute prägt sie auch Burma, Thailand, Laos und Kambodscha.
 
 Auf dem Festland ging das Geben weiter. In der Stadt Bagan in Burma ließ um 1113 ein Prinz für seinen todkranken Vater eine goldene Buddhafigur machen. Ihr schenkte er [drei Dörfer mit Sklaven](https://www.aa.tufs.ac.jp/~sawadah/ODSEAS/bagan/rkamrtxt-e.html). Solche Güter zahlten der Krone keine Abgaben mehr. Ein König hatte also gute Gründe, genau hinzusehen, wer da im gelben Gewand lebte.
+
+![Hohe, mehrfach geflickte Steinsäule, dicht mit runden burmesischen Schriftzeichen beschrieben.](/bilder/theravada-myazedi.jpg "Die burmesische Seite der Rajakumar-Inschrift in Bagan, um 1113. Die drei anderen Seiten sagen dasselbe auf Pali, Mon und Pyu. | Foto: Hybernator, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Myazedi-Inscription-Burmese.JPG), gemeinfrei.")
 
 ## Die Kette, die reißen kann
 
@@ -46,6 +50,8 @@ Also schickte der König 1476 angesehene Mönche über das Meer, damit sie sich 
 ## Wer reinigt, bestimmt
 
 Das Wort dafür klingt fromm: Der König „reinigt“ den Orden. Auf Sri Lanka tat das um 1165 [Parakramabahu I.](https://en.wikipedia.org/wiki/Parakramabahu_I) besonders gründlich. Drei zerstrittene Verbände sollten wieder einer werden. Mönche mit Frau und Kindern mussten gehen, Widerspenstige wurden ausgeschlossen. Wie vollständig die Vereinigung gelang, ist in der Forschung umstritten. Die Richtung des alten „Großen Klosters“ gewann jedenfalls die Oberhand.
+
+![Großer sitzender Buddha in Meditationshaltung, aus einer gestreiften Felswand gehauen, darüber ein modernes Schutzdach.](/bilder/theravada-gal-vihara.jpg "Eine der vier Figuren am Gal Vihara in Polonnaruwa, entstanden unter Parakramabahu im zwölften Jahrhundert. Das Dach ist modern. | Foto: Balou46, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LK-polonnaruwa-gal-vihara-01.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
 
 Warum ließ sich ein Orden das gefallen? Er konnte Mitglieder ausschließen, aber kaum erzwingen, dass sie auch gingen. Dafür brauchte er jemanden mit Soldaten.
 

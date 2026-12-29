@@ -106,6 +106,7 @@ export const REIHEN: Reihe[] = [
   {
     slug: 'buddhismus', titel: 'Buddhismus', leittitel: 'Der Weg aus dem Leiden',
     zeit: '5. Jh. v. Chr. – heute', von: -500,
+    bild: '/bilder/theravada-gal-vihara.jpg',
     wirkungTitel: 'Was der Buddhismus berührt hat',
     text: 'Wie aus der Einsicht eines Wanderlehrers eine Religion wurde, die in jedem Land anders aussieht.',
     gruppen: [

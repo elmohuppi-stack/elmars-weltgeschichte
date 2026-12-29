@@ -13,7 +13,7 @@ bis: -400
 zeit: "5. Jahrhundert v. Chr."
 region: ["Asien"]
 created: "2026-12-28"
-updated: 2026-12-28
+updated: 2026-12-29
 erschienen: 2026-12-28T12:00:00+01:00
 fragen:
   - frage: "Hat der Buddha wirklich gelebt?"
@@ -139,6 +139,8 @@ Im Dezember 1896 gruben in Südnepal Leute des nepalesischen Generals Khadga Shu
 
 Die Inschrift stammt von Kaiser Ashoka, der um 250 vor Christus große Teile Indiens beherrschte. Sein Weg zum Buddhismus ist Teil des Artikels [Buddha und Ashoka](/artikel/buddha-und-ashoka/). Auf der Säule heißt es, der Kaiser sei im zwanzigsten Jahr seiner Herrschaft hierher gekommen. Er habe den Ort verehrt, weil hier der Buddha geboren sei. Er habe die Säule errichten lassen und dem Dorf Lumbini die Abgaben auf ein Achtel gesenkt. Das Zeugnis ist kostbar, aber es entstand rund anderthalb Jahrhunderte nach seinem Tod.
 
+![Glatte braune Steinsäule in einem Gitter mit bunten Fahnen, dahinter ein weißer Tempelbau mit goldener Spitze](/bilder/buddha-lumbini-saeule.jpg "Die Säule in Lumbini, dahinter der Tempel der Mutter des Buddha. Auf ihr steht die Inschrift, mit der Ashoka den Ort als Geburtsort bezeugt. | Foto: Shadow Ayush, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ashoka_Pillar,_Lumbini,_Rupandehi,_Nepal.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
+
 2013 meldete ein Team um den britischen Archäologen Robin Coningham eine neue Entdeckung. Unter dem alten Tempel der Mutter des Buddha in Lumbini fanden sie Spuren eines hölzernen Bauwerks, das sie ins sechste Jahrhundert vor Christus datierten. In der Mitte blieb es offen, dort wuchs offenbar ein Baum. Coningham sah darin ein frühes Heiligtum. Richard Gombrich widersprach scharf: Nichts beweise, dass der Bau buddhistisch gewesen sei. Die Archäologin Julia Shaw erinnerte daran, dass die Verehrung von Bäumen in Indien älter ist als der Buddhismus. Der Befund ist also interessant, aber er verschiebt die Lebensdaten nicht sicher.
 
 Die Geburt selbst erzählt schon eine alte Lehrrede voller Wunder. Die Mutter, Maya, gebiert im Stehen. Das Kind macht sofort sieben Schritte, ein weißer Schirm wird über ihm gehalten, und es ruft: Ich bin der Höchste in der Welt. Zwei Wasserströme fallen vom Himmel, ein kühler und ein warmer, um Mutter und Sohn zu waschen. Sieben Tage später stirbt die Mutter und wird in einem Götterhimmel wiedergeboren.
@@ -163,6 +165,8 @@ Die bekannteste Fassung des Aufbruchs steht in der Einleitung zu den Wiedergebur
 
 Vorher öffnet er leise die Tür zum Gemach seiner Frau. Sie schläft auf einem mit Jasmin bestreuten Lager, die Hand auf dem Kopf des neugeborenen Sohnes. Er möchte das Kind ansehen, aber dann müsste er ihre Hand wegnehmen, und sie würde erwachen. So geht er und nimmt sich vor, den Sohn zu sehen, wenn er ein Buddha geworden ist. Götter dämpfen den Hufschlag seines Pferdes Kanthaka. Der Versucher Mara erscheint am Tor und verspricht ihm die Herrschaft über die Welt, wenn er umkehre. Am Fluss Anoma schickt er seinen Diener Channa zurück. Das Pferd, so heißt es, stirbt aus Kummer.
 
+![Zweigeteiltes Steinrelief: unten ein Reiter auf einem Pferd mit Gefolge und kleinen Gestalten unter den Hufen, oben ein sitzender Buddha, Frauen und ein Elefant](/bilder/buddha-auszug-nagarjunakonda.jpg "Der Auszug aus dem Palast, unten auf einem Relief aus Nagarjunakonda in Südindien, erste Hälfte des 3. Jahrhunderts nach Christus. Unter den Hufen drängen sich kleine Gestalten; in der Legende dämpfen Götter den Hufschlag. Zwischen dem Leben des Buddha und diesem Bild liegen viele Jahrhunderte. | Bild: [Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/38239), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 Die alten Reden erzählen es schlichter und härter. In einer sagt der Buddha selbst, er sei als junger, schwarzhaariger Mann fortgegangen, obwohl seine Eltern es nicht wollten und mit tränenüberströmtem Gesicht weinten. Er habe sich Haare und Bart geschoren und das ockerfarbene Gewand angelegt. Keine heimliche Nacht, keine schlafende Frau, keine gedämpften Hufe. Nur das Alter nennt eine andere Stelle, die Rede von seinem Tod: Neunundzwanzig sei er gewesen, als er fortging. Der Forscher Bhikkhu Analayo hat darauf hingewiesen, dass die spätere Flucht und das frühe Bild der weinenden Eltern schlecht zusammenpassen.
 
 Und die Frau? In den alten Texten in Pali hat sie nicht einmal den Namen, unter dem sie heute berühmt ist. Sie heißt meist nur die Mutter Rahulas, also nach ihrem Sohn. Frühe chinesische Übersetzungen nennen eine Frau namens Gopi. Der Name Yasodhara setzt sich erst später durch. In manchen nordindischen Überlieferungen wird Rahula sogar in der Nacht des Aufbruchs erst gezeugt. Auch daran sieht man, wie frei die Erzähler mit dieser Familie umgingen.
@@ -180,6 +184,8 @@ Die Texte nennen später sechs berühmte Lehrer, die mit ihm um Anhänger warben
 Auch Gotama suchte sich zunächst einen Lehrer. Er ging zu Alara Kalama und lernte dessen Versenkung. Bald beherrschte er sie, und der Lehrer bot ihm an, die Schüler gemeinsam zu führen. Er lehnte ab. Bei Uddaka Ramaputta ging es ebenso. Beide Male fand er, diese Versenkung führe nicht zum Erlöschen, sondern nur zu einer Wiedergeburt in einer sehr hohen, feinen Welt. Das Leiden war damit nicht gelöst.
 
 Also versuchte er den anderen Weg, den viele Asketen gingen: den Körper bezwingen. Eine Rede schildert es ohne Beschönigung. Er aß fast nichts, hielt den Atem an, bis ihm der Kopf dröhnte, und magerte so ab, dass Rippen und Wirbelsäule hervorstanden. Fünf andere Asketen blieben bei ihm und erwarteten, dass er bald die Wahrheit finde.
+
+![Schieferfigur eines sitzenden, ausgemergelten Körpers ohne Kopf mit hervortretenden Rippen und Adern, am Sockel ein Buddha zwischen Mönchen](/bilder/buddha-fastender.jpg "Der fastende Buddha, eine Figur aus Gandhara, 3. bis 5. Jahrhundert nach Christus. Der Kopf fehlt, Rippen und Adern treten hervor. Der Künstler hat die Askese so hart gezeigt, wie die alte Rede sie schildert. | Bild: [Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/38119), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 Dann erinnerte er sich an eine Szene aus der Kindheit. Sein Vater arbeitete, und er selbst saß im kühlen Schatten eines Rosenapfelbaums. Damals war er ohne Anstrengung in eine stille, freudige Ruhe geglitten. Er fragte sich, warum er eine solche Freude fürchten sollte, die mit Gier nichts zu tun hat. Und er begriff, dass er mit einem ausgehungerten Körper nicht dorthin zurückkommen konnte.
 
@@ -272,6 +278,8 @@ Später erzählt der Text, Mara sei wieder erschienen und habe ihn gedrängt, en
 Dann lädt ihn der Schmied Cunda zum Essen ein. Was dort auf den Tisch kam, ist umstritten: ein Gericht aus Schweinefleisch oder eines aus Pilzen, je nachdem, wie man den alten Ausdruck liest. Danach bekommt der Alte heftigen Durchfall und starke Schmerzen. Er geht trotzdem weiter. Unterwegs lässt er Ananda ausrichten, Cunda solle sich keine Vorwürfe machen. Diese Mahlzeit sei so verdienstvoll wie die, nach der er einst erwacht sei.
 
 In Kushinara legt er sich zwischen die Salbäume, die, so heißt es, außerhalb der Jahreszeit blühen. Ananda weint. Die Mönche erfahren, wohin sie künftig pilgern sollen: zum Ort der Geburt, des Erwachens, der ersten Lehre und des Todes. Ein Wanderer namens Subhadda wird noch als letzter Schüler aufgenommen. Die letzten Worte, die überliefert sind, lauten dem Sinn nach: Alles Entstandene vergeht, müht euch ohne nachzulassen.
+
+![Steinrelief: Der Buddha liegt auf der Seite auf einem Lager zwischen zwei Bäumen, um ihn Trauernde, einige mit erhobenen Armen](/bilder/buddha-sterbebett-gandhara.jpg "Der Tod des Buddha auf einem Relief aus Gandhara, 2. bis 3. Jahrhundert nach Christus. Er liegt auf der Seite zwischen zwei Bäumen, um ihn herum wird laut geklagt. | Bild: [Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/38209), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 Die Bewohner von Kushinara ehren den Leib sechs Tage lang mit Tanz und Musik. Erst als der angesehene Mönch Mahakassapa eintrifft, lässt sich der Scheiterhaufen anzünden. Danach streiten sich Fürsten und Städte um die Überreste. Sie werden auf acht Orte verteilt, dazu kommen ein Grabhügel über dem Gefäß und einer über der Asche. So entstehen zehn Stupas.
 

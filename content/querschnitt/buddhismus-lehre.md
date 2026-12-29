@@ -14,7 +14,7 @@ bis: 2026
 zeit: "Grundlagen"
 region: ["Asien"]
 created: "2026-12-28"
-updated: 2026-12-28
+updated: 2026-12-29
 fragen:
   - frage: "Was meint der Buddhismus mit Leiden?"
     abschnitt: "Zwei Pfeile"
@@ -126,6 +126,8 @@ Man darf daraus nicht schließen, Liebe zum eigenen Kind sei ein Fehler, den ein
 
 In einem Tierpark bei Benares, so die Überlieferung, sprach der Erwachte zum ersten Mal vor fünf früheren Gefährten. Die Szene erzählt auch der Artikel [Buddha und Ashoka](/artikel/buddha-und-ashoka/). Diese [erste Rede](https://www.accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html) beginnt mit einer Warnung nach zwei Seiten. Wer dem Genuss nachjagt, kommt nicht ans Ziel. Wer sich selbst quält, auch nicht. Beides hatte der Buddha selbst hinter sich. Dazwischen liegt der mittlere Weg.
 
+![Steinrelief: Der sitzende Buddha greift an ein Rad, unter ihm liegen zwei Tiere, zu beiden Seiten sitzen Mönche](/bilder/buddhismus-lehre-erste-rede.jpg "Die erste Rede auf einem Relief aus Gandhara, etwa 2. Jahrhundert nach Christus. Der Buddha greift an das Rad, das Zeichen seiner Lehre; die Tiere unter dem Sitz stehen für den Tierpark. Hinter ihm links steht mit Vajrapani ein Begleiter, den die Rede nicht kennt. | Bild: [Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/38118), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 Dann folgen vier Sätze, die man die vier edlen Wahrheiten nennt. Es gibt das Leiden: Geburt, Alter, Tod, Kummer, mit Unliebem vereint und von Liebem getrennt sein, nicht bekommen, was man will. Es hat einen Ursprung, den Durst. Es kann aufhören, wenn der Durst restlos losgelassen wird. Und es gibt einen Weg dorthin.
 
 Der Aufbau erinnert an einen Arzt am Krankenbett. Er stellt fest, woran der Kranke leidet, sucht die Ursache, sagt, ob Heilung möglich ist, und verschreibt eine Behandlung. Oft wird behauptet, der Buddha habe dieses Schema der indischen Medizin entliehen. Belegen lässt sich das schwer, aber der Vergleich ist in der Überlieferung alt und beliebt.
@@ -209,6 +211,8 @@ Sariputta erklärt es mit [zwei Schilfbündeln](https://www.accesstoinsight.org/
 Bekannt ist eine [Kette aus zwölf Gliedern](https://www.accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html). Sie beginnt beim Nichtwissen und führt über die Antriebe, das Bewusstsein, Name und Form, die sechs Sinne, die Berührung und das Gefühl zum Durst. Aus dem Durst wird Ergreifen, daraus Werden, daraus Geburt, und mit der Geburt kommen Alter und Tod.
 
 Zwölf Glieder behält beim Hören niemand. Entscheidend ist eine Stelle in der Mitte, vom Gefühl zum Durst. Ein Geschmack ist angenehm. Daran lässt sich nichts ändern. Ob daraus ein Habenwollen wird, das sich festbeißt, ist dagegen nicht ausgemacht. An dieser Fuge kann die Übung ansetzen. Darum ist die Lehre kein Fatalismus: Wenn eine Bedingung wegfällt, fällt alles weg, was auf ihr ruht.
+
+![Schema: zwölf Kästen untereinander, von Nichtwissen bis Alter und Tod; zwischen Gefühl und Durst ist die Stelle markiert, an der die Übung ansetzen kann](/bilder/buddhismus-lehre-kette.svg "Die zwölf Glieder als Reihe. Man muss sie nicht auswendig wissen: Es kommt auf die Fuge zwischen Gefühl und Durst an. | Eigene Darstellung nach der [Lehrrede SN 12.2](https://www.accesstoinsight.org/tipitaka/sn/sn12/sn12.002.than.html).")
 
 Der Buddha verglich seine Entdeckung mit der eines Wanderers, der im Urwald auf einen [alten Pfad](https://www.accesstoinsight.org/tipitaka/sn/sn12/sn12.065.than.html) stößt. Er folgt ihm und findet eine verfallene Stadt mit Gärten und Teichen. Er meldet es dem König, und die Stadt wird neu besiedelt. So, sagt der Buddha, habe auch er nichts erfunden. Er habe einen Weg wiedergefunden, den frühere Erwachte gegangen seien. Die Lehre versteht sich als Entdeckung eines Gesetzes, das gilt, ob jemand es kennt oder nicht.
 
@@ -297,6 +301,8 @@ Von den Jainas trennten ihn die strenge Askese und die Deutung des Karma, von de
 In einem Wald bei Kosambi hob der Buddha ein paar Blätter auf und fragte die Mönche, was mehr sei, die Blätter in seiner Hand oder die an den Bäumen. Die an den Bäumen, natürlich. So, sagte er, sei auch das, was er wisse und [nicht gelehrt habe](https://www.accesstoinsight.org/tipitaka/sn/sn56/sn56.031.than.html), weit mehr als das Gelehrte. Gelehrt habe er die vier Wahrheiten, weil sie zum Ziel führen.
 
 Aber welche Blätter in dieser Hand stammen wirklich von ihm? Er hat nichts aufgeschrieben. Seine Reden wurden auswendig gelernt und gemeinsam aufgesagt, mit vielen Wiederholungen, die dem Gedächtnis helfen. Nach der Chronik von Sri Lanka schrieb man sie dort erst im ersten Jahrhundert vor Christus nieder. Dazwischen liegen Jahrhunderte, Schulspaltungen und Übertragungen in andere Sprachen.
+
+![Schmale, brüchige Streifen aus brauner Birkenrinde, dicht in Zeilen mit dunkler Tinte beschrieben](/bilder/buddhismus-lehre-birkenrinde.jpg "Beschriebene Birkenrinde aus Gandhara, erste Hälfte des 1. Jahrhunderts nach Christus. Die Bruchstücke gehören zu den frühen buddhistischen Handschriften, die aus dieser Gegend erhalten sind. Auch sie entstanden Jahrhunderte nach dem Lehrer. | Bild: British Library (Or. 14915), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fragmentary_Buddhist_text_-_Gandhara_birchbark_scrolls_(1st_C),_part_31_-_BL_Or._14915.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 Die Fachleute ziehen daraus sehr verschiedene Schlüsse. Der Vergleich liefert den stärksten Grund zur Zuversicht. Viele Lehrreden sind auch in chinesischen Übersetzungen aus anderen Schulen erhalten, und Forscher wie der Mönch Analayo zeigen, dass der [Lehrgehalt weitgehend übereinstimmt](https://en.wikipedia.org/wiki/Pre-sectarian_Buddhism). Gombrich findet die großen Sammlungen so eigenwillig und zusammenhängend, dass er dahinter einen einzelnen Kopf erkennt. Gregory Schopen dagegen warnt, über den Inhalt lasse sich vor dem vierten Jahrhundert nach Christus wenig Sicheres sagen. Die Übereinstimmung der Schulen könne auch daher kommen, dass sie voneinander abschrieben und glätteten.
 

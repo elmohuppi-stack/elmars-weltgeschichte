@@ -23,6 +23,8 @@ Eine Wohnung in Hannover, 1978. Vietnamesische Buddhisten sind zusammengekommen,
 
 Hundertvierzig Jahre früher hatte alles ganz anders angefangen. 1837 trafen in Paris 24 Handschriften aus Nepal ein, verfasst auf Sanskrit, in dem in Indien lange die Gelehrten schrieben. Der Gelehrte Eugène Burnouf machte sich ans Lesen und schrieb ein dickes Buch über den indischen Buddhismus. So kam der Buddha zunächst auf Papier nach Europa, ohne Mönche, ohne Glocken, ohne Räucherwerk.
 
+![Bronzemedaillon mit dem Kopf Eugène Burnoufs im Profil, halblanges gewelltes Haar, daneben sein Namenszug](/bilder/buddhismus-im-westen-burnouf.jpg "Eugène Burnouf im Jahr 1840, vier Jahre vor seinem großen Buch über den indischen Buddhismus. Das Medaillon schuf der Bildhauer David d’Angers. | David d’Angers, 1840, Musée Carnavalet Paris, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_d%27Eug%C3%A8ne_Burnouf_(1801-1852),_orientaliste,_S321.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 Was suchte der Westen in dieser Religion, und was fand er?
 
 ## Ein Lehrer ohne Weihrauch
@@ -50,6 +52,8 @@ Hilft das? Bei Depressionen senkte eine verwandte Therapie das Risiko eines Rüc
 ## Und die Wohnung in Hannover?
 
 Bald erreichten Bootsflüchtlinge aus Vietnam das Land Niedersachsen, und der kleine Kreis wuchs. 1991 weihte sie mit rund 7000 Gästen die Pagode Viên Giác ein. Heute hängen in einem Gedenkraum mehr als 1600 Fotos von Verstorbenen, und zum Neujahrsfest füllt sich das Haus. Auch Menschen aus Thailand haben ihre Tempel. In Berlin gehen Mönche am Samstag vor einem thailändischen Lebensmittelgeschäft auf ihre Almosenrunde. Von den Buddhisten in Deutschland, meist auf 250.000 bis 300.000 geschätzt, ist rund die Hälfte aus Asien eingewandert.
+
+![Weiße Figur eines Bodhisattva auf einem Lotossockel in einem Brunnen, dahinter das Tempelgebäude und ein gestufter Pagodenturm](/bilder/buddhismus-im-westen-vien-giac.jpg "Die Pagode Viên Giác in Hannover, 2008. Turm und Gebetshalle stehen für das, was die Einwanderer brauchten: einen Ort für Rezitationen, Feste und das Gedenken an die Toten. | Foto: KWa, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vien-Giac-Pagode_Hannover.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
 
 Hat der Westen also gefunden, worauf er aus war? Nur zum Teil. Gesucht hatte er erst eine vernünftige Lehre, dann eine Erfahrung, dann eine Methode gegen Stress. Davon fand er etwas und ließ anderes liegen. Die Gelehrten hielten zunächst Texte in der Hand, aber keine lebende Gemeinde. Die Kliniken bekamen ihre Übung, weil das religiöse Ziel wegblieb. Die Menschen mit ihren Festen und Toten hatte kaum jemand gesucht. Und doch teilen sich beide heute mitunter einen Tempel.
 

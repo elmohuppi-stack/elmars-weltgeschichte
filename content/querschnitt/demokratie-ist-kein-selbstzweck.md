@@ -144,7 +144,7 @@ Die Geschichte des Fortschritts ist keineswegs nur eine Geschichte von Demokrati
 
 Das Deutsche Kaiserreich ist der unbequemere Fall. Sein Reichstag wurde immerhin von allen Männern ab 25 Jahren gewählt, gleich und direkt, früher als in vielen gefeierten Demokratien. Die Regierung aber hing am Vertrauen des Kaisers. In dieser Zwitterordnung stieg Deutschland zu einer führenden Industrie- und Wissenschaftsmacht auf und führte die ersten großen Sozialversicherungen ein.
 
-Japan verwandelte sich nach 1868 unter der Meiji-Regierung binnen weniger Jahrzehnte von einem weithin abgeschlossenen Land in eine Industriemacht. Eine Verfassung kam 1889, ein Parlament 1890, die Macht blieb bei einer kleinen Elite. Mehr darüber steht in der [Geschichte Japans](/artikel/geschichte-japans/).
+Japan verwandelte sich nach 1868 unter der Meiji-Regierung binnen weniger Jahrzehnte von einem weithin abgeschlossenen Land in eine Industriemacht. Eine Verfassung kam 1889, ein Parlament 1890, die Macht blieb bei einer kleinen Elite. Mehr darüber steht in der [Geschichte Japans](/artikel/japan/).
 
 Der schärfste Fall ist Südkorea. Als General Park Chung-hee 1961 putschte, war das Land arm und vom Krieg gezeichnet. Unter seiner Herrschaft entstanden Stahlwerke, Werften und eine exportstarke Industrie, begleitet von Folter, Zensur und niedergeschlagenen Protesten. Erst 1987 erzwang eine Massenbewegung freie Wahlen.
 

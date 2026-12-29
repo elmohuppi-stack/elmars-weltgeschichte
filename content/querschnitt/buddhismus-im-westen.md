@@ -107,6 +107,8 @@ Im April 1837 trafen in Paris Handschriften ein, die eine lange Reise hinter sic
 
 Burnouf beherrschte Sanskrit und hatte auch über Pali gearbeitet, eine zweite alte Sprache Indiens. Nun las er Schriften, die in Europa so gut wie niemand kannte. 1844 erschien sein dickes Buch zur Einführung in die Geschichte des indischen Buddhismus. Gedacht war es als Vorbereitung auf eine Übersetzung des Lotos-Sutra, eines der wichtigsten Texte des [Großen Fahrzeugs](/artikel/grosses-fahrzeug/). Die Übersetzung selbst erschien 1852, in Burnoufs Todesjahr, und war Hodgson gewidmet.
 
+![Bronzemedaillon mit dem Kopf Eugène Burnoufs im Profil, halblanges gewelltes Haar, daneben sein Namenszug](/bilder/buddhismus-im-westen-burnouf.jpg "Eugène Burnouf im Jahr 1840, vier Jahre vor seinem großen Buch über den indischen Buddhismus. Das Medaillon schuf der Bildhauer David d’Angers. | David d’Angers, 1840, Musée Carnavalet Paris, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_d%27Eug%C3%A8ne_Burnouf_(1801-1852),_orientaliste,_S321.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 Das Buch hatte Folgen. Es stellte den Buddha als menschlichen Lehrer vor, nicht als Gott und nicht als Fabelwesen. Gelesen wurde es in Europa und in Amerika, von Philosophen wie Schopenhauer und Nietzsche, von den Amerikanern Emerson und Thoreau. Richard Wagner nutzte es für den Entwurf einer Oper über eine buddhistische Legende, die er nie vollendete.
 
 So begann der Buddhismus im Westen, nämlich auf Papier. Er kam ohne Mönche, ohne Glocken, ohne Räucherwerk. Wer sich für ihn begeisterte, begeisterte sich für etwas, das er gelesen hatte.
@@ -165,6 +167,8 @@ Der Erste Weltkrieg legte die kleine Bewegung still. Danach erwachte sie in Berl
 
 In Berlin war es der homöopathische Arzt Paul Dahlke. Sein erstes buddhistisches Buch war 1903 erschienen. Er war auch nach Ceylon gereist und hatte dort bei gelehrten Mönchen Pali gelernt. Im Herbst 1923, mitten in der Inflation, erwarb er in Frohnau am nördlichen Stadtrand ein großes Grundstück. Dort entstand 1924 das [Buddhistische Haus](https://en.wikipedia.org/wiki/Buddhism_in_Germany). Hecker nennt es den ersten buddhistischen Tempel im westlichen Europa. Dahlke starb 1928 und wurde gegen die Vorschriften auf dem Gelände begraben. Seine Schwester Bertha führte das Haus fort.
 
+![Steinernes Tor mit der Aufschrift Das Buddhistische Haus, dahinter führt eine Treppe durch den Wald den Hang hinauf](/bilder/buddhismus-im-westen-haus-frohnau.jpg "Der Eingang zum Buddhistischen Haus in Berlin-Frohnau, 2015. Das Tor und die Treppe führen auf das Grundstück, das Dahlke mitten in der Inflation erwarb. | Foto: Fridolin freudenfett, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Frohnau_Edelhofdamm_Das_Buddhistische_Haus-001.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
+
 In München sammelte Georg Grimm seine Anhänger, ein katholisch erzogener Richter. Sein Hauptwerk von 1915 hieß "Die Lehre des Buddha, die Religion der Vernunft". Er gründete 1921 zusammen mit Seidenstücker eine Gesellschaft, aus der später die Altbuddhistische Gemeinde wurde. 1933 zog er nach Utting am Ammersee.
 
 Worum stritten sie? Um das Ziel des ganzen Weges. Dahlke verstand das Nirwana als Erlöschen. Wo die Gier endet, bleibt kein Ich übrig, das irgendwo ankommt. Grimm las die Texte anders. Für ihn verneinte der Buddha nur, dass Körper, Gefühle und Gedanken unser Selbst seien. Das wahre Selbst liege jenseits davon und gehe im Nirwana nicht unter.
@@ -202,6 +206,8 @@ Mit Burnoufs Handschriften hat das wenig zu tun. Und doch ist es westlicher Budd
 ## Ein Vortrag in Chicago und ein Bogen in Sendai
 
 Der nächste große Zustrom kam aus Japan, und er lief über Amerika. 1893 tagte in Chicago das Weltparlament der Religionen. Aus Japan war der Zen-Meister [Shaku Soen](https://en.wikipedia.org/wiki/Soyen_Shaku) angereist. Seine Rede handelte von Ursache und Wirkung. Ins Englische hatte sie sein junger Schüler D. T. Suzuki übertragen, vorgelesen wurde sie von dem Amerikaner John Henry Barrows.
+
+![Sepiafoto eines vollen Saals: auf dem Podium sitzen dicht gedrängt Männer im Gehrock und Gäste in asiatischen und geistlichen Gewändern](/bilder/buddhismus-im-westen-chicago-1893.jpg "Das Weltparlament der Religionen in Chicago, 1893. Zwischen den Herren im Gehrock sitzen Gäste aus Asien in ihren Gewändern: Hier sprachen Vertreter östlicher Religionen selbst, statt nur beschrieben zu werden. | Foto: unbekannt, 1893, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1893parliament.jpg), gemeinfrei.")
 
 In Chicago lernte Shaku den Verleger Paul Carus kennen. Carus bat um einen Zen-Kenner, der Englisch konnte, und Shaku schickte Suzuki. Aus dem jungen Mann wurde einer der wirkungsvollsten Vermittler des Zen im Westen. Er rückte eine unmittelbare Erfahrung in den Mittelpunkt, jenseits von Lehrsätzen und Riten. Wie viel davon japanischer Zen war und wie viel Suzukis eigene Auswahl, wird in der Forschung diskutiert. Der Teil über den [Buddhismus in Ostasien](/artikel/buddhismus-in-ostasien/) zeigt, wie sehr in Japan gerade Klosterregeln und Totenriten den Alltag prägen.
 
@@ -248,6 +254,8 @@ Jahrzehnte später fand der Stoff noch einmal ein großes Publikum. Der tibetisc
 Zurück in die Wohnung an der Kestnerstraße. Ende der Siebzigerjahre kamen vietnamesische Bootsflüchtlinge nach Niedersachsen. Die buddhistische Gemeinde mietete 1980 größere Räume. 1987 wurde zum Vesakh-Fest, das an Geburt, Erwachen und Tod des Buddha erinnert, der Grundstein gelegt. 1991 weihte man in Hannover die [Pagode Viên Giác](https://de.wikipedia.org/wiki/Pagode_Vi%C3%AAn_Gi%C3%A1c) ein, mit rund 7000 Gästen.
 
 Der Bau kostete rund neun Millionen Mark. Heute prägt ein 24 Meter hoher Turm mit etwa zehntausend kleinen Buddhafiguren das Bild. Zum Haus gehört auch eine Bibliothek mit rund 6000 Bänden.
+
+![Weiße Figur eines Bodhisattva auf einem Lotossockel in einem Brunnen, dahinter das Tempelgebäude und ein gestufter Pagodenturm](/bilder/buddhismus-im-westen-vien-giac.jpg "Die Pagode Viên Giác in Hannover, 2008. Turm und Gebetshalle stehen für das, was die Einwanderer brauchten: einen Ort für Rezitationen, Feste und das Gedenken an die Toten. | Foto: KWa, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vien-Giac-Pagode_Hannover.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
 
 Wer die Pagode besucht, findet mehr als einen stillen Kursraum. Morgens und abends wird rezitiert. Die Gebetshalle fasst etwa 700 Menschen. In einem eigenen Gedenkraum hängen mehr als 1600 Fotos von Verstorbenen. Zum Neujahrsfest Tết und zum Ahnenfest Ullambana füllt sich das Haus. Hier lebt ein [chinesisch geprägter Buddhismus](/artikel/buddhismus-in-china/) weiter, zu dem auch Vietnam zählt, mit Totengedenken und hilfreichen Buddhas.
 

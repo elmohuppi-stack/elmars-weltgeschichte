@@ -13,7 +13,7 @@ bis: 2026
 zeit: "Grundlagen"
 region: ["Asien"]
 created: "2026-12-28"
-updated: 2026-12-28
+updated: 2026-12-29
 erschienen: 2026-12-28T12:10:00+01:00
 fragen:
   - frage: "Warum brauchen Mönche, die der Welt entsagt haben, die Laien?"
@@ -111,6 +111,8 @@ So erzählt es die Überlieferung. Der Prinz wollte nicht verkaufen. Als der Kau
 
 Niemand weiß, wie viel davon geschehen ist. Aber die Menschen, die die Geschichte erzählten, fanden sie so wichtig, dass sie sie in Stein hauen ließen. Am Stupa von Bharhut zeigt ein rundes Relief die Szene, wohl aus dem zweiten Jahrhundert vor Christus. Kleine, eckige Münzen werden von einem Ochsenkarren geladen und zwischen den Bäumen ausgelegt. Die Inschrift darunter nennt den Kaufmann beim Namen.
 
+![Rundes Steinrelief mit Ochsenkarren, Männern, die viereckige Münzen auf dem Boden auslegen, Bäumen und Gebäuden, darunter eine Inschrift](/bilder/buddhismus-leben-bharhut-jetavana.jpg "Der Kauf des Hains auf dem Relief vom Stupa von Bharhut, wohl 2. Jahrhundert vor Christus, in einer Aufnahme von 1875. Unten lädt man vom Ochsenkarren, rechts werden die eckigen Münzen Stück an Stück ausgelegt. | Foto: Joseph David Beglar, 1875, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jetvan_bharhut.JPG), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
+
 Man sollte das Bild einen Augenblick ansehen. Der Buddha hatte Haus, Frau, Sohn und Erbe verlassen. Von seinem Weg erzählt [der erste Teil dieser Reihe](/artikel/buddha/). Er lehrte, dass Gier und Festhalten zum Leiden führen. Was er damit meinte, steht im [Teil über die Lehre](/artikel/buddhismus-lehre/). Und nun feiert eine Steinplatte, dass jemand einen Wald mit Geld zugedeckt hat.
 
 Das ist kein Widerspruch, den spätere Generationen übersehen hätten. Er ist der Kern der Sache. Wer alles aufgibt, kann nur leben, wenn andere nicht alles aufgeben. Ein Orden von Bettlern braucht Häuser voller Reis. Er braucht Menschen mit Feldern, Läden und Familien, die ihm etwas abgeben wollen. Die Frage dieses Teils lautet deshalb: Wie wird aus einer Lehre der Weltentsagung eine Religion für ganze Gesellschaften, mit Bauern, Königinnen, Händlern, Kindern und Toten?
@@ -136,6 +138,8 @@ Wer die [Geschichte des christlichen Mönchtums](/artikel/moenchtum/) kennt, fin
 ## Die Schale am Morgen
 
 Kurz nach Sonnenaufgang, in einem Dorf in Laos, Thailand oder Sri Lanka, kommen Männer in safranfarbenen oder rostroten Gewändern die Straße herauf. Sie gehen barfuß, einer hinter dem anderen, nach dem Alter geordnet. Vor den Häusern warten Frauen mit Körben. Eine hat Klebreis gekocht, eine andere Bananen in Blätter gewickelt. Sie knien oder stehen, legen die Gabe in die Schale, und die Mönche gehen weiter.
+
+![Drei junge barfüßige Mönche in orangefarbenen Gewändern mit Almosenschalen, rechts knien junge Frauen auf Matten und legen Gaben hinein](/bilder/buddhismus-leben-almosengang.jpg "Almosengang auf der Insel Don Det im Süden von Laos, 2018. | Foto: Basile Morin, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Buddhist_alms_in_Si_Phan_Don.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 Nach unserem Alltagsgefühl müsste nun einer danken. Es dankt aber niemand, jedenfalls nicht der Mönch dem Geber. In vielen Ländern bedankt sich eher der Geber, denn der Mönch gibt ihm die Gelegenheit, Gutes zu tun. Die Schale ist kein Bettelnapf. Sie ist eine Einladung.
 
@@ -223,11 +227,15 @@ Auch Mönche und Nonnen gaben. Das haben Inschriften an den frühen Stupas gezei
 
 Das große Beispiel fürs Geben ist eine Erzählung aus den Geschichten von den früheren Leben des Buddha. Prinz Vessantara verschenkt alles, den königlichen Elefanten, sein Vermögen und schließlich sogar seine Kinder und seine Frau. Am Ende wird alles wieder gut. Im Nordosten Thailands und in Laos feiert man nach der Ernte, meist im Februar oder März, ein Fest, bei dem diese Geschichte in voller Länge vorgetragen wird. Es gilt als das größte Verdienstfest des Jahres. Die Dorfbewohner holen den Prinzen in einer Prozession zurück, die Mönche lesen Stunde um Stunde, und wer alle Abschnitte hört, so glauben viele, wird in die Zeit des nächsten Buddha hineingeboren. Dass die Geschichte heute auch Unbehagen weckt, gehört dazu. Ein Vater, der seine Kinder weggibt, lässt sich nicht leicht als Vorbild erklären.
 
+![Schwarz-Weiß-Aufnahme einer thailändischen Malerei: oben eine Familie in einem Prunkwagen, unten zieht ein Mann einen leeren Wagen](/bilder/buddhismus-leben-vessantara.jpg "Prinz Vessantara verschenkt seinen Wagen, Malerei auf Papier aus Thailand, spätes 19. oder 20. Jahrhundert. Oben sitzt die Familie noch im Wagen, unten wird er leer davongezogen. | Bild: [Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/38066), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 ## Stupas, Knochen, Bilder
 
 Als der Buddha starb, so berichtet die Lehrrede über seine letzten Tage, sollte sein Körper behandelt werden wie der eines Weltherrschers: in Tücher gehüllt, in ein Ölgefäß gelegt und verbrannt. Die Mönche sollten sich darum nicht kümmern. Das sei Sache frommer Laien. Danach stritten die Fürsten um die Überreste. Ein Brahmane namens Dona schlichtete, indem er die Knochen in acht Teile teilte. Er selbst behielt die Urne, ein weiteres Volk bekam die Asche. So entstanden der Erzählung nach zehn Grabhügel.
 
 Aus dem Grabhügel wurde der Stupa, ein halbkugeliger Bau mit Reliquien im Inneren. Man betritt ihn nicht. Man umschreitet ihn im Uhrzeigersinn, mit Blumen, Lampen oder Räucherwerk in den Händen. Aus der Kuppel wurden in Sri Lanka weiße Glocken, in Myanmar vergoldete Kegel, in China und Japan vielstöckige Pagoden, in Tibet die Chörten am Wegrand. Die Form änderte sich, das Umschreiten blieb.
+
+![Großer halbkugeliger Steinbau mit umlaufendem Zaun und einem reich mit Reliefs geschmückten Tor](/bilder/buddhismus-leben-stupa-sanchi.jpg "Der große Stupa von Sanchi in Zentralindien. Kuppel, Zaun und Tor: Man betritt ihn nicht, man geht außen herum. | Foto: Bernard Gagnon, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stupa_1,_Sanchi_02.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
 
 Reliquien machen den abwesenden Lehrer anwesend. In Kandy auf Sri Lanka wird ein Zahn verehrt, den man dem Buddha zuschreibt. Wer ihn besaß, galt lange als rechtmäßiger Herrscher der Insel. In China ließ ein Kaiser der Tang-Zeit einen Fingerknochen in Prozession in den Palast tragen, was den Gelehrten Han Yu zu einer berühmten Protestschrift trieb. Echtheit im heutigen Sinn lässt sich bei solchen Stücken meist nicht prüfen. Für die Verehrer zählt die Verbindung.
 

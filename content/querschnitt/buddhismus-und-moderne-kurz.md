@@ -23,6 +23,8 @@ Ein großer Platz in Nagpur, mitten in Indien, ist voller Menschen. Es ist der 1
 
 Nun spricht er einem Mönch die alten Formeln nach und nimmt Zuflucht zum Buddha. Danach leitet er die Menge selbst an, ihm zu folgen. Je nach Schätzung sind es zwischen 365.000 und einer halben Million Menschen.
 
+![Schwarzweißfoto: Ambedkar in weißer Kleidung mit dunkler Brille im Sessel, neben ihm ein alter Mönch, davor und dahinter viele Menschen](/bilder/buddhismus-und-moderne-ambedkar.jpg "Nagpur, 14. Oktober 1956: Ambedkar (im Sessel, mit dunkler Brille) und rechts der Mönch Chandramani, der ihm die Formeln vorsprach. | Foto: unbekannt, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dr._BR_Ambedkar_with_Bhante_Chandramani_during_conversion_at_Deekshabhoomi,_Nagpur_14_October_1956.jpg), gemeinfrei.")
+
 Lange hatten sich die Mönche vieler Länder auf Könige gestützt. Was tut eine solche Religion, wenn die Könige fallen?
 
 ## Ein Mönch lernt von seinen Gegnern
@@ -38,6 +40,8 @@ So hatte die Lehre neue Hüter gefunden. Doch wer eine Religion trägt, will oft
 ## Im Namen der Nation
 
 In Japan brach 1868 die alte Herrschaft zusammen. Die neue Regierung setzte auf den Kaiser und die einheimischen Götter. Vielerorts wurden Statuen zertrümmert und Tempel abgerissen. Der angeschlagene Buddhismus wollte nun beweisen, dass er zur Nation gehörte.
+
+![Holzschnitt: Männer werfen Schriftrollen und Tempelgerät in ein großes Feuer, links klagt ein Mönch, rechts gibt ein Mann mit Fächer Anweisungen](/bilder/buddhismus-und-moderne-meiji.jpg "Schriften und Tempelgerät gehen in Flammen auf, ein Mönch kann nur zusehen. Die Illustration aus einem japanischen Buch der frühen Meiji-Zeit entstand wenige Jahre nach den Zerstörungen. | Aus Yokogawa Shūtō, Kaika no iriguchi, um 1873, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Haibutsu_kishaku_in_the_Meiji.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 Als Japan 1904 gegen Russland Krieg führte, ging der Zen-Meister Shaku Soen als Feldgeistlicher an die Front. Aus Russland bat ihn der Dichter Tolstoi, mit ihm gegen diesen Krieg die Stimme zu erheben. Soens Antwort war ein Nein: Manchmal sei das Töten nötig. In den folgenden Jahrzehnten stellten sich führende Vertreter vieler Schulen hinter Japans Eroberungen.
 

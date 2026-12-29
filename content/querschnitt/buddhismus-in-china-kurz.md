@@ -47,6 +47,8 @@ Beim Verbeugen gingen die Wege auseinander. Der Mönch Huiyuan im Süden bestand
 
 Gelehrte Schulen ordneten ganze Bibliotheken von Sutras. Daneben wuchsen Wege, die mit weniger Gelehrsamkeit auskamen. Die Schule vom Reinen Land versprach: Wer den Namen des Buddha Amitabha anruft, kann in dessen Land wiedergeboren werden. Die Formel ließ sich beim Spinnen sprechen, auf dem Feld und am Sterbebett. Ebenso nah rückte Guanyin, der Bodhisattva des Mitgefühls, der jedem helfen soll, der ihn ruft. In späteren Jahrhunderten wurde aus der indischen Männergestalt die weiß gekleidete Frau, die man heute in chinesischen Tempeln sieht.
 
+![Japanische Hängerolle: oben Amida mit zwei Begleitern in einem Palastparadies, darunter Ströme und ein Weg, unten Häuser, Menschen und wilde Tiere.](/bilder/buddhismus-in-china-weisser-pfad.jpg "Shandaos Gleichnis, rund sechs Jahrhunderte später in Japan gemalt (13. Jahrhundert): unten die Welt mit ihren Gefahren, in der Mitte links der rote Feuerstrom, oben das Reine Land des Buddha Amitabha, japanisch Amida. | Bild: [Cleveland Museum of Art](https://clevelandart.org/art/1955.44), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 Das Chan setzte auf Einsicht in den eigenen Geist. Sein berühmtester Held ist Huineng, ein Holzsammler, der nicht lesen kann und mit wenigen Versen den gelehrtesten Schüler des Klosters übertrumpft. Die Forschung liest die Szene freilich nicht als Protokoll. Sie ist auch ein Stück Parteigeschichte, lange nach Huinengs Tod erzählt.
 
 Dann kam das Jahr 845. Die Staatskasse war leer, die Klöster hatten Land und Metall, und Kaiser Wuzong neigte zum Daoismus. Laut amtlicher Zählung ließ er mehr als 4600 Klöster beseitigen und rund 260.000 Mönche und Nonnen ins weltliche Leben zurückschicken. 846 starb er, und sein Nachfolger lockerte den Kurs. Viele gelehrte Schulen erholten sich nie ganz. Reines Land und Chan kamen besser durch: Einen auswendig gerufenen Namen kann niemand beschlagnahmen.
@@ -54,6 +56,8 @@ Dann kam das Jahr 845. Die Staatskasse war leer, die Klöster hatten Land und Me
 ## Für beide Eltern
 
 Zwei Jahrzehnte nach dem Sturm, 868, ließ ein gewisser Wang Jie das Diamant-Sutra drucken, zur freien Verteilung und für seine beiden Eltern. Die Rolle aus der Oase Dunhuang ist das älteste erhaltene gedruckte Buch mit Datum. Ein indischer Text in Kumarajivas Chinesisch, vervielfältigt mit chinesischer Technik, als Dienst eines Sohnes: Enger ließ sich beides kaum verbinden.
+
+![Gedrucktes Titelbild: Der Buddha sitzt hinter einem Altartisch und lehrt, umgeben von Mönchen und Schutzfiguren; links chinesische Schriftzeichen.](/bilder/buddhismus-in-china-diamant-sutra.jpg "Titelbild der Rolle des Wang Jie von 868: Der Buddha lehrt, links unten kniet sein Schüler Subhuti. Die Rolle aus Dunhuang liegt heute in der British Library. | Bild: [British Library, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jingangjing.jpg), verkleinert, [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 Chinesisch wurde die Lehre also nicht durch einen Beschluss. Übersetzer fanden ihr eine Sprache, Verteidiger verbanden sie mit den Ahnen, und einfache Übungen trugen sie in den Alltag. Zugleich blieb vieles erkennbar indisch, der Orden etwa und die Lehre von Tat und Wiedergeburt. Liu Ying konnte seine Gäste nur mit nachgeahmten Lauten benennen. Wang Jie brauchte nichts mehr zu erklären.
 

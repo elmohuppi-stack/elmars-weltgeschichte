@@ -23,6 +23,8 @@ Lhasa, 1682: Der Fünfte Dalai Lama ist tot. Kaum jemand erfährt davon. Sein Re
 
 Der Regent will offenbar Ruhe im Land, und er will einen riesigen Palast fertigstellen. So wächst auf einem Hügel über der Stadt der Potala weiter, unter der Autorität eines Toten. Heimlich sucht man unterdessen das Kind, als das der Tote wiedergekehrt sein soll.
 
+![Der Potala auf seinem Hügel in Lhasa: hohe weiße Mauern, in der Mitte der dunkelrote Palastteil, davor ein Stupa](/bilder/tibetischer-buddhismus-potala.jpg "Der Potala in Lhasa, fotografiert 2006. Der rote Teil in der Mitte entstand von 1690 bis 1694, als der Fünfte Dalai Lama schon tot war, was außerhalb eines kleinen Kreises niemand wissen sollte. | Foto: Ondřej Žváček, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Potala.jpg), [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/deed.de), verkleinert.")
+
 Der Verstorbene war Mönch, Erscheinung des Bodhisattva des Mitgefühls und Herrscher zugleich. Wie konnte in Tibet ein Klosterorden zur Regierung werden?
 
 ## Bücher aus Indien
@@ -42,6 +44,8 @@ Fast gleichzeitig entsteht eine zweite Neuerung, die mindestens so folgenreich w
 ## Gelbe Mützen, fremde Waffen
 
 Der Gelehrte Tsongkhapa verlangt von den Mönchen Ehelosigkeit, strenge Regeln und gründliches Studium. 1409 gründet er bei Lhasa ein Kloster. Aus seinem Kreis wächst die Schule der Gelug, nach ihren Kopfbedeckungen oft Gelbmützen genannt. Ihre Klöster werden so groß wie Städte, mit Gütern, Herden und Geld, das sie gegen Zinsen verleihen. In ihren Höfen wird debattiert: Einer sitzt, der andere stellt stehend seine Fragen und klatscht dabei in die Hände. Tausende junge Männer auf engem Raum sind eine Macht.
+
+![Rollbild: in der Mitte Tsongkhapa mit spitzer gelber Mütze, ringsum viele kleine Szenen aus seinem Leben](/bilder/tibetischer-buddhismus-tsongkhapa.jpg "Tsongkhapa mit der gelben Mütze, umgeben von Stationen seines Lebens. Das Rollbild entstand in der chinesischen Qing-Zeit, Jahrhunderte nach seinem Tod, und erzählt das Leben, wie es die Überlieferung sah. | Unbekannter Maler, Qing-Zeit, Palastmuseum Peking, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%B8%85%E4%BA%BA%E7%94%BB%E5%AE%97%E5%96%80%E5%B7%B4%E5%9B%BE%E5%83%8F%E8%BD%B4.png), gemeinfrei.")
 
 Doch im 16. Jahrhundert geraten sie in Bedrängnis. Ihr führender Lehrer sucht Rückhalt weit im Nordosten. 1578 verleiht ihm der Mongolenfürst Altan Khan den Titel Dalai, mongolisch für Ozean. Zwei Vorgänger zählt man nachträglich mit, und so ist er gleich der Dritte Dalai Lama.
 

@@ -35,6 +35,8 @@ Bald füllte sich der Himmel mit Helfern. Avalokiteshvara hört die Klagen der W
 
 Zur selben Zeit bekam der Buddha in wachsender Zahl ein sichtbares Gesicht. Verehrer stellten Lampen vor sein Bild und brachten Blumen. Eine Nonne namens Buddhamitra, gelehrt in den heiligen Schriften, stiftete selbst ein steinernes Standbild.
 
+![Stehender Buddha aus grauem Stein in einem Gewand mit tiefen Falten, mit welligem, zum Knoten gebundenem Haar, erhobener rechter Hand und einer runden Scheibe hinter dem Kopf.](/bilder/grosses-fahrzeug-gandhara-buddha.jpg "Buddha aus Gandhara, Schiefer, zwischen 150 und 200 nach Christus. Der Faltenwurf erinnert an die Kunst des Mittelmeerraums. | Bild: [Cleveland Museum of Art](https://clevelandart.org/art/1972.43), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 ## Wenn alles leer ist
 
 Die neue Richtung brachte auch kühne Denker hervor. Über Nagarjuna, der vermutlich zwischen 150 und 250 lebte, steht wenig fest. Sein Schlüsselwort heißt Leerheit: Kein Ding besteht aus sich selbst heraus. Ein Tontopf braucht Lehm, Wasser, Feuer und einen Töpfer. Und auch diese Bestandteile hängen wieder von Bedingungen ab.
@@ -42,6 +44,8 @@ Die neue Richtung brachte auch kühne Denker hervor. Über Nagarjuna, der vermut
 Löst sich damit nicht alles in nichts auf, sogar das Leiden und der Weg hinaus? Nagarjuna dreht den Einwand um. Wäre das Leiden etwas Festes, das aus sich selbst besteht, bliebe es für immer.
 
 Solche Fragen fanden in Nalanda ein Zuhause. Der chinesische Pilger Xuanzang erlebte dort im siebten Jahrhundert hohe Türme, Lotosteiche und heftige Debatten. Hundert Dörfer mussten ihre Abgaben dorthin liefern, so hatte es ein König bestimmt. Die Mönche übten sich in Logik und Heilkunde und lasen selbst die heiligen Schriften der Brahmanen. In den Großklöstern jener späteren Zeit wurden auch geheime Rituale heimisch, die das Erwachen [in einem einzigen Leben](/artikel/grosses-fahrzeug/#kapitel-12) versprachen.
+
+![Mächtiger, gestufter Ziegelbau als Ruine mit einer langen Treppe, davor die Sockel vieler kleiner Stupas.](/bilder/grosses-fahrzeug-nalanda.jpg "Die Ruine des Tempels 3 in Nalanda, auch Sariputta-Stupa genannt, so wie sie heute nach den Ausgrabungen dasteht. | Foto: Sumitsurai, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Temple_3_-_Sariputta_Stupa_-_Nalanda_Mahavihara_(10).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 ## Große Häuser, leise Abwanderung
 

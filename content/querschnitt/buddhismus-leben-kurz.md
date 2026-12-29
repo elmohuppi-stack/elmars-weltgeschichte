@@ -13,13 +13,15 @@ bis: 2026
 zeit: "Grundlagen"
 region: ["Asien"]
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 erschienen: 2026-12-28T12:10:00+01:00
 ---
 
 # Entwurf
 
 Ein Kaufmann lässt Wagen voller Münzen in einen Wald fahren. Seine Leute legen den Boden damit aus, Stück an Stück. So erzählt es die Überlieferung aus dem alten Nordindien. Der Hain gehört dem Prinzen Jeta, und der will eigentlich nicht verkaufen. Er hat einen Preis genannt, der wohl als Absage gemeint war: so viel Gold, wie den Boden bedeckt. Der Kaufmann, den man Anathapindika nennt, zahlt trotzdem. Er will den Wald dem Buddha und dessen Wandermönchen schenken.
+
+![Rundes Steinrelief mit Ochsenkarren, Männern, die viereckige Münzen auf dem Boden auslegen, Bäumen und Gebäuden, darunter eine Inschrift](/bilder/buddhismus-leben-bharhut-jetavana.jpg "Die Szene auf einem Relief vom Stupa von Bharhut, wohl 2. Jahrhundert vor Christus, aufgenommen 1875: Münze an Münze wird der Boden belegt. | Foto: Joseph David Beglar, 1875, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jetvan_bharhut.JPG), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 Ausgerechnet ihm. Der Buddha hatte Haus, Familie und Erbe verlassen und gelehrt, dass Festhalten Leiden schafft. Wie wird aus einer solchen Lehre der Weltentsagung eine Religion für Bauern, Händler, Kinder und Tote?
 
@@ -28,6 +30,8 @@ Ausgerechnet ihm. Der Buddha hatte Haus, Familie und Erbe verlassen und gelehrt,
 Entsagen kann auf Dauer nur, wer Nachbarn mit Feldern, Küchen und gutem Willen hat. Der Orden gab sich Regeln, den Vinaya. Nach der alten Ordnung darf ein Mönch nicht einmal ackern. Sein Essen holt er sich am Morgen von den Häusern.
 
 Das sieht man noch heute in Dörfern in Laos, Thailand oder Sri Lanka. Barfuß kommen die Männer in ihren Gewändern die Straße herauf. Frauen warten mit Klebreis und Bananen und legen die Gaben in die Schalen. Der Mönch dankt nicht. In vielen Ländern bedankt sich eher die Geberin, denn er gibt ihr die Gelegenheit, Gutes zu tun.
+
+![Drei junge barfüßige Mönche in orangefarbenen Gewändern mit Almosenschalen, rechts knien junge Frauen auf Matten und legen Gaben hinein](/bilder/buddhismus-leben-almosengang.jpg "Morgendlicher Almosengang in Laos, 2018. | Foto: Basile Morin, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Buddhist_alms_in_Si_Phan_Don.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 Das Wort dafür heißt Verdienst. Nach verbreiteter Vorstellung bringt eine gute Gabe Glück, in diesem Leben oder im nächsten. Man kann den Verdienst in vielen Ländern sogar den verstorbenen Eltern widmen. Die Laien geben Reis, Geld und manchmal ihre Kinder. Die Ordensleute geben Lehre, Rituale und Beistand am Sterbebett.
 

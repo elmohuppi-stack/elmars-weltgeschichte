@@ -31,6 +31,8 @@ Anfangs ähneln sich die Wege. Nach Korea kommt die Lehre der Überlieferung nac
 
 Japan macht daraus im 8. Jahrhundert eine Staatsangelegenheit. Der Kaiser lässt in jeder Provinz Klöster errichten und in seiner Hauptstadt einen riesigen Buddha aus Bronze gießen. Wer Mönch werden darf, bestimmt nun der Staat.
 
+![Der große sitzende Bronzebuddha in der Halle, die rechte Hand erhoben, hinter ihm ein vergoldeter Strahlenkranz.](/bilder/buddhismus-in-ostasien-todaiji.jpg "Der Große Buddha im Todaiji in Nara, 752 geweiht. Was man heute sieht, ist nach Bränden mehrfach ausgebessert und erneuert worden. | Bild: [Jakub Hałun, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vairocana_of_Todaiji_Temple,_Nara,_Japan,_20240819_1610_4808.jpg), verkleinert, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de).")
+
 In Vietnam geht ein Herrscher noch weiter. Tran Nhan Tong wehrt mit seinem Land die Mongolen ab, gibt später den Thron an seinen Sohn und wird Mönch. Auf dem Berg Yen Tu gründet er eine eigene Schule der Versenkung, den „Bambuswald“.
 
 Doch Nähe zur Macht ist gefährlich. Was geschieht, wenn die Macht die Seite wechselt?
@@ -39,6 +41,8 @@ Doch Nähe zur Macht ist gefährlich. Was geschieht, wenn die Macht die Seite we
 
 In Korea passiert genau das. Unter den alten Königen waren die Klöster reich. Gegen die Mongolen ließ der Hof sogar alle heiligen Schriften neu in Holz schneiden, auf gut 80.000 [Druckstöcke](https://en.wikipedia.org/wiki/Korean_Tripitaka).
 
+![Langer Gang mit hölzernen Regalen, in denen dicht an dicht Druckstöcke stehen.](/bilder/buddhismus-in-ostasien-haeinsa.jpg "Die Druckstöcke des koreanischen Kanons in ihrem Speicher im Kloster Haeinsa, heutiger Zustand. | Bild: [Bernard Gagnon, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tripitaka_Koreana_02.jpg), verkleinert, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 1392 übernimmt eine neue Dynastie, die auf die Lehren des Konfuzius setzt. Ihre Gelehrten fragen: Wer sorgt für die Ahnen, wenn die Söhne ins Kloster gehen? Die Klöster verlieren Land und Leute, Mönche und Nonnen dürfen die Städte nicht mehr betreten. Aber viele Frauen halten an der Lehre fest, Königinnen ebenso wie Witwen im Dorf.
 
 1592 überfallen japanische Heere das Land. Nun ruft der König einen alten Meister der Meditation, und dieser stellt [Truppen aus Mönchen](https://en.wikipedia.org/wiki/Hyujeong) auf. Sie nehmen das Töten auf sich. Der Staat dankt es ihnen mit etwas mehr Duldung und setzt sie fortan auch für Frondienste ein.
@@ -46,6 +50,8 @@ In Korea passiert genau das. Unter den alten Königen waren die Klöster reich. 
 ## Ein Name, ein Schwert, viele Götter
 
 In Japan werden große Klöster zu Grundherren, die Bewaffnete halten und um Land, Ämter und Rechte streiten. Zugleich entstehen Wege, die fast alles auf eine einzige Übung setzen. Der Mönch Honen verlässt um 1175 sein großes Kloster und lehrt, es genüge, den Buddha Amida beim Namen zu rufen. Dann werde man nach dem Tod in dessen reinem Land geboren. Ein Fischer steht damit nicht schlechter da als ein Abt.
+
+![Goldener Amida auf Wolken, umgeben von musizierenden und tanzenden Bodhisattvas.](/bilder/buddhismus-in-ostasien-amida.jpg "Amida kommt mit seinem Gefolge, um einen Sterbenden in das Reine Land zu holen. Japanische Malerei aus der Zeit zwischen 1300 und 1333; solche Bilder konnte man vor Sterbenden aufstellen. | Bild: [Cleveland Museum of Art](https://clevelandart.org/art/1953.123), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 Andere setzen auf das Sitzen in Versenkung, auf Japanisch Zen. War das die Religion der Samurai? Der Historiker Oleg Benesch hat das Bild [geprüft](https://eprints.whiterose.ac.uk/108831/). Mächtige Krieger förderten Zen-Klöster, die meisten Kämpfer hielten sich aber an andere Schulen. Die enge Verbindung von Zen und Schwert wurde nach Benesch größtenteils erst seit dem späten 19. Jahrhundert ausgemalt.
 

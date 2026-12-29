@@ -14,7 +14,7 @@ bis: 2026
 zeit: "Grundlagen"
 region: ["Asien"]
 created: "2026-12-28"
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # Entwurf
@@ -34,6 +34,8 @@ Ein Gleichnis spricht von [zwei Pfeilen](https://www.accesstoinsight.org/tipitak
 Wie hart das sein kann, zeigt eine spätere Erzählung. Die junge Kisagotami trägt ihr totes Kind von Tür zu Tür und bittet um Medizin. Der Buddha [schickt sie los](https://accesstoinsight.org/noncanon/comy/thiga-10-01-ao0.html): Sie soll ein Senfkorn bringen, aus einem Haus, in dem noch nie jemand gestorben ist. Senfkörner gibt es in jeder Küche, ein solches Haus aber nirgends. Irgendwo zwischen den Türen kommt sie zu sich.
 
 Festgehalten hat sie, was schon fort war. Diese Kraft heißt in den Texten Durst: ein Verlangen, das nie genug hat. Er gilt als Ursprung des Leidens. Fällt er weg, endet auch das Leiden, und dahin führt ein Weg aus acht Teilen. Er verlangt, anständig zu handeln, den Geist zu sammeln und richtig zu verstehen.
+
+![Steinrelief: Der sitzende Buddha greift an ein Rad, unter ihm liegen zwei Tiere, zu beiden Seiten sitzen Mönche](/bilder/buddhismus-lehre-erste-rede.jpg "Die erste Rede des Buddha, gedacht als Anstoßen eines Rades. Relief aus Gandhara, etwa 2. Jahrhundert nach Christus. | Bild: [Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/38118), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 ## Ein Wagen, den niemand findet
 
