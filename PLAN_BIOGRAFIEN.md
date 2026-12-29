@@ -36,7 +36,7 @@ Stand: 29. Dezember 2026. Die Nummern 2 bis 6 sind seit dem 29. Dezember 2026 ve
 | 24 | Benjamin Franklin | 1706–1790 | veröffentlicht |
 | 25 | Thomas Jefferson | 1743–1826 | veröffentlicht |
 | 26 | Abraham Lincoln | 1809–1865 | veröffentlicht |
-| 27 | John D. Rockefeller | 1839–1937 | vorgemerkt |
+| 27 | John D. Rockefeller | 1839–1937 | veröffentlicht |
 | 28 | John F. Kennedy | 1917–1963 | vorgemerkt |
 | 29 | Ibn Battuta | 1304 bis um 1368 | vorgemerkt |
 | 30 | Alexander von Humboldt | 1769–1859 | vorgemerkt |
