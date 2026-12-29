@@ -5,6 +5,7 @@
 | Runde | Datum | schwer | mittel | leicht | Behauptungen geprüft / nicht bestätigt |
 |---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | 0 | 2 | 0 | 8 / 3 |
+| Prüfung 2 | 2026-12-29 | 0 | 0 | 0 | 0 / 0 |
 
 Sparsame Prüfung auf Auftrag, ohne Skripte und Build. Quellen wie im Protokoll der langen Fassung (alltag-haus-und-familie.md).
 
@@ -33,3 +34,7 @@ Stimmig mit der langen Fassung; nach den zwei Änderungen abnehmbar.
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29)
+
+B01 und B02: bestätigt. Die Kapitelverweise (#kapitel-5, #kapitel-6) stimmen nach dem Ausbau. Keine neuen schweren oder mittleren Befunde; keine neuen Tatsachen. pruefe.py meldet FEHLER zu fragen, stationen und Zahl der Quellen, die die Vorgaben der langen Fassung anlegen. Build nicht geprüft.

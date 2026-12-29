@@ -23,7 +23,7 @@ fragen:
     antwort: "Ein Haus unter dem Hausvater, zu dem Kinder und auch Sklaven unter seiner Gewalt gehörten; die Ehefrau oft rechtlich nicht."
   - frage: "Lebten früher alle in Großfamilien?"
     abschnitt: "Die große Familie, die es selten gab"
-    antwort: "Nein, weit weniger, als lange angenommen wurde."
+    antwort: "In Westeuropa weit seltener, als lange angenommen wurde."
   - frage: "Wer war das Gesinde?"
     abschnitt: "Knechte, Mägde, Lehrlinge"
     antwort: "Meist junge, unverheiratete Leute, die im Haus des Dienstherrn lebten."
@@ -74,6 +74,16 @@ In der Antike war die Familie eine Lebens- und Rechtsform. Zum römischen Haus g
 
 ![Rundes Marmorrelief mit den Büsten eines Mannes, einer verschleierten Frau und zweier Kinder.](/bilder/alltag-haus-relief.jpg "Römisches Grabrelief, 2. bis 3. Jahrhundert: Eltern und zwei Kinder. Sklaven, die auch zum Haus gehören konnten, fehlen. | Bild: The Metropolitan Museum of Art, [Sammlung online](https://www.metmuseum.org/art/collection/search/254628), CC0.")
 
+## Söhne auf dem Papier
+
+Was tun, wenn ein Haus keinen Erben hatte? Vornehme Römer nahmen an Kindes statt an, oft keinen Säugling, sondern einen erwachsenen Mann, der damit unter die Gewalt eines neuen Vaters trat. Es ging um Namen, Vermögen und die Opfer für die Ahnen, weit weniger um ein Kind, das man liebevoll großziehen wollte. Wer sich ein Kind zum Aufziehen wünschte, nahm eher ein Pflegekind. In der Kaiserzeit sicherten sich auch Herrscher ihre Nachfolger auf diesem Weg.
+
+Römer heirateten immer nur eine Frau auf einmal, ließen sich aber scheiden und heirateten wieder. In den großen Familien konnten Kinder so bei Vätern, Stiefmüttern und Halbgeschwistern leben.
+
+## Der Ahn im Haus
+
+In China reichte die Familie weiter als das Haus. Wer denselben Familiennamen trug und sich auf einen gemeinsamen Vorfahren in männlicher Linie zurückführte, gehörte zu einem Geschlecht. Die Frau zog meist zur Familie des Mannes. Vor allem im Süden besaßen solche Verwandtschaften gemeinsames Land, pflegten die Gräber und führten Stammbücher, und ein Dorf konnte fast ganz aus Angehörigen eines Namens bestehen. Im Norden waren diese Bande oft lockerer. Heiraten zwischen Verwandten der väterlichen Seite galt als verboten, zwischen Kindern von Bruder und Schwester dagegen als möglich.
+
 ## Die große Familie, die es selten gab
 
 Lange glaubte man, früher hätten die Menschen in großen Familien mit mehreren Generationen und Verwandten gelebt. Im 19. Jahrhundert beschrieb Wilhelm Heinrich Riehl das „ganze Haus“: Eltern, Kinder, unverheiratete Verwandte und Gesinde unter einem Hausvater, ein gern verklärtes Bild. Die Forschung weiß heute, dass große Haushalte mit mehreren Generationen zumindest in Westeuropa weit seltener waren, als man annahm. Viele Haushalte waren klein, auch weil Paare in Westeuropa meist einen eigenen Hausstand gründeten und spät heirateten.
@@ -84,9 +94,21 @@ Viele Haushalte nahmen junge Leute auf. Auf dem Land dienten Knechte und Mägde 
 
 ![Gemälde: zwei Frauen arbeiten in einer Küche, eine schält Obst, eine putzt Fische, eine Katze nascht am Topf.](/bilder/alltag-haus-kueche.jpg "Hendrick Sorgh, Eine Küche, um 1643. Frauen bei der Arbeit, wie in vielen Haushalten auch Mägde. | Bild: The Metropolitan Museum of Art, [Sammlung online](https://www.metmuseum.org/art/collection/search/437703), CC0.")
 
+Der Vertrag zwischen Herrschaft und Dienstboten wurde meist mündlich geschlossen, und ein Handgeld besiegelte ihn. Wer ihn annahm, war zu allen häuslichen Arbeiten verpflichtet, die die Herrschaft anordnete. Kost und Schlafplatz gehörten zum Lohn. In den Bauernhäusern mit ihren offenen Räumen gab es kaum eine Ecke für sich, und junge Knechte und Mägde wurden beinahe wie die eigenen Kinder behandelt, mit Schutz und mit Schlägen. Zum Hausstand gehörte also, wer mitarbeitete und mitaß, auch ohne verwandt zu sein. Unser Wort Familie kommt übrigens aus dem Lateinischen: familia bezeichnete zunächst die Dienerschaft, dann den ganzen Hausverband unter dem Hausvater, samt Sklaven und Besitz.
+
 ## Spät heiraten
 
 In Teilen Westeuropas heiratete man auffällig spät, oft mit Mitte zwanzig, und ein erheblicher Teil blieb ledig. Wer heiratete, gründete meist einen eigenen Haushalt. Der Historiker John Hajnal beschrieb dieses Muster 1965 und zog eine Linie von Sankt Petersburg nach Triest. Seine These wird seit einiger Zeit kritisiert; die Unterschiede waren weniger scharf, als eine Linie nahelegt. An anderen Orten, etwa in Korea, war das Heiraten fast die Regel.
+
+## Mehr als eine Frau
+
+Ein Haus musste nicht um ein einziges Paar gebaut sein. In vielen Gesellschaften konnte ein Mann mit mehreren Frauen verheiratet sein: im alten Israel, in Teilen Afrikas, Amerikas und Ozeaniens und im Islam in begrenzter Zahl. Im kaiserlichen China hatte ein Mann nur eine Ehefrau, konnte aber Nebenfrauen niedrigeren Ranges nehmen. Meist blieb das ein Vorrecht der Männer, die mehrere Frauen und Kinder ernähren konnten. Die meisten lebten mit einer. Noch heute ist die Vielehe in Teilen West- und Zentralafrikas verbreitet, in Burkina Faso lebte 2019 etwa ein Drittel der Menschen in einem solchen Haushalt, Kinder mitgezählt.
+
+Für die Frauen bedeutete das verschiedene Lagen, je nachdem, ob sie unter einem Dach wohnten oder getrennt, ob sie sich die Arbeit teilten oder um den Rang stritten, und ob ihre Kinder erben durften.
+
+## Wenn einer starb
+
+Für viele Familien entschied weniger ein Ideal als der Tod. Wenn die Mutter im Kindbett starb oder der Vater verunglückte, heiratete die oder der Überlebende nicht selten wieder, Witwer viel häufiger als Witwen, denn ein Hof oder eine Werkstatt brauchte beide. So lebten Kinder mit Stiefeltern und Halbgeschwistern unter einem Dach. Das englische Wort für Stiefkind, stepchild, bedeutete ursprünglich so viel wie verwaistes Kind. Die böse Stiefmutter der Märchen wird oft mit diesem Alltag erklärt, übertreibt ihn aber.
 
 ## Die Kleinfamilie
 
@@ -94,9 +116,18 @@ Die Familie aus Eltern und ihren Kindern wurde seit dem 19. Jahrhundert im Bürg
 
 # Quellen und weiterführende Literatur
 
-- [Familie](https://de.wikipedia.org/wiki/Familie), [Gesinde](https://de.wikipedia.org/wiki/Gesinde), [Ganzes Haus](https://de.wikipedia.org/wiki/Ganzes_Haus), [Hajnal-Linie](https://de.wikipedia.org/wiki/Hajnal-Linie), deutsche Wikipedia.
-- [Western European marriage pattern](https://en.wikipedia.org/wiki/Western_European_marriage_pattern), englische Wikipedia.
+- [Gesinde](https://de.wikipedia.org/wiki/Gesinde), Wikipedia.
+- [Familie](https://de.wikipedia.org/wiki/Familie), Wikipedia.
+- [Western European marriage pattern](https://en.wikipedia.org/wiki/Western_European_marriage_pattern), Wikipedia.
+- [Polygyny](https://en.wikipedia.org/wiki/Polygyny), Wikipedia.
+- [Adoption in ancient Rome](https://en.wikipedia.org/wiki/Adoption_in_ancient_Rome), Wikipedia.
+- [Marriage in ancient Rome](https://en.wikipedia.org/wiki/Marriage_in_ancient_Rome), Wikipedia.
+- [Chinese kin](https://en.wikipedia.org/wiki/Chinese_kin), Wikipedia.
+- [Stepfamily](https://en.wikipedia.org/wiki/Stepfamily), Wikipedia.
+- [Ganzes Haus](https://de.wikipedia.org/wiki/Ganzes_Haus), Wikipedia.
+- [Hajnal-Linie](https://de.wikipedia.org/wiki/Hajnal-Linie), Wikipedia.
 
 # Prüfpunkte
 
+- Die Wiederheirat nach Todesfällen und die Stiefmutter der Märchen beruhen auf Hintergrundwissen.
 - Das Bild vom Esstisch, Lehrlinge beim Meister und die Lage in Westdeutschland beruhen auf Hintergrundwissen.

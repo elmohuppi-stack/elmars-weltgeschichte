@@ -32,7 +32,7 @@ Im antiken Rom gehörten zum Haus mehrere Generationen und oft auch Sklaven, und
 
 In Teilen Westeuropas heiratete man oft erst mit Mitte zwanzig, und viele blieben ledig. Der Historiker John Hajnal beschrieb das 1965; seine scharfe Grenze wird heute kritisiert. Zum Ideal wurde die Familie aus Eltern und Kindern erst im Bürgertum des 19. Jahrhunderts, breit durchgesetzt hat es sich im 20. Witwen, Stiefkinder und Ledige gab es immer.
 
-Wer im Haus diente, erzählt [das Kapitel über das Gesinde](/artikel/alltag-haus-und-familie/#kapitel-3), wann man heiratete [das Kapitel über die späte Heirat](/artikel/alltag-haus-und-familie/#kapitel-4), und alles [die lange Fassung](/artikel/alltag-haus-und-familie/).
+Wer im Haus diente, erzählt [das Kapitel über das Gesinde](/artikel/alltag-haus-und-familie/#kapitel-5), wann man heiratete [das Kapitel über die späte Heirat](/artikel/alltag-haus-und-familie/#kapitel-6), und alles [die lange Fassung](/artikel/alltag-haus-und-familie/).
 
 # Quellen und weiterführende Literatur
 
