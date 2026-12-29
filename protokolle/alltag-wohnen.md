@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | – | 0 | 6 | 0 | 15 | 5 |
+| Prüfung 2 (nur neues Kapitel) | 2026-12-29 | 2911 | 0 | 2 | 1 | 6 | 1 |
 
 **Abnahme:** offen
 
@@ -95,3 +96,37 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Alle mittleren Befunde dieser Prüfung wurden am Text eingearbeitet (Status: behoben, noch nicht nachgeprüft). Die leichten Befunde bleiben offen.
+
+## Prüfung 2 (2026-12-29)
+
+Umfang auf Auftrag begrenzt: nur das neue Kapitel, die neue Frage und ihre Einbindung. Die früheren Befunde wurden nicht systematisch nachgeprüft; kein Build. Kein Kapitelanker der Kurzfassung ist verrutscht.
+
+### Behauptungen (neu)
+
+Jurte/Ger, Gitter aus Holz oder Bambus, Filz oder Häute, Ring mit Rauchabzug, 5 bis 15 Menschen, seit mindestens 2500 Jahren, feste Plattformen: bestätigt. Aufbau „ein bis drei Stunden“: ungenau, Quelle: 30 Minuten bis 3 Stunden (https://en.wikipedia.org/wiki/Yurt).
+
+### Befunde
+
+**B07** · Schwäche · mittel · Aufbau
+- **Stelle:** „Das Haus, das man mitnimmt“.
+- **Problem:** Kein Bezug zur Leitfrage (Raum für sich); das Kapitel steht lose zwischen dem Fazit zu „Anderswo“ und „Nach 1945“.
+- **Vorschlag:** Vor „Privatheit hat also mehr als eine Gestalt.“ einordnen oder am Kapitelende anfügen: „Bis heute wohnen viele Menschen so, manche Jurten stehen inzwischen fest auf Plattformen aus Holz oder Beton.“ → dahinter „Zimmer mit Türen sind darin nicht vorgesehen; auch hier heißt Wohnen zusammenrücken.“ Den zweiten Satz vorher an einer Quelle zum Inneren prüfen (der Wikipedia-Artikel sagt dazu nichts).
+- **Status:** offen
+
+**B08** · Fehler · mittel · Sprache
+- **Stelle:** „Ein Gang und eine Tür“: „gab es ein solches Zimmer, die man für Gäste schonte“ (beim Lesen bemerkt, außerhalb des neuen Kapitels).
+- **Problem:** Kaputter Satz.
+- **Vorschlag:** „ein solches Zimmer, die man“ → „ein solches Zimmer, das man“.
+- **Status:** offen
+
+**B09** · Fehler · leicht · Inhalt
+- **Stelle:** „in ein bis drei Stunden“ → „in einer halben bis drei Stunden“.
+- **Status:** offen
+
+### Urteil
+
+Die Tatsachen halten bis auf eine Kleinigkeit; das Kapitel ist nicht eingebunden. Nicht abgenommen.
+
+## Überarbeitung 2 (2026-12-29)
+
+Schwere und mittlere Befunde zum neuen Kapitel eingearbeitet. Keine erneute Prüfung.

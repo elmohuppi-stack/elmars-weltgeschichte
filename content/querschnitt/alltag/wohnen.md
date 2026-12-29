@@ -33,6 +33,9 @@ fragen:
   - frage: "Seit wann haben viele Kinder ein eigenes Zimmer?"
     abschnitt: "Ein Zimmer für jeden"
     antwort: "In Westeuropa erst in der zweiten Hälfte des 20. Jahrhunderts in großer Zahl. Ein genaues Jahr gibt es nicht, und bis heute teilen viele Kinder ihr Zimmer."
+  - frage: "Was ist eine Jurte?"
+    abschnitt: "Das Haus, das man mitnimmt"
+    antwort: "Ein tragbares, rundes Zelt mit Holzgitter und Filz."
 stationen:
   - jahr: 150
     wann: "im 2. Jahrhundert"
@@ -139,7 +142,7 @@ Erst der Flur änderte das. Wenn jede Tür auf einen Gang führt, muss man niema
 
 Die Trennung galt vor allem in eine Richtung: nach unten. Dienstboten sollten arbeiten, ohne gesehen zu werden. Wer selbst Dienstbote war, hatte oft nur eine Kammer unter dem Dach und keinen Flur, den er sein Eigen nennen konnte.
 
-Wie kostbar ein eigener Raum war, zeigt die gute Stube. In vielen bürgerlichen Wohnungen des 19. Jahrhunderts gab es ein solches Zimmer, die man für Gäste schonte. Dort standen die besten Möbel, und unter der Woche durfte man sie kaum benutzen. Die Familie lebte in Küche und Kammer. Ein Raum war also mehr als Wohnraum: Er war ein Zeichen, dass man es zu etwas gebracht hatte. Auch arme Haushalte hielten, wo es ging, an diesem Zeichen fest, selbst wenn daneben Betten standen.
+Wie kostbar ein eigener Raum war, zeigt die gute Stube. In vielen bürgerlichen Wohnungen des 19. Jahrhunderts gab es ein solches Zimmer, das man für Gäste schonte. Dort standen die besten Möbel, und unter der Woche durfte man sie kaum benutzen. Die Familie lebte in Küche und Kammer. Ein Raum war also mehr als Wohnraum: Er war ein Zeichen, dass man es zu etwas gebracht hatte. Auch arme Haushalte hielten, wo es ging, an diesem Zeichen fest, selbst wenn daneben Betten standen.
 
 ## Ein Bett auf Zeit
 
@@ -175,6 +178,10 @@ In Nordchina war das Hofhaus, der Siheyuan, lange eine Form, in der eine große 
 
 Privatheit hat also mehr als eine Gestalt. Sie kann in einer geschlossenen Tür liegen, in einer Schiebewand, in Höflichkeitsregeln, nach denen man das Gegenüber nicht sieht, obwohl man es könnte.
 
+## Das Haus, das man mitnimmt
+
+Nicht überall stand ein Haus an seinem Platz. In den Steppen und Gebirgen Innerasiens lebten Hirtenvölker seit Jahrtausenden in der Jurte, mongolisch Ger: ein rundes Zelt aus einem Gitterwerk aus Holz oder Bambus, mit Filz oder Häuten bedeckt, oben ein Ring, durch den Licht kommt und Rauch abzieht. Sie ist in ein bis drei Stunden aufgestellt oder abgebaut und fasst meist fünf bis fünfzehn Menschen. Wer mit den Herden zieht, nimmt die Wohnung mit. Bis heute wohnen viele Menschen so, manche Jurten stehen inzwischen fest auf Plattformen aus Holz oder Beton. Die Frage nach einem eigenen Zimmer stellt sich in so einem Haus ganz anders.
+
 ## Ein Zimmer für jeden
 
 Nach 1945 war Europa voller Ruinen, und Wohnraum blieb knapp. Familien teilten Zimmer, Flüchtlinge wurden einquartiert. 1956 hatte jeder Mensch in Deutschland im Schnitt rund 18 Quadratmeter Wohnfläche. 2024 waren es laut dem Deutschen Institut für Wirtschaftsforschung rund 49.
@@ -193,6 +200,7 @@ Was sich änderte, war nicht eine Erfindung, sondern vieles zugleich: Geld, Baur
 
 # Quellen und weiterführende Literatur
 
+- [Yurt](https://en.wikipedia.org/wiki/Yurt), Wikipedia.
 - Römische Mietshäuser: [Insula](https://en.wikipedia.org/wiki/Insula_(building)), englische Wikipedia.
 - Niederdeutsches Hallenhaus: [Universität Bielefeld, Unterrichtsmaterial Q13](https://www.uni-bielefeld.de/fakultaeten/geschichtswissenschaft/forschung/geschichtskultur-region/unterrichtsreihen/1600-1800/osnabrucker-hof/Q13_Das_Hallenhaus.pdf); [Rauchhaus](https://de.wikipedia.org/wiki/Rauchhaus).
 - Stube: [Historisches Lexikon der Schweiz](https://hls-dhs-dss.ch/de/articles/016231/).
