@@ -25,7 +25,7 @@ Dabei hat er keine Zeile hinterlassen. Fast alles, was wir lesen, schrieben Mens
 
 Am frühesten sind die Briefe des Paulus, etwa zwanzig Jahre nach der Kreuzigung. Er hat Jesus wohl nie getroffen, kannte aber Petrus und Jakobus, den Bruder Jesu. Die vier Evangelien entstanden erst ungefähr zwischen 70 und 100. Dazu kommen zwei Außenstehende: der jüdische Historiker Josephus und der Römer Tacitus, der knapp vermerkt, Christus sei unter Pontius Pilatus hingerichtet worden.
 
-Dass Jesus gelebt hat, bezweifelt in der Geschichtswissenschaft fast niemand. Umstritten ist, [wie man aus den Berichten Geschichte gewinnt](/artikel/jesus-von-nazareth/#kapitel-4). Ein Prüfstein: Was den ersten Christen peinlich sein musste, haben sie kaum erfunden.
+Dass Jesus gelebt hat, bezweifelt in der Geschichtswissenschaft fast niemand. Umstritten ist, [wie man aus den Berichten Geschichte gewinnt](/artikel/jesus-von-nazareth/#kapitel-3). Ein Prüfstein: Was den ersten Christen peinlich sein musste, haben sie kaum erfunden.
 
 Freilich ist keiner dieser Zeugen ein unbeteiligter Beobachter. Josephus' wichtigste Stelle wurde später von christlichen Abschreibern ergänzt. Die Evangelien sind keine Lebensläufe, sondern Verkündigung. Und Markus, Matthäus und Lukas stimmen oft bis in den Wortlaut überein, weil einer vom anderen abschrieb. Vier Bücher sind also nicht vier unabhängige Stimmen.
 
@@ -43,7 +43,7 @@ Er sprach vom Reich Gottes, der Herrschaft, unter der endlich Gottes Wille gesch
 
 ![Radierung: Christus steht im Licht, um ihn drängen sich Kranke, Frauen mit Kindern und streitende Gelehrte.](/bilder/jesus-rembrandt.jpg "Rembrandt, „Hundertguldenblatt“, um 1649: Kranke und Kinder drängen zu Jesus. So stellte sich das siebzehnte Jahrhundert die Szene vor, kein Zeitgenosse hat ihn abgebildet. | Bild: Metropolitan Museum of Art, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Hundred_Guilder_Print_MET_DP230429.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
-Erwartete er, dass die Welt, wie sie war, sehr bald enden würde? Darüber [streitet die Forschung bis heute](/artikel/jesus-von-nazareth/#kapitel-8).
+Erwartete er, dass die Welt, wie sie war, sehr bald enden würde? Darüber [streitet die Forschung bis heute](/artikel/jesus-von-nazareth/#kapitel-7).
 
 Die erste Gemeinschaft bat darum in einem Gebet, das Christen bis heute sprechen: Dein Reich komme. Gleich danach folgen die Bitten um das tägliche Brot und um den Erlass der Schulden. Wer von Ernte zu Ernte lebte, verstand das sofort. Und wer unter einem fremden Kaiser lebte, hörte mit, dass ein anderer der wahre König sei.
 
