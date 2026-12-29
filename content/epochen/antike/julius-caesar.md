@@ -108,6 +108,8 @@ An einem Augusttag des Jahres 48 v. Chr. geht ein Mann von etwa zweiundfünfzig 
 
 Der Mann heißt Gaius Julius Caesar. Er sieht die Leichen an und sagt einen Satz, den ein Augenzeuge aufbewahrt hat. „Sie haben es so gewollt.“ Trotz all seiner Taten, fügt er hinzu, hätte man ihn verurteilt, wenn er nicht beim Heer Hilfe gesucht hätte.
 
+![Marmorkopf eines älteren Mannes mit hoher Stirn, schütterem Haar, hageren Wangen und langem Hals auf einem runden Sockel vor schwarzem Grund.](/bilder/caesar-portraet-tusculum.jpg "Der sogenannte Tusculum-Kopf im Antikenmuseum Turin. Viele Forscher halten ihn für ein Bildnis, das zu Caesars Lebzeiten entstand oder auf ein solches zurückgeht; beweisen lässt sich das nicht. | Bild: [Ángel M. Felicísimo](https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_%2826724093101%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), verkleinert.")
+
 Den Satz überliefert Asinius Pollio, der als junger Offizier dabei war. Seine eigene Geschichte des Bürgerkriegs ist verloren, doch der Biograf [Sueton](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius*.html) hat die Stelle gerettet. Auch Plutarch kennt sie. Näher kommt man Caesars Stimme selten.
 
 Der Satz klingt wie eine Entschuldigung und ist zugleich eine Anklage. Caesar gibt nicht sich die Schuld an diesen Toten, sondern seinen Gegnern. Sie hätten ihm keine Wahl gelassen. Ob das stimmt, darüber streiten Historiker bis heute.
@@ -242,6 +244,8 @@ Er hatte damit viel erreicht und viel riskiert. Manche seiner Maßnahmen waren r
 
 Gallien hieß für die Römer das Land zwischen Pyrenäen, Rhein, Alpen und Atlantik. Der Süden gehörte schon lange zum Reich. Nördlich davon lebten viele Völker mit eigenen Städten, Märkten, Münzen und Räten, oft miteinander verfeindet. Manche, wie die Häduer im heutigen Burgund, waren mit Rom verbündet. Jenseits des Rheins lebten die Völker, die Caesar Germanen nannte.
 
+![Karte Galliens zwischen Atlantik, Pyrenäen, Alpen und Rhein mit den Namen einiger Völker und den Orten Genf, Bibracte, Alesia, Cenabum, Avaricum, Gergovia und Uxellodunum; der schon römische Süden ist farbig hervorgehoben.](/bilder/caesar-gallien.svg "Gallien zur Zeit von Caesars Krieg. Farbig hervorgehoben ist das römische Gebiet um 60 v. Chr.; Grenzen und Sitze der Völker sind Annäherungen. | Eigene Karte. Römisches Gebiet: [Ancient World Mapping Center](https://github.com/AWMC/geodata), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/); Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/).")
+
 In den Städten und auf den Höfen dieser Völker herrschten Adlige, die mit großem Gefolge auftraten und um Vorrang stritten. Priester, die Caesar Druiden nennt, sprachen Recht und lehrten ohne Schrift, was sie für heilig hielten. Händler aus Italien lieferten Wein in Amphoren, und gallische Münzen zeigen, dass man griechische und römische Vorbilder kannte. Das Land war also keine Wildnis. Seine Zerstrittenheit allerdings bot einem Eroberer jeden Ansatzpunkt, denn fast immer fand sich eine Partei, die gegen ihre Nachbarn römische Hilfe suchte.
 
 Wer waren die Männer, die er in Gallien führte? Eine Legion zählte, wenn sie vollzählig war, rund fünftausend Soldaten, meist Bauernsöhne aus Oberitalien, die für viele Jahre dienten. Sie marschierten mit Schanzzeug, Kochgeschirr und Verpflegung auf dem Rücken und bauten jeden Abend ein befestigtes Lager. Geführt wurden sie von Centurionen, erfahrenen Unteroffizieren, die ihre Narben vorzeigen konnten. Caesar kannte viele beim Namen und rühmt sie in seinen Büchern. Er verdoppelte später ihren Sold. Ein Heer, das so lange unter einem Feldherrn stand, fühlte sich ihm verpflichtet und nicht dem Senat.
@@ -338,6 +342,8 @@ Das Entsatzheer, nach Caesar 250 000 Fußsoldaten und 8000 Reiter, griff mehrmal
 
 Die berühmte Szene, in der Vercingetorix in voller Rüstung um Caesar herumreitet und sich ihm zu Füßen setzt, stammt von Plutarch. Bei Caesar steht davon nichts. Sicher ist, was folgte. Jeder römische Soldat erhielt einen Gefangenen als Beute. Vercingetorix wartete sechs Jahre in Rom in Haft, bis Caesar ihn im Jahr 46 im Triumphzug zeigte und danach töten ließ.
 
+![Gemälde: Ein langhaariger Reiter auf einem Schimmel vor einem Feldherrn im roten Mantel, der auf einem Podest sitzt; am Boden liegen Waffen, daneben kniet ein gefesselter Gefangener, ringsum stehen Soldaten und Feldzeichen.](/bilder/caesar-vercingetorix-royer.jpg "Vercingetorix vor Caesar, Gemälde von Lionel Royer aus dem Jahr 1899, mehr als 1900 Jahre nach der Belagerung. Es folgt der Szene bei Plutarch; Rüstungen und Ausstattung sind zum Teil erfunden. Musée Crozatier, Le Puy-en-Velay. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Siege-alesia-vercingetorix-jules-cesar.jpg), gemeinfrei.")
+
 Der Widerstand war damit noch nicht vorbei. Im Jahr 51 leistete die Stadt Uxellodunum im Südwesten letzten Widerstand. Als sie fiel, ließ Caesar allen Männern, die Waffen getragen hatten, die Hände abhacken und schenkte ihnen das Leben. So würden alle sehen, was Aufstand koste. Sein Offizier Hirtius, der das achte Buch schrieb, rechtfertigt die Tat damit, Caesars Milde sei ja allgemein bekannt.
 
 Ein Name zeigt, wie nah Freundschaft und Feindschaft in diesem Krieg lagen. Commius, ein Fürst der Atrebaten im Nordwesten, war Caesars Mann. Caesar hatte ihn zum König gemacht, ihn als Gesandten nach Britannien vorausgeschickt und seinem Volk Steuerfreiheit gewährt. Im Jahr 52 stand Commius trotzdem an der Spitze des Entsatzheers vor Alesia. Er hatte Gründe. Caesars Legat Labienus hatte ihn zuvor, unter dem Vorwand einer Unterredung, von einem Offizier angreifen lassen. Commius überlebte mit einer Kopfwunde und schwor, sich nie wieder einem Römer zu nähern. Am Ende unterwarf er sich unter eben dieser Bedingung. Später herrschte er, wie Münzfunde nahelegen, in Britannien.
@@ -379,6 +385,8 @@ Cicero, der in diesen Tagen in Italien umherirrte, schrieb im Januar an seinen F
 ## Krieg unter Römern (49–48 v. Chr.)
 
 Es ging schnell. Städte öffneten ihre Tore, Pompeius gab Rom auf und setzte über die Adria nach Griechenland. Mit ihm gingen die Konsuln und viele Senatoren. Caesar war in etwa sechzig Tagen Herr Italiens, und das fast ohne Blutvergießen.
+
+![Karte des Mittelmeerraums mit den Orten des Bürgerkriegs vom Rubikon über Rom, Massilia, Dyrrhachion, Pharsalos, Alexandria und Zela bis Thapsus und Munda, jeweils mit Jahreszahl.](/bilder/caesar-buergerkrieg.svg "Schauplätze des Bürgerkriegs von 49 bis 45 v. Chr. Farbig hervorgehoben ist das römische Gebiet um 60 v. Chr.; die Lage von Munda ist nicht gesichert. | Eigene Karte. Römisches Gebiet: [Ancient World Mapping Center](https://github.com/AWMC/geodata), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/); Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/).")
 
 Einer fehlte auf Caesars Seite. Titus Labienus, sein fähigster Legat, hatte die schwierigsten Aufträge in Gallien geführt. Nun ging er zu Pompeius. Caesar schickte ihm, so Plutarch, sein Gepäck hinterher. Labienus wurde der gefährlichste Gegner und fiel erst bei Munda. Cassius Dio erklärt es später so: Reichtum und Ruhm hätten Labienus überheblich gemacht, Caesar habe sich von ihm abgewandt, und Labienus habe Schaden gefürchtet. Das ist eine Deutung aus großem Abstand. Vielleicht hielten ihn alte Bindungen an Pompeius, vielleicht sah er in Caesar den Rechtsbrecher.
 
@@ -446,6 +454,8 @@ Dann ordnete er den Staat neu, und das mit erstaunlicher Geschwindigkeit. Den Se
 
 Am dauerhaftesten war sein Kalender. Der alte römische Kalender hatte ein Jahr von 355 Tagen und brauchte gelegentlich Schaltmonate. Über die entschieden Priester, auch nach politischem Vorteil. Die Jahreszeiten liefen davon: Erntefeste fielen in den falschen Monat. Caesar führte mit Hilfe eines Gelehrten aus Alexandria ein Jahr von 365 Tagen ein, mit einem zusätzlichen Tag alle vier Jahre. Das Jahr 46 musste dafür verlängert werden, um die Abweichung auszugleichen. Ab 45 galt die neue Rechnung.
 
+![Wandtafel mit vielen kleinen Putzbruchstücken in roter Schrift, die auf einer hellen Fläche zu den Spalten eines Kalenders angeordnet sind.](/bilder/caesar-fasti-antiates.jpg "Die Fasti Antiates maiores aus Antium, gemalt einige Jahre bis Jahrzehnte vor Caesars Reform und nur in Bruchstücken erhalten. Sie sind das wichtigste Zeugnis für den alten römischen Kalender. Palazzo Massimo alle Terme, Rom. | Bild: [Juliana Bastos Marques](https://commons.wikimedia.org/wiki/File:Fasti_Antiates,_Palazzo_Massimo_alle_Terme,_Rome..jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), verkleinert.")
+
 Die Priester machten danach zunächst Fehler und schalteten alle drei Jahre. Augustus musste korrigieren. Im Grundsatz aber hielt Caesars Kalender in Europa bis 1582, als Papst Gregor XIII. eine kleine Ungenauigkeit beseitigte. Der Monat, in dem Caesar geboren war, heißt noch heute Juli.
 
 Er plante noch mehr: eine Sammlung des Rechts und öffentliche Bibliotheken unter dem Gelehrten Varro. Die Pontinischen Sümpfe sollten trockengelegt und die Landenge von Korinth durchstochen werden. Dazu kamen Feldzüge gegen die Daker an der Donau und gegen die Parther. Einiges davon hätte gewirkt, anderes blieb ein Entwurf.
@@ -463,6 +473,8 @@ Im Dezember 45 kam Caesar zu Cicero zu Besuch, mit rund zweitausend Mann Begleit
 ## Die Krone (45–44 v. Chr.)
 
 Die Ehren häuften sich. Der Senat ernannte Caesar zum Diktator, erst für ein Jahr, dann für zehn und schließlich, Anfang 44, auf Lebenszeit. Er durfte einen goldenen Sessel benutzen, hieß Vater des Vaterlandes, sein Leib war unverletzlich. Sein Bild wurde auf Münzen geprägt, was in Rom für Lebende unerhört war. Ein Tempel sollte ihm und seiner Milde gemeinsam geweiht werden.
+
+![Zwei Seiten einer Silbermünze: links ein Männerkopf mit Lorbeerkranz und der Umschrift CAESAR DICT PERPETVO, rechts eine stehende Göttin mit kleiner Siegesfigur, Zepter und Schild.](/bilder/caesar-denar-44.jpg "Denar aus den ersten Monaten des Jahres 44 v. Chr.: Caesar als „Diktator auf Lebenszeit“, auf der Rückseite Venus, die er als Ahnherrin beanspruchte. Geprägt unter dem Münzmeister Publius Sepullius Macer. | Bild: [Classical Numismatic Group](https://commons.wikimedia.org/wiki/File:Gaius_Julius_Caesar,_denarius,_44_BC,_RRC_480-10.jpg), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/), neu gespeichert.")
 
 War das der Weg zur Vergöttlichung? Der Historiker Stefan Weinstock sah darin 1971 einen planmäßigen Kult schon zu Lebzeiten. Andere wie der in Dänemark aufgewachsene Historiker Ittai Gradel halten dagegen, die Ehren seien vom Senat ausgegangen, nicht von Caesar, und die Frage, ob Gott oder Mensch, sei für Römer falsch gestellt. Cassius Dio berichtet sogar, noch zu Lebzeiten habe der Senat ihn offen Jupiter Julius genannt und Antonius zum Priester des neuen Tempels bestimmt. Förmlich zum Staatsgott erklärt wurde Caesar erst nach seinem Tod.
 
@@ -499,6 +511,8 @@ In der Kurie umringten sie ihn, als wollten sie eine Bitte vortragen. Tillius Ci
 Die letzten Worte kennt jeder, und sie sind nicht gesagt worden. „Et tu, Brute“ stammt nicht aus der Antike, Shakespeare hat den Satz berühmt gemacht. Sueton schreibt, Caesar sei stumm gefallen, einige behaupteten aber, er habe zu Brutus auf Griechisch gesagt: „Auch du, Kind?“ Cassius Dio hält das Schweigen für die wahrste Fassung.
 
 Die Senatoren flohen. Die Verschwörer traten mit den blutigen Dolchen hinaus und riefen nach Freiheit. Die Stadt blieb still und verschlossen. Drei Sklaven trugen den Leichnam auf einer Trage nach Hause.
+
+![Zwei Seiten einer Silbermünze: links der Kopf des Brutus, rechts eine runde Filzkappe zwischen zwei Dolchen und darunter die Inschrift EID MAR.](/bilder/caesar-iden-denar.jpg "Denar des Brutus aus dem Jahr 42 v. Chr. Die Kappe trugen freigelassene Sklaven, die Dolche und die Abkürzung für die Iden des März feiern den Mord als Befreiung. | Bild: [Classical Numismatic Group](https://commons.wikimedia.org/wiki/File:Brutus_%26_L._Plaetorius_Cestianus,_denarius,_42_BC,_RRC_508-3.jpg), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/), neu gespeichert.")
 
 ## Was blieb
 

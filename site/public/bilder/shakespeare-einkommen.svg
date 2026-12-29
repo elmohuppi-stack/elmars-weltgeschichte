@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" width="720" height="620">
+<title>Woher Shakespeares Geld kam und wohin es ging</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#6b4a8a;stroke-width:2}.kopf{fill:#6b4a8a}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{fill:#fff;font-size:21px;font-weight:700}.ab{font-size:21px;font-weight:700}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#b294d1}text{fill:#e4e8ea}.name{fill:#fff}.pfeil{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="620"/>
+<text class="ab" x="360" y="30" text-anchor="middle">Einnahmen in London</text>
+<rect class="kasten" x="10" y="50" width="220" height="156"/><path class="kopf" d="M10 50h220v40H10z"/>
+<text class="name" x="120" y="77" text-anchor="middle">Autor</text>
+<text x="120" y="118" text-anchor="middle">schreibt für die</text>
+<text x="120" y="144" text-anchor="middle">eigene Truppe,</text>
+<text x="120" y="170" text-anchor="middle">etwa zwei Stücke</text>
+<text x="120" y="196" text-anchor="middle">im Jahr</text>
+<rect class="kasten" x="250" y="50" width="220" height="156"/><path class="kopf" d="M250 50h220v40H250z"/>
+<text class="name" x="360" y="77" text-anchor="middle">Teilhaber</text>
+<text x="360" y="118" text-anchor="middle">der Truppe ab 1594:</text>
+<text x="360" y="144" text-anchor="middle">Anteil an den</text>
+<text x="360" y="170" text-anchor="middle">Einnahmen, auch bei</text>
+<text x="360" y="196" text-anchor="middle">fremden Stücken</text>
+<rect class="kasten" x="490" y="50" width="220" height="156"/><path class="kopf" d="M490 50h220v40H490z"/>
+<text class="name" x="600" y="77" text-anchor="middle">Miteigentümer</text>
+<text x="600" y="118" text-anchor="middle">Globe ab 1599,</text>
+<text x="600" y="144" text-anchor="middle">Blackfriars ab 1608:</text>
+<text x="600" y="170" text-anchor="middle">Anteil an den</text>
+<text x="600" y="196" text-anchor="middle">Häusern</text>
+<path class="pfeil" marker-end="url(#s)" d="M120 206C120 250 300 240 340 282"/>
+<path class="pfeil" marker-end="url(#s)" d="M360 206V280"/>
+<path class="pfeil" marker-end="url(#s)" d="M600 206C600 250 420 240 380 282"/>
+<text class="ab" x="360" y="315" text-anchor="middle">Anlage in Stratford</text>
+<path class="pfeil" marker-end="url(#s)" d="M340 330C300 370 120 360 120 402"/>
+<path class="pfeil" marker-end="url(#s)" d="M360 330V400"/>
+<path class="pfeil" marker-end="url(#s)" d="M380 330C420 370 600 360 600 402"/>
+<rect class="kasten" x="10" y="410" width="220" height="156"/><path class="kopf" d="M10 410h220v40H10z"/>
+<text class="name" x="120" y="437" text-anchor="middle">1597</text>
+<text x="120" y="478" text-anchor="middle">das Haus</text>
+<text x="120" y="504" text-anchor="middle">New Place mit</text>
+<text x="120" y="530" text-anchor="middle">Scheunen und</text>
+<text x="120" y="556" text-anchor="middle">Gärten</text>
+<rect class="kasten" x="250" y="410" width="220" height="156"/><path class="kopf" d="M250 410h220v40H250z"/>
+<text class="name" x="360" y="437" text-anchor="middle">1602</text>
+<text x="360" y="478" text-anchor="middle">rund 43 Hektar</text>
+<text x="360" y="504" text-anchor="middle">Ackerland</text>
+<text x="360" y="530" text-anchor="middle">für 320 Pfund</text>
+<rect class="kasten" x="490" y="410" width="220" height="156"/><path class="kopf" d="M490 410h220v40H490z"/>
+<text class="name" x="600" y="437" text-anchor="middle">1605</text>
+<text x="600" y="478" text-anchor="middle">halbe Pacht auf</text>
+<text x="600" y="504" text-anchor="middle">Zehnten</text>
+<text x="600" y="530" text-anchor="middle">für 440 Pfund</text>
+<text x="360" y="598" text-anchor="middle">Zum Vergleich: Ein Lehrer in Stratford bekam etwa 20 Pfund im Jahr.</text>
+</svg>

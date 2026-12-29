@@ -114,6 +114,8 @@ Zur selben Zeit begann er zu bauen. Auf der Kuppe des bewaldeten Hügels, den er
 
 Die Arbeit am Gipfel begann mit einem Vertrag. Im Mai 1768 beauftragte Jefferson einen Mann namens John Moore, die Kuppe zu ebnen. Danach mussten Ziegel gebrannt, Balken geschlagen und Wasser getragen werden. Entworfen hat das Haus sein Besitzer. Gebaut haben es Handwerker und viele Hände, deren Namen in den Rechnungen selten vorkommen.
 
+![Gezeichnete Vorderansicht eines zweigeschossigen Hauses mit Säulen in zwei Reihen und dreieckigem Giebel](/bilder/jefferson-monticello-aufriss-1771.jpg "Jeffersons eigener Aufriss für Monticello, um 1771: Säulen in zwei Geschossen nach dem Vorbild Palladios. So zeigt sich das Haus heute nicht mehr, Jefferson hat es später gründlich umgebaut. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Monticello_original_front_elevation_drawing_1771.jpeg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
+
 1770 brannte das Elternhaus in Shadwell ab. Mit ihm verbrannten seine Papiere und seine erste Bibliothek. Im November jenes Jahres zog er in das erste fertige Häuschen auf dem Berg, ein einziges Zimmer. Unterhalb davon standen bald die Hütten und Werkstätten derer, die den Berg bewohnbar machten.
 
 Verloren waren etwa 200 Bände. Für einen jungen Anwalt am Rand der Kolonie war das ein Vermögen, und manches ließ sich nur aus London ersetzen. Jefferson begann sofort von vorn. Aus den neuen Käufen wurde in den folgenden Jahrzehnten eine der größten privaten Büchersammlungen des Landes.
@@ -163,6 +165,8 @@ Jefferson selbst beanspruchte später keine neuen Gedanken. 1825 schrieb er an H
 Der schärfste Vorwurf gegen den König fehlt in der Endfassung. Jefferson warf Georg III. vor, er führe [einen grausamen Krieg gegen die menschliche Natur selbst](https://avalon.law.yale.edu/19th_century/jeffauto.asp), indem er Menschen aus Afrika verschleppen lasse, die ihn nie beleidigt hätten. Im selben Absatz beschwerte er sich, der König wiegele nun dieselben Menschen gegen ihre Herren auf. Gemeint war das britische Angebot, Versklavten von Rebellen die Freiheit zu geben.
 
 Die Stelle war also beides, eine Anklage des Handels und eine Klage der Besitzer. Der Kongress strich sie. Jefferson nannte als Grund die Rücksicht auf South Carolina und Georgia. Auch mancher Abgeordnete aus dem Norden sei empfindlich gewesen, weil von dort aus Sklavenschiffe gefahren waren.
+
+![Eng beschriebene Seite in Jeffersons Handschrift mit Streichungen, Einschüben und eckigen Klammern; in der Mitte steht das Wort MEN in Großbuchstaben](/bilder/jefferson-entwurf-sklavenhandel-1776.jpg "Die gestrichene Stelle in einer Abschrift von Jeffersons eigener Hand, die er einige Jahre nach 1776 für James Madison anfertigte. Die eckige Klammer markiert, was der Kongress strich. „MEN“, Menschen, hat Jefferson groß herausgehoben. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Declaration_of_Independence_draft_4.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 Auch an anderen Sätzen wurde geändert. Jefferson hatte von angeborenen und unveräußerlichen Rechten geschrieben, am Ende hieß es „bestimmte unveräußerliche Rechte“. Gestrichen wurde außerdem eine bittere Passage über die Engländer, die ihren Brüdern in Amerika nicht beistehen wollten. Man habe die Freunde in England nicht kränken wollen, schrieb Jefferson und fand das kleinmütig. Er hat seinen Entwurf in den Lebenserinnerungen vollständig abgedruckt und die Streichungen kenntlich gemacht. So kann jeder nachlesen, was er lieber gesagt hätte.
 
@@ -358,6 +362,8 @@ Am 4. März 1801 ging Jefferson zu Fuß zum halbfertigen Kapitol in der neuen Ha
 
 Er versprach eine weise und sparsame Regierung, Frieden und Handel mit allen und verstrickende Bündnisse mit niemandem. Der letzte Gedanke wird heute oft Washington zugeschrieben, er stammt aus dieser Rede. Gleichzeitig wollte er die Gegner versöhnen, ohne die eigenen Leute zu enttäuschen.
 
+![Brustbild eines Mannes mit weißgrauem Haar, weißem Halstuch und dunklem Rock vor braunem Hintergrund](/bilder/jefferson-portraet-peale.jpg "Jefferson im Jahr 1800, kurz vor seiner Amtseinführung, gemalt von Rembrandt Peale. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Official_Presidential_portrait_of_Thomas_Jefferson_(by_Rembrandt_Peale,_1800).jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
+
 Die Sparsamkeit war ernst gemeint. Die Whiskeysteuer, die im Westen einen Aufruhr ausgelöst hatte, fiel weg. Fast alle Einnahmen kamen nun aus Zöllen. Die Armee schrumpfte auf wenige tausend Mann, die Flotte setzte auf kleine Kanonenboote. Die Staatsschuld sank in seiner ersten Amtszeit und danach deutlich. Die Nationalbank, die er bekämpft hatte, ließ er bestehen, weil sein Finanzminister Albert Gallatin ihn überzeugte.
 
 Schwieriger war es mit den Gerichten. Die Federalists hatten kurz vor dem Machtwechsel neue Richterstellen geschaffen und besetzt. Jeffersons Mehrheit hob das Gesetz 1802 wieder auf. 1803 entschied das Oberste Gericht unter Marshall im Fall Marbury gegen Madison, dass es Gesetze des Kongresses für verfassungswidrig erklären dürfe. Jefferson hielt diese Macht für gefährlich. Ein Versuch, einen Bundesrichter des Obersten Gerichts abzusetzen, scheiterte später im Senat.
@@ -410,6 +416,8 @@ Der Grund lag auf einer Insel. In der französischen Kolonie Saint-Domingue hatt
 
 Für 15 Millionen Dollar verdoppelte sich das Staatsgebiet. Nur: Die Verfassung sah keinen Landkauf vor. Jefferson, der gegen die Bank mit den engen Grenzen der Verfassung argumentiert hatte, schrieb im August an seinen Vertrauten John Breckinridge, man habe [eine Tat jenseits der Verfassung](https://teachingamericanhistory.org/document/letter-to-john-breckinridge/) begangen. Er verglich sich mit einem Vormund, der das Geld seines Mündels in ein wichtiges Nachbargrundstück stecke und auf dessen Zustimmung hoffe. Ein Verfassungszusatz wäre der saubere Weg gewesen. Sein Kabinett riet ab, und er ließ es dabei. Der Senat stimmte im Oktober mit 24 zu 7 zu.
 
+![Gestochene Landkarte mit der Überschrift Louisiana, die Flüsse zwischen Mississippi und Pazifik und große Lücken im Westen zeigt](/bilder/jefferson-louisiana-karte-1804.jpg "„Louisiana“, gezeichnet von Samuel Lewis, um 1804. Die Karte entstand, bevor Lewis und Clark von ihrer Expedition zurück waren: Im Westen ist vieles Vermutung, und die Grenzen des Kaufs waren selbst unklar. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Louisiana._LOC_2001620468.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
+
 Einem anderen Freund, John Dickinson, schrieb er im August, man müsse den Vertrag ratifizieren und bezahlen, eine Sache jenseits der Verfassung, und darauf bauen, dass die Nation sie billige. Er hoffte also auf nachträgliche Zustimmung der Bürger. Der Grundsatz, mit dem er die Bank bekämpft hatte, sollte diesmal nicht gelten, weil das Ziel ihm richtig erschien.
 
 Schon im Januar 1803, vor dem Kauf, hatte er den Kongress heimlich um Geld für eine Expedition gebeten. Offiziell ging es um den Handel. Meriwether Lewis und William Clark zogen 1804 den Missouri hinauf, über die Rocky Mountains bis zum Pazifik und zurück, rund 13.000 Kilometer. Unterwegs waren sie auf die Hilfe indigener Nationen angewiesen, etwa auf die junge Sacagawea. Mit ihnen ging York, den Clark als sein Eigentum mitgenommen hatte und noch lange nach der Rückkehr nicht freiließ.
@@ -442,6 +450,8 @@ Jefferson ließ britische Kriegsschiffe aus amerikanischen Häfen weisen und war
 
 Die Rechnung ging nicht auf. Der Handel brach ein, die Häfen Neuenglands lagen still, Seeleute und Handwerker verloren die Arbeit, Farmer saßen auf ihren Ernten. Geschmuggelt wurde über die Grenze nach Kanada. Die Regierung antwortete mit schärferen Gesetzen: Waren durften auf Verdacht beschlagnahmt werden, ohne Richterbefehl. Jefferson verlangte Truppen zur Durchsetzung.
 
+![Karikatur: Eine große Schnappschildkröte beißt einen Mann, der ein Fass zu einem britischen Schiff tragen will; ein zweiter Mann lacht](/bilder/jefferson-embargo-karikatur.jpg "Spott auf das Embargo: Die Schnappschildkröte „Ograbme“, rückwärts gelesen „Embargo“, erwischt einen Schmuggler auf dem Weg zum britischen Schiff. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ograbme.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
+
 Die Ausfuhr fiel von 108 Millionen Dollar im Jahr 1807 auf 22 Millionen im Jahr darauf. Wer ein Schiff aus dem Hafen bringen wollte, riskierte eine Strafe von 10.000 Dollar und den Verlust der Ladung. Über den Champlainsee und die kanadische Grenze liefen dennoch Flöße und Wagen.
 
 So wurde der Gegner starker Regierungen zum Präsidenten eines Staates, der die eigenen Bürger überwachte. Die Federalists, die schon totgesagt waren, lebten in Neuengland wieder auf. Kurz vor dem Ende seiner Amtszeit, im März 1809, hob der Kongress das Embargo auf.
@@ -469,6 +479,8 @@ Jefferson schrieb dem neuen Besitzer, er habe Hubbard [in Gegenwart seiner alten
 Die Bewohner des Berges erinnerten sich verschieden. Isaac Granger erzählte, sein alter Herr habe beim Reiten und Gehen immer gesungen und sei zu den Dienern sehr freundlich gewesen. Peter Fossett, Sohn der Köchin Edith und des Schmieds Joseph, nannte Monticello noch als alten Mann das irdische Paradies seiner Kindheit. Er lernte dort lesen. Mit etwa elf Jahren wurde er verkauft.
 
 Isaac Granger berichtete auch von sich selbst. Als junger Mann war er nach Philadelphia in die Lehre zu einem Klempner gegangen. Dort fertigte er Reiben, Pfefferdosen und Becher aus Weißblech, rund vier Dutzend Stücke am Tag. Zurück auf Monticello war er Schmied. Seine Erinnerungen nahm 1847 ein Lehrer und Historiker in Petersburg auf. Gedruckt wurden sie erst gut hundert Jahre später.
+
+![Altes Lichtbild: Ein älterer schwarzer Mann mit hellem Hemd und Lederschürze sitzt und blickt in die Kamera](/bilder/jefferson-isaac-granger-1845.jpg "Isaac Granger Jefferson um 1845 in Petersburg, Daguerreotypie von John Plumbe. Die Lederschürze weist auf sein Handwerk als Schmied. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IssacJefferson_ca1845_byJohnPlumbe_UnivVirginia.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 Es sind Erinnerungen alter Menschen, von anderen aufgeschrieben, und sie klingen verschieden. Die freundlichen Sätze über den Herrn stehen neben der Tatsache, dass Kinder verkauft wurden. Wer nur die einen liest, erhält ein falsches Bild. Wer nur die andere kennt, versteht nicht, warum manche auf dem Berg mit Wehmut von ihm sprachen.
 

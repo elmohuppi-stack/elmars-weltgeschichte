@@ -5,8 +5,8 @@
 export interface Biografie { topic: string; name: string; ordnen: string; bild?: string; ausschnitt?: string }
 
 export const BIOGRAFIEN: Biografie[] = [
-  { topic: 'buddha', name: 'Buddha', ordnen: 'Buddha' },
-  { topic: 'julius-caesar', name: 'Julius Caesar', ordnen: 'Caesar' },
+  { topic: 'buddha', name: 'Buddha', ordnen: 'Buddha', bild: '/bilder/buddha-fastender.jpg', ausschnitt: '50% 40%' },
+  { topic: 'julius-caesar', name: 'Julius Caesar', ordnen: 'Caesar', bild: '/bilder/caesar-portraet-tusculum.jpg', ausschnitt: '50% 12%' },
   { topic: 'otto-von-bismarck', name: 'Otto von Bismarck', ordnen: 'Bismarck', bild: '/bilder/bismarck-portraet-1890.jpg', ausschnitt: '50% 35%' },
   { topic: 'cecil-rhodes', name: 'Cecil Rhodes', ordnen: 'Rhodes', bild: '/bilder/rhodes-portraet-bassano.jpg', ausschnitt: 'center 32%' },
   { topic: 'martin-luther', name: 'Martin Luther', ordnen: 'Luther', bild: '/bilder/reform-luther.jpg', ausschnitt: '50% 10%' },
@@ -19,9 +19,9 @@ export const BIOGRAFIEN: Biografie[] = [
   { topic: 'georg-forster', name: 'Georg Forster', ordnen: 'Forster', bild: '/bilder/forster-portraet-tischbein.jpg', ausschnitt: '50% 30%' },
   { topic: 'leo-africanus', name: 'Leo Africanus', ordnen: 'Leo Africanus', bild: '/bilder/leo-africanus-afrikakarte-1600.jpg', ausschnitt: '50% 0%' },
   { topic: 'm-n-roy', name: 'M. N. Roy', ordnen: 'Roy', bild: '/bilder/roy-portraet-1920.jpg', ausschnitt: '50% 10%' },
-  { topic: 'alexander-der-grosse', name: 'Alexander der Große', ordnen: 'Alexander' },
-  { topic: 'william-shakespeare', name: 'William Shakespeare', ordnen: 'Shakespeare' },
-  { topic: 'benjamin-franklin', name: 'Benjamin Franklin', ordnen: 'Franklin' },
-  { topic: 'thomas-jefferson', name: 'Thomas Jefferson', ordnen: 'Jefferson' },
-  { topic: 'abraham-lincoln', name: 'Abraham Lincoln', ordnen: 'Lincoln' },
+  { topic: 'alexander-der-grosse', name: 'Alexander der Große', ordnen: 'Alexander', bild: '/bilder/alexander-mosaik.jpg', ausschnitt: '42% 30%' },
+  { topic: 'william-shakespeare', name: 'William Shakespeare', ordnen: 'Shakespeare', bild: '/bilder/shakespeare-portraet-chandos.jpg', ausschnitt: '50% 20%' },
+  { topic: 'benjamin-franklin', name: 'Benjamin Franklin', ordnen: 'Franklin', bild: '/bilder/franklin-portraet-duplessis.jpg', ausschnitt: '50% 15%' },
+  { topic: 'thomas-jefferson', name: 'Thomas Jefferson', ordnen: 'Jefferson', bild: '/bilder/jefferson-portraet-peale.jpg', ausschnitt: '50% 30%' },
+  { topic: 'abraham-lincoln', name: 'Abraham Lincoln', ordnen: 'Lincoln', bild: '/bilder/lincoln-portraet-gardner-1865.jpg', ausschnitt: '50% 15%' },
 ];
