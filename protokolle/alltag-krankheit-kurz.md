@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | nicht gemessen | 0 | 2 | 2 | 8 | 1 |
+| Prüfung 2 | 2026-12-29 | 264 | 0 | 0 | 2 | 0 | 0 |
 
 **Abnahme:** offen
 
@@ -60,3 +61,7 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29)
+
+Stand 154a229 mit ungespeicherten Änderungen. Ganz gelesen: ja. B01 bestätigt, B02 bestätigt. Leichte B03, B04 weiter offen. Anker #kapitel-3 (Säfte) und #kapitel-8 (Wer zahlt) stimmen. Kein Widerspruch zur erweiterten langen Fassung; keine neuen Behauptungen. Das Skript meldet FEHLER für fehlende fragen, stationen und kurzes Quellenverzeichnis (Vorgaben für lange Artikel). Build nicht gelaufen. Keine neuen schweren oder mittleren Befunde.

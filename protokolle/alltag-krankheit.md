@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | nicht gemessen | 0 | 3 | 4 | 15 | 3 |
+| Prüfung 2 | 2026-12-29 | 697 | 2 | 3 | 3 | 8 | 2 |
 
 **Abnahme:** offen
 
@@ -99,3 +100,66 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29)
+
+Stand 154a229 mit ungespeicherten Änderungen (um Kapitel erweitert). Websuche: ja (Seiten geöffnet). Ganz gelesen: ja. Skripte: kein FEHLER, 697 Wörter, 8 Kapitel. Build nicht gelaufen (Auftrag: nur `protokolle/` ändern). Anker #kapitel-3 und #kapitel-8 der Kurzfassung stimmen.
+
+Alte Befunde: B01 bestätigt; B02 bestätigt; B03 nicht behoben (Variolation steht jetzt im Text, Frage und Antwort sind aber verunglückt, siehe B08, B09). Leichte B04 bis B07 weiter offen.
+
+### Behauptungen
+
+| Nr. | Behauptung | Quelle (geöffnet) | Ergebnis | Befund |
+|---|---|---|---|---|
+| A16 | Tempelschlaf, Töchter des Asklepios im Traum, Seele, Lebensweise | https://en.wikipedia.org/wiki/Asclepieion | bestätigt | – |
+| A17 | Steintafeln um 350 v. Chr. | ebd. | ungenau (Satz) | B11 |
+| A18 | Bimaristan: Wortsinn, "Haus der Heilung", Apotheker, Ausbildung | https://en.wikipedia.org/wiki/Bimaristan | bestätigt | – |
+| A19 | Zelte; erstes Haus, Damaskus 707 | ebd. | umstritten | B12 |
+| A20 | Variolation in China, Indien, Afrika, Nahost | https://en.wikipedia.org/wiki/Variolation | bestätigt (alter indischer Ursprung umstritten, im Text nicht behauptet) | – |
+| A21 | 1 bis 2 gegenüber 30 von hundert | ebd. | bestätigt | – |
+| A22 | England und Nordamerika 1720er, Widerstand | ebd. | bestätigt | – |
+| A23 | Maske 1656 Rom, später Marseille | https://de.wikipedia.org/wiki/Pestarzt | bestätigt | – |
+
+### Befunde
+
+**B08** · Fehler · schwer · Form
+- **Stelle:** fragen "Seit wann impft man mit Kuhpocken?"
+- **Problem:** Die Antwort beginnt mit dem Risiko der Variolation ("Die Kranken absichtlich anzustecken ...") und beantwortet die Frage erst im letzten Satz; "das Verfahren" meint scheinbar die Kuhpockenimpfung.
+- **Vorschlag:** antwort: "Seit 1796: Edward Jenner zeigte, dass Kuhpocken gegen Pocken schützen."
+- **Status:** offen
+
+**B09** · Fehler · schwer · Sprache
+- **Stelle:** Impfen und Keime: "Die Kranken absichtlich anzustecken, ging nicht ohne Risiko"
+- **Problem:** Angesteckt wurden Gesunde (Satz davor), nicht Kranke. Zudem doppelt zu "war aber gefährlich".
+- **Beleg:** A21.
+- **Vorschlag:** "das wirkte, war aber gefährlich. Etwa ein bis zwei von hundert so Geimpften starben daran, gegenüber etwa dreißig von hundert bei den natürlichen Pocken." (Satz "Die Kranken ..." streichen)
+- **Status:** offen
+
+**B10** · Fehler · mittel · Aufbau
+- **Stelle:** Impfen und Keime, Anfang: "Schon vorher steckte man"
+- **Problem:** "vorher" bezieht sich auf das Pestkapitel (Schnabelmaske); Jenner kommt erst danach. Von Pocken war noch nicht die Rede.
+- **Vorschlag:** "Gegen die Pocken, eine oft tödliche Seuche, steckte man schon lange vor 1796 in China, Indien, Teilen Afrikas und im Nahen Osten Gesunde absichtlich mit Pockenstoff an ..."
+- **Status:** offen
+
+**B11** · Fehler · mittel · Sprache
+- **Stelle:** Schlafen beim Heilgott: "Aus Epidauros sind um 350 vor Christus Steintafeln mit Krankengeschichten erhalten."
+- **Problem:** Liest sich, als seien sie um 350 v. Chr. noch erhalten gewesen.
+- **Vorschlag:** "Aus Epidauros sind Steintafeln mit Krankengeschichten erhalten, die um 350 vor Christus entstanden."
+- **Status:** offen
+
+**B12** · Mangel · mittel · Deutung
+- **Stelle:** Häuser der Heilung: "Die Anfänge liegen im frühen Islam ... manche nennen Damaskus um 707."
+- **Problem:** Die Zelte sind Überlieferung, stehen aber als Tatsache da. Bei Damaskus ist nicht nur das Datum strittig, sondern ob es überhaupt ein Krankenhaus war. Der gut belegte Stand (Bagdad, 9. Jahrhundert) fehlt.
+- **Beleg:** A19.
+- **Vorschlag:** "Die Überlieferung erzählt von Zelten, in denen man im frühen Islam Kranke versorgte. Ob schon das Haus, das um 707 in Damaskus gegründet wurde, ein Krankenhaus war, ist umstritten; gut belegt sind Krankenhäuser im 9. Jahrhundert in Bagdad."
+- **Status:** offen
+
+Leicht: "Gehilfinnen" sind laut Quelle Töchter (Hygieia, Panakeia); Variolation steht zweimal im Quellenverzeichnis; "gehört allerdings nicht ins Mittelalter: Sie ist ... belegt: 1656" mit zwei Doppelpunkten.
+
+### Urteil
+
+Nicht abgenommen: zwei schwere und drei mittlere Befunde offen, alle mit kleinen Satzänderungen behebbar. Die neuen Tatsachen halten bis auf die Gewichtung beim Bimaristan.
+
+## Überarbeitung 2 (2026-12-29)
+
+Alle schweren und mittleren Befunde eingearbeitet. Keine erneute Prüfung.

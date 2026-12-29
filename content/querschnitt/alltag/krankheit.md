@@ -29,10 +29,16 @@ fragen:
     antwort: "Eine Einrichtung für Arme, Pilger, Alte und Kranke, weniger zum Heilen als zum Versorgen."
   - frage: "Seit wann impft man mit Kuhpocken?"
     abschnitt: "Impfen und Keime"
-    antwort: "1796 zeigte Edward Jenner, dass Kuhpocken gegen Pocken schützen."
+    antwort: "Seit 1796: Edward Jenner zeigte, dass Kuhpocken gegen Pocken schützen."
   - frage: "Wann kam die Krankenversicherung?"
     abschnitt: "Wer zahlt"
     antwort: "Im Deutschen Reich 1883 für Arbeiter."
+  - frage: "Was war der Tempelschlaf?"
+    abschnitt: "Schlafen beim Heilgott"
+    antwort: "Kranke schliefen im Heiligtum des Asklepios und erhofften Rat im Traum."
+  - frage: "Was war ein Bimaristan?"
+    abschnitt: "Häuser der Heilung"
+    antwort: "Ein Krankenhaus der islamischen Welt."
 stationen:
   - jahr: -400
     wann: "um 400 v. Chr."
@@ -77,11 +83,19 @@ Ein Fieber in der Nacht. Die Mutter legt kalte Tücher auf, die Großmutter kenn
 
 Gepflegt wurde zu Hause, meist von Frauen. Man kannte Kräuter, Umschläge, Ruhe und das Gebet. Wenn das nicht half, kamen Bader und Barbiere, die schröpften, zur Ader ließen und Wunden versorgten, dazu Kräuterkundige, Heiler und Wundärzte. Studierte Ärzte waren wenige und teuer. Viele Menschen suchten Hilfe zugleich bei mehreren: beim Heiligen, beim Heiler und beim Arzt.
 
+## Schlafen beim Heilgott
+
+In der griechischen Welt suchten Kranke die Heiligtümer des Asklepios auf, etwa in Epidauros. Dort legten sie sich zum Tempelschlaf nieder und erwarteten, dass der Gott oder eine seiner Gehilfinnen ihnen im Traum erschien und sagte, was zu tun sei. Man pflegte die Seele und riet zu einer gesunden Lebensweise. Aus Epidauros sind Steintafeln mit Krankengeschichten erhalten, die um 350 vor Christus entstanden. Religion und Medizin standen nebeneinander, ohne einander auszuschließen.
+
 ## Die Lehre von den Säften
 
 Die antike Medizin, die man mit Hippokrates und später Galen verbindet, sah Gesundheit als Gleichgewicht der Körpersäfte. Wer krank war, hatte zu viel oder zu wenig davon. Daraus folgte der Aderlass, der schon vor Hippokrates bekannt war und bis ins 19. Jahrhundert eine der wichtigsten Behandlungen blieb. Vieles davon schadete mehr, als es half. Gelehrte der islamischen Welt wie Ibn Sina bauten auf den antiken Schriften auf, und ihr Werk wurde in Europa lange gelesen.
 
 ![Kupferstich: ein Arzt öffnet in einem vornehmen Zimmer einer sitzenden Frau am Arm die Ader, daneben eine Dienerin und ein junger Diener mit Gefäßen.](/bilder/alltag-krankheit-aderlass.jpg "Abraham Bosse, Der Wundarzt oder der Aderlass, 1632. Ein Haus, in dem man sich den Arzt leisten konnte. | Bild: The Metropolitan Museum of Art, [Sammlung online](https://www.metmuseum.org/art/collection/search/390805), CC0.")
+
+## Häuser der Heilung
+
+In der islamischen Welt entstanden Krankenhäuser, die man Bimaristan nannte, nach dem persischen Wort für Krankenort, arabisch auch „Haus der Heilung“. Dort arbeiteten Ärzte und Apotheker. Die Überlieferung erzählt von Zelten, in denen man im frühen Islam Kranke versorgte. Ob schon das Haus, das um 707 in Damaskus gegründet wurde, ein Krankenhaus war, ist umstritten; gut belegt sind Krankenhäuser im 9. Jahrhundert in Bagdad. Später wurden aus solchen Häusern Orte der Behandlung und der Ausbildung.
 
 ## Das Spital
 
@@ -93,7 +107,7 @@ Seuchen zwangen die Städte zum Handeln. Während der Pest ab 1348 stellten sie 
 
 ## Impfen und Keime
 
-Schon vorher steckte man in China, Indien, Teilen Afrikas und im Nahen Osten Gesunde absichtlich mit Pockenstoff an, um sie zu schützen; das wirkte, war aber gefährlich. 1796 zeigte der britische Arzt Edward Jenner, dass Menschen, die Kuhpocken hatten, vor den tödlichen Pocken geschützt waren. Anfangs gab man den Impfstoff von Arm zu Arm weiter. 1980 galten die Pocken weltweit als ausgerottet, ein seltener, großer Sieg. Im 19. Jahrhundert wurde klar, dass Keime krank machen. Sauberes Wasser und [Hygiene](/artikel/alltag-sauberkeit/) retteten viele Leben, später kamen Antibiotika.
+Gegen die Pocken, eine oft tödliche Seuche, steckte man schon lange vor 1796 in China, Indien, Teilen Afrikas und im Nahen Osten Gesunde absichtlich mit Pockenstoff an, um sie zu schützen; das wirkte, war aber gefährlich. Etwa ein bis zwei von hundert so Geimpften starben daran, gegenüber etwa dreißig von hundert bei den natürlichen Pocken. In England und Nordamerika führte man das Verfahren erst in den 1720er Jahren ein, gegen Widerstand. 1796 zeigte der britische Arzt Edward Jenner, dass Menschen, die Kuhpocken hatten, vor den tödlichen Pocken geschützt waren. Anfangs gab man den Impfstoff von Arm zu Arm weiter. 1980 galten die Pocken weltweit als ausgerottet, ein seltener, großer Sieg. Im 19. Jahrhundert wurde klar, dass Keime krank machen. Sauberes Wasser und [Hygiene](/artikel/alltag-sauberkeit/) retteten viele Leben, später kamen Antibiotika.
 
 ## Wer zahlt
 
@@ -103,6 +117,9 @@ Heute ist in vielen Ländern der Arztbesuch selbstverständlich. In vielen ander
 
 # Quellen und weiterführende Literatur
 
+- [Asclepieion](https://en.wikipedia.org/wiki/Asclepieion), Wikipedia.
+- [Bimaristan](https://en.wikipedia.org/wiki/Bimaristan), Wikipedia.
+- [Variolation](https://en.wikipedia.org/wiki/Variolation), Wikipedia.
 - [Aderlass](https://de.wikipedia.org/wiki/Aderlass), [Hospital](https://de.wikipedia.org/wiki/Hospital), [Pestarzt](https://de.wikipedia.org/wiki/Pestarzt), deutsche Wikipedia.
 - [Smallpox vaccine](https://en.wikipedia.org/wiki/Smallpox_vaccine), [Variolation](https://en.wikipedia.org/wiki/Variolation), englische Wikipedia.
 

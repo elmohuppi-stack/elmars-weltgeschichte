@@ -36,7 +36,7 @@ Spitäler nahmen Arme, Alte, Pilger und Kranke auf; dort ging es mehr um Essen, 
 
 1796 zeigte Edward Jenner, dass Kuhpocken vor den tödlichen Pocken schützen; 1980 galten die Pocken als ausgerottet. Die Erkenntnis, dass Keime krank machen, sauberes Wasser und später Antibiotika retteten viele Leben. 1883 führte das Deutsche Reich eine Krankenversicherung für Arbeiter ein. In vielen Ländern aber zahlt man den Arzt bis heute selbst, und eine Krankheit kann in die Armut führen.
 
-Wie man den Körper verstand, erzählt [das Kapitel über die Säfte](/artikel/alltag-krankheit/#kapitel-2), wer die Kosten trug [das Kapitel über die Kasse](/artikel/alltag-krankheit/#kapitel-6), und alles [die lange Fassung](/artikel/alltag-krankheit/).
+Wie man den Körper verstand, erzählt [das Kapitel über die Säfte](/artikel/alltag-krankheit/#kapitel-3), wer die Kosten trug [das Kapitel über die Kasse](/artikel/alltag-krankheit/#kapitel-8), und alles [die lange Fassung](/artikel/alltag-krankheit/).
 
 # Quellen und weiterführende Literatur
 
