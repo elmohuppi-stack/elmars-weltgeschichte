@@ -10,9 +10,9 @@ themen: ["Arbeit & Alltag", "Glaube & Denken"]
 art: "Längsschnitt"
 region: ["Europa", "Welt"]
 von: -40000
-bis: 1877
+bis: 1909
 farbe: "rot"
-zeit: "Frühzeit bis heute"
+zeit: "Frühzeit bis 1909"
 created: "2026-12-29"
 updated: "2026-12-29"
 erschienen: 2026-12-29T23:59:20+01:00
@@ -32,7 +32,7 @@ Eine Flöte aus dem Flügelknochen eines Geiers, gefunden in der Höhle Hohle Fe
 
 1877 stellte Thomas Edison den Phonographen vor, der Schall aufnahm und wiedergab. Schallplatte und Radio folgten. Seither kann auch eine Stimme erklingen, ohne dass jemand im Raum singt.
 
-Mehr über die alten Flöten erzählt [das Kapitel über die Knochen](/artikel/alltag-musik/#kapitel-1), über das Theater [das Kapitel über Athen](/artikel/alltag-musik/#kapitel-2), und alles [die lange Fassung](/artikel/alltag-musik/).
+Mehr über die alten Flöten erzählt [das Kapitel über die Knochen](/artikel/alltag-musik/#kapitel-1), über das Theater [das Kapitel über Athen](/artikel/alltag-musik/#kapitel-4), und alles [die lange Fassung](/artikel/alltag-musik/).
 
 # Quellen und weiterführende Literatur
 

@@ -89,3 +89,108 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Neue Zählung: Prüfung 2 vom 2026-12-29 (Lesetext stark ausgebaut)
+
+Websuche: ja. Ganz gelesen: ja. Stand 9c93ca9 mit ungespeicherten Änderungen. Kein Build, keine Gliederungsprobe (Auftrag: knapp). Die Befundnummern tragen ein N.
+
+Messwerte: 2323 Wörter, 13 Kapitel, Satzlänge 12,7, kein FEHLER; Hinweise nur zur Länge. Sprechprobe: etwa 16 Minuten.
+
+Stand: schwer 1, mittel 5, leicht 5 offen. **Abnahme:** offen.
+
+Alte Befunde: B01, B02, B03 bestätigt. B04 nicht behoben (siehe N06).
+
+### Behauptungen
+
+| Nr. | Behauptung | Quelle | Ergebnis |
+|---|---|---|---|
+| 1 | Fisk 1871: neun Sänger, Cincinnati, drohender Bankrott | https://en.wikipedia.org/wiki/Fisk_Jubilee_Singers | bestätigt |
+| 2 | Lieder „nirgends gedruckt“ | https://en.wikipedia.org/wiki/Slave_Songs_of_the_United_States (1867); https://en.wikipedia.org/wiki/Go_Down_Moses (1862) | falsch (N01) |
+| 3 | Tour 18 Monate Nordosten, Europa; Aufnahme 1909 | https://en.wikipedia.org/wiki/Fisk_Jubilee_Singers | bestätigt |
+| 4 | Flöten Hohle Fels, Geißenklösterle; Raubtierbiss | https://de.wikipedia.org/wiki/Knochenfl%C3%B6te | bestätigt |
+| 5 | Caral, über 30 Flöten | ebd. (2200 bis 2100 v. Chr.) | ungenau: Datum fehlt (N02) |
+| 6 | Ugarit, 1950er, um 1400, Nikkal, Deutung umgekehrt | https://en.wikipedia.org/wiki/Hurrian_songs | bestätigt |
+| 7 | Seikilos 1883, Entdecker verstand Zeichen nicht | https://de.wikipedia.org/wiki/Seikilos-Stele | bestätigt |
+| 8 | Glocken: 1978, Maße, Gewichte, zwei Töne | https://en.wikipedia.org/wiki/Bianzhong_of_Marquis_Yi_of_Zeng | bestätigt |
+| 9 | Glockenspiel 433 v. Chr. entstanden | ebd.; Suche zur Inschrift der Bo-Glocke (nur Suchauszug) | ungenau (N05) |
+| 10 | Dionysien: 534, Los, Abgaben, Ehrungen | https://de.wikipedia.org/wiki/Dionysien | bestätigt |
+| 11 | Chöre „je aus Männern und Knaben“ | ebd. (getrennte Männer- und Knabenchöre) | ungenau (N03) |
+| 12 | Griots | https://en.wikipedia.org/wiki/Griot | bestätigt, außer „Schweigen“ (N09) |
+| 13 | Spielleute, Stadtpfeifer | https://de.wikipedia.org/wiki/Spielmann | bestätigt; „ohne Ehre“ dort nicht belegt |
+| 14 | Waulking | https://en.wikipedia.org/wiki/Waulking_song | bestätigt, Spott nicht belegt (N10) |
+| 15 | Shantyman, Dampfschiffe | https://en.wikipedia.org/wiki/Sea_shanty | bestätigt |
+| 16 | Guido: Terzlinien, Hymnus | https://de.wikipedia.org/wiki/Guido_von_Arezzo | bestätigt; „do“ ungenau (N07) |
+| 17 | Moreschi 1922, einzige Soloaufnahmen | https://en.wikipedia.org/wiki/Alessandro_Moreschi | bestätigt |
+| 18 | Tanzwut | https://de.wikipedia.org/wiki/Tanzwut | bestätigt |
+| 19 | 1748 Verbot des Walzens | https://de.wikipedia.org/wiki/Walzer_(Tanz) | bestätigt; Tanzweise unbekannt (N08) |
+| 20 | Kabuki 1603, 1629, 1652 | https://de.wikipedia.org/wiki/Kabuki | bestätigt |
+| 21 | San Cassiano 1637 | https://en.wikipedia.org/wiki/Teatro_San_Cassiano | bestätigt |
+| 22 | Banister 1672, Shilling | https://en.wikipedia.org/wiki/John_Banister_(composer) | bestätigt |
+| 23 | Banisters Entlassung | ebd. (als schwach belegt gekennzeichnet) | umstritten (N04) |
+| 24 | Töchter, Clara Wieck | https://de.wikipedia.org/wiki/Hausmusik | bestätigt |
+| 25 | Drehorgel seit 18. Jh. | https://de.wikipedia.org/wiki/Drehorgel | bestätigt |
+| 26 | Edison 21.11.1877, Stanniol, Cros | https://de.wikipedia.org/wiki/Phonograph | bestätigt |
+
+### Befunde
+
+**N01** · Fehler · schwer · Inhalt
+- **Stelle:** Anfang „Lieder, die nirgends gedruckt standen.“; Schluss „Hätte keiner von ihnen mehr gesungen, hätte es diese Lieder nicht mehr gegeben.“
+- **Problem:** Spirituals lagen seit 1862 (Go Down, Moses) und 1867 (Sammlung mit 136 Liedern) gedruckt vor.
+- **Beleg:** Nr. 2
+- **Vorschlag:** „Lieder, die nirgends gedruckt standen.“ → „Lieder, von denen die meisten nie gedruckt worden waren.“ Schlusssatz → „Die meisten dieser Lieder standen in keinem Buch. Sie lebten, weil Menschen sie sangen.“
+- **Status:** offen
+
+**N02** · Mangel · mittel · Inhalt
+- **Stelle:** „und in Caral, einer alten Stadt in Peru, lagen über dreißig davon.“
+- **Problem:** Liest sich wie „um 6000 v. Chr.“; die Flöten sind rund 4.000 Jahre jünger.
+- **Beleg:** Nr. 5
+- **Vorschlag:** → „und in Caral, einer alten Stadt in Peru, lagen über dreißig aus der Zeit um 2100 vor Christus.“
+- **Status:** offen
+
+**N03** · Fehler · mittel · Inhalt
+- **Stelle:** „dann traten Chöre gegeneinander an, je aus Männern und Knaben.“
+- **Problem:** Klingt nach gemischten Chören.
+- **Beleg:** Nr. 11
+- **Vorschlag:** → „dann traten Männerchöre und Knabenchöre in getrennten Wettkämpfen an.“
+- **Status:** offen
+
+**N04** · Fehler · mittel · Deutung
+- **Stelle:** „die Stelle offenbar nach einer unbedachten Bemerkung verloren.“
+- **Problem:** Schwach belegte Anekdote klingt wahrscheinlich.
+- **Beleg:** Nr. 23
+- **Vorschlag:** → „die Stelle, so wird erzählt, nach einer unbedachten Bemerkung verloren.“
+- **Status:** offen
+
+**N05** · Fehler · mittel · Inhalt
+- **Stelle:** „ein Glockenspiel, das 433 vor Christus entstanden war“; Station „433 v. Chr. … entstehen Bronzeglocken“
+- **Problem:** 433 datiert die Inschrift der vom König von Chu gestifteten Zusatzglocke und damit die Bestattung, nicht den Guss des ganzen Satzes.
+- **Beleg:** Nr. 9
+- **Vorschlag:** → „ein Glockenspiel, das um 433 vor Christus mit ihm begraben worden war“; Station wann „um 433 v. Chr.“, text „Markgraf Yi von Zeng wird mit einem Glockenspiel begraben.“
+- **Status:** offen
+
+**N06** · Mangel · mittel · Form (alt B04)
+- **Stelle:** Quellen, **Tanz**; „Verboten wurde er an Sonntagen, in Fastenzeiten“
+- **Problem:** Für die Verbote steht weiter keine Quelle im Verzeichnis.
+- **Vorschlag:** „[Tanzwut](…), [Walzer](…)“ um „[Tanzverbot](https://de.wikipedia.org/wiki/Tanzverbot)“ ergänzen.
+- **Status:** offen
+
+Leicht:
+- **N07** „mit denen man heute noch do, re, mi singt“ → „mit denen man heute noch singt; aus dem ersten, ut, wurde später do“.
+- **N08** „Ein späterer Skandal … Schon 1748“: wie das 1748 verbotene Walzen aussah, ist unbekannt.
+- **N09** „oder durch sein Schweigen kränken“: nicht belegt, streichen.
+- **N10** „eine Stimme, mit der sie spotten durften“: in den Quellen nicht belegt.
+- **N11** Der Absatz über Kastraten („Wer öffentlich singen durfte, war freilich geregelt“) steht fremd im Notationskapitel.
+
+`fragen` und übrige `stationen` stimmen mit dem Text überein, alle `abschnitt`-Namen passen.
+
+### Urteil
+
+Lebendig und überwiegend gut belegt. Die Abnahme hängt an N01 und fünf mittleren Befunden.
+
+### Entscheidungen für Elmar
+
+keine
+
+## Überarbeitung 2 (2026-12-29)
+
+N01–N06 eingearbeitet, Zeitangabe der Kurzfassung angeglichen. Leichte Befunde offen, keine erneute Prüfung.

@@ -56,3 +56,15 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29)
+
+Gegen die ausgebaute lange Fassung gelesen. B01, B02, B03 bestätigt. Anker `#kapitel-1` und `#kapitel-4` passen. Keine neuen schweren oder mittleren Befunde; keine der Berichtigungen aus der langen Fassung (N01 bis N06) betrifft die kurze.
+
+Leicht: `zeit: "Frühzeit bis heute"` passt nicht zu `bis: 1877`.
+
+Das Skript meldet für die Kurzfassung FEHLER zu `fragen`, `stationen` und Quellenzahl (Maßstab der langen Fassung). Kein Build.
+
+## Überarbeitung 2 (2026-12-29)
+
+N01–N06 eingearbeitet, Zeitangabe der Kurzfassung angeglichen. Leichte Befunde offen, keine erneute Prüfung.
