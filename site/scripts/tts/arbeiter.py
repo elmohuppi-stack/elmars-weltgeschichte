@@ -2,6 +2,7 @@
 
 Läuft im Container auf dem Server, gestartet von scripts/vertonen.mjs.
 Ergebnis: MP3 in /audio und Eintrag in /w/fertig, bei Fehlern eine Meldung in /w/fehler.
+Jede fertige Aufnahme steht außerdem sofort in /audio/live.json, das die Website beim Öffnen liest.
 """
 import glob, hashlib, json, os, re, subprocess, wave
 
@@ -10,6 +11,9 @@ os.environ["HF_HOME"] = "/w/m/hf"  # Pocket TTS lädt dorthin; muss vor dem Impo
 import numpy as np
 from faster_whisper import WhisperModel
 from huggingface_hub import snapshot_download
+
+from absatzzeiten import absatz_zeiten
+from pausen import messe
 
 # Die Erzählerin ist mit Qwen3-TTS VoiceDesign entworfen; stimmen/erzaehlerin.wav ist die Vorlage, die das Modell nachspricht.
 STIMMEN = {
@@ -213,10 +217,11 @@ def melde(name, teil, teile):
 def vertone(a, name):
     stimme = a.get("stimme", "ryan")
     bereite_vor(stimme)
-    pcm, kapitel, nummer = b"", [], 0
+    pcm, kapitel, nummer, stuecke = b"", [], 0, []
     for i, t in enumerate(a["teile"]):
         melde(name, i + 1, len(a["teile"]))
-        with wave.open(spreche(t, stimme)) as w:
+        stuecke.append(spreche(t, stimme))
+        with wave.open(stuecke[-1]) as w:
             ton = w.readframes(w.getnframes())
         if t["kapitel"] != nummer:
             nummer = t["kapitel"]
@@ -229,7 +234,25 @@ def vertone(a, name):
                     "-metadata", f"title={a['titel']}", "-metadata", "artist=Elmars Weltgeschichte (KI-Stimme)",
                     f"/audio/{name}"], input=pcm, check=True)
     os.chmod(f"/audio/{name}", 0o644)  # nginx im Container der Website muss die Datei lesen dürfen
-    return {"datei": name, "sekunden": round(len(pcm) / 2 / RATE), "text": a["kennung"], "stimme": stimme, "kapitel": kapitel}
+    return {"datei": name, "sekunden": round(len(pcm) / 2 / RATE), "text": a["kennung"], "stimme": stimme, "kapitel": kapitel}, stuecke
+
+
+def schalte_frei(slug, eintrag, teile, stuecke):
+    """Trägt die Aufnahme in /audio/live.json ein, damit die Website sie ohne neuen Build abspielt."""
+    try:
+        eintrag = {**eintrag, "absaetze": absatz_zeiten(teile, [messe(s) for s in stuecke])}
+    except Exception as e:  # ohne Markierung ist besser als gar nicht
+        print("  keine Absatzmarkierung:", e, flush=True)
+    try:
+        with open("/audio/live.json") as f:
+            liste = json.load(f)
+    except FileNotFoundError:
+        liste = {}
+    liste.setdefault(slug, {})[eintrag["stimme"]] = eintrag
+    with open("/audio/live.neu", "w") as f:
+        json.dump(liste, f, separators=(",", ":"))
+    os.chmod("/audio/live.neu", 0o644)
+    os.replace("/audio/live.neu", "/audio/live.json")  # nie halb geschrieben
 
 
 # Nach jedem Artikel neu nachsehen: Währenddessen können Aufträge dazukommen.
@@ -241,10 +264,14 @@ while offen := sorted(glob.glob("/w/auftraege/*.json"), key=reihenfolge):
     print("beginne", pfad, flush=True)
     name = os.path.basename(pfad)[:-5]  # slug, bei weiteren Stimmen slug@stimme
     try:
-        eintrag = vertone(a, name)
+        eintrag, stuecke = vertone(a, name)
         with open(f"/w/fertig/{name}.json", "w") as f:
             json.dump(eintrag, f)
         print("✓", name, eintrag["datei"], flush=True)
+        try:
+            schalte_frei(a["slug"], eintrag, a["teile"], stuecke)
+        except Exception as e:  # die Aufnahme ist fertig; --holen trägt sie auch so ein
+            print("  nicht freigeschaltet:", e, flush=True)
     except Exception as e:
         with open(f"/w/fehler/{name}.txt", "w") as f:
             f.write(str(e))

@@ -1,36 +1,25 @@
 ---
 // Aufnahme mit der KI-Stimme, sonst die kostenlose Vorlesefunktion des Browsers. Beide mit kleiner Steuerung am unteren Rand.
 // Gibt es eine Aufnahme, lässt sich die Stimme wählen: jede Aufnahme und immer auch die des Geräts.
-import stimmen from '../daten/stimmen.json';
+// Welche Aufnahmen es gibt, entscheidet erst das Skript: Seit dem Build können auf dem Server neue fertig geworden sein.
+import type { Aufnahme } from '../lib/live';
 
-interface Aufnahme { stimme: string; datei: string; sekunden: number; text: string; kapitel?: number[]; absaetze?: number[] }
-interface Props { aufnahme?: Aufnahme & { weitere?: Aufnahme[] }; kennung: string }
-const { aufnahme, kennung } = Astro.props;
-// Reihenfolge wie in stimmen.json; die erste vorhandene ist voreingestellt.
-const rang = (stimme: string) => Object.keys(stimmen).indexOf(stimme);
-const aufnahmen = aufnahme ? [aufnahme, ...(aufnahme.weitere ?? [])].sort((x, y) => rang(x.stimme) - rang(y.stimme)).map(({ stimme, datei, sekunden, text, kapitel = [], absaetze = [] }) => {
-  const veraltet = text !== kennung;
-  return {
-    stimme, datei, kapitel, absaetze: veraltet ? [] : absaetze,
-    hinweis: `${Math.max(1, Math.round(sekunden / 60))} Min., gelesen von einer KI-Stimme.${veraltet ? ' Der Text wurde seit der Aufnahme geändert.' : ''}`,
-  };
-}) : [];
+interface Props { aufnahme?: Aufnahme & { weitere?: Aufnahme[] }; kennung: string; slug: string }
+const { aufnahme, kennung, slug } = Astro.props;
+const aufnahmen = aufnahme ? [aufnahme, ...(aufnahme.weitere ?? [])].map(({ weitere: _, ...a }: Aufnahme & { weitere?: unknown }) => a) : [];
 const SPRUNG = 10; // Sekunden je Druck auf eine Spultaste
 const GERAET = 'Gelesen von der Stimme deines Geräts. Bei jeder Kapitelüberschrift kannst du auch erst dort beginnen.';
 ---
-<div class="vorlesen" id={aufnahme && 'anhoeren'} data-pagefind-ignore data-aufnahmen={JSON.stringify(aufnahmen)} data-geraet={GERAET} hidden={!aufnahme}>
-  <p><button type="button" data-vorlesen="alles">{aufnahme ? '▶ Ganzen Artikel anhören' : '▶ Ganzen Artikel vorlesen'}</button></p>
-  {aufnahme && (
-    <fieldset class="stimmen" hidden={aufnahmen.length < 2}>
-      <legend>Stimme</legend>
-      {aufnahmen.map((a, i) => <label><input type="radio" name="stimme" value={a.stimme} checked={i === 0} /> {(stimmen as Record<string, string>)[a.stimme]}</label>)}
-      <label hidden><input type="radio" name="stimme" value="geraet" /> Dein Gerät<span data-vorlesen="geraetename"></span></label>
-    </fieldset>
-  )}
-  <p class="hinweistext" role="status">{aufnahmen[0]?.hinweis ?? GERAET}</p>
+<div class="vorlesen" data-pagefind-ignore data-aufnahmen={JSON.stringify(aufnahmen)} data-slug={slug} data-kennung={kennung} data-geraet={GERAET} hidden>
+  <p><button type="button" data-vorlesen="alles">▶ Ganzen Artikel vorlesen</button></p>
+  <fieldset class="stimmen" hidden>
+    <legend>Stimme</legend>
+    <label hidden><input type="radio" name="stimme" value="geraet" /> Dein Gerät<span data-vorlesen="geraetename"></span></label>
+  </fieldset>
+  <p class="hinweistext" role="status">{GERAET}</p>
   <div class="leiste" role="group" aria-label="Vorlesen steuern" hidden>
     <span data-vorlesen="kapitel"></span>
-    {aufnahme && <audio controls preload="none" src={`/audio/${aufnahmen[0].datei}`}></audio>}
+    <audio controls preload="none" hidden></audio>
     {[-SPRUNG, SPRUNG].map((sek) => (
       <button type="button" class="spul" data-spulen={sek} aria-label={`${SPRUNG} Sekunden ${sek < 0 ? 'zurück' : 'vor'}`} title={`${SPRUNG} Sekunden ${sek < 0 ? 'zurück (←)' : 'vor (→)'}`}>
         <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -39,7 +28,7 @@ const GERAET = 'Gelesen von der Stimme deines Geräts. Bei jeder Kapitelübersch
         </svg>
       </button>
     ))}
-    <button type="button" data-vorlesen="halt" hidden={!!aufnahme}>Pause</button>
+    <button type="button" data-vorlesen="halt" hidden>Pause</button>
     <button type="button" data-vorlesen="ende">Beenden</button>
     <span class="tasten">Leertaste: Pause · ← →: {SPRUNG} Sek. · Esc: Ende</span>
   </div>
@@ -47,20 +36,61 @@ const GERAET = 'Gelesen von der Stimme deines Geräts. Bei jeder Kapitelübersch
 
 <script>
   import aussprache from '../../aussprache.json';
+  import stimmen from '../daten/stimmen.json';
+  import { liveAufnahmen, type Aufnahme as Roh } from '../lib/live';
 
   const SPRUNG = 10; // wie oben im Kopf
   interface Aufnahme { stimme: string; datei: string; kapitel: number[]; absaetze: number[]; hinweis: string }
   /** Liest ab einem Absatz vor, ohne Angabe von vorn. */
   interface Leser { lies(ab?: HTMLElement): void; beende(): void; kann(ab: HTMLElement): boolean; laeuft(): boolean; umschalten(): void; spule(sekunden: number): void }
 
+  /** Aufnahmen aus dem Build, ergänzt um die seither fertigen. Die erste nach stimmen.json ist voreingestellt. */
+  async function ladeAufnahmen(box: HTMLElement): Promise<Aufnahme[]> {
+    const { slug, kennung } = box.dataset;
+    const gebaut: Roh[] = JSON.parse(box.dataset.aufnahmen!);
+    const neu = Object.values((await liveAufnahmen())[slug!] ?? {}).filter((a) => a.text === kennung);
+    const rang = (a: Roh) => Object.keys(stimmen).indexOf(a.stimme);
+    return [...gebaut.filter((g) => !neu.some((n) => n.stimme === g.stimme)), ...neu]
+      .sort((x, y) => rang(x) - rang(y))
+      .map(({ stimme, datei, sekunden, text, kapitel = [], absaetze = [] }) => {
+        const veraltet = text !== kennung;
+        return {
+          stimme, datei, kapitel, absaetze: veraltet ? [] : absaetze,
+          hinweis: `${Math.max(1, Math.round(sekunden / 60))} Min., gelesen von einer KI-Stimme.${veraltet ? ' Der Text wurde seit der Aufnahme geändert.' : ''}`,
+        };
+      });
+  }
+
+  /** Stellt Knopf, Hinweis und Stimmenwahl auf die vorhandenen Aufnahmen ein. */
+  function baueWahl(box: HTMLElement, aufnahmen: Aufnahme[]) {
+    if (!aufnahmen.length) return; // dann bleibt nur das Gerät, der Kasten erscheint erst mit dessen Stimme
+    const fieldset = box.querySelector('fieldset')!;
+    const geraet = fieldset.querySelector('label')!;
+    aufnahmen.forEach((a, i) => {
+      const label = document.createElement('label');
+      const feld = Object.assign(document.createElement('input'), { type: 'radio', name: 'stimme', value: a.stimme, checked: i === 0 });
+      label.append(feld, ` ${(stimmen as Record<string, string>)[a.stimme]}`);
+      geraet.before(label);
+    });
+    fieldset.hidden = aufnahmen.length < 2;
+    box.querySelector('[data-vorlesen="alles"]')!.textContent = '▶ Ganzen Artikel anhören';
+    box.querySelector('.hinweistext')!.textContent = aufnahmen[0].hinweis;
+    box.querySelector('audio')!.src = `/audio/${aufnahmen[0].datei}`;
+    box.querySelector('audio')!.hidden = false;
+    box.id = 'anhoeren';
+    box.hidden = false;
+    if (location.hash === '#anhoeren') box.scrollIntoView();
+  }
+
   const box = document.querySelector<HTMLElement>('.vorlesen');
   const text = document.querySelector<HTMLElement>('.text');
   if (box && text) richteEin(box, text);
 
-  function richteEin(box: HTMLElement, text: HTMLElement) {
+  async function richteEin(box: HTMLElement, text: HTMLElement) {
     const element = <T extends HTMLElement>(n: string) => box.querySelector<T>(`[data-vorlesen="${n}"]`)!;
     const hinweis = box.querySelector<HTMLElement>('.hinweistext')!;
-    const aufnahmen: Aufnahme[] = JSON.parse(box.dataset.aufnahmen!);
+    const aufnahmen = await ladeAufnahmen(box);
+    baueWahl(box, aufnahmen);
 
     // Absätze in Lesereihenfolge; Tabellen, Bilder und die Quellen am Ende bleiben stumm (wie in lib/sprechtext.ts).
     const alle = [...text.querySelectorAll<HTMLElement>('h2, h3, h4, p, li')]
@@ -302,7 +332,7 @@ const GERAET = 'Gelesen von der Stimme deines Geräts. Bei jeder Kapitelübersch
       e.preventDefault();
     });
 
-    const wahl = [...box.querySelectorAll<HTMLInputElement>('input[name="stimme"]')];
+    const wahl = aufnahmen.length ? [...box.querySelectorAll<HTMLInputElement>('input[name="stimme"]')] : [];
     const MERKER = 'vorlesestimme';
     for (const w of wahl) w.addEventListener('change', () => {
       waehle(w.value);

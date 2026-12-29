@@ -21,7 +21,7 @@ export async function vertonung() {
       return { id, name, stand, minuten: x && Math.max(1, Math.round(x.sekunden / 60)) };
     });
     return {
-      id: a.id, titel, link: artikelLink(a), kurz: a.data.edition === 'kurz', je,
+      id: a.id, kennung, titel, link: artikelLink(a), kurz: a.data.edition === 'kurz', je,
       zeichen: sprechtext(titel, body).flat().join(' ').length,
       fertig: je.filter((s) => s.stand === 'fertig').length,
     };

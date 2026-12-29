@@ -11,10 +11,10 @@ const gebaut = new Date().toLocaleString('de-DE', { dateStyle: 'long', timeStyle
 <Base title="Qualität: Vertonung" description="Welche Artikel mit welcher KI-Stimme vertont sind und welche Aufnahmen noch fehlen.">
   <div class="uebersicht qualitaet">
     <Qualitaetskopf reiter="vertonung" />
-    <p class="q-leise q-info">Welche der {zeilen.length} Fassungen haben eine Aufnahme? Veröffentlichter Stand vom {gebaut} Uhr; was auf dem Server schon fertig, aber noch nicht eingetragen ist, fehlt hier.</p>
+    <p class="q-leise q-info">Welche der {zeilen.length} Fassungen haben eine Aufnahme? Veröffentlichter Stand vom {gebaut} Uhr, ergänzt um das, was der Server seither fertig hat.</p>
     <dl class="q-stimmen">
       {uebersicht.map((s) => (
-        <div>
+        <div data-summe={s.id}>
           <dt>{s.name}</dt>
           <dd><b>{s.fertig}</b> von {zeilen.length}{s.veraltet > 0 && `, ${s.veraltet} veraltet`}</dd>
           <dd class="q-fortschritt" aria-hidden="true"><i style={`width:${(100 * s.fertig) / zeilen.length}%`} /></dd>
@@ -43,7 +43,7 @@ const gebaut = new Date().toLocaleString('de-DE', { dateStyle: 'long', timeStyle
       ]}
     >
       {zeilen.map((z) => (
-        <li class="q-ton" data-slug={z.id} data-platz="99999" data-schlange="nein" data-aufnahme={z.je.some((s) => s.minuten) ? 'ja' : 'nein'} data-fassung={z.kurz ? 'kurz' : 'lang'} data-zeichen={z.zeichen} data-titel={z.titel}
+        <li class="q-ton" data-slug={z.id} data-platz="99999" data-schlange="nein" data-aufnahme={z.je.some((s) => s.minuten) ? 'ja' : 'nein'} data-fassung={z.kurz ? 'kurz' : 'lang'} data-zeichen={z.zeichen} data-titel={z.titel} data-kennung={z.kennung}
           {...Object.fromEntries(z.je.map((s) => [`data-stimme-${s.id}`, s.stand]))}>
           <div><a class="titel" href={z.link}>{z.titel}</a> <span class="q-leise">{z.kurz ? 'Kurze Fassung' : 'Lange Fassung'}</span></div>
           <ul class="q-marken">
@@ -66,6 +66,8 @@ const gebaut = new Date().toLocaleString('de-DE', { dateStyle: 'long', timeStyle
 </Base>
 
 <script>
+  import { liveAufnahmen } from '../../lib/live';
+
   interface Schlange { laeuft: { name: string; teil: number; teile: number } | null; folge: string[] }
   const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
   const zeilen = new Map([...document.querySelectorAll<HTMLElement>('.q-ton')].map((li) => [li.dataset.slug!, li]));
@@ -111,7 +113,32 @@ const gebaut = new Date().toLocaleString('de-DE', { dateStyle: 'long', timeStyle
     $('.filterliste').dispatchEvent(new Event('werte-neu'));
   }
 
+  /** Markiert die seit dem Build fertigen Aufnahmen und zählt neu. */
+  async function nachtragen() {
+    for (const [slug, je] of Object.entries(await liveAufnahmen())) {
+      const li = zeilen.get(slug);
+      for (const a of Object.values(je)) {
+        const m = li?.querySelector<HTMLElement>(`[data-stimme="${a.stimme}"]`);
+        if (!li || !m || a.text !== li.dataset.kennung) continue;
+        li.setAttribute(`data-stimme-${a.stimme}`, 'fertig');
+        li.dataset.aufnahme = 'ja';
+        m.dataset.stand = 'fertig';
+        urtext.set(m, `${Math.max(1, Math.round(a.sekunden / 60))} Min.`);
+        if (!('wartet' in m.dataset)) m.querySelector('span')!.textContent = urtext.get(m)!;
+      }
+    }
+    for (const summe of document.querySelectorAll<HTMLElement>('[data-summe]')) {
+      const zahl = (stand: string) => [...zeilen.values()].filter((li) => li.getAttribute(`data-stimme-${summe.dataset.summe}`) === stand).length;
+      const [fertig, veraltet] = [zahl('fertig'), zahl('veraltet')];
+      summe.querySelector('b')!.textContent = String(fertig);
+      summe.querySelector('dd')!.lastChild!.textContent = ` von ${zeilen.size}${veraltet ? `, ${veraltet} veraltet` : ''}`;
+      summe.querySelector('i')!.style.width = `${(100 * fertig) / zeilen.size}%`;
+    }
+    $('.filterliste').dispatchEvent(new Event('werte-neu'));
+  }
+
   async function laden() {
+    await nachtragen();
     try {
       const antwort = await fetch('/vertonung/warteschlange', { cache: 'no-store' });
       if (!antwort.ok) throw new Error(String(antwort.status));

@@ -186,7 +186,7 @@ function eintragen() {
   absaetzeNachtragen();
   speichern();
   console.log(ssh(`cd ${BASIS}; for f in fehler/*.txt; do [ -e "$f" ] && { echo "✗ $f"; head -c 500 "$f"; echo; }; done; echo "Offene Aufträge: $(ls auftraege | wc -l)"; docker ps --filter name=^${NAME}$ --format 'Server rechnet: {{.Status}}'; docker logs --tail 3 ${NAME} 2>/dev/null || true`));
-  if (neu) console.log('site/src/daten/audio.json committen und pushen, dann erscheinen die neuen Aufnahmen.');
+  if (neu) console.log('site/src/daten/audio.json committen und pushen, damit auch Git und Übersichten die neuen Aufnahmen kennen.');
 }
 
 if (entfernen) {
@@ -224,7 +224,7 @@ auftraege.forEach((a) => {
 });
 ssh(`mkdir -p ${BASIS}/auftraege ${BASIS}/fehler ${BASIS}/bau ${BASIS}/stimmen ${ZIEL}; rm -f ${auftraege.map((a) => `${BASIS}/fehler/${auftragsname(a.slug)}.txt`).join(' ')}`);
 rsync(join(SITE, 'scripts', 'tts', 'Dockerfile'), `${SERVER}:${BASIS}/bau/`);
-rsync(join(SITE, 'scripts', 'tts', 'arbeiter.py'), `${SERVER}:${BASIS}/`);
+rsync(...['arbeiter.py', 'absatzzeiten.py', 'pausen.py'].map((d) => join(SITE, 'scripts', 'tts', d)), `${SERVER}:${BASIS}/`);
 rsync(`${join(SITE, 'scripts', 'tts', 'stimmen')}/`, `${SERVER}:${BASIS}/stimmen/`);
 rsync(`${ordner}/`, `${SERVER}:${BASIS}/auftraege/`);
 console.log('Baue die Laufzeit auf dem Server (beim ersten Mal einige Minuten) …');

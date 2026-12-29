@@ -60,7 +60,7 @@ const stand = serie && await teilstaende();
       {a.data.edition === 'kurz' && <span hidden data-pagefind-meta="fassung">Kurzfassung</span>}
       <span hidden data-pagefind-filter="epoche">{f.bereich.titel}</span>
 
-      {lesbar && <Vorlesen aufnahme={(aufnahmen as Record<string, any>)[a.id]} kennung={textKennung(a.data.title, a.body ?? '')} />}
+      {lesbar && <Vorlesen aufnahme={(aufnahmen as Record<string, any>)[a.id]} kennung={textKennung(a.data.title, a.body ?? '')} slug={a.id} />}
 
       {lesbar ? <div class="text" set:html={html} /> : (
         <div class="hinweis">
