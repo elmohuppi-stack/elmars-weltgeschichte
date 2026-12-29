@@ -22,5 +22,6 @@ export const BIOGRAFIEN: Biografie[] = [
   { topic: 'alexander-der-grosse', name: 'Alexander der Große', ordnen: 'Alexander' },
   { topic: 'william-shakespeare', name: 'William Shakespeare', ordnen: 'Shakespeare' },
   { topic: 'benjamin-franklin', name: 'Benjamin Franklin', ordnen: 'Franklin' },
+  { topic: 'thomas-jefferson', name: 'Thomas Jefferson', ordnen: 'Jefferson' },
   { topic: 'abraham-lincoln', name: 'Abraham Lincoln', ordnen: 'Lincoln' },
 ];
