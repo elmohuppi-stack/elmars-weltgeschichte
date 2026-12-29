@@ -1,5 +1,6 @@
 ---
-// Reiter „KI-Suche“ der Suchseite. Der Dienst dahinter: deploy/mcp/frage.py, nur für Angemeldete.
+// Reiter „KI-Suche“ der Suchseite, aufgebaut wie ein Chatfenster. Der Dienst dahinter: deploy/mcp/frage.py,
+// nur für Angemeldete. Die Gespräche liegen allein im Browser (localStorage).
 ---
 <section id="ki" hidden>
   <p id="ki-anmelden" hidden>
@@ -7,38 +8,83 @@
     <a href="/oauth2/start?rd=%2Fsuche%2F%3Fki">Anmelden</a>
   </p>
   <div id="ki-bereich" hidden>
-    <div id="ki-gespraech" aria-live="polite"></div>
-    <p id="ki-status" role="status"></p>
-    <form id="ki-formular">
-      <textarea id="ki-feld" rows="3" maxlength="1000" required aria-label="Frage an die KI" placeholder="In welchen Artikeln geht es um Demokratie und andere Staatsformen?"></textarea>
-      <div class="ki-knoepfe">
-        <button type="submit">Fragen</button>
-        <button type="button" id="ki-neu" hidden>Neues Gespräch</button>
+    <nav class="ki-seite" aria-label="Frühere Gespräche">
+      <div class="ki-kopf">
+        <button type="button" id="ki-neu">+ Neues Gespräch</button>
+        <button type="button" id="ki-verlaufknopf" aria-expanded="false" aria-controls="ki-verlauf">Verlauf</button>
       </div>
-    </form>
-    <p class="ki-hinweis">Die Fragen werden an DeepSeek in China geschickt und dürfen dort gespeichert werden. Antworten können Fehler enthalten; maßgeblich sind die verlinkten Artikel.</p>
+      <div id="ki-verlauf">
+        <div id="ki-liste"></div>
+        <button type="button" id="ki-alle-loeschen" class="ki-klein" hidden>Alle Gespräche löschen</button>
+        <p class="ki-hinweis">Der Verlauf ist nur in diesem Browser gespeichert.</p>
+      </div>
+    </nav>
+    <div class="ki-chat">
+      <div id="ki-gespraech"></div>
+      <div class="ki-unten">
+        <button type="button" id="ki-runter" aria-label="Zum Ende des Gesprächs" title="Zum Ende" hidden>↓</button>
+        <p id="ki-status" role="status"></p>
+        <form id="ki-formular">
+          <textarea id="ki-feld" rows="1" maxlength="1000" aria-label="Frage an die KI" placeholder="Frag die Artikel …"></textarea>
+          <button type="submit" id="ki-senden" disabled>Fragen</button>
+        </form>
+        <p class="ki-hinweis">Fragen gehen an DeepSeek in China und dürfen dort gespeichert werden. Antworten können Fehler enthalten.</p>
+      </div>
+    </div>
   </div>
 </section>
 
 <style is:global>
-  #ki { max-width: 45rem; }
-  #ki-gespraech .ki-frage { font-weight: 700; margin-top: 1.6rem; white-space: pre-wrap; }
-  #ki-gespraech .ki-antwort { line-height: 1.6; overflow-wrap: anywhere; }
-  #ki-gespraech ul { list-style: disc; padding-left: 1.3rem; }
-  #ki-gespraech ol { list-style: decimal; padding-left: 1.5rem; }
-  #ki-gespraech a { text-decoration: underline; }
-  #ki-status { color: var(--leise); min-height: 1.5em; }
-  #ki-feld { width: 100%; font: inherit; color: var(--text); background: var(--grund); border: 1px solid var(--leise); border-radius: 4px; padding: .6rem .8rem; resize: vertical; }
-  .ki-knoepfe { display: flex; gap: .6rem; margin-top: .5rem; }
-  .ki-knoepfe button { font: 650 1rem/1.5 var(--schau); color: var(--text); background: var(--grund); border: 1px solid var(--leise); border-radius: 4px; padding: .4rem 1rem; cursor: pointer; }
-  .ki-knoepfe button:disabled { opacity: .4; cursor: default; }
-  .ki-hinweis { color: var(--leise); font-size: .85rem; }
+  #ki-bereich { display: grid; grid-template-columns: 15rem minmax(0, 45rem); gap: 2.5rem; align-items: start; }
+  .ki-seite { position: sticky; top: var(--kopfhoehe); max-height: calc(100dvh - var(--kopfhoehe)); overflow-y: auto; padding: .5rem .2rem 1rem; }
+  .ki-kopf { display: flex; gap: .5rem; }
+  .ki-kopf button, #ki-formular button { font: 650 1rem/1.5 var(--schau); color: var(--text); background: var(--grund); border: 1px solid var(--leise); border-radius: 8px; padding: .45rem .9rem; cursor: pointer; }
+  #ki-neu { flex: 1; }
+  #ki-verlaufknopf { display: none; }
+  #ki-liste h3 { font-size: .8rem; color: var(--leise); margin: 1.2rem 0 .3rem; }
+  #ki-liste li { display: flex; align-items: center; border-radius: 8px; }
+  #ki-liste li:hover, #ki-liste li[data-aktiv] { background: color-mix(in srgb, var(--leise) 16%, transparent); }
+  #ki-liste li button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; padding: .45rem .6rem; }
+  #ki-liste .ki-titel { flex: 1; min-width: 0; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #ki-liste .ki-weg { color: var(--leise); }
+  .ki-klein { font: inherit; font-size: .85rem; color: var(--leise); background: none; border: 0; padding: .2rem 0; margin-right: 1rem; text-decoration: underline; cursor: pointer; }
+  #ki-alle-loeschen { margin-top: 1.2rem; }
+
+  .ki-chat { min-width: 0; }
+  .ki-paar { padding-bottom: 1.5rem; }
+  .ki-frage { width: fit-content; max-width: 85%; margin: .8rem 0 1rem auto; padding: .6rem 1rem; border-radius: 16px; background: color-mix(in srgb, var(--leise) 18%, transparent); white-space: pre-wrap; overflow-wrap: anywhere; }
+  .ki-antwort { line-height: 1.6; overflow-wrap: anywhere; }
+  .ki-antwort ul { list-style: disc; padding-left: 1.3rem; }
+  .ki-antwort ol { list-style: decimal; padding-left: 1.5rem; }
+  .ki-antwort a { text-decoration: underline; }
+  .ki-fehler { color: var(--leise); font-style: italic; }
+  .ki-unten { position: sticky; bottom: 0; background: var(--grund); padding: .3rem 0 .6rem; }
+  #ki-status { color: var(--leise); margin: 0 0 .3rem; }
+  #ki-status:empty { margin: 0; }
+  #ki-formular { display: flex; gap: .5rem; align-items: flex-end; }
+  #ki-feld { flex: 1; min-width: 0; font: inherit; color: var(--text); background: var(--grund); border: 1px solid var(--leise); border-radius: 12px; padding: .65rem .9rem; resize: none; field-sizing: content; min-height: 2.9rem; max-height: 10rem; }
+  #ki-senden { min-height: 2.9rem; }
+  #ki-senden:disabled { opacity: .4; cursor: default; }
+  #ki-runter { position: absolute; left: 50%; top: -2.8rem; translate: -50% 0; width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1px solid var(--leise); background: var(--grund); color: var(--text); font-size: 1.2rem; cursor: pointer; }
+  .ki-hinweis { color: var(--leise); font-size: .8rem; margin: .4rem 0 0; }
+
+  @media (max-width: 55rem) {
+    #ki-bereich { display: block; }
+    .ki-seite { position: static; max-height: none; padding-top: 0; }
+    #ki-verlaufknopf { display: block; }
+    #ki-verlauf { display: none; border-bottom: 1px solid var(--linie); padding-bottom: 1rem; }
+    .ki-seite[data-offen] #ki-verlauf { display: block; }
+  }
 </style>
 
 <script>
   import { Marked } from 'marked';
 
+  interface Paar { frage: string; antwort: string; fehler?: string }
+  interface Gespraech { id: string; zeit: number; paare: Paar[] }
+
   const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+  const neuesElement = <K extends keyof HTMLElementTagNameMap>(art: K, eigenschaften: Partial<HTMLElementTagNameMap[K]> = {}) => Object.assign(document.createElement(art), eigenschaften);
   const maskiert = (t: string) => t.replace(/[&<>"]/g, (z) => `&#${z.charCodeAt(0)};`);
   // Die Antwort kommt von einem Sprachmodell: kein HTML, keine Bilder und nur Links auf diese Website.
   const marked = new Marked({
@@ -56,37 +102,157 @@
 
   const formular = $<HTMLFormElement>('#ki-formular');
   const feld = $<HTMLTextAreaElement>('#ki-feld');
-  const senden = $<HTMLButtonElement>('#ki-formular button[type=submit]');
-  const neu = $<HTMLButtonElement>('#ki-neu');
-  const gespraech = $('#ki-gespraech');
+  const senden = $<HTMLButtonElement>('#ki-senden');
+  const chat = $('#ki-gespraech');
   const status = $('#ki-status');
-  // Das Gespräch bleibt beim Zurückblättern vom Artikel erhalten.
-  let verlauf: { role: 'user' | 'assistant'; content: string }[] = JSON.parse(sessionStorage.getItem('ki-verlauf') ?? '[]');
-  let abbruch: AbortController | undefined;
+  const seite = $('.ki-seite');
+  const runter = $('#ki-runter');
 
-  function absatz(rolle: string, text: string) {
-    const div = document.createElement('div');
-    div.className = rolle === 'user' ? 'ki-frage' : 'ki-antwort';
-    if (rolle === 'user') div.textContent = text;
-    else div.innerHTML = marked.parse(text) as string;
-    gespraech.append(div);
-    neu.hidden = false;
+  const SPEICHER = 'ki-gespraeche';
+  const HOECHSTENS = 100; // ältere Gespräche fallen weg
+  function lade(): Gespraech[] {
+    try { return JSON.parse(localStorage.getItem(SPEICHER) ?? '[]'); } catch { return []; }
+  }
+  function schreibe(liste: Gespraech[]) {
+    // Ist der Speicher voll, weichen die ältesten.
+    for (let n = Math.min(liste.length, HOECHSTENS); n >= 0; n--) {
+      try { localStorage.setItem(SPEICHER, JSON.stringify(liste.slice(0, n))); return; } catch {}
+    }
+  }
+  /** Immer in den frischen Stand einfügen, damit ein zweiter Tab nichts überschreibt. */
+  function speichere(g: Gespraech) {
+    const andere = lade().filter((x) => x.id !== g.id);
+    schreibe((g.paare.length ? [g, ...andere] : andere).sort((a, b) => b.zeit - a.zeit));
+    zeigeListe();
+  }
+
+  const leer = (): Gespraech => ({ id: crypto.randomUUID(), zeit: Date.now(), paare: [] });
+  const gemerkt = sessionStorage.getItem('ki-aktiv');
+  let aktiv = lade().find((g) => g.id === gemerkt) ?? leer();
+  /** Die eine Antwort, die gerade entsteht; sie läuft weiter, auch wenn man ein anderes Gespräch ansieht. */
+  let laeuft: { gespraech: Gespraech; paar: Paar; abbruch: AbortController; schritt: string; geloescht?: boolean } | undefined;
+
+  const elemente = new WeakMap<Paar, HTMLElement>();
+
+  function fuelle(paar: Paar) {
+    const div = elemente.get(paar);
+    if (!div) return;
+    const wartet = laeuft?.paar === paar;
+    div.querySelector('.ki-antwort')!.innerHTML = marked.parse(paar.antwort) as string;
+    const fehler = div.querySelector<HTMLElement>('.ki-fehler')!;
+    fehler.textContent = paar.fehler ?? '';
+    fehler.hidden = !paar.fehler;
+    const [kopieren, nochmal, loeschen] = div.querySelectorAll<HTMLButtonElement>('.ki-klein');
+    kopieren.hidden = wartet || !paar.antwort;
+    nochmal.hidden = wartet || !paar.fehler;
+    loeschen.hidden = wartet;
+  }
+
+  function paarElement(g: Gespraech, paar: Paar) {
+    const div = neuesElement('div', { className: 'ki-paar' });
+    const kopieren = neuesElement('button', { type: 'button', className: 'ki-klein', textContent: 'Kopieren' });
+    kopieren.onclick = async () => {
+      await navigator.clipboard.writeText(paar.antwort);
+      kopieren.textContent = 'Kopiert';
+      setTimeout(() => (kopieren.textContent = 'Kopieren'), 1500);
+    };
+    const nochmal = neuesElement('button', { type: 'button', className: 'ki-klein', textContent: 'Erneut versuchen' });
+    nochmal.onclick = () => {
+      if (laeuft) return;
+      g.paare.splice(g.paare.indexOf(paar), 1);
+      frage(paar.frage);
+    };
+    const loeschen = neuesElement('button', { type: 'button', className: 'ki-klein', textContent: 'Löschen' });
+    loeschen.onclick = () => {
+      if (!confirm('Diese Frage samt Antwort löschen?')) return;
+      g.paare.splice(g.paare.indexOf(paar), 1);
+      speichere(g);
+      zeigeGespraech();
+    };
+    div.append(neuesElement('div', { className: 'ki-frage', textContent: paar.frage }), neuesElement('div', { className: 'ki-antwort' }), neuesElement('p', { className: 'ki-fehler' }), kopieren, nochmal, loeschen);
+    elemente.set(paar, div);
     return div;
   }
-  for (const n of verlauf) absatz(n.role, n.content);
+
+  function zeigeGespraech() {
+    sessionStorage.setItem('ki-aktiv', aktiv.id);
+    chat.replaceChildren(...aktiv.paare.map((p) => paarElement(aktiv, p)));
+    aktiv.paare.forEach(fuelle);
+    zeigeStand();
+    pruefeEnde();
+  }
+
+  /** Knopf und Statuszeile: senden, oder die laufende Antwort anhalten. */
+  function zeigeStand() {
+    senden.textContent = laeuft ? 'Stopp' : 'Fragen';
+    senden.disabled = !laeuft && !feld.value.trim();
+    status.textContent = !laeuft ? '' : laeuft.gespraech.id !== aktiv.id ? 'In einem anderen Gespräch entsteht noch eine Antwort.' : laeuft.schritt;
+  }
+
+  function oeffne(g: Gespraech) {
+    aktiv = laeuft?.gespraech.id === g.id ? laeuft.gespraech : g;
+    seite.removeAttribute('data-offen');
+    $('#ki-verlaufknopf').setAttribute('aria-expanded', 'false');
+    zeigeGespraech();
+    zeigeListe();
+    chat.lastElementChild?.scrollIntoView();
+  }
+
+  function zeigeListe() {
+    const liste = lade();
+    const heute = new Date().setHours(0, 0, 0, 0);
+    const tag = 86_400_000;
+    const gruppe = (zeit: number) => (zeit >= heute ? 'Heute' : zeit >= heute - tag ? 'Gestern' : zeit >= heute - 7 * tag ? 'Letzte 7 Tage' : 'Älter');
+    const teile: HTMLElement[] = [];
+    for (const [name, eintraege] of Map.groupBy(liste, (g) => gruppe(g.zeit))) {
+      const ul = neuesElement('ul');
+      for (const g of eintraege) {
+        const li = neuesElement('li');
+        if (g.id === aktiv.id) li.dataset.aktiv = '';
+        const titel = neuesElement('button', { type: 'button', className: 'ki-titel', textContent: g.paare[0].frage, title: g.paare[0].frage });
+        titel.onclick = () => oeffne(g);
+        const weg = neuesElement('button', { type: 'button', className: 'ki-weg', textContent: '✕', ariaLabel: `Gespräch „${g.paare[0].frage}“ löschen`, title: 'Löschen' });
+        weg.onclick = () => {
+          if (!confirm(`Gespräch „${g.paare[0].frage.slice(0, 80)}“ löschen?`)) return;
+          if (laeuft?.gespraech.id === g.id) { laeuft.geloescht = true; laeuft.abbruch.abort(); }
+          schreibe(lade().filter((x) => x.id !== g.id));
+          if (aktiv.id === g.id) { aktiv = leer(); zeigeGespraech(); }
+          zeigeListe();
+        };
+        li.append(titel, weg);
+        ul.append(li);
+      }
+      teile.push(neuesElement('h3', { textContent: name }), ul);
+    }
+    $('#ki-liste').replaceChildren(...teile);
+    $('#ki-alle-loeschen').hidden = !liste.length;
+  }
+
+  const amEnde = () => chat.getBoundingClientRect().bottom <= innerHeight - $('.ki-unten').offsetHeight + 40;
+  const pruefeEnde = () => { runter.hidden = !chat.childElementCount || amEnde(); };
+  addEventListener('scroll', pruefeEnde, { passive: true });
+  runter.onclick = () => scrollBy({ top: chat.getBoundingClientRect().bottom - innerHeight + $('.ki-unten').offsetHeight, behavior: 'smooth' });
 
   async function frage(text: string) {
-    verlauf.push({ role: 'user', content: text });
-    absatz('user', text);
-    const feldAntwort = absatz('assistant', '');
-    let antwort = '';
+    const g = aktiv;
+    const paar: Paar = { frage: text, antwort: '' };
+    // Nur beantwortete Fragen zählen zum Gespräch, das die KI mitbekommt.
+    const bisher = g.paare.filter((p) => p.antwort && !p.fehler).slice(-3);
+    g.paare.push(paar);
+    g.zeit = Date.now();
+    const lauf: NonNullable<typeof laeuft> = { gespraech: g, paar, abbruch: new AbortController(), schritt: 'Denkt nach …' };
+    laeuft = lauf;
+    speichere(g);
+    zeigeGespraech();
+    // Wie in Chatfenstern üblich: die neue Frage rückt nach oben, die Antwort wächst darunter.
+    const div = elemente.get(paar)!;
+    div.style.minHeight = `calc(100dvh - var(--kopfhoehe) - ${$('.ki-unten').offsetHeight + 40}px)`;
+    div.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     let fertig = false;
-    abbruch = new AbortController();
-    senden.disabled = true;
-    status.textContent = 'Denkt nach …';
     try {
-      const r = await fetch('/frage', { method: 'POST', body: JSON.stringify({ verlauf }), signal: abbruch.signal });
-      if (r.status === 401) { zeige(false); return; }
+      const verlauf = [...bisher.flatMap((p) => [{ role: 'user', content: p.frage }, { role: 'assistant', content: p.antwort }]), { role: 'user', content: text }];
+      const r = await fetch('/frage', { method: 'POST', body: JSON.stringify({ verlauf }), signal: lauf.abbruch.signal });
+      if (r.status === 401) { zeige(false); throw new Error('Bitte melde dich neu an.'); }
       if (!r.ok) throw new Error(r.status === 429 ? await r.text() : 'Die KI-Suche ist gerade nicht erreichbar.');
       const leser = r.body!.pipeThrough(new TextDecoderStream()).getReader();
       let rest = '';
@@ -97,48 +263,60 @@
         rest = teile.pop()!;
         for (const teil of teile) {
           const e = JSON.parse(teil.slice(6));
-          if (e.art === 'schritt') status.textContent = `${e.text} …`;
-          if (e.art === 'text') { antwort += e.text; status.textContent = ''; }
-          if (e.art === 'neu') antwort = '';
+          if (e.art === 'schritt') lauf.schritt = `${e.text} …`;
+          if (e.art === 'text') { paar.antwort += e.text; lauf.schritt = ''; }
+          if (e.art === 'neu') paar.antwort = '';
           if (e.art === 'fehler') throw new Error(e.text);
           if (e.art === 'ende') fertig = true;
-          feldAntwort.innerHTML = marked.parse(antwort) as string;
         }
+        fuelle(paar);
+        zeigeStand();
+        pruefeEnde();
       }
       if (!fertig) throw new Error('Die Antwort ist abgebrochen.');
-      status.textContent = '';
-      verlauf.push({ role: 'assistant', content: antwort });
-      sessionStorage.setItem('ki-verlauf', JSON.stringify(verlauf));
     } catch (fehler) {
-      if (abbruch.signal.aborted) return;
-      status.textContent = fehler instanceof Error ? fehler.message : String(fehler);
-      // Die unbeantwortete Frage zurück ins Feld, damit man sie erneut stellen kann.
-      verlauf.pop();
-      feld.value = text;
+      paar.fehler = lauf.abbruch.signal.aborted ? 'Angehalten.' : fehler instanceof Error ? fehler.message : String(fehler);
     } finally {
-      senden.disabled = false;
+      laeuft = undefined;
+      if (!lauf.geloescht) speichere(g);
+      fuelle(paar);
+      zeigeStand();
+      pruefeEnde();
     }
   }
 
   formular.addEventListener('submit', (e) => {
     e.preventDefault();
+    if (laeuft) { laeuft.abbruch.abort(); return; }
     const text = feld.value.trim();
-    if (!text || senden.disabled) return;
+    if (!text) return;
     feld.value = '';
     frage(text);
   });
   // Enter schickt ab, Umschalt+Enter macht eine neue Zeile.
   feld.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); formular.requestSubmit(); }
+    if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!laeuft) formular.requestSubmit(); }
   });
-  neu.addEventListener('click', () => {
-    abbruch?.abort();
-    verlauf = [];
-    sessionStorage.removeItem('ki-verlauf');
-    gespraech.replaceChildren();
-    status.textContent = '';
-    neu.hidden = true;
+  feld.addEventListener('input', () => {
+    // Ältere Browser kennen field-sizing nicht und brauchen die Höhe von Hand.
+    if (!CSS.supports('field-sizing', 'content')) { feld.style.height = 'auto'; feld.style.height = `${feld.scrollHeight + 2}px`; }
+    zeigeStand();
   });
+  $('#ki-neu').onclick = () => { oeffne(leer()); scrollTo({ top: 0 }); feld.focus(); };
+  $('#ki-verlaufknopf').onclick = (e) => {
+    const offen = seite.toggleAttribute('data-offen');
+    (e.currentTarget as HTMLElement).setAttribute('aria-expanded', String(offen));
+  };
+  $('#ki-alle-loeschen').onclick = () => {
+    if (!confirm('Alle Gespräche in diesem Browser löschen?')) return;
+    if (laeuft) { laeuft.geloescht = true; laeuft.abbruch.abort(); }
+    schreibe([]);
+    aktiv = leer();
+    zeigeGespraech();
+    zeigeListe();
+  };
+  zeigeGespraech();
+  zeigeListe();
 
   function zeige(angemeldet: boolean) {
     $('#ki-anmelden').hidden = angemeldet;

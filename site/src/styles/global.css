@@ -4,7 +4,8 @@
 :root {
   color-scheme: light dark;
   /* Oben steht nichts Festes mehr; die Variable bleibt für alles, was beim Scrollen oben klebt. */
-  --kopfhoehe: 0px;
+  /* Höhe der festen Kopfzeile; Base.astro misst sie genau nach. */
+  --kopfhoehe: 3.8rem;
   --grund: light-dark(#ffffff, #13171a);
   --text: light-dark(#1a2024, #e4e8ea);
   --leise: light-dark(#566068, #9aa5ac);
@@ -47,7 +48,7 @@ ul, ol { padding: 0; list-style: none; margin: 0; }
 .sprung:focus { left: 1rem; top: 1rem; z-index: 30; background: var(--grund); padding: .5rem; }
 
 /* Leiste oben: Name, Menü, Werkzeuge. „Themen“ klappt ein Feld mit allen Rubriken auf. */
-.kopf { position: relative; z-index: 30; display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.5rem; padding: .5rem clamp(1.1rem, 4vw, 2.5rem); border-bottom: 1px solid var(--linie); background: var(--grund); }
+.kopf { position: sticky; top: 0; z-index: 30; display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.5rem; padding: .5rem clamp(1.1rem, 4vw, 2.5rem); border-bottom: 1px solid var(--linie); background: var(--grund); }
 .kopf .name { text-decoration: none; font-size: 1.5rem; }
 .kopf nav { display: flex; align-items: center; gap: .25rem; }
 .punkt { display: flex; align-items: center; min-height: 2.75rem; padding: 0 .8rem; border-radius: 8px; text-decoration: none; cursor: pointer; }
@@ -228,3 +229,7 @@ mark { background: none; color: inherit; font-weight: 700; }
 .laengen a[aria-current] { background: var(--text); border-color: var(--text); color: var(--grund); font-weight: 700; }
 .fassungsmarke { margin-left: .6rem; font-size: .85rem; color: var(--leise); }
 
+/* Schmal steht das Menü in einer zweiten Zeile; quer am Handy bliebe unter der festen Leiste zu wenig Platz. */
+@media (max-width: 45rem) { :root { --kopfhoehe: 6.9rem; } }
+@media (max-height: 30rem) { :root { --kopfhoehe: 0px; } .kopf { position: relative; } }
+@media print { .kopf { position: static; } }

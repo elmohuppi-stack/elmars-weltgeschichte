@@ -56,6 +56,11 @@ const aufListe = pfad === '/artikel/' || pfad === '/artikel' ? 'page' : undefine
     </footer>
     <script>
       const wurzel = document.documentElement;
+      // Was unter der festen Kopfzeile klebt oder angesprungen wird, braucht ihre Höhe.
+      const kopf = document.querySelector<HTMLElement>('.kopf')!;
+      new ResizeObserver(() => {
+        wurzel.style.setProperty('--kopfhoehe', getComputedStyle(kopf).position === 'sticky' ? `${kopf.offsetHeight}px` : '0px');
+      }).observe(kopf);
       const knopf = document.querySelector<HTMLButtonElement>('#thema')!;
       const system = matchMedia('(prefers-color-scheme: dark)');
       const gemerkt = () => { try { return localStorage.getItem('thema'); } catch { return null; } };
