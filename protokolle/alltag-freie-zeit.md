@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | ca. 250 | 0 | 3 | 2 | 13 | 5 |
+| Prüfung 2 | 2026-12-29 | 1149 | 1 | 6 | 3 | 13 neu | 3 |
 
 **Abnahme:** offen
 
@@ -87,3 +88,85 @@ Keine.
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2
+
+Geprüft am 2026-12-29, Stand nach Erweiterung (ungespeicherte Änderungen), samt Kurzfassung. Websuche: ja. Ganz gelesen: ja. Kein Build. Wikipedia-API drosselte (429) und wurde nicht weiter abgefragt; gelesen wurde einzeln über WebFetch. Alle 13 verlinkten Seiten antworten mit 200. Messung lang: 1149 Wörter (ohne Metadaten), 10 Kapitel, Satzlänge 13,7, ein FEHLER (Quellenverzeichnis).
+
+B01, B02: bestätigt. B03: in der langen Fassung bestätigt, in der Kurzfassung nicht behoben (B06). B04, B05: offen (leicht).
+
+### Behauptungen (neu)
+
+| Nr. | Behauptung | Quelle | Ergebnis | Befund |
+|---|---|---|---|---|
+| A14 | Eulenspiegel, um 1510, Tuchmacher | https://de.wikipedia.org/wiki/Blauer_Montag | bestätigt | – |
+| A15 | 1520, 1531, Augsburg 1726, Reich 1731, ALR 1794; „blauer Montag“ seit 17. Jh.; Farbe offen | ebd. | bestätigt | – |
+| A16 | Franklin, St. Monday, Lohn am Sonnabend | https://en.wikipedia.org/wiki/Saint_Monday | bestätigt | – |
+| A17 | Feierabend: Vorabend, Handwerker, Abendläuten | https://de.wikipedia.org/wiki/Feierabend | bestätigt | – |
+| A18 | holiday = heiliger Tag | https://en.wikipedia.org/wiki/Holiday | bestätigt | – |
+| A19 | Vereinswelle im 19. Jh. | https://de.wikipedia.org/wiki/Verein | bestätigt | – |
+| A20 | Armengärten, Schreber | https://de.wikipedia.org/wiki/Kleingarten | bestätigt | – |
+| A21 | Sommerfrische, Väter am Wochenende | https://de.wikipedia.org/wiki/Sommerfrische | bestätigt | – |
+| A22 | Wakes: 1907, zwölf Tage, Wartung, Juni–September | https://en.wikipedia.org/wiki/Wakes_week | ungenau (zwölf Tage einschließlich Feiertagen) | leicht |
+| A23 | Baden im August und September heile | https://en.wikipedia.org/wiki/Blackpool (erster Teil), Suche | nicht prüfbar | B09 |
+| A24 | KdF: November 1933, Dopolavoro, größter Veranstalter, 1939 Truppen | https://de.wikipedia.org/wiki/Kraft_durch_Freude | bestätigt | – |
+| A25 | NS verlängerte Urlaub auf zwei bis drei Wochen | ebd. (so dort); dagegen https://www.geschichte-lernen.net/arbeitertourismus-kraft-durch-freude/ | falsch | B07 |
+| A26 | Weimar: meiste Arbeiter mit Anspruch, wenige Tage | https://www.bpb.de/system/files/dokument_pdf/Spode_Urlaub_Leseprobe.pdf | bestätigt (dort: „die meisten tarifvertraglich Erfassten“, 3–7 Tage) | – |
+
+Rom: nicht an einer Quelle geprüft (steht unter Prüfpunkte).
+
+### Befunde
+
+**B06** · Mangel · mittel · Deutung (Kurzfassung)
+- **Stelle:** „1963 regelte die Bundesrepublik den Mindesturlaub.“
+- **Problem:** klingt wie das erste Urlaubsgesetz; weicht von der langen Fassung ab (B03).
+- **Vorschlag:** → „Seit 1963 gilt in der Bundesrepublik ein bundesweiter Mindesturlaub.“
+- **Status:** offen
+
+**B07** · Fehler · schwer · Inhalt
+- **Stelle:** Freude auf Befehl: „Der Urlaub wurde auf zwei bis drei Wochen verlängert.“
+- **Problem:** falsches Bild; für die Mehrheit waren es ab etwa 1937 sechs bis zwölf Tage. Die deutsche Wikipedia nennt zwei bis drei Wochen, die Fachliteratur nicht.
+- **Beleg:** A25; A26 (vor 1933 drei bis sieben Tage)
+- **Vorschlag:** → „Auch der Urlaub wurde länger: Gegen Ende der 1930er Jahre hatten die meisten Arbeiter Anspruch auf sechs bis zwölf Tage.“ Spode-Leseprobe und geschichte-lernen in die Quellen.
+- **Status:** offen
+
+**B08** · Schwäche · mittel · Aufbau
+- **Stelle:** Reihenfolge „Ein neues Wort“ (19. Jh.) → „Muße für die einen“ (Rom); „Freude auf Befehl“ (1933–39) → „Sonnabend und Urlaub“ (springt zu Kaiserreich und Weimar). „blauer Montag“ wird genannt, bevor er erklärt wird.
+- **Vorschlag:** „Muße für die einen“ vor „Ein neues Wort“; dort „Manche Gesellen nahmen sich den ‚blauen Montag‘.“ streichen. Die Sätze „Bezahlten Urlaub gab es … nur auf wenige Tage.“ an den Anfang von „Freude auf Befehl“ ziehen. (#kapitel-5/6 der Kurzfassung bleiben richtig.)
+- **Status:** offen
+
+**B09** · Mangel · mittel · Inhalt
+- **Stelle:** Ans Meer: „Man glaubte, Baden im August und September heile.“
+- **Problem:** nicht belegt; steht nach „Mit der Eisenbahn“, obwohl die Badekur ins 18. Jahrhundert gehört.
+- **Vorschlag:** → „Ärzte hatten das Baden im Meer schon im 18. Jahrhundert als Heilmittel empfohlen, zunächst den Wohlhabenden.“
+- **Status:** offen
+
+**B10** · Fehler · mittel · Deutung
+- **Stelle:** Ans Meer: „Ein paar Tage an der See waren für viele das Einzige im Jahr, das weder Arbeit noch Kirche war.“
+- **Problem:** widerspricht Feierabend, blauem Montag, Vereinen und Gärten im selben Text; unbelegt.
+- **Vorschlag:** → „Für viele waren ein paar Tage an der See der Höhepunkt des Jahres.“
+- **Status:** offen
+
+**B11** · Fehler · mittel · Form
+- **Stelle:** `zeit: "18. Jahrhundert bis heute"` (beide Fassungen)
+- **Problem:** Der Text beginnt in Rom und hat 1520 als erste Station; `von: -100` widerspricht.
+- **Vorschlag:** → `zeit: "Antike bis heute"`
+- **Status:** offen
+
+**B12** · Fehler · mittel · Form
+- **Stelle:** Quellenverzeichnis: drei Sammelzeilen
+- **Problem:** `pruefe.py` meldet FEHLER (weniger als 5 Einträge); sperrt die Abnahme.
+- **Vorschlag:** je Quelle eine Listenzeile.
+- **Status:** offen
+
+### Urteil
+
+Die neuen Kapitel halten weitgehend an den verlinkten Seiten; keine toten Links. Nicht abgenommen: B07 (schwer) und sechs mittlere Befunde (B06, B08–B12), alle mit kleinen Änderungen lösbar.
+
+### Entscheidungen für Elmar
+
+Keine.
+
+## Überarbeitung 2 (2026-12-29)
+
+B06–B12 eingearbeitet. Keine erneute Prüfung.

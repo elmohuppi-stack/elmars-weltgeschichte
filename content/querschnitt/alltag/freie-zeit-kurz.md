@@ -9,10 +9,10 @@ topics: ["Alltag", "Freizeit", "Arbeitszeit", "Urlaub"]
 themen: ["Arbeit & Alltag", "Freiheit & Recht"]
 art: "Längsschnitt"
 region: ["Europa", "Welt"]
-von: 1700
+von: -100
 bis: 1963
 farbe: "rot"
-zeit: "18. Jahrhundert bis heute"
+zeit: "Antike bis heute"
 created: "2026-12-29"
 updated: "2026-12-29"
 erschienen: 2026-12-29T23:59:30+01:00
@@ -30,9 +30,9 @@ Auch Bauern und Handwerker ruhten, am Sonntag und bei Festen, aber nicht nach de
 
 ## Erkämpfte Stunden
 
-Robert Owen forderte in den 1810er Jahren acht Stunden Arbeit, acht Stunden Schlaf, acht Stunden Erholung. 1856 setzten Bauarbeiter in Melbourne den Achtstundentag durch, Deutschland führte ihn 1918 ein. Er blieb umkämpft. „Samstags gehört Vati mir“, warb der DGB 1956 für das freie Wochenende. 1963 regelte die Bundesrepublik den Mindesturlaub. Weltweit haben viele Menschen bis heute keinen bezahlten Urlaub.
+Robert Owen forderte in den 1810er Jahren acht Stunden Arbeit, acht Stunden Schlaf, acht Stunden Erholung. 1856 setzten Bauarbeiter in Melbourne den Achtstundentag durch, Deutschland führte ihn 1918 ein. Er blieb umkämpft. „Samstags gehört Vati mir“, warb der DGB 1956 für das freie Wochenende. Seit 1963 gilt in der Bundesrepublik ein bundesweiter Mindesturlaub. Weltweit haben viele Menschen bis heute keinen bezahlten Urlaub.
 
-Wie die Uhr den Tag bestimmte, erzählt [das Kapitel über die Glocke](/artikel/alltag-freie-zeit/#kapitel-2). Mehr über [den Achtstundentag](/artikel/alltag-freie-zeit/#kapitel-3) und alles Weitere steht in [der langen Fassung](/artikel/alltag-freie-zeit/).
+Wie die Uhr den Tag bestimmte, erzählt [das Kapitel über die Glocke](/artikel/alltag-freie-zeit/#kapitel-5). Mehr über [den Achtstundentag](/artikel/alltag-freie-zeit/#kapitel-6) und alles Weitere steht in [der langen Fassung](/artikel/alltag-freie-zeit/).
 
 # Quellen und weiterführende Literatur
 
