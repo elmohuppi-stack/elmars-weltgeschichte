@@ -50,7 +50,7 @@ Auch wo alle Geräte stehen, bleibt Arbeit, die keiner bezahlt: einkaufen, plane
 
 Geblieben ist eine Frage: Wer macht es? In vielen Ländern noch immer vor allem die Frauen, mit Planen und Erinnern obendrein.
 
-Wie das Waschen ging, erzählt [das Kapitel über die große Wäsche](/artikel/alltag-hausarbeit/#kapitel-1), was die Maschine änderte [das Kapitel dazu](/artikel/alltag-hausarbeit/#kapitel-9), und den ganzen Zusammenhang [die lange Fassung](/artikel/alltag-hausarbeit/).
+Wie das Waschen ging, erzählt [das Kapitel über die große Wäsche](/artikel/alltag-hausarbeit/#kapitel-1), was die Maschine änderte [das Kapitel dazu](/artikel/alltag-hausarbeit/#kapitel-10), und den ganzen Zusammenhang [die lange Fassung](/artikel/alltag-hausarbeit/).
 
 # Quellen und weiterführende Literatur
 

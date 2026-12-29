@@ -33,6 +33,9 @@ fragen:
   - frage: "Hat die Technik die Hausarbeit verschwinden lassen?"
     abschnitt: "Weniger Schleppen, gleich viel Arbeit?"
     antwort: "Sie hat sie erleichtert, aber nicht beseitigt. Teilweise stiegen auch die Ansprüche."
+  - frage: "Wozu diente die Mangel?"
+    abschnitt: "Die Mangel"
+    antwort: "Um Wäsche auszupressen und zu glätten."
 stationen:
   - jahr: 1691
     wann: "1691"
@@ -99,6 +102,10 @@ Seife war teuer, und in hartem Wasser löste sie sich schlecht. Deshalb half man
 
 Danach kam die Muskelarbeit. Die Stücke wurden auf Waschbrettern gerieben, mit Hölzern geschlagen oder gestampft. Zum Trocknen hängte man sie auf Leinen oder legte sie auf die Wiese, wo die Sonne sie bleichte. Zum Schluss wurde gemangelt oder gebügelt, mit Eisen, die man am Feuer heiß machte. Kragen und Herrenhemden stärkte man, damit sie mehrere Tage getragen werden konnten.
 
+## Die Mangel
+
+Nach dem Waschen war die Arbeit nicht vorbei: Das Wasser musste aus dem Stoff, und glatt sollte er werden. In manchen Gegenden Nordeuropas rollte man das feuchte Tuch um eine Walze aus Holz und strich mit einem Brett darüber; das älteste bekannte Mangelbrett, gefunden bei Bergen in Norwegen, ist auf 1444 datiert. Später drehten sich zwei Walzen in einem Gestell, mit Kurbel. Große Kastenmangeln standen bei Wohlhabenden, in Wäschereien und bei Frauen, die damit ihren Unterhalt verdienten. Die Schleuder der Waschmaschine machte das Auswringen dann überflüssig.
+
 ## Am Bach und im Waschhaus
 
 Gewaschen wurde seit jeher am fließenden Wasser, auf flachen Steinen oder Brettern. Viele Dörfer in Europa bauten ein Waschhaus, oft nur ein Dach über Becken, durch die das Wasser floss. Die Frauen standen dort nebeneinander, halfen sich und redeten. Im Katalanischen heißt „fer safareig“, wörtlich die Wäsche machen, bis heute auch „tratschen“.
@@ -131,6 +138,10 @@ Erfinder träumten früh davon, das Reiben zu ersetzen. 1691 erhielt John Tizack
 
 Lange änderte das wenig. Die frühen Geräte brauchten Muskelkraft und heißes Wasser, und nur wenige konnten sie kaufen. 1907 kam das erste selbsttätige Waschmittel, das das Reiben weitgehend überflüssig machte. Es folgten Wringer und Schleudern, elektrische Rührwerke und schließlich die Trommelmaschine, die selbst heizt und schleudert. In den 1960er Jahren löste sie in Deutschland die alten Bottichmaschinen ab.
 
+## Der Staubsauger
+
+Auch beim Putzen kamen Maschinen. Zuerst gab es Teppichkehrer mit rotierender Bürste. In den 1860er Jahren erfand man Geräte, die mit einem Blasebalg saugten, und um die Jahrhundertwende erste motorgetriebene. Die Namen mancher Firmen wurden zu Wörtern, im englischen Sprachraum sagt man noch heute „hoover“. Gewonnen war damit Kraft, ob auch Zeit, hing davon ab, wie sauber man es nun haben wollte.
+
 ## Weniger Schleppen, gleich viel Arbeit?
 
 Was haben die Maschinen gebracht? Ohne Zweifel weniger Plackerei: kein Wasser mehr tragen, kein Kessel mehr heizen, kein Waschbrett mehr. Manche Forscher sehen darin einen wichtigen Schritt zur Befreiung der Frauen, weil Zeit frei wurde, auch für Erwerbsarbeit.
@@ -149,6 +160,8 @@ Hausarbeit hinterlässt kaum Quellen. Ein gelungener Waschtag, ein voller Teller
 
 # Quellen und weiterführende Literatur
 
+- [Mangle (machine)](https://en.wikipedia.org/wiki/Mangle_(machine)), Wikipedia.
+- [Vacuum cleaner](https://en.wikipedia.org/wiki/Vacuum_cleaner), Wikipedia.
 - [Waschtag](https://de.wikipedia.org/wiki/Waschtag), [Waschmaschine](https://de.wikipedia.org/wiki/Waschmaschine), deutsche Wikipedia.
 - [Laundry](https://en.wikipedia.org/wiki/Laundry), [Domestic worker](https://en.wikipedia.org/wiki/Domestic_worker), englische Wikipedia.
 - Barbara Orland, Wäsche waschen. Technik- und Sozialgeschichte der häuslichen Wäschepflege, 1991 (nicht gelesen, als Weiterführung genannt).

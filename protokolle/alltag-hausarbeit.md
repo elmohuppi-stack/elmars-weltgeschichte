@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | ca. 1875 (mit Metadaten) | 0 | 2 | 2 | 12 | 3 |
+| Prüfung 2 | 2026-12-29 | 1569 | 0 | 1 | 2 | 6 | 0 |
 
 **Abnahme:** offen
 
@@ -75,3 +76,20 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29, Schwerpunkt neue Kapitel; Skript pruefe.py ohne FEHLER, kein Build)
+
+B01, B02: bestätigt. B03, B04 (leicht): weiter offen.
+
+Behauptungen: Mangelbrett Bergen 1444, feuchtes Tuch auf Holzwalze, Kastenmangel bei Wohlhabenden, Wäschereien und „mangle women“, Schleuder macht Auswringen überflüssig (https://en.wikipedia.org/wiki/Mangle_(machine)); Blasebalggeräte 1860er, Motorsauger um 1900, „hoover“ (https://en.wikipedia.org/wiki/Vacuum_cleaner). Alle bestätigt.
+
+**B05** · Schwäche · mittel · Aufbau · offen
+- **Stelle:** Kapitel „Die Mangel“.
+- **Problem:** Steht zwischen „Waschen als Beruf“ und „Dienstboten“, zerreißt den Strang „Wer tat die Arbeit“ und kommt nach der Arbeitsfolge des Waschens zu spät.
+- **Vorschlag:** Kapitel unverändert direkt hinter „Asche statt Seife“ setzen (die Sprungmarken der Kurzfassung, 1 und 10, bleiben richtig).
+
+Urteil: nicht abgenommen (B05).
+
+## Überarbeitung 2 (2026-12-29)
+
+Schwere und mittlere Befunde eingearbeitet. Keine erneute Prüfung.
