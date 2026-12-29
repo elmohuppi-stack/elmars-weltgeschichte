@@ -33,6 +33,12 @@ fragen:
   - frage: "Wer herrschte über die Stadt?"
     abschnitt: "Eine riesige Stadt"
     antwort: "Der Shogun der Familie Tokugawa; die Fürsten mussten abwechselnd in Edo leben."
+  - frage: "Was war sankin-kōtai?"
+    abschnitt: "Die Fürsten ziehen ein und aus"
+    antwort: "Die Pflicht der Fürsten, abwechselnd in Edo und im eigenen Gebiet zu leben."
+  - frage: "Was sind ukiyo-e?"
+    abschnitt: "Bilder der fließenden Welt"
+    antwort: "Holzschnitte und Gemälde aus dem Stadtleben, von Theater bis Landschaft."
 stationen:
   - jahr: 1603
     wann: "1603"
@@ -81,7 +87,11 @@ So oder ähnlich, stellen wir es uns vor, begann der Tag für einen großen Teil
 
 ![Buchseiten mit Farbholzschnitten: links eine belebte Geschäftsstraße mit Schirmen und Händlern, rechts Brücken über einen Kanal.](/bilder/alltag-edo-strasse.jpg "Utagawa Hiroshige, zwei Blätter aus den Hundert berühmten Ansichten von Edo, 1856 bis 1858, also gut fünfzig Jahre nach unserem Tag. Links eine Geschäftsstraße, rechts Kanal und Brücken. | Bild: Utagawa Hiroshige, The Metropolitan Museum of Art, [Sammlung online](https://www.metmuseum.org/art/collection/search/57651), CC0.")
 
-Ein großer Teil lebte vom Hof und vom Kriegeradel. Die Fürsten mussten abwechselnd ein Jahr in Edo und ein Jahr in ihrem Gebiet verbringen und brachten Gefolge mit. Die Samurai bewohnten weite Viertel. Die Handwerker und Kaufleute, die man die Leute der Stadt nannte, drängten sich auf wenig Raum.
+Ein großer Teil lebte vom Hof und vom Kriegeradel. Die Samurai bewohnten weite Viertel. Die Handwerker und Kaufleute, die man die Leute der Stadt nannte, drängten sich auf wenig Raum.
+
+## Die Fürsten ziehen ein und aus
+
+Warum drängten sich so viele Menschen in einer Stadt? Ein Grund war eine Regel, die sankin-kōtai hieß, etwa wechselnder Dienst. Die meisten Fürsten mussten ein Jahr in ihrem Land und das nächste in Edo verbringen, ihre Ehefrauen und Erben blieben dauerhaft als Geiseln in der Stadt. Pflicht wurde das 1635 zuerst für die Fürsten, die den Tokugawa ferner standen, 1642 auch für deren alte Gefolgsleute, und erst 1862 wurde die Regel stark gelockert. Wer so lebte, brauchte in Edo eine Residenz und zu Hause eine zweite, und dazwischen lag ein langer Zug auf der Straße. Das kostete viel Geld und hielt die Fürsten unter Aufsicht. Für die Stadt bedeutete es Kundschaft: Samurai, Diener und Träger wollten essen, sich waschen und sich unterhalten.
 
 ## Das Haus in der Gasse
 
@@ -109,6 +119,10 @@ Man nannte die Brände spöttisch die „Blumen von Edo“. Holzhäuser, dicht g
 
 Danach plante man breitere Straßen und freie Flächen als Schneisen. Feuerwehren der Viertel rissen Häuser nieder, um dem Brand den Weg zu nehmen. Die Menschen richteten sich darauf ein: Wer wenig besaß, konnte es schnell greifen und fliehen.
 
+## Bilder der fließenden Welt
+
+Was die Städter liebten, sieht man auf den Holzschnitten, die man ukiyo-e nennt, Bilder der fließenden Welt. Gemeint war das Leben im Vergnügen: Theater, schöne Frauen, Ringer, später auch Landschaften und Reisen. Ein Bild entstand in Arbeitsteilung: Der Zeichner entwarf, ein Schneider schnitt die Holzplatten, ein Drucker färbte und presste sie auf Papier, ein Verleger bezahlte und verkaufte. Seit den 1760er Jahren wurde der Vielfarbendruck üblich, mit zehn und mehr Platten für ein Blatt. Die Bilder waren so preiswert, dass wohlhabende Kaufleute und Handwerker ihre Wohnungen damit schmückten.
+
 ## Abend
 
 Mit der Dämmerung wird es in der Gasse ruhiger. Die Tore vieler Viertel werden geschlossen, ein Wächter passt auf. Manche gehen in eine Erzählhalle; das Theater spielte dagegen am Tag. Die Vergnügungsviertel wie das Yoshiwara, das die Holzschnitte oft zeigen, waren für viele unerreichbar teuer und für die Frauen dort ein Ort der Unfreiheit: Viele waren durch Schulden gebunden.
@@ -121,6 +135,10 @@ Und doch zeigt Edo etwas Erstaunliches: Eine Millionenstadt ohne Maschinen, die 
 
 # Quellen und weiterführende Literatur
 
+- [Bunkyu Reform](https://www.japanesewiki.com/history/Bunkyu%20Reform.html), japanesewiki.
+- [Sankin-kōtai](https://en.wikipedia.org/wiki/Sankin-k%C5%8Dtai), Wikipedia.
+- [Yoshiwara](https://en.wikipedia.org/wiki/Yoshiwara), Wikipedia.
+- [Ukiyo-e](https://en.wikipedia.org/wiki/Ukiyo-e), Wikipedia.
 - [Edo](https://en.wikipedia.org/wiki/Edo), englische Wikipedia (Größe, Brände, Umbau).
 - [Edo society](https://en.wikipedia.org/wiki/Edo_society), englische Wikipedia (Stände).
 - [Sentō](https://en.wikipedia.org/wiki/Sent%C5%8D), [Terakoya](https://en.wikipedia.org/wiki/Terakoya), englische Wikipedia.

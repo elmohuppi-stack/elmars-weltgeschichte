@@ -44,7 +44,7 @@ Brände nannte man die „Blumen von Edo“. Holz, offene Kohlen und enge Vierte
 
 Die Holzschnitte zeigen gern Feste und schöne Orte. Wer in der Gasse lebte, kannte auch Miete, Krankheit und den Alarm in der Nacht. 1868 endete die Herrschaft der Tokugawa, und Edo hieß Tokio.
 
-Wie die Wohnung aussah, erzählt [das Kapitel über das Haus](/artikel/alltag-edo/#kapitel-2), wie die Stadt brannte [das Kapitel über die Brände](/artikel/alltag-edo/#kapitel-6), und den ganzen Tag [die lange Fassung](/artikel/alltag-edo/).
+Wie die Wohnung aussah, erzählt [das Kapitel über das Haus](/artikel/alltag-edo/#kapitel-3), wie die Stadt brannte [das Kapitel über die Brände](/artikel/alltag-edo/#kapitel-7), und den ganzen Tag [die lange Fassung](/artikel/alltag-edo/).
 
 # Quellen und weiterführende Literatur
 

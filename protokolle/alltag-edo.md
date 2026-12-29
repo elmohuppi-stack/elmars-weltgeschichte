@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | nicht gemessen | 0 | 5 | 4 | 14 | 5 |
+| Prüfung 2 | 2026-12-29 | nicht gemessen | 0 | 3 | 4 | 4 | 1 |
 
 **Abnahme:** offen
 
@@ -105,3 +106,50 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29)
+
+Websuche: ja. Ganz gelesen: ja, samt Kurzfassung. Sparauftrag: keine Skripte, kein Build. Alle in Abschnitt Quellen verlinkten Seiten antworten.
+
+### Nachprüfung
+
+- B01 bis B05: bestätigt.
+- B06 bis B09 (leicht): offen.
+
+### Neue Behauptungen
+
+| Nr. | Behauptung | Quelle | Ergebnis | Befund |
+|---|---|---|---|---|
+| A15 | Pflicht 1635 (tozama), 1642 (fudai); Familien als Geiseln | https://en.wikipedia.org/wiki/Sankin-k%C5%8Dtai | bestätigt | B11 |
+| A16 | 1862 wurde die Regel aufgehoben | https://www.japanesewiki.com/history/Bunkyu%20Reform.html | ungenau: gelockert (alle drei Jahre, 100 Tage, Familien frei) | B10 |
+| A17 | Vielfarbendruck seit den 1760ern, zehn und mehr Platten, Arbeitsteilung | https://en.wikipedia.org/wiki/Ukiyo-e | bestätigt | – |
+| A18 | Frauen im Yoshiwara durch Schulden gebunden | https://en.wikipedia.org/wiki/Yoshiwara | bestätigt | – |
+
+### Befunde
+
+**B10** · Fehler · mittel · Inhalt
+- **Stelle:** Die Fürsten: „erst 1862 wurde die Regel aufgehoben“
+- **Problem:** 1862 wurde die Pflicht stark gelockert, nicht abgeschafft.
+- **Beleg:** A16
+- **Vorschlag:** → „erst 1862 wurde die Regel stark gelockert“
+- **Status:** offen
+
+**B11** · Schwäche · mittel · Sprache
+- **Stelle:** Die Fürsten: „Ab 1635 galt das zwingend für die einen Fürsten, ab 1642 auch für die anderen“
+- **Problem:** Wer „die einen“ und „die anderen“ sind, wird nirgends gesagt.
+- **Vorschlag:** → „Pflicht wurde das 1635 zuerst für die Fürsten, die den Tokugawa ferner standen, 1642 auch für deren alte Gefolgsleute“
+- **Status:** offen
+
+**B12** · Fehler · mittel · Sprache
+- **Stelle:** Bilder der fließenden Welt: „Die Bilder waren so preiswert genug, dass“
+- **Problem:** Kaputter Satz.
+- **Vorschlag:** → „Die Bilder waren so preiswert, dass“
+- **Status:** offen
+
+### Urteil
+
+Nicht abgenommen: B10 bis B12 offen. Kurzfassung ohne schweren oder mittleren Befund.
+
+## Überarbeitung 2 (2026-12-29)
+
+Mittlere Befunde eingearbeitet. Keine erneute Prüfung.
