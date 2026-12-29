@@ -35,7 +35,7 @@ Stand: 29. Dezember 2026. Die Nummern 2 bis 6 sind seit dem 29. Dezember 2026 ve
 | 23 | William Shakespeare | 1564–1616 | veröffentlicht |
 | 24 | Benjamin Franklin | 1706–1790 | veröffentlicht |
 | 25 | Thomas Jefferson | 1743–1826 | vorgemerkt |
-| 26 | Abraham Lincoln | 1809–1865 | vorgemerkt |
+| 26 | Abraham Lincoln | 1809–1865 | veröffentlicht |
 | 27 | John D. Rockefeller | 1839–1937 | vorgemerkt |
 | 28 | John F. Kennedy | 1917–1963 | vorgemerkt |
 
