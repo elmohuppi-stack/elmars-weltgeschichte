@@ -16,7 +16,7 @@ bis: 1953
 zeit: "1924 bis 1953"
 farbe: "rot"
 created: "2026-12-27"
-updated: "2026-12-27"
+updated: "2026-12-29"
 fragen:
   - frage: "Wie kam Stalin an die Macht?"
     abschnitt: "Der Mann mit den Akten"
@@ -121,9 +121,9 @@ Im Dezember 1934 wurde Sergei Kirow erschossen, der beliebte Parteichef von Leni
 
 Amtlich wurden in diesen beiden Jahren [rund 682.000 Menschen hingerichtet](https://en.wikipedia.org/wiki/Great_Purge), Schätzungen aller Todesopfer liegen höher. Viele Täter wurden später selbst erschossen, darunter die Leiter der Geheimpolizei Jagoda und Jeschow. Wer den Terror befahl, ist nicht offen: Stalin unterzeichnete selbst Listen mit Tausenden Namen. Warum er so weit ging, erklären manche mit Angst vor einem Krieg und inneren Feinden, andere mit einer persönlichen Verfolgungsfurcht.
 
-![Dasselbe Foto, der Mann rechts ist verschwunden, an seiner Stelle ist Wasser.](/bilder/kom-jeschow.jpg "Nach Jeschows Sturz wurde er aus dem Bild getilgt. Er wurde 1940 erschossen. | Foto: unbekannt, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stalin_and_Molotov_along_the_Volga%E2%80%93Don_Canal,_Nikolai_Yezhov_removed.jpg), gemeinfrei, verkleinert.")
+![Vier Männer gehen an einem Kanal, ganz rechts neben Stalin ein kleiner Mann in Uniform.](/bilder/kom-jeschow-vorher.jpg "Am Moskau-Wolga-Kanal, von links: Woroschilow, Molotow, Stalin und der Geheimpolizeichef Jeschow. | Foto: unbekannt, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nikolai_Yezhov_with_Stalin_and_Molotov_along_the_Volga%E2%80%93Don_Canal,_original.jpg), gemeinfrei, verkleinert.")
 
-![Drei Männer gehen an einem Kanal, rechts neben Stalin ein kleiner Mann in Uniform.](/bilder/kom-jeschow-vorher.jpg "Stalin mit Molotow und dem Geheimpolizeichef Jeschow (rechts) am Moskau-Wolga-Kanal. | Foto: unbekannt, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nikolai_Yezhov_with_Stalin_and_Molotov_along_the_Volga%E2%80%93Don_Canal,_original.jpg), gemeinfrei, verkleinert.")
+![Dasselbe Foto mit nur noch drei Männern: Der Mann ganz rechts ist verschwunden, an seiner Stelle ist Wasser.](/bilder/kom-jeschow.jpg "Nach Jeschows Sturz wurde er aus dem Bild getilgt. Er wurde 1940 erschossen. | Foto: unbekannt, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stalin_and_Molotov_along_the_Volga%E2%80%93Don_Canal,_Nikolai_Yezhov_removed.jpg), gemeinfrei, verkleinert.")
 
 ## Der Archipel
 
