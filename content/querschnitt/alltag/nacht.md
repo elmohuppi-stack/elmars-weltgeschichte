@@ -33,6 +33,9 @@ fragen:
   - frage: "Was änderte das künstliche Licht?"
     abschnitt: "Die Nacht wird zum Arbeitstag"
     antwort: "Man konnte länger wach bleiben, und Fabriken konnten rund um die Uhr laufen. Viele Menschen arbeiten seitdem nachts."
+  - frage: "Wie deutete man Träume?"
+    abschnitt: "Was die Träume sagten"
+    antwort: "Nach Regeln, wie sie etwa Artemidor im 2. Jahrhundert aufschrieb."
 stationen:
   - jahr: 1667
     wann: "1667"
@@ -114,6 +117,10 @@ Das klingt überzeugend und wird oft als feste Tatsache weitergegeben. Es ist ab
 
 Das Vernünftigste ist wohl: Manche Menschen schliefen in zwei Abschnitten, in manchen Gegenden und Jahreszeiten vielleicht viele. Ob es die Regel war, wissen wir nicht. Wer nachts wach liegt, muss sich jedenfalls nicht allein deshalb für krank halten.
 
+## Was die Träume sagten
+
+Über Träume dachte man nicht erst im Mittelalter nach, und viele nahmen sie ernst. Im 2. Jahrhundert schrieb der Grieche Artemidor von Daldis ein Werk über die Traumdeutung, die Oneirocritica, in fünf Büchern. Es ist das früheste erhaltene griechische Buch darüber. Darin steht etwa, ein Wolf bedeute einen gewalttätigen Feind und ein Fuchs einen, der heimlich Ränke schmiedet. Artemidor meinte aber auch, ein Traum hänge vom Menschen ab, der ihn träumt, und von seinem wachen Leben. Die letzten beiden Bücher schrieb er für seinen Sohn, der Traumdeuter lernte.
+
 ## Wer in der Nacht arbeitet
 
 Nicht jede Nacht war Ruhe. Hebammen wurden gerufen, wann ein Kind kam, und gingen mit Laterne durch die dunklen Gassen. Wer einen Kranken pflegte, wachte bei ihm, oft Nachbarinnen oder Verwandte, die sich abwechselten. Auch die Toten wurden in vielen Gegenden nicht allein gelassen. Bäcker heizten den Ofen weit vor Tag, Fuhrleute fuhren, wenn die Straßen leer waren, Schiffer wachten, und in Bergwerken spielte Tag und Nacht ohnehin keine Rolle.
@@ -182,6 +189,7 @@ Sicher ist eines: Wie man schläft, hängt nicht nur vom Körper ab. Es hängt d
 
 # Quellen und weiterführende Literatur
 
+- [Oneirocritica](https://en.wikipedia.org/wiki/Oneirocritica), Wikipedia.
 - A. Roger Ekirch, At Day's Close: Night in Times Past, 2005, und Aufsatz von 2001; hier nach [Polyphasic sleep](https://en.wikipedia.org/wiki/Polyphasic_sleep), englische Wikipedia, die auch die Kritik (Antwerpen, Äquator, Boyce) nennt.
 - Zum Streit um den geteilten Schlaf: [Übersicht in PubMed Central](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10404514/).
 - Sperrstunde: [Curfew](https://en.wikipedia.org/wiki/Curfew), englische Wikipedia.

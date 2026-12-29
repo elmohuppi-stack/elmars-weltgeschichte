@@ -54,7 +54,7 @@ Und jede Verbilligung des Lichts erreichte zuerst die Reichen. In einem Haus mit
 
 Gewonnen haben wir Sicherheit und Zeit. Verloren ging ein Stück Dunkelheit, und vielleicht auch die Gelassenheit, um drei Uhr wach zu sein, ohne zum Telefon zu greifen.
 
-Wie die geteilte Nacht diskutiert wird, erzählt [das Kapitel über den ersten und zweiten Schlaf](/artikel/alltag-nacht/#kapitel-5), wer mit wem schlief, [das Kapitel über die Betten](/artikel/alltag-nacht/#kapitel-7), und den ganzen Zusammenhang [die lange Fassung](/artikel/alltag-nacht/).
+Wie die geteilte Nacht diskutiert wird, erzählt [das Kapitel über den ersten und zweiten Schlaf](/artikel/alltag-nacht/#kapitel-5), wer mit wem schlief, [das Kapitel über die Betten](/artikel/alltag-nacht/#kapitel-8), und den ganzen Zusammenhang [die lange Fassung](/artikel/alltag-nacht/).
 
 # Quellen und weiterführende Literatur
 

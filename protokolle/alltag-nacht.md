@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | nicht gemessen | 0 | 4 | 0 | 13 | 2 |
+| Prüfung 2 (nur neues Kapitel) | 2026-12-29 | 2406 | 0 | 1 | 0 | 5 | 0 |
 
 **Abnahme:** offen
 
@@ -76,3 +77,27 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29)
+
+Umfang auf Auftrag begrenzt: nur das neue Kapitel, die neue Frage und ihre Einbindung. Die früheren Befunde wurden nicht systematisch nachgeprüft; kein Build. Kein Kapitelanker der Kurzfassung ist verrutscht.
+
+### Behauptungen (neu)
+
+Artemidor, fünf Bücher, früheste erhaltene griechische Schrift dazu, Wolf und Fuchs, Abhängigkeit vom Träumenden, Buch 4 und 5 für den Sohn: bestätigt (https://en.wikipedia.org/wiki/Oneirocritica).
+
+### Befunde
+
+**B05** · Schwäche · mittel · Aufbau
+- **Stelle:** „Was die Träume sagten“, zwischen „Der Schlaf am Mittag“ und „Anderswo“.
+- **Problem:** Antike Einzelschrift in einem Längsschnitt „Vom Mittelalter bis heute“, ohne Anschluss davor oder danach; der Faden springt von der Siesta zurück ins 2. Jahrhundert.
+- **Vorschlag:** Kapitel hinter „Der erste und der zweite Schlaf“ setzen (dort „dachte über Träume nach“); „Die Nacht war auch die Zeit der Träume, und viele nahmen sie ernst.“ → „Über Träume dachte man nicht erst im Mittelalter nach, und viele nahmen sie ernst.“ Dann den Kapitelanker der Kurzfassung (#kapitel-7 → #kapitel-8) nachziehen.
+- **Status:** offen
+
+### Urteil
+
+Die Tatsachen halten; die Einbindung nicht. Nicht abgenommen.
+
+## Überarbeitung 2 (2026-12-29)
+
+Schwere und mittlere Befunde zum neuen Kapitel eingearbeitet. Keine erneute Prüfung.
