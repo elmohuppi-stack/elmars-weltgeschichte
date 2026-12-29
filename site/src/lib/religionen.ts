@@ -595,6 +595,39 @@ export const DENKEN: Reihe[] = [
     wirkung: ['demokratie-1989', 'amerikanischer-buergerkrieg', 'westfahrt', 'die-idee-vom-untergang'],
   },
   {
+    slug: 'verschwoerungen', titel: 'Wer steckt dahinter?', leittitel: 'Echte und erfundene Verschwörungen',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Es gab wirkliche Verschwörungen, und es gibt erfundene. Wie prüft man den Verdacht, dass einige heimlich lenken, was alle betrifft?',
+    bild: '/bilder/vs-freimaurer-plakat.jpg', zeit: '1348 bis heute', von: 1348,
+    gruppen: [
+      { titel: 'Womit man prüft', teile: [
+        { topic: 'was-ist-eine-verschwoerung', titel: 'Watergate und die Prüffragen', zeit: '1972 – 2005', text: 'Ein Einbruch, eine Vertuschung und fünf Fragen an jeden Verdacht.' },
+      ] },
+      { titel: 'Der Verdacht stimmte, ganz oder teilweise', teile: [
+        { topic: 'belegte-taeuschungen', titel: 'Wenn wirklich getäuscht wird', zeit: '1932 – 2006', text: 'Tuskegee, Tonkin und die Tabakindustrie.' },
+        { topic: 'gladio', titel: 'Die geheimen Armeen der NATO', zeit: '1947 – heute', text: 'Was an Gladio belegt ist und was nicht.' },
+      ] },
+      { titel: 'Erfundene Verschwörungen, die töteten', teile: [
+        { topic: 'brunnenvergifter-und-hexen', titel: 'Brunnenvergifter und Hexen', zeit: '1348 – 1782', text: 'Wie Folter die Beweise erzeugte.' },
+        { topic: 'juedische-weltverschwoerung', titel: 'Die jüdische Weltverschwörung', zeit: 'um 1800 – heute', text: 'Eine Fälschung und ihre Folgen.' },
+        { topic: 'verschwoerung-von-oben', titel: 'Wenn der Staat sie erfindet', zeit: '1933 – 1956', text: 'Reichstagsbrand, Moskauer Prozesse, McCarthy.' },
+      ] },
+      { titel: 'Die großen modernen Fälle', teile: [
+        { topic: 'pearl-harbor-verdacht', titel: 'Wusste Roosevelt davon?', zeit: '1941', text: 'Pearl Harbor zwischen Versagen und Verdacht.' },
+        { topic: 'kennedy-verdacht', titel: 'Kennedy in Dallas', zeit: '1963 – heute', text: 'Warum der Verdacht nicht zur Ruhe kommt.' },
+        { topic: 'mondlandung-und-chemtrails', titel: 'Mond und Himmel', zeit: '1969 – heute', text: 'Mondlandung und Chemtrails auf dem Prüfstand.' },
+        { topic: 'elfter-september', titel: 'Der 11. September', zeit: '2001 – heute', text: 'Versagen, Geheimhaltung und die These vom Inside Job.' },
+        { topic: 'corona-vertrauenskrise', titel: 'Corona', zeit: '2019 – heute', text: 'Ursprung, Maßnahmen, Impfstoffe und Vertrauen.' },
+        { topic: 'neue-weltordnung', titel: 'Bilderberg und Davos', zeit: '1954 – heute', text: 'Wirkliche Macht und der erfundene Weltplan.' },
+        { topic: 'qanon-und-epstein', titel: 'QAnon und Epstein', zeit: '2016 – heute', text: 'Ein wahrer Skandal nährt einen falschen.' },
+      ] },
+      { titel: 'Die Antwort', teile: [
+        { topic: 'warum-wir-daran-glauben', titel: 'Warum wir daran glauben', zeit: '1945 – heute', text: 'Psychologie, Gespräch und Vorbeugung.' },
+      ] },
+    ],
+    wirkung: ['church-committee', 'geheimer-auftrag', 'deutung-und-faelschung', 'emanzipation-und-antisemitismus'],
+  },
+  {
     slug: 'zivilisationen', titel: 'Gehen Zivilisationen unter?', leittitel: 'Eine alte Idee auf dem Prüfstand',
     wirkungTitel: 'Die Fälle zum Nachlesen',
     text: 'Folgen Reiche und Kulturen wiederkehrenden Mustern, und was folgt daraus für unsere Gegenwart?',

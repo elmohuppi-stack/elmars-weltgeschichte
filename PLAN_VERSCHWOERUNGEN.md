@@ -1,5 +1,7 @@
 # Plan: Reihe „Wer steckt dahinter?“
 
+> **Stand 2026-12-29:** Alle 14 Teile sind geschrieben, einmal geprüft, bebildert und veröffentlicht. Sie sind mit rund 800 bis 2.100 Wörtern viel kürzer als unten geplant. Keine Kurzfassungen, keine Vertonung; leichte Befunde in `protokolle/` sind offen.
+
 Stand 29. Dezember 2026. **Entwurf zur Abstimmung, noch kein Artikeltext.** Geprüft sind nur einzelne heikle Punkte, und zwar anhand von Suchauszügen. Alles ohne Link stammt aus dem Vorwissen und wird vor dem Schreiben belegt.
 
 ## 1. Urteil über den Entwurf mit 20 Teilen
