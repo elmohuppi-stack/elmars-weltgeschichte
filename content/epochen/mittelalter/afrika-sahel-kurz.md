@@ -15,7 +15,7 @@ bis: 1600
 farbe: "ocker"
 zeit: "Vom 8. bis zum 16. Jahrhundert"
 created: "2026-12-27"
-updated: "2026-12-27"
+updated: "2026-12-29"
 ---
 
 # Entwurf
@@ -29,6 +29,8 @@ In Europa wusste man von diesem Mann fast nichts. Woher hatte er solchen Reichtu
 Sahel heißt auf Arabisch Ufer. Gemeint ist das Grasland am Südrand der Sahara, und die Wüste davor glich einem Meer, das nur Kamele und ortskundige Nomaden überquerten.
 
 Im Süden gab es Gold, aber wenig Salz. In der Sahara lag Salz in Platten unter dem Boden. Wer in der Hitze auf dem Feld arbeitet, braucht es, und so wurde jede Platte auf dem Weg nach Süden wertvoller. Auf denselben Wegen gingen Stoffe, Pferde und Bücher hin, Elfenbein und versklavte Menschen zurück.
+
+![Karte von Nordwestafrika mit nummerierten Orten: Marrakesch und Sidschilmasa im Norden, das Salzlager Taghaza in der Wüste, die Städte Timbuktu, Djenné und Gao am Niger, die Goldgebiete Bambuk und Bure im Südwesten.](/bilder/afrika-sahel-karte.svg "Salz aus der Wüste, Gold aus dem Südwesten, dazwischen die Städte. Die Wege sind stark vereinfacht. | Eigene Karte; Küsten: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
 
 Die Könige gruben ihr Gold nicht selbst. Das taten vermutlich Bauern in der Trockenzeit, in Gegenden am Rand oder außerhalb der Königsmacht. Die Herrscher besaßen etwas anderes: die Märkte und Übergänge dazwischen. Dort verkauften sie Sicherheit und kassierten Zoll. So lebte schon das Reich Wagadu, das arabische Autoren Ghana nannten und das weit vom heutigen Staat Ghana entfernt lag.
 
@@ -45,6 +47,8 @@ Dazu kam der Islam. Er verband den Hof mit den Händlern und gab den Königen Sc
 Mali schrumpfte, als Thronkämpfe es schwächten und Goldwege an ihm vorbeiführten. Am Niger übernahm Songhai, erobert von Sonni Ali und neu geordnet von Askia Muhammad, mit Statthaltern, Flotte und stehendem Heer.
 
 Musas Reise nach Mekka war Frömmigkeit und Außenpolitik zugleich. Er knüpfte Beziehungen nach Ägypten, kaufte Bücher und warb Fachleute an. Auf dem Rückweg musste er sich Geld leihen. Ein halbes Jahrhundert später malte ein Kartenzeichner auf Mallorca ihn mit Krone und Gold ins Innere Afrikas. Berechnen, ob er der reichste Mensch aller Zeiten war, kann niemand.
+
+![Buchmalerei: Ein König mit goldener Krone sitzt auf einem Thron, in der einen Hand ein Zepter, in der anderen eine große goldene Scheibe.](/bilder/afrika-sahel-katalanischer-atlas.jpg "Mansa Musa im Katalanischen Weltatlas, um 1375. Der Zeichner auf Mallorca hat ihn nie gesehen und malte ihn wie einen europäischen Herrscher. | Bild: [Bibliothèque nationale de France, über Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg), gemeinfrei.")
 
 Mit dem Reichtum ging Zwang einher. Kriege brachten Gefangene, die auf königlichen Feldern arbeiteten oder durch die Wüste verkauft wurden. Auch daran verdienten Hof und Händler.
 

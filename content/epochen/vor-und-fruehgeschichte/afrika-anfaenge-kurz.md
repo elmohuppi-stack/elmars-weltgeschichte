@@ -14,7 +14,7 @@ bis: 500
 farbe: "gruen"
 zeit: "Von der grünen Sahara bis um 500"
 created: "2026-12-27"
-updated: "2026-12-27"
+updated: "2026-12-29"
 erschienen: 2026-12-27T14:25:08+01:00
 ---
 
@@ -24,9 +24,13 @@ In Gobero, mitten in Niger, liegt ein Grab im Sand. Eine Frau und zwei Kinder ha
 
 Heute ist dort Wüste. Damals gehörte Gobero zu einer Sahara, in der Menschen fischten, jagten und Vieh hielten. Was machten Dürre, Fieber und das Weiterziehen aus den Menschen dieses Kontinents? Geschriebenes gibt es aus dieser Zeit nicht. Man muss Scherben, Wörter und Erbgut lesen.
 
+![Karte Afrikas mit nummerierten Fundorten von Marokko bis zur Südspitze und zwei gestrichelten Linien, die von der Gegend zwischen Nigeria und Kamerun nach Süden führen.](/bilder/afrika-anfaenge-karte.svg "Die Fundorte der langen Fassung. Die Linien zeigen nur die ungefähre Richtung, in der sich die Bantusprachen ausbreiteten. | Eigene Karte; Küsten: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
+
 ## Erst die Kuh, dann das Korn
 
 Über mehrere Jahrtausende brachte der Sommerregen der Sahara Seen und Gras. Manche Gruppen blieben fast das ganze Jahr am selben Ufer, weil der Fisch reichte. Später zogen Hirten mit Schafen, Ziegen und Rindern durch das Land, lange bevor es gezüchtetes Getreide gab. Fettreste in Töpfen zeigen, dass sie ihre Tiere molken. Ein Vorrat auf Beinen war in einem Land mit launischem Wetter oft klüger als ein Feld, das nicht mitgehen kann.
+
+![Rötliche Malerei auf hellem Fels: links zwei Rinder, in der Mitte und rechts mehrere Menschen, einige mit erhobenen Armen.](/bilder/afrika-anfaenge-felsbild.jpg "Rinder und Menschen auf einer Felswand im Tassili n’Ajjer in Algerien. Wann genau sie gemalt wurden und was die Szene bedeutet, ist offen. | Foto: IssamBarhoumi, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Daily_scene_with_cattle.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 Die Felder kamen später und an mehreren Orten: Sorghum im Sudan, Perlhirse in Mali, Reis und Yams im Westen, Teff in Äthiopien. Einen einzigen Ursprung gab es nicht.
 

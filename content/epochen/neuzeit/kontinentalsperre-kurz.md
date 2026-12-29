@@ -22,7 +22,7 @@ region:
 farbe: ocker
 zeit: "1806 bis 1812"
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Entwurf
@@ -37,11 +37,15 @@ Nach der verlorenen Seeschlacht von Trafalgar konnte Napoleon an eine Landung in
 
 Im November 1806 erklärte er aus Berlin die britischen Inseln für blockiert. Kriegsschiffe, um sie abzuriegeln, hatte er freilich nicht. Bewachen konnte er nur die eigene Seite des Wassers, mit Zöllnern, Gendarmen und Soldaten. London antwortete mit eigenen Befehlen gegen den neutralen Handel, und Napoleon legte nach. Für neutrale Kapitäne blieb danach kaum noch ein erlaubter Weg.
 
+![Kolorierte Karikatur: Ein Mann in schwarzem Talar liest ein Blatt vor, ein dicker König mit Krone kippt in seinem Sessel zurück, dahinter die Mitglieder des Kronrats mit entsetzten Gesichtern.](/bilder/kontinentalsperre-dekret-london-1806.jpg "So hätte man es in Paris gern gesehen: Eine französische Karikatur von 1806 lässt Englands Premierminister Grenville dem König Georg III. das Dekret vorlesen. Am Rand steht dessen Text. | Bild: [Bibliothèque nationale de France, über napoleon.org](https://www.napoleon.org/histoire-des-2-empires/iconographie/caricature-lecture-du-decret-imperial-faite-par-le-1er-ministre-dangleterre-lord-grenville-au-roi-george-et-a-son-conseil-declarant-les-isles-britanniques-en-etat-de-blocus/), [Gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
+
 Die Sperre konnte nur wirken, wenn niemand ausscherte. Aber die Briten besetzten die Insel Helgoland und stapelten dort Fässer und Ballen. Sogar Napoleons Bruder Louis, König von Holland, drückte beide Augen zu. Und die Regierung in Paris verkaufte selbst Lizenzen für das, was anderen verboten war. Als in England die Ernte schlecht ausfiel, ließ der Kaiser sogar Getreide hinüberliefern, denn das brachte britisches Geld ins Land.
 
 ## Rüben, Spindeln und Feuer
 
 Für die meisten Menschen begann der Krieg beim Einkaufen. Zucker und Kaffee waren zur Gewohnheit geworden und nun sehr teuer. Man brühte geröstete Zichorie auf und suchte nach Ersatz für den Zucker. Die Lösung lag in einer Rübe. Anfang 1812 konnte ein Unternehmer bei Paris zwei weiße Zuckerhüte vorzeigen, und Napoleon fuhr sofort hin.
+
+![Gedrucktes Titelblatt in französischer Sprache: „Traité complet sur le sucre européen de betteraves“, Paris 1812.](/bilder/kontinentalsperre-zuckerbuch-1812.jpg "Europäischer Zucker: 1812 erschien in Paris Achards Lehrbuch über den Rübenzucker in gekürzter französischer Übersetzung. | Bild: [Wellcome Collection](https://wellcomecollection.org/works/fstmcq2t), [Gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 Auch andere gewannen. Rund um Chemnitz entstanden neue Spinnereien, weil kaum noch englisches Garn ins Land kam. Die Ökonomin Réka Juhász hat für das französische Kaiserreich nachgerechnet: Wo die britische Konkurrenz stärker fernblieb, wuchs die maschinelle Baumwollspinnerei deutlich kräftiger, mit Folgen für Jahrzehnte. Dagegen verödeten die großen Häfen. In Bordeaux, Amsterdam und Hamburg lagen die Schiffe fest, und mit ihnen verloren Tagelöhner und Segelmacher ihr Brot.
 

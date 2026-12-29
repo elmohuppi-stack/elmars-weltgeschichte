@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 312" width="720" height="312">
+<title>Beispielsatz mit einer Verbindung zwischen den Wörtern sie und Bank</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.kopf{fill:#9a3324}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{fill:#fff;font-size:22px;font-weight:700}.art{font-style:italic;fill:#9a3324}.gross{font-size:24px;font-weight:700}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}.linie{stroke:#566068;stroke-width:2.5;fill:none}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.name{fill:#fff}.art{fill:#f0957f}.pfeil,.linie{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="312"/>
+<text x="360" y="34" text-anchor="middle" class="gross">Welche Wörter gehen einander an?</text>
+<rect class="kasten" x="34" y="170" width="50" height="46" rx="6"/>
+<text x="59" y="199" text-anchor="middle">Die</text>
+<rect class="kopf" x="92" y="170" width="66" height="46" rx="6"/>
+<text x="125" y="199" text-anchor="middle" class="name">Bank</text>
+<rect class="kasten" x="166" y="170" width="52" height="46" rx="6"/>
+<text x="192" y="199" text-anchor="middle">war</text>
+<rect class="kasten" x="226" y="170" width="128" height="46" rx="6"/>
+<text x="290" y="199" text-anchor="middle">geschlossen,</text>
+<rect class="kasten" x="362" y="170" width="52" height="46" rx="6"/>
+<text x="388" y="199" text-anchor="middle">weil</text>
+<rect class="kopf" x="422" y="170" width="46" height="46" rx="6"/>
+<text x="445" y="199" text-anchor="middle" class="name">sie</text>
+<rect class="kasten" x="476" y="170" width="104" height="46" rx="6"/>
+<text x="528" y="199" text-anchor="middle">renoviert</text>
+<rect class="kasten" x="588" y="170" width="80" height="46" rx="6"/>
+<text x="628" y="199" text-anchor="middle">wurde.</text>
+<path class="pfeil" d="M445 168C445 70 125 70 125 164" marker-end="url(#s)"/>
+<text x="285" y="82" text-anchor="middle" class="art">„sie“ gehört zur Bank</text>
+<text x="360" y="260" text-anchor="middle">Ein Transformer betrachtet alle Wörter zugleich und lernt</text>
+<text x="360" y="288" text-anchor="middle">aus vielen Texten, welche Verbindungen wichtig sind.</text>
+</svg>

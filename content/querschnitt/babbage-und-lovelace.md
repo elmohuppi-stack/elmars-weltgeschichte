@@ -15,7 +15,7 @@ region: ["Europa"]
 farbe: "ocker"
 related: ["wer-erfand-den-computer", "geschichte-des-rechnens", "industrielle-revolution", "britische-wissenschaft"]
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 erschienen: 2026-12-28T17:27:19+01:00
 fragen:
   - frage: "Warum wurde Babbages Maschine nicht fertig?"
@@ -156,6 +156,8 @@ Wie aber bringt man Zahnrädern bei, Logarithmen zu berechnen? Der Trick war der
 
 Die ersten Quadratzahlen lauten eins, vier, neun, sechzehn und fünfundzwanzig. Zieht man jede von der nächsten ab, erhält man drei, fünf, sieben und neun. Zieht man auch diese voneinander ab, bleibt immer dieselbe Zahl übrig: zwei. Das lässt sich umkehren. Wer die Zwei kennt, kann alle Quadratzahlen der Welt erzeugen, ohne ein einziges Mal zu multiplizieren. Die nächste nach fünfundzwanzig entsteht in zwei Schritten. Erst wächst der letzte Abstand, die Neun, um zwei auf elf. Dann wächst die Fünfundzwanzig um diese elf auf sechsunddreißig. Und so weiter.
 
+![Schema in drei Reihen: die Quadratzahlen 1, 4, 9, 16 und 25, darunter ihre Unterschiede 3, 5, 7 und 9, darunter dreimal die 2. Unten wird aus 9 plus 2 die 11 und aus 25 plus 11 die 36.](/bilder/babbage-differenzen.svg "Weil die zweite Differenz immer 2 ist, lässt sich jede weitere Quadratzahl allein durch Addieren finden. | Eigenes Schema.")
+
 Mit mehr Stufen gelingt das auch bei komplizierteren Kurven, und Logarithmen lassen sich stückweise durch solche Kurven annähern. Für jede Stufe braucht man eine Säule aus Zahnrädern, auf der eine Zahl steht. Dreht man an der Kurbel, addiert jede Säule ihren Wert zur nächsten. Nach jeder Runde steht vorn ein neuer Tabellenwert.
 
 Babbage war nicht der Erste mit diesem Gedanken. Der hessische Offizier Johann Helfrich Müller hatte ihn schon in den 1780er Jahren in einem Buch beschrieben und kein Geld dafür gefunden. Ob Babbage davon wusste, ist unklar. Jedenfalls war er der Erste, der daraus ein funktionierendes Modell machte. Am 14. Juni 1822 stellte er der Astronomischen Gesellschaft sein Verfahren vor.
@@ -200,6 +202,8 @@ Ihre Mutter fürchtete, das Kind könnte die Launen des Vaters geerbt haben, und
 
 Zwischen dem verwitweten Erfinder Anfang vierzig und der jungen Frau entstand eine Freundschaft, die bis zu ihrem Tod hielt. 1835 heiratete Ada den Baron William King, der bald darauf Earl of Lovelace wurde. Unter diesem Namen, als Ada Lovelace, ist sie bekannt geblieben. Sie bekam drei Kinder, war oft krank und lernte weiter, nun bei dem Mathematiker Augustus De Morgan. Die Maschine im Salon vergaß sie nicht.
 
+![Aquarell einer jungen Frau in violettem Kleid mit schwarzem Spitzenschleier, Blumen im dunklen Haar und einem Fächer in den behandschuhten Händen.](/bilder/babbage-ada-lovelace.jpg "Ada Lovelace, Aquarell, Alfred Edward Chalon zugeschrieben, um 1840. | Bild: Science Museum Group, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ada_Lovelace_portrait.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
+
 ## Löcher in der Pappe
 
 Um den nächsten Schritt zu verstehen, müssen wir noch einmal zurück nach Frankreich, diesmal zu den Seidenwebern von Lyon.
@@ -213,6 +217,8 @@ Erst Joseph-Marie Jacquard brachte die Ideen so zusammen, dass man damit im Allt
 Der Vorteil lag auf der Hand, der Verlust auch. Die Zugkinder wurden überflüssig. Man erzählt, wütende Weber hätten Jacquards Maschinen verbrannt und ihn selbst in die Rhone werfen wollen. Solche Geschichten sind [schwach belegt](https://www.sciencehistory.org/stories/magazine/the-french-connection/) und wurden im Lauf der Zeit größer. Dass es Widerstand gab, ist wahrscheinlich.
 
 Babbage besaß ein Bildnis Jacquards, das er seinen Gästen gern zeigte. Es sah aus wie ein feiner Kupferstich. Als Prinz Albert, der Mann der Königin, das Haus besuchte, führte Babbage ihn zuerst vor dieses Bild und erst danach zur Maschine. „Ach, der Stich?“, fragte der Herzog von Wellington, der dabei war. Nein, sagte der Prinz, das sei kein Stich. Er hatte recht. Das Bild war aus Seide gewebt, gesteuert von [etwa 24.000 Karten](https://historyofinformation.com/detail.php?id=1888). In Lyon hatte Babbage stundenlang an dem Webstuhl gestanden, auf dem solche Porträts entstanden.
+
+![In Seide gewebtes Bild: Ein alter Mann sitzt mit einem Zirkel in der Hand in einer Werkstatt, neben ihm Lochkarten und das Modell eines Webstuhls. Darunter eine französische Widmung an J. M. Jacquard.](/bilder/babbage-jacquard-seidenbild.jpg "Das Bildnis ist gewebt, nicht gestochen: Seide aus Lyon, 1839, nach einem Gemälde von C. Bonnefond, gesteuert von Lochkarten. Hier das Exemplar des Metropolitan Museum in New York. | Bild: Didier, Petit et Cie, [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/222531), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 Man kann sich denken, was dieses Bild in Babbages Haus bedeutete. Wenn sich in Pappe das Gesicht eines Menschen speichern ließ, warum dann nicht ein Rechenweg?
 
@@ -253,6 +259,8 @@ In der letzten Anmerkung zog sie zugleich eine Grenze. Die Maschine erhebe keine
 ## Wer schrieb das erste Programm?
 
 Anmerkung G enthält auch eine große Tabelle. In ihr ist Schritt für Schritt aufgeführt, wie die Analytische Maschine eine schwierige Zahlenfolge berechnen würde, die Bernoulli-Zahlen. Jede Zeile nennt eine Rechenart, die benutzten Säulen und das, was sich dadurch ändert. Ein Teil der Schritte wird mehrmals durchlaufen. Wegen dieser Tabelle gilt Ada Lovelace vielen als erste Programmiererin der Welt.
+
+![Gedruckte Tabelle in englischer Sprache mit 25 nummerierten Rechenschritten und vielen Spalten für die Variablen der Maschine.](/bilder/babbage-note-g.jpg "Die Tabelle aus Anmerkung G, gedruckt 1843: links die Rechenschritte, rechts, was danach in welcher Säule steht. | Bild: Ada Lovelace, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diagram_for_the_computation_of_Bernoulli_numbers.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 Darüber wird gestritten, und zwar mit guten Argumenten auf beiden Seiten.
 
@@ -307,6 +315,8 @@ Der Kurator Doron Swade machte sich an die Arbeit. Er wollte eine Frage klären,
 Allein die Teile des Rechenwerks waren auf rund eine Viertelmillion Pfund veranschlagt. Das Vorhaben hatte, wie seine Chronisten schreiben, ein Drama, das Babbages würdig war: Geldnot, schwierige Fertigung, unmögliche Termine, technische Rätsel. Rechtzeitig zum Jubiläumsjahr 1991 [rechnete die Maschine](https://www.computerhistory.org/babbage/modernsequel/), wie Babbage es vorgesehen hatte.
 
 Sie ist gut drei Meter lang und zwei Meter hoch und besteht ohne Druckwerk aus etwa 4.000 Teilen. Mit ihm sind es doppelt so viele, zusammen fünf Tonnen. Dreht man die Kurbel, laufen Wellen durch die Säulen, wenn sich die Überträge von Stelle zu Stelle fortpflanzen. Für das Druckwerk fehlte zunächst das Geld. Nathan Myhrvold, durch Microsoft reich geworden, bezahlte es und bekam dafür ein zweites Exemplar der ganzen Maschine. 2002 war auch der Drucker fertig. Er kann sogar den Satzspiegel einstellen, Spalten, Ränder und Zeilenabstand. Babbage hatte an alles gedacht, nur nicht daran, aufzuhören.
+
+![Große Rechenmaschine mit vielen senkrechten Säulen aus Zahnrädern und einer Handkurbel in einer Museumsvitrine, davor ein Schild mit der Aufschrift Difference Engine No. 2.](/bilder/babbage-differenzmaschine-2.jpg "Die nachgebaute Differenzmaschine Nr. 2 im Science Museum in London, fotografiert 2014. | Bild: Matt Brown, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Difference_Engine_Number_2_Science_Museum,_London.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.de), verkleinert.")
 
 Was beweist der Nachbau? Er beweist, dass der Grundentwurf stimmt und dass die nötige Genauigkeit um 1850 erreichbar war. Er beweist nicht, dass Babbage die Maschine hätte fertigstellen können. Swades Leute wussten, dass sie nur dieses eine Gerät bauen sollten, sie hatten einen Stichtag, und niemand entwarf nebenher ein besseres. Zur Analytischen Maschine sagt der Nachbau noch weniger. Sie ist viel größer und verwickelter, und ihre Pläne wurden nie abgeschlossen. Ob sie gelaufen wäre, bleibt offen.
 

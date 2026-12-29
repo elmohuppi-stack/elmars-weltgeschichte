@@ -11,13 +11,15 @@ art: "Epoche & Ereignis"
 von: 1947
 bis: 2026
 region: ["Asien"]
-updated: 2026-12-26
+updated: 2026-12-29
 erschienen: 2026-12-26T18:30:00+01:00
 ---
 
 # Entwurf
 
 Winter 1951. Beamte schleppen Wahlurnen in entlegene Dörfer, auf Booten und Elefanten. Die meisten Wähler können nicht lesen. Darum hat jede Partei ein Bildzeichen, ein Ochsenpaar etwa oder eine Lampe. Rund 173 Millionen Männer und Frauen sind aufgerufen.
+
+![Ein Mann mit hellem Turban steckt einen Stimmzettel in eine von vielen Urnen, die auf einer Bank stehen und mit Bildzeichen beklebt sind](/bilder/republik-indien-wahl-1952.jpg "Ein Wähler in Delhi, Januar 1952. Vor ihm steht eine Reihe von Urnen, jede mit einem Bildzeichen, damit auch Menschen ohne Schulbildung ihren Kandidaten fanden. | Bild: Photo Division, Regierung Indiens, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:An_Indian_villager_casting_his_vote_for_the_1952_general_elections.jpg), gemeinfrei.")
 
 Viele hielten das für aussichtslos. Wie konnte es gelingen?
 
@@ -42,6 +44,8 @@ Gewählt wird weiterhin mit hoher Beteiligung, und Regierungen verlieren Wahlen.
 Die Gegensätze verlaufen auch zwischen den Regionen. Der Süden ist wohlhabender und hat weniger Kinder als der Norden. Würden die Parlamentssitze nach der Bevölkerung neu verteilt, verlöre er an Gewicht. Und im Nachbarland Pakistan, mit dem Indien eine Sprache und viele Familien teilt, sieht man das Geschehen mit Misstrauen. Beide Staaten besitzen Atomwaffen.
 
 Nicht überall hielt das Band. In Nagaland, Kaschmir und zuletzt in Manipur kam es zu langen oder blutigen Konflikten. Starke Gegengewichte waren das Oberste Gericht und die Wahlkommission; über beider Unabhängigkeit wird heute gestritten. Dazu kommen Hitze, Wasser und Klimawandel als neue Prüfungen.
+
+![Englischsprachige Reliefkarte Kaschmirs mit einem indisch verwalteten, einem pakistanisch verwalteten und einem zwischen Indien und China umstrittenen Teil](/bilder/republik-indien-kaschmir-2004.jpg "Kaschmir auf einer Karte des US-Geheimdienstes CIA von 2004: ocker der indisch, grün der pakistanisch verwaltete Teil, braun das mit China umstrittene Gebiet. Gestrichelt sind die Trennlinien. Die Darstellung ist keine anerkannte Grenzziehung und zeigt den Verwaltungszuschnitt vor 2019. | Bild: CIA, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kashmir_region_2004.jpg), gemeinfrei.")
 
 ## Die Wette läuft
 

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 446" width="720" height="446">
+<title>Kreislauf der Chipherstellung mit Lack, Maske, Licht und Ätzen</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.kopf{fill:#9a3324}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{fill:#fff;font-size:22px;font-weight:700}.art{font-style:italic;fill:#9a3324}.gross{font-size:24px;font-weight:700}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}.linie{stroke:#566068;stroke-width:2.5;fill:none}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.name{fill:#fff}.art{fill:#f0957f}.pfeil,.linie{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="446"/>
+<text x="360" y="34" text-anchor="middle" class="gross">Wie ein Muster auf den Chip kommt</text>
+<rect class="kasten" x="110" y="56" width="500" height="62" rx="6"/>
+<text x="360" y="93" text-anchor="middle">1. Die Siliziumscheibe erhält lichtempfindlichen Lack</text>
+<rect class="kasten" x="110" y="146" width="500" height="62" rx="6"/>
+<text x="360" y="183" text-anchor="middle">2. Ein Lichtblitz überträgt das Muster der Maske</text>
+<rect class="kasten" x="110" y="236" width="500" height="62" rx="6"/>
+<text x="360" y="273" text-anchor="middle">3. Belichteter Lack wird abgewaschen</text>
+<rect class="kasten" x="110" y="326" width="500" height="62" rx="6"/>
+<text x="360" y="351" text-anchor="middle">4. An den offenen Stellen: ätzen, beschichten</text>
+<text x="360" y="375" text-anchor="middle">oder Fremdstoffe eindringen lassen</text>
+<path class="pfeil" d="M360 120L360 142" marker-end="url(#s)"/>
+<path class="pfeil" d="M360 210L360 232" marker-end="url(#s)"/>
+<path class="pfeil" d="M360 300L360 322" marker-end="url(#s)"/>
+<path class="linie" d="M610 357 H660"/>
+<path class="linie" d="M660 357 V87"/>
+<path class="pfeil" d="M660 87 H614" marker-end="url(#s)"/>
+<text x="360" y="424" text-anchor="middle" class="art">Dann von vorn mit der nächsten Maske, Schicht um Schicht.</text>
+</svg>

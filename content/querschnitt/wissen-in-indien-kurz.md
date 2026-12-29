@@ -11,7 +11,7 @@ art: "Längsschnitt"
 von: -500
 bis: 1500
 region: ["Asien"]
-updated: 2026-12-26
+updated: 2026-12-29
 erschienen: 2026-12-26T17:10:00+01:00
 ---
 
@@ -29,6 +29,8 @@ Am Anfang stand das Opfer. Damit es wirkte, mussten die Worte stimmen, der Tag u
 
 Bei uns bedeutet dieselbe Ziffer je nach Platz zwei, zwanzig oder zweihundert. Dafür braucht es ein Zeichen für die leere Stelle. Vorläufer gab es in Babylonien und unabhängig bei den Maya. In Indien aber wurde die Null Teil eines Zehnersystems und selbst eine Zahl. 628 gab Brahmagupta Regeln, wie man mit ihr und mit Schulden, also negativen Zahlen, rechnet. Wann die erste Null geschrieben wurde, ist umstritten.
 
+![Steininschrift in indischer Schrift; eine Stelle ist blau eingekreist und vergrößert als 270 gezeigt](/bilder/wissen-in-indien-gwalior-null.jpg "Die Inschrift im Chaturbhuj-Tempel von Gwalior. Kreis, Vergrößerung und Beschriftung stammen nicht vom Stein, sondern wurden in das Foto eingefügt. Die 270 gibt in der Inschrift die Länge eines Gartens an. | Bild: Ms Sarah Welch, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:0121521_Chaturbhuj_Temple,_Gwalior_Fort,_Madhya_Pradesh_37_%28where_is_zero_in_this_Hindu_inscription%29.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 Auch der Himmel wurde vermessen. Aryabhata, 23 Jahre alt, lehrte 499, die Erde drehe sich. Die Sterne schienen zu wandern wie Bäume am Ufer vom fahrenden Boot aus. Seine Kollegen glaubten ihm nicht.
 
 Das Wissen ging vom Lehrer zum Schüler, in knappen Merksprüchen, die man erklärt bekommen musste. Man stritt nach festen Regeln der Logik. Aus der Frage nach den Versmaßen wurde Mathematik, und selbst für Theater und Liebe schrieb man Lehrbücher. Astronomen rechneten mit Zeitaltern von Millionen Jahren. Nicht nur der Westen profitierte: Indische Schriften gingen auch nach China, Tibet und Südostasien, und Indien lernte selbst von den Griechen.
@@ -36,6 +38,8 @@ Das Wissen ging vom Lehrer zum Schüler, in knappen Merksprüchen, die man erkl�
 ## Die Nase aus der Stirn
 
 1794 staunte eine Londoner Zeitschrift: Ein Mann aus der Töpferkaste hatte einem verstümmelten Fuhrmann aus Stirnhaut eine neue Nase geformt. Ein altes Lehrbuch, das des Sushruta, kennt ein ähnliches Verfahren. Die Heillehre Ayurveda hat solche Höhepunkte, doch vieles in ihr ist nach heutigen Maßstäben nicht belegt, und manche Präparate enthalten Blei.
+
+![Kupferstich: ein Mann mit Turban und wiederhergestellter Nase, darunter Zeichnungen des Stirnlappens und englischer Text](/bilder/wissen-in-indien-cowasjee.jpg "Cowasjee nach der Operation, Stich von 1795 nach einem Gemälde, das James Wales im Januar 1794 malte. Unten ist der Lappen aus der Stirnhaut in mehreren Schritten gezeichnet. | Bild: [Wellcome Collection](https://wellcomecollection.org/works/sf9ss9ma), [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 Daneben stand handfestes Können: Stauseen, die den Monsun auffingen, Brunnen mit Treppen über viele Stockwerke, Stahl, aus dem im Orient berühmte Klingen geschmiedet wurden.
 

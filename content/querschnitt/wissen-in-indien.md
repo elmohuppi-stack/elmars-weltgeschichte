@@ -12,7 +12,7 @@ von: -500
 bis: 1500
 region: ["Asien"]
 related: ["geschichte-des-rechnens"]
-updated: 2026-12-26
+updated: 2026-12-29
 erschienen: 2026-12-26T17:10:00+01:00
 fragen:
   - frage: "Hat Indien die Null erfunden?"
@@ -104,6 +104,8 @@ Babylonische Astronomen kannten ein Zeichen für Lücken, die Maya hatten unabh�
 
 Wann genau das geschah, ist schwer zu sagen. Die Schreibweise setzte sich in den ersten Jahrhunderten unserer Zeit durch. Eine Inschrift in Gwalior aus dem Jahr 876 zeigt eine runde Null in der Zahl 270, als etwas ganz Gewöhnliches. Älter ist ein Rechenbuch auf Birkenrinde, das 1881 in Bakhshali, im heutigen Pakistan, ausgegraben wurde und viele Punkte als Nullen enthält. 2017 datierte die Bibliothek in Oxford Teile davon ins dritte oder vierte Jahrhundert. Führende Mathematikhistoriker [widersprachen scharf](https://journals.library.ualberta.ca/hssa/index.php/hssa/article/view/22): Die Handschrift sei als Ganzes so jung wie ihr jüngstes Blatt. Der Streit ist offen.
 
+![Steininschrift in indischer Schrift; eine Stelle ist blau eingekreist und vergrößert als 270 gezeigt](/bilder/wissen-in-indien-gwalior-null.jpg "Die Inschrift im Chaturbhuj-Tempel von Gwalior. Kreis, Vergrößerung und Beschriftung stammen nicht vom Stein, sondern wurden in das Foto eingefügt. Die 270 gibt in der Inschrift die Länge eines Gartens an. | Bild: Ms Sarah Welch, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:0121521_Chaturbhuj_Temple,_Gwalior_Fort,_Madhya_Pradesh_37_%28where_is_zero_in_this_Hindu_inscription%29.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 Dass ausgerechnet Indien die Leere zur Zahl machte, hat man gern mit der buddhistischen Lehre von der Leerheit erklärt. Der Gedanke ist reizvoll, ein Beweis für den Zusammenhang fehlt.
 
 Die Ziffern selbst haben eine Vorgeschichte, die sich an Inschriften verfolgen lässt. In den ältesten Zahlen der Brahmi-Schrift gab es noch eigene Zeichen für zehn, zwanzig oder hundert. Erst allmählich kam man mit neun Zeichen aus. Dass Astronomen ihre Zahlen oft in Versen überlieferten, half dabei: Sie ersetzten Ziffern durch Wörter, etwa „Augen“ für zwei oder „Himmel“ für null, und lasen sie Stelle für Stelle. Ein solches Verfahren setzt den Stellenwert bereits voraus. Wer eine Zahl aus Wörtern zusammensetzt, hat das Prinzip verstanden, lange bevor man es überall auf Stein findet.
@@ -121,6 +123,8 @@ Die Erddrehung stieß bei Fachkollegen auf Ablehnung. Wenn die Erde sich drehe, 
 Zur Astronomie gehörte eine Zeitrechnung von schwindelerregender Weite. Die Welt durchläuft nach dieser Vorstellung Zeitalter, die sich zu Kreisläufen von 4.320.000 Jahren fügen, und tausend davon bilden einen Tag des Schöpfers Brahma. Danach vergeht die Welt und entsteht neu. Wir leben im letzten und schlechtesten Abschnitt. Solche Zahlen waren nicht gemessen, aber sie ließen in den Berechnungen Raum: Man dachte sich einen fernen Zeitpunkt, an dem alle Planeten an derselben Stelle standen, und rechnete von dort.
 
 Die Kalender des Alltags verbanden Mond und Sonne, mit Schaltmonaten wie bei Babyloniern und Juden. Noch heute richten sich die großen Feste danach, weshalb sie im westlichen Kalender jedes Jahr auf andere Tage fallen. Im 18. Jahrhundert ließ der Fürst Jai Singh in Jaipur und Delhi riesige gemauerte Instrumente errichten, Sonnenuhren so hoch wie Häuser, um die alten Tafeln zu verbessern. Er kannte europäische Werke, setzte aber auf Größe und Stein, als das Fernrohr anderswo längst andere Wege wies.
+
+![Große gemauerte Sonnenuhr mit einer dreieckigen Treppenrampe und gebogenen Skalen](/bilder/wissen-in-indien-jantar-mantar.jpg "Die große Sonnenuhr der Sternwarte Jantar Mantar in Jaipur, 18. Jahrhundert, fotografiert 2018. Sie entstand mehr als 1200 Jahre nach Aryabhata. | Bild: Gerd Eichmann, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jaipur-Jantar_Mantar-05-2018-gje.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), verkleinert.")
 
 ## Brahmagupta
 
@@ -156,11 +160,15 @@ Ayurveda wird in Indien heute staatlich anerkannt, gelehrt und von Millionen gen
 
 Im Jahr 1794 druckte das Londoner „Gentleman's Magazine“ einen Brief aus Indien. Ein Ochsenkarrenfahrer namens Cowasjee, der für die Briten gearbeitet hatte, war in Gefangenschaft an Hand und Nase verstümmelt worden. Ein Mann aus der Töpferkaste hatte ihm eine neue Nase gemacht: Er schnitt aus der Haut der Stirn einen Lappen, drehte ihn herunter, ließ ihn an einer schmalen Brücke mit Blut versorgt und nähte ihn an. Britische Ärzte sahen das Ergebnis und staunten.
 
+![Kupferstich: ein Mann mit Turban und wiederhergestellter Nase, darunter Zeichnungen des Stirnlappens und englischer Text](/bilder/wissen-in-indien-cowasjee.jpg "Cowasjee nach der Operation, Stich von 1795 nach einem Gemälde, das James Wales im Januar 1794 malte. Unten ist der Lappen aus der Stirnhaut in mehreren Schritten gezeichnet. | Bild: [Wellcome Collection](https://wellcomecollection.org/works/sf9ss9ma), [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
+
 Britische Chirurgen übernahmen das Verfahren; bis heute heißt eine Variante die „indische Methode“. Das Lehrbuch des Sushruta beschreibt die Wiederherstellung der Nase mit einem Hautlappen, dort von der Wange. Verstümmelung der Nase war eine verbreitete Strafe, der Bedarf also da.
 
 Sushruta nennt mehr als hundert Instrumente, lehrt Schnitte an Kürbissen und Lederschläuchen zu üben und beschreibt Eingriffe gegen den grauen Star. Wie verbreitet solche Operationen waren, weiß man nicht. Das Wissen über den Körper hatte Grenzen: Die Scheu vor dem Toten erschwerte das Zergliedern. Offenbar hielt sich manches Handwerk eher in Familien von Spezialisten als an den Schulen der Gelehrten.
 
 Auch für Tiere und Pflanzen gab es Fachwissen, für Elefanten und Pferde eigene Heilkunden, für die Landwirtschaft Regeln über Saat, Regen und Teiche. Beeindruckend ist die Wasserbaukunst: Im Westen grub man Stufenbrunnen, in denen man auf Treppen viele Stockwerke tief zum Grundwasser hinabstieg, kunstvoll mit Skulpturen geschmückt. Im Süden fingen Ketten kleiner Stauseen den Monsunregen auf, von Dorfgemeinschaften gepflegt. Ohne solche Anlagen hätten die Städte nicht bestehen können. In Büchern kommt dieses Wissen weniger vor als in Stein und Erde.
+
+![Steinrelief mit drei Nischen: zwei stehende Gestalten mit vier Armen, dazwischen eine Frau in bewegter Haltung](/bilder/wissen-in-indien-stufenbrunnen.jpg "Skulpturen an der Wand des Stufenbrunnens Rani ki Vav in Patan, Gujarat. So reich konnte ein Bauwerk geschmückt sein, das zum Grundwasser führte. | Bild: Snehrashmi, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rani_ki_vav_-_Patan_-_Gujarat_-_DSC001.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 ## Eisen, das nicht rostet
 

@@ -20,7 +20,7 @@ bis: 1814
 zeit: "1812 bis 1814"
 farbe: violett
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Entwurf
@@ -53,7 +53,11 @@ Beim Rückzug ging es über einen einzigen schmalen Weg durch die Flussniederung
 
 Noch hätte Napoleon Frieden haben können, anfangs sogar mit dem Rhein als Grenze. Er zögerte, und bald galten nur noch die Grenzen von 1792. Im Winter 1814 siegte er in Frankreich noch mehrmals. Die vier Großmächte versprachen einander jedoch, keinen Sonderfrieden zu schließen, und marschierten Ende März an ihm vorbei nach Paris.
 
+![Kolorierter Druck: Lange Reihen von Reitern und Fußsoldaten ziehen über einen großen Platz in Paris, am Rand drängen sich Zuschauer.](/bilder/napoleon-sturz-einzug-paris.jpg "Die Verbündeten ziehen am 31. März 1814 über die Place Louis XV, heute Place de la Concorde. Kolorierter Druck mit englischer Beschriftung; das Entstehungsjahr ist nicht belegt. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_des_Alli%C3%A9s_dans_Paris,_le_31_mars_1814._Paris_Mus%C3%A9es_20230612084843.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 Im Schloss Fontainebleau sprach er davon, die Hauptstadt anzugreifen. Seine Marschälle verweigerten die Gefolgschaft, ein Korps ging zum Gegner über. Am 6. April verzichtete er auf den Thron. Kurz darauf versuchte er, sich mit Gift zu töten. Er überlebte. Am 20. April nahm er im Schlosshof Abschied von seiner Garde und küsste ihre Fahne. Dann begann die Reise nach Süden, auf die Insel Elba, die man ihm als kleines Fürstentum gegeben hatte.
+
+![Gemälde: Napoleon steht im Schlosshof zwischen Offizieren und Gardisten, hinter ihm die Fahne.](/bilder/napoleon-sturz-abschied-fontainebleau.jpg "Horace Vernet malte den Abschied im Jahr 1825, elf Jahre danach. Das Bild zeigt die Szene so, wie die Legende sie erinnern wollte. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Napoleon_bids_farewell_to_his_Guard_at_Fontainebleau_on_20_April_1814_(1825),_by_Horace_Vernet.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 ## Volk oder Bündnis?
 

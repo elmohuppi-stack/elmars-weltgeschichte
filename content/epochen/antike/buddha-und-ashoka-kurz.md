@@ -11,7 +11,7 @@ art: "Epoche & Ereignis"
 von: -600
 bis: -200
 region: ["Asien"]
-updated: 2026-12-26
+updated: 2026-12-29
 erschienen: 2026-12-26T16:10:00+01:00
 ---
 
@@ -31,6 +31,8 @@ Viele verließen dafür Haus und Familie. Manche suchten die Befreiung im Wissen
 
 Siddhartha Gautama stammte aus dem Vorland des Himalaya. Als junger Mann ging er fort, lernte bei Meistern der Versenkung und hungerte sich fast zu Tode. Beides genügte ihm nicht. Unter einem Feigenbaum, so die Überlieferung, erwachte er.
 
+![Relief: Der Buddha sitzt zwischen Mönchen und greift nach einem Rad, unter seinem Sitz liegen zwei Hirsche.](/bilder/buddha-erste-predigt.jpg "Die erste Rede im Tierpark: Der Buddha setzt das Rad der Lehre in Bewegung, die Hirsche stehen für den Ort. Relief aus Gandhara, etwa 2. Jahrhundert, mehrere Jahrhunderte nach dem Ereignis. Links neben ihm steht sein Beschützer Vajrapani. | Bild: [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/38118), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).")
+
 Seine Diagnose klingt wie die eines Arztes. Das Leben ist vom Ungenügen durchzogen. Die Ursache ist der Durst nach Haben und Sein. Dieser Durst kann erlöschen, und dorthin führt ein Weg zwischen Genuss und Selbstqual. Am kühnsten war ein weiterer Gedanke: Ein festes, bleibendes Ich gebe es gar nicht.
 
 Um ihn entstand eine Gemeinschaft von Bettelmönchen und, nach einigem Zögern, auch von Nonnen. Die Geburt sollte dort nicht zählen. Wann genau er lebte, ist bis heute umstritten.
@@ -40,6 +42,8 @@ Die Gemeinschaft wuchs, weil Laien sie ernährten und dafür gutes Karma erwarbe
 ## Reue in Stein
 
 Rund zweihundert Jahre später regierte Ashoka ein Reich, das fast den ganzen Subkontinent umfasste. Um 261 v. Chr. eroberte er Kalinga an der Ostküste. Danach ließ er verkünden, hunderttausend Menschen seien getötet und noch mehr verschleppt worden, und er bereue es tief.
+
+![Karte Südasiens mit Orten von Ashokas Fels- und Säuleninschriften von Kandahar bis Yerragudi und der Hauptstadt Pataliputra.](/bilder/buddha-karte-ashoka.svg "Eine Auswahl der Orte mit Inschriften Ashokas, dazu die Hauptstadt Pataliputra. Sie reichen von Kandahar bis tief in den Süden. Grenzen sind nicht eingezeichnet, weil sich der genaue Umfang des Reiches nicht belegen lässt. | Bild: Eigene Karte, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
 
 Er ließ Brunnen graben, Heilstätten einrichten und bat seine Untertanen, fremde Religionen nicht zu schmähen. Ein reiner Friedensfürst war er dennoch nicht. Das eroberte Land gab er nicht zurück, das Heer blieb, die Todesstrafe auch. Und was wir von seiner Reue wissen, stammt vor allem von ihm selbst.
 

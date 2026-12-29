@@ -22,7 +22,7 @@ bis: 2021
 zeit: "1815 bis heute"
 farbe: ocker
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Entwurf
@@ -57,11 +57,15 @@ Die Todesnachricht brauchte 1821 zwei Monate bis nach England. Viele Franzosen h
 
 Ein neuer König, Louis-Philippe, wollte von dem Glanz etwas abhaben und ließ den Leichnam holen. Der Dichter Lamartine warnte im Parlament, man könne Nachahmer wecken. Einer saß am Tag des großen Zuges im Gefängnis: Louis-Napoléon, ein Neffe des Toten. Zwei Umsturzversuche hatten ihm Spott und Haft eingebracht.
 
+![Bronzemedaille: Napoleons Kopf mit Lorbeerkranz, im Tod nach oben gewandt, darüber Ort und Datum seines Todes, darunter ein Satz aus seinem Testament.](/bilder/napoleon-erbe-medaille.jpg "Der tote Napoleon auf einer Medaille von Alexis-Joseph Depaulis, geprägt zur Heimholung 1840 oder später. Unten steht sein Wunsch, an den Ufern der Seine zu ruhen, inmitten des französischen Volkes. | Bild: [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/206685), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 Acht Jahre später durften alle Männer einen Präsidenten wählen. Der Neffe bekam rund drei Viertel der Stimmen. Den Namen kannte jeder, doch er allein erklärt das nicht: Die Bauern waren auch wütend über eine Sondersteuer der Republik. Drei Jahre darauf stürzte er die Republik und machte sich bald zum Kaiser.
 
 ## Was blieb
 
 Greifbarer als jede Legende ist ein Buch mit Paragrafen: der Code civil. Er gab Frankreich ein Recht für das ganze Land, knapp gefasst, ohne Sonderregeln für Adlige. Im Rheinland verteidigten die Bürger es gegen die neuen preußischen Herren. Auch Haiti und Rumänien nahmen es zum Vorbild. Doch es verpflichtete die Ehefrau, ihrem Mann zu gehorchen.
+
+![Gemälde: Napoleon steht in Uniform in seinem Arbeitszimmer, die Hand in der Weste, hinter ihm ein Schreibtisch mit Papieren und fast heruntergebrannten Kerzen, dahinter eine Standuhr.](/bilder/napoleon-reihe.jpg "Napoleon als Gesetzgeber: Die Uhr zeigt nach vier, die Kerzen sind fast abgebrannt, auf dem Schreibtisch liegt eine Rolle mit dem Wort Code. Jacques-Louis David malte das Bild 1812 für einen schottischen Bewunderer. | Bild: [National Gallery of Art über Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 So geht es mit vielem. Kirchengüter blieben verkauft, Adelsvorrechte abgeschafft. Die freie Presse aber hatte Napoleon geopfert, und in den Kolonien die Sklaverei wieder zugelassen. Manche Kriege begannen seine Gegner. Spanien und Russland griff er selbst an. Ob er Europa moderner gemacht hat, darüber streiten Fachleute bis heute.
 

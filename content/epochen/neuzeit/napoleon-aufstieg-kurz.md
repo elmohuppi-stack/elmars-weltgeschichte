@@ -28,7 +28,7 @@ bis: 1799
 zeit: "1769 bis 1799"
 farbe: blau
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Entwurf
@@ -51,6 +51,8 @@ Glatt verlief der Weg freilich nicht. Als 1794 die Jakobiner stürzten, deren Gu
 
 1796 heiratete er Joséphine de Beauharnais und übernahm eine schlecht versorgte Armee in Italien. Innerhalb weniger Wochen siegte er, weil er schneller marschierte, als seine Gegner es für möglich hielten. Bei Arcole wollte er seine Truppen mit der Fahne über eine Brücke führen. Der Angriff blieb liegen, und der General stürzte in den Sumpf. Gemalt wurde später nur der kühne Augenblick.
 
+![Gemälde: Der junge Bonaparte mit langem Haar hält eine Fahne und einen Säbel und blickt über die Schulter zurück.](/bilder/napoleon-aufstieg-arcole-gros.jpg "Antoine-Jean Gros malte den Augenblick von Arcole schon 1796 bis 1797, kurz nach der Schlacht. Vom Sumpf, in dem der General landete, ist nichts zu sehen. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gros,_Antoine-Jean,_baron_-_Napoleon_Bonaparte_on_the_Bridge_at_Arcole.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
+
 Er gründete eigene Zeitungen, schickte Geld und Kunstschätze nach Paris und schloss selbst Frieden mit Österreich. Die Menschen in Italien erlebten die Befreier auch als Plünderer. Die Stadt Pavia, die sich erhoben hatte, ließ Bonaparte stundenlang ausrauben. Doch in Frankreich galt er als Held.
 
 Für seine Soldaten zählte etwas anderes. Er teilte sichtbar ihre Gefahren, versprach ihnen Ehre und Beute und zahlte ihnen einen Teil des Solds in Münzgeld. Bald war die Italienarmee ihm stärker ergeben als der fernen Regierung. Als die Anhänger des Königs in Frankreich die Wahlen gewannen, schickte er sogar einen seiner Generäle, um dem Direktorium beim Aufheben der Ergebnisse zu helfen. Die Regierung war gerettet und wusste, wem sie das verdankte.
@@ -66,6 +68,8 @@ Die beiden mochten sich nicht und brauchten einander. Am 9. November verlegten d
 ## Genie, Glück oder Gelegenheit?
 
 In Saint-Cloud rettete ihn am Ende sein Bruder. Lucien Bonaparte leitete ausgerechnet die Versammlung, die eben getobt hatte. Er trat vor die Soldaten und erklärte, Abgeordnete mit Dolchen hielten den Saal in ihrer Gewalt. Er schwor sogar, den eigenen Bruder zu töten, falls dieser die Freiheit antaste. Die Grenadiere marschierten los, die Abgeordneten flohen. Am Abend hatte Frankreich drei Konsuln, und einer hieß Bonaparte.
+
+![Farbige Karikatur: Bonaparte und Grenadiere mit Bajonetten treiben Abgeordnete in roten Gewändern aus dem Saal; eine Fahne nennt Buonaparte, Sieyès und Ducos.](/bilder/napoleon-aufstieg-gillray-brumaire.jpg "So sah der britische Karikaturist James Gillray den Staatsstreich, elf Tage danach in London veröffentlicht: als gewaltsames Ende der Freiheit. Es ist das Bild aus dem Land des Kriegsgegners, kein Augenzeugenbericht. Exemplar der Bibliothèque nationale de France. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Exit_Libert%C3%A9_a_la_fran%C3%A7ois_!_-_or_Buonaparte_losing_the_farce_of_Egalit%C3%A9,_at_St_Cloud_near_Paris_Nov.r_10.th_1799_-_estampe_-_J.s_Gillray_inv._&_f.t_-_btv1b6940352q.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 War das Genie? Gewiss war er ungewöhnlich begabt und ehrgeizig. Ebenso gewiss hatte er Glück, in Saint-Cloud wie auf dem Meer voller britischer Schiffe. Die Biografen gewichten das verschieden. Der Franzose Patrice Gueniffey sieht in der Revolution die Voraussetzung, der Brite Andrew Roberts betont stärker den Ausnahmemenschen. Am ehesten greift alles ineinander: Die Revolution öffnete eine Tür, die Krise hielt sie auf, und dieser General ging weiter hindurch, als seine Verbündeten wollten. Als seine Offiziere ihn aus dem Saal schleppten, war davon noch nichts zu sehen.
 

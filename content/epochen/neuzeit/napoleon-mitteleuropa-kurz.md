@@ -21,7 +21,7 @@ bis: 1807
 zeit: "1803 bis 1807"
 farbe: "grau"
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Entwurf
@@ -46,6 +46,8 @@ Wer so viel durch Frankreich gewinnt, hält sich an Frankreich. 1805 marschierte
 
 Im Juli 1806 unterschrieben Gesandte in Paris die Rheinbundakte. Sechzehn Fürsten trennten sich für immer vom Reich und nahmen Napoleon als Protektor an. Sie bekamen die volle Souveränität und dazu viele kleine Nachbarn. Der Preis: Jeder Krieg auf dem Festland, den ein Partner führen musste, war nun der Krieg aller. Allein Bayern sollte 30.000 Soldaten stellen. Eine gemeinsame Verfassung wurde zwar erwähnt, aber nie geschaffen. Der Bund war vor allem ein Militärbündnis unter einem übermächtigen Führer.
 
+![Druckgrafik: Napoleon sitzt in der Mitte eines langen Tisches, um ihn die Fürsten des Rheinbunds mit Wappenschilden.](/bilder/napoleon-mitteleuropa-rheinbund.jpg "Ein französischer Druck von 1806 zur Gründung des Rheinbunds. Die feierliche Runde ist eine Inszenierung: Sie setzt Napoleon in die Mitte, und das genannte Datum, der 25. Juli, ist nicht der Tag der Akte. | Bild: Naudet und Le Beau, Rijksmuseum, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Oprichting_van_de_Rijnbond,_1806_Conf%C3%A9d%C3%A9ration_des_Etats_du_Rhin_le_25_Juillet_1806_%28titel_op_object%29,_RP-P-OB-86.888.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de), verkleinert.")
+
 Franz II. blieb wenig Wahl. Frankreich hatte ihm eine Frist gesetzt und mit Angriff gedroht. Am 6. August 1806 legte er die Krone nieder und erklärte das Reich für aufgelöst. So konnte auch kein anderer die Krone übernehmen. Für viele Menschen war das mehr als eine Formalie. Gesandte in Regensburg und Richter in Wetzlar verloren ihre Aufgabe. Manche Richter fanden bald neue Stellen.
 
 War das Reich ohnehin am Ende? Darüber streitet die Forschung. Der britische Historiker Joachim Whaley hält ein Weiterleben ohne die Kriege für denkbar. Wolfgang Burgdorf in München meint, es sei lebendig getötet worden. Andere sehen die Krise schon Jahrzehnte früher beginnen.
@@ -53,6 +55,8 @@ War das Reich ohnehin am Ende? Darüber streitet die Forschung. Der britische Hi
 ## Ein Tag, zwei Schlachten
 
 Nun fühlte sich Preußen bedroht. Es hatte lange von seiner Neutralität profitiert. Als Napoleon auch noch einen Nürnberger Buchhändler erschießen ließ, weil dieser eine Schrift gegen die Besatzung verlegt hatte, wuchs die Empörung. Im Herbst 1806 forderte der König den Abzug der französischen Truppen hinter den Rhein und zog fast ohne Verbündete in den Krieg. Am 14. Oktober wurde sein Heer bei Jena und bei Auerstedt geschlagen. Große Festungen ergaben sich beinahe kampflos. In Berlin ließ der Gouverneur anschlagen, Ruhe sei die erste Bürgerpflicht. Ende Oktober zog Napoleon in die Stadt ein.
+
+![Gemälde: Napoleon reitet mit seinen Generälen durch das Brandenburger Tor, umgeben von einer Menschenmenge.](/bilder/napoleon-mitteleuropa-einzug-berlin.jpg "Charles Meynier malte 1810 den Einzug in Berlin am 27. Oktober 1806. Es ist ein französisches Staatsgemälde und zeigt die Szene so, wie der Sieger sie gesehen haben wollte. | Bild: Charles Meynier, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Charles_Meynier_-_Entr%C3%A9e_de_Napol%C3%A9on_%C3%A0_Berlin._27_octobre_1806.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de), verkleinert.")
 
 Im Frieden von Tilsit 1807 verlor Preußen etwa die Hälfte seines Gebiets und seiner Einwohner. Dazu kamen französische Besatzung und hohe Zahlungen, deren Höhe 1808 in Paris festgelegt wurde. Gerade diese Not öffnete die Tür für Reformen, die vorher niemand durchgesetzt hätte. Minister wie Stein und Hardenberg wollten den Staat stark genug machen, um die Fremdherrschaft abzuschütteln. Die Bauern wurden persönlich frei, die Städte durften sich selbst verwalten. Wer allerdings seinen Hof als Eigentum behalten wollte, musste nach einer Regelung von 1811 oft einen Teil des Landes abgeben.
 

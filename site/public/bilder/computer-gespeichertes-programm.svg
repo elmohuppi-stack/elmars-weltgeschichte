@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 604" width="720" height="604">
+<title>Schema eines Speichers, in dem Befehle und Zahlen nebeneinander stehen</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.kopf{fill:#9a3324}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{fill:#fff;font-size:22px;font-weight:700}.art{font-style:italic;fill:#9a3324}.gross{font-size:24px;font-weight:700}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}.linie{stroke:#566068;stroke-width:2.5;fill:none}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.name{fill:#fff}.art{fill:#f0957f}.pfeil,.linie{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="604"/>
+<text x="360" y="34" text-anchor="middle" class="gross">Befehle und Zahlen im selben Speicher</text>
+<text x="360" y="64" text-anchor="middle" class="art">Vereinbarung: 1 = hole, 2 = addiere, 3 = lege ab</text>
+<text x="110" y="104" text-anchor="middle" class="art">Zelle</text>
+<text x="250" y="104" text-anchor="middle" class="art">Inhalt</text>
+<rect class="kasten" x="60" y="116" width="100" height="46" rx="6"/>
+<text x="110" y="147" text-anchor="middle">1</text>
+<rect class="kasten" x="170" y="116" width="160" height="46" rx="6"/>
+<text x="250" y="147" text-anchor="middle" class="gross">116</text>
+<text x="352" y="147" text-anchor="start">Befehl: hole Zelle 16</text>
+<rect class="kasten" x="60" y="168" width="100" height="46" rx="6"/>
+<text x="110" y="199" text-anchor="middle">2</text>
+<rect class="kasten" x="170" y="168" width="160" height="46" rx="6"/>
+<text x="250" y="199" text-anchor="middle" class="gross">217</text>
+<text x="352" y="199" text-anchor="start">Befehl: addiere Zelle 17</text>
+<rect class="kasten" x="60" y="220" width="100" height="46" rx="6"/>
+<text x="110" y="251" text-anchor="middle">3</text>
+<rect class="kasten" x="170" y="220" width="160" height="46" rx="6"/>
+<text x="250" y="251" text-anchor="middle" class="gross">318</text>
+<text x="352" y="251" text-anchor="start">Befehl: lege ab in Zelle 18</text>
+<rect class="kasten" x="60" y="272" width="100" height="46" rx="6"/>
+<text x="110" y="303" text-anchor="middle">…</text>
+<rect class="kasten" x="170" y="272" width="160" height="46" rx="6"/>
+<text x="250" y="303" text-anchor="middle" class="gross">…</text>
+<rect class="kasten" x="60" y="324" width="100" height="46" rx="6"/>
+<text x="110" y="355" text-anchor="middle">16</text>
+<rect class="kasten" x="170" y="324" width="160" height="46" rx="6"/>
+<text x="250" y="355" text-anchor="middle" class="gross">5</text>
+<text x="352" y="355" text-anchor="start">Zahl</text>
+<rect class="kasten" x="60" y="376" width="100" height="46" rx="6"/>
+<text x="110" y="407" text-anchor="middle">17</text>
+<rect class="kasten" x="170" y="376" width="160" height="46" rx="6"/>
+<text x="250" y="407" text-anchor="middle" class="gross">8</text>
+<text x="352" y="407" text-anchor="start">Zahl</text>
+<rect class="kasten" x="60" y="428" width="100" height="46" rx="6"/>
+<text x="110" y="459" text-anchor="middle">18</text>
+<rect class="kasten" x="170" y="428" width="160" height="46" rx="6"/>
+<text x="250" y="459" text-anchor="middle" class="gross">13</text>
+<text x="352" y="459" text-anchor="start">Ergebnis: 5 + 8</text>
+<rect class="kasten" x="60" y="496" width="600" height="88" rx="6"/>
+<text x="360" y="530" text-anchor="middle">Dieselbe 217 kann Befehl oder Zahl sein.</text>
+<text x="360" y="562" text-anchor="middle">Erst die Stelle im Ablauf entscheidet, wie sie gelesen wird.</text>
+</svg>

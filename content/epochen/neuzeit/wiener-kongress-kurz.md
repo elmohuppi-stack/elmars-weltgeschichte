@@ -20,7 +20,7 @@ bis: 1815
 zeit: "1814 bis 1815"
 farbe: blau
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Entwurf
@@ -37,6 +37,8 @@ Begonnen hatte alles ein Jahr zuvor. Napoleon hatte abgedankt, in Paris saß wie
 
 Im Herbst 1814 kamen Kaiser, Könige, mehr als hundert Fürsten und rund dreihundert Delegationen. Trotzdem traten nie alle zu einer großen Versammlung zusammen, denn entschieden wurde in kleinem Kreis, vor allem von Österreich, Preußen, Russland und Großbritannien. Frankreichs Gesandter Talleyrand sollte zunächst nur zusehen. Er hatte schon der Revolution und Napoleon gedient, nun spielte er den Anwalt der kleinen Staaten. Im Januar saß er mit am Tisch.
 
+![Kupferstich: Herren in Uniformen und Fräcken stehen und sitzen in einem Saal um einen Tisch mit Papieren, an der Wand hängt ein großes Herrscherbild.](/bilder/wiener-kongress-isabey-sitzung.jpg "Die Bevollmächtigten der acht Mächte, die den ersten Pariser Frieden unterzeichnet hatten, nach einer Zeichnung von Jean-Baptiste Isabey, gestochen 1819. Eine Vollversammlung aller Teilnehmer gab es dagegen nie. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wiener_Kongress.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
+
 Berühmt wurde der Winter durch seine Bälle. Der Kongress tanze, aber er komme nicht voran, spottete man. Das war nur halb richtig, denn in den Salons wurde Politik gemacht. Bezahlen mussten die Wiener: Fleisch und Mieten waren teuer, die Erwerbsteuer stieg um die Hälfte. Als die hohen Gäste im Schlitten durch die Stadt fuhren, riefen Zuschauer: „Da fahren s' dahin mit unsere fufzig Prozent!“
 
 Dass so wenig voranging, hatte allerdings einen ernsteren Grund.
@@ -46,6 +48,8 @@ Dass so wenig voranging, hatte allerdings einen ernsteren Grund.
 Der Zar wollte fast ganz Polen als sein Königreich. Preußen sollte dafür ganz Sachsen bekommen, dessen König zu lange zu Napoleon gehalten hatte. Österreich und Großbritannien sahen das Gleichgewicht in Gefahr. Talleyrand erkannte seine Gelegenheit.
 
 Am 3. Januar 1815 schlossen Österreich, Großbritannien und Frankreich heimlich ein Verteidigungsbündnis. Wenige Monate nach dem Sieg planten Verbündete für einen Krieg gegeneinander. Das Geheimnis blieb nicht lange eins. Vermutlich ließ man es absichtlich durchsickern, und die Gegenseite gab nach. Russland erhielt den größten Teil von Napoleons Herzogtum Warschau, Preußen einen großen Teil Sachsens, dazu Westfalen und weite Gebiete am Rhein. Niemand verließ den Streit als voller Sieger. Die Menschen in diesen Ländern wurden nicht gefragt.
+
+![Kolorierter Kupferstich: Uniformierte Herrscher zerren an einer großen Landkarte, rechts hält Napoleon Frankreich fest und zieht den Degen, unter der Karte kriecht ein Mann.](/bilder/wiener-kongress-koenigskuchen.jpg "„Le gâteau des rois“, der Dreikönigskuchen: Eine Pariser Karikatur von 1815 zeigt, wie sich die Mächte Europa zurechtschneiden, mit Sachsen mitten im Gezerre. Rechts verteidigt Napoleon sein Stück Frankreich. | Bild: [Paris Musées über Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_g%C3%A2teau_des_RoisTir%C3%A9_au_Congr%C3%A8s_de_Vienne_en_1815._G.27511.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 Auch anderen nützte der Kongress wenig. Acht Mächte verurteilten den Sklavenhandel als unmenschlich, setzten aber weder Frist noch Strafe. Deutsche Juden hofften, ihre neuen Rechte zu behalten. Was der Vertrag ihnen am Ende ließ, war weniger, als sie erhofft hatten. [Woran es hing](/artikel/wiener-kongress/#kapitel-6), ist eine Geschichte für sich.
 

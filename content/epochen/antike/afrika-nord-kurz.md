@@ -14,7 +14,7 @@ bis: 1500
 farbe: "rot"
 zeit: "Von etwa 800 vor Christus bis um 1500"
 created: "2026-12-27"
-updated: "2026-12-27"
+updated: "2026-12-29"
 erschienen: 2026-12-27T14:25:08+01:00
 ---
 
@@ -23,6 +23,8 @@ erschienen: 2026-12-27T14:25:08+01:00
 Karthago, 203. Eine junge Mutter wird in die Arena geführt. Sie heißt Perpetua, ist Christin und wollte dem Wohl des Kaisers nicht opfern. In der Haft hat sie aufgeschrieben, wie ihr Vater sie anflehte und was sie träumte. Der Kaiser, dem sie das Opfer verweigerte, stammte selbst aus Afrika: Septimius Severus, geboren in Leptis Magna.
 
 Zwei Afrikaner, mitten in der römischen Welt. Gehört die Küste nördlich der Sahara also zum Mittelmeer oder zu Afrika?
+
+![Karte des westlichen Mittelmeers und Nordafrikas mit nummerierten Städten von Marrakesch bis Kairo, dazu Gibraltar, Sevilla und Rom.](/bilder/afrika-nord-karte.svg "Die Städte der langen Fassung. | Eigene Karte; Küsten: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
 
 ## Die vor den Städten da waren
 
@@ -33,6 +35,8 @@ Ob Karthago seine Kinder opferte, wie seine Feinde behaupteten, ist bis heute um
 Gegen Rom kam es zu drei Kriegen. Hannibal führte Elefanten über die Alpen und blieb rund fünfzehn Jahre in Italien. Entschieden hat den Krieg auch ein Berber, der Prinz Massinissa, der mit seinen Reitern die Seite wechselte. 146 vor Christus wurde Karthago zerstört.
 
 Mit den Numidern stand Karthago nie auf scharfer Trennlinie. In Dougga steht noch ein Grabmal mit Inschriften in zwei Sprachen, Punisch und Libysch. Nach dem Sieg bekam Massinissa ein großes Königreich, nagte über Jahrzehnte am Gebiet der alten Stadt und lieferte Rom damit den Vorwand für den letzten Krieg.
+
+![Schlanker, mehrstöckiger Steinturm mit Säulen und pyramidenförmiger Spitze in einer Landschaft mit Feldern.](/bilder/afrika-nord-dougga.jpg "Das libysch-punische Mausoleum von Dougga. | Foto: IssamBarhoumi, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Libyco-Punic_Mausoleum-_Dougga.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 ## Rom und seine Afrikaner
 

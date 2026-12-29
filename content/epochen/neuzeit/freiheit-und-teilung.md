@@ -11,7 +11,7 @@ art: "Epoche & Ereignis"
 von: 1915
 bis: 1948
 region: ["Asien"]
-updated: 2026-12-26
+updated: 2026-12-29
 erschienen: 2026-12-26T18:10:00+01:00
 fragen:
   - frage: "Was bedeutet Satyagraha?"
@@ -65,6 +65,8 @@ Warum endete ein gewaltfreier Kampf in einer der größten Fluchtbewegungen der 
 
 In der Nacht zum 15. August 1947 sprach in Delhi Jawaharlal Nehru vor der verfassunggebenden Versammlung. Vor vielen Jahren, sagte er, habe man sich mit dem Schicksal verabredet. Wenn die Welt um Mitternacht schlafe, werde Indien zu Leben und Freiheit erwachen. Draußen läuteten Glocken und tönten Muschelhörner.
 
+![Nehru in weißer Kleidung und Kappe spricht an einem Rednerpult in mehrere Mikrofone, rechts sitzen Männer an einem Holztisch](/bilder/freiheit-und-teilung-nehru.jpg "Nehru bei seiner Rede vor der verfassunggebenden Versammlung in Delhi, in der Nacht zum 15. August 1947. An einem der Mikrofone steht AIR, das Kürzel von All India Radio. Wer das Foto aufgenommen hat, ist nicht bekannt. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_delivering_his_%22tryst_with_destiny%22_speech.jpg), gemeinfrei.")
+
 Der Mann, den viele den Vater dieser Freiheit nannten, war nicht dabei. Er saß in Kalkutta in einem verlassenen Haus in einem Viertel, in dem sich Hindus und Muslime gegenseitig umgebracht hatten, und wollte nicht feiern. In jenen Wochen begann im Punjab ein Morden, das Hunderttausende das Leben kostete. Wie konnte beides zugleich geschehen?
 
 ## Ein Anwalt aus Südafrika
@@ -93,6 +95,8 @@ Er konnte auch hart sein. Von seinen Anhängern verlangte er, Schläge hinzunehm
 
 Im Ersten Weltkrieg hatten mehr als eine Million Inder für das Empire gedient. Man erwartete Selbstverwaltung als Dank. Stattdessen verlängerte London Ausnahmegesetze. Am 13. April 1919 versammelten sich Tausende in Amritsar in einem von Mauern umschlossenen Platz, dem Jallianwala Bagh, trotz eines Verbots. General Reginald Dyer ließ ohne Warnung schießen, bis die Munition fast verbraucht war. Nach amtlicher Zählung starben 379 Menschen, indische Untersuchungen kamen auf weit mehr.
 
+![Eine Ziegelmauer mit Einschusslöchern, die von zwei weißen Rahmen hervorgehoben werden](/bilder/freiheit-und-teilung-amritsar.jpg "Einschüsse in einer Mauer des Jallianwala Bagh, weiß umrahmt, fotografiert 2010. Die Spuren von 1919 werden bis heute gezeigt. | Bild: Rktaxali, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JallianWallBaghBulletMarks.JPG), gemeinfrei.")
+
 Ein Teil der britischen Öffentlichkeit feierte Dyer als Retter. Für viele Inder war damit das Vertrauen zerbrochen. 1920 rief Gandhi zur Nichtzusammenarbeit auf: Titel zurückgeben, Schulen und Gerichte meiden, englisches Tuch verbrennen. Als 1922 eine Menge in dem Dorf Chauri Chaura eine Polizeiwache anzündete und mehr als zwanzig Polizisten starben, brach er die Kampagne ab. Viele Mitstreiter waren fassungslos. Er ging ins Gefängnis.
 
 Zwischen den großen Kampagnen lagen Jahre, in denen scheinbar nichts geschah. Gandhi nannte das aufbauende Arbeit: Spinnen, Schulen, Hygiene in den Dörfern, Kampf gegen die Unberührbarkeit, Verständigung zwischen den Religionen. Der Kongress gewann in dieser Zeit die Gestalt einer Volkspartei mit Millionen Mitgliedern, Beiträgen und Ortsgruppen.
@@ -104,6 +108,8 @@ Die Religionen aber rückten auseinander. In der Zeit der Nichtzusammenarbeit ha
 ## Eine Handvoll Salz
 
 Im März 1930 brach Gandhi, sechzig Jahre alt, mit 78 Gefährten zu Fuß aus seinem Ashram bei Ahmedabad auf. Nach gut 380 Kilometern und 24 Tagen erreichte er bei Dandi das Meer, bückte sich und hob einen Klumpen Salz auf. Damit hatte er das Gesetz gebrochen, denn Salz zu gewinnen war Monopol des Staates, der darauf eine Steuer erhob.
+
+![Gandhi bückt sich zum Boden, um ihn stehen mehrere Menschen in heller Kleidung](/bilder/freiheit-und-teilung-dandi.jpg "Gandhi hebt am Ende des Marsches bei Dandi Salz auf, April 1930. Hinter ihm stehen nach der Bildbeschreibung sein Sohn Manilal und Mithuben Petit. Der Fotograf ist nicht bekannt, das genaue Aufnahmedatum wird unterschiedlich angegeben. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gandhi_at_Dandi_5_April_1930.jpg), gemeinfrei.")
 
 Die Geste verstand jeder Bauer. Überall begannen Menschen Salz zu sieden. Bis zu sechzigtausend wurden verhaftet. Als Freiwillige auf ein Salzwerk zugingen und Reihe um Reihe mit Stöcken niedergeschlagen wurden, ohne sich zu wehren, ging der Bericht eines amerikanischen Reporters um die Welt. Frauen traten in großer Zahl in die Bewegung ein.
 
@@ -126,6 +132,8 @@ Auch Terroranschläge und Aufstände gehören zur Geschichte. Der junge Revoluti
 Muhammad Ali Jinnah, ein kühler, eleganter Anwalt, war lange ein Vorkämpfer der Einheit von Hindus und Muslimen gewesen. Gandhis religiös gefärbte Massenpolitik stieß ihn ab. Nach Wahlen, in denen der Kongress 1937 in vielen Provinzen regierte und die Liga schwach abschnitt, wuchs die Sorge, Muslime würden in einem unabhängigen Indien dauerhaft in der Minderheit und ohne Macht sein.
 
 1940 forderte die Muslimliga in Lahore eigenständige Staaten in den Gebieten mit muslimischer Mehrheit. Die Begründung: Hindus und Muslime seien zwei Nationen. Ob Jinnah wirklich die volle Trennung wollte oder ein Faustpfand für einen lockeren Bund, ist unter Historikern umstritten. Auch auf hinduistischer Seite dachten Organisationen Indien als Land der Hindus.
+
+![Farbige Karte von Britisch-Indien: Rosa für Hindus überwiegt, Grün für Muslime liegt vor allem im Nordwesten und im Osten Bengalens](/bilder/freiheit-und-teilung-religionen-1909.jpg "Die vorherrschenden Religionen in Britisch-Indien, Karte von 1909: Rosa steht für Hindus, Grün für Muslime, Gelb für Buddhisten, schraffiert für Sikhs. Sie zeigt nur die jeweilige Mehrheit, nicht die vielen Minderheiten dazwischen, und den Stand fast vierzig Jahre vor der Teilung. | Bild: Imperial Gazetteer of India, 1909, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brit_IndianEmpireReligions3.jpg), gemeinfrei.")
 
 Die Forderung von Lahore blieb absichtlich unscharf. Von „Pakistan“ stand im Beschluss nichts, der Name stammte von Studenten in Cambridge und war aus Buchstaben der nordwestlichen Regionen gebildet, zugleich bedeutet er „Land der Reinen“. Der Dichter und Philosoph Muhammad Iqbal hatte schon 1930 von einem muslimischen Staat im Nordwesten gesprochen. Unklar war, was mit den vielen Millionen Muslimen geschehen sollte, die mitten in Indien lebten und niemals in einem solchen Staat wohnen würden. Gerade dort fand die Liga viele ihrer eifrigsten Anhänger.
 

@@ -15,7 +15,7 @@ region: ["Amerika", "Europa", "Afrika"]
 farbe: "ocker"
 related: ["transistor-und-chip", "das-gespeicherte-programm", "koennen-maschinen-denken", "geschichte-des-geldes", "leben-im-plan"]
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 erschienen: 2026-12-28T17:23:19+01:00
 fragen:
   - frage: "Wurde das Internet erfunden, um einen Atomkrieg zu überstehen?"
@@ -120,6 +120,8 @@ Dafür muss er das Wort „login“ eintippen. Er drückt das L und fragt, ob es
 
 Kein Reporter war dabei. Im Betriebsbuch des Labors steht eine knappe handschriftliche Notiz, dass man von Rechner zu Rechner gesprochen habe. Drei Monate zuvor hatten Hunderte Millionen Menschen die Landung auf dem Mond verfolgt. Von den beiden Buchstaben erfuhr die Welt erst, als sie längst Geschichte waren.
 
+![Vorderseite eines beigefarbenen Schranks mit Lämpchen, Kippschaltern und der Aufschrift Interface Message Processor.](/bilder/netz-imp.jpg "Frontplatte eines Interface Message Processor, des Vermittlungsrechners im Arpanet. Nach Angabe des Fotografen ist es das erste Gerät, das an der Universität in Los Angeles stand, aufgenommen 2011. | Bild: FastLizard4, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Interface_Message_Processor_Front_Panel.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
+
 Damals gehörten Computer Behörden, Banken, Universitäten und der Armee. Kaum ein Mensch besaß einen, und kaum jemand hätte sagen können, wozu. Heute tragen Milliarden Menschen einen bei sich, der jede Maschine jener Nacht weit übertrifft. Sie bezahlen damit, streiten, verlieben sich und finden nach Hause.
 
 Viele, die an diesem Weg mitgebaut haben, versprachen sich davon Freiheit. Wer selbst einen Rechner hatte, war auf keine Behörde mehr angewiesen. Wer ans Netz angeschlossen war, konnte sich Gehör verschaffen, ohne einen Verleger zu fragen. Wie also wurde aus der Maschine der Behörden eine, die jeder in der Tasche trägt? Und wurde sie dadurch frei?
@@ -152,6 +154,8 @@ Die Techniker des Telefonkonzerns AT&T [hielten davon nichts](https://en.wikiped
 
 In England dachte Donald Davies am staatlichen Physiklabor nicht an Bomben. Er hatte gesehen, wie schlecht die Telefonleitungen zu Rechnern passten, an denen viele Menschen zugleich arbeiteten. 1965 kam er auf fast denselben Einfall und gab den Stücken den Namen, der ihnen blieb: Pakete.
 
+![Schema eines Netzes aus vielen verbundenen Knoten. Drei nummerierte Pakete wandern auf verschiedenen Wegen von A nach B.](/bilder/netz-pakete.svg "Der Einfall von Baran und Davies: Keine Leitung wird für ein Gespräch reserviert, und kein Knoten ist unersetzlich. | Eigenes Schema. Prinzip nach [Wikipedia: Packet switching](https://en.wikipedia.org/wiki/Packet_switching).")
+
 Und im Pentagon hatte Robert Taylor ein Möbelproblem. In seinem Büro standen [drei Terminals nebeneinander](https://en.wikipedia.org/wiki/ARPANET), jedes mit einem anderen Rechner verbunden, einer in Santa Monica, einer in Berkeley, einer am MIT. Wollte er von einem zum anderen, musste er den Stuhl wechseln. Taylor fand, ein einziges Terminal müsse genügen. Außerdem verlangte jede Universität, die er förderte, einen eigenen teuren Großrechner. Verbunden könnten sie sich die Maschinen teilen.
 
 ### Woher die Legende stammt
@@ -173,6 +177,8 @@ Im Herbst 1945 wartete der junge Funktechniker Douglas Engelbart auf der philipp
 Am 9. Dezember 1968 bekam er auf einer Tagung in San Francisco neunzig Minuten Zeit. Er saß seitlich auf der Bühne, ein Mikrofon am Kopf. Hinter ihm hing eine Leinwand von fast sieben Metern Breite. Der Rechner stand in Menlo Park, fünfzig Kilometer entfernt, und war über Funk und Mietleitung zugeschaltet.
 
 Rund tausend Fachleute sahen, wie ein Punkt über den Bildschirm wanderte, geführt von einem Kästchen mit Rädern, das Engelbart unter der Hand hielt. Man nenne es Maus, sagte er, er wisse auch nicht, warum. Er schrieb eine Einkaufsliste und ordnete sie um. Er klickte auf ein Wort und landete in einem anderen Text. Dann erschien neben dem Text das Gesicht eines Mitarbeiters aus Menlo Park, und beide arbeiteten gleichzeitig am selben Dokument.
+
+![Kleiner Holzkasten mit einem roten Knopf und einem Metallrad an der Unterseite, daneben ein Kabel mit Stecker.](/bilder/netz-erste-maus.jpg "Der erste Prototyp der Maus aus Engelbarts Labor: ein Holzgehäuse mit einem Knopf und Rädern darunter. | Bild: SRI International, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SRI_Computer_Mouse.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de).")
 
 Am Ende [stand der Saal auf und klatschte](https://en.wikipedia.org/wiki/The_Mother_of_All_Demos). Die meisten im Publikum kannten Computer als Maschinen, die man mit Lochkarten füttert.
 
@@ -199,6 +205,8 @@ Im Januar 1975 lag an amerikanischen Kiosken eine Elektronikzeitschrift mit eine
 Ihr Gründer Ed Roberts war so gut wie pleite. Er hatte Taschenrechner verkauft, bis die großen Hersteller die Preise verdarben. Nun setzte er auf den Prozessor 8080 von Intel, von dessen Herkunft [der vorige Teil](/artikel/transistor-und-chip/) erzählt. Seiner Bank sagte Roberts, er könne 800 Geräte verkaufen, und hielt das selbst für kühn. Allein im Februar kamen tausend Bestellungen. Er musste Leute einstellen, nur um die Telefone zu bedienen.
 
 Dabei konnte der Altair zunächst fast nichts. Er hatte weder Tastatur noch Bildschirm. Wer ihn nach vielen Abenden am Lötkolben zum Laufen brachte, legte Schalter um und sah Lämpchen leuchten. Der Reiz lag woanders: Dieser Rechner gehörte einem selbst.
+
+![Blaugrauer Kasten mit Reihen von Schaltern und roten Lämpchen, durch den durchsichtigen Deckel sieht man Platinen. Darunter ein Diskettenlaufwerk.](/bilder/netz-altair.jpg "Ein Altair 8800 mit Schaltern und Lämpchen. Das große Diskettenlaufwerk darunter gehörte nicht zur ersten Ausstattung. | Bild: Michael Holley, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Altair_8800_Computer.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 Am 5. März 1975 trafen sich [rund dreißig Leute](https://www.computerhistory.org/tdih/march/3/) [in der Garage von Gordon French](https://en.wikipedia.org/wiki/Homebrew_Computer_Club) in Menlo Park, um einen Altair anzusehen. Daraus wurde der Homebrew Computer Club, der Club der Selberbrauer. Man zeigte einander Schaltungen, tauschte Teile und gab weiter, was man herausgefunden hatte. Einige kamen aus der Friedensbewegung und wollten den Rechner den Behörden entreißen. In Berkeley stand schon seit 1973 [ein Terminal in einem Plattenladen](https://en.wikipedia.org/wiki/Community_Memory), an dem jeder Nachrichten hinterlassen konnte wie an einem Schwarzen Brett. Andere wollten einfach basteln.
 
@@ -303,6 +311,8 @@ Am CERN bei Genf erforschen Tausende Menschen aus vielen Ländern die kleinsten 
 Der britische Physiker Tim Berners-Lee legte im März 1989 [einen Vorschlag](https://en.wikipedia.org/wiki/History_of_the_World_Wide_Web) dazu vor. Man solle die Dokumente dort lassen, wo sie sind, und sie durch Verweise verbinden, die man anklicken kann. Sein Vorgesetzter Mike Sendall notierte auf das Papier: „Vage, aber aufregend“. Einen förmlichen Auftrag gab es nicht. Sendall ließ ihn aber einen neuen Rechner bestellen und gewähren.
 
 Ende 1990 lief die erste Fassung. Auf dem Rechner klebte ein Zettel, man möge ihn nicht ausschalten, er sei ein Server. Es gab eine Sprache für Seiten, Adressen für jedes Dokument und ein Programm zum Ansehen und Schreiben. Berners-Lee nannte das Ganze World Wide Web. Seit August 1991 stand es allen offen, die ans Internet angeschlossen waren.
+
+![Schwarzer würfelförmiger Computer mit Bildschirm und Tastatur in einer Ausstellung. Auf dem Gehäuse klebt ein handbeschriebener Zettel.](/bilder/netz-erster-webserver.jpg "Der NeXT-Rechner von Tim Berners-Lee mit dem Zettel, 2005 im Museum des CERN. | Bild: Coolcaesar, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
 
 Internet und Web werden oft gleichgesetzt. Das Internet ist die Straße, auf der Pakete reisen, das Web ist eine Art, diese Straße zu benutzen. E-Mail zum Beispiel ist älter und kommt ohne Web aus.
 

@@ -11,7 +11,7 @@ art: "Längsschnitt"
 von: 1780
 bis: 2026
 region: ["Asien", "Europa", "Amerika"]
-updated: 2026-12-26
+updated: 2026-12-29
 erschienen: 2026-12-26T18:50:00+01:00
 fragen:
   - frage: "Was fand Schopenhauer in den Upanishaden?"
@@ -77,6 +77,8 @@ Auch die Sprache selbst wurde zur Sensation. Als Jones die Verwandtschaft des Sa
 
 Das eigentliche Kennenlernen begann in der Verwaltung. Beamte der Ostindien-Kompanie lernten Sanskrit, um ihre Untertanen nach deren Recht zu regieren. 1785 erschien die erste englische Übersetzung der Bhagavad Gita von Charles Wilkins. William Jones übertrug das Drama „Shakuntala“ des Dichters Kalidasa, das Goethe zu begeisterten Versen bewegte.
 
+![Gedruckte Titelseite: The Bhagvat-Geeta, or Dialogues of Kreeshna and Arjoon, übersetzt von Charles Wilkins, London 1785](/bilder/indien-und-der-westen-gita.jpg "Titelseite der Gita-Übersetzung von Charles Wilkins, London 1785. Unter seinem Namen steht sein Amt: leitender Kaufmann der Ostindien-Kompanie in Bengalen. | Bild: Ms Sarah Welch, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1785_Bhagavad_Gita_translation_English.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
+
 Der Franzose Anquetil-Duperron übersetzte um 1800 eine persische Fassung der Upanishaden, die auf den Prinzen Dara Shikoh zurückging, ins Lateinische. In Deutschland entflammte Friedrich Schlegel mit einer Schrift über die „Sprache und Weisheit der Indier“, 1808. Die Romantiker suchten in Indien die Kindheit der Menschheit, eine Zeit vor der kühlen Vernunft. Deutsche Universitäten wurden zu Zentren der Indologie, und Max Müller gab in Oxford die heiligen Texte des Ostens in vielen Bänden heraus.
 
 So entstand Wissen von großem Wert. Ausgewählt wurde freilich, was alt und geistig erschien. Die Dorfgöttin und der lebendige Ritus galten oft als Verfall einer reinen Lehre.
@@ -88,6 +90,8 @@ Die Schwärmerei brachte manchmal Blüten hervor, die den Gelehrten selbst peinl
 ## Der Trost eines Philosophen
 
 Schopenhauer fand in den Upanishaden und im Buddhismus Verwandtes zu seinem eigenen Denken: Die Welt, wie wir sie sehen, sei Erscheinung; hinter der Vielzahl der Wesen liege eine Einheit; das Leben sei von unstillbarem Verlangen und darum von Leiden bestimmt. Den indischen Ausdruck „Schleier der Maja“ machte er in Europa populär. Er hielt eine Buddhastatue in seiner Wohnung und meinte, seine Lehre hätte ohne Upanishaden, Platon und Kant nicht entstehen können.
+
+![Schwarzweißes Porträt Schopenhauers mit abstehendem weißem Haar und dunklem Rock](/bilder/indien-und-der-westen-schopenhauer.jpg "Arthur Schopenhauer im März 1859 in Frankfurt, etwa anderthalb Jahre vor seinem Tod. Foto von Johann Schäfer. | Bild: Universitätsbibliothek Frankfurt am Main, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arthur_Schopenhauer_by_J_Sch%C3%A4fer,_1859b.jpg), gemeinfrei.")
 
 Er las die Texte aus dritter Hand, vom Sanskrit ins Persische und vom Persischen ins Latein, und er las sie auf seine Weise. Dass viele indische Denker das Ganze eher als Freude denn als blinden Willen begriffen, passte nicht in sein Bild. Über ihn wanderten indische Gedanken zu Richard Wagner, zu Nietzsche, zu Thomas Mann.
 
@@ -108,6 +112,8 @@ Man darf sich fragen, warum gerade die Theosophie und die Vorträge aus Indien d
 ## Ein Mönch in Chicago
 
 Im September 1893 trat auf dem Weltparlament der Religionen in Chicago ein dreißigjähriger Inder in ockerfarbenem Gewand und Turban auf. Swami Vivekananda begann mit den Worten „Schwestern und Brüder Amerikas“, und der Saal erhob sich zum Beifall.
+
+![Vivekananda mit orangefarbenem Turban und rotem Gewand, die Arme verschränkt](/bilder/indien-und-der-westen-vivekananda.jpg "Swami Vivekananda in Chicago, September 1893, Foto von Thomas Harrison. Dieser Abzug ist nachträglich koloriert; die Farben sind also keine Aufnahme. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Swami_Vivekananda_1893_Scanned_Image.jpg), gemeinfrei.")
 
 Er trug eine Fassung des Hinduismus vor, die auf dem Vedanta ruhte: Alle Religionen führen zum selben Ziel, jeder Mensch trägt das Göttliche in sich. Damit drehte er die Richtung um. Nicht der Westen belehrte die Heiden, ein Inder bot dem materialistischen Westen Geist an. Zugleich wollte er von Amerika Technik und Tatkraft für sein verarmtes Land. Die Gegenüberstellung vom geistigen Osten und materiellen Westen, die er so wirkungsvoll vertrat, hat sich bis heute gehalten.
 

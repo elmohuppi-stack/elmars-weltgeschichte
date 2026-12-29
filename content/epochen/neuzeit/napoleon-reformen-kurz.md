@@ -15,7 +15,7 @@ bis: 1810
 zeit: "1800 bis 1810"
 farbe: "gruen"
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Entwurf
@@ -32,6 +32,8 @@ Im Jahr 1800 bekamen vier Juristen den Auftrag, noch einmal anzusetzen. Sie konn
 
 1804 lag der Code civil vor. Ob in der Bretagne oder in der Provence, für Verträge und Erbschaften galt jetzt dasselbe Buch. Das Eigentum war geschützt, auch wenn es aus beschlagnahmtem Kirchenbesitz stammte. Ein rechtmäßiger Vertrag band beide Seiten wie ein Gesetz. Ob beide gleich stark waren, fragte das Gesetz freilich nicht.
 
+![Gedruckte Buchseite mit der Überschrift Code civil des Français, Titre préliminaire, und dem ersten Artikel.](/bilder/napoleon-reformen-code-civil-titel.jpg "Die erste Textseite der Originalausgabe von 1804. Am Rand steht, wann der Abschnitt beschlossen und verkündet wurde, denn das Buch entstand aus einzelnen Gesetzen. | Bild: Imprimerie nationale, Digitalisat aus Gallica, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Code_Civil_1804.png), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de), verkleinert.")
+
 Die Verfasser wollten dabei nicht jeden Fall im Voraus regeln. Einer von ihnen, der Jurist Portalis, hielt das für unerreichbar. Ein Gesetzbuch solle die Richtung vorgeben, die Einzelfälle seien Sache der Gerichte. Vielleicht hat das Buch auch deshalb so lange gehalten.
 
 ## Wo die Gleichheit endete
@@ -39,6 +41,8 @@ Die Verfasser wollten dabei nicht jeden Fall im Voraus regeln. Einer von ihnen, 
 Eine ledige erwachsene Frau konnte Eigentum haben und Verträge schließen. Mit der Hochzeit verlor sie den größten Teil dieser Selbstständigkeit. Sie musste dem Mann folgen, wohin er zog, und brauchte für Rechtsgeschäfte seine Mitwirkung. Ehebruch der Frau reichte dem Mann als Scheidungsgrund. Die Frau konnte sich darauf nur berufen, wenn er die Geliebte in der gemeinsamen Wohnung hielt. Portalis begründete den Vorrang des Mannes ganz offen: Zu zweit müsse eine Stimme den Ausschlag geben. Dabei hatte die Revolutionszeit auch anderes gekannt, Frauen in politischen Klubs und eine Erklärung der Rechte der Frau.
 
 Auch in der Werkstatt standen sich keine Gleichen gegenüber. Seit 1803 brauchte jeder Arbeiter ein Arbeitsbuch. Wer ohne den richtigen Vermerk reiste, galt als Landstreicher. Hatte ein Geselle vom Meister Geld vorgeschossen bekommen und wollte gehen, konnte der Meister das Buch zurückhalten, bis der Vorschuss durch Arbeit getilgt war. Stritten Herr und Arbeiter vor Gericht um den Lohn, galt das Wort des Herrn.
+
+![Aufgeschlagenes französisches Arbeitsbuch mit marmoriertem Einband; auf den gedruckten Seiten steht das Gesetz über das Arbeitsbuch von 1854.](/bilder/napoleon-reformen-arbeitsbuch.jpg "Ein Arbeitsbuch von 1883. Abgedruckt ist darin ein Gesetz von 1854, also nicht mehr die Regel aus Napoleons Zeit. Das Heft als Begleiter des Arbeiters gab es da noch immer. | Bild: Perky, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Image-Livret_d%27ouvrier_%281883%29,_page2.png), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
 
 Die Juden waren seit 1791 gleichberechtigte Bürger. 1808 schuf Napoleon für sie ein Sonderrecht, befristet auf zehn Jahre. Forderungen jüdischer Gläubiger konnten gekürzt oder gestrichen werden, Händler brauchten jedes Jahr eine besondere Erlaubnis. Ausgenommen blieben die Juden im Südwesten um Bordeaux. In den Kolonien schließlich kehrte unter seiner Herrschaft die [Sklaverei](/artikel/napoleon-karibik/) zurück.
 

@@ -14,7 +14,7 @@ bis: 1800
 farbe: "gruen"
 zeit: "Vom 11. bis zum 18. Jahrhundert"
 created: "2026-12-27"
-updated: "2026-12-27"
+updated: "2026-12-29"
 erschienen: 2026-12-27T14:25:08+01:00
 ---
 
@@ -26,11 +26,15 @@ Zwischen Senegal und Angola entstanden seit dem Mittelalter Städte und Königre
 
 Die Antwort beginnt beim Land selbst. Im Regenwald sterben Pferde, Lasten trägt man auf dem Kopf, und die Flüsse sind die Straßen. In der offenen Savanne darüber reitet, wer sich Pferde leisten kann.
 
+![Karte von Westafrika bis zu den Großen Seen mit nummerierten Orten von Kumasi über Ife und Benin bis Mbanza Kongo und Buganda.](/bilder/afrika-wald-savanne-karte.svg "Die Orte der langen Fassung. Die Lagen sind ungefähr. | Eigene Karte; Küsten: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
+
 ## Höfe im Wald und in der Savanne
 
 Land gab es in vielen Gegenden reichlich, Menschen waren knapp. Mächtig war, wer viele um sich sammeln konnte, durch Heirat und Schutz, aber auch durch Raub.
 
 In Ife entstanden zwischen dem 11. und dem 15. Jahrhundert Köpfe aus Metall von großer Ruhe und Feinheit. Europäische Forscher wollten lange nicht glauben, dass Afrikaner sie gemacht hatten. In Benin baute um 1440 der König Ewuare Mauern und dehnte das Reich aus. Seine Gießer arbeiteten allein für den Hof, und die Platten am Palast hielten fest, wer vor wem stand. Weiter nördlich, in der offenen Savanne, herrschte Oyo mit Reitern.
+
+![Metallplatte mit dem Relief eines stehenden Mannes mit hoher Kopfbedeckung, dicken Halsringen und verziertem Hüfttuch.](/bilder/afrika-wald-savanne-benin-platte.jpg "Reliefplatte aus Benin mit einem Kriegsführer, um 1540 bis 1570. | Bild: [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/312302), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 Auch das Essen veränderte sich. Mit den Schiffen kamen Mais und Maniok aus Amerika und ernährten mehr Menschen auf derselben Fläche. Auf den Märkten handelten vielerorts die Frauen. Der Oba galt als heilig und zeigte sich selten. Sein Hof entschied selbst, womit er handelte: Lange Zeit ließ Benin kaum männliche Sklaven ausführen, weil man die Männer selbst brauchte.
 

@@ -140,6 +140,7 @@ export const KULTUREN: Reihe[] = [
     slug: 'indien', titel: 'Indien', leittitel: 'Der vielstimmige Subkontinent',
     zeit: '2600 v. Chr. – heute', von: -2600,
     region: 'Asien',
+    bild: '/bilder/wissen-in-indien-jantar-mantar.jpg', ausschnitt: '50% 35%',
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Was Indien der Welt gegeben hat und wie etwas so Vielfältiges zusammenhält.',
     gruppen: [
@@ -624,6 +625,7 @@ export const UMBRUECHE: Reihe[] = [
   },
   {
     slug: 'computer', titel: 'Geschichte des Computers', leittitel: 'Von der Zahnradmaschine zur denkenden Maschine?',
+    bild: '/bilder/babbage-differenzmaschine-2.jpg', ausschnitt: '50% 45%',
     wirkungTitel: 'Davor und danach',
     text: 'Wie wurde aus einem Rechengerät eine Maschine für alles, wer hat sie gebaut, und was macht sie mit uns?',
     zeit: '1791 bis heute', von: 1791,

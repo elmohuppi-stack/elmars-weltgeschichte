@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 414" width="720" height="414">
+<title>Schema des Perzeptrons mit Lichtzellen, Drehknöpfen und Rückmeldung</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.kopf{fill:#9a3324}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{fill:#fff;font-size:22px;font-weight:700}.art{font-style:italic;fill:#9a3324}.gross{font-size:24px;font-weight:700}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}.linie{stroke:#566068;stroke-width:2.5;fill:none}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.name{fill:#fff}.art{fill:#f0957f}.pfeil,.linie{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="414"/>
+<text x="360" y="34" text-anchor="middle" class="gross">Wie ein Perzeptron lernt</text>
+<rect class="kasten" x="40" y="80" width="130" height="44" rx="6"/>
+<text x="105" y="109" text-anchor="middle">Lichtzelle</text>
+<path class="pfeil" d="M172 102L424 155" marker-end="url(#s)"/>
+<rect class="kopf" x="245" y="103.55" width="64" height="34" rx="6"/>
+<text x="277" y="127.55" text-anchor="middle" class="name">×</text>
+<rect class="kasten" x="40" y="142" width="130" height="44" rx="6"/>
+<text x="105" y="171" text-anchor="middle">Lichtzelle</text>
+<path class="pfeil" d="M172 164L424 173" marker-end="url(#s)"/>
+<rect class="kopf" x="245" y="150.15" width="64" height="34" rx="6"/>
+<text x="277" y="174.15" text-anchor="middle" class="name">×</text>
+<rect class="kasten" x="40" y="204" width="130" height="44" rx="6"/>
+<text x="105" y="233" text-anchor="middle">Lichtzelle</text>
+<path class="pfeil" d="M172 226L424 191" marker-end="url(#s)"/>
+<rect class="kopf" x="245" y="196.75" width="64" height="34" rx="6"/>
+<text x="277" y="220.75" text-anchor="middle" class="name">×</text>
+<rect class="kasten" x="40" y="266" width="130" height="44" rx="6"/>
+<text x="105" y="295" text-anchor="middle">Lichtzelle</text>
+<path class="pfeil" d="M172 288L424 209" marker-end="url(#s)"/>
+<rect class="kopf" x="245" y="243.35" width="64" height="34" rx="6"/>
+<text x="277" y="267.35" text-anchor="middle" class="name">×</text>
+<text x="105" y="338" text-anchor="middle" class="art">400 Stück</text>
+<text x="277" y="338" text-anchor="middle" class="art">Drehknöpfe</text>
+<rect class="kasten" x="428" y="140" width="110" height="82" rx="6"/>
+<text x="483" y="175" text-anchor="middle">alles</text>
+<text x="483" y="199" text-anchor="middle">addieren</text>
+<path class="pfeil" d="M540 181L576 181" marker-end="url(#s)"/>
+<rect class="kasten" x="580" y="140" width="110" height="82" rx="6"/>
+<text x="635" y="175" text-anchor="middle">links oder</text>
+<text x="635" y="199" text-anchor="middle">rechts?</text>
+<path class="linie" d="M635 224V390H277"/>
+<path class="pfeil" d="M277 390V352" marker-end="url(#s)"/>
+<text x="455" y="378" text-anchor="middle" class="art">Fehler? Motoren drehen die Knöpfe nach.</text>
+</svg>

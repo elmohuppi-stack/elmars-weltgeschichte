@@ -20,7 +20,7 @@ region:
 farbe: gruen
 zeit: "1798 bis 1814"
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Entwurf
@@ -45,6 +45,8 @@ Ein Händler in derselben Stadt erlebte etwas anderes. Zwei Franzosen aßen bei 
 
 In Frankreich klopfte der Staat selbst an die Tür. Seit 1798 konnten junge Männer zum Dienst gezwungen werden, und oft entschied das Los. Wer eine niedrige Nummer zog, musste meist fort. Wer eine hohe zog, durfte vielleicht daheim bleiben.
 
+![Kupferstich: In einem Kirchenraum zieht ein junger Mann ein Los aus einem Korb, hinter einem Tisch sitzen Offiziere und Beamte.](/bilder/napoleon-alltag-losziehung-amsterdam.jpg "Losziehung für die Konskription in einer Amsterdamer Kirche im Jahr 1811. Der Stich nach einem Entwurf von Haatje Pieters Oosterhuis entstand erst Jahre später, zwischen 1820 und 1854. | Bild: [Rijksmuseum](https://id.rijksmuseum.nl/200438187), [Gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
+
 Es gab einen Ausweg, wenn man ihn bezahlen konnte. Man stellte einen Ersatzmann. In Avignon kostete er 1810 fast 6.000 Franken, für einen Bauern mehrere Jahreseinkommen. Vor dem Los waren alle gleich, danach nicht mehr.
 
 Viele kamen einfach nicht. Sie versteckten sich in Wäldern und Bergen, während Nachbarn schwiegen und Verwandte Brot brachten. Die Regierung hielt mit den Familien dagegen. Sie verhängte hohe Geldstrafen und legte den Eltern Soldaten ins Haus. Was in Öhningen der Feind tat, wurde hier zum Werkzeug der eigenen Obrigkeit.
@@ -54,6 +56,8 @@ Für wenige öffnete derselbe Krieg eine Leiter. Jean-Roch Coignet, ein junger M
 ## Stroh und Fieber
 
 Auf Gemälden fallen Soldaten vor wehenden Fahnen. In Wirklichkeit blieben Verwundete oft lange liegen. Napoleon wollte während des Kampfes keine Helfer auf dem Feld, die seine Truppen störten. Operiert wurde in Scheunen und Kirchen, auf einem Holztisch und ohne Betäubung. Wer das überstand, wurde oft tagelang auf Bauernkarren über schlechte Straßen gefahren. Gefährlicher als die Kugel war am Ende die Krankheit. Läuse verbreiteten das Fleckfieber, was damals niemand beweisen konnte. Mit den geschlagenen Truppen kam es 1813 nach Mainz und dort in die Häuser der Bürger.
+
+![Zeichnung eines Krankensaals: Verwundete werden von einer Trage ins Bett gehoben und versorgt.](/bilder/napoleon-alltag-lazarett-zix.jpg "„Pansement des Blessés“, das Verbinden der Verwundeten: eine Zeichnung von Benjamin Zix, vom Museum mit Fragezeichen auf 1800 bis 1809 datiert. | Bild: [Wellcome Collection](https://wellcomecollection.org/works/nazuztsw), [Gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 Wie viele Menschen diese Kriege das Leben kosteten, weiß niemand genau. Für die französischen Soldaten reichen die Schätzungen späterer Forscher von rund 580.000 bis gegen eine Million. Bei den Zivilisten wird es noch unsicherer.
 

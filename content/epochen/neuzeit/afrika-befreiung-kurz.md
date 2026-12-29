@@ -14,7 +14,7 @@ bis: 1994
 zeit: "Von 1945 bis 1994"
 farbe: "gruen"
 created: "2026-12-27"
-updated: "2026-12-27"
+updated: "2026-12-29"
 erschienen: 2026-12-27T14:48:30+01:00
 ---
 
@@ -23,6 +23,8 @@ erschienen: 2026-12-27T14:48:30+01:00
 Mitternacht in Accra, 6. März 1957. Die britische Flagge sinkt, eine neue mit schwarzem Stern steigt. Kwame Nkrumah, vor wenigen Jahren noch Häftling, ruft, Ghana sei frei. Fast vierzig Jahre später stehen Südafrikaner stundenlang an, um zum ersten Mal zu wählen. Dazwischen liegen Kriege, Morde und Verhandlungen.
 
 Warum ging es in Ghana anders als in Algerien, im Kongo und in Südafrika?
+
+![Karte Afrikas mit Ländern und dem Jahr ihrer Unabhängigkeit, von Tunesien 1956 bis Südafrika 1994.](/bilder/afrika-befreiung-karte.svg "Die Wege in die Freiheit zogen sich über fast vierzig Jahre. | Eigene Karte; Küsten: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
 
 ## Der Weg nach 1945
 

@@ -15,7 +15,7 @@ region: ["Europa", "Asien", "Welt"]
 farbe: "violett"
 zeit: "Von den Schatzflotten der Ming bis Brüssel heute"
 created: "2026-12-26"
-updated: "2026-12-26"
+updated: "2026-12-29"
 erschienen: 2026-12-26T17:00:00+01:00
 ---
 
@@ -33,9 +33,13 @@ China besaß im fünfzehnten Jahrhundert gewaltige Flotten. Dann stellte der Hof
 
 Auch Frankreich liefert ein Lehrstück. 1685 verbot Ludwig XIV. den Protestanten ihren Glauben. Zehntausende flohen und brachten Handwerk und Kapital in die Niederlande, nach England und Brandenburg. Der Fehler des mächtigsten Königs wurde zum Gewinn seiner Nachbarn.
 
+![Kupferstich eines Prunksaals, in dem ein König unter einem Baldachin sitzt, umgeben von Räten an einem langen Tisch und vielen Höflingen.](/bilder/widerspenstigkeit-widerruf-nantes-1685.jpg "Ludwig XIV. widerruft das Edikt von Nantes, gesehen von dem Niederländer Jan Luyken, also aus einem der Länder, die Flüchtlinge aufnahmen. Saal und Zeremonie sind seine Vorstellung; die Unterschrift nennt den 8. Oktober 1685, unterzeichnet wurde am 18. | Bild: Jan Luyken, Bibliothèque nationale de France (Gallica), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:R%C3%A9vocation_de_l%27%C3%A9dit_de_Nantes_par_Louis_XIV.jpg), gemeinfrei.")
+
 ## Der Preis der Kleinheit
 
 Klein ist nicht von selbst klug. In Warschau konnte bald ein einzelner Abgeordneter den ganzen Reichstag lahmlegen. Das riesige, aber handlungsunfähige Polen-Litauen wurde von seinen Nachbarn zerteilt und verschwand 1795 von der Karte. Freie Einheiten brauchen einen Rahmen für Frieden, Verteidigung und Handel.
+
+![Gemälde einer dicht gedrängten Menge mit Fahnen vor einer Kirche in Warschau; in der Mitte wird ein Mann auf den Schultern getragen, der ein Schriftstück hochhält.](/bilder/widerspenstigkeit-matejko-verfassung-1791.jpg "Der 3. Mai 1791, hundert Jahre später von Jan Matejko gemalt und kräftig überhöht: Sejmmarschall Stanisław Małachowski wird mit der Verfassung getragen, links im roten Mantel geht König Stanisław August zur Kirche. Vier Jahre danach gab es den Staat nicht mehr. | Bild: Jan Matejko, 1891, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Konstytucja_3_Maja.jpg), gemeinfrei.")
 
 Der deutsche Zollverein von 1834 zeigt, wie so ein Rahmen aussehen kann. Die Schlagbäume fielen, die Staaten blieben. Niemand brauchte dafür eine gemeinsame Regierung für alles.
 

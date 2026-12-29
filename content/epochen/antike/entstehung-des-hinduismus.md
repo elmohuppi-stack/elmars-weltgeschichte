@@ -12,7 +12,7 @@ von: -200
 bis: 1200
 region: ["Asien"]
 related: ["buddha-und-ashoka"]
-updated: 2026-12-26
+updated: 2026-12-29
 erschienen: 2026-12-26T16:30:00+01:00
 fragen:
   - frage: "Hat der Hinduismus einen Gründer?"
@@ -98,6 +98,8 @@ Drei Gestalten treten hervor. Vishnu ist der Erhalter. Wenn die Ordnung in der W
 
 Shiva ist schwerer zu fassen. Er sitzt als Asket mit verfilztem Haar in tiefer Versenkung auf einem Berg im Himalaya und ist zugleich Ehemann und Familienvater, mit der Göttin Parvati und dem elefantenköpfigen Sohn Ganesha. Als Herr des Tanzes hält er in der einen Hand die Trommel der Schöpfung, in der anderen die Flamme der Zerstörung. Verehrt wird er oft in einem schlichten aufrechten Stein, dem Linga.
 
+![Bronzefigur des vierarmigen Shiva, der in einem Flammenkranz auf einem kleinen liegenden Wesen tanzt.](/bilder/hinduismus-nataraja.jpg "Shiva als Herr des Tanzes, Bronze aus dem 11. Jahrhundert: Die Trommel steht für das Erschaffen, die Flamme für das Vergehen der Welt. | Bild: [Cleveland Museum of Art](https://clevelandart.org/art/1930.331), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).")
+
 Die dritte ist die Göttin, Devi. Sie erscheint sanft als Lakshmi, die Glück bringt, oder als Sarasvati, die Herrin der Sprache und Musik, und furchtbar als Durga, die auf dem Löwen den Büffeldämon tötet, oder als Kali mit der Kette aus Schädeln. Ein Text aus der Mitte des ersten Jahrtausends, die „Verherrlichung der Göttin“, erklärt sie zur höchsten Macht, ohne die selbst die Götter hilflos sind.
 
 Neben ihnen gibt es unzählige andere. Ganesha ruft man vor jedem Anfang an, den Affen Hanuman, wenn man Kraft braucht. Und Brahma, den Schöpfer, kennt zwar jeder, doch Tempel hat er kaum.
@@ -117,6 +119,8 @@ Der Text ist vielfach gedeutet worden. Gandhi las darin eine Lehre vom selbstlos
 Das zweite große Epos, das Ramayana, ist kürzer und geradliniger. Rama, Thronfolger von Ayodhya, wird durch eine Palastintrige für vierzehn Jahre in den Wald verbannt. Er geht ohne Widerspruch, weil der Vater gebunden ist. Seine Frau Sita folgt ihm. Der Dämonenkönig Ravana entführt sie auf die Insel Lanka. Mit einem Heer von Affen, angeführt vom treuen Hanuman, baut Rama eine Brücke übers Meer, tötet Ravana und kehrt als König heim.
 
 Rama gilt als Muster des gerechten Herrschers, Sita als Muster der treuen Frau. Gerade das macht den Schluss so bitter: Sita muss durch Feuer ihre Reinheit beweisen, und später verstößt Rama sie dennoch, weil das Volk redet. Viele Nacherzählungen, besonders solche von Frauen in Volksliedern, stellen sich auf Sitas Seite.
+
+![Miniatur: Der blauhäutige Rama und Sita sitzen unter einem Baldachin, Affen, ein Bär und gekrönte Männer huldigen ihnen.](/bilder/hinduismus-rama-sita.jpg "Das glückliche Ende: Rama und Sita empfangen nach der Rückkehr die Huldigung ihrer Verbündeten. Malerei aus Nordindien um 1765, viele Jahrhunderte jünger als das Epos. | Bild: [Cleveland Museum of Art](https://clevelandart.org/art/2018.117), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).")
 
 Denn es gibt nicht das eine Ramayana. Neben der Sanskritfassung, die dem Dichter Valmiki zugeschrieben wird, stehen Neudichtungen in Tamil, Hindi, Bengali und vielen weiteren Sprachen, dazu buddhistische und jainistische Fassungen. Der Literaturwissenschaftler A. K. Ramanujan hat sie in einem berühmten Aufsatz gesammelt betrachtet und von dreihundert Ramayanas gesprochen. Jeden Herbst werden die Geschichten aufgeführt und am Fest der Lichter erinnert. Als das Staatsfernsehen sie in den achtziger Jahren als Serie sendete, standen Straßen still.
 
@@ -178,7 +182,11 @@ Besonders anschaulich ist Puri an der Ostküste. Dort verehrt man Jagannath, den
 
 Ohne Heere und ohne Missionskirche wanderten indische Götter übers Meer. Händler segelten mit dem Monsun nach Südostasien, Brahmanen und Mönche folgten. Die Herrscher dort fanden an diesen Gästen, was sie brauchen konnten: eine Schrift, die Sprache Sanskrit für Urkunden, Riten, die einen Häuptling zum Gottkönig erhoben, und die großen Geschichten.
 
+![Karte von Indien und Südostasien mit Besnagar, Ellora, Khajuraho, Benares, Nalanda, Puri, Thanjavur, Angkor Wat, Borobudur, Prambanan und Bali.](/bilder/hinduismus-karte.svg "Orte aus diesem Artikel: Tempel und Lehrstätten in Indien und die Ziele indischer Götter jenseits des Meeres. Borobudur auf Java ist ein buddhistisches Bauwerk. | Bild: Eigene Karte, Küsten: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
+
 In Kambodscha ließ König Suryavarman II. im zwölften Jahrhundert Angkor Wat errichten, für Vishnu, mit fünf Türmen als Weltenberg und langen Reliefs, die Szenen aus Ramayana und Mahabharata zeigen. In Java entstanden die Tempel von Prambanan und der buddhistische Borobudur. Auf Bali lebt eine eigene Form des Hinduismus bis heute. Thailands Könige heißen noch immer Rama, und im muslimischen Indonesien spielt das Schattentheater Geschichten aus den indischen Epen.
+
+![Historische Fotografie: verwitterte Tempeldächer und Türme um einen Innenhof, darunter die Aufschrift Ruines d’Ang-kor.](/bilder/hinduismus-angkor-gsell.jpg "Ein Innenhof der „Großen Pagode“ von Angkor, fotografiert 1866 von Émile Gsell, rund sieben Jahrhunderte nach dem Bau. | Bild: [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/286880), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).")
 
 Früher sprach man von der „Indisierung“, als hätten Inder Kolonien gegründet. Heute betont die Forschung, dass die Menschen Südostasiens auswählten und umformten. Ihre Tempel gleichen keinem in Indien.
 

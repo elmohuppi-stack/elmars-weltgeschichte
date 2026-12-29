@@ -14,7 +14,7 @@ bis: 1900
 zeit: "Vom 7. bis zum Ende des 19. Jahrhunderts"
 farbe: "violett"
 created: "2026-12-27"
-updated: "2026-12-27"
+updated: "2026-12-29"
 erschienen: 2026-12-27T14:48:30+01:00
 ---
 
@@ -27,6 +27,8 @@ Wer handelte mit Menschen, und was machte das aus den Ländern, aus denen sie ka
 ## Drei Wege und ein alter Brauch
 
 Unfreiheit gab es in Afrika wie fast überall auf der Welt schon lange. Gefangene, Verurteilte und Schuldner arbeiteten für andere. Neu wurden die Größe und die Entfernung. Seit dem 7. und 8. Jahrhundert führten Karawanen Menschen durch die Sahara, die meisten von ihnen Frauen. Schiffe brachten Ostafrikaner nach Arabien, an den Persischen Golf und nach Indien. Im Süden des Irak erhoben sich 869 Versklavte, die man Zandsch nannte, und hielten vierzehn Jahre stand. Wie viele diese Wege nahmen, weiß niemand genau. Die Schätzungen gehen in die Millionen.
+
+![Karte mit drei Wegen: durch die Sahara nach Norden, über den Indischen Ozean nach Osten und über den Atlantik nach Amerika.](/bilder/afrika-menschenhandel-karte.svg "Die großen Richtungen, stark vereinfacht. Die Wege durch die Wüste und übers Meer im Osten waren viel zahlreicher. | Eigene Karte; Küsten: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
 
 ## Die Schiffe aus Europa
 
@@ -43,6 +45,8 @@ Auch Menschen, die nie jemanden gefangen hatten, lebten vom Durchzug: die Bäuer
 ## Die Überfahrt und der Widerstand
 
 Die Männer lagen unter Deck angekettet, dicht wie Ladung. Im Durchschnitt starb etwa jeder siebte bis achte. 1781 warf die Mannschaft der „Zong“ mehr als hundert Menschen über Bord, um die Versicherung zu kassieren. Vor Gericht ging es nicht um Mord.
+
+![Stich eines Sklavenschiffs im Längs- und Querschnitt: In mehreren Decks liegen Menschen dicht nebeneinander.](/bilder/afrika-menschenhandel-brookes.jpg "Der Plan des britischen Schiffs „Brookes“ von 1787 war ein Bild der Abschaffungsbewegung. Er zeigt, wie eng Menschen nach den Vorschriften verstaut werden durften. | Bild: [British Library, über Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brookes_slave_ship,_British_Library_(cropped).jpg), gemeinfrei.")
 
 Die Verschleppten wehrten sich. Auf rund jeder zehnten Fahrt kam es zum Aufstand oder zum Ausbruchsversuch. In Afrika bauten Dörfer Palisaden oder zogen in Sümpfe und Berge. In Amerika flohen Menschen und gründeten eigene Siedlungen, und auf Saint-Domingue führte ein Aufstand zum unabhängigen Haiti.
 

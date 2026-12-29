@@ -11,7 +11,7 @@ art: "Epoche & Ereignis"
 von: -600
 bis: -200
 region: ["Asien"]
-updated: 2026-12-26
+updated: 2026-12-29
 erschienen: 2026-12-26T16:10:00+01:00
 fragen:
   - frage: "Was bedeutet Karma?"
@@ -78,6 +78,8 @@ Ashoka berief sich auf eine Lehre, die ein Wanderer zweihundert Jahre zuvor verk
 
 Die Gangesebene um 500 v. Chr. war im Umbruch. Wälder wurden gerodet, Reisfelder dehnten sich aus, und zum ersten Mal seit dem Ende der Induskultur gab es wieder Städte. In Rajagriha, Shravasti, Vaishali oder Benares lebten Handwerker in eigenen Gassen, Händler führten Karawanen, und in den Schatzhäusern lagen gestempelte Silberstücke. Wie es dazu kam, erzählt der erste Teil, [Vom Indus zum Ganges](/artikel/indus-und-veda/).
 
+![Karte der mittleren Gangesebene mit Lumbini, Shravasti, Kushinagar, Vaishali, Sarnath, Benares, Pataliputra, Rajagriha und Bodh Gaya.](/bilder/buddha-karte-ganges.svg "Die Gegend, in der der Buddha nach der Überlieferung lebte und lehrte. Die Flüsse folgen ihrem heutigen Lauf, der damals teils anders war. | Bild: Eigene Karte, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
+
 Die Städte brachten Möglichkeiten und Verluste. Ein Kaufmann konnte reicher werden als ein Krieger und durfte doch nach der Ordnung der Priester nicht mit ihm gleichziehen. Ein Bauer, der in die Stadt zog, verlor den Schutz seiner Verwandtschaft. Krankheiten breiteten sich in dicht bewohnten Gassen schneller aus. Und die Herrschaftsgebiete führten immer größere Kriege, in denen kleine Republiken von Königen verschluckt wurden. Die Heimat des Buddha, eine dieser Gemeinschaften, wurde noch zu seinen Lebzeiten oder kurz danach vernichtet.
 
 In einer solchen Lage verlieren alte Antworten ihre Kraft. Die vedische Religion versprach Söhne, Vieh, Regen und einen guten Platz bei den Ahnen, wenn Priester die teuren Opfer richtig vollzogen. Aber was half das einem Händler, der in einem fremden Ort am Fieber starb? Und was half es, wenn der Tod vielleicht gar nicht das Ende war?
@@ -124,6 +126,8 @@ Die berühmte Erzählung geht so: Der Vater schirmt den Sohn von allem Elend ab.
 
 Er lernte bei Meditationsmeistern und erreichte, was sie lehren konnten, fand es aber ungenügend. Dann versuchte er es mit strengster Askese, aß fast nichts, bis er, wie ein Text sagt, beim Berühren des Bauches die Wirbelsäule fassen konnte. Auch das brachte keine Einsicht. Er nahm wieder Nahrung an, eine Schale Milchreis nach der Überlieferung, und setzte sich in der Nähe von Gaya unter einen Feigenbaum. Dort, heißt es, erwachte er. „Buddha“ ist ein Titel und bedeutet „der Erwachte“.
 
+![Steinfigur eines sitzenden, bis auf die Rippen abgemagerten Asketen ohne Kopf; im Sockel sitzen Mönche um einen predigenden Buddha.](/bilder/buddha-fastend.jpg "Der fastende Buddha, Schiefer aus Gandhara im heutigen Pakistan, 3. bis 5. Jahrhundert, also rund sieben Jahrhunderte oder mehr nach ihm. Der Kopf der Figur fehlt. | Bild: [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/38119), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).")
+
 Die ältesten Berichte zeigen den Lehrer mitten in diesem Treiben, als einen unter vielen. Man fragt ihn, worin er sich von den anderen unterscheide, und er muss sich behaupten. Sie zeigen ihn auch als geschickten Gesprächspartner, der sein Gegenüber dort abholt, wo es steht. Einem Brahmanen, der das Opfer preist, erklärt er, das beste Opfer sei Freigebigkeit ohne Tötung. Einer Gruppe von Stadtleuten, die nicht wissen, welchem der vielen Lehrer sie glauben sollen, rät er, nichts bloß deshalb anzunehmen, weil es überliefert ist oder ein Meister es sagt, sondern zu prüfen, ob es zum Guten führt. Diese Rede an die Kalamas wird im Westen oft als Aufruf zum freien Denken zitiert. Sie setzt freilich voraus, dass die Prüfung am Ende zur Lehre führt.
 
 Das Nirvana, das er als Ziel nannte, hat er selten beschrieben. Das Wort meint das Verlöschen, wie bei einer Flamme, der der Brennstoff ausgeht. Ist das Vernichtung? Die Texte weisen das zurück, ebenso wie die Vorstellung eines ewigen Weiterlebens. Gemeint ist zunächst ein Zustand schon in diesem Leben, in dem Gier, Hass und Verblendung erloschen sind.
@@ -131,6 +135,8 @@ Das Nirvana, das er als Ziel nannte, hat er selten beschrieben. Das Wort meint d
 ## Die erste Rede
 
 In einem Tierpark bei Benares, dem heutigen Sarnath, sprach er zu fünf früheren Gefährten, die ihn als Abtrünnigen empfingen. Er begann mit dem Weg der Mitte: Weder der Genuss noch die Selbstqual führe zum Ziel. Dann nannte er vier Wahrheiten.
+
+![Relief: Der Buddha sitzt zwischen Mönchen und greift nach einem Rad, unter seinem Sitz liegen zwei Hirsche.](/bilder/buddha-erste-predigt.jpg "Die erste Rede im Tierpark: Der Buddha setzt das Rad der Lehre in Bewegung, die Hirsche stehen für den Ort. Relief aus Gandhara, etwa 2. Jahrhundert, mehrere Jahrhunderte nach dem Ereignis. Links neben ihm steht sein Beschützer Vajrapani. | Bild: [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/38118), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).")
 
 Die erste heißt, dass das Leben von „dukkha“ durchzogen ist. Man übersetzt das mit Leiden, gemeint ist aber auch das Ungenügen: Selbst das Schöne befriedigt nicht auf Dauer, weil es vergeht. Die zweite nennt die Ursache, den „Durst“, das Verlangen nach Genuss, nach Dasein und nach Vernichtung. Die dritte sagt, dass dieser Durst erlöschen kann. Dieses Erlöschen ist das Nirvana. Die vierte beschreibt den Weg dorthin in acht Stücken: rechte Einsicht und Absicht, rechte Rede, rechtes Handeln, rechter Lebensunterhalt, rechtes Bemühen, rechte Achtsamkeit und rechte Sammlung.
 
@@ -190,9 +196,13 @@ Man sollte genau lesen. Kalinga wurde nicht zurückgegeben, die Verschleppten ke
 
 Die Inschriften sind das Besondere. Ashoka ließ sie in der Sprache des Volkes einmeißeln, nicht im Sanskrit der Priester, im Nordwesten sogar auf Griechisch und Aramäisch. Beamte sollten sie öffentlich vorlesen. Er schuf Amtsträger, die auf das rechte Verhalten achten sollten, reiste selbst durch das Land und berichtet, er habe entlang der Straßen Bäume pflanzen und Brunnen graben lassen, für Menschen und Tiere Heilstätten eingerichtet.
 
+![Karte Südasiens mit Orten von Ashokas Fels- und Säuleninschriften von Kandahar bis Yerragudi und der Hauptstadt Pataliputra.](/bilder/buddha-karte-ashoka.svg "Eine Auswahl der Orte mit Inschriften Ashokas, dazu die Hauptstadt Pataliputra. Sie reichen von Kandahar bis tief in den Süden. Grenzen sind nicht eingezeichnet, weil sich der genaue Umfang des Reiches nicht belegen lässt. | Bild: Eigene Karte, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
+
 Er schränkte das Schlachten am Hof ein, schützte bestimmte Tiere und gab Gefangenen vor der Hinrichtung drei Tage Aufschub. Die Todesstrafe schaffte er also nicht ab, und auch das Heer blieb. Sein Dhamma war nicht einfach der Buddhismus. Es verlangt Gehorsam gegen Eltern, Freigebigkeit, gute Behandlung von Sklaven und Dienern, Mäßigung in der Rede. In einem Edikt bittet er ausdrücklich, fremde Gemeinschaften nicht herabzusetzen, denn wer das tue, schade auch der eigenen.
 
 Persönlich bekannte er sich als Laienanhänger des Buddha. Er besuchte Lumbini und Bodh Gaya und förderte den Orden. Die Überlieferung in Sri Lanka berichtet, sein Sohn Mahinda habe als Mönch die Lehre auf die Insel gebracht. Ashoka selbst nennt in einem Edikt Gesandte zu griechischen Königen im Westen, bis nach Ägypten und Makedonien. Ob sie dort Spuren hinterließen, weiß man nicht.
+
+![Nahaufnahme einer Steinsäule mit vier eingemeißelten Zeilen in alter Brahmi-Schrift.](/bilder/buddha-lumbini-inschrift.jpg "Ashokas Inschrift auf der Säule von Lumbini, gemeißelt im 3. Jahrhundert v. Chr. Sie hält fest, dass der König selbst hier war, weil der Buddha an diesem Ort geboren sei. Foto von heute. | Bild: [Photo Dharma, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lumbini_-_Pillar_Edict_in_Brahmi_Script,_Lumbini_%289241396121%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), verkleinert.")
 
 War das Überzeugung oder Politik? Beides schließt sich nicht aus. Ein Reich aus vielen Völkern und Sprachen brauchte ein Band, das keiner Gruppe allein gehörte. Die Historikerin Romila Thapar hat diese politische Seite betont, andere lesen die Edikte stärker als persönliches Zeugnis. Entscheiden lässt sich das schwer, weil fast nur Ashokas eigene Stimme erhalten ist.
 

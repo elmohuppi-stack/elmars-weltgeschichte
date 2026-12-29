@@ -20,7 +20,7 @@ bis: 1814
 zeit: "1807 bis 1814"
 farbe: rot
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Entwurf
@@ -43,6 +43,8 @@ Napoleon kam im Herbst selbst, schlug die spanischen Heere und zog vor Madrid. D
 
 Sein Heer lebte gewöhnlich von dem Land, durch das es zog. Auf den kargen Hochflächen ging diese Rechnung nicht auf. Blieb es beisammen, hungerte es. Verteilte es sich, wurde es angreifbar. Kleine Trupps überfielen Kuriere und Nachschubwagen und verschwanden in den Bergen. Das spanische Wort dafür ging um die Welt: Guerrilla, der kleine Krieg. Beide Seiten erschossen Gefangene, verbrannten Häuser oder folterten.
 
+![Radierung: Menschen fliehen aus einem Dorf, vorn zieht eine Frau ein kniendes Kind mit sich, zwei Männer blicken erschrocken zurück.](/bilder/napoleon-spanien-goya-yo-lo-vi.jpg "Das Blatt „Yo lo vi“ aus Goyas Folge, um 1810 entstanden. Was die Fliehenden sehen, zeigt das Bild nicht. | Bild: [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/381372), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 War das ein Volk, das für seine Freiheit aufstand? So wurde es lange erzählt. Der britische Historiker Charles Esdaile widerspricht scharf: Viele hätten aus Armut, Hunger oder Zwang gekämpft, und manche Banden plünderten die eigenen Dörfer. Ronald Fraser und John Tone betonen dagegen, wie breit die kleinen Leute mitmachten. Die Beweggründe wechselten offenbar von Tal zu Tal. Für die Franzosen machte das wenig Unterschied.
 
 ## Eine Verfassung unter Kanonen
@@ -50,6 +52,8 @@ War das ein Volk, das für seine Freiheit aufstand? So wurde es lange erzählt. 
 Fast ganz Andalusien war Anfang 1810 besetzt. Nur die Hafenstadt Cádiz auf ihrer Landzunge hielt stand, von See her versorgt. Während französische Geschütze über die Bucht schossen, trat dort eine Versammlung der Nation zusammen.
 
 Im März 1812 verkündete sie eine Verfassung. Die Souveränität lag nun bei der Nation, die Macht des Königs wurde beschränkt, die politische Presse sollte frei sein. Die Patrioten führten also Krieg gegen Frankreich und übernahmen dabei Gedanken seiner Revolution. Die Freiheit hatte freilich Grenzen: Nur der katholische Glaube war erlaubt, und Menschen afrikanischer Herkunft blieben von den Bürgerrechten weitgehend ausgeschlossen.
+
+![Gestochenes Titelblatt mit spanischer Aufschrift, darüber ein Medaillon mit einer sitzenden Frauengestalt.](/bilder/napoleon-spanien-verfassung-1812.jpg "Titelblatt der Verfassung, gedruckt 1812 in Cádiz in der königlichen Druckerei. Die Inschrift nennt den 19. März 1812 als Tag der Verkündung. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portada_de_la_constituci%C3%B3n_de_c%C3%A1diz-1812.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 ## Der General mit dem Meer im Rücken
 

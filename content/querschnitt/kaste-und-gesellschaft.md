@@ -9,7 +9,7 @@ topics: ["Indien", "Kaste"]
 themen: ["Arbeit & Alltag", "Freiheit & Recht"]
 art: "Längsschnitt"
 region: ["Asien"]
-updated: 2026-12-26
+updated: 2026-12-29
 erschienen: 2026-12-26T16:50:00+01:00
 fragen:
   - frage: "Was ist der Unterschied zwischen Varna und Jati?"
@@ -67,6 +67,8 @@ An der Spitze ging ein 35 Jahre alter Jurist mit Doktortiteln aus New York und L
 
 Der Jurist hieß Bhimrao Ramji Ambedkar. Zwanzig Jahre später schrieb er an führender Stelle die Verfassung eines unabhängigen Indien. Die Verfassung verbot, was in Mahad geschehen war. Und doch ist die Ordnung, gegen die er antrat, nicht verschwunden. Warum?
 
+![Schwarzweißes Porträt Ambedkars mit runder Brille, Anzug und gestreifter Krawatte](/bilder/kaste-und-gesellschaft-ambedkar.jpg "Bhimrao Ramji Ambedkar in späteren Jahren, also lange nach dem Zug von Mahad. Fotograf und Aufnahmejahr sind nicht gesichert. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dr._Bhimrao_Ambedkar.jpg), gemeinfrei.")
+
 ## Ein Name, ein Beruf, ein Platz
 
 Fragt man in einem indischen Dorf, wer jemand sei, bekommt man oft eine Antwort, die mehr sagt als ein Name: ein Töpfer, ein Barbier, ein Wäscher, ein Grundbesitzer. Gemeint ist die Gruppe, in die man geboren wurde. In der Überlieferung bestimmt sie vieles zugleich: welche Arbeit man tut, wen man heiratet, mit wem man isst, von wem man Wasser annimmt, wo im Dorf man wohnt, welchen Brunnen man benutzt und wie man angeredet wird.
@@ -119,7 +121,11 @@ Heute nennen sich viele von ihnen Dalit, „die Zerbrochenen“ oder „Niederge
 
 Die Ordnung wurde immer bestritten. Der Buddha lehrte, nicht die Geburt mache den Edlen. Die Dichter der Bhakti, von denen der dritte Teil erzählt, sangen, Gott frage nicht nach der Kaste. Ravidas, ein Lederarbeiter aus Benares, träumte in einem Lied von einer Stadt ohne Kummer, ohne Steuern und ohne zweite und dritte Klasse. Kabir, ein Weber, verspottete Priester und Mullahs gleichermaßen: Sei das Blut des Brahmanen etwa Milch?
 
+![Miniatur: Mehrere heilige Männer und Musiker sitzen vor einer Hütte unter Bäumen beisammen](/bilder/kaste-und-gesellschaft-heilige.jpg "Eine Versammlung frommer Männer verschiedener Bekenntnisse, gemalt von Mir Kalan Khan um 1770 bis 1775. Das Bild entstand Jahrhunderte nach Kabir und Ravidas und zeigt ein Ideal, keine bestimmte Zusammenkunft. | Bild: [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/456967), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 Die Sikhs richteten in ihren Gotteshäusern die gemeinsame Küche ein, in der alle nebeneinander auf dem Boden sitzen und dasselbe essen. Für eine Gesellschaft, in der schon der Teller eines Niedrigen als beschmutzt galt, war das eine Provokation. Und doch blieben bei der Heirat auch unter Sikhs die alten Grenzen weitgehend bestehen.
+
+![Ein Mann mit dunklem Turban spritzt in einer Großküche den Boden ab, dahinter stehen riesige Kessel über Gasflammen](/bilder/kaste-und-gesellschaft-langar.jpg "Die Küche der Gemeinschaftsspeisung am Goldenen Tempel in Amritsar, 2023. Kochen und Putzen übernehmen Freiwillige. | Bild: Kritzolina, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Guru_Ram_Das_Langar_in_the_golden_temple_complex_in_Amritsar_02.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 Darin liegt ein Muster. Viele Bewegungen erklärten die Gleichheit vor Gott oder in der eigenen Gemeinschaft, ließen aber die Ordnung im Dorf unangetastet. Manche wurden mit der Zeit selbst zu einer weiteren Kaste. Gleichheit im Heiligen und Ungleichheit am Brunnen konnten erstaunlich lange nebeneinander bestehen.
 
@@ -170,6 +176,8 @@ Im Freiheitskampf marschierten Zehntausende Frauen mit, und die Verfassung gab i
 Bhimrao Ambedkar, 1891 geboren, war das vierzehnte Kind eines Soldaten aus der Gemeinschaft der Mahar. In der Schule saß er abseits auf einem Sack, den er selbst mitbrachte. Trinken durfte er nur, wenn jemand ihm Wasser von oben in den Mund goss. Ein Fürst, der Begabte förderte, ermöglichte ihm das Studium im Ausland. Er kam als einer der gebildetsten Männer des Landes zurück und musste erleben, dass Bürodiener ihm die Akten auf den Tisch warfen, um ihn nicht zu berühren.
 
 Er organisierte, gab Zeitungen heraus, führte den Zug zum Teich von Mahad und verbrannte öffentlich das Buch des Manu. Mit Gandhi geriet er in schweren Streit. Gandhi verurteilte die Unberührbarkeit als Sünde, hielt aber lange an der Idee der vier Stände fest und sah die Dalits als Teil der Hindugemeinschaft. Ambedkar wollte für sie eigene politische Vertretung. Als die Briten 1932 getrennte Wählerschaften zusagten, begann Gandhi im Gefängnis ein Fasten. Unter dem Druck, für seinen Tod verantwortlich zu werden, gab Ambedkar nach. Man einigte sich auf reservierte Sitze bei gemeinsamer Wahl.
+
+![Ein gedrucktes Flugblatt in der Sprache Marathi mit Überschrift, zwei Textblöcken und Unterschrift](/bilder/kaste-und-gesellschaft-mahad.jpg "Flugblatt an die Teilnehmer der zweiten Aktion in Mahad im Dezember 1927. Sie sollen Teller, Trinkgefäß, Decke und Essen für drei Tage mitbringen; eigens erwähnt werden Ambedkar, die Anreise mit dem Schiff und ein Abzeichen für die Freiwilligen. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flyer_published_before_Mahad_Satyagraha_in_1927.jpg), gemeinfrei.")
 
 Seine Schrift „Die Vernichtung der Kaste“ zieht den Schluss, wer die Kaste abschaffen wolle, müsse die religiöse Autorität angreifen, die sie heilige. 1956, wenige Wochen vor seinem Tod, trat er in Nagpur mit Hunderttausenden Anhängern zum Buddhismus über. Heute stehen seine Statuen in unzähligen Dörfern, im blauen Anzug, ein Buch unter dem Arm.
 

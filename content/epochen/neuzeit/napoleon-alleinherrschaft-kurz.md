@@ -27,7 +27,7 @@ bis: 1804
 zeit: "1799 bis 1804"
 farbe: ocker
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Entwurf
@@ -48,6 +48,8 @@ Dann kam der Krieg zu Hilfe. Bei Marengo in Italien war die Schlacht im Juni 180
 
 Am Weihnachtsabend 1800 explodierte in Paris eine Bombe, die Bonapartes Kutsche nur knapp verfehlte. Die Täter waren Anhänger des Königs. Bestraft wurden trotzdem zuerst radikale Republikaner: Etwa siebzig wurden ohne Urteil nach Übersee verschifft, fast die Hälfte starb. Gleichzeitig urteilten Sondergerichte ohne Geschworene über die Räuberbanden, die das Land unsicher machten. Die Straßen wurden sicherer, die Rechte schmaler.
 
+![Kolorierter Stich: In einer Pariser Straße steigt eine gewaltige Rauchwolke auf, Menschen, Pferde und Trümmer fliegen durch die Luft.](/bilder/napoleon-alleinherrschaft-hoellenmaschine.jpg "Die Explosion in der Rue Saint-Nicaise auf einem Pariser Bilderbogen aus dem Musée Carnavalet. Das Jahr ist nicht überliefert. Als Händler nennt das Museum Édouard Hocquart, der 1789 geboren wurde; demnach entstand das Blatt wohl erst Jahre nach dem Anschlag. Die durch die Luft wirbelnden Figuren sind eher Schauspiel als Protokoll. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vue_de_l%27explosion_de_la_Machine_infernale,_rue_S.t_Nicaise,_%C3%A0_Paris._G.29722.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 Den tiefsten Riss heilte ein Abkommen mit dem Papst, das Konkordat. Der öffentliche Gottesdienst kehrte zurück, der Staat bezahlte die Priester und wählte die Bischöfe aus. Vor allem verzichtete die Kirche auf ihre Güter, die in der Revolution verkauft worden waren. Wer damals Land erworben hatte, konnte nun beruhigt schlafen. Auch die geflohenen Adligen durften größtenteils heim, aber verkauft blieb verkauft.
 
 ## Auf Lebenszeit
@@ -61,6 +63,8 @@ Jetzt war Bonaparte wirklich beliebt. Er ließ die unbequemsten Abgeordneten, da
 Bald hieß es, nur eine Erbfolge mache Attentate sinnlos. Im Frühjahr 1804 kam der Antrag, die Regierung einem erblichen Kaiser anzuvertrauen. Im Tribunat, einer der Kammern, stimmte nur der frühere Kriegsorganisator Lazare Carnot dagegen. Er fragte, ob man die Freiheit, die ein Mann gerettet habe, nun ausgerechnet diesem Mann opfern solle. Der Senat beschloss das Kaisertum dennoch, und in einer weiteren Abstimmung billigte das Volk, dass die Würde in Napoleons Familie erblich sein sollte. Ausdrücklich abgeschafft wurde die Republik dabei nicht: Laut Verfassung war ihre Regierung nun einem Kaiser anvertraut.
 
 Am 2. Dezember 1804 nahm Napoleon die Krone vom Altar und setzte sie sich selbst auf. Dann schwor er unter anderem, die Gleichheit der Rechte zu achten und die Verkäufe der früheren Kirchen- und Adelsgüter nie rückgängig zu machen. Darin steckt die Antwort. Er verlangte nicht, die Revolution zu widerrufen. Er bot an, ihre wichtigsten Ergebnisse zu behalten und ihre Unruhe loszuwerden: Das gekaufte Land blieb gekauft, die Gleichheit vor dem Gesetz blieb bestehen. Der Preis dafür war das Recht, mitzureden, zu streiten und eine Regierung wieder loszuwerden.
+
+![Gemälde: In Notre-Dame hält Napoleon mit beiden Händen eine Krone über die kniende Joséphine; hinter ihm sitzt der Papst.](/bilder/napoleon-alleinherrschaft-kroenung-david.jpg "Jacques-Louis David arbeitete von 1805 bis 1807 an seinem Krönungsbild. Er zeigt nicht, wie sich Napoleon selbst krönt, sondern den Augenblick danach, die Krönung Joséphines. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jacques-Louis_David,_The_Coronation_of_Napoleon_edit.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 War das eine Militärdiktatur? Darüber wird gestritten. Jean Tulard verneint es, weil vor allem Zivilisten regierten. Howard Brown erinnert an die Gewalt der Truppen und Sondergerichte. Isser Woloch zeigt, wie bereitwillig frühere Revolutionäre mitmachten. Bei Staëls Gästen hatte schon bloßes Rechnen genügt, damit sie fernblieben.
 

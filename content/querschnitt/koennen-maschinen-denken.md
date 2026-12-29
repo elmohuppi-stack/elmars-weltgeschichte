@@ -15,7 +15,7 @@ region: ["Europa", "Amerika", "Asien", "Afrika"]
 farbe: "ocker"
 related: ["babbage-und-lovelace", "pc-netz-telefon", "transistor-und-chip", "was-diesmal-anders-ist", "geschichte-der-arbeit"]
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 erschienen: 2026-12-28T17:22:19+01:00
 fragen:
   - frage: "Was ist der Turing-Test?"
@@ -118,6 +118,8 @@ Manchester, 1950. Der Mathematiker Alan Turing arbeitet an der Universität, an 
 
 Gleich darauf legt er die Frage beiseite. Was heißt „denken“, was heißt „Maschine“? Darüber könne man ewig streiten. Turing ersetzt sie durch ein Spiel, das man heute Turing-Test nennt. Ein Mensch sitzt allein in einem Zimmer und stellt schriftliche Fragen. In einem anderen Raum antworten ein Mensch und eine Maschine, beide ebenfalls schriftlich. Der Fragende soll herausfinden, wer wer ist. Wenn ihm das nicht besser gelingt als durch Raten, was fehlt der Maschine dann noch?
 
+![Schema: ein fragender Mensch oben, unten in getrennten Räumen ein antwortender Mensch und eine antwortende Maschine. Pfeile zeigen schriftliche Fragen und Antworten.](/bilder/ki-nachahmungsspiel.svg "Der Fragende sieht und hört niemanden. Er hat nur die geschriebenen Antworten. | Eigenes Schema. Nach A. M. Turing, [Computing Machinery and Intelligence](https://doi.org/10.1093/mind/LIX.236.433), 1950.")
+
 Turing malt aus, wie das klingen könnte. Auf die Bitte um ein Gedicht antwortet das Gegenüber, darin sei es nie gut gewesen. Auf eine Rechenaufgabe hin lässt es sich Zeit und nennt dann ein Ergebnis, das falsch ist. Eine Maschine, die für einen Menschen gelten will, muss auch Fehler machen können.
 
 Er nahm sich dann neun Einwände vor. Manche erledigte er mit Spott, etwa den, die Folgen wären zu schrecklich, also hoffe man lieber, dass es nicht gehe. Den Theologen, für die nur eine unsterbliche Seele denken konnte, antwortete er in ihrer Sprache. Wer solche Maschinen baue, maße sich so wenig an wie jemand, der Kinder zeuge. In beiden Fällen stelle man nur Wohnungen für Seelen bereit, die Gott erschaffe.
@@ -182,6 +184,8 @@ Das klingt nach wenig. Die New York Times schrieb trotzdem, die Marine habe [den
 
 Rosenblatt baute an der Cornell-Universität auch ein Gerät dazu, das Perzeptron. Vierhundert Lichtzellen bildeten ein grobes Auge. Dahinter lag ein Gewirr von Kabeln. Die Einstellungen waren echte Drehknöpfe, und beim Lernen drehten kleine Motoren daran. Man konnte der Maschine beim Lernen zusehen und zuhören.
 
+![Schema: Signale von Lichtzellen laufen über Drehknöpfe zu einer Stelle, die alles addiert und zwischen links und rechts entscheidet. Bei Fehlern werden die Knöpfe nachgestellt.](/bilder/ki-perzeptron.svg "Stark vereinfacht: Gelernt wird, indem sich verstellt, wie stark jedes Signal zählt. | Eigenes Schema. Prinzip nach [Wikipedia: Perceptron](https://en.wikipedia.org/wiki/Perceptron).")
+
 Rosenblatts große Worte über das Perzeptron verärgerten einen Teil des jungen Fachs. Marvin Minsky hatte dieselbe Schule besucht wie er. 1969 veröffentlichte er mit Seymour Papert ein Buch, das nichts als [die Grenzen der Perzeptrons](https://en.wikipedia.org/wiki/Perceptrons_(book)) behandelte. Mathematisch sauber zeigten sie, was ein Netz mit nur einer lernenden Schicht nicht kann. Es kann zum Beispiel nicht lernen, ob genau eines von zwei Lämpchen brennt oder nicht.
 
 Mit mehreren Schichten ließe sich das lösen, das war auch damals bekannt. Nur wusste niemand recht, wie man solche Netze trainiert. Lange erzählte man, dieses Buch habe die neuronalen Netze umgebracht. Andere Beteiligte wiesen darauf hin, dass das Geld ohnehin schon zu den Regelschreibern floss. Wie viel Anteil das Buch hatte, ist umstritten.
@@ -242,6 +246,8 @@ Er verlangte die Protokolle der Maschine. IBM lehnte ab und veröffentlichte sie
 
 Schach hatte jahrhundertelang als Gipfel des Verstandes gegolten. Turing selbst hatte ein Schachprogramm entworfen und es mangels Rechner mit Papier und Bleistift ausgeführt. Nun war der Gipfel erobert, und der Ausblick enttäuschte. Deep Blue prüfte zweihundert Millionen Stellungen in der Sekunde. Es konnte keinen Bauern anfassen, wusste nicht, dass es spielte, und beherrschte kein zweites Spiel.
 
+![Hoher schwarzer Rechnerschrank mit der Aufschrift IBM in einer Ausstellung.](/bilder/ki-deep-blue.jpg "Ein IBM-Rechnerschrank von der Art, aus der Deep Blue bestand, ausgestellt im Computer History Museum in Kalifornien, fotografiert 2007. | Bild: James the photographer, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Deep_Blue.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.de).")
+
 Das wiederholte sich so oft, dass Forscher einen Seufzer daraus machten. Sobald eine Maschine etwas kann, gilt es nicht mehr als Intelligenz. Umgekehrt stellte sich heraus, dass gerade das Leichte schwer ist. Eine Partie Schach gewinnen, das ging. Eine Tasse aus einem vollen Spülbecken fischen, wie es jede Dreijährige kann, ging nicht. Man nennt das Moravecs Paradox, nach dem Robotiker Hans Moravec. Seine Erklärung: Greifen und Sehen hat die Natur in Hunderten Millionen Jahren geübt. Das Rechnen ist jung, deshalb merken wir die Anstrengung.
 
 ## Die Außenseiter
@@ -279,6 +285,8 @@ Ada Lovelace hatte geschrieben, die Maschine könne nichts hervorbringen, was wi
 ## Das nächste Wort
 
 2017 beschrieben acht Forscher bei Google eine neue Bauart von Netzen für das Übersetzen. Den Titel lehnten sie an ein Lied der Beatles an: [Aufmerksamkeit ist alles, was man braucht](https://en.wikipedia.org/wiki/Attention_Is_All_You_Need). Ältere Netze lasen einen Satz Wort für Wort und hatten den Anfang oft vergessen, wenn sie am Ende waren. Das neue betrachtete alle Wörter zugleich und lernte, welche einander angehen. In „Die Bank war geschlossen, weil sie renoviert wurde“ gehört das „sie“ zur Bank. Der Name der Bauart: Transformer.
+
+![Der Satz Die Bank war geschlossen, weil sie renoviert wurde, in einzelne Wörter zerlegt. Ein Bogen verbindet das Wort sie mit dem Wort Bank.](/bilder/ki-aufmerksamkeit.svg "Das Beispiel aus dem Text: Das Netz muss lernen, welches Wort mit welchem zusammenhängt. | Eigenes Schema nach Vaswani und andere, [Attention Is All You Need](https://arxiv.org/abs/1706.03762), 2017.")
 
 Sie hatte einen praktischen Vorzug. Weil das Netz nicht der Reihe nach las, ließ sich die Arbeit auf Tausende Grafikchips verteilen. Man konnte es also mit so viel Text füttern wie kein Netz zuvor.
 

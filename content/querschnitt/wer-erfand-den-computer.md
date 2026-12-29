@@ -15,7 +15,7 @@ region: ["Europa", "Amerika"]
 farbe: "ocker"
 related: ["babbage-und-lovelace", "geschichte-des-rechnens", "das-kurze-20-jahrhundert-1914-1991", "geschichte-der-arbeit"]
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 erschienen: 2026-12-28T17:26:19+01:00
 fragen:
   - frage: "Wer hat den Computer erfunden?"
@@ -156,6 +156,8 @@ Turing begann bei dem Menschen mit Papier und Bleistift. Was tut jemand, der rec
 
 Nun ersetzte er den Menschen durch ein gedachtes Gerät. Es besitzt ein Papierband, das in Felder eingeteilt und nach Bedarf beliebig lang ist. Es liest immer ein Feld. Je nachdem, welches Zeichen dort steht und in welchem inneren Zustand es sich befindet, schreibt es ein neues Zeichen, geht einen Schritt nach links oder rechts und wechselt den Zustand. Eine kleine Tabelle legt fest, was in jedem Fall zu tun ist.
 
+![Schema: ein in Felder geteiltes Band mit drei Strichen, darüber ein Lese- und Schreibkopf im Zustand A, darunter eine Tabelle mit zwei Regeln.](/bilder/computer-turingmaschine.svg "Ein kleines Beispiel: Zwei Zeilen Tabelle genügen, um an eine Reihe von Strichen einen weiteren anzuhängen. | Eigenes Schema. Prinzip nach der [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/turing-machine/).")
+
 Das wirkt beinahe lächerlich schlicht. Doch man kann mit solchen Tabellen addieren, multiplizieren, Primzahlen suchen und jede Rechnung nachbilden, für die jemand klare Regeln angeben kann. Zumindest ist bis heute kein Gegenbeispiel gefunden worden. Beweisen lässt sich die Behauptung nicht, denn sie verbindet einen mathematischen Begriff mit einer alltäglichen Vorstellung vom Rechnen. Sie heißt [Church-Turing-These](https://plato.stanford.edu/entries/church-turing/) und nicht Satz.
 
 ### Eine Maschine für alle anderen
@@ -238,6 +240,8 @@ Eine wichtige Fähigkeit fehlte. Die Z3 kannte keinen Befehl der Art „Wenn das
 
 Eine Rolle im Krieg spielte die Z3 kaum. Am 21. Dezember 1943 wurde sie bei einem Bombenangriff zerstört. Was heute im Deutschen Museum in München steht, ließ Zuse Anfang der sechziger Jahre nachbauen.
 
+![Museumsraum mit hohen Schränken voller Relais und einem Pult mit Tastatur und Lampenfeld.](/bilder/computer-z3-nachbau.jpg "Der Nachbau der Z3 im Deutschen Museum in München, fotografiert 2006. | Bild: Venusianer, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Z3_Deutsches_Museum.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
+
 ## Zuse und die Gleitbomben
 
 In vielen Erzählungen ist Zuse der einsame Bastler, dem das Regime nicht zuhörte. Er selbst klagte später, die Rechenmaschinen seien damals ein Stiefkind geblieben. In seinen Erinnerungen steht allerdings mehr als diese Klage. Nur zu oft sei der Erfinder [„der faustische Idealist, der die Welt verbessern möchte, aber an den harten Realitäten scheitert. Will er seine Ideen durchsetzen, muß er sich mit Mächten einlassen, deren Realitätssinn schärfer und ausgeprägter ist.“](https://de.wikipedia.org/wiki/Konrad_Zuse) Als solche Mächte nannte er vor allem Militärs und Manager.
@@ -300,6 +304,8 @@ Sie prüfte allerdings auf eine besondere Weise. Die Bombe suchte Widersprüche.
 
 Gebaut hat sie Harold Keen, ein Ingenieur der British Tabulating Machine Company, die sonst Lochkartenmaschinen herstellte. Die erste kam im März 1940 und hieß „Victory“. Sie war noch zu langsam. Der Mathematiker Gordon Welchman fand eine zusätzliche Verschaltung, das Diagonalbrett, mit der eine Annahme viel mehr Folgen nach sich zog. Falsche Einstellungen flogen nun rasch auf. Ab August 1940 lief die verbesserte Bombe, und mit den ersten Außenstellen wuchs ihre Zahl auf [zwei bis drei Dutzend](https://en.wikipedia.org/wiki/Bombe). Mit der polnischen Bomba teilte sie den Zweck und fast den Namen, im Innern arbeitete sie anders.
 
+![Geöffnete große Maschine mit Reihen von Bauteilen und vielen roten Kabeln, davor ein Schild Bombe Rebuild Project.](/bilder/computer-bombe-nachbau.jpg "Eine nachgebaute Bombe in Bletchley Park mit offen liegender Verdrahtung. Freiwillige haben sie viele Jahrzehnte nach dem Krieg nach alten Zeichnungen gebaut. | Bild: Tom Yates, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bombe-rebuild.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
+
 Nach dem Durchlauf blieb Handarbeit genug. Jeder Halt der Maschine musste auf einer nachgebauten Enigma geprüft werden, denn auch falsche Einstellungen konnten zufällig ohne Widerspruch sein. Erst wenn dort lesbares Deutsch erschien, war der Schlüssel des Tages gefunden, für ein Funknetz unter vielen. Um Mitternacht wechselte er, und die Suche begann von vorn.
 
 Ein Computer war die Bombe nicht. Sie konnte weder addieren noch einem Programm folgen. Sie tat eines, und das sehr schnell. Trotzdem steht sie in vielen Filmen und Büchern als Turings Computer.
@@ -330,6 +336,8 @@ In Bletchley hielt man das für aussichtslos. Röhren brannten durch wie Glühbi
 
 Im Januar 1944 wurde die Maschine geliefert. Sie hatte etwa 1.600 Röhren, las 5.000 Zeichen in der Sekunde und füllte einen Raum. Die Wrens tauften sie Colossus. Anfang Februar half sie bei der ersten Meldung. Das Nachfolgemodell mit 2.400 Röhren lief am 1. Juni 1944, fünf Tage vor der Landung in der Normandie. Als der Krieg endete, waren zehn in Betrieb.
 
+![Schwarzweißfoto: Zwei Frauen bedienen eine raumhohe Maschine mit Schaltfeldern, rechts läuft ein Lochstreifen über Rollen.](/bilder/computer-colossus-1943.jpg "Dorothy Du Boisson und Elsie Booker an einem Colossus Mark 2, dem Nachfolgemodell. | Bild: The National Archives (Vereinigtes Königreich), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colossus.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
+
 Der Colossus war elektronisch, und man konnte ihn mit Schaltern und Steckern auf verschiedene Prüfungen einstellen. Zum allgemeinen Rechnen taugte er nicht. Er zählte und verglich, um eine einzige Maschine zu besiegen. Mit der Enigma hatte er nichts zu tun, auch wenn beides oft [verwechselt wird](https://en.wikipedia.org/wiki/Colossus_computer).
 
 ## Harvard: Eine Maschine, zwei Väter
@@ -357,6 +365,8 @@ Die schwierigste Aufgabe fiel einem 24-Jährigen zu. Presper Eckert war der leit
 Beinahe alles wurde vervielfacht statt vereinfacht. Zwanzig Rechenwerke konnten je eine zehnstellige Zahl festhalten, und mehr Zahlen passten in den schnellen Teil der Maschine nicht hinein. Jede Ziffer wurde in einem Ring aus zehn Schaltungen gezählt, so wie eine Kilometeranzeige sie weiterdreht. Eleganter wäre das Rechnen mit Nullen und Einsen gewesen. Aber die Armee wollte ein Ergebnis, und zwar noch in diesem Krieg.
 
 Fertig wurde der ENIAC trotzdem zu spät. Der Krieg, für den er Schusstafeln rechnen sollte, war vorbei. Seine erste große Aufgabe im Dezember 1945 kam aus Los Alamos und [betraf die Wasserstoffbombe](https://www.aps.org/apsnews/2022/11/eniac-first-top-secret-program). Davon erfuhr die Öffentlichkeit nichts, als sie am 15. Februar 1946 zur Vorführung geladen wurde. Vor den Augen der Presse berechnete die Maschine eine Geschossbahn schneller, als das Geschoss geflogen wäre. 5.000 Additionen schaffte sie in der Sekunde. Der Mark I kam auf drei.
+
+![Schwarzweißfoto eines langen Saals voller Schaltschränke. Vorn stellt ein Soldat Schalter an einer fahrbaren Tafel ein.](/bilder/computer-eniac-funktionstafel.jpg "Der ENIAC in der Moore School in Philadelphia. Vorn stellt Corporal Irwin Goldstein die Schalter einer Funktionstafel ein. | Bild: U.S. Army, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Classic_shot_of_the_ENIAC.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 Die Zeitungen schrieben vom Riesengehirn. Wer das Programm der Vorführung geschrieben hatte, schrieben sie nicht. Es waren zwei junge Frauen, Betty Jean Jennings und Betty Snyder. Sechs ehemalige Rechnerinnen hatten gelernt, den ENIAC zu programmieren, und sie hatten es sich aus Schaltplänen selbst beigebracht, weil es kein Handbuch gab.
 

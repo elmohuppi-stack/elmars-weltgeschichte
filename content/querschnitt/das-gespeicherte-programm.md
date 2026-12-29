@@ -15,7 +15,7 @@ region: ["Amerika", "Europa"]
 farbe: "ocker"
 related: ["wer-erfand-den-computer", "babbage-und-lovelace", "geschichte-des-rechnens", "geschichte-der-arbeit", "leben-im-plan"]
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 erschienen: 2026-12-28T17:25:19+01:00
 fragen:
   - frage: "Was bedeutet es, ein Programm zu speichern?"
@@ -142,6 +142,8 @@ Weil die sechs die Maschine von innen kannten, wurden sie zu ihren besten Diagno
 
 Im Februar 1946 führte die Armee den ENIAC der Öffentlichkeit vor, mit einem Programm von Snyder und Jennings. Als Urheber traten aber Herman Goldstine und seine Frau Adele auf, die selbst Mathematikerin war und das technische Handbuch der Maschine schrieb. Zur Feier in der Universität und zum Festessen danach wurde keine der sechs eingeladen.
 
+![Schwarzweißfoto: Eine Frau mit Papieren in der Hand stellt Schalter an einer Tafel ein, hinten arbeitet ein Mann an einer Wand voller Kabel.](/bilder/computer-eniac-programmieren.jpg "Betty Snyder (vorn) und Glen Beck programmieren den ENIAC, um 1947, nach dem Umzug der Maschine ins Ballistic Research Laboratory der Armee. | Bild: U.S. Army, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
+
 Auf den Pressefotos sind sie zu sehen, meist ohne Namen. Vierzig Jahre später fragte eine Studentin namens Kathy Kleiman, wer die Frauen auf den Bildern seien. Man sagte ihr, wie sie berichtet, es seien wohl [Modelle, die man zur Verschönerung neben die Maschine gestellt habe](https://www.ted.com/ideas/how-i-discovered-six-pioneering-women-who-helped-create-modern-computers-and-why-we-should-never-forget-them/). Kleiman glaubte das nicht, suchte die Frauen und zeichnete ihre Erinnerungen auf. Heute tragen [drei Großrechner der amerikanischen Armee](https://en.wikipedia.org/wiki/ENIAC) die Namen Jean, Kay und Betty.
 
 Der ENIAC hatte aber eine Schwäche, die auch das beste Team nicht beheben konnte. Das Programm steckte in den Kabeln. Solange das so blieb, war jede Aufgabe eine Baustelle.
@@ -176,6 +178,8 @@ Lochstreifen, wie Zuse und Aiken sie verwendeten, waren schon solche Noten. Das 
 
 Dazu muss man Befehle als Zahlen schreiben. Nehmen wir an, die Eins bedeute „hole“, die Zwei „addiere“ und die Drei „lege ab“. Dann bedeutet eine Zwei, gefolgt von einer Siebzehn: Addiere, was in Speicherzelle siebzehn steht. Schreibt man beides ohne Lücke hintereinander, steht da die Zahl zweihundertsiebzehn. Genau so sieht der Befehl für die Maschine aus. Erst die Stelle im Ablauf entscheidet, ob sie als Befehl gelesen oder als Zahl verrechnet wird.
 
+![Schema eines Speichers: In den Zellen 1 bis 3 stehen Befehle als Zahlen, in den Zellen 16 bis 18 die Werte 5, 8 und das Ergebnis 13.](/bilder/computer-gespeichertes-programm.svg "Das Beispiel aus dem Text, zu einem kleinen Programm ergänzt: holen, addieren, ablegen. Die Zahlencodes sind erfunden. | Eigenes Schema.")
+
 Daraus folgen drei Dinge. Das erste ist Bequemlichkeit: Ein neues Programm lässt sich laden wie ein Stapel Daten, in Minuten statt in Tagen. Das zweite ist Beweglichkeit. Die Maschine kann an jede Stelle des Programms springen, Schleifen beliebig oft durchlaufen und je nach Ergebnis einen anderen Weg nehmen.
 
 Das dritte wirkte am längsten nach. Wenn Befehle Zahlen sind, kann ein Programm andere Programme lesen, verändern oder herstellen. Ein Computer kann also helfen, sich selbst zu programmieren. Jede App auf einem Telefon beruht darauf. Sie kommt als Datei an, wird wie ein Bild oder ein Lied gespeichert und dann plötzlich ausgeführt.
@@ -193,6 +197,8 @@ Gelöst wurde das Problem an einem Ort, an dem man es nicht unbedingt vermutet h
 Trifft der Elektronenstrahl auf den Schirm, hinterlässt er dort für einen Sekundenbruchteil einen winzigen geladenen Fleck. Punkt oder Strich, das ergibt Null oder Eins. Der Fleck verblasst allerdings sofort. Williams' Trick bestand darin, ihn rechtzeitig zu lesen und neu zu schreiben, immer wieder, viele Male in der Sekunde. Im Herbst 1947 behielt eine Röhre 2.048 Nullen und Einsen über Stunden.
 
 Um zu prüfen, ob der Speicher auch unter Arbeit hielt, bauten die drei einen möglichst kleinen Rechner darum herum. Sie nannten ihn später „Baby“. Er füllte dennoch einen Raum. Addieren konnte er nicht, er zog nur ab, denn damit lässt sich eine Addition nachbilden.
+
+![Metallgestelle voller Röhren und Drähte, in der Mitte ein runder Bildschirm.](/bilder/computer-manchester-baby.jpg "Nachbau des „Baby“ im Museum of Science and Industry in Manchester, fotografiert 2009. In der Mitte die Bildröhre, auf der man den Speicherinhalt ablesen konnte. | Bild: Parrot of Doom, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SSEM_Manchester_museum_close_up.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
 
 Am [21. Juni 1948](https://www.manchester.ac.uk/about/news/how-a-70-year-old-baby-changed-the-face-of-modern-computing/) lief ein Programm mit siebzehn Befehlen. Kilburn hatte es geschrieben. Gesucht war der größte Teiler einer sechsstelligen Zahl, sie selbst ausgenommen, und zwar auf die dümmste denkbare Weise: Die Maschine probierte alle kleineren Zahlen nacheinander durch. Nach zweiundfünfzig Minuten und rund dreieinhalb Millionen Schritten stand die richtige Antwort auf dem Schirm.
 
@@ -252,6 +258,8 @@ Warum gerade diese Firma? Dafür muss man weit hinter das gespeicherte Programm 
 
 Er ließ jeden Einwohner auf eine Karte aus Pappe übertragen. Ein Loch an einer bestimmten Stelle bedeutete „verheiratet“, ein anderes „in Deutschland geboren“. Senkte man Metallstifte auf die Karte, gingen sie nur dort hindurch, wo ein Loch war. Darunter tauchten sie in Quecksilber und schlossen einen Stromkreis. Ein Zeiger rückte um eins weiter. Die Zählung von 1890 wurde damit [um Jahre schneller fertig](https://en.wikipedia.org/wiki/Herman_Hollerith).
 
+![Holzpult mit einer Wand aus runden Zählwerken, daneben ein Sortierkasten mit Klappen.](/bilder/computer-hollerith.jpg "Nachbau einer frühen Tabelliermaschine von Hollerith mit Zählwerken und Sortierkasten im Computer History Museum in Kalifornien. | Bild: Adam Schuster, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HollerithMachine.CHM.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.de), verkleinert.")
+
 Holleriths Maschinen wanderten nach Kanada, Österreich, Russland und in die Buchhaltungen der Eisenbahnen. Aus seiner Firma wurde nach einer Fusion und einer Umbenennung 1924 die International Business Machines Corporation, kurz IBM. An ihrer Spitze stand Thomas J. Watson, ein ehemaliger Verkäufer von Registrierkassen, der seinen Leuten dunkle Anzüge und Firmenlieder verordnete.
 
 Watson verkaufte die Maschinen nicht, er vermietete sie. Das klingt nach einer Nebensache, war aber der Kern des Geschäfts. Der Kunde zahlte jeden Monat, und er brauchte Karten, Millionen davon, natürlich von IBM. Ein Techniker kam regelmäßig ins Haus. Wer einmal seine Lohnbuchhaltung auf Karten umgestellt hatte, wechselte den Anbieter nicht mehr. Man könnte sagen: IBM verkaufte eine Gewohnheit.
@@ -289,6 +297,8 @@ Der Kern der Sache hängt nicht an diesem Streit. Die Maschine war bei der Verfo
 ## Grace Hopper und die Programme, die Programme schreiben
 
 Nach dem Krieg stand die Mathematikerin Grace Hopper vor der Frage, was aus ihr werden sollte. Sie hatte ihr College verlassen, um zur Marine zu gehen, obwohl sie als zu alt und nach den Tabellen des Militärarztes als zu leicht galt. In Harvard hatte sie die [Mark I](/artikel/wer-erfand-den-computer/) programmiert und deren Handbuch geschrieben. 1949 ging sie zu Eckert und Mauchly nach Philadelphia, in eine Firma, die kurz vor der Pleite stand.
+
+![Ältere Frau mit Brille in dunkler Marineuniform und Mütze mit verschränkten Armen vor der Flagge der USA.](/bilder/computer-grace-hopper.jpg "Grace Hopper als Commodore der US-Marine, 1984, rund drei Jahrzehnte nach ihren ersten Übersetzerprogrammen. | Bild: James S. Davis, US Navy, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_%28covered%29.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 Dort störte sie etwas, das alle anderen für normal hielten. Wer programmierte, schrieb Zahlenkolonnen. Brauchte man eine Wurzel oder einen Sinus, blätterte man in einem Heft, in dem ein Kollege seine Lösung notiert hatte, und schrieb sie ab. Dabei verschrieb man sich. Und weil das Stück an einer anderen Stelle im Speicher landete, musste man auch noch alle Adressen von Hand umrechnen.
 

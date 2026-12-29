@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 436" width="720" height="436">
+<title>Aufbau des Turing-Tests mit Fragendem, Mensch und Maschine</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.kopf{fill:#9a3324}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{fill:#fff;font-size:22px;font-weight:700}.art{font-style:italic;fill:#9a3324}.gross{font-size:24px;font-weight:700}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}.linie{stroke:#566068;stroke-width:2.5;fill:none}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.name{fill:#fff}.art{fill:#f0957f}.pfeil,.linie{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="436"/>
+<text x="360" y="34" text-anchor="middle" class="gross">Turings Nachahmungsspiel</text>
+<rect class="kasten" x="240" y="60" width="240" height="70" rx="6"/>
+<text x="360" y="89" text-anchor="middle">Fragender Mensch</text>
+<text x="360" y="113" text-anchor="middle">allein in einem Zimmer</text>
+<rect class="kasten" x="60" y="250" width="240" height="70" rx="6"/>
+<text x="180" y="279" text-anchor="middle">Antwortender A</text>
+<text x="180" y="303" text-anchor="middle">Mensch</text>
+<rect class="kasten" x="420" y="250" width="240" height="70" rx="6"/>
+<text x="540" y="279" text-anchor="middle">Antwortender B</text>
+<text x="540" y="303" text-anchor="middle">Maschine</text>
+<path class="pfeil" d="M290 132L185 246" marker-end="url(#s)"/>
+<path class="pfeil" d="M205 250L305 134" marker-end="url(#s)"/>
+<path class="pfeil" d="M430 132L535 246" marker-end="url(#s)"/>
+<path class="pfeil" d="M515 250L415 134" marker-end="url(#s)"/>
+<text x="360" y="190" text-anchor="middle">nur schriftlich</text>
+<path class="linie" d="M360 215L360 340"/>
+<text x="360" y="370" text-anchor="middle" class="art">getrennte Räume</text>
+<text x="360" y="412" text-anchor="middle" class="gross">Wer von beiden ist die Maschine?</text>
+</svg>

@@ -14,7 +14,7 @@ bis: 2026
 zeit: "Vom Jahr 2000 bis heute"
 farbe: "gruen"
 created: "2026-12-27"
-updated: "2026-12-27"
+updated: "2026-12-29"
 erschienen: 2026-12-27T14:48:30+01:00
 ---
 
@@ -23,6 +23,8 @@ erschienen: 2026-12-27T14:48:30+01:00
 Nairobi: Eine Kundin tippt ein paar Zahlen ins Telefon, das Gerät der Marktfrau vibriert, die Ware ist bezahlt. Den Dienst M-Pesa gibt es seit 2007. Zur gleichen Zeit, Ende 2026, fliehen im Osten des Sudan Tausende vor Kämpfen. Beides ist Afrika.
 
 Warum gehen die Wege so weit auseinander, und was kommt?
+
+![Karte Afrikas mit Orten wie Nairobi, Lagos, Kinshasa, Goma, Bamako, Mekele und Gaborone.](/bilder/afrika-heute-karte.svg "Orte, die in diesem Teil vorkommen, Stand Ende 2026. | Eigene Karte; Küsten: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
 
 ## Jung und schnell
 

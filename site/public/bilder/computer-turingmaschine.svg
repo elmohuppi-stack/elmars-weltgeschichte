@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540">
+<title>Aufbau einer Turingmaschine mit Band, Kopf und Tabelle</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.kopf{fill:#9a3324}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{fill:#fff;font-size:22px;font-weight:700}.art{font-style:italic;fill:#9a3324}.gross{font-size:24px;font-weight:700}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}.linie{stroke:#566068;stroke-width:2.5;fill:none}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.name{fill:#fff}.art{fill:#f0957f}.pfeil,.linie{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="540"/>
+<text x="360" y="34" text-anchor="middle" class="gross">Eine Turingmaschine, die einen Strich anhängt</text>
+<text x="360" y="66" text-anchor="middle" class="art">Lese- und Schreibkopf (Zustand A)</text>
+<rect class="kopf" x="300" y="78" width="120" height="44" rx="6"/>
+<text x="360" y="107" text-anchor="middle" class="name">A</text>
+<path class="pfeil" d="M360 122L360 146" marker-end="url(#s)"/>
+<rect class="kasten" x="80" y="152" width="80" height="60" rx="6"/>
+<rect class="kasten" x="160" y="152" width="80" height="60" rx="6"/>
+<text x="200" y="191" text-anchor="middle" class="gross">1</text>
+<rect class="kasten" x="240" y="152" width="80" height="60" rx="6"/>
+<text x="280" y="191" text-anchor="middle" class="gross">1</text>
+<rect class="kasten" x="320" y="152" width="80" height="60" rx="6"/>
+<text x="360" y="191" text-anchor="middle" class="gross">1</text>
+<rect class="kasten" x="400" y="152" width="80" height="60" rx="6"/>
+<rect class="kasten" x="480" y="152" width="80" height="60" rx="6"/>
+<rect class="kasten" x="560" y="152" width="80" height="60" rx="6"/>
+<text x="40" y="190" text-anchor="middle" class="gross">…</text>
+<text x="680" y="190" text-anchor="middle" class="gross">…</text>
+<text x="360" y="242" text-anchor="middle" class="art">Das Band: beliebig lang, in Felder geteilt</text>
+<text x="360" y="298" text-anchor="middle" class="gross">Die Tabelle sagt, was zu tun ist</text>
+<rect class="kopf" x="70" y="316" width="116" height="42" rx="6"/>
+<text x="128" y="344" text-anchor="middle" class="name">Zustand</text>
+<rect class="kopf" x="190" y="316" width="116" height="42" rx="6"/>
+<text x="248" y="344" text-anchor="middle" class="name">liest</text>
+<rect class="kopf" x="310" y="316" width="116" height="42" rx="6"/>
+<text x="368" y="344" text-anchor="middle" class="name">schreibt</text>
+<rect class="kopf" x="430" y="316" width="116" height="42" rx="6"/>
+<text x="488" y="344" text-anchor="middle" class="name">rückt</text>
+<rect class="kopf" x="550" y="316" width="116" height="42" rx="6"/>
+<text x="608" y="344" text-anchor="middle" class="name">danach</text>
+<rect class="kasten" x="70" y="364" width="116" height="42" rx="6"/>
+<text x="128" y="392" text-anchor="middle">A</text>
+<rect class="kasten" x="190" y="364" width="116" height="42" rx="6"/>
+<text x="248" y="392" text-anchor="middle">1</text>
+<rect class="kasten" x="310" y="364" width="116" height="42" rx="6"/>
+<text x="368" y="392" text-anchor="middle">1</text>
+<rect class="kasten" x="430" y="364" width="116" height="42" rx="6"/>
+<text x="488" y="392" text-anchor="middle">rechts</text>
+<rect class="kasten" x="550" y="364" width="116" height="42" rx="6"/>
+<text x="608" y="392" text-anchor="middle">Zustand A</text>
+<rect class="kasten" x="70" y="412" width="116" height="42" rx="6"/>
+<text x="128" y="440" text-anchor="middle">A</text>
+<rect class="kasten" x="190" y="412" width="116" height="42" rx="6"/>
+<text x="248" y="440" text-anchor="middle">leer</text>
+<rect class="kasten" x="310" y="412" width="116" height="42" rx="6"/>
+<text x="368" y="440" text-anchor="middle">1</text>
+<rect class="kasten" x="430" y="412" width="116" height="42" rx="6"/>
+<text x="488" y="440" text-anchor="middle">nicht</text>
+<rect class="kasten" x="550" y="412" width="116" height="42" rx="6"/>
+<text x="608" y="440" text-anchor="middle">Halt</text>
+<text x="360" y="492" text-anchor="middle">Der Kopf läuft über alle Striche, setzt ins erste leere Feld</text>
+<text x="360" y="518" text-anchor="middle">einen weiteren und hält an: aus 3 Strichen werden 4.</text>
+</svg>

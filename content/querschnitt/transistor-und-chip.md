@@ -15,7 +15,7 @@ region: ["Amerika", "Asien", "Europa"]
 farbe: "ocker"
 related: ["das-gespeicherte-programm", "wer-erfand-den-computer", "japan", "leben-im-plan"]
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 erschienen: 2026-12-28T17:24:19+01:00
 fragen:
   - frage: "Was ist ein Transistor?"
@@ -144,6 +144,8 @@ Im Zweiten Weltkrieg änderte sich das. Radargeräte brauchten empfindliche Kris
 
 Murray Hill in New Jersey, am 16. Dezember 1947. Auf dem Labortisch von Walter Brattain steht ein Gebilde, das aussieht wie gebastelt. Um ein kleines Dreieck aus Kunststoff hat er Goldfolie geklebt und sie an der Spitze mit einer Klinge aufgeschlitzt. So sind zwei Goldkontakte entstanden, die sich fast berühren. Eine Feder drückt sie auf ein Stück Germanium.
 
+![Kleines Gerät in einem Block aus durchsichtigem Kunststoff: ein Keil drückt mit feinen Kontakten auf ein Metallplättchen, daneben Federn und Drähte.](/bilder/chip-erster-transistor-nachbau.jpg "Ein Nachbau des ersten Transistors im Heinz Nixdorf MuseumsForum in Paderborn. | Bild: Stahlkocher, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nachbau_des_ersten_Transistors.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de).")
+
 Brattain ist der Mann mit den geschickten Händen. Sein Partner John Bardeen denkt über die Theorie nach. An diesem Tag schicken sie ein schwaches Signal in den einen Kontakt, und [aus dem anderen kommt es stärker heraus](https://en.wikipedia.org/wiki/Point-contact_transistor). Kein Glas, kein Glühen. Am 23. Dezember führen sie die Anordnung der Leitung des Hauses vor.
 
 Das neue Ding brauchte einen Namen. Unter den Mitarbeitern wurde abgestimmt, zur Wahl standen unter anderem „Halbleitertriode“ und „Iotatron“. Es gewann der Vorschlag des Ingenieurs John Pierce: Transistor.
@@ -196,6 +198,8 @@ Texas Instruments und Fairchild stritten jahrelang über die Patente und einigte
 
 Wie aber zeichnet man Linien, die feiner sind als ein Haar? Man fotografiert sie. Die Siliziumscheibe erhält einen Lack, der auf Licht reagiert. Darüber kommt eine Maske mit dem Muster, und ein Lichtblitz überträgt es. An den belichteten Stellen lässt sich der Lack abwaschen, dort kann man ätzen, beschichten oder Fremdstoffe eindringen lassen. Dann beginnt es von vorn mit der nächsten Maske, Schicht um Schicht.
 
+![Ablaufschema in vier Schritten: Lack auftragen, durch eine Maske belichten, belichteten Lack abwaschen, ätzen oder beschichten. Ein Pfeil führt zurück zum Anfang.](/bilder/chip-belichtung.svg "Vereinfacht: Jede neue Maske fügt dem Chip eine weitere Schicht hinzu. | Eigenes Schema. Verfahren nach [Wikipedia: Photolithography](https://en.wikipedia.org/wiki/Photolithography).")
+
 In diesem Verfahren steckt das Geheimnis der ganzen Branche. Ein Drucker braucht für eine volle Seite kaum länger als für eine halbe. Ebenso ist es dem Licht gleichgültig, ob das Muster hundert Transistoren enthält oder eine Million. Wer kleiner zeichnet, bekommt für fast dasselbe Geld mehr Schalter. Und kleinere Schalter arbeiten auch noch schneller. Selten hat die Natur einer Industrie ein so freundliches Angebot gemacht.
 
 ## Raketen und Mondfahrt
@@ -244,6 +248,8 @@ Der Mann dafür kam im April 1970. Federico Faggin, 28 Jahre alt, in Vicenza geb
 
 Ende Dezember 1970 kamen die ersten Prozessoren aus der Fertigung. [Keiner tat irgendetwas](https://en.wikipedia.org/wiki/Intel_4004). Unter dem Mikroskop fand Faggin den Grund: Bei der Herstellung war ein Arbeitsschritt vergessen worden. Im Januar kam die zweite Lieferung, und der Chip lief. Er trug 2.300 Transistoren und bekam die Nummer 4004. In eine Ecke des Musters hatte Faggin winzig seine Initialen gesetzt.
 
+![Kleiner Baustein aus heller Keramik mit goldenem Deckel, Aufschrift C4004, und zwei Reihen vergoldeter Beinchen.](/bilder/chip-intel-4004.jpg "Ein Intel 4004 im Gehäuse aus Keramik. Der eigentliche Chip sitzt unter dem goldenen Deckel. | Bild: Thomas Nguyen, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Intel_C4004.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
+
 Die Rechte daran gehörten Busicom. Doch der Firma ging es schlecht, sie brauchte niedrigere Preise. Faggin drängte Noyce, die Not zu nutzen. Im Mai 1971 zahlte Intel 60.000 Dollar Entwicklungskosten zurück und durfte den Chip dafür auch anderen verkaufen, nur nicht für Tischrechner. Im November erschien eine Anzeige, die „eine neue Ära der integrierten Elektronik“ ankündigte. Der Prozessor kostete rund sechzig Dollar.
 
 Wer hat ihn also erfunden? Das [Computer History Museum](https://www.computerhistory.org/blog/who-invented-the-microprocessor/) gibt darauf keine einfache Antwort. In der Presse und später in Intels Werbung [wurde der Mikroprozessor lange zu Hoffs Erfindung](https://www.geschichte-der-informatik.de/articles/federico_faggin_and_the_microprocessor/). Faggin kam nur am Rand vor und widersprach öffentlich. 1974 verließ er Intel und gründete den Konkurrenten Zilog, zu dem auch Shima stieß. Andere bauten zur gleichen Zeit Ähnliches: Die Firma Four-Phase verkaufte Rechner mit einem Prozessor aus wenigen großen Chips, Texas Instruments arbeitete an einem eigenen Entwurf. Die Idee lag in der Luft, sobald genug Transistoren auf eine Fläche passten. Der 4004 war der erste Prozessor auf einem einzigen Chip, den man frei kaufen konnte. Nur mit diesem Zusatz darf er der erste Mikroprozessor heißen.
@@ -253,6 +259,8 @@ Für den Auftraggeber endete die Geschichte bitter. Busicom ging 1974 bankrott.
 ## Wer am Mikroskop saß
 
 Eine fertige Siliziumscheibe ist noch kein Bauteil. Man muss sie zersägen, jeden Splitter auf einen Träger kleben und mit haarfeinen Golddrähten anschließen, damit Strom hinein- und herauskommt. In den sechziger Jahren geschah das unter dem Mikroskop, von Hand, tausendfach am Tag. In den Berichten über die Gründer des Silicon Valley kommt diese Arbeit selten vor. Getan haben sie fast immer Frauen.
+
+![Runde, spiegelnde Scheibe mit vielen gleichen rechteckigen Feldern, die in Regenbogenfarben schimmern.](/bilder/chip-wafer.jpg "Eine heutige Siliziumscheibe mit 30 Zentimetern Durchmesser. Jedes der gleichen Felder wird später ein eigener Chip. | Bild: Peellden, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:12-inch_silicon_wafer.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
 
 Zuerst saßen sie in Kalifornien. Dann suchten die Firmen nach billigeren Händen. Fairchild eröffnete [Anfang der sechziger Jahre](https://view.asiae.co.kr/en/article/2024111410243314008) ein Montagewerk in Hongkong, eines der ersten seiner Art in Asien. Die Scheiben kamen aus Kalifornien, wurden in Kowloon verdrahtet und flogen fertig zurück. Die genannten Stundenlöhne schwanken je nach Quelle zwischen zehn und 25 amerikanischen Cent. Sicher ist die Größenordnung: Es war etwa ein Zehntel dessen, was dieselbe Arbeit zu Hause kostete.
 
@@ -345,6 +353,8 @@ Seither ist ASML der einzige Anbieter solcher Anlagen auf der Welt. Eine kostet 
 Anfang 2021 standen in Autofabriken von Wolfsburg bis Detroit Bänder still. Es fehlten nicht Motoren oder Bleche, sondern Bauteile für wenige Euro, die ein Fenster heben oder einen Airbag auslösen. Zu Beginn der Pandemie hatten die Autobauer ihre Bestellungen gekürzt. Gleichzeitig kauften die Menschen zu Hause Laptops und Spielkonsolen, und die Fabriken vergaben die freien Plätze neu. Als die Autohersteller zurückkamen, war die Schlange lang. Der [Mangel zog sich bis 2023 hin](https://en.wikipedia.org/wiki/2020%E2%80%932023_global_chip_shortage) und traf mehr als hundert Branchen.
 
 Vielen Regierungen wurde erst da klar, worauf sie sich verlassen hatten. Ein Chip reist während seiner Entstehung oft mehrmals um die Erde. Entworfen wird er etwa in Kalifornien, mit Programmen von zwei, drei Spezialfirmen. Die Belichtung stammt aus den Niederlanden, die Spiegel aus Deutschland, viele Chemikalien aus Japan. Gefertigt wird in Taiwan, verpackt vielleicht in Malaysia. An mehreren dieser Stellen gibt es nur einen oder zwei Anbieter.
+
+![Schema mit sechs Stationen: Entwurf in Kalifornien, Belichtungsmaschine aus den Niederlanden mit Spiegeln aus Deutschland, Chemikalien aus Japan, Fertigung in Taiwan, Verpackung in Malaysia.](/bilder/chip-lieferkette.svg "Der Weg aus dem Text als Bild. Er ist ein Beispiel, nicht jeder Chip nimmt ihn. | Eigenes Schema nach den Angaben in diesem Artikel.")
 
 Und die wichtigste liegt auf einer Insel, die China als Teil seines Gebiets betrachtet. Peking schließt nicht aus, sie mit Gewalt zu nehmen. Manche in Taiwan nennen die Fabriken deshalb ihren Schild aus Silizium: Niemand könne sich leisten, sie zu verlieren. Andere fürchten das Gegenteil, dass gerade sie die Insel zum Zankapfel machen. Ob der Schild hält, weiß niemand, und man kann nur hoffen, dass es nie erprobt wird.
 

@@ -14,7 +14,7 @@ bis: 1945
 zeit: "Von 1880 bis 1945"
 farbe: "rot"
 created: "2026-12-27"
-updated: "2026-12-27"
+updated: "2026-12-29"
 erschienen: 2026-12-27T14:48:30+01:00
 ---
 
@@ -22,11 +22,15 @@ erschienen: 2026-12-27T14:48:30+01:00
 
 Am 1. März 1896 bei Adwa in Äthiopien: Italienische Kolonnen marschieren im Dunkeln durch die Berge, verlieren einander und stehen am Morgen einzeln einem viel größeren Heer gegenüber. Am Abend ist die italienische Armee geschlagen. In Europa ist man fassungslos.
 
+![Äthiopisches Gemälde in drei Reihen: Links kämpfen Äthiopier mit Gewehren und Lanzen, rechts stehen italienische Soldaten mit Hüten.](/bilder/afrika-kolonialzeit-adwa.jpg "Die Schlacht von Adwa, gemalt von einem unbekannten äthiopischen Künstler um 1930, also gut eine Generation nach dem Ereignis. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Adwabattle-u30.jpg), gemeinfrei.")
+
 Fast überall sonst ging es anders aus. 1880 hielt Europa nur Küsten und wenige Gebiete. 1914 war fast alles aufgeteilt, außer Äthiopien und Liberia. Warum gelang das, und wie lebte es sich danach?
 
 ## Die Konferenz und die Grenzen
 
 1884 und 1885 saßen in Berlin Europäer, Amerikaner und Osmanen an einem Tisch, kein Afrikaner. Sie verabredeten Spielregeln, mehr nicht. Die Grenzen entstanden später in vielen Verträgen, auf Karten, die Flüsse nur ungefähr kannten. Sie zerschnitten Sprachgebiete und Weidewege.
+
+![Karte Afrikas mit Orten von Eroberung und Widerstand wie Adwa, Omdurman, Kumasi, Waterberg und Maji-Maji.](/bilder/afrika-kolonialzeit-karte.svg "Von Adwa bis Thiaroye: Orte, an denen erobert, sich gewehrt und gestorben wurde. | Eigene Karte; Küsten: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
 
 ## Warum sie gelang
 

@@ -20,12 +20,14 @@ bis: 1812
 zeit: "1810 bis 1812"
 farbe: grau
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Entwurf
 
 Drei Brücken liegen auf dem Njemen. Es ist der Morgen des 24. Juni 1812, der Ort heißt Kowno, heute Kaunas. Stundenlang rücken Fußvolk, Reiter, Geschütze und Fuhrwerke auf die russische Seite. Unter den Männern sind Franzosen, aber auch Polen, Italiener, Deutsche und viele andere. Der Gegner zeigt sich zunächst kaum.
+
+![Lithografie: Soldaten rasten auf einer Anhöhe über einem breiten Fluss, über den Pontonbrücken führen.](/bilder/napoleon-russland-faber-njemen.jpg "Am Njemen, 25. Juni 1812. Christian Wilhelm von Faber du Faur, ein württembergischer Offizier, zeichnete unterwegs. Die Lithografien nach seinen Skizzen erschienen erst 1831 bis 1843, hier eine Wiedergabe von 1895. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Faber_du_Faur_1812,_pl._I_-_Aux_bords_du_Ni%C3%A9men,_le_25_juin_1812_(Campagne_de_Russie_1895).jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 Ein halbes Jahr später führt Marschall Ney an derselben Grenze eine Nachhut zurück, die kaum noch tausend kampffähige Männer zählt. Die Hauptarmee gibt es nicht mehr. Woran ging sie zugrunde?
 
@@ -62,6 +64,8 @@ An der Beresina schien Ende November alles verloren. Pioniere gingen in den eisk
 Napoleon selbst legte diese Erklärung nahe. Sie entlastet den Feldherrn. Doch ein großer Teil des Heeres war schon vor dem ersten Frost verschwunden. Woran also ging es zugrunde? Zuerst an der eigenen Größe, denn dieses Land konnte es nicht ernähren. Dann an Hunger und Seuchen, an einem Gegner mit Pferden und Geduld und an Entscheidungen des Kaisers: weiterzumarschieren, zu warten, zu spät umzukehren. Der Frost vollendete, was längst begonnen hatte.
 
 Die Zahl der Toten lässt sich nur schätzen. In Napoleons Reihen waren es nach Zamoyski bis zu 400.000. Ältere Rechnungen kommen für Russland auf rund 200.000 gefallene oder gestorbene Soldaten und Milizionäre, die toten Bauern und Städter hat niemand gezählt. Vom Njemen, wo im Juni die Brücken lagen, führte der Weg nun in die andere Richtung: Im neuen Jahr zog die russische Armee nach Westen.
+
+![Diagramm: Ein breites helles Band zieht von der Grenze nach Moskau und wird schmaler, ein schwarzes Band führt dünner zurück; darunter eine Temperaturkurve.](/bilder/napoleon-russland-minard.jpg "Charles Joseph Minards Darstellung von 1869, 57 Jahre nach dem Feldzug. Die Breite der Bänder steht für die Zahl der Männer, hell für den Hinweg, schwarz für den Rückweg. Seine Zahlen, von 422.000 beim Aufbruch bis 10.000 am Ende, stützen sich auf ältere Werke und sind nur eine von mehreren Rechnungen. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Minard.png), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 Was Forscher heute in den Zähnen der Toten gefunden haben, erzählt [das Kapitel über den Rückzug](/artikel/napoleon-russland/#kapitel-8). Was ein Gutsbesitzer über den Oberbefehlshaber mit dem fremden Namen ins Tagebuch schrieb, steht [im Kapitel über Smolensk](/artikel/napoleon-russland/#kapitel-5). Was die russischen Bauern für ihren Sieg bekamen, berichtet [das Kapitel über Wilna](/artikel/napoleon-russland/#kapitel-9). Alles zusammen steht im [langen Artikel](/artikel/napoleon-russland/).
 

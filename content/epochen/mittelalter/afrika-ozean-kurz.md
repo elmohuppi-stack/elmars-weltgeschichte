@@ -15,7 +15,7 @@ bis: 1700
 farbe: "blau"
 zeit: "Vom 8. bis zum 17. Jahrhundert"
 created: "2026-12-27"
-updated: "2026-12-27"
+updated: "2026-12-29"
 ---
 
 # Entwurf
@@ -23,6 +23,8 @@ updated: "2026-12-27"
 1331 legt ein Segelschiff vor der Insel Kilwa an, im heutigen Tansania. An Bord ist Ibn Battuta, ein Gelehrter aus Marokko, der schon viel gesehen hat. Diese Stadt zählt er zu den schönsten überhaupt. Ihr Sultan, erzählt er, habe einem armen Mann sogar die Kleider geschenkt, die er am Leib trug.
 
 Der Reichtum der Insel kam aus Gold, das mehr als tausend Kilometer entfernt gewonnen wurde. Wie hingen diese Küste und das ferne Hochland zusammen?
+
+![Karte des westlichen Indischen Ozeans mit nummerierten Orten von Gujarat und Oman über Mogadischu, Mombasa und Kilwa bis Sofala, dazu Groß-Simbabwe und Mapungubwe im Inneren.](/bilder/afrika-ozean-karte.svg "Vom Hochland über Sofala und Kilwa nach Arabien und Indien. Die Wege sind stark vereinfacht. | Eigene Karte; Küsten: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
 
 ## Leben nach dem Wind
 
@@ -41,6 +43,8 @@ Die See brachte nicht nur Waren. Auch Menschen wurden über sie verschleppt. Im 
 Im Hochland grub man das Gold aus schmalen Schächten, Träger brachten es zum Meer, und Stoffe und Glasperlen wanderten zurück. Reichtum begann hier mit Rindern. Der Fernhandel gab den Mächtigen dazu Dinge, die niemand selbst herstellen konnte.
 
 Am Limpopo lag auf einem Hügel Mapungubwe, wo man ein kleines Nashorn aus Goldblech in einem Grab fand. Weiter nördlich wuchs Groß-Simbabwe. Seine größte Ringmauer ist rund 250 Meter lang, stellenweise zehn Meter hoch und ganz ohne Mörtel gesetzt. Wozu sie diente, weiß niemand sicher.
+
+![Im Inneren einer hohen, gebogenen Steinmauer steht ein kegelförmiger Turm, davor Reste niedrigerer Mauern und Bäume.](/bilder/afrika-ozean-simbabwe.jpg "In der Großen Umfriedung von Groß-Simbabwe: links der massive Kegelturm, dahinter die Ringmauer. Foto von 1997. | Foto: Jan Derk, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Great-Zimbabwe-2.jpg), gemeinfrei.")
 
 Europäer wollten nicht glauben, dass Afrikaner so gebaut hatten, und suchten nach der Königin von Saba. Archäologen widerlegten das schon 1905 und 1929. Die weiße Regierung Rhodesiens hörte es noch Jahrzehnte später ungern. 1980 nannte sich das Land nach den Ruinen Simbabwe.
 

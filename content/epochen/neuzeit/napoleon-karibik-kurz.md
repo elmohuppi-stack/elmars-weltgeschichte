@@ -15,7 +15,7 @@ bis: 1804
 zeit: "1794 bis 1804"
 farbe: "violett"
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Entwurf
@@ -38,6 +38,8 @@ In Saint-Domingue herrschte inzwischen Toussaint Louverture. Der schwarze Genera
 
 Im Herbst 1801 schwiegen die Waffen zwischen Frankreich und Großbritannien, der Atlantik war offen. Unter Bonapartes Schwager Leclerc lief im Dezember von Brest die Flotte aus. Mit den Nachschubverbänden waren es rund 40.000 Seeleute und Soldaten. Den Einwohnern versicherte der Konsul, alle seien frei und gleich. Die geheimen Befehle sahen vor, die schwarzen Generäle nach Frankreich zu schaffen. Als die Flotte vor Cap-Français erschien, ließ der Kommandant die Stadt niederbrennen. Dennoch schien der Feldzug zu gelingen, mehrere Generäle wechselten die Seite. Toussaint unterwarf sich im Mai 1802, wurde verhaftet und starb im folgenden Jahr in einer Festung im Jura.
 
+![Stich: Französische Soldaten und schwarze Kämpfer beschießen sich in dichtem tropischem Wald, Gefallene liegen am Boden.](/bilder/napoleon-karibik-ravine.jpg "Das Gefecht in der Schlucht Ravine-à-Couleuvres am 23. Februar 1802, gezeichnet von Karl Girardet, gestochen von Jean-Jacques Outhwaite. Das Blatt entstand erst Mitte des 19. Jahrhunderts und zeigt, wie man sich den Kampf später in Frankreich vorstellte. | Bild: Karl Girardet und Jean-Jacques Outhwaite, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Prise_de_la_Ravine-%C3%A0-Couleuvres_%2823_f%C3%A9vrier_1802%29,_par_Karl_Girardet,_grav%C3%A9_par_Jean-Jacques_Outhwaite.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de), verkleinert.")
+
 Auf Guadeloupe entwaffneten die Ankömmlinge schwarze Soldaten, die zur Ehrenwache angetreten waren, und brachten viele in Ketten auf die Schiffe. Delgrès griff zu den Waffen. An den Mauern hing sein Aufruf an das ganze Universum: Widerstand gegen Unterdrückung sei ein natürliches Recht. Der Wahlspruch der Aufständischen stammte aus der Revolution: Frei leben oder sterben.
 
 Männer und Frauen von den Plantagen schlossen sich an. Unter ihnen war eine Schwangere, die nur als Solitude überliefert ist. Sie wurde später hingerichtet, am Tag nach der Geburt ihres Kindes. Auch auf der Seite der Angreifer kämpften schwarze Soldaten. Viele von ihnen wurden danach selbst verhaftet.
@@ -45,6 +47,8 @@ Männer und Frauen von den Plantagen schlossen sich an. Unter ihnen war eine Sch
 ## Die Rückkehr ohne das Wort
 
 In Paris erlaubte ein Gesetz im Mai 1802 wieder den Sklavenhandel und erhielt die Sklaverei dort, wo sie nie abgeschafft worden war. Guadeloupe kam darin nicht vor. Für die Insel folgte im Juli ein Beschluss der Konsuln, sie nach den Gesetzen von 1789 zu regieren. Das Wort Sklaverei steht nicht darin, und im amtlichen Gesetzblatt erschien der Text nie. Die Befreiten mussten auf die Plantagen zurück. Die Zahl der getöteten Schwarzen wird auf mehrere Tausend geschätzt.
+
+![Handgeschriebener Beschluss der Konsuln mit Randvermerken und der Unterschrift Bonapartes.](/bilder/napoleon-karibik-arrete-1802.jpg "Die handschriftliche Fassung des Beschlusses vom 16. Juli 1802 (27. Messidor des Jahres X) im französischen Nationalarchiv, unterzeichnet vom Ersten Konsul. Laut Randvermerk ging die Ausfertigung allein an den Marineminister. | Bild: Archives nationales, AF IV 379, Foto: Jfniort, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arr%C3%AAt%C3%A9_consulaire_du_27_messidor_an_X_%2816_juillet_1802%29,_version_manuscrite_d%C3%A9finitive.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 Im Sommer erreichte Saint-Domingue die Nachricht, die Sklaverei sei in den Kolonien wieder da. Nun erhoben sich die Bauern, und die früheren Offiziere Toussaints wechselten die Seite. Gelbfieber zerstörte das französische Heer, auch Leclerc starb daran. Beide Seiten führten den Krieg mit Massakern, die französische Führung ließ Menschen massenhaft ertränken. Als auch die britische Flotte wieder die Häfen sperrte, war der Feldzug verloren. Am 1. Januar 1804 rief Jean-Jacques Dessalines den Staat Haiti aus.
 

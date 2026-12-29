@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 456" width="720" height="456">
+<title>Methode der Differenzen am Beispiel der Quadratzahlen</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.kopf{fill:#9a3324}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{fill:#fff;font-size:22px;font-weight:700}.art{font-style:italic;fill:#9a3324}.gross{font-size:24px;font-weight:700}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}.linie{stroke:#566068;stroke-width:2.5;fill:none}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.name{fill:#fff}.art{fill:#f0957f}.pfeil,.linie{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="456"/>
+<text x="360" y="34" text-anchor="middle" class="gross">Quadratzahlen berechnen, nur durch Addieren</text>
+<text x="20" y="93" text-anchor="start" class="art">Quadratzahlen</text>
+<text x="20" y="183" text-anchor="start" class="art">1. Differenz</text>
+<text x="20" y="273" text-anchor="start" class="art">2. Differenz</text>
+<rect class="kasten" x="188" y="66" width="64" height="42" rx="6"/>
+<text x="220" y="95" text-anchor="middle" class="gross">1</text>
+<rect class="kasten" x="288" y="66" width="64" height="42" rx="6"/>
+<text x="320" y="95" text-anchor="middle" class="gross">4</text>
+<rect class="kasten" x="388" y="66" width="64" height="42" rx="6"/>
+<text x="420" y="95" text-anchor="middle" class="gross">9</text>
+<rect class="kasten" x="488" y="66" width="64" height="42" rx="6"/>
+<text x="520" y="95" text-anchor="middle" class="gross">16</text>
+<rect class="kasten" x="588" y="66" width="64" height="42" rx="6"/>
+<text x="620" y="95" text-anchor="middle" class="gross">25</text>
+<rect class="kasten" x="238" y="156" width="64" height="42" rx="6"/>
+<text x="270" y="185" text-anchor="middle" class="gross">3</text>
+<rect class="kasten" x="338" y="156" width="64" height="42" rx="6"/>
+<text x="370" y="185" text-anchor="middle" class="gross">5</text>
+<rect class="kasten" x="438" y="156" width="64" height="42" rx="6"/>
+<text x="470" y="185" text-anchor="middle" class="gross">7</text>
+<rect class="kasten" x="538" y="156" width="64" height="42" rx="6"/>
+<text x="570" y="185" text-anchor="middle" class="gross">9</text>
+<rect class="kasten" x="288" y="246" width="64" height="42" rx="6"/>
+<text x="320" y="275" text-anchor="middle" class="gross">2</text>
+<rect class="kasten" x="388" y="246" width="64" height="42" rx="6"/>
+<text x="420" y="275" text-anchor="middle" class="gross">2</text>
+<rect class="kasten" x="488" y="246" width="64" height="42" rx="6"/>
+<text x="520" y="275" text-anchor="middle" class="gross">2</text>
+<path class="linie" d="M220 110L258 154M320 110L282 154"/>
+<path class="linie" d="M320 110L358 154M420 110L382 154"/>
+<path class="linie" d="M420 110L458 154M520 110L482 154"/>
+<path class="linie" d="M520 110L558 154M620 110L582 154"/>
+<path class="linie" d="M270 200L308 244M370 200L332 244"/>
+<path class="linie" d="M370 200L408 244M470 200L432 244"/>
+<path class="linie" d="M470 200L508 244M570 200L532 244"/>
+<text x="360" y="336" text-anchor="middle" class="art">Die nächste Quadratzahl, rückwärts gerechnet:</text>
+<rect class="kasten" x="90" y="356" width="230" height="76" rx="6"/>
+<text x="205" y="386" text-anchor="middle">neue 1. Differenz</text>
+<text x="205" y="418" text-anchor="middle" class="gross">9 + 2 = 11</text>
+<rect class="kasten" x="400" y="356" width="230" height="76" rx="6"/>
+<text x="515" y="386" text-anchor="middle">nächste Quadratzahl</text>
+<text x="515" y="418" text-anchor="middle" class="gross">25 + 11 = 36</text>
+<path class="pfeil" d="M322 394L396 394" marker-end="url(#s)"/>
+</svg>

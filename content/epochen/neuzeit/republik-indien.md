@@ -12,7 +12,7 @@ von: 1947
 bis: 2026
 region: ["Asien"]
 related: ["die-moderne-welt-seit-1945"]
-updated: 2026-12-26
+updated: 2026-12-29
 erschienen: 2026-12-26T18:30:00+01:00
 fragen:
   - frage: "Wie hält Indien so viele Sprachen zusammen?"
@@ -63,6 +63,8 @@ Wie hält eine Demokratie so viele Sprachen, Religionen und Gegensätze zusammen
 
 Im Winter 1951 auf 1952 ging ein Land zur Wahl, in dem die meisten Menschen nicht lesen konnten. Rund 173 Millionen waren stimmberechtigt, Männer und Frauen. Damit auch Analphabeten wählen konnten, bekam jede Partei ein Zeichen, etwa ein Ochsenpaar oder eine Lampe, und jeder Kandidat eine eigene Urne. Beamte reisten mit Elefanten, Booten und zu Fuß in entlegene Dörfer.
 
+![Ein Mann mit hellem Turban steckt einen Stimmzettel in eine von vielen Urnen, die auf einer Bank stehen und mit Bildzeichen beklebt sind](/bilder/republik-indien-wahl-1952.jpg "Ein Wähler in Delhi, Januar 1952. Vor ihm steht eine Reihe von Urnen, jede mit einem Bildzeichen, damit auch Menschen ohne Schulbildung ihren Kandidaten fanden. | Bild: Photo Division, Regierung Indiens, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:An_Indian_villager_casting_his_vote_for_the_1952_general_elections.jpg), gemeinfrei.")
+
 Viele Beobachter im Westen hielten das für ein Experiment ohne Aussicht. Armut, Kasten, Religionshass, über ein Dutzend große Sprachen: Wie sollte daraus eine stabile Demokratie werden? Sie wurde es. Die Frage ist heute eine andere: welche Art von Demokratie.
 
 Bevor die neue Ordnung stehen konnte, musste das Land überhaupt zusammengesetzt werden. Neben den Provinzen, die London direkt regiert hatte, gab es mehr als fünfhundert Fürstenstaaten, manche so groß wie europäische Länder, andere kaum mehr als ein paar Dörfer. Der Innenminister Vallabhbhai Patel und sein Beamter V. P. Menon reisten, verhandelten, versprachen Renten und drohten. Fast alle Fürsten unterschrieben innerhalb weniger Monate. Wo einer zögerte, half man nach: Junagadh wurde besetzt, in Hyderabad, wo ein muslimischer Herrscher über eine Hindumehrheit gebot, marschierte 1948 die Armee ein, mit vielen Opfern unter der Bevölkerung.
@@ -78,6 +80,8 @@ Die Verfassung, die am 26. Januar 1950 in Kraft trat, ist eine der längsten der
 Der Staat verstand sich als säkular, was in Indien weniger Trennung von Religion bedeutet als gleichen Abstand zu allen. So blieb das Familienrecht für Muslime und andere nach ihren Traditionen geregelt, während das der Hindus reformiert wurde, gegen heftigen Widerstand. Daraus wurde ein Dauerstreit.
 
 Nehru regierte siebzehn Jahre. Er baute Stahlwerke, Staudämme, Forschungsinstitute und die technischen Hochschulen, deren Absolventen später in aller Welt gefragt waren. Die Wirtschaft wurde geplant und abgeschottet. Die Grundschulen blieben dagegen vernachlässigt, ein Versäumnis mit langen Folgen.
+
+![Baustelle in einer Schlucht: Autos auf einer Sandpiste, Menschen am Rand, darüber steile Erdwände mit Gerüsten](/bilder/republik-indien-bhakra-1953.jpg "Die Baustelle des Bhakra-Staudamms am 7. November 1953, dem Tag eines Besuchs von Nehru; er selbst ist auf dem Bild nicht zu erkennen. Der Fotograf ist nicht bekannt. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_inspecting_the_construction_of_Bhakra_Dam_on_7_November_1953.jpg), gemeinfrei.")
 
 Außenpolitisch suchte Nehru einen eigenen Weg. Indien wollte im Kalten Krieg weder zum Westen noch zum Ostblock gehören und wurde zu einem Wortführer der blockfreien Staaten. In der Praxis rückte es später nah an die Sowjetunion, die Waffen und Stahlwerke lieferte, während die Vereinigten Staaten Pakistan unterstützten. Bis heute legt Delhi Wert darauf, sich nicht festlegen zu lassen: Es kauft russisches Öl, übt mit amerikanischen Schiffen und streitet mit China, mit dem es zugleich viel Handel treibt.
 
@@ -100,6 +104,8 @@ Die Vielfalt ist also kein Selbstläufer. Sie gelingt dort am besten, wo eine Gr
 ## Die Nachbarn
 
 Mit Pakistan führte Indien Kriege 1947, 1965, 1971 und 1999. Kaschmir ist geteilt, beide Seiten beanspruchen es, die Menschen dort wurden selten gefragt. Ab 1989 erschütterte ein Aufstand das indisch verwaltete Tal, von Pakistan unterstützt, von der Armee hart bekämpft; die Hindu-Minderheit floh zum großen Teil. 2019 hob die Regierung die Sonderrechte des Gebiets auf und setzte Führer der Region fest.
+
+![Englischsprachige Reliefkarte Kaschmirs mit einem indisch verwalteten, einem pakistanisch verwalteten und einem zwischen Indien und China umstrittenen Teil](/bilder/republik-indien-kaschmir-2004.jpg "Kaschmir auf einer Karte des US-Geheimdienstes CIA von 2004: ocker der indisch, grün der pakistanisch verwaltete Teil, braun das mit China umstrittene Gebiet. Gestrichelt sind die Trennlinien. Die Darstellung ist keine anerkannte Grenzziehung und zeigt den Verwaltungszuschnitt vor 2019. | Bild: CIA, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kashmir_region_2004.jpg), gemeinfrei.")
 
 1971 ging die pakistanische Armee im Osten mit äußerster Gewalt gegen die Bengalen vor. Millionen flohen nach Indien, Indien griff ein, und Bangladesch entstand. Mit China verlor Indien 1962 einen Grenzkrieg, und noch 2020 starben Soldaten beider Seiten im Handgemenge im Himalaya.
 

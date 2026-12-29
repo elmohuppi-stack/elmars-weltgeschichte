@@ -12,7 +12,7 @@ von: -2600
 bis: -600
 region: ["Asien"]
 related: ["vom-fruehen-menschen-zu-zivilisationen"]
-updated: 2026-12-26
+updated: 2026-12-29
 erschienen: 2026-12-26T15:40:00+01:00
 fragen:
   - frage: "Warum kann niemand die Indusschrift lesen?"
@@ -74,6 +74,8 @@ Seitdem ist viel gegraben worden, in Pakistan und in Indien. Trotzdem sind die w
 
 Wer Indien verstehen will, fängt am besten bei der Landkarte an. Im Norden schließt der Himalaya den Subkontinent ab, im Nordwesten die Berge zu Iran und Afghanistan, und an den übrigen Seiten liegt das Meer. Ganz dicht ist diese Grenze nie gewesen. Über die Pässe im Nordwesten kamen immer wieder Menschen, und über das Meer kamen Händler. Doch wer einmal da war, fand einen Raum, der groß genug war, um sich darin zu verlieren.
 
+![Karte mit Indus, Ganges und Yamuna und den Fundorten Mohenjo-Daro, Harappa, Mehrgarh, Rakhigarhi, Dholavira und Lothal.](/bilder/indus-karte.svg "Wichtige Fundorte der Induskultur und das ältere Mehrgarh. Die Flüsse folgen ihrem heutigen Lauf; damals flossen manche anders. | Bild: Eigene Karte, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
+
 Dieser Raum ist alles andere als einheitlich. Der Indus fließt durch trockenes Land und macht es erst fruchtbar. Der Ganges zieht nach Osten durch eine Ebene, die einst von dichtem Wald und Sümpfen bedeckt war und heute zu den am dichtesten besiedelten Gegenden der Erde gehört. Südlich davon beginnt das Hochland des Dekkan, und ganz im Süden liegen Küsten, die dem Meer näher sind als Delhi.
 
 Über allem liegt der Monsun. Von Juni bis September bringt er den größten Teil des Regens eines ganzen Jahres. Kommt er rechtzeitig, wächst Getreide im Überfluss. Bleibt er aus, gibt es Hunger. Kaum eine Kraft hat die Geschichte dieses Landes so stark bestimmt, und wir werden ihr noch oft begegnen.
@@ -108,6 +110,8 @@ Wer das war, gehört zu den großen Rätseln. In Ägypten ragen Pyramiden auf, i
 
 Das berühmteste Bild eines Menschen aus Mohenjo-Daro ist eine etwa zehn Zentimeter große Bronzefigur: ein schmales Mädchen, eine Hand in die Hüfte gestützt, den Arm voller Reifen. Man nennt sie das tanzende Mädchen, obwohl nichts beweist, dass sie tanzt. Daneben gibt es den Oberkörper eines bärtigen Mannes mit einem gemusterten Gewand, den man den Priesterkönig getauft hat. Auch dieser Name ist reine Vermutung.
 
+![Kleine dunkle Metallfigur eines nackten Mädchens mit Halskette und vielen Armreifen, eine Hand in die Hüfte gestützt.](/bilder/indus-taenzerin.jpg "Die „Tänzerin“ aus Mohenjo-Daro, etwa zehn Zentimeter hoch und rund viertausend Jahre oder mehr alt. Ob sie wirklich tanzt, weiß niemand; der Name stammt von den Ausgräbern. Nationalmuseum Neu-Delhi. | Bild: Foto [Gary Todd, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dancing_girl_of_Mohenjo-daro.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).")
+
 Aus der Leerstelle haben Forschende sehr verschiedene Schlüsse gezogen. Manche sehen eine ungewöhnlich friedliche und gleiche Gesellschaft, gelenkt von Versammlungen oder mehreren Gruppen, die sich die Macht teilten. Andere halten dagegen, dass einheitliche Ziegel, Maße und Stadtpläne ohne starke Lenkung kaum denkbar seien, und dass Herrschaft sich eben auch anders zeigen kann als durch Paläste. Vielleicht sah sie in jeder Stadt ein wenig anders aus. Solange die Texte schweigen, bleibt nur, die Häuser zu vergleichen, und dort sind die Unterschiede zwischen Arm und Reich zwar vorhanden, aber auffallend mäßig.
 
 Abgeschlossen war diese Welt nicht. In Mesopotamien fanden sich Siegel vom Indus, außerdem Perlen aus rotem Karneol, die nach indischer Art gebohrt waren. Keilschrifttexte erwähnen ein fernes Land namens Meluhha, von dem Schiffe mit Holz und Steinen kamen. Die meisten Fachleute halten Meluhha für die Induskultur, auch wenn die Gleichsetzung nicht restlos gesichert ist. Der Archäologe Jonathan Mark Kenoyer weist allerdings darauf hin, dass [der Fernhandel für den Aufstieg der Städte offenbar keine entscheidende Rolle spielte](https://www.harappa.com/content/indus-and-mesopotamian-trade-networks-new-insights-shell-and-carnelian-artifacts). Ihr Reichtum wuchs vor allem aus dem eigenen Land.
@@ -115,6 +119,8 @@ Abgeschlossen war diese Welt nicht. In Mesopotamien fanden sich Siegel vom Indus
 ## Zeichen, die schweigen
 
 Die Siegel sind kaum größer als eine Briefmarke. Man sieht darauf Stiere, Elefanten, Nashörner, Tiger und oft ein Tier mit einem einzigen Horn. Darüber läuft eine Reihe von Zeichen. Mehrere tausend solcher Inschriften sind bekannt, mit einigen hundert verschiedenen Zeichen.
+
+![Quadratisches Steinsiegel mit einem einhörnigen Tier vor einem Gestell, darüber eine Zeile unbekannter Zeichen.](/bilder/indus-siegel-einhorn.jpg "Ein „Einhorn“-Siegel aus Speckstein, um 2000 v. Chr., nur dreieinhalb Zentimeter breit. Die Zeichen darüber sind bis heute nicht gelesen. | Bild: [Cleveland Museum of Art](https://clevelandart.org/art/1973.161), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).")
 
 Warum hat sie noch niemand gelesen? Ägyptische Hieroglyphen wurden entziffert, weil der Stein von Rosette denselben Text auch auf Griechisch bot. Ein solches Gegenstück fehlt für den Indus. Die Sprache ist unbekannt. Und die Texte sind winzig: Die meisten haben nur eine Handvoll Zeichen. Wer eine Schrift knacken will, braucht lange Stücke, in denen sich Muster wiederholen.
 

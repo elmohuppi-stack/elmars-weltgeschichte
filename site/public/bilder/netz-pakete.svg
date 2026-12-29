@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 484" width="720" height="484">
+<title>Schema der Paketvermittlung in einem Netz ohne Mitte</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.kopf{fill:#9a3324}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{fill:#fff;font-size:22px;font-weight:700}.art{font-style:italic;fill:#9a3324}.gross{font-size:24px;font-weight:700}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}.linie{stroke:#566068;stroke-width:2.5;fill:none}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.name{fill:#fff}.art{fill:#f0957f}.pfeil,.linie{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="484"/>
+<text x="360" y="34" text-anchor="middle" class="gross">Eine Nachricht reist in Paketen</text>
+<path class="linie" d="M90 230L230 120"/>
+<path class="linie" d="M90 230L230 230"/>
+<path class="linie" d="M90 230L230 340"/>
+<path class="linie" d="M230 120L370 120"/>
+<path class="linie" d="M230 120L230 230"/>
+<path class="linie" d="M230 230L230 340"/>
+<path class="linie" d="M230 230L370 230"/>
+<path class="linie" d="M230 340L370 340"/>
+<path class="linie" d="M370 120L370 230"/>
+<path class="linie" d="M370 230L370 340"/>
+<path class="linie" d="M370 120L500 120"/>
+<path class="linie" d="M370 230L500 230"/>
+<path class="linie" d="M370 340L500 340"/>
+<path class="linie" d="M500 120L500 230"/>
+<path class="linie" d="M500 230L500 340"/>
+<path class="linie" d="M500 120L630 230"/>
+<path class="linie" d="M500 230L630 230"/>
+<path class="linie" d="M500 340L630 230"/>
+<path class="linie" d="M230 120L370 230"/>
+<path class="linie" d="M370 340L500 230"/>
+<circle class="kasten" cx="90" cy="230" r="34"/>
+<circle class="kasten" cx="230" cy="120" r="17"/>
+<circle class="kasten" cx="230" cy="230" r="17"/>
+<circle class="kasten" cx="230" cy="340" r="17"/>
+<circle class="kasten" cx="370" cy="120" r="17"/>
+<circle class="kasten" cx="370" cy="230" r="17"/>
+<circle class="kasten" cx="370" cy="340" r="17"/>
+<circle class="kasten" cx="500" cy="120" r="17"/>
+<circle class="kasten" cx="500" cy="230" r="17"/>
+<circle class="kasten" cx="500" cy="340" r="17"/>
+<circle class="kasten" cx="630" cy="230" r="34"/>
+<text x="90" y="236" text-anchor="middle" class="gross">A</text>
+<text x="630" y="236" text-anchor="middle" class="gross">B</text>
+<rect class="kopf" x="278" y="102" width="44" height="36" rx="6"/>
+<text x="300" y="127" text-anchor="middle" class="name">1</text>
+<rect class="kopf" x="278" y="212" width="44" height="36" rx="6"/>
+<text x="300" y="237" text-anchor="middle" class="name">2</text>
+<rect class="kopf" x="413" y="322" width="44" height="36" rx="6"/>
+<text x="435" y="347" text-anchor="middle" class="name">3</text>
+<text x="360" y="400" text-anchor="middle">Absender A zerlegt die Nachricht in nummerierte Stücke.</text>
+<text x="360" y="428" text-anchor="middle">Jedes sucht sich seinen Weg, B setzt sie wieder zusammen.</text>
+<text x="360" y="462" text-anchor="middle" class="art">Fällt ein Knoten aus, gibt es andere Wege.</text>
+</svg>

@@ -14,7 +14,7 @@ bis: 2026
 region: ["Welt", "Europa", "Asien"]
 related: ["lob-der-widerspenstigkeit", "westen-im-niedergang", "china-staat-heute", "die-idee-vom-untergang", "deutschland-einheit-und-freiheit"]
 created: "2026-12-27"
-updated: "2026-12-27"
+updated: "2026-12-29"
 erschienen: 2026-12-27T14:25:00+01:00
 farbe: "violett"
 zeit: "Von Aristoteles bis heute"
@@ -104,6 +104,8 @@ Demokratie ist kein Selbstzweck und nicht die höchste Stufe der politischen Ent
 
 Im Sommer 2022 rammen vor Wilhelmshaven Maschinen Stahlpfähle in den Grund. Seit Russland die Ukraine überfallen hat, fürchtet Deutschland um sein Gas, und hier soll ein schwimmendes Terminal für Flüssiggas anlegen. Gewöhnlich vergehen bei solchen Vorhaben Jahre, bis überhaupt gebaut wird. Diesmal ist der Anleger nach [194 Tagen fertig](https://www.nports.de/en/news-press/articles/whv-completion-infrastructure-lng-jetty), und am 17. Dezember geht die Anlage in Betrieb.
 
+![Ein langes Schiff mit blauem Rumpf und weißen Aufbauten liegt an einem Anleger weit draußen im grauen Wasser, davor ein Deich.](/bilder/demokratie-hoegh-esperanza-wilhelmshaven.jpg "Die „Höegh Esperanza“, das schwimmende Terminal, im Januar 2023 am neuen Anleger vor Wilhelmshaven: ein paar Wochen nach dem Start, vom Deich aus gesehen. | Foto: Ein Dahmer, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HOEGH_ESPERANZA_3751.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
+
 Der Kanzler reiste an, man sprach stolz von einem neuen Tempo. Möglich war es, weil Genehmigungen beschleunigt und manche Prüfungen ausgesetzt wurden. Gerade das macht die Szene so aufschlussreich. Der Staat konnte, als er musste, und er konnte, indem er Regeln beiseiteschob, die er sonst für unverzichtbar hält.
 
 Drei Jahre später ist vom neuen Tempo im Alltag wenig zu spüren. Im Fernverkehr der Deutschen Bahn kamen 2025 nur [60,1 Prozent der Züge pünktlich](https://ir.deutschebahn.com/fileadmin/Deutsch/2026/Toechter_2025/DB25_Fernverkehr_web.pdf) an, und pünktlich heißt dort: mit weniger als sechs Minuten Verspätung. Das ist keine Naturkatastrophe. Es ist das Ergebnis vieler Jahre, in denen Regierungen, die alle frei gewählt waren, das Netz verschleißen ließen.
@@ -153,6 +155,8 @@ Dieser Fall beweist zweierlei, und man darf keine Hälfte weglassen. Der Aufstie
 Keine Ordnung fordert die westliche Gewissheit so heraus wie die chinesische. Seit dem Beginn der Reformen 1978 ist die Zahl der Chinesen in extremer Armut laut [Weltbank um fast 800 Millionen gesunken](https://www.worldbank.org/en/news/press-release/2022/04/01/lifting-800-million-people-out-of-poverty-new-report-looks-at-lessons-from-china-s-experience). Kein demokratisches Land hat in so kurzer Zeit so viele Menschen aus dem Elend geführt. Wer das mit einem Achselzucken abtut, nimmt die Armen nicht ernst.
 
 Die Herrschaft einer einzigen Partei hat dabei Vorzüge, die man benennen muss. Sie kann in Jahrzehnten denken, weil sie keine Wahl verlieren kann. Sie baut Schnellfahrstrecken quer durch ein riesiges Land, ohne dass ein einzelner Anlieger das Vorhaben für Jahre stoppt. Beförderungen hängen, neben Beziehungen und Loyalität, auch von messbaren Ergebnissen ab.
+
+![Ein weißer Hochgeschwindigkeitszug mit langer spitzer Nase an einem chinesischen Bahnsteig in der Dämmerung.](/bilder/china-staat-schnellzug.jpg "Ein Schnellzug im Bahnhof Shangqiu, 2022, mit der Aufschrift „Harmonie“. Solche Strecken quer durch das Land sind das sichtbarste Zeichen dafür, was die Zentrale liefern kann. | Foto: Windmemories, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20220725_CRH380A-2677_on_G3129_at_Shangqiu_Railway_Station.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 Freilich war der Aufstieg kein reines Werk der Zentrale. Vieles begann als Versuch in Dörfern, Sonderzonen und Provinzen, die miteinander wetteiferten, und die Führung übernahm, was funktionierte. Diese Geschichte erzählt das [Lob der Widerspenstigkeit](/artikel/lob-der-widerspenstigkeit/). Die politische Macht aber blieb, wo sie war, und seit 2018 ist auch die Amtszeit an der Staatsspitze nicht mehr begrenzt.
 
@@ -218,6 +222,8 @@ Die stärkste Verteidigung der Demokratie lautet, dass sie Fehler korrigiert. Da
 
 Doch Korrektur ist eine Möglichkeit, keine Garantie. Demokratien haben die Finanzkrise von 2008 nicht verhindert. Sie schieben Lasten auf Menschen, die noch nicht wählen können, weil sie zu jung oder nicht geboren sind. Und sie können sich sogar selbst abschaffen. Am 23. März 1933 stimmte der Reichstag dem Ermächtigungsgesetz zu, unter Terror und ohne die verhafteten Kommunisten, aber mit den Stimmen bürgerlicher Parteien.
 
+![Schwarzweißfoto eines Sitzungssaals mit großer Hakenkreuzfahne; ein Redner steht am Pult, ringsum sitzen Abgeordnete und Regierungsmitglieder.](/bilder/demokratie-ermaechtigungsgesetz-1933.jpg "23. März 1933 in der Berliner Krolloper: Hitler spricht zum Ermächtigungsgesetz. Die Fahne hinter ihm zeigt, unter welchen Umständen dieses Parlament noch abstimmte. | Foto: Georg Pahl, Bundesarchiv, Bild 102-14439, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14439,_Rede_Adolf_Hitlers_zum_Erm%C3%A4chtigungsgesetz.jpg), [CC BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de/deed.de).")
+
 Weimar zeigt, was geschieht, wenn eine Ordnung in der Not nicht liefert und ihre Bürger den Glauben an sie verlieren. Die Nachfolge war unendlich schlimmer. Gerade deshalb ist Selbstzufriedenheit das Letzte, was man sich leisten sollte. Eine Demokratie, die sich für unersetzlich hält, merkt zu spät, dass andere längst an ihrem Ersatz arbeiten.
 
 ## Reformieren, verwandeln, ablösen
@@ -229,6 +235,8 @@ Die ersten drei Proben bestehen manche Autokratien zeitweise gut, die erste soga
 Reformieren lässt sich eine Menge, ohne die Grundform anzutasten. Gesetze könnten ein Verfallsdatum tragen. Gemeinden und Länder könnten mehr selbst entscheiden und die Folgen selbst tragen, wie es die Schweiz vormacht. Für große Infrastruktur könnten Verfahren gestrafft werden, ohne Klagen unmöglich zu machen.
 
 Verwandeln heißt, neue Wege der Entscheidung einzubauen. Irland ließ 2016 und 2017 eine Versammlung aus überwiegend ausgelosten Bürgern über das Abtreibungsverbot beraten, an dem sich die Parteien jahrzehntelang nicht die Finger verbrennen wollten. Im Mai 2018 stimmten [66,4 Prozent für die Verfassungsänderung](https://www.irishtimes.com/news/politics/abortion-referendum/abortion-referendum-yes-secures-landslide-victory-1.3509809). In Ostbelgien gehört ein [ausgeloster Bürgerdialog](https://verfassungsblog.de/buergerraete_demokratie_belgien/) seit 2019 dauerhaft zum Parlamentsbetrieb. Das Los ist älter als die Wahlurne: Schon Athen besetzte so viele Ämter.
+
+![Grauer Steinblock mit vielen Reihen schmaler Schlitze in einer Museumsvitrine](/bilder/buergerraete-kleroterion.jpg "Bruchstück einer athenischen Losmaschine, Museum der antiken Agora. In die Schlitze kamen Namenstäfelchen; das Los, das Irland in neuer Form wieder nutzte, ist älter als die Wahlurne. | Bild: [Joyofmuseums, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kleroterion-_Museum_of_the_Ancient_Agora_-_Joy_of_Museum.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 Und ablösen? Der amerikanische Philosoph Jason Brennan schlägt in seinem Buch „Against Democracy“ vor, mit einer Herrschaft der Wissenden zu experimentieren, etwa mit einem Gewicht der Stimmen nach Kenntnissen. Der Politikwissenschaftler Daniel Bell verteidigt in „The China Model“ eine Auswahl der Führung nach Leistung, mit Wahlen nur ganz unten. Beide Entwürfe haben offene Flanken. Wer prüft die Prüfer, und was geschieht, wenn die Besten sich nur noch selbst für die Besten halten?
 

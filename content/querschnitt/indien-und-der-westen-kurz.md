@@ -11,13 +11,15 @@ art: "Längsschnitt"
 von: 1780
 bis: 2026
 region: ["Asien", "Europa", "Amerika"]
-updated: 2026-12-26
+updated: 2026-12-29
 erschienen: 2026-12-26T18:50:00+01:00
 ---
 
 # Entwurf
 
 Frankfurt am Main, abends. Arthur Schopenhauer schlägt vor dem Schlafen ein lateinisches Buch auf. Darin stehen Upanishaden. Sie seien der Trost seines Lebens, schreibt er. In Indien war er nie.
+
+![Schwarzweißes Porträt Schopenhauers mit abstehendem weißem Haar und dunklem Rock](/bilder/indien-und-der-westen-schopenhauer.jpg "Arthur Schopenhauer im März 1859 in Frankfurt, etwa anderthalb Jahre vor seinem Tod. Foto von Johann Schäfer. | Bild: Universitätsbibliothek Frankfurt am Main, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arthur_Schopenhauer_by_J_Sch%C3%A4fer,_1859b.jpg), gemeinfrei.")
 
 Was hat man im Westen dort immer wieder gesucht?
 
@@ -28,6 +30,8 @@ Die Aufklärer spielten indische Weisheit gegen die Kirche aus. Beamte der Ostin
 ## Der Mönch im ockerfarbenen Gewand
 
 1893 sprach in Chicago der junge Swami Vivekananda: „Schwestern und Brüder Amerikas.“ Der Saal stand auf. Nun bot ein Inder dem Westen Geist an. Hermann Hesse schrieb „Siddhartha“, Martin Luther King lernte von Gandhi, und 1968 meditierten die Beatles am Ganges. Ihnen folgten Scharen junger Leute auf dem Weg nach Goa und Kathmandu.
+
+![Vivekananda mit orangefarbenem Turban und rotem Gewand, die Arme verschränkt](/bilder/indien-und-der-westen-vivekananda.jpg "Swami Vivekananda in Chicago, September 1893, Foto von Thomas Harrison. Dieser Abzug ist nachträglich koloriert; die Farben sind also keine Aufnahme. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Swami_Vivekananda_1893_Scanned_Image.jpg), gemeinfrei.")
 
 Die Begegnung ging in beide Richtungen. Indische Reformer hatten die alten Texte bereits neu gelesen, ohne Götterbilder und ohne Kaste, bevor der Westen sie empfing. Ravi Shankar brachte die Musik mit ihren langen Improvisationen auf westliche Bühnen. Und manches, was im Ausland gefeiert wurde, entdeckten Inder selbst wieder neu.
 

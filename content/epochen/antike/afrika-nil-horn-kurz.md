@@ -14,7 +14,7 @@ bis: 1500
 farbe: "ocker"
 zeit: "Von 2500 vor Christus bis um 1500"
 created: "2026-12-27"
-updated: "2026-12-27"
+updated: "2026-12-29"
 erschienen: 2026-12-27T14:25:08+01:00
 ---
 
@@ -36,6 +36,8 @@ Lange hielt man diese Könige für Barbaren, die sich Ägyptens Kultur bloß üb
 
 Die Kuschiten regierten weiter, nun von Meroë aus, mit eigenen Göttern und einer eigenen Schrift. Man kann sie heute vorlesen, aber nur zum Teil verstehen. Als Rom um 25 vor Christus Abgaben verlangte, schlugen sie zu und nahmen Kaiserstatuen mit. Ein griechischer Geograf berichtet von einer einäugigen Königin an ihrer Spitze. Am Ende schickte sie Gesandte zu Augustus, und der verzichtete auf den Tribut. Der Kopf blieb unter der Treppe.
 
+![Bronzekopf eines jungen Mannes mit kurzem Haar und hellen, eingelegten Augen.](/bilder/afrika-nil-horn-augustus.jpg "Der Kopf des Augustus aus Meroë, heute im Britischen Museum. | Foto: Carole Raddato, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bronze_head_from_an_over-life-sized_statue_of_Augustus.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/deed.de), verkleinert.")
+
 In Meroë lebte das Reich von Ackerbau, Vieh, Handel und Eisen. Mächtige Frauen erscheinen dort auf Reliefs in voller Größe, sogar mit der Waffe in der Hand. Neben Amun verehrte man einen löwenköpfigen Kriegsgott. Erst im vierten Jahrhundert, als der Handel sich längst aufs Meer verlagert hatte, löste sich dieses Reich auf.
 
 Von all dem wüsste man viel weniger, wenn man nur läse, was die Nachbarn schrieben. Ägyptische Tempelwände zeigen Südländer gefesselt, römische Autoren sehen sie von außen. Erst Grabungen haben gezeigt, wie viel südlich der Grenze gedacht, gebaut und hergestellt wurde. Manches liegt noch im Sand, und wegen der Kriege im Sudan und in Äthiopien ruhen heute viele Grabungen.
@@ -53,6 +55,8 @@ Unter dem Sand von Faras fanden polnische Archäologen in den 1960er Jahren eine
 ## Weder Rand noch Insel
 
 In Äthiopien hieben Steinmetzen in Lalibela ganze Kirchen aus dem Fels. 1270 kam ein neues Herrscherhaus an die Macht, das sich auf König Salomo und die Königin von Saba berief. Das ist eine Legende, aber eine so wirksame, dass sie bis 1974 die Kaiser stützte. An den Wegen zum Meer lebten zugleich muslimische Sultanate, mit denen das Hochland abwechselnd handelte und Krieg führte.
+
+![Blick von oben in einen tiefen Schacht aus rötlichem Fels, in dem eine Kirche mit kreuzförmigem Grundriss und Kreuzen im Dach steht.](/bilder/afrika-nil-horn-lalibela.jpg "Die Georgskirche von Lalibela ist aus dem Felsen herausgearbeitet. | Foto: Sailko, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lalibela,_san_giorgio,_esterno_24.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.de), verkleinert.")
 
 Die Antwort auf die Frage lautet also: Sie waren keine Anhängsel. Sie nahmen Götter, Schriften und Münzformen von außen und machten daraus Eigenes. Weil ihr Reichtum an Wegen hing, traf sie jede Verlagerung hart. Und wie andere Reiche bezahlten sie ihren Glanz auch mit unfreien Menschen. Der Kopf des Augustus zeigt, wie gut man in Meroë die römische Welt kannte, und was man sich ihr gegenüber herausnahm.
 

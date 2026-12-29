@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 326" width="720" height="326">
+<title>Stationen, die ein Chip bei seiner Herstellung durchläuft</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.kopf{fill:#9a3324}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{fill:#fff;font-size:22px;font-weight:700}.art{font-style:italic;fill:#9a3324}.gross{font-size:24px;font-weight:700}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}.linie{stroke:#566068;stroke-width:2.5;fill:none}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.name{fill:#fff}.art{fill:#f0957f}.pfeil,.linie{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="326"/>
+<text x="360" y="34" text-anchor="middle" class="gross">Die Reise eines Chips (ein mögliches Beispiel)</text>
+<rect class="kasten" x="20" y="70" width="200" height="70" rx="6"/>
+<text x="120" y="99" text-anchor="middle">Entwurf</text>
+<text x="120" y="123" text-anchor="middle">Kalifornien</text>
+<rect class="kasten" x="260" y="70" width="200" height="70" rx="6"/>
+<text x="360" y="99" text-anchor="middle">Belichtungsmaschine</text>
+<text x="360" y="123" text-anchor="middle">Niederlande</text>
+<rect class="kasten" x="500" y="70" width="200" height="70" rx="6"/>
+<text x="600" y="99" text-anchor="middle">Spiegel</text>
+<text x="600" y="123" text-anchor="middle">Deutschland</text>
+<rect class="kasten" x="20" y="190" width="200" height="70" rx="6"/>
+<text x="120" y="219" text-anchor="middle">Chemikalien</text>
+<text x="120" y="243" text-anchor="middle">Japan</text>
+<rect class="kopf" x="260" y="190" width="200" height="70" rx="6"/>
+<text x="360" y="219" text-anchor="middle" class="name">Fertigung</text>
+<text x="360" y="243" text-anchor="middle" class="name">Taiwan</text>
+<rect class="kasten" x="500" y="190" width="200" height="70" rx="6"/>
+<text x="600" y="219" text-anchor="middle">Verpackung</text>
+<text x="600" y="243" text-anchor="middle">Malaysia</text>
+<path class="pfeil" d="M120 140L285 188" marker-end="url(#s)"/>
+<path class="pfeil" d="M360 140L360 186" marker-end="url(#s)"/>
+<path class="pfeil" d="M500 105L464 105" marker-end="url(#s)"/>
+<path class="pfeil" d="M220 225L256 225" marker-end="url(#s)"/>
+<path class="pfeil" d="M460 225L496 225" marker-end="url(#s)"/>
+<text x="360" y="304" text-anchor="middle" class="art">An mehreren Stellen gibt es nur einen oder zwei Anbieter.</text>
+</svg>

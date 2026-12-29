@@ -11,7 +11,7 @@ art: "Epoche & Ereignis"
 von: -2600
 bis: -600
 region: ["Asien"]
-updated: 2026-12-26
+updated: 2026-12-29
 erschienen: 2026-12-26T15:40:00+01:00
 ---
 
@@ -19,11 +19,15 @@ erschienen: 2026-12-26T15:40:00+01:00
 
 Ein Siegel, kaum größer als eine Briefmarke, zeigt ein Tier mit nur einem Horn. Darüber stehen ein paar Zeichen. Jemand hat sie vor rund viereinhalbtausend Jahren sorgfältig in den Stein geschnitten, in einer Stadt am Indus. Bis heute kann niemand sie lesen.
 
+![Quadratisches Steinsiegel mit einem einhörnigen Tier vor einem Gestell, darüber eine Zeile unbekannter Zeichen.](/bilder/indus-siegel-einhorn.jpg "Ein „Einhorn“-Siegel aus Speckstein, um 2000 v. Chr., nur dreieinhalb Zentimeter breit. Die Zeichen darüber sind bis heute nicht gelesen. | Bild: [Cleveland Museum of Art](https://clevelandart.org/art/1973.161), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).")
+
 Erst in den zwanziger Jahren des 20. Jahrhunderts begriff man, was unter den Hügeln von Harappa und Mohenjo-Daro lag: eine vergessene Zivilisation. Wer waren diese Menschen, und was blieb von ihnen?
 
 ## Städte ohne Paläste
 
 Mohenjo-Daro war planvoll gebaut. Die Straßen kreuzten sich annähernd rechtwinklig, viele Häuser hatten einen Waschraum, und das Abwasser lief in abgedeckten Rinnen davon. Ziegel und Gewichte waren über ein riesiges Gebiet hinweg genormt, von Belutschistan bis Gujarat.
+
+![Karte mit Indus, Ganges und Yamuna und den Fundorten Mohenjo-Daro, Harappa, Mehrgarh, Rakhigarhi, Dholavira und Lothal.](/bilder/indus-karte.svg "Wichtige Fundorte der Induskultur und das ältere Mehrgarh. Die Flüsse folgen ihrem heutigen Lauf; damals flossen manche anders. | Bild: Eigene Karte, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
 
 Seltsam ist, was fehlt. Kein Gebäude lässt sich sicher als Palast oder Tempel erkennen, es gibt keine Königsgräber und keine Siegesbilder. Manche Forschende sehen darin eine Gesellschaft, in der sich mehrere Gruppen die Macht teilten. Andere meinen, so viel Ordnung brauche eine starke Hand, die sich nur anders zeigte. Ohne lesbare Texte bleibt das offen.
 

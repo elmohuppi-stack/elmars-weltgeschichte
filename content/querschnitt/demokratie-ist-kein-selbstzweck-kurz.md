@@ -15,7 +15,7 @@ region: ["Welt", "Europa", "Asien"]
 farbe: "violett"
 zeit: "Von Aristoteles bis heute"
 created: "2026-12-27"
-updated: "2026-12-27"
+updated: "2026-12-29"
 erschienen: 2026-12-27T14:25:00+01:00
 ---
 
@@ -35,6 +35,8 @@ Dafür muss man drei Dinge trennen: wer herrscht, wie fähig der Staat ist und w
 
 China hat seit 1978 laut Weltbank fast 800 Millionen Menschen aus extremer Armut geführt, unter der Herrschaft einer einzigen Partei. Singapur wurde aus einem Stadtstaat ohne Rohstoffe zu einem der reichsten Orte der Erde. Südkoreas Aufstieg begann unter einem Militärherrscher.
 
+![Ein weißer Hochgeschwindigkeitszug mit langer spitzer Nase an einem chinesischen Bahnsteig in der Dämmerung.](/bilder/china-staat-schnellzug.jpg "Ein Schnellzug im Bahnhof Shangqiu, 2022. Die Schrift an der Spitze heißt „Harmonie“. | Foto: Windmemories, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20220725_CRH380A-2677_on_G3129_at_Shangqiu_Railway_Station.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
+
 Wer nur diese Fälle zählt, täuscht sich allerdings. Zaire wurde ausgeplündert, Nordkorea verarmte, und Südkorea wurde erst als Demokratie wirklich reich. Eine Diktatur ist eine Wette darauf, wer gerade oben sitzt. Die Forschung sieht im Durchschnitt sogar einen Vorteil der Demokratie beim Wachstum, wie groß er ist, bleibt umstritten.
 
 Trostreich ist das nur halb. In 16 reichen Ländern war 2026 im Mittel eine Mehrheit unzufrieden damit, wie ihre Demokratie funktioniert. Zu viele Stellen können Nein sagen, gut organisierte Gruppen verteidigen ihren Anteil, und Lasten wandern zu den Jüngeren. Auch bei neuer Technik ist der Vorsprung des freien Westens nicht mehr selbstverständlich.
@@ -50,6 +52,8 @@ Also reformieren: Gesetze mit Verfallsdatum, mehr Entscheidungen vor Ort, schnel
 ## Prüfen statt feiern
 
 Der Anleger von Wilhelmshaven beweist nicht, dass Demokratien alles können. Er zeigt, dass ihre Langsamkeit zum Teil gewählt ist. Die Demokratie ist nicht gut, weil sie so heißt. Sie ist gut, soweit sie Menschen ein sicheres, freies und auskömmliches Leben ermöglicht. Tut sie das dauerhaft nicht, werden sie etwas anderes suchen.
+
+![Ein langes Schiff mit blauem Rumpf und weißen Aufbauten liegt an einem Anleger weit draußen im grauen Wasser, davor ein Deich.](/bilder/demokratie-hoegh-esperanza-wilhelmshaven.jpg "Die „Höegh Esperanza“, das schwimmende Terminal, im Januar 2023 am neuen Anleger vor Wilhelmshaven: ein paar Wochen nach dem Start, vom Deich aus gesehen. | Foto: Ein Dahmer, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HOEGH_ESPERANZA_3751.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 Warum das Deutsche Kaiserreich der unbequemste Fall ist, erzählt das Kapitel [Aufstieg ohne Wahlzettel](/artikel/demokratie-ist-kein-selbstzweck/#kapitel-4). Was aus dem Vorschlag wird, Stimmen nach Wissen zu gewichten, steht unter [Reformieren, verwandeln, ablösen](/artikel/demokratie-ist-kein-selbstzweck/#kapitel-12). Den ganzen Streit gibt es in der [langen Fassung](/artikel/demokratie-ist-kein-selbstzweck/).
 

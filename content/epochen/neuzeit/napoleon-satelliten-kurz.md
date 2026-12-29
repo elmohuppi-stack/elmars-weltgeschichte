@@ -21,7 +21,7 @@ region:
 farbe: blau
 zeit: "1805 bis 1814"
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Entwurf
@@ -33,6 +33,8 @@ Neun Jahre lang hatte Mailand zu einem Königreich gehört, das Napoleon selbst 
 ## Kronen für die Familie
 
 Nach seiner Kaiserkrönung ordnete Napoleon Europa wie ein Familienunternehmen. König von Italien wurde er selbst, sein Stiefsohn regierte dort als Vizekönig. Der Bruder Joseph bekam Neapel, der Bruder Louis Holland, der jüngste Bruder Jérôme das neu erfundene Westphalen. Ein Schwager und ein verbündeter König wurden ebenfalls bedacht.
+
+![Karikatur: Napoleon als Bäcker schiebt Lebkuchenfiguren mit Krone aus einem Ofen, daneben ein Backtrog und ein Korb voller Püppchen.](/bilder/napoleon-satelliten-gillray-koenigsbaecker.jpg "Könige aus dem Backofen: James Gillray zeigt im Januar 1806 Napoleon als Lebkuchenbäcker, der Bayern, Württemberg und Baden frisch aus dem Ofen holt. Die Kronen der Brüder in Holland und Westphalen kamen erst danach. | Bild: [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/391797), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 Die neuen Staaten hatten eigene Fahnen, eigene Minister und eigene Haushalte. Ihre Bahn aber bestimmte Paris, und deshalb nennt man sie Satelliten. Der Kaiser brauchte Soldaten, Geld und gesperrte Häfen gegen Großbritannien. Die Verwandten dagegen wollten Könige sein und mussten mit den Menschen in ihrem Land auskommen. Daraus entstand beinahe überall Streit.
 
@@ -59,6 +61,8 @@ Auch gegen den Schmuggel mit britischen Waren ging Louis nur zögernd vor. Für 
 Viele Polen sahen in Napoleon zunächst den Mann, der ihnen wieder einen Staat geben konnte. Er schuf 1807 das Herzogtum Warschau, das eine Verfassung bekam und die Leibeigenschaft aufhob. Die Bauern durften nun gehen. Der Boden blieb freilich den Gutsherrn, und wer fortzog, musste Ernte, Gebäude und Vieh zurücklassen. Die Juden schloss man für Jahre von politischen Rechten aus. Anfangs floss der größte Teil der Staatsausgaben ins Militär, und für den russischen Feldzug stellte das Land fast hunderttausend Soldaten. Trotzdem hielten viele Polen an ihrer Hoffnung auf Napoleon fest.
 
 Die härteste Gegenwehr aber erlebte ein Verbündeter Napoleons, und zwar in Tirol. Bayern regierte das Land seit 1805 und baute Verwaltung und Recht mit großem Nachdruck nach modernen Grundsätzen um. Zugleich strich es alte Rechte, erhöhte Steuern und verbot sogar die Christmette um Mitternacht. Als dann noch Rekruten eingezogen werden sollten, griffen Bauern zu den Waffen. Österreich hatte den Aufstand mit vorbereitet. Ihr bekanntester Anführer, der Wirt Andreas Hofer, wollte die alte Ordnung zurück. 1810 wurde er in Mantua erschossen.
+
+![Kolorierter Druck: ein bärtiger Mann mit Federhut und Tiroler Tracht, zwei Pistolen im Gürtel, auf ein Gewehr gestützt.](/bilder/napoleon-satelliten-hofer-1810.jpg "So stellte man Andreas Hofer in London vor: Der Druck erschien am 1. Januar 1810 in Rudolph Ackermanns Zeitschrift als Bild des Oberbefehlshabers der Tiroler, wenige Wochen vor seiner Hinrichtung. Ob der Zeichner ihn je gesehen hat, ist offen. | Bild: [Rijksmuseum](https://id.rijksmuseum.nl/200805445), [Gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 ## Beides aus einer Hand
 

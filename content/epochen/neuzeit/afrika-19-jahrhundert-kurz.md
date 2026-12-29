@@ -14,7 +14,7 @@ bis: 1880
 zeit: "Von etwa 1780 bis 1880"
 farbe: "ocker"
 created: "2026-12-27"
-updated: "2026-12-27"
+updated: "2026-12-29"
 erschienen: 2026-12-27T14:48:30+01:00
 ---
 
@@ -23,6 +23,8 @@ erschienen: 2026-12-27T14:48:30+01:00
 Februar 1804, im Hausaland. Ein Gelehrter flieht mit seinen Anhängern vor dem König von Gobir. Er heißt Usman dan Fodio, ist fünfzig Jahre alt und predigt seit Jahrzehnten. Der König hat seinen Leuten Turban und Schleier verboten und ein Heer geschickt. Wenige Jahre später ist die Hauptstadt des Königs erobert, und in Sokoto steht ein neues Reich.
 
 Europas Karten zeigten das Innere Afrikas als leere Fläche. Doch dort geschah viel. Wie veränderte sich der Kontinent, bevor Europa ihn eroberte?
+
+![Karte Afrikas mit Orten wie Sokoto, Sansibar, Addis Abeba, Khartum und Thaba Bosiu.](/bilder/afrika-19-jahrhundert-karte.svg "Orte, an denen sich das Jahrhundert entschied. Grenzen sind bewusst nicht gezeichnet. | Eigene Karte; Küsten: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
 
 ## Neuer Glaube, neue Herren
 
@@ -41,6 +43,8 @@ Mit den Waren reisten Texte. Im Sahel entstanden so viele Schriften wie nie, auf
 Im Südosten wuchs um 1816 unter Shaka das Reich der Zulu. In derselben Zeit zogen Gruppen plündernd durch das Hochland. Lange gab man Shaka die Schuld, heute sehen viele auch Sklavenjäger und den Druck der Kapkolonie. Moshoeshoe sammelte Flüchtlinge auf einem Tafelberg und wurde König der Basotho, deren Land es noch gibt. Vom Kap zogen Buren ins Innere, und 1867 fand man Diamanten.
 
 In Äthiopien versuchten nacheinander Tewodros, Yohannes und Menelik, ein zersplittertes Reich zu einen. Menelik kaufte Gewehre und dehnte es weit aus. In Ägypten baute Muhammad Ali Armee und Fabriken auf, doch die Schulden führten 1882 zur britischen Besetzung. Auf Madagaskar suchten Könige und Königinnen die Technik der Fremden, ohne deren Herrschaft zu wollen.
+
+![Illustration: Kaiser Menelik zu Pferd unter einem Schirm, hinter ihm Träger und Kamele, daneben ein Eisenbahnzug.](/bilder/afrika-19-jahrhundert-menelik.jpg "So stellte sich der französische Zeichner Louis Bombled 1899 Menelik II. an der neuen Bahn vor. Es ist ein europäisches Bild, keine Fotografie. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Menelik_II_inspecting_railway.jpg), gemeinfrei.")
 
 ## Die Küsten
 

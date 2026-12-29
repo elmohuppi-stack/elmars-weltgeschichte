@@ -9,7 +9,7 @@ topics: ["Indien", "Kaste"]
 themen: ["Arbeit & Alltag", "Freiheit & Recht"]
 art: "Längsschnitt"
 region: ["Asien"]
-updated: 2026-12-26
+updated: 2026-12-29
 erschienen: 2026-12-26T16:50:00+01:00
 ---
 
@@ -18,6 +18,8 @@ erschienen: 2026-12-26T16:50:00+01:00
 März 1927, die Kleinstadt Mahad südlich von Bombay. Einige tausend Menschen ziehen zu einem öffentlichen Teich. Hunde und Rinder dürfen aus ihm trinken, sie nicht. An der Spitze beugt sich ein Jurist mit Doktortiteln aus New York und London hinunter, schöpft Wasser und trinkt. Bald darauf werden seine Leute mit Stöcken angegriffen, und Priester „reinigen“ den Teich.
 
 Der Mann hieß Bhimrao Ambedkar. Wie konnte eine solche Ordnung entstehen, und warum hält sie bis heute?
+
+![Schwarzweißes Porträt Ambedkars mit runder Brille, Anzug und gestreifter Krawatte](/bilder/kaste-und-gesellschaft-ambedkar.jpg "Bhimrao Ramji Ambedkar in späteren Jahren. Fotograf und Aufnahmejahr sind nicht gesichert. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dr._Bhimrao_Ambedkar.jpg), gemeinfrei.")
 
 ## Geboren an seinen Platz
 
@@ -28,6 +30,8 @@ Die Gruppen stehen übereinander, begründet mit Reinheit und Unreinheit. Ganz u
 ## Eine Ordnung mit vielen Stützen
 
 Widerspruch gab es immer: vom Buddha, von Dichtern wie dem Weber Kabir, von den Sikhs mit ihrer gemeinsamen Küche. Doch die Ordnung im Dorf überstand Reiche und Eroberer. Die Familien setzten sie selbst durch, sie ordnete die Arbeit, und die Lehre vom Karma ließ eine niedrige Geburt als verdient erscheinen. Die britische Verwaltung erfand die Kaste nicht, schrieb sie aber in Volkszählungen fest.
+
+![Miniatur: Mehrere heilige Männer und Musiker sitzen vor einer Hütte unter Bäumen beisammen](/bilder/kaste-und-gesellschaft-heilige.jpg "Eine Versammlung frommer Männer verschiedener Bekenntnisse, gemalt von Mir Kalan Khan um 1770 bis 1775. Das Bild entstand Jahrhunderte nach Kabir und Ravidas und zeigt ein Ideal, keine bestimmte Zusammenkunft. | Bild: [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/456967), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 Am zähesten lebt sie in der Heirat. Die große Mehrheit der Ehen wird von den Familien vermittelt, meist innerhalb der eigenen Gruppe. Für Frauen verband sich das lange mit Kinderehe, Witwenelend und Mitgift, obwohl Pionierinnen wie Savitribai Phule schon 1848 Mädchen unterrichteten.
 

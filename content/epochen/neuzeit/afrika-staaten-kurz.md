@@ -14,7 +14,7 @@ bis: 2000
 zeit: "Von 1960 bis um 2000"
 farbe: "blau"
 created: "2026-12-27"
-updated: "2026-12-27"
+updated: "2026-12-29"
 erschienen: 2026-12-27T14:48:30+01:00
 ---
 
@@ -23,6 +23,8 @@ erschienen: 2026-12-27T14:48:30+01:00
 Februar 1966. Kwame Nkrumah ist auf dem Weg nach China, als in Accra Soldaten den Rundfunk besetzen. Er ist abgesetzt, und auf den Straßen wird gefeiert. Der Mann, der Ghana befreit hatte, hatte Gegner ohne Gericht eingesperrt.
 
 So oder ähnlich geschah es in vielen Ländern. Grenzen, Kalter Krieg oder eigene Machthaber: was erklärt Putsche und Kriege?
+
+![Karte Afrikas mit Schauplätzen wie Accra, Biafra, Zaire, Angola, Ruanda und Botswana.](/bilder/afrika-staaten-karte.svg "Schauplätze dieses Teils. Grenzen sind nicht gezeichnet. | Eigene Karte; Küsten: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
 
 ## Ein schweres Erbe
 

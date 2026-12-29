@@ -12,7 +12,7 @@ von: 1200
 bis: 1757
 region: ["Asien"]
 related: ["osmanen-safawiden-moguln"]
-updated: 2026-12-26
+updated: 2026-12-29
 erschienen: 2026-12-26T17:30:00+01:00
 fragen:
   - frage: "Wie kam der Islam nach Indien?"
@@ -72,6 +72,8 @@ Er hieß Akbar. Sein Großvater war als Eroberer aus Mittelasien gekommen. Sein 
 
 Der Islam kam nicht mit einem einzigen Heer. Arabische Händler segelten schon vor seiner Entstehung an die Westküste, um Pfeffer zu kaufen. Als sie Muslime geworden waren, kamen sie weiter, heirateten dort und bauten Moscheen. In Kerala entstanden so alte Gemeinden, die nie von einem muslimischen König regiert wurden.
 
+![Karte Südasiens mit Ghazni, Lahore, Panipat, Delhi, Agra, Fatehpur Sikri, Benares, Plassey, Somnath, Raigad, Goa, Vijayanagara und Kozhikode.](/bilder/moguln-karte.svg "Orte aus fünf Jahrhunderten Geschichte. Grenzen fehlen, weil sich die Reiche ständig ausdehnten und wieder schrumpften. | Bild: Eigene Karte, Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), gemeinfrei.")
+
 712 eroberte ein arabisches Heer unter Muhammad bin Qasim das Gebiet Sindh am unteren Indus. Die neuen Herren behandelten Buddhisten und Hindus ähnlich wie Juden und Christen: Sie durften gegen eine Abgabe bei ihrem Glauben bleiben. Weiter drangen die Araber kaum vor.
 
 Drei Jahrhunderte später stieß Mahmud von Ghazni aus dem heutigen Afghanistan immer wieder nach Indien vor. 1025 plünderte er das reiche Shiva-Heiligtum von Somnath. Für ihn waren die Züge Beute und Ruhm, als Verteidiger des Glaubens ließ er sich feiern. Der Gelehrte al-Biruni, der in seinem Gefolge lebte, lernte dagegen Sanskrit und schrieb ein großes, erstaunlich faires Buch über das Denken der Inder. Beides geschah zur selben Zeit.
@@ -130,6 +132,8 @@ Babur und Humayun hatten das Land erobert, aber nicht geordnet. Vieles, worauf A
 
 Er war ein unruhiger, körperlich starker Mann, der wilde Elefanten ritt, nachts wenig schlief und in Werkstätten selbst Hand anlegte. Sein Freund und Chronist Abul Fazl zeichnete ihn als vollkommenen, von göttlichem Licht erfüllten König. Ein anderer Zeitgenosse, der strenge Badauni, schrieb heimlich eine zweite Geschichte, in der derselbe Mann als Verderber des Glaubens erscheint. Wir haben Glück, beide zu besitzen.
 
+![Albumblatt mit einer Jagdszene: Reiter und zahme Elefanten verfolgen Wildelefanten vor einer Flusslandschaft.](/bilder/moguln-akbar-elefanten.jpg "Akbar lässt 1564 in Malwa wilde Elefanten fangen; er reitet oben links. Blatt aus dem Akbarnama, der Chronik seiner Herrschaft, gemalt um 1602/03, der Rand später. | Bild: [Cleveland Museum of Art](https://clevelandart.org/art/2013.309), [CC0](https://creativecommons.org/publicdomain/zero/1.0/), Ausschnitt (nur Vorderseite).")
+
 ## Akbar
 
 Sein Sohn Akbar war dreizehn. Fast fünfzig Jahre später beherrschte er den ganzen Norden und Teile des Dekkan, ein Reich mit vielleicht hundert Millionen Menschen und damit eines der größten und reichsten der Erde. Er eroberte mit Härte; nach der Einnahme der Festung Chittor 1568 ließ er Zehntausende töten.
@@ -146,7 +150,11 @@ Jahangir war ein Kenner der Natur und der Malerei, ließ seltene Vögel und Blum
 
 Unter Akbars Sohn Jahangir und seiner Frau Nur Jahan, die de facto mitregierte, und dann unter dem Enkel Shah Jahan erreichte die Hofkunst ihren Gipfel. Persische, indische und europäische Einflüsse verschmolzen in Miniaturen, Gärten, Teppichen und Bauten.
 
+![Miniatur: Eine junge Frau mit Perlenketten hält ein gerahmtes Bildnis eines Mannes mit Turban und Heiligenschein.](/bilder/moguln-nur-jahan.jpg "Eine Frau mit einem Bildnis Jahangirs, wohl Nur Jahan, gemalt von Bishandas um 1627. Sie erscheint jugendlich idealisiert; bei Jahangirs Tod war sie etwa fünfzig. | Bild: [Cleveland Museum of Art](https://clevelandart.org/art/2013.325), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).")
+
 1631 starb Shah Jahans Frau Mumtaz Mahal bei der Geburt ihres vierzehnten Kindes. Er ließ ihr in Agra ein Grabmal aus weißem Marmor errichten, am Fluss, inmitten eines vierfach geteilten Gartens, der die Flüsse des Paradieses darstellt. Zwanzigtausend Menschen sollen daran gearbeitet haben, genaue Zahlen gibt es nicht. Dass der Herrscher den Handwerkern die Hände abhacken ließ, ist eine Legende ohne Beleg.
+
+![Alte Fotografie: Die Kuppel des Taj Mahal hinter dichten Bäumen und Topfpflanzen, zwei Männer im Garten.](/bilder/moguln-taj-foto.jpg "Das Taj Mahal vom Garten aus, fotografiert von Samuel Bourne in den 1860er Jahren, mehr als zwei Jahrhunderte nach dem Bau. Der Garten war damals dicht bewachsen. | Bild: [Cleveland Museum of Art](https://clevelandart.org/art/2024.5.40), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).")
 
 Dieselben Jahre brachten eine furchtbare Hungersnot im Westen des Landes. Europäische Reisende beschreiben Leichen auf den Straßen. Der Glanz des Hofes ruhte auf Steuern, die einen großen Teil der Ernte nahmen. 1658 setzte sein Sohn Aurangzeb den Vater ab und hielt ihn bis zu dessen Tod in der Festung von Agra gefangen, mit Blick auf das Grabmal.
 

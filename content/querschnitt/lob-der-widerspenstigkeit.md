@@ -14,7 +14,7 @@ bis: 2026
 region: ["Europa", "Asien", "Welt"]
 related: ["geburt-der-renaissance-italien", "geschichte-chinas", "wie-reiche-enden", "deutschland-einheit-und-freiheit", "das-kurze-20-jahrhundert-1914-1991"]
 created: "2026-12-26"
-updated: "2026-12-26"
+updated: "2026-12-29"
 erschienen: 2026-12-26T17:00:00+01:00
 farbe: "violett"
 zeit: "Von den Schatzflotten der Ming bis Brüssel heute"
@@ -143,6 +143,8 @@ Im Jahr 1638 ist Galileo Galilei ein alter, fast erblindeter Mann unter Hausarre
 
 Es erscheint in [Leiden, beim Verlagshaus Elsevier](https://fisherdigitus.library.utoronto.ca/exhibits/show/sciencehighlights/galileo). Eine Abschrift war über die Alpen gelangt, dorthin, wo ein römisches Verbot wenig galt. Wie viel Galilei selbst dabei eingefädelt hat und wie unbeteiligt er sich nur gab, wird noch untersucht. Sicher ist: Die mächtigste geistliche Behörde Europas konnte das Buch in ihrem Bereich verhindern, aber nicht auf der Welt.
 
+![Titelblatt eines gedruckten Buches mit dem Titel Discorsi e dimostrazioni matematiche, darunter ein Baum mit einem Gelehrten und das Impressum Leiden 1638.](/bilder/widerspenstigkeit-galilei-discorsi-1638.jpg "Das Titelblatt der „Unterredungen“: unten stehen Leiden, das Haus Elsevier und das Jahr 1638. In Rom hätte dieses Buch keine Druckerlaubnis bekommen. | Bild: Library of Congress, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Title_page_of_Discorsi_e_dimostrazioni_matematiche,_intorno_a_due_nuove_scienze;_with_device_showing_man_picking_fruit_from_tree_marked_%22non_Solus%22_LCCN92518460.jpg), gemeinfrei.")
+
 Ähnlich erging es René Descartes. Der Franzose lebte rund zwanzig Jahre in den Niederlanden und ließ dort 1637 seine „Abhandlung über die Methode“ drucken. Auch dort bekam er Ärger, etwa mit Theologen in Utrecht. Aber Utrecht war nicht Leiden, und die eine Provinz konnte der anderen nicht befehlen.
 
 Dasselbe Muster rettet hundert Jahre zuvor Martin Luther. Nach dem Reichstag zu Worms 1521 stand er unter der Reichsacht. In einem straff regierten Einheitsstaat wäre seine Geschichte vermutlich hier zu Ende gewesen. Im Heiligen Römischen Reich aber ließ ihn sein Kurfürst Friedrich der Weise auf die Wartburg bringen und wartete ab.
@@ -177,6 +179,8 @@ Zwischen 1405 und 1433 fuhren Flotten aus China, wie sie Europa nicht kannte, du
 
 Europa kannte solche Befehle durchaus. 1685 hob Ludwig XIV. das Edikt von Nantes auf, das den französischen Protestanten ihren Glauben erlaubt hatte. Er hatte den stärksten Staat des Kontinents, und seine Entscheidung war gründlich falsch. Weit mehr als hunderttausend Hugenotten flohen, trotz aller Verbote. Sie gingen in die Niederlande, nach England, in die Schweiz und nach Brandenburg, dessen Kurfürst sie mit Vorrechten lockte. Sie brachten Handwerk, Kapital und Kenntnisse mit. In Berlin war zeitweise ein beträchtlicher Teil der Einwohner französischer Herkunft. Der Fehler eines Königs wurde zum Gewinn seiner Nachbarn, und jeder Hof in Europa konnte es sehen.
 
+![Kupferstich eines Prunksaals, in dem ein König unter einem Baldachin sitzt, umgeben von Räten an einem langen Tisch und vielen Höflingen.](/bilder/widerspenstigkeit-widerruf-nantes-1685.jpg "Ludwig XIV. widerruft das Edikt von Nantes, gesehen von dem Niederländer Jan Luyken, also aus einem der Länder, die Flüchtlinge aufnahmen. Saal und Zeremonie sind seine Vorstellung; die Unterschrift nennt den 8. Oktober 1685, unterzeichnet wurde am 18. | Bild: Jan Luyken, Bibliothèque nationale de France (Gallica), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:R%C3%A9vocation_de_l%27%C3%A9dit_de_Nantes_par_Louis_XIV.jpg), gemeinfrei.")
+
 Für die Vertriebenen war das kein Glück, sondern Verlust der Heimat. Aber es gab ein Wohin.
 
 Aus diesem Gegensatz haben Historiker wie Eric Jones und zuletzt Walter Scheidel eine große These gebaut: Europa habe davon profitiert, dass nach dem Untergang Roms kein Reich den Kontinent mehr einigen konnte. Scheidels Buch heißt bezeichnenderweise „Escape from Rome“, die Flucht vor Rom.
@@ -192,6 +196,8 @@ Wer an dieser Stelle zufrieden nickt, sollte nach Warschau schauen. Im Jahr 1652
 Später galt dieser Tag als Geburtsstunde des „liberum veto“, des freien Einspruchs, mit dem ein einzelner Edelmann alles blockieren konnte. Historiker sehen das genauer: Siciński widersprach zunächst nur der Verlängerung, und das erste Veto im strengen Sinn wird mitunter erst 1669 angesetzt. An der Folge ändert das nichts. Reichstag um Reichstag wurde gesprengt, oft von Abgeordneten, die im Sold fremder Mächte oder großer Familien standen.
 
 Dabei war Polen-Litauen kein Zwergstaat, sondern eines der größten Länder Europas. Aber seine Macht war so zerteilt, dass es kaum noch handeln konnte. Die Nachbarn Russland, Preußen und Österreich waren zentral geführt und gut bewaffnet. 1772 nahmen sie sich das erste Stück. Am 3. Mai 1791 gab sich das Land eine neue Verfassung und schaffte das Veto ab, eine mutige Reform. Sie kam zu spät. 1793 folgte die zweite Teilung, 1795 die dritte, und der Staat verschwand für mehr als ein Jahrhundert von der Karte.
+
+![Gemälde einer dicht gedrängten Menge mit Fahnen vor einer Kirche in Warschau; in der Mitte wird ein Mann auf den Schultern getragen, der ein Schriftstück hochhält.](/bilder/widerspenstigkeit-matejko-verfassung-1791.jpg "Der 3. Mai 1791, hundert Jahre später von Jan Matejko gemalt und kräftig überhöht: Sejmmarschall Stanisław Małachowski wird mit der Verfassung getragen, links im roten Mantel geht König Stanisław August zur Kirche. Vier Jahre danach gab es den Staat nicht mehr. | Bild: Jan Matejko, 1891, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Konstytucja_3_Maja.jpg), gemeinfrei.")
 
 Italien hatte den Preis schon früher bezahlt. Als der französische König Karl VIII. 1494 mit einem Heer über die Alpen zog, standen ihm reiche, gebildete und heillos zerstrittene Staaten gegenüber. In den folgenden Jahrzehnten wurde die Halbinsel zum Schlachtfeld fremder Mächte, am Ende herrschte in großen Teilen Spanien.
 
