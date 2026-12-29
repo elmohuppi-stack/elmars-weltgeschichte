@@ -10,8 +10,9 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | ca. 130 | 0 | 1 | 1 | 8 | 2 |
+| Prüfung 2 | 2026-12-29 | 167 | 0 | 1 | 1 | 5 | 0 |
 
-**Abnahme:** offen
+**Abnahme:** offen (Stand Prüfung 2)
 
 ## Prüfung 1
 
@@ -60,3 +61,23 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2 (2026-12-29)
+
+Geprüft am 2026-12-29, Stand 9c93ca9 mit ungespeicherten Änderungen. Websuche: ja. Ganz gelesen: ja, gegen die stark ausgebaute lange Fassung. Messwerte: 167 Wörter, 1 Kapitel, Satzlänge 14,6. pruefe.py meldet 3 FEHLER (fragen, stationen, Quellenzahl); das Skript misst an der langen Form, kein Befund. Kein Build.
+
+B01: am Text nachgesehen, bestätigt. B02: nicht behoben, leicht. Tatsachen (Relation, Leipzig, Volksempfänger, Verbot 1939, Mexican News) wie in der langen Fassung bestätigt; kein Widerspruch. Anker kapitel-6 und kapitel-10 treffen die richtigen Kapitel.
+
+**B03** · Schwäche · mittel · Aufbau
+- **Stelle:** ganzer Text („Wege der Nachricht“)
+- **Problem:** Fasst noch die alte kurze Vorfassung zusammen. Große Furcht, Edo, Chapatis, Emser Depesche und Marsmenschen fehlen; 167 Wörter sind rund 5 Prozent der langen Fassung. Es macht wenig neugierig.
+- **Vorschlag:** auf etwa 300 Wörter neu erzählen (Skill artikel-kurzfassung). Mindestens nach dem Einstieg ergänzen: „Im Sommer 1789 läuten in französischen Dörfern die Sturmglocken: Räuber kommen. Sie kommen nicht. Aber die Bauern haben nun ihre Sensen in der Hand.“
+- **Status:** offen
+
+### Urteil
+
+Sachlich stimmig, aber nicht mehr passend zur neuen langen Fassung.
+
+## Überarbeitung 2 (2026-12-29)
+
+B07–B13 eingearbeitet, Dunbar-Link auf DOI gesetzt (nicht geöffnet). Kurzfassung ergänzt. Keine erneute Prüfung.
