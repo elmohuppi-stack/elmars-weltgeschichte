@@ -6,6 +6,7 @@ export interface Biografie { topic: string; name: string; ordnen: string; bild?:
 
 export const BIOGRAFIEN: Biografie[] = [
   { topic: 'buddha', name: 'Buddha', ordnen: 'Buddha' },
+  { topic: 'julius-caesar', name: 'Julius Caesar', ordnen: 'Caesar' },
   { topic: 'otto-von-bismarck', name: 'Otto von Bismarck', ordnen: 'Bismarck', bild: '/bilder/bismarck-portraet-1890.jpg', ausschnitt: '50% 35%' },
   { topic: 'cecil-rhodes', name: 'Cecil Rhodes', ordnen: 'Rhodes', bild: '/bilder/rhodes-portraet-bassano.jpg', ausschnitt: 'center 32%' },
   { topic: 'martin-luther', name: 'Martin Luther', ordnen: 'Luther', bild: '/bilder/reform-luther.jpg', ausschnitt: '50% 10%' },

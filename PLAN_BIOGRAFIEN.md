@@ -31,7 +31,7 @@ Stand: 29. Dezember 2026. Die Nummern 2 bis 6 sind seit dem 29. Dezember 2026 ve
 | 19 | Jesus von Nazareth (Ausbau) | um 4 v. Chr. – um 30 | veröffentlicht |
 | 20 | Mohammed (Ausbau) | um 570–632 | veröffentlicht |
 | 21 | Alexander der Große | 356–323 v. Chr. | veröffentlicht |
-| 22 | Julius Caesar | 100–44 v. Chr. | vorgemerkt |
+| 22 | Julius Caesar | 100–44 v. Chr. | veröffentlicht |
 | 23 | William Shakespeare | 1564–1616 | veröffentlicht |
 | 24 | Benjamin Franklin | 1706–1790 | vorgemerkt |
 | 25 | Thomas Jefferson | 1743–1826 | vorgemerkt |
