@@ -91,15 +91,17 @@ Reihen über Kulturräume, zuerst Indien. Sie stehen als `KULTUREN` in derselben
 
 ### Rubrik „Umbrüche“
 
-Reihen über große Umbrüche: Anfänge, Revolutionen und Zusammenbrüche. Sie stehen als `UMBRUECHE` in derselben Datei und funktionieren ebenso, unter `/umbrueche/`. Die Rubrik fasst die früheren Rubriken „Menschheit“ (`/menschheit/`) und „Debatten“ (`/geschichte-denken/`) zusammen; deren Adressen leitet `redirects` in `site/astro.config.mjs` weiter.
+Anfänge, Revolutionen und Machtkämpfe: `UMBRUECHE` in derselben Datei, unter `/umbrueche/`.
 
-### Rubrik „Entdeckungen“
+### Rubrik „Denken & Deuten“
 
-Reihen über Reisen und Forschungsfahrten. Sie stehen als `ENTDECKUNGEN` in derselben Datei und funktionieren ebenso, unter `/entdeckungen/`.
+Fragen an die Geschichte (Wahrheit, Untergang, gute Herrschaft, Volk): `DENKEN`, unter `/denken/`.
 
-### Rubrik „Alltag“
+### Rubrik „Mensch & Welt“
 
-Zwei Reihen zur Alltagsgeschichte, als `ALLTAG` in derselben Datei, unter `/alltag/`. Die Artikel liegen in `content/querschnitt/alltag/`, ihre `topic`-ID beginnt mit `alltag-`. Plan: `PLAN_ALLTAG.md`.
+Alltag, Erfindungen, Entdeckungen: `MENSCH_WELT`, unter `/mensch-und-welt/`. Die Artikel der Alltagsreihen liegen in `content/querschnitt/alltag/`, ihre `topic`-ID beginnt mit `alltag-`. Plan: `PLAN_ALLTAG.md`.
+
+Die früheren Rubriken „Menschheit“, „Debatten“, „Entdeckungen“ und „Alltag“ und die umgezogenen Reihen leitet `redirects` in `site/astro.config.mjs` weiter.
 
 ### Rubrik „Biografien“
 

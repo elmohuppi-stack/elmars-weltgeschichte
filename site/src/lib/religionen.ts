@@ -1,5 +1,5 @@
 /**
- * Rubriken „Religionen“, „Kulturen“, „Umbrüche“, „Entdeckungen“ und „Alltag“: Reihen als Leseweg. Die Artikel liegen weiter in ihrer
+ * Rubriken „Religionen“, „Kulturen“, „Umbrüche“, „Denken & Deuten“ und „Mensch & Welt“: Reihen als Leseweg. Die Artikel liegen weiter in ihrer
  * Epoche oder unter content/querschnitt/; zur Reihe gehören sie über ihre `topic`-ID.
  */
 import type { REGIONEN } from './struktur';
@@ -424,46 +424,8 @@ export const KULTUREN: Reihe[] = [
   },
 ];
 
+/** Umbrüche: Anfänge, Revolutionen und was eine Ordnung umwarf. */
 export const UMBRUECHE: Reihe[] = [
-  {
-    slug: 'was-wirklich-geschah', titel: 'Was wirklich geschah?', leittitel: 'Wie wir die Vergangenheit kennen und erzählen',
-    wirkungTitel: 'Die Ereignisse zum Nachlesen',
-    text: 'Jede Erzählung wählt aus und deutet. Was können wir dann über die Vergangenheit wissen, und wann ist eine Darstellung einfach falsch?',
-    bild: '/bilder/papst-schenkung.jpg',
-    zeit: 'Antike bis heute', von: -440,
-    gruppen: [
-      { titel: 'Stimmen und Spuren', teile: [
-        { topic: 'eine-nacht-viele-geschichten', titel: 'Die Nacht, die jeder anders erzählt', zeit: '1989', text: 'Der 9. November in Berlin, Moskau, Washington und Warschau.' },
-        { topic: 'woher-wir-das-wissen', titel: 'Woher wir das wissen', zeit: 'Antike bis heute', text: 'Eine gefälschte Schenkung und das Handwerk, Quellen zu prüfen.' },
-        { topic: '1492-wessen-stimme', titel: '1492, wenn eine Seite schweigt', zeit: '1492 – heute', text: 'Was lässt sich sagen, wenn fast nur eine Seite geschrieben hat?' },
-      ] },
-      { titel: 'Macht, Grenze und Antwort', teile: [
-        { topic: 'wer-schreibt-geschichte', titel: 'Wer schreibt die Geschichte?', zeit: '1861 – heute', text: 'Der amerikanische Bürgerkrieg und die Erinnerung der Verlierer.' },
-        { topic: 'deutung-und-faelschung', titel: 'Wo die Deutung endet', zeit: '1983 – 2000', text: 'Ein Prozess in London und der Unterschied zwischen Sicht und Fälschung.' },
-        { topic: 'objektive-geschichte', titel: 'Gibt es eine objektive Geschichte?', zeit: '1824 – heute', text: 'Historikerstreit, Nietzsche, Carr und das Veto der Quellen.' },
-      ] },
-    ],
-    wirkung: ['demokratie-1989', 'amerikanischer-buergerkrieg', 'westfahrt', 'die-idee-vom-untergang'],
-  },
-  {
-    slug: 'zivilisationen', titel: 'Gehen Zivilisationen unter?', leittitel: 'Eine alte Idee auf dem Prüfstand',
-    wirkungTitel: 'Die Fälle zum Nachlesen',
-    text: 'Folgen Reiche und Kulturen wiederkehrenden Mustern, und was folgt daraus für unsere Gegenwart?',
-    bild: '/bilder/enden-konstantinopel-1204.jpg', ausschnitt: '50% 45%',
-    zeit: 'Antike bis heute', von: -146,
-    gruppen: [
-      { titel: 'Die Idee und die Fälle', teile: [
-        { topic: 'die-idee-vom-untergang', titel: 'Die Idee vom Untergang', zeit: '150 v. Chr. – heute', text: 'Von Polybios über Ibn Chaldun zu Spengler und Toynbee.' },
-        { topic: 'wie-reiche-enden', titel: 'Wie Reiche enden', zeit: '476 – 1922', text: 'Rom, Byzanz, Bagdad, die Maya, China und die Osmanen.' },
-      ] },
-      { titel: 'Die Probe und die Gegenwart', teile: [
-        { topic: 'gesetze-des-zerfalls', titel: 'Gibt es Gesetze des Zerfalls?', zeit: 'Forschung', text: 'Tainter, Turchin, Institutionen, Datenreihen und Poppers Einwand.' },
-        { topic: 'westen-im-niedergang', titel: 'Ist der Westen im Niedergang?', zeit: '1793 – heute', text: 'Eine Ausnahme, viele Abgesänge und die Verschiebung nach Asien.' },
-        { topic: 'was-diesmal-anders-ist', titel: 'Was diesmal anders ist', zeit: '1800 – heute', text: 'Industrie, Atomwaffen, Klima und die Frage, ob man gegensteuern kann.' },
-      ] },
-    ],
-    wirkung: ['rom-untergang-europa-lang', 'china', 'osmanen-safawiden-moguln', 'der-westen-erobert-die-welt-1750-1914', 'die-moderne-welt-seit-1945'],
-  },
   {
     slug: 'napoleon', titel: 'Napoleon', leittitel: 'Fünfzehn Jahre, die Europa umbauten',
     wirkungTitel: 'Wo die Reihe anschließt',
@@ -497,64 +459,6 @@ export const UMBRUECHE: Reihe[] = [
       ] },
     ],
     wirkung: ['geburt-des-modernen-europa-1700-1815', 'das-lange-19-jahrhundert-1815-1914', 'deutschland-einheit-und-freiheit', 'amerika-unabhaengigkeit'],
-  },
-  {
-    slug: 'demokratie', titel: 'Wer ist das Volk?', leittitel: 'Revolutionen, Demokratie und ihre Grenzen',
-    wirkungTitel: 'Wo die Reihe anschließt',
-    text: 'Wie aus dem Gedanken, das Volk solle mitregieren, eine Staatsform wurde, wer draußen blieb und ob sie Zukunft hat.',
-    bild: '/bilder/sommer-1789-bastille-thevenin.jpg', ausschnitt: '50% 40%',
-    zeit: '1900 v. Chr. bis heute', von: -1900,
-    gruppen: [
-      { titel: 'Vor der Demokratie', teile: [
-        { topic: 'selbstregierung-vor-der-demokratie', titel: 'Regieren ohne König', zeit: '1900 v. Chr. – 1650', text: 'Athen, Assur, Städte und die Haudenosaunee: wer durfte mitmachen?' },
-        { topic: 'vom-gedanken-zur-forderung', titel: 'Vom Gedanken zur Forderung', zeit: '1640 – 1789', text: 'Putney, Kaffeehäuser, Rousseau, Genf und die Flugschriften.' },
-      ] },
-      { titel: 'Die Revolutionen', teile: [
-        { topic: 'amerika-1776', titel: 'Wessen Freiheit?', zeit: '1763 – 1783', text: 'Unabhängigkeit, Bürgerkrieg und wer ausgeschlossen blieb.' },
-        { topic: 'verfassung-von-1787', titel: 'Die Angst vor dem Volk', zeit: '1783 – 1791', text: 'Philadelphia streitet, wie viel das Volk selbst entscheiden soll.' },
-        { topic: 'sommer-1789', titel: 'Der Sommer 1789', zeit: '1789', text: 'Ballhaus, Bastille, Menschenrechte und der Marsch der Marktfrauen.' },
-        { topic: 'haiti-revolution', titel: 'Die Freiheit der Versklavten', zeit: '1789 – 1838', text: 'Haiti nimmt die Gleichheit ernst und bekommt eine Rechnung.' },
-        { topic: 'spanisch-amerika-revolutionen', titel: 'Bolívars Meer', zeit: '1808 – 1830', text: 'Aus dem Überseereich werden Republiken, oft mit Generälen.' },
-      ] },
-      { titel: 'Gegner und Kämpfe', teile: [
-        { topic: 'gegner-der-revolution', titel: 'Die anderen hatten auch Gründe', zeit: '1790 – 1848', text: 'Burke, die Vendée, die Päpste, de Maistre und Metternich.' },
-        { topic: 'revolution-1848', titel: 'Der Frühling der Völker', zeit: '1848 – 1851', text: 'Überall siegt die Revolution und verliert dann fast überall.' },
-        { topic: 'frauenwahlrecht', titel: 'Die andere Hälfte', zeit: '1791 – 1971', text: 'Wie Frauen erkämpften, was allgemein hieß und nicht war.' },
-      ] },
-      { titel: 'Krise und Ausbreitung', teile: [
-        { topic: 'demokratien-der-zwischenkriegszeit', titel: 'Als die Demokratien fielen', zeit: '1918 – 1939', text: 'Warum manche die Krise überlebten und andere nicht.' },
-        { topic: 'demokratie-nach-den-kolonialreichen', titel: 'Wählen nach dem Empire', zeit: '1947 – 1977', text: 'Indien, Pakistan und Ghana.' },
-        { topic: 'demokratie-1989', titel: 'Runde Tische und Panzer', zeit: '1974 – 2004', text: 'Von Lissabon bis Kiew, mit Peking als Gegenbild.' },
-        { topic: 'zukunft-der-demokratie', titel: 'Hat die Demokratie Zukunft?', zeit: 'Gegenwart', text: 'Zweifel, Krisen, China und offene Fragen.' },
-      ] },
-    ],
-    wirkung: ['franzoesische-revolution', 'amerika-unabhaengigkeit', 'england-revolution', 'britannien-wahlrecht', 'das-lange-19-jahrhundert-1815-1914', 'die-moderne-welt-seit-1945'],
-  },
-  {
-    slug: 'staatsformen', titel: 'Wie regiert man gut?', leittitel: 'Staatsformen im Vergleich',
-    wirkungTitel: 'Wo die Reihe anschließt',
-    text: 'Könige, Parteien, Priester, Beamte oder ausgeloste Bürger: was leisten sie, und wer kann ihnen widersprechen?',
-    bild: '/bilder/venedig-arsenal-canaletto.jpg', ausschnitt: '50% 40%',
-    zeit: '1032 bis heute', von: 1032,
-    gruppen: [
-      { titel: 'Die Frage', teile: [
-        { topic: 'was-ein-staat-koennen-muss', titel: 'Was ein Staat können muss', zeit: '1660 – heute', text: 'Dänemark, der Kongo und fünf Fragen an jede Herrschaft.' },
-      ] },
-      { titel: 'Herrschaft der wenigen', teile: [
-        { topic: 'herrschaft-der-koenige', titel: 'Der Thron', zeit: '1776 – heute', text: 'Warum es noch Könige gibt, die herrschen.' },
-        { topic: 'venedig-republik-der-wenigen', titel: 'Die Republik der wenigen', zeit: '1032 – 1797', text: 'Venedig und Florenz: kann eine Oberschicht sich bändigen?' },
-        { topic: 'herrschaft-der-beamten', titel: 'Regieren nach Prüfung', zeit: '1064 – heute', text: 'China, Preußen und die Herrschaft der Fähigsten.' },
-      ] },
-      { titel: 'Moderne Herrschaft', teile: [
-        { topic: 'einparteienstaaten', titel: 'Die Partei, die nicht abtritt', zeit: '1917 – heute', text: 'Mexiko, die Sowjetunion und China.' },
-        { topic: 'entwicklungsdiktaturen', titel: 'Erst reich, dann frei?', zeit: '1959 – 1997', text: 'Singapur, Südkorea und Zaire.' },
-        { topic: 'gottesstaaten', titel: 'Regieren im Namen Gottes', zeit: '756 – heute', text: 'Iran und der Kirchenstaat.' },
-      ] },
-      { titel: 'Ein anderer Weg', teile: [
-        { topic: 'buergerraete-und-losverfahren', titel: 'Das Los und die Bürgerräte', zeit: 'Antike – heute', text: 'Irland, Frankreich und Ostbelgien.' },
-      ] },
-    ],
-    wirkung: ['china-staat-heute', 'china-beamte', 'papsttum', 'iran-moderne', 'das-kurze-20-jahrhundert-1914-1991'],
   },
   {
     slug: 'kommunismus', titel: 'Kommunismus', leittitel: 'Traum, Revolution und Wirklichkeit',
@@ -644,65 +548,111 @@ export const UMBRUECHE: Reihe[] = [
     ],
     wirkung: ['menschwerdung-drei-millionen-jahre', 'ausbreitung-des-menschen', 'ende-der-eiszeit', 'vom-fruehen-menschen-zu-zivilisationen'],
   },
-  {
-    slug: 'computer', titel: 'Geschichte des Computers', leittitel: 'Von der Zahnradmaschine zur denkenden Maschine?',
-    bild: '/bilder/babbage-differenzmaschine-2.jpg', ausschnitt: '50% 45%',
-    wirkungTitel: 'Davor und danach',
-    text: 'Wie wurde aus einem Rechengerät eine Maschine für alles, wer hat sie gebaut, und was macht sie mit uns?',
-    zeit: '1791 bis heute', von: 1791,
-    gruppen: [
-      { titel: 'Idee und Maschine', teile: [
-        { topic: 'babbage-und-lovelace', titel: 'Babbage und Lovelace', zeit: '1791 – 1871', text: 'Die Maschine, die nie gebaut wurde, und die Frage nach dem ersten Programm.' },
-        { topic: 'wer-erfand-den-computer', titel: 'Wer hat den Computer erfunden?', zeit: '1928 – 1946', text: 'Turing, Zuse, Atanasoff, Colossus, ENIAC und ein Urteil.' },
-      ] },
-      { titel: 'Programm und Chip', teile: [
-        { topic: 'das-gespeicherte-programm', titel: 'Das Programm zieht in den Speicher', zeit: '1945 – 1970', text: 'Befehle als Zahlen, die Programmiererinnen und die Softwarekrise.' },
-        { topic: 'transistor-und-chip', titel: 'Aus Sand wird Rechenkraft', zeit: '1947 – heute', text: 'Transistor, Chip, Prozessor und die Fabriken, an denen die Welt hängt.' },
-      ] },
-      { titel: 'Im Alltag', teile: [
-        { topic: 'pc-netz-telefon', titel: 'Der Computer kommt nach Hause', zeit: '1962 – heute', text: 'Heimcomputer, Netz, Web und Telefon, und wem das alles gehört.' },
-        { topic: 'koennen-maschinen-denken', titel: 'Können Maschinen denken?', zeit: '1950 – heute', text: 'Turings Frage, zwei Winter der KI und die Sprachmodelle.' },
-      ] },
-    ],
-    wirkung: ['geschichte-des-rechnens', 'industrielle-revolution', 'geschichte-der-arbeit', 'was-diesmal-anders-ist'],
-  },
 ];
 
-export const ENTDECKUNGEN: Reihe[] = [
+/** Denken & Deuten: Fragen an die Geschichte und an das, was wir aus ihr schließen. */
+export const DENKEN: Reihe[] = [
   {
-    slug: 'erforschung-der-welt', titel: 'Die Erforschung der Welt', leittitel: 'Wie die Welt sich kennenlernte',
-    zeit: '1000 v. Chr. – 1935', von: -1000,
+    slug: 'was-wirklich-geschah', titel: 'Was wirklich geschah?', leittitel: 'Wie wir die Vergangenheit kennen und erzählen',
+    wirkungTitel: 'Die Ereignisse zum Nachlesen',
+    text: 'Jede Erzählung wählt aus und deutet. Was können wir dann über die Vergangenheit wissen, und wann ist eine Darstellung einfach falsch?',
+    bild: '/bilder/papst-schenkung.jpg',
+    zeit: 'Antike bis heute', von: -440,
+    gruppen: [
+      { titel: 'Stimmen und Spuren', teile: [
+        { topic: 'eine-nacht-viele-geschichten', titel: 'Die Nacht, die jeder anders erzählt', zeit: '1989', text: 'Der 9. November in Berlin, Moskau, Washington und Warschau.' },
+        { topic: 'woher-wir-das-wissen', titel: 'Woher wir das wissen', zeit: 'Antike bis heute', text: 'Eine gefälschte Schenkung und das Handwerk, Quellen zu prüfen.' },
+        { topic: '1492-wessen-stimme', titel: '1492, wenn eine Seite schweigt', zeit: '1492 – heute', text: 'Was lässt sich sagen, wenn fast nur eine Seite geschrieben hat?' },
+      ] },
+      { titel: 'Macht, Grenze und Antwort', teile: [
+        { topic: 'wer-schreibt-geschichte', titel: 'Wer schreibt die Geschichte?', zeit: '1861 – heute', text: 'Der amerikanische Bürgerkrieg und die Erinnerung der Verlierer.' },
+        { topic: 'deutung-und-faelschung', titel: 'Wo die Deutung endet', zeit: '1983 – 2000', text: 'Ein Prozess in London und der Unterschied zwischen Sicht und Fälschung.' },
+        { topic: 'objektive-geschichte', titel: 'Gibt es eine objektive Geschichte?', zeit: '1824 – heute', text: 'Historikerstreit, Nietzsche, Carr und das Veto der Quellen.' },
+      ] },
+    ],
+    wirkung: ['demokratie-1989', 'amerikanischer-buergerkrieg', 'westfahrt', 'die-idee-vom-untergang'],
+  },
+  {
+    slug: 'zivilisationen', titel: 'Gehen Zivilisationen unter?', leittitel: 'Eine alte Idee auf dem Prüfstand',
+    wirkungTitel: 'Die Fälle zum Nachlesen',
+    text: 'Folgen Reiche und Kulturen wiederkehrenden Mustern, und was folgt daraus für unsere Gegenwart?',
+    bild: '/bilder/enden-konstantinopel-1204.jpg', ausschnitt: '50% 45%',
+    zeit: 'Antike bis heute', von: -146,
+    gruppen: [
+      { titel: 'Die Idee und die Fälle', teile: [
+        { topic: 'die-idee-vom-untergang', titel: 'Die Idee vom Untergang', zeit: '150 v. Chr. – heute', text: 'Von Polybios über Ibn Chaldun zu Spengler und Toynbee.' },
+        { topic: 'wie-reiche-enden', titel: 'Wie Reiche enden', zeit: '476 – 1922', text: 'Rom, Byzanz, Bagdad, die Maya, China und die Osmanen.' },
+      ] },
+      { titel: 'Die Probe und die Gegenwart', teile: [
+        { topic: 'gesetze-des-zerfalls', titel: 'Gibt es Gesetze des Zerfalls?', zeit: 'Forschung', text: 'Tainter, Turchin, Institutionen, Datenreihen und Poppers Einwand.' },
+        { topic: 'westen-im-niedergang', titel: 'Ist der Westen im Niedergang?', zeit: '1793 – heute', text: 'Eine Ausnahme, viele Abgesänge und die Verschiebung nach Asien.' },
+        { topic: 'was-diesmal-anders-ist', titel: 'Was diesmal anders ist', zeit: '1800 – heute', text: 'Industrie, Atomwaffen, Klima und die Frage, ob man gegensteuern kann.' },
+      ] },
+    ],
+    wirkung: ['rom-untergang-europa-lang', 'china', 'osmanen-safawiden-moguln', 'der-westen-erobert-die-welt-1750-1914', 'die-moderne-welt-seit-1945'],
+  },
+  {
+    slug: 'staatsformen', titel: 'Wie regiert man gut?', leittitel: 'Staatsformen im Vergleich',
     wirkungTitel: 'Wo die Reihe anschließt',
-    text: 'Wer wusste was von der Welt, wie kam das Wissen zusammen, und wer bezahlte dafür?',
+    text: 'Könige, Parteien, Priester, Beamte oder ausgeloste Bürger: was leisten sie, und wer kann ihnen widersprechen?',
+    bild: '/bilder/venedig-arsenal-canaletto.jpg', ausschnitt: '50% 40%',
+    zeit: '1032 bis heute', von: 1032,
     gruppen: [
-      { titel: 'Viele Welten', teile: [
-        { topic: 'polynesien-seefahrt', titel: 'Die Meere der Ozeanier', zeit: '1000 v. Chr. – 1300', text: 'Lapita-Leute und Polynesier: Seefahrt ohne Instrumente und Schrift.' },
-        { topic: 'antike-entdecker', titel: 'Am Rand der Karte', zeit: '500 v. Chr. – 150', text: 'Hanno, Pytheas, Zhang Qian und Ptolemäus: was die Antike von der Welt wusste.' },
-        { topic: 'wikinger-atlantik', titel: 'Nordwärts und westwärts', zeit: '800–1450', text: 'Island, Grönland, Vinland und das Ende der Grönländer.' },
-        { topic: 'mongolenzeit-reisende', titel: 'Gesandte bei den Mongolen', zeit: '1240–1370', text: 'Rubruk, Marco Polo und Rabban Sauma, der den Weg andersherum nahm.' },
-        { topic: 'indischer-ozean-reisende', titel: 'Der Ozean mit dem Monsun', zeit: '1300–1500', text: 'Ibn Battuta, Zheng He, Kaufleute und Lotsen auf einem längst befahrenen Meer.' },
+      { titel: 'Die Frage', teile: [
+        { topic: 'was-ein-staat-koennen-muss', titel: 'Was ein Staat können muss', zeit: '1660 – heute', text: 'Dänemark, der Kongo und fünf Fragen an jede Herrschaft.' },
       ] },
-      { titel: 'Die Meere verbinden sich', teile: [
-        { topic: 'portugal-seeweg', titel: 'Um Afrika nach Indien', zeit: '1415–1500', text: 'Schiffe, Karten, Geheimnisse und Gewalt auf dem Weg nach Calicut.' },
-        { topic: 'westfahrt', titel: 'Nach Westen', zeit: '1492–1510', text: 'Kolumbus’ Irrtum und wie „Amerika“ auf die Karte kam.' },
-        { topic: 'weltumsegelung', titel: 'Einmal um die Erde', zeit: '1519–1600', text: 'Fünf Schiffe fahren aus, eines kommt zurück.' },
-        { topic: 'pazifik-suedland', titel: 'Der gesuchte Südkontinent', zeit: '1567–1800', text: 'Tasman, Cook, Tupaia: ein Erdteil verschwindet von den Karten.' },
+      { titel: 'Herrschaft der wenigen', teile: [
+        { topic: 'herrschaft-der-koenige', titel: 'Der Thron', zeit: '1776 – heute', text: 'Warum es noch Könige gibt, die herrschen.' },
+        { topic: 'venedig-republik-der-wenigen', titel: 'Die Republik der wenigen', zeit: '1032 – 1797', text: 'Venedig und Florenz: kann eine Oberschicht sich bändigen?' },
+        { topic: 'herrschaft-der-beamten', titel: 'Regieren nach Prüfung', zeit: '1064 – heute', text: 'China, Preußen und die Herrschaft der Fähigsten.' },
       ] },
-      { titel: 'Vermessen und verstehen', teile: [
-        { topic: 'naturforscher-reisen', titel: 'Die Natur als Ganzes', zeit: '1699–1860', text: 'Merian, Humboldt, Darwin, Wallace und ihre Helfer.' },
-        { topic: 'afrika-expeditionen', titel: 'Ins Innere Afrikas', zeit: '1795–1900', text: 'Wer führte die Reisenden, und wie aus Erforschung Eroberung wurde.' },
-        { topic: 'binnenland-expeditionen', titel: 'Berge, Steppen, weiter Westen', zeit: '1800–1935', text: 'Lewis und Clark, Nain Singh, Hedin, Gertrude Bell: Vermessung für Staaten.' },
+      { titel: 'Moderne Herrschaft', teile: [
+        { topic: 'einparteienstaaten', titel: 'Die Partei, die nicht abtritt', zeit: '1917 – heute', text: 'Mexiko, die Sowjetunion und China.' },
+        { topic: 'entwicklungsdiktaturen', titel: 'Erst reich, dann frei?', zeit: '1959 – 1997', text: 'Singapur, Südkorea und Zaire.' },
+        { topic: 'gottesstaaten', titel: 'Regieren im Namen Gottes', zeit: '756 – heute', text: 'Iran und der Kirchenstaat.' },
       ] },
-      { titel: 'Die letzten Grenzen', teile: [
-        { topic: 'arktis', titel: 'Das Eis im Norden', zeit: '1845–1930', text: 'Franklin, die Inuit, Nansen und der Streit um den Pol.' },
-        { topic: 'antarktis', titel: 'Das Eis im Süden', zeit: '1897–1922', text: 'Amundsen, Scott, Mawson, Shackleton.' },
+      { titel: 'Ein anderer Weg', teile: [
+        { topic: 'buergerraete-und-losverfahren', titel: 'Das Los und die Bürgerräte', zeit: 'Antike – heute', text: 'Irland, Frankreich und Ostbelgien.' },
       ] },
     ],
-    wirkung: ['amerika-aufbruch', 'handel-und-macht', 'china-und-die-welt', 'georg-forster', 'leo-africanus', 'britische-wissenschaft'],
+    wirkung: ['china-staat-heute', 'china-beamte', 'papsttum', 'iran-moderne', 'das-kurze-20-jahrhundert-1914-1991'],
+  },
+  {
+    slug: 'demokratie', titel: 'Wer ist das Volk?', leittitel: 'Revolutionen, Demokratie und ihre Grenzen',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wie aus dem Gedanken, das Volk solle mitregieren, eine Staatsform wurde, wer draußen blieb und ob sie Zukunft hat.',
+    bild: '/bilder/sommer-1789-bastille-thevenin.jpg', ausschnitt: '50% 40%',
+    zeit: '1900 v. Chr. bis heute', von: -1900,
+    gruppen: [
+      { titel: 'Vor der Demokratie', teile: [
+        { topic: 'selbstregierung-vor-der-demokratie', titel: 'Regieren ohne König', zeit: '1900 v. Chr. – 1650', text: 'Athen, Assur, Städte und die Haudenosaunee: wer durfte mitmachen?' },
+        { topic: 'vom-gedanken-zur-forderung', titel: 'Vom Gedanken zur Forderung', zeit: '1640 – 1789', text: 'Putney, Kaffeehäuser, Rousseau, Genf und die Flugschriften.' },
+      ] },
+      { titel: 'Die Revolutionen', teile: [
+        { topic: 'amerika-1776', titel: 'Wessen Freiheit?', zeit: '1763 – 1783', text: 'Unabhängigkeit, Bürgerkrieg und wer ausgeschlossen blieb.' },
+        { topic: 'verfassung-von-1787', titel: 'Die Angst vor dem Volk', zeit: '1783 – 1791', text: 'Philadelphia streitet, wie viel das Volk selbst entscheiden soll.' },
+        { topic: 'sommer-1789', titel: 'Der Sommer 1789', zeit: '1789', text: 'Ballhaus, Bastille, Menschenrechte und der Marsch der Marktfrauen.' },
+        { topic: 'haiti-revolution', titel: 'Die Freiheit der Versklavten', zeit: '1789 – 1838', text: 'Haiti nimmt die Gleichheit ernst und bekommt eine Rechnung.' },
+        { topic: 'spanisch-amerika-revolutionen', titel: 'Bolívars Meer', zeit: '1808 – 1830', text: 'Aus dem Überseereich werden Republiken, oft mit Generälen.' },
+      ] },
+      { titel: 'Gegner und Kämpfe', teile: [
+        { topic: 'gegner-der-revolution', titel: 'Die anderen hatten auch Gründe', zeit: '1790 – 1848', text: 'Burke, die Vendée, die Päpste, de Maistre und Metternich.' },
+        { topic: 'revolution-1848', titel: 'Der Frühling der Völker', zeit: '1848 – 1851', text: 'Überall siegt die Revolution und verliert dann fast überall.' },
+        { topic: 'frauenwahlrecht', titel: 'Die andere Hälfte', zeit: '1791 – 1971', text: 'Wie Frauen erkämpften, was allgemein hieß und nicht war.' },
+      ] },
+      { titel: 'Krise und Ausbreitung', teile: [
+        { topic: 'demokratien-der-zwischenkriegszeit', titel: 'Als die Demokratien fielen', zeit: '1918 – 1939', text: 'Warum manche die Krise überlebten und andere nicht.' },
+        { topic: 'demokratie-nach-den-kolonialreichen', titel: 'Wählen nach dem Empire', zeit: '1947 – 1977', text: 'Indien, Pakistan und Ghana.' },
+        { topic: 'demokratie-1989', titel: 'Runde Tische und Panzer', zeit: '1974 – 2004', text: 'Von Lissabon bis Kiew, mit Peking als Gegenbild.' },
+        { topic: 'zukunft-der-demokratie', titel: 'Hat die Demokratie Zukunft?', zeit: 'Gegenwart', text: 'Zweifel, Krisen, China und offene Fragen.' },
+      ] },
+    ],
+    wirkung: ['franzoesische-revolution', 'amerika-unabhaengigkeit', 'england-revolution', 'britannien-wahlrecht', 'das-lange-19-jahrhundert-1815-1914', 'die-moderne-welt-seit-1945'],
   },
 ];
 
-export const ALLTAG: Reihe[] = [
+/** Mensch & Welt: wie Menschen lebten, was sie erfanden und wie sie die Welt kennenlernten. */
+export const MENSCH_WELT: Reihe[] = [
   {
     slug: 'ein-tag-im-leben', titel: 'Ein Tag im Leben', leittitel: 'Neun Fenster in vergangene Welten',
     bild: '/bilder/alltag-pompeji-paar.jpg', ausschnitt: '50% 25%',
@@ -770,17 +720,71 @@ export const ALLTAG: Reihe[] = [
     ],
     wirkung: ['geschichte-der-arbeit', 'geschichte-der-kindheit', 'geschichte-der-lebensmittelversorgung', 'geschichte-des-geldes', 'kalender-und-zeitmessung-lang', 'pc-netz-telefon'],
   },
+  {
+    slug: 'erforschung-der-welt', titel: 'Die Erforschung der Welt', leittitel: 'Wie die Welt sich kennenlernte',
+    zeit: '1000 v. Chr. – 1935', von: -1000,
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wer wusste was von der Welt, wie kam das Wissen zusammen, und wer bezahlte dafür?',
+    gruppen: [
+      { titel: 'Viele Welten', teile: [
+        { topic: 'polynesien-seefahrt', titel: 'Die Meere der Ozeanier', zeit: '1000 v. Chr. – 1300', text: 'Lapita-Leute und Polynesier: Seefahrt ohne Instrumente und Schrift.' },
+        { topic: 'antike-entdecker', titel: 'Am Rand der Karte', zeit: '500 v. Chr. – 150', text: 'Hanno, Pytheas, Zhang Qian und Ptolemäus: was die Antike von der Welt wusste.' },
+        { topic: 'wikinger-atlantik', titel: 'Nordwärts und westwärts', zeit: '800–1450', text: 'Island, Grönland, Vinland und das Ende der Grönländer.' },
+        { topic: 'mongolenzeit-reisende', titel: 'Gesandte bei den Mongolen', zeit: '1240–1370', text: 'Rubruk, Marco Polo und Rabban Sauma, der den Weg andersherum nahm.' },
+        { topic: 'indischer-ozean-reisende', titel: 'Der Ozean mit dem Monsun', zeit: '1300–1500', text: 'Ibn Battuta, Zheng He, Kaufleute und Lotsen auf einem längst befahrenen Meer.' },
+      ] },
+      { titel: 'Die Meere verbinden sich', teile: [
+        { topic: 'portugal-seeweg', titel: 'Um Afrika nach Indien', zeit: '1415–1500', text: 'Schiffe, Karten, Geheimnisse und Gewalt auf dem Weg nach Calicut.' },
+        { topic: 'westfahrt', titel: 'Nach Westen', zeit: '1492–1510', text: 'Kolumbus’ Irrtum und wie „Amerika“ auf die Karte kam.' },
+        { topic: 'weltumsegelung', titel: 'Einmal um die Erde', zeit: '1519–1600', text: 'Fünf Schiffe fahren aus, eines kommt zurück.' },
+        { topic: 'pazifik-suedland', titel: 'Der gesuchte Südkontinent', zeit: '1567–1800', text: 'Tasman, Cook, Tupaia: ein Erdteil verschwindet von den Karten.' },
+      ] },
+      { titel: 'Vermessen und verstehen', teile: [
+        { topic: 'naturforscher-reisen', titel: 'Die Natur als Ganzes', zeit: '1699–1860', text: 'Merian, Humboldt, Darwin, Wallace und ihre Helfer.' },
+        { topic: 'afrika-expeditionen', titel: 'Ins Innere Afrikas', zeit: '1795–1900', text: 'Wer führte die Reisenden, und wie aus Erforschung Eroberung wurde.' },
+        { topic: 'binnenland-expeditionen', titel: 'Berge, Steppen, weiter Westen', zeit: '1800–1935', text: 'Lewis und Clark, Nain Singh, Hedin, Gertrude Bell: Vermessung für Staaten.' },
+      ] },
+      { titel: 'Die letzten Grenzen', teile: [
+        { topic: 'arktis', titel: 'Das Eis im Norden', zeit: '1845–1930', text: 'Franklin, die Inuit, Nansen und der Streit um den Pol.' },
+        { topic: 'antarktis', titel: 'Das Eis im Süden', zeit: '1897–1922', text: 'Amundsen, Scott, Mawson, Shackleton.' },
+      ] },
+    ],
+    wirkung: ['amerika-aufbruch', 'handel-und-macht', 'china-und-die-welt', 'georg-forster', 'leo-africanus', 'britische-wissenschaft'],
+  },
+  {
+    slug: 'computer', titel: 'Geschichte des Computers', leittitel: 'Von der Zahnradmaschine zur denkenden Maschine?',
+    bild: '/bilder/babbage-differenzmaschine-2.jpg', ausschnitt: '50% 45%',
+    wirkungTitel: 'Davor und danach',
+    text: 'Wie wurde aus einem Rechengerät eine Maschine für alles, wer hat sie gebaut, und was macht sie mit uns?',
+    zeit: '1791 bis heute', von: 1791,
+    gruppen: [
+      { titel: 'Idee und Maschine', teile: [
+        { topic: 'babbage-und-lovelace', titel: 'Babbage und Lovelace', zeit: '1791 – 1871', text: 'Die Maschine, die nie gebaut wurde, und die Frage nach dem ersten Programm.' },
+        { topic: 'wer-erfand-den-computer', titel: 'Wer hat den Computer erfunden?', zeit: '1928 – 1946', text: 'Turing, Zuse, Atanasoff, Colossus, ENIAC und ein Urteil.' },
+      ] },
+      { titel: 'Programm und Chip', teile: [
+        { topic: 'das-gespeicherte-programm', titel: 'Das Programm zieht in den Speicher', zeit: '1945 – 1970', text: 'Befehle als Zahlen, die Programmiererinnen und die Softwarekrise.' },
+        { topic: 'transistor-und-chip', titel: 'Aus Sand wird Rechenkraft', zeit: '1947 – heute', text: 'Transistor, Chip, Prozessor und die Fabriken, an denen die Welt hängt.' },
+      ] },
+      { titel: 'Im Alltag', teile: [
+        { topic: 'pc-netz-telefon', titel: 'Der Computer kommt nach Hause', zeit: '1962 – heute', text: 'Heimcomputer, Netz, Web und Telefon, und wem das alles gehört.' },
+        { topic: 'koennen-maschinen-denken', titel: 'Können Maschinen denken?', zeit: '1950 – heute', text: 'Turings Frage, zwei Winter der KI und die Sprachmodelle.' },
+      ] },
+    ],
+    wirkung: ['geschichte-des-rechnens', 'industrielle-revolution', 'geschichte-der-arbeit', 'was-diesmal-anders-ist'],
+  },
 ];
+
 
 export const RUBRIKEN = {
   religionen: { slug: 'religionen', titel: 'Religionen', farbe: 'violett', reihen: REIHEN },
   kulturen: { slug: 'kulturen', titel: 'Kulturen', farbe: 'petrol', reihen: KULTUREN },
   umbrueche: { slug: 'umbrueche', titel: 'Umbrüche', farbe: 'ocker', reihen: UMBRUECHE },
-  entdeckungen: { slug: 'entdeckungen', titel: 'Entdeckungen', farbe: 'gruen', reihen: ENTDECKUNGEN },
-  alltag: { slug: 'alltag', titel: 'Alltag', farbe: 'rot', reihen: ALLTAG },
+  denken: { slug: 'denken', titel: 'Denken & Deuten', farbe: 'blau', reihen: DENKEN },
+  'mensch-und-welt': { slug: 'mensch-und-welt', titel: 'Mensch & Welt', farbe: 'gruen', reihen: MENSCH_WELT },
 };
-const ALLE = [...REIHEN, ...KULTUREN, ...UMBRUECHE, ...ENTDECKUNGEN, ...ALLTAG];
-export const rubrik = (r: Reihe) => (ALLTAG.includes(r) ? RUBRIKEN.alltag : ENTDECKUNGEN.includes(r) ? RUBRIKEN.entdeckungen : UMBRUECHE.includes(r) ? RUBRIKEN.umbrueche : KULTUREN.includes(r) ? RUBRIKEN.kulturen : RUBRIKEN.religionen);
+const ALLE = Object.values(RUBRIKEN).flatMap((r) => r.reihen);
+export const rubrik = (r: Reihe) => Object.values(RUBRIKEN).find((x) => x.reihen.includes(r))!;
 
 export const teile = (r: Reihe) => r.gruppen.flatMap((g) => g.teile);
 
