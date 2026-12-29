@@ -176,6 +176,8 @@ Er merkte, wie nah Erfolg und Absturz beieinanderlagen. Abends, so erzählte er,
 
 Ende August 1859 stieß Edwin Drake bei Titusville im Westen Pennsylvanias in wenigen Dutzend Metern Tiefe auf Öl. Das Tal des Oil Creek verwandelte sich. Bohrtürme wuchsen an den Hängen, Fuhrwerke versanken im Schlamm, Städte entstanden in Wochen und verschwanden ebenso schnell.
 
+![Schwarzweißfoto: Dutzende hölzerne Bohrtürme und Bretterbuden an einem kahlen Hang voller Baumstümpfe.](/bilder/rockefeller-pioneer-run.jpg "Turm an Turm am unteren Pioneer Run im Ölgebiet von Pennsylvania. Der Wald ist gefällt, an einer Bude hängen die Schilder zweier Ölgesellschaften. | Foto: unbekannt, Abzug auf 1895 datiert, [Library of Congress über Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Shoe_%26_Leather_Petroleum_Company_and_the_Foster_Farm_Oil_Company,_on_lower_Pioneer_Run,_Pa._LCCN2005686702.jpg), gemeinfrei.")
+
 Gebraucht wurde das Öl vor allem als Licht. Destilliert ergab es Kerosin, Petroleum für die Lampe. Das war billiger und heller als vieles, was bis dahin in den Häusern brannte, vom Walöl bis zum Talg. Daneben fielen Schmierstoffe, Paraffin und Benzin an, das damals kaum jemand haben wollte.
 
 Die Förderung war wild. Wer ein Stück Land besaß oder pachtete, bohrte so schnell wie möglich, weil der Nachbar sonst dasselbe Öl aus dem Untergrund zog. Fiel ein großer Brunnen an, stürzten die Preise. Versiegte er, stiegen sie. Ein Vermögen konnte in einem Monat entstehen und im nächsten verschwinden.
@@ -344,6 +346,8 @@ Die Stärke dieser Ordnung lag darin, dass sie aus Konkurrenten Mitarbeiter mach
 
 Dass solche Ordnung Kosten senkt, ist schwer zu bestreiten. Der Wirtschaftshistoriker Alfred Chandler hat in den 1970er Jahren gerade diese Art der Führung großer Unternehmen als Fortschritt beschrieben. Offen ist, wie viel von Standards Gewinn daher kam und wie viel aus der Macht, anderen die Bedingungen zu diktieren.
 
+![Schwarzweißfoto: Ein Mann mit Schnurrbart, in dunklem Anzug mit Weste und Uhrkette, sitzt und blickt in die Kamera.](/bilder/rockefeller-portraet-1895.jpg "Rockefeller um 1895, mit etwa sechsundfünfzig Jahren. Er stand damals an der Spitze des Konzerns und begann, sich aus der täglichen Leitung zurückzuziehen. | Foto: unsigniert, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_J._D._Rockefeller.jpg), gemeinfrei.")
+
 ### Der schärfste Kritiker wird Nachfolger
 
 John Dustin Archbold, 1848 als Sohn eines Methodistenpredigers in Ohio geboren, war mit sechzehn ins Öltal gegangen. Als Standard dort die Raffinerien aufkaufte, gehörte er zu den lautesten Gegnern. Dann wechselte er die Seite und wurde Rockefellers engster Mitarbeiter und geschicktester Unterhändler. Von 1882 an sprach meist er für den Konzern.
@@ -439,6 +443,8 @@ Sie studierte als einzige Frau ihres Jahrgangs am Allegheny College, arbeitete a
 Ihre wichtigste Quelle saß in 26 Broadway. Der Schriftsteller Mark Twain machte sie mit Henry H. Rogers bekannt, inzwischen einem der mächtigsten Männer des Konzerns. Anfang 1902 führte sie lange Gespräche mit ihm. Rogers glaubte womöglich, die Arbeit werde freundlich ausfallen. Er sprach auch dann noch mit ihr, als die ersten Folgen erschienen waren.
 
 Ihr eigentliches Werkzeug aber waren Akten. Seit 1872 war Standard immer wieder untersucht worden: vom Kongress, von den Parlamenten in New York und Ohio, vor Gerichten. In diesen Protokollen standen Aussagen unter Eid, Verträge, Frachtsätze. Tarbell und ihre Mitarbeiter gruben sie aus und setzten sie zu einer Geschichte zusammen. Im Vorwort schrieb sie, kaum ein Geschäftsunternehmen lasse sich so gut aus verlässlichen Dokumenten nachzeichnen.
+
+![Schwarzweißfoto: Eine Frau mit hochgestecktem Haar und hochgeschlossenem dunklem Kleid blickt ernst in die Kamera.](/bilder/rockefeller-tarbell-1904.jpg "Ida Tarbell 1904, im Jahr, in dem ihre Geschichte der Standard Oil als Buch erschien. | Foto: James E. Purdy, [Library of Congress über Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ida_M._Tarbell_crop.jpg), gemeinfrei.")
 
 Von November 1902 an erschien die Serie in neunzehn Teilen, 1904 als Buch in zwei Bänden. Sie nannte Standard die am vollkommensten entwickelte Vereinigung dieser Art und lobte Fähigkeit und Wagemut ihrer Führung. Gegen die Größe selbst, schrieb sie später, habe sie nie etwas gehabt. Sie hätte dem Konzern gegönnt, so groß und reich zu werden, wie er konnte, wenn er nur mit erlaubten Mitteln gewachsen wäre. Ihr Urteil über den Gründer war hart. Er habe systematisch mit gezinkten Würfeln gespielt, und seit 1872 habe es wohl keinen Augenblick gegeben, in dem er mit einem Konkurrenten fair gestartet sei.
 
@@ -568,6 +574,8 @@ In einer der Gruben unter den Zelten hatten sich vier Frauen und elf Kinder vers
 
 Insgesamt starben an diesem Tag etwa zwanzig Menschen, darunter ein Soldat. Die Bergleute griffen daraufhin zehn Tage lang Gruben und Wachen an. Zusammen mit den Toten von Ludlow starben in diesen Tagen mindestens fünfzig Menschen. Erst Bundestruppen, die Präsident Woodrow Wilson Ende April schickte, beendeten die Kämpfe. Der Historiker Thomas Andrews nennt den Konflikt den tödlichsten Streik der amerikanischen Geschichte.
 
+![Schwarzweißfoto: Verkohlte Bettgestelle, ein Ofen, Fässer und Hausrat auf freiem Feld; einige Menschen gehen zwischen den Trümmern.](/bilder/rockefeller-ludlow-1914.jpg "Was nach dem 20. April 1914 vom Zeltlager in Ludlow blieb. Wo die Zelte standen, liegen Öfen und eiserne Bettgestelle. | Foto: Bain News Service, [Library of Congress über Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ruins_Ludlow_Colony_-_Trinidad,_Col._LCCN2014695836.jpg), gemeinfrei.")
+
 ### „Mein Gewissen spricht mich frei“
 
 Der Zorn richtete sich gegen den Namen Rockefeller. Demonstranten zogen vor 26 Broadway, der Schriftsteller Upton Sinclair griff ihn in einem offenen Brief an. John junior erklärte, er habe den Angriff weder befohlen noch von der Feindschaft der Milizen gewusst, und sein Gewissen spreche ihn frei. Eine Vermittlung Wilsons, die an Tarifverhandlungen geknüpft war, lehnte er ab. Im Dezember 1914 brach die Gewerkschaft den Streik ohne Erfolg ab. 408 Streikende waren verhaftet, 332 wegen Mordes angeklagt worden. Verurteilt wurde nur der Streikführer John Lawson, und das Oberste Gericht Colorados hob sein Urteil später auf. Zweiundzwanzig Gardisten kamen vor ein Militärgericht und wurden freigesprochen.
@@ -603,6 +611,8 @@ Mit besonderer Freude ließ er große Bäume versetzen, mit selbstgebauten Gefä
 ### Der Sohn
 
 John junior hatte nach dem Studium an der Brown University 1897 im Büro des Vaters in 26 Broadway angefangen. 1910 gab er seine Sitze bei Standard und U.S. Steel auf, um das Geben vom Geldverdienen zu trennen, kurz nachdem die Archbold-Briefe den Namen der Firma beschädigt hatten. Ludlow traf ihn trotzdem, denn an der Colorado Fuel and Iron hielt die Familie weiter rund vierzig Prozent. Nach Colorado wurde er ein anderer Arbeitgeber, Gewerkschaften im vollen Sinn ließ er aber weiter nicht zu.
+
+![Schwarzweißfoto: Ein alter und ein junger Mann mit Zylindern gehen nebeneinander eine Straße entlang, umgeben von festlich gekleideten Leuten.](/bilder/rockefeller-mit-sohn.jpg "Vater und Sohn 1910 auf einem Spaziergang, in dem Jahr, in dem John junior seine Sitze bei Standard und U.S. Steel aufgab. Der Name ist auf dem Abzug falsch geschrieben. | Foto: George Grantham Bain, [Library of Congress über Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_Davison_Rockefeller,_full-length_portrait,_walking,_facing_right,_with_his_son_LCCN96508843.jpg), gemeinfrei.")
 
 Sein eigentlicher Beruf wurde das Verteilen des Vermögens. Er gab mehr als 500 Millionen Dollar, ließ das koloniale Williamsburg in Virginia wiederherstellen und baute in der Weltwirtschaftskrise in New York das Rockefeller Center. 1933 zog das Familienbüro von 26 Broadway dorthin um. Aus dem Sitz eines Ölkonzerns war die Verwaltung eines Vermögens geworden.
 
