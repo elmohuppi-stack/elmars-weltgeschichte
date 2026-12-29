@@ -19,4 +19,5 @@ export const BIOGRAFIEN: Biografie[] = [
   { topic: 'leo-africanus', name: 'Leo Africanus', ordnen: 'Leo Africanus', bild: '/bilder/leo-africanus-afrikakarte-1600.jpg', ausschnitt: '50% 0%' },
   { topic: 'm-n-roy', name: 'M. N. Roy', ordnen: 'Roy', bild: '/bilder/roy-portraet-1920.jpg', ausschnitt: '50% 10%' },
   { topic: 'alexander-der-grosse', name: 'Alexander der Große', ordnen: 'Alexander' },
+  { topic: 'william-shakespeare', name: 'William Shakespeare', ordnen: 'Shakespeare' },
 ];

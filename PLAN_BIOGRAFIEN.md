@@ -32,7 +32,7 @@ Stand: 29. Dezember 2026. Die Nummern 2 bis 6 sind seit dem 29. Dezember 2026 ve
 | 20 | Mohammed (Ausbau) | um 570–632 | veröffentlicht |
 | 21 | Alexander der Große | 356–323 v. Chr. | veröffentlicht |
 | 22 | Julius Caesar | 100–44 v. Chr. | vorgemerkt |
-| 23 | William Shakespeare | 1564–1616 | vorgemerkt |
+| 23 | William Shakespeare | 1564–1616 | veröffentlicht |
 | 24 | Benjamin Franklin | 1706–1790 | vorgemerkt |
 | 25 | Thomas Jefferson | 1743–1826 | vorgemerkt |
 | 26 | Abraham Lincoln | 1809–1865 | vorgemerkt |
