@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import KiSuche from '../komponenten/KiSuche.astro';
 import { alleFamilien, schlagwortSlug } from '../lib/artikel';
 
 // Schreibweisen mit gleicher Adresse ("Ägypten", "ägypten") sind ein Schlagwort, wie auf den Schlagwortseiten.
@@ -17,6 +18,11 @@ const buchstaben = [...Map.groupBy(sortiert, ([, { wort }]) => wort[0].normalize
 <Base title="Suche">
   <div class="innen">
     <h1>Suche</h1>
+    <div class="suchreiter" role="group" aria-label="Art der Suche">
+      <button type="button" data-reiter="wort" aria-pressed="true">Suche</button>
+      <button type="button" data-reiter="ki" aria-pressed="false">KI-Suche</button>
+    </div>
+    <div id="wortsuche">
     <input id="suchfeld" type="search" aria-label="Schlagworte und alle Artikel durchsuchen" placeholder="Thema, Name, Stichwort …" autofocus />
     <section id="schlagworte">
       <h2>Schlagworte</h2>
@@ -34,6 +40,8 @@ const buchstaben = [...Map.groupBy(sortiert, ([, { wort }]) => wort[0].normalize
       <p id="suchstatus" role="status"></p>
       <ul id="treffer" class="fassungen"></ul>
     </section>
+    </div>
+    <KiSuche />
   </div>
   <script>
     const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
@@ -97,4 +105,10 @@ const buchstaben = [...Map.groupBy(sortiert, ([, { wort }]) => wort[0].normalize
     // Beim Zurückblättern stellt der Browser die Eingabe wieder her, die Treffer müssen folgen.
     addEventListener('pageshow', () => { if (feld.value) suche(); });
   </script>
+
+<style>
+  .suchreiter { display: flex; gap: 1.6rem; margin-bottom: 1.2rem; }
+  .suchreiter button { font: inherit; color: inherit; background: none; border: 0; border-bottom: 3px solid transparent; padding: .4rem 0; cursor: pointer; }
+  .suchreiter button[aria-pressed="true"] { border-bottom-color: currentColor; font-weight: 700; }
+</style>
 </Base>

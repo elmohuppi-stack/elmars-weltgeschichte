@@ -46,6 +46,13 @@ services:
       - /srv/weltgeschichte-tts/auftraege:/w/auftraege:ro
       - /srv/weltgeschichte-tts/stand:/w/stand:ro
       - /srv/weltgeschichte-tts/vorrang:/w/vorrang
+      # Wer vorziehen darf (verwalter.txt, eine Adresse je Zeile); anmelden dürfen auch andere.
+      - type: bind
+        source: /etc/weltgeschichte-verwalter
+        target: /verwalter
+        read_only: true
+        bind:
+          create_host_path: false
     read_only: true
     cap_drop: [ALL]
     security_opt: ["no-new-privileges:true"]
@@ -62,6 +69,38 @@ services:
         condition: service_completed_successfully
     volumes:
       - weltgeschichte-seiten:/srv:ro
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 512m
+    cpus: 1.0
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8000/gesund"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+      start_interval: 1s
+    restart: unless-stopped
+
+  # KI-Suche der Website (deploy/mcp/frage.py), nur für Angemeldete. Der API-Schlüssel liegt nur auf
+  # dem Server; fehlt der Ordner, soll das Deploy abbrechen.
+  weltgeschichte-frage:
+    container_name: weltgeschichte-frage
+    build: deploy/mcp
+    command: ["python", "-u", "/frage.py"]
+    user: "0:0"
+    depends_on:
+      weltgeschichte-inhalt:
+        condition: service_completed_successfully
+    volumes:
+      - weltgeschichte-seiten:/srv:ro
+      - type: bind
+        source: /etc/weltgeschichte-frage
+        target: /schluessel
+        read_only: true
+        bind:
+          create_host_path: false
     read_only: true
     cap_drop: [ALL]
     security_opt: ["no-new-privileges:true"]

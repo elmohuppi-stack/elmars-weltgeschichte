@@ -208,7 +208,7 @@ cd site && npm run vertonen -- --neu --stimme=erzaehlerin <slug>   # vorhandene 
 4. Jede gelungene Aufnahme ist sofort live, ohne Commit und Deploy: Der Server trägt sie samt Absatzzeiten in `/var/www/weltgeschichte-audio/live.json` ein. Artikelseite und Statusseite laden diese Liste beim Öffnen und übernehmen daraus, was zum heutigen Text passt (`site/src/lib/live.ts`). Die Übersichten erfahren erst beim nächsten Build davon.
 5. `--holen` trägt die Aufnahmen zusätzlich in `site/src/daten/audio.json` ein (nie von Hand ändern), damit der Stand auch im Git steht und die Übersichten ihn kennen. Die Absatzzeiten rechnet es wie der Server (`site/scripts/tts/absatzzeiten.mjs` und `.py`, beide zusammen ändern). Passt der Text nicht mehr zur Aufnahme, entfällt die Markierung; `--veraltete-entfernen` trägt solche Aufnahmen aus, und `--holen` trägt sie nicht wieder ein.
 
-Die Seite *Qualität, Vertonung* zeigt live, was gerade gesprochen wird und welchen Platz jeder Artikel in der Warteschlange hat. Nach der Anmeldung mit Passkey lässt sich ein Artikel dort nach Rückfrage vorziehen; der laufende wird erst zu Ende gesprochen, und zuletzt Vorgezogenes kommt zuerst. Dafür laufen zwei kleine Container neben der Website: `deploy/warteschlange/` liest die Aufträge und legt den Vorrang in `/srv/weltgeschichte-tts/vorrang` ab, wonach sich `arbeiter.py` richtet; oauth2-proxy prüft die Anmeldung bei Pocket ID. Dessen Zugangsdaten stehen nur auf dem Server in `/etc/weltgeschichte-anmeldung/` (Vorlage: `deploy/anmeldung.cfg.example`). Fehlt der Ordner, scheitert das Deploy.
+Die Seite *Qualität, Vertonung* zeigt live, was gerade gesprochen wird und welchen Platz jeder Artikel in der Warteschlange hat. Nach der Anmeldung mit Passkey lässt sich (wenn die Adresse in `verwalter.txt` steht) ein Artikel dort nach Rückfrage vorziehen; der laufende wird erst zu Ende gesprochen, und zuletzt Vorgezogenes kommt zuerst. Dafür laufen zwei kleine Container neben der Website: `deploy/warteschlange/` liest die Aufträge und legt den Vorrang in `/srv/weltgeschichte-tts/vorrang` ab, wonach sich `arbeiter.py` richtet; oauth2-proxy prüft die Anmeldung bei Pocket ID. Dessen Zugangsdaten stehen nur auf dem Server in `/etc/weltgeschichte-anmeldung/` (Vorlage: `deploy/anmeldung.cfg.example`). Fehlt der Ordner, scheitert das Deploy.
 
 Weitere Stimmen stehen in `audio.json` unter `weitere`. Eine neue Stimme braucht einen Eintrag in `STIMMEN` (`site/scripts/tts/arbeiter.py`), einen Namen in `site/src/daten/stimmen.json` und, falls sie mit Qwen entworfen ist, Vorlage und Text in `site/scripts/tts/stimmen/`.
 
@@ -229,6 +229,22 @@ Unter `https://weltgeschichte.elmarhepp.de/mcp` läuft ein MCP-Server: Eine KI w
 - Gesucht wird nach Wörtern, nicht nach Bedeutung. Lange Begriffe treffen auch zusammengesetzte Wörter; Synonyme muss die KI selbst mitgeben.
 - `deploy/nginx/default.conf` bremst bei mehr als 10 Anfragen je Sekunde und Adresse.
 - Die Versionen in `deploy/mcp/requirements.txt` sind fest; zum Anheben `mcp` in einer leeren virtuellen Umgebung installieren und `pip freeze` übernehmen.
+
+## KI-Suche auf der Website
+
+Die Suchseite hat zwei Reiter: die offene Wortsuche (Pagefind) und die **KI-Suche** (`/suche/?ki`) nur für Angemeldete. Der Container `weltgeschichte-frage` (`deploy/mcp/frage.py`) gibt die Frage an DeepSeek; das Modell schlägt mit denselben Werkzeugen wie der MCP-Server nach und antwortet mit Links. Die Fragen gehen an DeepSeek in China, das steht unter dem Eingabefeld.
+
+Auf dem Server, nie im Git:
+
+| Datei | Inhalt |
+|---|---|
+| `/etc/weltgeschichte-frage/api-key` | API-Schlüssel (root, Mode 600) |
+| `/etc/weltgeschichte-anmeldung/emails.txt` | wer sich anmelden und damit fragen darf |
+| `/etc/weltgeschichte-verwalter/verwalter.txt` | wer außerdem Vertonungen vorziehen darf |
+
+**Freunde zulassen:** Konto mit Passkey in Pocket ID anlegen und die Adresse in `emails.txt` ergänzen (oauth2-proxy liest die Datei selbst neu).
+
+**Grenzen:** je Person 50 und insgesamt 200 Fragen am Tag (`FRAGEN_JE_PERSON`, `FRAGEN_INSGESAMT`); die harte Grenze ist das Guthaben beim Anbieter. Das Log nennt je Frage den Verbrauch, nie die Frage. **Anbieter wechseln:** `KI_ADRESSE` und `KI_MODELL` setzen (jede Schnittstelle im Messages-Format, auch die von Anthropic) und den Schlüssel austauschen.
 
 ## Deployment
 

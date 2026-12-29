@@ -1,5 +1,6 @@
 # Vorlage für /etc/weltgeschichte-anmeldung/anmeldung.cfg auf dem Server (root, Mode 600).
-# Hier nur Platzhalter, nie echte Zugangsdaten. Daneben liegt emails.txt mit den zugelassenen Adressen.
+# Hier nur Platzhalter, nie echte Zugangsdaten. Daneben liegt emails.txt mit den zugelassenen Adressen
+# (KI-Suche). Wer auch Vertonungen vorziehen darf, steht in /etc/weltgeschichte-verwalter/verwalter.txt.
 provider = "oidc"
 provider_display_name = "Pocket ID"
 oidc_issuer_url = "https://id.elmarhepp.de"

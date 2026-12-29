@@ -1,0 +1,158 @@
+---
+// Reiter „KI-Suche“ der Suchseite. Der Dienst dahinter: deploy/mcp/frage.py, nur für Angemeldete.
+---
+<section id="ki" hidden>
+  <p id="ki-anmelden" hidden>
+    Die KI beantwortet Fragen in ganzen Sätzen aus den Artikeln dieser Website. Sie ist nur für Angemeldete.
+    <a href="/oauth2/start?rd=%2Fsuche%2F%3Fki">Anmelden</a>
+  </p>
+  <div id="ki-bereich" hidden>
+    <div id="ki-gespraech" aria-live="polite"></div>
+    <p id="ki-status" role="status"></p>
+    <form id="ki-formular">
+      <textarea id="ki-feld" rows="3" maxlength="1000" required aria-label="Frage an die KI" placeholder="In welchen Artikeln geht es um Demokratie und andere Staatsformen?"></textarea>
+      <div class="ki-knoepfe">
+        <button type="submit">Fragen</button>
+        <button type="button" id="ki-neu" hidden>Neues Gespräch</button>
+      </div>
+    </form>
+    <p class="ki-hinweis">Die Fragen werden an DeepSeek in China geschickt und dürfen dort gespeichert werden. Antworten können Fehler enthalten; maßgeblich sind die verlinkten Artikel.</p>
+  </div>
+</section>
+
+<style is:global>
+  #ki { max-width: 45rem; }
+  #ki-gespraech .ki-frage { font-weight: 700; margin-top: 1.6rem; white-space: pre-wrap; }
+  #ki-gespraech .ki-antwort { line-height: 1.6; overflow-wrap: anywhere; }
+  #ki-gespraech ul { list-style: disc; padding-left: 1.3rem; }
+  #ki-gespraech ol { list-style: decimal; padding-left: 1.5rem; }
+  #ki-gespraech a { text-decoration: underline; }
+  #ki-status { color: var(--leise); min-height: 1.5em; }
+  #ki-feld { width: 100%; font: inherit; color: var(--text); background: var(--grund); border: 1px solid var(--leise); border-radius: 4px; padding: .6rem .8rem; resize: vertical; }
+  .ki-knoepfe { display: flex; gap: .6rem; margin-top: .5rem; }
+  .ki-knoepfe button { font: 650 1rem/1.5 var(--schau); color: var(--text); background: var(--grund); border: 1px solid var(--leise); border-radius: 4px; padding: .4rem 1rem; cursor: pointer; }
+  .ki-knoepfe button:disabled { opacity: .4; cursor: default; }
+  .ki-hinweis { color: var(--leise); font-size: .85rem; }
+</style>
+
+<script>
+  import { Marked } from 'marked';
+
+  const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+  const maskiert = (t: string) => t.replace(/[&<>"]/g, (z) => `&#${z.charCodeAt(0)};`);
+  // Die Antwort kommt von einem Sprachmodell: kein HTML, keine Bilder und nur Links auf diese Website.
+  const marked = new Marked({
+    renderer: {
+      html: ({ text }) => maskiert(text),
+      image: ({ text }) => maskiert(text),
+      link({ href, tokens }) {
+        const inhalt = this.parser.parseInline(tokens);
+        const ziel = URL.parse(href, location.origin);
+        const eigen = ziel && ['weltgeschichte.elmarhepp.de', location.host].includes(ziel.host);
+        return eigen ? `<a href="${maskiert(ziel.pathname + ziel.hash)}">${inhalt}</a>` : inhalt;
+      },
+    },
+  });
+
+  const formular = $<HTMLFormElement>('#ki-formular');
+  const feld = $<HTMLTextAreaElement>('#ki-feld');
+  const senden = $<HTMLButtonElement>('#ki-formular button[type=submit]');
+  const neu = $<HTMLButtonElement>('#ki-neu');
+  const gespraech = $('#ki-gespraech');
+  const status = $('#ki-status');
+  // Das Gespräch bleibt beim Zurückblättern vom Artikel erhalten.
+  let verlauf: { role: 'user' | 'assistant'; content: string }[] = JSON.parse(sessionStorage.getItem('ki-verlauf') ?? '[]');
+  let abbruch: AbortController | undefined;
+
+  function absatz(rolle: string, text: string) {
+    const div = document.createElement('div');
+    div.className = rolle === 'user' ? 'ki-frage' : 'ki-antwort';
+    if (rolle === 'user') div.textContent = text;
+    else div.innerHTML = marked.parse(text) as string;
+    gespraech.append(div);
+    neu.hidden = false;
+    return div;
+  }
+  for (const n of verlauf) absatz(n.role, n.content);
+
+  async function frage(text: string) {
+    verlauf.push({ role: 'user', content: text });
+    absatz('user', text);
+    const feldAntwort = absatz('assistant', '');
+    let antwort = '';
+    let fertig = false;
+    abbruch = new AbortController();
+    senden.disabled = true;
+    status.textContent = 'Denkt nach …';
+    try {
+      const r = await fetch('/frage', { method: 'POST', body: JSON.stringify({ verlauf }), signal: abbruch.signal });
+      if (r.status === 401) { zeige(false); return; }
+      if (!r.ok) throw new Error(r.status === 429 ? await r.text() : 'Die KI-Suche ist gerade nicht erreichbar.');
+      const leser = r.body!.pipeThrough(new TextDecoderStream()).getReader();
+      let rest = '';
+      for (;;) {
+        const { value, done } = await leser.read();
+        if (done) break;
+        const teile = (rest + value).split('\n\n');
+        rest = teile.pop()!;
+        for (const teil of teile) {
+          const e = JSON.parse(teil.slice(6));
+          if (e.art === 'schritt') status.textContent = `${e.text} …`;
+          if (e.art === 'text') { antwort += e.text; status.textContent = ''; }
+          if (e.art === 'neu') antwort = '';
+          if (e.art === 'fehler') throw new Error(e.text);
+          if (e.art === 'ende') fertig = true;
+          feldAntwort.innerHTML = marked.parse(antwort) as string;
+        }
+      }
+      if (!fertig) throw new Error('Die Antwort ist abgebrochen.');
+      status.textContent = '';
+      verlauf.push({ role: 'assistant', content: antwort });
+      sessionStorage.setItem('ki-verlauf', JSON.stringify(verlauf));
+    } catch (fehler) {
+      if (abbruch.signal.aborted) return;
+      status.textContent = fehler instanceof Error ? fehler.message : String(fehler);
+      // Die unbeantwortete Frage zurück ins Feld, damit man sie erneut stellen kann.
+      verlauf.pop();
+      feld.value = text;
+    } finally {
+      senden.disabled = false;
+    }
+  }
+
+  formular.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const text = feld.value.trim();
+    if (!text || senden.disabled) return;
+    feld.value = '';
+    frage(text);
+  });
+  // Enter schickt ab, Umschalt+Enter macht eine neue Zeile.
+  feld.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); formular.requestSubmit(); }
+  });
+  neu.addEventListener('click', () => {
+    abbruch?.abort();
+    verlauf = [];
+    sessionStorage.removeItem('ki-verlauf');
+    gespraech.replaceChildren();
+    status.textContent = '';
+    neu.hidden = true;
+  });
+
+  function zeige(angemeldet: boolean) {
+    $('#ki-anmelden').hidden = angemeldet;
+    $('#ki-bereich').hidden = !angemeldet;
+  }
+
+  /** Umschalten zwischen Wortsuche und KI-Suche; `?ki` merkt die Wahl in der Adresse. */
+  async function reiter(ki: boolean) {
+    for (const k of document.querySelectorAll<HTMLButtonElement>('.suchreiter button')) k.setAttribute('aria-pressed', String((k.dataset.reiter === 'ki') === ki));
+    $('#wortsuche').hidden = ki;
+    $('#ki').hidden = !ki;
+    history.replaceState(history.state, '', ki ? '?ki' : location.pathname);
+    if (ki) zeige((await fetch('/frage/angemeldet', { cache: 'no-store' }).catch(() => null))?.status === 204);
+  }
+  for (const k of document.querySelectorAll<HTMLButtonElement>('.suchreiter button')) k.addEventListener('click', () => reiter(k.dataset.reiter === 'ki'));
+  if (new URLSearchParams(location.search).has('ki')) reiter(true);
+</script>
