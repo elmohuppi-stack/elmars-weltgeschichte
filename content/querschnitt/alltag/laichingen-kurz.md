@@ -62,7 +62,7 @@ Und Appollonia? Der Eintrag nennt sie arm, aber von gutem Wandel. Mehr steht nic
 
 Heute steht ein altes Weberhaus aus Laichingen im Freilichtmuseum Beuren. Man kann in die Stube treten und in den Keller hinuntersehen. Der Abstand zwischen dem Haus im Museum und dem im Januar 1757 ist trotzdem groß: Es fehlen der Rauch, die Enge, der Lärm und die Menschen.
 
-Wie man in dem Keller webte, erzählt [das Kapitel über die Dunk](/artikel/alltag-laichingen/#kapitel-3), was das Gericht alles verfolgte, [das Kapitel über den Sonntag](/artikel/alltag-laichingen/#kapitel-10), und den ganzen Tag [die lange Fassung](/artikel/alltag-laichingen/).
+Wie man in dem Keller webte, erzählt [das Kapitel über die Dunk](/artikel/alltag-laichingen/#kapitel-3), was das Gericht alles verfolgte, [das Kapitel über den Sonntag](/artikel/alltag-laichingen/#kapitel-11), und den ganzen Tag [die lange Fassung](/artikel/alltag-laichingen/).
 
 # Quellen und weiterführende Literatur
 

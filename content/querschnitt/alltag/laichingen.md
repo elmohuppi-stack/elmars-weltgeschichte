@@ -33,6 +33,9 @@ fragen:
   - frage: "Konnten die Dorfleute lesen?"
     abschnitt: "Die Bücher im Haus"
     antwort: "Fast jedes Haus besaß Bücher, meist religiöse. Wie gut jeder lesen konnte, sagt das allein nicht."
+  - frage: "Wie wird aus Flachs Garn?"
+    abschnitt: "Vom Halm zum Faden"
+    antwort: "Durch Rösten, Brechen, Hecheln und Spinnen."
 stationen:
   - jahr: 1534
     wann: "1534"
@@ -119,11 +122,15 @@ Gewebt wurde meist glattes Leinen, ein Stoff ohne Muster, der für Hemden, Säck
 
 Die Quellen reden viel von den Webern und wenig von ihren Frauen. Das liegt nicht daran, dass die Frauen weniger taten. Sie spannen, spulten, kochten, versorgten Kinder, gingen aufs Feld, halfen beim Flachs und oft auch beim Verkauf. Wo der Mann im Keller saß, fiel das Übrige auf sie.
 
-Flachs war eine Arbeit über das ganze Jahr. Er wurde im Frühjahr gesät, im Sommer gerauft, also mit der Wurzel ausgezogen, dann getrocknet, geröstet, gebrochen und gehechelt, bis aus den Halmen lange Fasern wurden. Von diesen Schritten erledigten die Frauen viele, oft gemeinsam. Im Januar ist vom Flachs nur noch der Faserbausch am Rocken zu sehen.
+Flachs war eine Arbeit über das ganze Jahr. Er wurde im Frühjahr gesät und im Sommer geerntet, und bis zum fertigen Faden waren viele Schritte nötig. Viele davon erledigten die Frauen, oft gemeinsam. Im Januar ist vom Flachs nur noch der Faserbausch am Rocken zu sehen.
 
 Was Frauen verdienten, steht selten als eigene Zahl in den Büchern, weil es im Haushalt aufging. Der Lohn für gesponnenes Garn war klein. Eine württembergische Rechnung aus dem 19. Jahrhundert kam dennoch zu dem Ergebnis, dass im ganzen Land der Lohn fürs Spinnen zusammen ein Vielfaches des Weberlohns ausmachte, weil so viele Hände daran arbeiteten. Für unser Haus heißt das: Ohne die Spindel stand der Webstuhl still.
 
 Auch Mädchen lernten früh zu spinnen. Was sie sich an Leinen erarbeiteten, konnte ein Teil ihrer Ausstattung für die Ehe werden.
+
+## Vom Halm zum Faden
+
+Bevor ein Weber Leinen weben konnte, lag ein langer Weg hinter dem Faden. Flachs zieht man beim Ernten mit den Wurzeln aus, damit die Fasern lang bleiben, lässt ihn trocknen und streift die Samenkapseln ab. Dann wird er geröstet: Er liegt im Tau oder im Wasser, bis Mikroben das Bindemittel zwischen Stängel und Faser abbauen. Nach dem Trocknen bricht und schlägt man die Stängel, um das Holzige zu lösen, und zieht die Fasern durch eine Hechel, ein Brett mit Stahlspitzen, das sie kämmt. Erst dann wird gesponnen.
 
 ## Acker und Kuh
 
@@ -215,6 +222,7 @@ Wer an das alte Dorf denkt, denkt gern an Ruhe und Sicherheit. In Laichingen sie
 
 # Quellen und weiterführende Literatur
 
+- [Flax](https://en.wikipedia.org/wiki/Flax), Wikipedia.
 - Hans Medick, Weben und Überleben in Laichingen 1650–1900 (1996), hier nach der [Rezension von Stefan Gorißen bei H-Net](https://www.h-net.org/reviews/showrev.php?id=16065). Das Buch selbst wurde nicht gelesen.
 - Kirchenkonventsprotokolle: Stefanie Palm, [Was können uns Kirchenkonventsprotokolle erzählen?](https://blog.eabw.de/2020/08/03/was-koennen-uns-kirchenkonventsprotokolle-aus-dem-laichingen-des-18-jahrhunderts-erzaehlen/), Evangelisches Archiv Baden und Württemberg.
 - Freilichtmuseum: [Beuren](https://de.wikipedia.org/wiki/Freilichtmuseum_Beuren). Weitere Besprechung von Medick: [Pierre Merlin](https://journals.openedition.org/rh19/326).

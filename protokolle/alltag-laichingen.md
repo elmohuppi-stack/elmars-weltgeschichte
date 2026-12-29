@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | nicht gemessen | 1 | 4 | 3 | 15 | 6 |
+| Prüfung 2 (nur neues Kapitel) | 2026-12-29 | 3186 | 0 | 2 | 0 | 5 | 0 |
 
 **Abnahme:** offen
 
@@ -98,3 +99,33 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft). Die H-Net-Rezension wurde beim Schreiben gelesen; die Prüfung konnte sie nicht abrufen.
+
+## Prüfung 2 (2026-12-29)
+
+Umfang auf Auftrag begrenzt: nur das neue Kapitel, die neue Frage und ihre Einbindung. Die früheren Befunde wurden nicht systematisch nachgeprüft; kein Build. Kein Kapitelanker der Kurzfassung ist verrutscht.
+
+### Behauptungen (neu)
+
+Raufen mit Wurzel, Trocknen, Samen entfernen, Tau- oder Wasserröste mit Abbau der Pektine, Brechen, Hecheln: bestätigt (https://en.wikipedia.org/wiki/Flax). Die Quelle sagt nichts zur Reißfestigkeit feuchten Leinengarns.
+
+### Befunde
+
+**B09** · Schwäche · mittel · Aufbau
+- **Stelle:** „Die Frauen und die Arbeit“ und „Vom Halm zum Faden“.
+- **Problem:** Die Flachsschritte stehen zweimal direkt hintereinander.
+- **Vorschlag:** „Er wurde im Frühjahr gesät, im Sommer gerauft, also mit der Wurzel ausgezogen, dann getrocknet, geröstet, gebrochen und gehechelt, bis aus den Halmen lange Fasern wurden. Von diesen Schritten erledigten die Frauen viele, oft gemeinsam.“ → „Er wurde im Frühjahr gesät und im Sommer geerntet, und bis zum fertigen Faden waren viele Schritte nötig. Viele davon erledigten die Frauen, oft gemeinsam.“
+- **Status:** offen
+
+**B10** · Fehler · mittel · Sprache
+- **Stelle:** „Die Dunk unter der Stube, in der es feucht war, half beim Weben, weil Leinengarn dort weniger riss.“
+- **Problem:** Der Relativsatz macht die Stube feucht; inhaltlich doppelt zum Kapitel „Die Dunk“ und gehört nicht zum Weg vom Halm zum Faden.
+- **Vorschlag:** Satz streichen.
+- **Status:** offen
+
+### Urteil
+
+Sachlich richtig, aber doppelt und mit einem schiefen Schlusssatz. Nicht abgenommen.
+
+## Überarbeitung 2 (2026-12-29)
+
+Schwere und mittlere Befunde zum neuen Kapitel eingearbeitet. Keine erneute Prüfung.
