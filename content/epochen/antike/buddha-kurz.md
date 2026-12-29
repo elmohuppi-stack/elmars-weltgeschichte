@@ -59,7 +59,7 @@ Seine Anhänger pilgerten an die Orte seines Lebens. Erzähler füllten die Lüc
 
 Legende sind die vielen Wunder. Wahrscheinlich ist, dass ein Mann gegen den Willen seiner Familie fortging und eine Gemeinschaft schuf, die ihn überlebte. Die Erzähler haben den Preis nicht ganz verschwiegen: Neben dem Lächeln stehen weinende Eltern. Und Ananda am Türpfosten? Statt eines Nachfolgers blieb ihm die Lehre. Die Nachwelt hielt sich daran und erzählte trotzdem von dem, der gegangen war.
 
-Offen bleibt vieles. Warum schon das Jahr seines Todes so schwer zu bestimmen ist, erklärt [das Kapitel über die Datierung](/artikel/buddha/#kapitel-3). Wie aus ihm unbemerkt ein christlicher Heiliger wurde, steht bei der [Reise seiner Lebensgeschichte](/artikel/buddha/#kapitel-14). Was ihm Spötter und ein ehrgeiziger Vetter antaten, lesen Sie bei seinen [Gegnern](/artikel/buddha/#kapitel-11). Alles zusammen erzählt [der ganze Artikel über den Buddha](/artikel/buddha/).
+Offen bleibt vieles. Warum schon das Jahr seines Todes so schwer zu bestimmen ist, erklärt [das Kapitel über die Datierung](/artikel/buddha/#abschnitt-3). Wie aus ihm unbemerkt ein christlicher Heiliger wurde, steht bei der [Reise seiner Lebensgeschichte](/artikel/buddha/#kapitel-17). Was ihm Spötter und ein ehrgeiziger Vetter antaten, lesen Sie bei seinen [Gegnern](/artikel/buddha/#kapitel-13). Alles zusammen erzählt [der ganze Artikel über den Buddha](/artikel/buddha/).
 
 # Quellen und weiterführende Literatur
 
