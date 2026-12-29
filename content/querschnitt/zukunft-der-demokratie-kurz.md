@@ -21,7 +21,7 @@ farbe: "violett"
 zeit: "82 v. Chr. bis 2026"
 created: "2026-12-28"
 erschienen: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Entwurf
@@ -34,11 +34,13 @@ Für viele sah das nach einem Urteil aus: Peking greift zu, Europa schaut zu. Br
 
 Das Urteil kam zu früh. Auf Taiwan, ebenfalls demokratisch regiert, zählte man im gesamten ersten Pandemiejahr nur sieben Coronatote. Die Insel hatte aus dem SARS-Ausbruch von 2003 gelernt.
 
+Über die Deutung dieser Jahre wird allerdings bis heute gestritten. Kritiker wie der Arzt [Wolfgang Wodarg](https://de.wikipedia.org/wiki/Wolfgang_Wodarg) und der Finanzwissenschaftler [Stefan Homburg](https://de.wikipedia.org/wiki/Stefan_Homburg) sehen Corona völlig anders, bis hin zu der Ansicht, die Pandemie sei keine gewesen. Im Bundestag vertritt vor allem die AfD in der Enquete-Kommission zur Pandemie eine andere Sicht. Die große Mehrheit der Fachleute widerspricht.
+
 China wiederum konnte die Seuche fast drei Jahre lang großenteils fernhalten, mit geschlossenen Grenzen, Tests in Massen und versperrten Wohnblöcken. Dann, im November 2022, hielten junge Leute in Shanghai, Peking und anderswo leere weiße Blätter in die Höhe. Kurz darauf gab die Regierung ihre Politik auf. Die Welle traf ein schlecht vorbereitetes Land. Amtlich starben in den Kliniken binnen gut eines Monats rund 60.000 Menschen. Schätzungen von Forschern reichen dagegen bis [1,4 Millionen](https://wwwnc.cdc.gov/eid/article/29/10/23-0585_article) und, allein unter Menschen ab 30, sogar bis [1,9 Millionen](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808734). Das sind Modellrechnungen mit weiten Spannen, niemand hat diese Toten gezählt.
 
 ![Junge Menschen mit Masken stehen nachts im Halbkreis um brennende Kerzen vor einem Schild der Südwest-Jiaotong-Universität, die Gesichter sind unkenntlich gemacht.](/bilder/zukunft-der-demokratie-mahnwache-2022.jpg "Mahnwache an einer Universität in China am 27. November 2022 für die Toten des Brandes in Ürümqi. Aus solchem Gedenken wurde Protest gegen die Null-Covid-Politik. | Bild: [Date20221127, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%8D%97%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6%E5%AD%A6%E7%94%9F%E6%82%BC%E5%BF%B5%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E7%81%AB%E7%81%BE%E9%80%9D%E8%80%85_11.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
-Wer es besser gemacht hat, hängt also vom Jahr ab, in dem man fragt, und vom Land, das man vergleicht. Um mehr als eine Seuche zu beurteilen, braucht es einen anderen Maßstab.
+Wer es besser gemacht hat, hängt also vom Jahr ab, in dem man fragt, und vom Land, das man vergleicht. Um mehr als eine Krise zu beurteilen, braucht es einen anderen Maßstab.
 
 ## Eine Regierung, die verlieren kann
 
@@ -79,6 +81,7 @@ Besonders heikel wird es, wenn viele den Ausnahmezustand selbst wollen. In El Sa
 # Quellen und weiterführende Literatur
 
 - Studien zur Sterblichkeit in China im Winter 2022: Emerging Infectious Diseases 29/10, https://wwwnc.cdc.gov/eid/article/29/10/23-0585_article und JAMA Network Open, https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808734
+- Wolfgang Wodarg und Stefan Homburg, Positionen. https://de.wikipedia.org/wiki/Wolfgang_Wodarg und https://de.wikipedia.org/wiki/Stefan_Homburg
 - Adam Przeworski: Krisen der Demokratie. Berlin 2020.
 - Wahl in Ungarn am 12. April 2026. https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election
 - Korea Herald: Bericht über die Aufhebung des Kriegsrechts, 4. Dezember 2024. https://www.koreaherald.com/view.php?ud=20241204050014

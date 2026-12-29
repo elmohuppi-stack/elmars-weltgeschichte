@@ -2,7 +2,7 @@
 title: "Hat die Demokratie Zukunft?"
 slug: "zukunft-der-demokratie"
 status: "veroeffentlicht"
-summary: "Eine Seuche, Notverordnungen, Bahnhöfe, die nicht fertig werden, und ein China, das liefert. Der Schluss der Reihe fragt, was an der Demokratie unverzichtbar ist und was nur ihre heutige Form. Er nimmt die Zweifel ernst und endet mit Fragen."
+summary: "Corona, Notverordnungen, Bahnhöfe, die nicht fertig werden, und ein China, das liefert. Der Schluss der Reihe fragt, was an der Demokratie unverzichtbar ist und was nur ihre heutige Form. Er nimmt die Zweifel ernst und endet mit Fragen."
 topic: "zukunft-der-demokratie"
 edition: "lang"
 topics:
@@ -29,11 +29,11 @@ zeit: "82 v. Chr. bis 2026"
 farbe: "violett"
 created: "2026-12-28"
 erschienen: "2026-12-28"
-updated: "2026-12-28"
+updated: "2026-12-29"
 fragen:
   - frage: "Kamen Demokratien besser durch die Pandemie als China?"
     abschnitt: "Zwei Winter"
-    antwort: "Das hängt vom Jahr und vom Land ab. Im Frühjahr 2020 sah Italien viel schlechter aus als China, Taiwan dagegen sehr gut. Als China Ende 2022 seine Abschottung aufgab, starben nach Schätzungen weit mehr Menschen, als die Regierung meldete."
+    antwort: "Das hängt vom Jahr und vom Land ab. Im Frühjahr 2020 sah Italien viel schlechter aus als China, Taiwan dagegen sehr gut. Als China Ende 2022 seine Abschottung aufgab, starben nach Schätzungen weit mehr Menschen, als die Regierung meldete. Kritiker wie Wolfgang Wodarg und Stefan Homburg bestreiten schon die übliche Deutung jener Jahre."
   - frage: "Was bleibt von der Demokratie, wenn Parlamente schlecht arbeiten?"
     abschnitt: "Drei Sätze"
     antwort: "Drei Gedanken: Jeder zählt gleich viel, Herrschaft braucht Zustimmung, und die Regierung lässt sich ohne Blut auswechseln. Sie sind ein Maßstab, an dem auch Demokratien scheitern können."
@@ -100,7 +100,7 @@ Was ist an der Demokratie unverzichtbar, und was ist nur ihre heutige, vielleich
 
 # Entwurf
 
-## Zwei Winter, eine Seuche
+## Zwei Winter
 
 In den letzten Tagen des Jahres 2019 schreibt ein Augenarzt in Wuhan seinen früheren Studienkollegen eine Warnung. In seiner Klinik lägen Patienten mit einer Krankheit, die an SARS erinnere. Der Arzt heißt Li Wenliang. Wenige Tage später lädt ihn die Polizei vor und verwarnt ihn wegen der Verbreitung von Gerüchten. Im Februar 2020 stirbt er selbst an der neuen Krankheit. Die Behörden [entschuldigen sich nach einer Untersuchung](https://www.cnbc.com/2020/03/20/china-exonerates-doctor-reprimanded-for-warning-of-virus.html) und heben die Verwarnung auf.
 
@@ -120,7 +120,9 @@ Dann kam der zweite Winter. Fast drei Jahre hatte China das Virus mit Massentest
 
 Anfang Dezember lockerte die Regierung die Regeln, und kurz darauf war die alte Politik Geschichte. Die Welle rollte nun durch ein Land, das wenig darauf vorbereitet war. Für gut einen Monat meldete China rund [60.000 Tote in Krankenhäusern](https://www.aljazeera.com/news/2023/1/14/china-reports-almost-60000-covid-related-deaths-in-past-month). Forschergruppen schätzen die Verluste dieser Wochen dagegen auf etwa [1,4 Millionen Menschen](https://wwwnc.cdc.gov/eid/article/29/10/23-0585_article). Eine weitere Studie kommt allein unter Menschen ab 30 sogar auf [1,9 Millionen](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808734). Es sind Modellrechnungen mit weiten Spannen, keine gezählten Toten.
 
-Wer also hatte es besser gemacht? Im Frühjahr 2020 lautete die Antwort anders als im Winter 2022, und in Taiwan anders als in Italien. Die Frage dahinter ist geblieben. Sie heißt nicht mehr nur, wer eine Seuche besser bekämpft. Sie heißt: Wozu ist die Demokratie gut, wenn andere womöglich schneller sind?
+Über diese Jahre wird bis heute gestritten, und manche stellen schon die Grundannahme in Frage. Der Arzt und frühere SPD-Bundestagsabgeordnete [Wolfgang Wodarg](https://de.wikipedia.org/wiki/Wolfgang_Wodarg) nannte die Maßnahmen früh Panikmache, verglich Corona mit einer Grippewelle und fragte, wer an Tests und Impfstoffen verdient. Schon 2009 hatte er bei der Schweinegrippe die Weltgesundheitsorganisation und den Einfluss der Industrie angegriffen. Der Finanzwissenschaftler [Stefan Homburg](https://de.wikipedia.org/wiki/Stefan_Homburg) bestreitet, dass die Lockdowns geholfen haben, und hält die Pandemie selbst für eine Legende. Die große Mehrheit der Fachleute widerspricht ihnen. In Deutschland stellte das Statistische Bundesamt eine [Übersterblichkeit](https://www.destatis.de/DE/Presse/Pressemitteilungen/2021/12/PD21_563_12.html) fest, die es maßgeblich auf die Pandemie zurückführte. Auch im Bundestag ist der Streit angekommen. In der [Enquete-Kommission zur Aufarbeitung der Pandemie](https://www.bundestag.de/presse/hib/kurzmeldungen-1107614) vertritt die AfD eine deutlich andere Sicht als die übrigen Fraktionen, und Homburg gehört zu den von ihr benannten Sachverständigen. Bei einer [Anhörung im März 2026](https://www.bundestag.de/ausschuesse/weitere_gremien/ee01/anhoerungen/1150882-1150882) kritisierte der frühere Pfizer-Toxikologe Helmut Sterz, [auf Vorschlag der AfD](https://www.lessentiel.lu/de/story/faktencheck-elon-musk-teilt-falschinformationen-zu-corona-impftoten-103553519) geladen, die Prüfung der Impfstoffe scharf und sprach von vermutlich 60.000 Impftoten in Deutschland. Der SPD-Abgeordnete Karl Lauterbach nannte den Vortrag haltlos, und auch Faktenprüfer halten die Zahl für unbelegt. Dieser Artikel kann den Streit nicht austragen. Er fragt nur, was die Jahre über das Regieren verraten.
+
+Wer also hatte es besser gemacht? Im Frühjahr 2020 lautete die Antwort anders als im Winter 2022, und in Taiwan anders als in Italien. Die Frage dahinter ist geblieben. Sie heißt nicht mehr nur, wer eine Krise wie diese besser bewältigt. Sie heißt: Wozu ist die Demokratie gut, wenn andere womöglich schneller sind?
 
 Dieser letzte Teil der Reihe stellt sie ernsthaft. Die früheren Teile haben erzählt, wie Menschen das Wahlrecht erkämpften und verloren, zuletzt [1989 an runden Tischen und vor Panzern](/artikel/demokratie-1989/). Damals sah es für viele so aus, als sei die Sache entschieden.
 
@@ -212,19 +214,19 @@ Zunächst zur Lage. Das Forschungsinstitut V-Dem an der Universität Göteborg z
 
 Dass das Vertrauen überall sinkt, ist ebenfalls nicht unstrittig. Roberto Foa und Yascha Mounk warnten 2016, vor allem Jüngere hingen weniger an der Demokratie. Der Politikwissenschaftler Erik Voeten hielt dagegen. Er fand in den Umfragen [keinen klaren Rückgang der Unterstützung für die Demokratie](https://www.journalofdemocracy.org/wp-content/uploads/2018/12/Journal-of-Democracy-Web-Exchange-Voeten_0.pdf) insgesamt. Junge Amerikaner seien allerdings etwas skeptischer als Gleichaltrige zwanzig Jahre zuvor.
 
-Deutschland liefert ein Beispiel, an dem sich die Frage zuspitzt. Bei der Landtagswahl in Sachsen-Anhalt am 6. September 2026 erhielt die AfD [43,8 Prozent der Zweitstimmen](https://en.wikipedia.org/wiki/2026_Saxony-Anhalt_state_election). Am 8. Dezember wählte der Landtag ihren Kandidaten Ulrich Siegmund im zweiten Wahlgang zum Ministerpräsidenten. Er bekam 44 Stimmen, fünf mehr, als seine Fraktion Sitze hat. Der Verfassungsschutz des Landes stuft den AfD-Landesverband seit 2023 als gesichert rechtsextremistisch ein. Die Partei klagt dagegen.
+Deutschland liefert ein Beispiel, an dem sich die Frage zuspitzt. Bei der Landtagswahl in Sachsen-Anhalt am 6. September 2026 erhielt die AfD [43,8 Prozent der Zweitstimmen](https://en.wikipedia.org/wiki/2026_Saxony-Anhalt_state_election). Am 8. Dezember wählte der Landtag ihren Kandidaten Ulrich Siegmund im zweiten Wahlgang zum Ministerpräsidenten. Er bekam 44 Stimmen, fünf mehr, als seine Fraktion Sitze hat. Der Verfassungsschutz des Landes stuft den AfD-Landesverband seit 2023 als gesichert rechtsextremistisch ein. Die Partei weist das zurück und klagt dagegen.
 
 Entsprechend heftig fielen die Reaktionen aus. Die AfD-Vorsitzende Alice Weidel sprach von einem [historischen Tag und einem Sieg der Demokratie](https://www.srf.ch/news/international/nach-wahl-in-sachsen-anhalt-historisch-entsetzlich-reaktionen-auf-siegmund-wahl). Josef Schuster vom Zentralrat der Juden nannte die Wahl eine schwere Last für die Demokratie. Er verlangte besonderen Schutz für jüdisches Leben im Land.
 
-Für die einen ist das der Beweis, dass die Demokratie funktioniert: Wer viele Stimmen hat, kann regieren. Für die anderen ist es der Beweis, dass sie sich selbst gefährden kann. Beide Sätze können stimmen, und daran liegt die Schwierigkeit.
+Viele sehen darin eine bewusste Abkehr von den alten Parteien, die nach Ansicht dieser Wähler die Probleme der Menschen nicht lösen. Für die einen ist das der Beweis, dass die Demokratie funktioniert: Wer viele Stimmen hat, kann regieren. Für die anderen ist es der Beweis, dass sie sich selbst gefährden kann. Beide Sätze können stimmen, und daran liegt die Schwierigkeit.
 
 Für das „zu Recht“ spricht Folgendes: Zustimmung ist kein Geschenk auf Dauer. Eine Ordnung, die bei Wohnungen, Sicherheit oder Pflege versagt, kann nicht verlangen, dass man sie aus Pflichtgefühl liebt. Unzufriedenheit ist dann keine Krankheit der Wähler, sondern eine Nachricht.
 
 In Sachsen-Anhalt ließ sie sich ablesen. In einer [Umfrage von Infratest dimap](https://www.infratest-dimap.de/umfragen-analysen/bundeslaender/sachsen-anhalt/laendertrend/2026/juli/) vom Juli 2026 bewerteten nur 29 Prozent die Arbeit der Landesregierung gut. Als größte Probleme galten Zuwanderung, Bildung und Wirtschaft. Ein bloßer Denkzettel war die Wahl wohl trotzdem nicht. Nach der Analyse desselben Instituts spielte Protest zwar eine wichtige Rolle. Anders als fünf Jahre zuvor gaben aber [mehr AfD-Wähler Überzeugung als Grund](https://table.media/assets/berlin/26_09_07_wahlanalyse_naumann.pdf) an.
 
-Dagegen spricht: Verständlicher Zorn macht das Ergebnis nicht besser. In Weimar war der Verdruss über Parteienstreit und Not nachvollziehbar, und das, was folgte, war unendlich viel schlimmer. Außerdem überstanden die alten Demokratien die Wirtschaftskrise der dreißiger Jahre meist. Krise ist also Belastung, aber kein Urteil.
+Dagegen wird eingewandt: Berechtigter Ärger sagt noch nicht, ob eine neue Regierung die Probleme besser löst. Das muss sie erst zeigen, und auch sie muss wieder abwählbar bleiben. Außerdem überstanden die alten Demokratien die Wirtschaftskrise der dreißiger Jahre meist. Krise ist also Belastung, aber kein Urteil.
 
-Die ehrliche Zwischenantwort lautet: Die Unzufriedenheit ist oft berechtigt. Ob sie auch die Abschaffung der Regeln rechtfertigt, ist eine ganz andere Frage.
+Eine vorsichtige Zwischenantwort lautet: Die Unzufriedenheit ist oft berechtigt, und wer die alten Parteien verlässt, nutzt ein Recht, das zum Kern der Demokratie gehört. Wie die Sache ausgeht, ist offen.
 
 ## Der Staat, der liefert
 
@@ -250,7 +252,7 @@ Dieselbe Macht, die ein Bahnnetz baut, kann auch einen Fehler landesweit durchse
 
 Heute drückt die Immobilienkrise. Die Weltbank berichtet im Dezember 2026, dass Ende Juni [64 Prozent der berichtenden Bauunternehmen](https://thedocs.worldbank.org/en/doc/6e7eeab953424bb554f67350d048e50f-0070012026/original/CEU-December-2026-EN.pdf) weniger Bargeld hatten als kurzfristige Schulden. Die Schulden der Lokalregierungen stiegen von gut 21 Prozent der Wirtschaftsleistung im Jahr 2019 auf rund 39 Prozent im Jahr 2025. Ein Teil davon sind allerdings alte, früher versteckte Schulden, die nun offen verbucht werden. Die Wirtschaft wächst weiter, für 2026 erwartet die Bank 4,5 Prozent. Ein Zusammenbruch ist das nicht.
 
-Auch die Null-Covid-Politik zeigt beide Seiten. Sie rettete lange viele Leben. Sie wurde aber auch dann noch verteidigt, als das Virus ansteckender geworden war und die Sperren die Geduld erschöpften. Das Ende kam abrupt. Immerhin: Die Führung reagierte auf Druck, und zwar rasch. Auch ohne Wahlen dringt manches nach oben, wenn es laut genug wird. Aber der Weg dahin führte über Protestierende, die teils festgenommen wurden.
+Auch die Null-Covid-Politik zeigt beide Seiten. Nach verbreiteter Einschätzung rettete sie lange viele Leben, auch wenn Kritiker wie Wodarg und Homburg den Nutzen solcher Sperren grundsätzlich bezweifeln. Sie wurde aber auch dann noch verteidigt, als das Virus ansteckender geworden war und die Sperren die Geduld erschöpften. Das Ende kam abrupt. Immerhin: Die Führung reagierte auf Druck, und zwar rasch. Auch ohne Wahlen dringt manches nach oben, wenn es laut genug wird. Aber der Weg dahin führte über Protestierende, die teils festgenommen wurden.
 
 Ein Staat ohne freie Presse hat ein Nachrichtenproblem. Wer schlechte Zahlen meldet, riskiert seine Laufbahn. Der Fall Li Wenliang steht für diese Gefahr. Demokratien haben das Problem freilich nicht gelöst, sondern anders verteilt. Auch sie haben Kriege mit falschen Begründungen begonnen und Finanzblasen ignoriert. Der Unterschied liegt darin, dass man die Verantwortlichen dort abwählen und öffentlich anklagen kann.
 
@@ -312,6 +314,14 @@ Und schließlich: Würden wir ein System wählen, das besser regiert, das wir ab
 - Eric Neumayer, Thomas Plümper: Does "Data fudging" explain the autocratic advantage? SSM Population Health, 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC9523905
 - Studien zur Sterblichkeit in China im Winter 2022: Emerging Infectious Diseases 29/10, https://wwwnc.cdc.gov/eid/article/29/10/23-0585_article und JAMA Network Open, https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808734
 
+- Wolfgang Wodarg, Biografie und Positionen. https://de.wikipedia.org/wiki/Wolfgang_Wodarg
+- Stefan Homburg, Biografie und Positionen. https://de.wikipedia.org/wiki/Stefan_Homburg
+- Statistisches Bundesamt: Corona-Pandemie führt zu Übersterblichkeit in Deutschland, Dezember 2021. https://www.destatis.de/DE/Presse/Pressemitteilungen/2021/12/PD21_563_12.html
+
+- Deutscher Bundestag: Konstituierung der Enquete-Kommission, September 2025. https://www.bundestag.de/presse/hib/kurzmeldungen-1107614
+- Deutscher Bundestag: Anhörung der Enquete-Kommission am 19. März 2026. https://www.bundestag.de/ausschuesse/weitere_gremien/ee01/anhoerungen/1150882-1150882
+- L'essentiel: Faktencheck zu Corona-Impftoten, 2026. https://www.lessentiel.lu/de/story/faktencheck-elon-musk-teilt-falschinformationen-zu-corona-impftoten-103553519
+
 ## Demokratie, Krise und Verfassung
 
 - Adam Przeworski: Krisen der Demokratie. Berlin 2020.
@@ -338,6 +348,7 @@ Und schließlich: Würden wir ein System wählen, das besser regiert, das wir ab
 
 - Die Bücher von Przeworski, Levitsky und Ziblatt, Manow, Runciman und Bell wurden nicht eingesehen; ihre Thesen sind aus allgemeiner Kenntnis wiedergegeben, Bells Argumente nach einer Besprechung. Erscheinungsorte und deutsche Titel prüfen.
 - Aus allgemeiner Kenntnis, nicht in dieser Recherche belegt: Wahlen in Britannien 1935, Internierung japanischstämmiger Amerikaner, Ende der Amtszeitgrenze in China 2018, Bürgerräte in Irland und Ostbelgien, Volksabstimmung in Kalifornien 2008, Regierungszeit und Aufstieg unter Park Chung-hee, Taiwans Lehren aus SARS, Amtszeitbegrenzung in den USA nach Roosevelt, Hungersnot im Großen Sprung.
+- Wodarg und Homburg: Positionen nach der deutschen Wikipedia, die beide sehr kritisch darstellt; ihre eigenen Schriften wurden nicht eingesehen.
 - Sulla: Ende der Diktatur in der Forschung unterschiedlich datiert.
 - Parteimitglieder: Stand Ende 2025 nach einem Pressebericht über Parteiangaben; 1990 nach der Bundeszentrale für politische Bildung.
 - Weimar: Zahl der Notverordnungen 1932 je nach Zählung 60 bis 66.

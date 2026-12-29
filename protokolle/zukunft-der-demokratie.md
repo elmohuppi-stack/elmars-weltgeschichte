@@ -302,3 +302,11 @@ A20 aus Prüfung 1 (Berufungsurteil in Seoul am 26. Januar 2027) ist nachgeprüf
 ### Urteil
 
 Abgenommen, mit dem Vorbehalt des nicht ausgeführten Builds. Keine neuen schweren oder mittleren Befunde.
+
+## Änderung auf Elmars Wunsch, 2026-12-29
+
+Ohne neue Prüfung. Aufbau unverändert. Ergänzt: Gegenpositionen von Wodarg und Homburg zu Corona (lange und kurze Fassung), Abkehr von den alten Parteien im AfD-Abschnitt. Zurückhaltender formuliert: Zwischenüberschrift „Zwei Winter“, Null-Covid, Weimar-Vergleich und Zwischenantwort zur AfD (der Weimar-Vergleich ist dort entfallen).
+
+Nachtrag: Enquete-Kommission (AfD, Sterz). Quellen: https://www.bundestag.de/presse/hib/kurzmeldungen-1107614 , https://www.bundestag.de/ausschuesse/weitere_gremien/ee01/anhoerungen/1150882-1150882 , https://www.lessentiel.lu/de/story/faktencheck-elon-musk-teilt-falschinformationen-zu-corona-impftoten-103553519
+
+Quellen: https://de.wikipedia.org/wiki/Wolfgang_Wodarg , https://de.wikipedia.org/wiki/Stefan_Homburg , https://www.destatis.de/DE/Presse/Pressemitteilungen/2021/12/PD21_563_12.html
