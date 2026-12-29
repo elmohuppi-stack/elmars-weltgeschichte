@@ -198,7 +198,7 @@ mark { background: none; color: inherit; font-weight: 700; }
 @media (max-width: 52rem) {
   /* Schmal: Das Menü rückt in eine zweite Zeile unter Name und Werkzeuge. */
   .kopf nav { order: 3; width: 100%; justify-content: space-between; }
-  .punkt { padding-inline: .6rem; }
+  .punkt { padding-inline: .6rem; white-space: nowrap; }
   .themenfeld { grid-template-columns: minmax(0, 1fr); gap: 1rem; max-height: calc(100vh - 10rem); }
   .themenrubriken { display: flex; flex-wrap: wrap; gap: .35rem; }
   .themenrubriken a { font-size: 1rem; padding: .35rem .6rem; border: 1px solid var(--linie); border-left: 4px solid var(--hell); border-radius: 6px; }
@@ -206,6 +206,13 @@ mark { background: none; color: inherit; font-weight: 700; }
   .themenrubriken small { display: none; }
   .themeninhalt ul { columns: 2; }
   .themeninhalt li small { display: none; }
+}
+/* Sehr schmal: engere Abstände, damit alle vier Menüpunkte in eine Zeile passen. */
+@media (max-width: 23rem) {
+  .kopf nav { gap: 0; }
+  .punkt { padding-inline: .35rem; font-size: .95rem; }
+}
+@media (max-width: 52rem) {
   .lesen { grid-template-columns: minmax(0, 1fr); }
   aside, .mit-leiste aside { position: static; max-height: none; padding: 1rem 0; }
   /* Schmal gibt es keine Seitenleiste: flacher Streifen am unteren Rand */
