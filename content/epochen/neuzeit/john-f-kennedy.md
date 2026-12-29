@@ -2,7 +2,7 @@
 title: "John F. Kennedy: Der Präsident und sein Bild"
 slug: john-f-kennedy
 status: veroeffentlicht
-erschienen: "2026-12-29T16:00:00+01:00"
+erschienen: "2026-12-29T11:47:10+01:00"
 summary: "Jung, strahlend, ermordet: So kennt die Welt John F. Kennedy. Dahinter stand ein schwer kranker, vorsichtiger und lernfähiger Politiker. Eine Biografie über das Bild und den Menschen, über die Krisen seiner tausend Tage und über das, was offen blieb."
 topic: john-f-kennedy
 edition: "lang"
