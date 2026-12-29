@@ -51,7 +51,7 @@ Hilft das? Bei Depressionen senkte eine verwandte Therapie das Risiko eines Rüc
 
 ## Und die Wohnung in Hannover?
 
-Bald erreichten Bootsflüchtlinge aus Vietnam das Land Niedersachsen, und der kleine Kreis wuchs. 1991 weihte sie mit rund 7000 Gästen die Pagode Viên Giác ein. Heute hängen in einem Gedenkraum mehr als 1600 Fotos von Verstorbenen, und zum Neujahrsfest füllt sich das Haus. Auch Menschen aus Thailand haben ihre Tempel. In Berlin gehen Mönche am Samstag vor einem thailändischen Lebensmittelgeschäft auf ihre Almosenrunde. Von den Buddhisten in Deutschland, meist auf 250.000 bis 300.000 geschätzt, ist rund die Hälfte aus Asien eingewandert.
+Bald erreichten Bootsflüchtlinge aus Vietnam das Land Niedersachsen, und der kleine Kreis wuchs. 1991 weihte die Gemeinde mit rund 7000 Gästen die Pagode Viên Giác ein. Heute hängen in einem Gedenkraum mehr als 1600 Fotos von Verstorbenen, und zum Neujahrsfest füllt sich das Haus. Auch Menschen aus Thailand haben ihre Tempel. In Berlin gehen Mönche am Samstag vor einem thailändischen Lebensmittelgeschäft auf ihre Almosenrunde. Von den Buddhisten in Deutschland, meist auf 250.000 bis 300.000 geschätzt, ist rund die Hälfte aus Asien eingewandert.
 
 ![Weiße Figur eines Bodhisattva auf einem Lotossockel in einem Brunnen, dahinter das Tempelgebäude und ein gestufter Pagodenturm](/bilder/buddhismus-im-westen-vien-giac.jpg "Die Pagode Viên Giác in Hannover, 2008. Turm und Gebetshalle stehen für das, was die Einwanderer brauchten: einen Ort für Rezitationen, Feste und das Gedenken an die Toten. | Foto: KWa, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vien-Giac-Pagode_Hannover.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de), verkleinert.")
 
