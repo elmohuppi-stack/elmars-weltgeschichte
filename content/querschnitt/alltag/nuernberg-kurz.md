@@ -48,7 +48,7 @@ Abends endet die Arbeit mit dem Licht, der Turmwächter hält Ausschau, Nachtwä
 
 Was die Bilder nicht zeigen, sind Lärm, Gestank und Sorgen. Gemalt wurde die Arbeit, weil sie den Menschen auswies.
 
-Wie man Meister wurde, erzählt [das Kapitel über Lehrling und Meister](/artikel/alltag-nuernberg/#kapitel-2), was die Bilder sind [das Kapitel über die Alten](/artikel/alltag-nuernberg/#kapitel-4), und den ganzen Tag [die lange Fassung](/artikel/alltag-nuernberg/).
+Wie man Meister wurde, erzählt [das Kapitel über Lehrling und Meister](/artikel/alltag-nuernberg/#kapitel-2), was die Bilder sind [das Kapitel über die Alten](/artikel/alltag-nuernberg/#kapitel-5), und den ganzen Tag [die lange Fassung](/artikel/alltag-nuernberg/).
 
 # Quellen und weiterführende Literatur
 

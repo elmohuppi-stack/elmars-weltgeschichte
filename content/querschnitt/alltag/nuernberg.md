@@ -33,6 +33,12 @@ fragen:
   - frage: "Wie brachte die Reformation den Tag durcheinander?"
     abschnitt: "Die neue Lehre"
     antwort: "Der Rat führte 1525 die Reformation ein; Fragen nach Messe und Fasten wurden neu gestellt."
+  - frage: "Wer waren die Meistersinger?"
+    abschnitt: "Singen nach Regeln"
+    antwort: "Bürger, die nach festen Regeln Lieder machten und prüften."
+  - frage: "Woher kam der Honig für die Lebkuchen?"
+    abschnitt: "Honig und Gewürze"
+    antwort: "Von Zeidlern aus dem Lorenzer Reichswald."
 stationen:
   - jahr: 1050
     wann: "1050"
@@ -85,9 +91,13 @@ Der Tag beginnt mit dem Licht. Wasser wird geholt, das Feuer geweckt, eine Suppe
 
 Unter dem Meister stehen Gesellen und Lehrlinge. Der Lehrling ist jung, wohnt und isst im Haus, lernt durch Zusehen und Machen. Nach der Lehre ist er Geselle und geht auf Wanderschaft, um andere Werkstätten kennenzulernen. Der Schuhmacher Hans Sachs zum Beispiel lernte 1509 bis 1511 und wanderte dann fünf Jahre lang, ehe er sich 1516 in Nürnberg niederließ. 1520 wurde er Meister.
 
-Nebenbei dichtete er. Meistersinger waren Handwerker, die Lieder nach festen Regeln machten und sich dabei gegenseitig prüften. Feierabendkunst mit Zunftordnung, sozusagen.
+Nebenbei dichtete er, als Meistersinger.
 
 Nicht jeder schaffte es zum Meister. Wer kein Geld für eine eigene Werkstatt hatte, blieb Geselle, manchmal ein Leben lang. Und Meistersöhne und Witwen hatten oft Vorteile.
+
+## Singen nach Regeln
+
+Die Meistersinger waren mehr als ein Hobby am Abend. Es waren bürgerliche Dichter und Sänger, die sich wie eine Zunft ordneten, mit Stufen vom Schüler bis zum Meister. Vorgetragen wurde in Kirchen und Rathäusern, später auch in Wirtshäusern, in Nürnberg bekamen sie lange nach unserem Tag, 1578, in der Marthakirche eine eigene Bühne. Aufpasser, die Merker hießen, prüften jedes Lied nach der Tabulatur, dem Regelwerk. Meister wurde nur, wer eine neue Melodie erfand und sie fehlerfrei vortrug. Richard Wagner machte sich 1868 in seiner Oper „Die Meistersinger von Nürnberg“ darüber lustig, und seither gilt ihr kleinlicher Merker Beckmesser als Inbegriff der Pedanterie.
 
 ## Der Rat sieht zu
 
@@ -109,6 +119,10 @@ Mittags wird gegessen. Meister, Gesellen und Lehrlinge sitzen vielerorts am selb
 
 ![Buchmalerei: ein alter Mann mit Bart zapft Wein aus einem großen Fass, ein Mädchen hält ein Gefäß.](/bilder/alltag-nuernberg-vinman.jpg "Ein alter Weinschenk zapft, daneben ein Mädchen mit Krug. Darstellung aus den Hausbüchern, 1544. | Bild: unbekannter Maler, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vinman_1544.jpg), gemeinfrei.")
 
+## Honig und Gewürze
+
+Zum Handel mit Fernzielen gehörte auch Süßes. Seit dem 12. Jahrhundert sind Lebküchner bekannt, 1395 taucht erstmals einer in einer Nürnberger Quelle auf. Sie brauchten zweierlei: Gewürze, die über die Handelswege kamen, und Honig. Den gewannen Zeidler, Bienenhalter mit Sonderrechten, im Lorenzer Reichswald vor den Toren. 1487, bei einem Reichstag, ließ Kaiser Friedrich III. Kindern kleine Lebkuchen mit seinem Bild austeilen. So kamen Ferne und Nähe in einem Gebäck zusammen.
+
 ## Die Frau in der Werkstatt
 
 Eine Werkstatt ist ein Familienbetrieb. Die Meisterin kocht, führt den Haushalt, sorgt für Gesellen und Lehrlinge, verkauft die Ware und hält oft die Bücher. Starb der Meister, konnte die Witwe die Werkstatt weiterführen, meist mit einem Gesellen. Manche Frauen arbeiteten in Gewerben, die ihnen offenstanden, andere spannen für Lohn. In den Quellen sind sie weniger sichtbar als die Männer, obwohl ohne sie kaum eine Werkstatt lief.
@@ -129,6 +143,9 @@ Wer sie ansieht, sieht alte Männer mit krummen Rücken, die noch immer feilen, 
 
 # Quellen und weiterführende Literatur
 
+- [St. Marthakirche](https://tourismus.nuernberg.de/en/discover/places-of-interest/location/st-marthakirche), Tourismus Nürnberg.
+- [Meistersinger](https://de.wikipedia.org/wiki/Meistersinger), Wikipedia.
+- [Nürnberger Lebkuchen](https://de.wikipedia.org/wiki/N%C3%BCrnberger_Lebkuchen), Wikipedia.
 - [Nürnberger Hausbücher](https://de.wikipedia.org/wiki/N%C3%BCrnberger_Hausb%C3%BCcher), deutsche Wikipedia.
 - [Geschichte der Stadt Nürnberg](https://de.wikipedia.org/wiki/Geschichte_der_Stadt_N%C3%BCrnberg), deutsche Wikipedia.
 - [Hans Sachs](https://de.wikipedia.org/wiki/Hans_Sachs), deutsche Wikipedia.
