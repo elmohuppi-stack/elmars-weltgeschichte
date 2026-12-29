@@ -7,6 +7,7 @@
 [data-farbe="blau"] { --pigment: #1d456f; --hell: #4b8ed0; }
 [data-farbe="violett"] { --pigment: #5b2a5e; --hell: #9a5f9e; }
 [data-farbe="petrol"] { --pigment: #0f5661; --hell: #3f9aa8; }
+[data-farbe="rosa"] { --pigment: #7a2f4a; --hell: #c96a8b; }
 [data-farbe="grau"] { --pigment: #3b444a; --hell: #9aa5ac; }
 
 main[data-reiter] { background: var(--flaeche); min-height: calc(100vh - 9rem); }
@@ -82,23 +83,7 @@ main[data-reiter] ~ .fuss { margin-top: 0; }
 .tabelle .spanne { width: 7rem; }
 .tabelle .marken { min-width: 16rem; }
 
-/* Lesetisch */
-.tisch { display: grid; grid-template-columns: minmax(16rem, 1fr) 2fr; gap: 1.2rem; align-items: start; }
-.regal { max-height: 36rem; overflow-y: auto; }
-.regal a { display: block; padding: .4rem .7rem; border-left: 4px solid var(--hell); border-bottom: 1px solid var(--linie); text-decoration: none; }
-.regal a[aria-current] { background: var(--feld); font-weight: 700; }
-.regal small { color: var(--leise); }
-.vorschau section { border-left: 6px solid var(--hell); padding-left: 1.2rem; }
-.vorschau h2 { margin: .1rem 0; }
-.vorschau p { margin: .4rem 0; max-width: 44rem; }
-.vorschau ol { columns: 2 16rem; margin-top: .8rem; }
-.vorschau li { break-inside: avoid; display: flex; gap: .5rem; padding: .15rem 0; }
-.vorschau li span { flex: none; min-width: 1.4rem; color: var(--leise); }
-.vorschau li a { text-decoration: none; }
-.vorschau li a:hover { text-decoration: underline; }
 .knoepfe { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; }
-.vorschau .knopf { background: var(--text); color: var(--grund); border-color: var(--text); }
-.vorschau .knopf.zweit { background: transparent; color: var(--text); }
 
 /* Zeitachse */
 .zeitseite { padding-block: 0 2.5rem; }
@@ -149,8 +134,6 @@ main[data-reiter] ~ .fuss { margin-top: 0; }
 .karten summary:focus-visible, .karten details > a:focus-visible, .station :focus-visible { outline-color: #fff; outline-offset: -3px; }
 
 @media (max-width: 52rem) {
-  .tisch { grid-template-columns: minmax(0, 1fr); }
-  .regal { max-height: 16.5rem; }
   .tabelle .weg { display: none; }
   .tabelle .marken { min-width: 0; }
   .gruppe { display: block; }

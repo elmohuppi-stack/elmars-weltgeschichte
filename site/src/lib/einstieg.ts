@@ -1,7 +1,7 @@
 /** Daten für Startseite, Zeitachse und Fragen. */
 import aufnahmen from '../daten/audio.json';
 import { alleFamilien, artikelLink, istFertig, zeitraum, type Artikel, type Familie } from './artikel';
-import { BEREICHSFARBE, EPOCHEN } from './struktur';
+import { BEREICHSFARBE, EPOCHEN, QUERSCHNITT } from './struktur';
 import { inReihe, reiheLink, rubrik } from './religionen';
 import { lesetext } from './text';
 
@@ -57,7 +57,8 @@ function filter(f: Familie, artikel: Artikel[], von?: number, bis?: number) {
   const alle = (werte: string[]) => [...new Set(werte)];
   return {
     themen: alle(artikel.flatMap((a) => a.data.themen)),
-    epochen: epochen(von, bis, f),
+    // Querschnitte stehen neben den Epochen als eigener Zeitfilter, mit und ohne Jahreszahlen.
+    epochen: [...epochen(von, bis, f), ...(f.bereich === QUERSCHNITT ? [QUERSCHNITT.titel] : [])],
     regionen: alle(artikel.flatMap((a) => a.data.region ?? [])),
     arten: alle(artikel.flatMap((a) => a.data.art ?? [])),
   };

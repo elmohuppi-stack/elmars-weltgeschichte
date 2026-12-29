@@ -1,9 +1,0 @@
----
-import ZeitRaum from '../../komponenten/ZeitRaum.astro';
-import { BEREICHE } from '../../lib/struktur';
-
-export const getStaticPaths = () => BEREICHE.map((b) => ({ params: { slug: b.slug }, props: { b } }));
-
-const { b } = Astro.props;
----
-<ZeitRaum wahl={b} />

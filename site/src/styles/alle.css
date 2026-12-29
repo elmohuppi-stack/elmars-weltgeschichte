@@ -1,0 +1,53 @@
+/* „Alle Artikel“: die Filter als Bild. Wann als Säulen, Wo als Kachelkarte, Worüber als Zeichen. */
+.uebersicht h1 { font-size: clamp(1.8rem, 1.4rem + 1.6vw, 2.5rem); margin: 1.25rem 0 0; }
+.filterbild { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 2rem; background: var(--feld); border-radius: 10px; padding: 1rem 1.25rem 1.25rem; }
+.filterbild h2 { font-size: 1.1rem; margin: 0 0 .5rem; }
+.filterbild button { font: inherit; color: inherit; cursor: pointer; background: var(--grund); border: 1px solid var(--linie); border-radius: 8px; }
+.filterbild button:hover:not(:disabled) { border-color: var(--text); }
+.filterbild button[aria-pressed="true"] { background: var(--text); color: var(--grund); border-color: var(--text); font-weight: 700; }
+.filterbild button[aria-pressed="true"] small { color: inherit; }
+.filterbild button:disabled { opacity: .35; cursor: default; }
+.filterbild small { color: var(--leise); font-size: .85rem; }
+
+/* Säulen: die Höhe zeigt, wie viel es zu dieser Zeit gibt. Die Querschnitte stehen abgesetzt daneben. */
+.saeulen { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.6fr); gap: .35rem; }
+.filterbild .saeulen button { display: grid; grid-template-rows: auto 6.5rem auto; justify-items: stretch; gap: .2rem; padding: .35rem .2rem; text-align: center; min-width: 0; }
+.saeulen i { align-self: end; height: calc(var(--anteil, 0) * 100%); min-height: 3px; margin-inline: .25rem; background: var(--hell); border-radius: 4px 4px 0 0; transition: height .25s; }
+.saeulen span { font-size: .8rem; line-height: 1.2; min-height: 2.4em; overflow-wrap: anywhere; hyphens: manual; }
+.filterbild .saeulen button:last-child { margin-left: .8rem; position: relative; }
+.saeulen button:last-child::before { content: ""; position: absolute; left: -.65rem; top: 0; bottom: 0; border-left: 2px dashed var(--linie); }
+.zeittext { margin: .6rem 0 0; font-size: .9rem; color: var(--leise); }
+
+.weltkacheln { display: grid; gap: .35rem; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-template-rows: repeat(2, 3.9rem) 2.6rem;
+  grid-template-areas: "am am eu eu as as" "am am af or as as" "we we we we oz oz"; }
+.filterbild .weltkacheln button { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: .1rem; line-height: 1.2; font-size: .9rem; min-width: 0; }
+.amerika { grid-area: am; } .europa { grid-area: eu; } .asien { grid-area: as; } .afrika { grid-area: af; } .orient { grid-area: or; } .welt { grid-area: we; } .ozeanien { grid-area: oz; }
+.filterbild .weltkacheln :is(.welt, .ozeanien) { flex-direction: row; gap: .4rem; }
+
+.worueber, .sonst { grid-column: 1 / -1; }
+.themenkacheln { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr)); gap: .35rem; }
+.filterbild .themenkacheln button { display: flex; align-items: center; gap: .6rem; padding: .45rem .7rem; text-align: left; }
+.themenkacheln svg { flex: none; width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.themenkacheln small { margin-left: auto; }
+.filterbild .sonst button { border-radius: 99px; }
+
+.uebersicht .stand .ansicht { margin-left: auto; color: var(--text); }
+.uebersicht .stand .haken { margin-left: 0; }
+.stand #zahl { color: var(--text); font-weight: 700; }
+.kachel .angaben { padding-top: .2rem; }
+.strahl .spurkopf { justify-content: space-between; margin-top: .5rem; }
+
+.fknopf { display: none; }
+@media (max-width: 52rem) {
+  .fknopf { display: block; }
+  .saeulen { gap: .2rem; }
+  .saeulen span { font-size: .72rem; }
+  .filterbild .saeulen button:last-child { margin-left: .5rem; }
+  .saeulen button:last-child::before { left: -.4rem; }
+  .filterbild .weltkacheln button { font-size: .8rem; }
+  .filterbild { grid-template-columns: minmax(0, 1fr); padding: .8rem; }
+  .filterbild:not(.offen) { display: none; }
+  .themenkacheln { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .themenkacheln span { font-size: .85rem; line-height: 1.2; }
+  .filterbild .themenkacheln button { gap: .4rem; padding: .4rem .5rem; }
+}

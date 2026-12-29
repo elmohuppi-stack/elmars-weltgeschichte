@@ -1,4 +1,14 @@
 ---
-import ZeitRaum from '../komponenten/ZeitRaum.astro';
+// „Zeit & Raum“ ist in „Alle Artikel“ aufgegangen. Alte Verweise samt ?epoche=, ?region= und ?q= kommen dort an.
 ---
-<ZeitRaum />
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <title>Alle Artikel – Elmars Weltgeschichte</title>
+    <script is:inline>location.replace('/artikel/' + location.search);</script>
+    <meta http-equiv="refresh" content="1;url=/artikel/" />
+    <link rel="canonical" href="https://weltgeschichte.elmarhepp.de/artikel/" />
+  </head>
+  <body><p><a href="/artikel/">Weiter zu allen Artikeln</a></p></body>
+</html>

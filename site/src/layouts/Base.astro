@@ -2,24 +2,16 @@
 import '@fontsource-variable/archivo/wdth.css';
 import '@fontsource-variable/literata/opsz.css';
 import '../styles/global.css';
+import { RUBRIKEN, reiheLink } from '../lib/religionen';
+import { BIOGRAFIEN } from '../lib/biografien';
 interface Props { title?: string; description?: string; epoche?: string; reiter?: 'zeit' | 'fragen' }
 const { title, epoche, reiter, description = 'Erzählerische Essays über Menschheitsgeschichte, Ideen und historische Deutungen.' } = Astro.props;
-// Ein neuer Weg braucht nur eine Zeile: Ziel, Name und die Pfade seines Symbols (24 × 24).
-const wege = [
-  { href: '/', text: 'Übersicht', symbol: '<path d="M3 11 12 4l9 7"/><path d="M5.5 9.5V20h13V9.5"/>' },
-  { href: '/religionen/', text: 'Religionen', symbol: '<path d="M12 3c1 4 5 5.5 5 10.5a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 .3 1.8 1 2.5 2 3C11 8.5 11 6 12 3Z"/>' },
-  { href: '/kulturen/', text: 'Kulturen', symbol: '<path d="M3 9 12 4l9 5ZM5.5 12v5M10 12v5M14 12v5M18.5 12v5M3 20h18"/>' },
-  { href: '/umbrueche/', text: 'Umbrüche', symbol: '<path d="M6 21V4M6 5c4-2 7.5 2 13 0v8.5c-5.5 2-9-2-13 0"/>' },
-  { href: '/entdeckungen/', text: 'Entdeckungen', symbol: '<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5Z"/>' },
-  { href: '/alltag/', text: 'Alltag', symbol: '<path d="M4 11h16M5 11v3a7 7 0 0 0 14 0v-3M9 7c0-1.5 1-1.5 1-3M14 7c0-1.5 1-1.5 1-3"/>' },
-  { href: '/biografien/', text: 'Biografien', symbol: '<circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/>' },
-  { href: '/zeit-und-raum/', auch: '/epoche/', text: 'Zeit & Raum', symbol: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.5 3.5 3.5 14.5 0 18M12 3c-3.5 3.5-3.5 14.5 0 18"/>' },
-  { href: '/zeitachse/', text: 'Zeitachse', symbol: '<path d="M2 12h20M6 9.8V5M13 14.2V19M19 9.8V7"/><circle cx="6" cy="12" r="2.2"/><circle cx="13" cy="12" r="2.2"/>' },
-  { href: '/fragen/', text: 'Fragen', symbol: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/>' },
-  { href: '/qualitaet/', text: 'Qualität', symbol: '<path d="m3 6 1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17M11 6h10M11 12h10M11 18h6"/>' },
-];
-const aktuell = (href: string, auch?: string) =>
-  (Astro.url.pathname.startsWith(href) && (href !== '/' || Astro.url.pathname === '/')) || (auch && Astro.url.pathname.startsWith(auch)) ? 'page' : undefined;
+const pfad = Astro.url.pathname;
+const aktuell = (href: string) => (pfad.startsWith(href) ? 'page' : undefined);
+// Die Artikelliste liegt auch unter /artikel/; ein einzelner Artikel zählt nicht dazu.
+const aufListe = pfad === '/artikel/' || pfad === '/artikel' ? 'page' : undefined;
+const themen = Object.values(RUBRIKEN);
+const inThemen = [...themen.map((r) => `/${r.slug}/`), '/biografien/'].some((w) => pfad.startsWith(w));
 ---
 <!doctype html>
 <html lang="de">
@@ -34,7 +26,6 @@ const aktuell = (href: string, auch?: string) =>
       try {
         const thema = localStorage.getItem('thema');
         if (thema === 'light' || thema === 'dark') document.documentElement.dataset.thema = thema;
-        if (localStorage.getItem('menue') === 'offen') document.documentElement.dataset.menue = 'offen';
       } catch {}
     </script>
     {/* Besucherzähler: umami auf dem eigenen Server, ohne Cookies; zählt nur auf der echten Adresse. */}
@@ -42,42 +33,40 @@ const aktuell = (href: string, auch?: string) =>
   </head>
   <body data-epoche={epoche}>
     <a class="sprung" href="#inhalt">Zum Inhalt</a>
-    <div class="handykopf">
-      <a class="name" href="/" aria-label="History: zur Übersicht">History</a>
-    </div>
-    <button type="button" class="menueknopf" aria-controls="menue" aria-expanded="false" aria-label="Menü öffnen">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
-    </button>
-    <div class="abdunkeln" hidden></div>
-    <header class="menue" id="menue">
-      <a class="name" href="/" aria-label="History: zur Übersicht">History</a>
+    <header class="kopf">
+      <a class="name" href="/" aria-label="History: zur Startseite">History</a>
       <nav aria-label="Hauptmenü">
-        {wege.map((w) => (
-          <a class="eintrag" href={w.href} title={w.text} aria-current={aktuell(w.href, w.auch)}>
-            <svg viewBox="0 0 24 24" aria-hidden="true" set:html={w.symbol} />
-            <span>{w.text}</span>
-          </a>
-        ))}
+        <details class="themenmenue">
+          <summary class="punkt" data-aktiv={inThemen ? '' : undefined}>Themen</summary>
+          <div class="themenfeld">
+            {themen.map((r) => (
+              <section data-farbe={r.farbe}>
+                <a class="rubrik" href={`/${r.slug}/`} aria-current={aktuell(`/${r.slug}/`)}>{r.titel}</a>
+                <ul>{[...r.reihen].sort((x, y) => x.titel.localeCompare(y.titel, 'de')).map((x) => <li><a href={reiheLink(x)}>{x.titel}</a></li>)}</ul>
+              </section>
+            ))}
+            <section data-farbe="rosa">
+              <a class="rubrik" href="/biografien/" aria-current={aktuell('/biografien/')}>Biografien</a>
+              <ul><li><a href="/biografien/">{BIOGRAFIEN.length} Menschen</a></li></ul>
+            </section>
+          </div>
+        </details>
+        <a class="punkt" href="/artikel/" aria-current={aufListe}>Alle Artikel</a>
+        <a class="punkt" href="/fragen/" aria-current={aktuell('/fragen/')}>Fragen</a>
       </nav>
       <div class="werkzeuge">
-        <a class="eintrag" href="/suche/" title="Suche" aria-current={aktuell('/suche/')}>
+        <a class="werkzeug" href="/suche/" title="Suche" aria-label="Suche" aria-current={aktuell('/suche/')}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.8-3.8" /></svg>
-          <span>Suche</span>
         </a>
-        <button type="button" class="eintrag" id="thema">
+        <button type="button" class="werkzeug" id="thema">
           <svg class="mond" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" /></svg>
           <svg class="sonne" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" /><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" /></svg>
-          <span></span>
-        </button>
-        <button type="button" class="eintrag" id="breite">
-          <svg class="auf" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6M5 5v14" /></svg>
-          <svg class="zu" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6M19 5v14" /></svg>
-          <span>Einklappen</span>
         </button>
       </div>
     </header>
     <main id="inhalt" data-reiter={reiter}><slot /></main>
     <footer class="fuss">
+      <a href="/qualitaet/">Qualität</a>
       <a href="https://elmarhepp.de/impressum">Impressum</a>
       <a href="https://elmarhepp.de/datenschutz">Datenschutz</a>
     </footer>
@@ -94,7 +83,6 @@ const aktuell = (href: string, auch?: string) =>
         const text = dunkel() ? 'Zur hellen Darstellung wechseln' : 'Zur dunklen Darstellung wechseln';
         knopf.setAttribute('aria-label', text);
         knopf.title = text;
-        knopf.querySelector('span')!.textContent = dunkel() ? 'Helle Darstellung' : 'Dunkle Darstellung';
       }
       knopf.addEventListener('click', () => {
         const neu = dunkel() ? 'light' : 'dark';
@@ -108,55 +96,15 @@ const aktuell = (href: string, auch?: string) =>
       addEventListener('storage', () => zeigen());
       zeigen();
 
-      // Breite der Seitenleiste am Bildschirm: die Wahl bleibt gemerkt.
-      const breite = document.querySelector<HTMLButtonElement>('#breite')!;
-      function breiteZeigen(offen = wurzel.dataset.menue === 'offen') {
-        if (offen) wurzel.dataset.menue = 'offen';
-        else delete wurzel.dataset.menue;
-        const text = offen ? 'Menü einklappen' : 'Menü ausklappen';
-        breite.setAttribute('aria-label', text);
-        breite.title = text;
-      }
-      breite.addEventListener('click', () => {
-        const offen = wurzel.dataset.menue !== 'offen';
-        try { offen ? localStorage.setItem('menue', 'offen') : localStorage.removeItem('menue'); } catch {}
-        breiteZeigen(offen);
+      // Das Themenfeld schließt beim Klick daneben, mit Esc und beim Zurückblättern.
+      const themen = document.querySelector<HTMLDetailsElement>('.themenmenue')!;
+      addEventListener('click', (e) => { if (!themen.contains(e.target as Node)) themen.open = false; });
+      addEventListener('keydown', (e) => {
+        if (e.key !== 'Escape' || !themen.open) return;
+        themen.open = false;
+        themen.querySelector('summary')!.focus();
       });
-      breiteZeigen();
-
-      // Am Handy schiebt sich das Menü von links ein.
-      const menue = document.querySelector<HTMLElement>('#menue')!;
-      const menueknopf = document.querySelector<HTMLButtonElement>('.menueknopf')!;
-      const abdunkeln = document.querySelector<HTMLElement>('.abdunkeln')!;
-      const hinter = document.querySelectorAll<HTMLElement>('.sprung, .handykopf, main, .fuss');
-      const schmal = matchMedia('(max-width: 52rem)');
-      function schieben(offen: boolean) {
-        menue.classList.toggle('da', offen);
-        abdunkeln.hidden = !offen;
-        hinter.forEach((teil) => (teil.inert = offen));
-        document.body.style.overflow = offen ? 'hidden' : '';
-        menueknopf.setAttribute('aria-expanded', String(offen));
-        menueknopf.setAttribute('aria-label', offen ? 'Menü schließen' : 'Menü öffnen');
-      }
-      menueknopf.addEventListener('click', () => {
-        const offen = !menue.classList.contains('da');
-        schieben(offen);
-        if (offen) menue.querySelector('a')!.focus();
-      });
-      const schliessen = () => { schieben(false); menueknopf.focus(); };
-      abdunkeln.addEventListener('click', schliessen);
-      addEventListener('keydown', (e) => { if (e.key === 'Escape' && menue.classList.contains('da')) schliessen(); });
-      schmal.addEventListener('change', () => schieben(false));
-      addEventListener('pageshow', () => schieben(false));
-
-      // Der Menüknopf macht beim Weiterlesen Platz und kommt beim Zurückblättern wieder.
-      let zuletzt = scrollY;
-      addEventListener('scroll', () => {
-        const y = Math.max(0, scrollY);
-        if (Math.abs(y - zuletzt) < 8) return;
-        menueknopf.classList.toggle('weg', y > zuletzt && y > 80);
-        zuletzt = y;
-      }, { passive: true });
+      addEventListener('pageshow', () => { themen.open = false; });
     </script>
   </body>
 </html>

@@ -1,0 +1,351 @@
+---
+import Base from '../../layouts/Base.astro';
+import Fassungswahl from '../../komponenten/Fassungswahl.astro';
+import { eintraege, type Eintrag, type Fassung } from '../../lib/einstieg';
+import { ARTEN, BEREICHE, EPOCHEN, QUERSCHNITT, THEMEN } from '../../lib/struktur';
+import { zeitraum } from '../../lib/artikel';
+import { jahreHer } from '../../lib/einstieg';
+import '../../styles/alle.css';
+
+const liste = await eintraege();
+/** Aufnahmen gibt es je Länge; bei „nur Kurzfassung“ steht ihre im Eintrag selbst. */
+const ton = (e: Eintrag) => ({ tonKurz: !!e.kurz?.hoerminuten, tonLang: !e.nurKurz && !!e.hoerminuten });
+const vertont = (e: Eintrag) => Object.values(ton(e)).includes(true);
+/** Die Zeitsäulen: vier Epochen und daneben die Querschnitte, die an keiner Zeit hängen. */
+const saeulen = [
+  ...EPOCHEN.map((e, i) => ({ wert: e.titel, name: ['Vorzeit', 'Antike', 'Mittel\u00adalter', 'Neuzeit'][i], farbe: ['ocker', 'rot', 'gruen', 'blau'][i] })),
+  { wert: QUERSCHNITT.titel, name: 'Quer\u00adschnitte', farbe: 'grau' },
+];
+/** Regionen als schlichte Kachelkarte; die Lage steht in alle.css. */
+const karte = [['Amerika', 'amerika'], ['Europa', 'europa'], ['Asien', 'asien'], ['Vorderer Orient', 'orient'], ['Afrika', 'afrika'], ['Ozeanien', 'ozeanien'], ['Welt', 'welt']] as const;
+const zeichen: Record<(typeof THEMEN)[number], string> = {
+  'Herrschaft & Staat': '<path d="M4 18h16M4 15 3 7l5 4 4-6 4 6 5-4-1 8Z"/>',
+  'Krieg & Gewalt': '<path d="M14.5 4H20v5.5L9 20.5 3.5 15ZM6 12l6 6M4 20l3-3"/>',
+  'Freiheit & Recht': '<path d="M12 4v16M7 20h10M5 7h14M5 7l-3 7h6ZM19 7l-3 7h6Z"/>',
+  'Wirtschaft & Handel': '<ellipse cx="9" cy="7" rx="6" ry="3"/><path d="M3 7v5c0 1.7 2.7 3 6 3M15 7v3"/><ellipse cx="15" cy="14" rx="6" ry="3"/><path d="M9 14v4c0 1.7 2.7 3 6 3s6-1.3 6-3v-4"/>',
+  'Arbeit & Alltag': '<path d="m14 7 3-3 4 4-3 3ZM15.5 8.5 4 20M9 4l5 1-3 4"/>',
+  'Technik & Wissen': '<path d="M9 18h6M10 21h4M8.5 15C7 13.8 6 12 6 10a6 6 0 0 1 12 0c0 2-1 3.8-2.5 5Z"/>',
+  'Glaube & Denken': '<path d="M12 3c1 4 5 5.5 5 10.5a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 .3 1.8 1 2.5 2 3C11 8.5 11 6 12 3Z"/>',
+  'Mensch & Wanderung': '<circle cx="13" cy="4.5" r="2"/><path d="m9 21 3-7-1-5 4 3h3M11 9l-4 2v3M12 14l3 3v4"/>',
+  'Natur & Ernährung': '<path d="M5 19c0-9 5-14 15-14 0 10-5 15-14 14ZM5 19c2-5 5-8 9-9"/>',
+};
+/** Beschreibung unter den Säulen, sobald genau eine Zeit gewählt ist. */
+const zeittexte = BEREICHE.map((b) => ({ titel: b.titel, text: `${b.zeitraum[0].toUpperCase()}${b.zeitraum.slice(1).replace(/\.$/, '')}. ${b.text}` }));
+/** Ausschnitte des Zeitstrahls. */
+const stufen = [
+  { name: 'Alles', vor: 7_000_000, text: zeitraum({ von: -7_000_000 }) },
+  { name: 'Ab den ersten Bauern', vor: 12000, text: 'vor 12.000 Jahren' },
+  { name: 'Ab 1500', vor: jahreHer(1500), text: '1500' },
+];
+/** Zeichen an jeder Länge, zu der es eine Aufnahme gibt. */
+const note = '<span class="ton" role="img" aria-label="vertont" title="Mit Aufnahme einer KI-Stimme">♪</span>';
+
+/** „Japan: Vom … zur Weltmacht“ wird zu Titel und Untertitel. */
+const teile = (titel: string) => titel.match(/^(.*?)(?::| [–-]) (.*)$/)?.slice(1) ?? [titel, ''];
+const dauer = (e: Eintrag) => (e.fertig ? `${e.minuten} Min.` : e.status || 'In Planung');
+/** Gibt es beide Längen, stehen beide Texte im HTML; die Wahl blendet einen aus. */
+const paar = (e: Eintrag) => (e.nurKurz ? undefined : e.kurz);
+const varianten = (e: Eintrag): { v: Fassung; nur?: string }[] =>
+  paar(e) ? [{ v: e, nur: 'f-lang' }, { v: e.kurz!, nur: 'f-kurz' }] : [{ v: e }];
+const gibtKurz = liste.some((e) => e.kurz);
+/** Zeitleiste logarithmisch, damit die letzten Jahrtausende Platz bekommen. */
+const heute = new Date().getFullYear();
+const ort = (jahr: number) => {
+  const wert = (j: number) => Math.log10(heute - j + 100);
+  const [a, b] = [wert(-7_000_000), wert(heute)];
+  return Math.max(0, Math.min(100, (100 * (a - wert(jahr))) / (a - b)));
+};
+const spanne = (e: Eintrag) => (e.von === undefined ? undefined : `left:${ort(e.von)}%;width:${ort(e.bis ?? e.von) - ort(e.von)}%`);
+
+const daten = liste.map((e) => ({
+  id: e.id, fertig: e.fertig, suche: e.suchtext, themen: e.themen, epochen: e.epochen, regionen: e.regionen, arten: e.arten,
+  neu: e.neu, zeit: e.von ?? 99999, az: e.titel, kurz: e.minuten ?? 99999,
+  hatKurz: !!e.kurz, hatLang: !e.nurKurz, minutenKurz: e.kurz?.minuten ?? 99999, ...ton(e),
+}));
+---
+<Base title="Alle Artikel" description="Alle Artikel suchen und filtern: nach Zeit, Weltgegend und Thema, als Karten, Liste oder Zeitstrahl.">
+  <div class="uebersicht">
+    <h1>Alle Artikel</h1>
+    <div class="leiste">
+      <input type="search" id="q" aria-label="Artikel durchsuchen" placeholder="Titel, Thema, Kapitel, Stichwort …" autocomplete="off" />
+      <select id="sort" aria-label="Sortierung">
+        <option value="neu">Neueste zuerst</option>
+        <option value="zeit">Nach Zeit</option>
+        <option value="az">A bis Z</option>
+        <option value="kurz">Kürzeste zuerst</option>
+      </select>
+      {gibtKurz && <Fassungswahl />}
+      <button type="button" class="fknopf" id="fknopf" aria-controls="filter" aria-expanded="false">Filter ▾</button>
+    </div>
+
+    <div class="filterbild" id="filter">
+      <div class="wann" role="group" aria-labelledby="f-wann">
+        <h2 id="f-wann">Wann?</h2>
+        <div class="saeulen">
+          {saeulen.map((s) => (
+            <button type="button" data-gruppe="epochen" data-wert={s.wert} data-farbe={s.farbe} aria-pressed="false">
+              <small></small><i aria-hidden="true"></i><span>{s.name}</span>
+            </button>
+          ))}
+        </div>
+        {zeittexte.map((t) => <p class="zeittext" data-zeit={t.titel} hidden>{t.text}</p>)}
+      </div>
+      <div class="wo" role="group" aria-labelledby="f-wo">
+        <h2 id="f-wo">Wo?</h2>
+        <div class="weltkacheln">
+          {karte.map(([wert, ort]) => (
+            <button type="button" class={ort} data-gruppe="regionen" data-wert={wert} aria-pressed="false">
+              <span>{wert === 'Welt' ? 'Ganze Welt' : wert}</span> <small></small>
+            </button>
+          ))}
+        </div>
+      </div>
+      <div class="worueber" role="group" aria-labelledby="f-was">
+        <h2 id="f-was">Worüber?</h2>
+        <div class="themenkacheln">
+          {THEMEN.map((t) => (
+            <button type="button" data-gruppe="themen" data-wert={t} aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true" set:html={zeichen[t]} /><span>{t}</span> <small></small>
+            </button>
+          ))}
+        </div>
+      </div>
+      <div class="sonst chips" role="group" aria-label="Art und Ton">
+        {ARTEN.map((w) => <button type="button" data-gruppe="arten" data-wert={w} aria-pressed="false">{w} <small></small></button>)}
+        {liste.some(vertont) && <button type="button" data-gruppe="ton" data-wert="Vertont" aria-pressed="false">♪ Vertont <small></small></button>}
+      </div>
+    </div>
+
+    <div class="stand">
+      <p id="zahl" role="status"></p>
+      <span class="chips" id="aktiv"></span>
+      <button type="button" id="leeren" hidden>Filter zurücksetzen</button>
+      <label class="haken"><input type="checkbox" id="geplante" /> Geplante Artikel zeigen</label>
+      <div class="ansicht" role="group" aria-label="Ansicht">
+        <button type="button" data-sicht="karten" aria-pressed="true">Karten</button>
+        <button type="button" data-sicht="liste" aria-pressed="false">Liste</button>
+        <button type="button" data-sicht="strahl" aria-pressed="false">Zeitstrahl</button>
+      </div>
+    </div>
+    <p class="leer" id="nichts" hidden>Dazu gibt es noch keinen Artikel.</p>
+
+    <ul class="kacheln" data-ansicht="karten">
+      {liste.map((e) => (
+        <li class="kachel" data-id={e.id} data-farbe={e.farbe} data-geplant={e.fertig ? undefined : ''} hidden={!e.fertig}>
+          {e.reihe && <a class="reihenmarke" href={e.reihe.link}>✦ {e.reihe.text}</a>}
+          {varianten(e).map(({ v, nur }) => <h2 class={nur}><a href={v.link}>{teile(v.titel)[0]}<span class="unter">{teile(v.titel)[1]}</span></a></h2>)}
+          {varianten(e).map(({ v, nur }) => <p class={nur}>{v.text}</p>)}
+          <p class="angaben"><span>{e.zeit}</span>{paar(e) ? (
+            <span class="wege"><a data-weg="kurz" href={e.kurz!.link}>Kurz · {e.kurz!.minuten} Min.{e.kurz!.hoerminuten && <Fragment set:html={note} />}</a><a data-weg="lang" href={e.link}>Lang · {e.minuten} Min.{e.hoerminuten && <Fragment set:html={note} />}</a></span>
+          ) : <span>{dauer(e)}{vertont(e) && <Fragment set:html={note} />}</span>}</p>
+          {spanne(e) && <span class="spanne" aria-hidden="true"><i style={spanne(e)} /></span>}
+        </li>
+      ))}
+    </ul>
+
+    <div class="tabelle" data-ansicht="liste" hidden>
+      <table>
+        <thead>
+          <tr>
+            <th><button type="button" data-spalte="az">Titel</button></th>
+            <th><button type="button" data-spalte="zeit">Zeitraum</button></th>
+            <th class="weg"></th>
+            <th class="weg">Themen</th>
+            <th><button type="button" data-spalte="kurz">Dauer</button></th>
+          </tr>
+        </thead>
+        <tbody>
+          {liste.map((e) => (
+            <tr data-id={e.id} data-farbe={e.farbe} hidden={!e.fertig}>
+              <td>{varianten(e).map(({ v, nur }) => <a class={nur} href={v.link}>{teile(v.titel)[0]}<span class="unter">{teile(v.titel)[1]}</span></a>)}</td>
+              <td>{e.zeit}</td>
+              <td class="weg">{spanne(e) && <span class="spanne" aria-hidden="true"><i style={spanne(e)} /></span>}</td>
+              <td class="weg"><div class="marken">{e.themen.map((t) => <button type="button" data-gruppe="themen" data-wert={t}>{t}</button>)}</div></td>
+              <td>{paar(e) ? (
+                <span class="wege"><a data-weg="kurz" href={e.kurz!.link}>Kurz · {e.kurz!.minuten} Min.{e.kurz!.hoerminuten && <Fragment set:html={note} />}</a><a data-weg="lang" href={e.link}>Lang · {e.minuten} Min.{e.hoerminuten && <Fragment set:html={note} />}</a></span>
+              ) : <>{dauer(e)}{vertont(e) && <Fragment set:html={note} />}</>}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="strahl" data-ansicht="strahl" hidden>
+      <div class="spurkopf">
+        <a href="/zeitachse/">Durch die Stationen wandern →</a>
+        <div class="wahl" role="group" aria-label="Ausschnitt">
+          {stufen.map((s, i) => <button type="button" data-stufe={s.vor} data-text={s.text} aria-pressed={String(i === 0)}>{s.name}</button>)}
+        </div>
+      </div>
+      <ul class="spuren">
+        {liste.filter((e) => e.von !== undefined).map((e) => (
+          <li data-id={e.id} data-farbe={e.farbe} data-von={jahreHer(e.von!)} data-bis={jahreHer(e.bis ?? e.von!)} data-geplant={e.fertig ? undefined : ''} hidden={!e.fertig}>
+            <p>{varianten(e).map(({ v, nur }) => <a class={nur} href={v.link}>{v.titel}</a>)} <span>{e.zeit}{!e.fertig && ', in Planung'}</span></p>
+            <div class="bahn" aria-hidden="true"><i class="balken" /></div>
+          </li>
+        ))}
+      </ul>
+      <p class="enden"><span id="anfang">{stufen[0].text}</span><span>heute</span></p>
+      <p class="leer" id="ohnezeit" hidden></p>
+    </div>
+  </div>
+
+  <script type="application/json" id="daten" set:html={JSON.stringify(daten).replaceAll('<', '\\u003c')} />
+  <script>
+    type Gruppe = 'themen' | 'epochen' | 'regionen' | 'arten' | 'ton';
+    type Sortierung = 'neu' | 'zeit' | 'az' | 'kurz';
+    type Artikel = Record<Gruppe, string[]> & { id: string; fertig: boolean; suche: string; neu: number; zeit: number; az: string; kurz: number; hatKurz: boolean; hatLang: boolean; minutenKurz: number; tonKurz: boolean; tonLang: boolean };
+    /** „beide“, „kurz“ oder „lang“; ohne Schalter gibt es keine Kurzfassung. */
+    const fassung = () => document.documentElement.dataset.fassung ?? 'beide';
+
+    const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!;
+    const $$ = <T extends HTMLElement = HTMLElement>(s: string) => [...document.querySelectorAll<T>(s)];
+    const artikel: Artikel[] = JSON.parse($('#daten').textContent!);
+    const suche = $<HTMLInputElement>('#q');
+    const sortierung = $<HTMLSelectElement>('#sort');
+    const geplante = $<HTMLInputElement>('#geplante');
+    const chips = $$<HTMLButtonElement>('#filter [data-gruppe]');
+    const stufen = $$<HTMLButtonElement>('[data-stufe]');
+
+    // Filter gelten für den Besuch, die Ansicht merkt sich der Browser dauerhaft.
+    const stand = JSON.parse(sessionStorage.getItem('uebersicht') ?? '{}');
+    const wahl: Record<Gruppe, Set<string>> = { themen: new Set(stand.themen), epochen: new Set(stand.epochen), regionen: new Set(stand.regionen), arten: new Set(stand.arten), ton: new Set(stand.ton) };
+    let sicht = localStorage.getItem('ansicht') ?? 'karten';
+    if (!['karten', 'liste', 'strahl'].includes(sicht)) sicht = 'karten';
+    let stufe: number = stand.stufe ?? 0;
+    let offen: boolean = stand.offen ?? false;
+    let umgekehrt: boolean = stand.umgekehrt ?? false;
+    suche.value = stand.q ?? '';
+    sortierung.value = stand.sort ?? 'neu';
+    geplante.checked = !!stand.geplante;
+
+    // Ein Verweis mit ?epoche=, ?region=, ?thema= oder ?q= (auch die alten aus „Zeit & Raum“) setzt die Filter neu.
+    const adresse = new URLSearchParams(location.search);
+    if (['epoche', 'region', 'thema', 'q'].some((n) => adresse.has(n))) {
+      Object.values(wahl).forEach((m) => m.clear());
+      /** Vergleich ohne Umlaute und Satzzeichen, damit „vor-und-fruehgeschichte“ den Knopf findet. */
+      const glatt = (t: string) => t.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/[^a-z]/g, '');
+      for (const [name, gruppe] of [['epoche', 'epochen'], ['region', 'regionen'], ['thema', 'themen']] as const) {
+        const wert = adresse.get(name);
+        const knopf = wert && chips.find((k) => k.dataset.gruppe === gruppe && glatt(k.dataset.wert!) === glatt(wert));
+        if (knopf) wahl[gruppe].add(knopf.dataset.wert!);
+      }
+      suche.value = adresse.get('q') ?? '';
+      history.replaceState(history.state, '', location.pathname);
+    }
+
+    function passt(a: Artikel, ohne?: Gruppe) {
+      if (!a.fertig && !geplante.checked) return false;
+      if (fassung() === 'kurz' && !a.hatKurz) return false;
+      if (fassung() === 'lang' && a.fertig && !a.hatLang) return false;
+      if (!suche.value.toLowerCase().split(/\s+/).filter(Boolean).every((w) => a.suche.includes(w))) return false;
+      return (Object.keys(wahl) as Gruppe[]).every((g) => g === ohne || !wahl[g].size || a[g].some((w) => wahl[g].has(w)));
+    }
+
+    function zeigen() {
+      const s = sortierung.value as Sortierung;
+      // „Vertont“ richtet sich nach der gewählten Länge.
+      for (const a of artikel) a.ton = (fassung() !== 'lang' && a.tonKurz) || (fassung() !== 'kurz' && a.tonLang) ? ['Vertont'] : [];
+      const treffer = artikel.filter((a) => passt(a));
+      const wert = s === 'kurz' && fassung() === 'kurz' ? 'minutenKurz' : s;
+      treffer.sort((a, b) => (wert === 'az' ? a.az.localeCompare(b.az, 'de') : wert === 'neu' ? b.neu - a.neu : a[wert] - b[wert]) || a.az.localeCompare(b.az, 'de'));
+      if (umgekehrt) treffer.reverse();
+      const ids = treffer.map((a) => a.id);
+
+      for (const behaelter of $$('.kacheln, .tabelle tbody')) {
+        const zeilen = [...behaelter.children] as HTMLElement[];
+        for (const z of zeilen) z.hidden = !ids.includes(z.dataset.id!);
+        behaelter.append(...zeilen.sort((a, b) => ids.indexOf(a.dataset.id!) - ids.indexOf(b.dataset.id!)));
+      }
+      for (const a of $$('[data-ansicht]')) a.hidden = a.dataset.ansicht !== sicht || !ids.length;
+      for (const k of $$('[data-sicht]')) k.setAttribute('aria-pressed', String(k.dataset.sicht === sicht));
+      for (const k of $$('[data-spalte]')) {
+        const th = k.parentElement!;
+        if (k.dataset.spalte === s) th.setAttribute('aria-sort', umgekehrt ? 'descending' : 'ascending');
+        else th.removeAttribute('aria-sort');
+      }
+
+      // Zeitstrahl: immer nach Zeit, logarithmisch, damit die letzten Jahrtausende Platz bekommen.
+      const max = Math.log10(Number(stufen[stufe].dataset.stufe)), min = Math.log10(40);
+      const pos = (vor: number) => 100 * (1 - (Math.log10(Math.max(vor, 40)) - min) / (max - min));
+      const spuren = $$('.spuren li');
+      for (const z of spuren) {
+        z.hidden = !ids.includes(z.dataset.id!);
+        const a = Math.max(pos(Number(z.dataset.von)), 0), b = pos(Number(z.dataset.bis));
+        const balken = z.querySelector<HTMLElement>('.balken')!;
+        balken.hidden = b <= 0;
+        balken.style.left = `${a}%`;
+        balken.style.width = `${Math.max(b - a, 0.8)}%`;
+      }
+      stufen.forEach((k, i) => k.setAttribute('aria-pressed', String(i === stufe)));
+      $('#anfang').textContent = stufen[stufe].dataset.text!;
+      const ohne = ids.length - spuren.filter((z) => !z.hidden).length;
+      $('#ohnezeit').textContent = `${ohne} ${ohne === 1 ? 'Artikel hat' : 'Artikel haben'} keine Jahreszahlen und ${ohne === 1 ? 'fehlt' : 'fehlen'} im Zeitstrahl.`;
+      $('#ohnezeit').hidden = !ohne;
+
+      // Die Zahl am Filter zeigt, was ein Klick zusammen mit den anderen Gruppen ergäbe.
+      const zahlen = chips.map((k) => artikel.filter((a) => passt(a, k.dataset.gruppe as Gruppe) && a[k.dataset.gruppe as Gruppe].includes(k.dataset.wert!)).length);
+      const hoechste = Math.max(1, ...zahlen.filter((_, i) => chips[i].dataset.gruppe === 'epochen'));
+      chips.forEach((k, i) => {
+        const g = k.dataset.gruppe as Gruppe;
+        const an = wahl[g].has(k.dataset.wert!);
+        k.querySelector('small')!.textContent = String(zahlen[i]);
+        k.setAttribute('aria-pressed', String(an));
+        k.disabled = !zahlen[i] && !an;
+        if (g === 'epochen') k.style.setProperty('--anteil', String(zahlen[i] / hoechste));
+      });
+      for (const t of $$('.zeittext')) t.hidden = !(wahl.epochen.size === 1 && wahl.epochen.has(t.dataset.zeit!));
+
+      const marken = (Object.keys(wahl) as Gruppe[]).flatMap((g) => [...wahl[g]].map((w) => ({ g, w })));
+      // Am Handy klappen die grafischen Filter hinter einen Knopf; am großen Bildschirm stehen sie immer da.
+      $('#filter').classList.toggle('offen', offen);
+      $('#fknopf').textContent = `Filter${marken.length ? ` (${marken.length})` : ''} ${offen ? '▴' : '▾'}`;
+      $('#fknopf').setAttribute('aria-expanded', String(offen));
+      $('#aktiv').replaceChildren(...marken.map(({ g, w }) => {
+        const k = document.createElement('button');
+        k.type = 'button';
+        k.dataset.gruppe = g;
+        k.dataset.wert = w;
+        k.textContent = `${w} ×`;
+        k.setAttribute('aria-label', `Filter ${w} entfernen`);
+        return k;
+      }));
+      $('#leeren').hidden = !marken.length && !suche.value;
+      $('#zahl').textContent = `${ids.length} Artikel`;
+      $('#nichts').hidden = ids.length > 0;
+
+      sessionStorage.setItem('uebersicht', JSON.stringify({
+        themen: [...wahl.themen], epochen: [...wahl.epochen], regionen: [...wahl.regionen], arten: [...wahl.arten], ton: [...wahl.ton],
+        offen, umgekehrt, stufe, q: suche.value, sort: s, geplante: geplante.checked,
+      }));
+    }
+
+    $('.uebersicht').addEventListener('click', (e) => {
+      const k = (e.target as Element).closest<HTMLElement>('button');
+      if (!k) return;
+      const d = k.dataset;
+      if (d.gruppe) {
+        const menge = wahl[d.gruppe as Gruppe];
+        if (!menge.delete(d.wert!)) menge.add(d.wert!);
+      } else if (d.sicht) {
+        sicht = d.sicht;
+        localStorage.setItem('ansicht', sicht);
+      } else if (d.spalte) {
+        umgekehrt = sortierung.value === d.spalte && !umgekehrt;
+        sortierung.value = d.spalte;
+      } else if (d.stufe) stufe = stufen.indexOf(k as HTMLButtonElement);
+      else if (k.id === 'fknopf') offen = !offen;
+      else if (k.id === 'leeren') {
+        Object.values(wahl).forEach((m) => m.clear());
+        suche.value = '';
+      } else return;
+      zeigen();
+    });
+    suche.addEventListener('input', zeigen);
+    geplante.addEventListener('change', zeigen);
+    document.addEventListener('fassung', zeigen);
+    sortierung.addEventListener('change', () => { umgekehrt = false; zeigen(); });
+    zeigen();
+    addEventListener('pageshow', zeigen);
+  </script>
+</Base>

@@ -74,8 +74,8 @@ Die Website ordnet alles in vier Ebenen: **Epoche → Abschnitt → Thema → Ar
 
 Zwei Artikel mit gleichem `topic`, `edition: "kurz"` und `edition: "lang"` (und gleicher oder keiner `perspective`) gelten als ein Paar:
 
-- Startseite, Zeitachse und Fragen zeigen **einen** Eintrag. Der Schalter „Beide, Kurz, Lang“ wählt die Fassung; die Wahl bleibt im Browser gespeichert. Er erscheint erst, wenn eine Kurzfassung veröffentlicht ist.
-- „Kurz“ zeigt auf Startseite und Zeitachse nur Themen mit Kurzfassung. Fragen und Stationen bleiben alle, ihr Hauptlink führt dann zur Kurzfassung.
+- „Alle Artikel“, Zeitachse und Fragen zeigen **einen** Eintrag. Der Schalter „Beide, Kurz, Lang“ wählt die Fassung; die Wahl bleibt im Browser gespeichert. Er erscheint erst, wenn eine Kurzfassung veröffentlicht ist.
+- „Kurz“ zeigt bei „Alle Artikel“ und auf der Zeitachse nur Themen mit Kurzfassung. Fragen und Stationen bleiben alle, ihr Hauptlink führt dann zur Kurzfassung.
 - Verzeichnis, Epochen und Schlagworte nennen die lange Fassung. Eine Kurzfassung allein erzeugt keine Themenseite.
 - Die Artikelseite wechselt unter dem Titel zwischen beiden Längen.
 
@@ -114,7 +114,7 @@ Das Leben einzelner Menschen unter `/biografien/`, mit denselben Filtern wie die
 | `slug` | empfohlen | Adresse `/artikel/<slug>/`; ohne Angabe Ordner- und Dateiname (`rom/kurz.md` → `rom-kurz`); nur a–z, 0–9 und `-`, im ganzen Projekt eindeutig, nach Veröffentlichung nicht mehr ändern |
 | `summary` | empfohlen | Kurzbeschreibung |
 | `topics` | empfohlen | Liste von Schlagworten; erzeugt Schlagwortseiten und verwandte Themen. Vorhandene Schreibweisen wiederverwenden |
-| `themen` | beim Veröffentlichen | 2–3 feste Filter der Startseite: `Herrschaft & Staat`, `Krieg & Gewalt`, `Freiheit & Recht`, `Wirtschaft & Handel`, `Arbeit & Alltag`, `Technik & Wissen`, `Glaube & Denken`, `Mensch & Wanderung`, `Natur & Ernährung` |
+| `themen` | beim Veröffentlichen | 2–3 feste Filter von „Alle Artikel“: `Herrschaft & Staat`, `Krieg & Gewalt`, `Freiheit & Recht`, `Wirtschaft & Handel`, `Arbeit & Alltag`, `Technik & Wissen`, `Glaube & Denken`, `Mensch & Wanderung`, `Natur & Ernährung` |
 | `art` | beim Veröffentlichen | genau `Epoche & Ereignis`, `Land & Kultur` oder `Längsschnitt` |
 | `topic` | nein | gemeinsame ID einer Themenfamilie; verknüpft ihre Fassungen und Perspektiven |
 | `edition` | nein | genau `kurz` oder `lang` |
@@ -123,15 +123,15 @@ Das Leben einzelner Menschen unter `/biografien/`, mit denselben Filtern wie die
 | `region` | empfohlen | Liste aus `Welt`, `Europa`, `Vorderer Orient`, `Asien`, `Afrika`, `Amerika`, `Ozeanien` |
 | `related` | nein | Liste von `slug`s oder `topic`-IDs, die unter „Verwandte Themen“ zuerst stehen |
 | `updated` | empfohlen | Datum `JJJJ-MM-TT` der letzten Änderung |
-| `erschienen` | beim Veröffentlichen | Zeitpunkt wie `2026-12-25T10:21:22+01:00`; ordnet „Neueste zuerst“ auf der Startseite (ohne Angabe gilt `updated`) |
+| `erschienen` | beim Veröffentlichen | Zeitpunkt wie `2026-12-25T10:21:22+01:00`; ordnet „Neueste zuerst“ und „Neu dazu“ (ohne Angabe gilt `updated`) |
 | `farbe` | nein | `ocker`, `rot`, `gruen`, `blau`, `grau` oder `violett`; ohne Angabe die Farbe der Epoche, in einer Religionsreihe violett |
 | `zeit` | nein | Text statt der Jahreszahlen, etwa `Von den ersten Bauern bis zur Atomuhr` |
 | `fragen` | empfohlen | Karten auf der Seite „Fragen“: Liste aus `frage`, `abschnitt`, `antwort` |
 | `stationen` | empfohlen | Punkte am Regler der Zeitachse: Liste aus `jahr`, `wann`, `titel`, `abschnitt`, `text` |
 
-### Startseite, Zeitachse, Fragen
+### Startseite, Alle Artikel, Zeitachse, Fragen
 
-Die Startseite zeigt alle Artikel als Karten, Liste oder Lesetisch, filterbar nach `themen`, Epoche (berechnet aus `von`/`bis`), `region` und `art`. Zeitachse (`/zeitachse/`) und Fragen (`/fragen/`) entstehen ebenfalls aus den Metadaten. Damit ein Artikel dort gut erscheint:
+Die Startseite (`/`) zeigt alle Rubriken. „Alle Artikel“ (`/artikel/`) zeigt jeden Artikel als Karte, Liste oder Zeitstrahl, filterbar nach `themen`, Epoche (berechnet aus `von`/`bis`, dazu die Querschnitte aus `content/querschnitt/`), `region` und `art`; `?epoche=`, `?region=`, `?thema=` und `?q=` wählen beim Aufruf vor. Zeitachse (`/zeitachse/`) und Fragen (`/fragen/`) entstehen ebenfalls aus den Metadaten. Damit ein Artikel dort gut erscheint:
 
 ```yaml
 erschienen: 2026-12-25T10:21:22+01:00
@@ -243,6 +243,6 @@ Danach auf dem Mac zuerst `git pull` ausführen.
 - `Dockerfile`, `docker-compose.yml`, `deploy/` und `.github/` nur auf ausdrücklichen Auftrag ändern.
 - Keine Passwörter, Schlüssel oder privaten Daten in das Repository schreiben.
 
-### Rubrik „Zeit & Raum“
+### Menü und alte Adressen
 
-`/zeit-und-raum/` zeigt alle Themen, filterbar nach Epoche (dem Ordner unter `content/`), `region` und Suchwort. Die Seiten `/epoche/…/` sind dieselbe Ansicht mit vorgewählter Epoche (`site/src/komponenten/ZeitRaum.astro`). Die Rubrik entsteht allein aus den Metadaten; zu pflegen ist nichts.
+`/zeit-und-raum/` und `/epoche/…/` leiten auf „Alle Artikel“ weiter. Oben stehen Themen (alle Rubriken), Alle Artikel und Fragen; Qualität steht in der Fußzeile.
