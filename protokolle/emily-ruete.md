@@ -398,3 +398,7 @@ Abgenommen. Die Überarbeitung hat die drei schweren und die mittleren Befunde e
 4. Nichts verloren, keine neue Behauptung ungeprüft: erfüllt, soweit ohne Zeilenvergleich feststellbar.
 
 Keine weitere Runde nötig; B16 und B17 können nebenbei berichtigt werden. Die Entscheidung über den Status (derzeit Entwurf) liegt bei Elmar.
+
+## Nachtrag 29.12.2026 (nach der Veröffentlichung, nicht erneut geprüft)
+
+- „goldene“ arabische Schrift gestrichen: Behrens nennt sie 2001 golden, das Foto von 2018 zeigt kein Gold. Deutung der Schrift jetzt Behrens zugeschrieben.

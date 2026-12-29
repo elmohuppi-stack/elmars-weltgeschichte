@@ -118,6 +118,8 @@ Beständig war weniger eine Lehre als eine Art zu handeln. Roy sammelte kleine, 
 
 Im Sommer 1916 kam in San Francisco ein junger Mann aus Asien an Land. Er gab sich als Theologiestudent aus, der nach Paris reisen wollte. An seiner Uhrkette hing ein goldenes Kreuz, im Gepäck lag eine Bibel. Sein Pass stammte aus dem französischen Indien, und er war falsch.
 
+![Schwarz-Weiß-Aufnahme eines großen jungen Mannes mit dunklem Haar und Schnurrbart, in Anzug, hellem Hemd und dunkler Krawatte, dicht umgeben von anderen Menschen](/bilder/roy-portraet-1920.jpg "M. N. Roy im Juli 1920 in Petrograd, vier Jahre nachdem er seinen neuen Namen angenommen hatte. Ausschnitt aus einem Gruppenbild, das weiter unten ganz zu sehen ist. | Unbekannter Fotograf, 1920, veröffentlicht 1924, Ausschnitt; [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2nd_World_Congress_of_the_Comintern_Lenin_Zinoviev_Bukharin_Gorky.jpg), gemeinfrei.")
+
 Am nächsten Morgen stand er in der Zeitung. So jedenfalls erzählte er es Jahrzehnte später. Die Schlagzeile fragte, ob da ein berühmter brahmanischer Revolutionär oder ein gefährlicher deutscher Spion angekommen sei. Der Mann frühstückte hastig auf seinem Zimmer und verließ das Hotel. Er fuhr ins nahe Palo Alto, wo die Universität Stanford liegt.
 
 Dort suchte er Dhanagopal Mukherji auf, einen jungen Dichter aus Bengalen. Dessen Bruder war ein Freund aus der Verschwörerzeit. Mukherji gab einen einfachen Rat: die Vergangenheit löschen und als neuer Mensch anfangen. Noch am selben Abend, so heißt es in [Roys Erinnerungen](https://lohiatoday.com/wp-content/uploads/2018/09/mmnr-07-mnroy-memoirs.pdf), sei auf dem Gelände von Stanford M. N. Roy geboren worden.
@@ -127,6 +129,8 @@ Der Satz ist schön, und er ist mit Vorsicht zu lesen. Roy schrieb ihn als alter
 Der neue Name blieb, während fast alles andere wechselte. Roy war Nationalist und Untergrundkämpfer, dann Sozialist, dann Kommunist. Er gehörte zur Spitze der Komintern, der weltweiten Vereinigung der kommunistischen Parteien. Nachdem man ihn dort ausgestoßen hatte, saß er in britischer Haft und führte danach eine eigene Partei. Am Ende hielt er Parteien für ein Hindernis der Demokratie.
 
 Nur wenige Menschen seiner Zeit haben an so vielen Orten eingegriffen: in Bengalen, Mexiko, Moskau, Zentralasien, China und wieder in Indien. Nirgends setzte er sich auf Dauer durch. Gerade das macht sein Leben aufschlussreich. Es führt durch die großen Versprechen des 20. Jahrhunderts und zeigt, was von ihnen übrig blieb.
+
+![Weltkarte mit zwölf nummerierten Orten von Mexiko und den USA über Europa und Zentralasien bis Japan und Java](/bilder/roy-stationen.svg "Zwölf Stationen aus Roys Leben, nach der Zeit geordnet. Die Karte zeigt nur die Orte, keine Reisewege und keine Grenzen. | Eigene Karte. Küsten: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/).")
 
 Die Frage an dieses Leben lautet deshalb nicht, ob Roy recht hatte. Sie lautet, was bei ihm beständig war, während er seine Überzeugungen mehrmals gründlich änderte. Zwei weitere Fragen gehören dazu. Wie viel an diesen Wendungen war er selbst, und wie viel waren die Umstände? Und wer bezahlte, wenn er sich irrte oder recht behielt?
 
@@ -163,6 +167,8 @@ Narendranath reiste unter dem Decknamen C. Martin nach Batavia, dem heutigen Jak
 Die Zahlen klangen gewaltig: 30 000 Gewehre mit Munition. Von Batavia floss tatsächlich Geld an eine Scheinfirma in Kalkutta. Dann deckte die Polizei das Netz auf und nahm mehrere Beteiligte fest. Das Schiff mit den Waffen kam nie.
 
 Narendranath brach erneut auf. Er sollte es noch einmal versuchen. Vorher brachte er Jatin in das Versteck nahe Balasore an der Küste von Orissa. Dort wollte sein Lehrer die Waffen erwarten. Der Jüngere versprach, nicht ohne sie zurückzukommen. Jatin antwortete nach Roys Erinnerung: Komm bald zurück, mit oder ohne Waffen.
+
+![Studioaufnahme eines jungen Mannes im dunklen, hochgeschlossenen Rock, sitzend vor gemaltem Hintergrund, die Hände vor sich](/bilder/roy-jatin-1903.jpg "Jatindranath Mukherjee, genannt Bagha Jatin, 1903 in Darjeeling, zwölf Jahre bevor er auf die Waffen wartete. | Unbekannter Fotograf, 1903; [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BaghaJatin12.jpg), gemeinfrei.")
 
 Im September 1915 spürte die Polizei die kleine Gruppe auf. Es kam zum Gefecht. Jatin wurde schwer verwundet und [starb am folgenden Tag](https://en.wikipedia.org/wiki/Bagha_Jatin). Einer seiner Begleiter fiel, zwei andere wurden später gehängt. Sie hatten auf ein Schiff gewartet, das Roy beschaffen sollte.
 
@@ -270,7 +276,9 @@ Bald führte man ihn zu Lenin. Er schildert einen weiten, fast leeren Raum mit h
 
 Lenin begrüßte ihn nach Roys Erinnerung mit einem Scherz: Er habe einen graubärtigen Weisen aus dem Osten erwartet. Roy war 33 Jahre alt. Lenin gab offen zu, wenig über die Verhältnisse in den Kolonien zu wissen. Man werde sich wieder treffen müssen.
 
-Der Zweite Kongress der Komintern begann im Sommer 1920 in Petrograd und tagte dann in Moskau. Der Sitzungssaal war einst der Krönungssaal der Zaren gewesen, den Thron hatte man entfernt. Hier sollte geklärt werden, nach welchen Regeln die kommunistischen Parteien der Welt arbeiten.
+Der Zweite Kongress der Komintern begann im Sommer 1920 in Petrograd und tagte dann in Moskau. Der Sitzungssaal war einst der Thronsaal der Zaren gewesen, Roy nennt ihn in seinen Erinnerungen den Krönungssaal. Den Thron hatte man entfernt. Hier sollte geklärt werden, nach welchen Regeln die kommunistischen Parteien der Welt arbeiten.
+
+![Gruppenbild auf den Stufen eines Gebäudes, vorn Lenin mit den Händen in den Hosentaschen, hinter ihm in der Mitte der hochgewachsene Roy mit Krawatte](/bilder/roy-komintern-1920.jpg "Delegierte des Zweiten Kongresses im Juli 1920 vor der Verlegung nach Moskau, in Petrograd. Vorn steht Lenin mit den Händen in den Taschen, der große Mann mit Schnurrbart und Krawatte in der Mitte ist Roy, der Mann mit dem kahl geschorenen Kopf Maxim Gorki. | Unbekannter Fotograf, 19. Juli 1920, erstmals 1924 veröffentlicht; [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2nd_World_Congress_of_the_Comintern_Lenin_Zinoviev_Bukharin_Gorky.jpg), gemeinfrei.")
 
 Die Frage der Kolonien war keine Nebensache. Die Revolution in Deutschland war vorerst gescheitert, und die Hoffnung auf den Westen wurde schwächer. Lenin rechnete vor, dass rund 70 Prozent der Menschheit zu unterdrückten Völkern gehörten. Wer sie gewann, konnte die Kolonialmächte an ihrer Wurzel treffen.
 

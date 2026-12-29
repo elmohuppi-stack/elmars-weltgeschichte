@@ -351,3 +351,7 @@ Damit noch nicht abgenommen. Es gibt keinen neuen schweren oder mittleren Befund
 
 
 **Nachtrag der Hauptsitzung (2026-12-28):** B10 (Wort „deutschen“ gestrichen), B16, B17 und B18 sind berichtigt. Damit ist auch Bedingung 4 erfüllt, der Artikel gilt nach dem Urteil oben als abgenommen. Keine erneute Prüfung.
+
+## Nachtrag 29.12.2026 (nach der Veröffentlichung, nicht erneut geprüft)
+
+- Sitzungssaal des Kongresses: Thronsaal (Wikipedia, Pankhurst); „Krönungssaal“ nur noch als Roys Bezeichnung (Memoirs).

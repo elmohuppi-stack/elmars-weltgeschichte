@@ -50,7 +50,7 @@ Mitlaufende Fragen: Er selbst oder die Umstände? Wer zahlt für seine Entscheid
 | 1766 | England; Übersetzung von Lomonossows Abriss der russischen Geschichte | ADB [gelesen] |
 | 1767 | Warrington Academy (Vater Lehrer) | ADB [gelesen] |
 | 13.7.1772 | Abfahrt aus Plymouth mit der Resolution | Wikipedia [gelesen]; Voyage, Bd. 1 (Einschiffung 11.7.) [gelesen] |
-| Dezember 1772 | Treibeis, etwa 67 Grad Süd | Voyage, Bd. 1 [gelesen] |
+| Dezember 1772 | Treibeis; großes Eisfeld am 14.12. bei etwa 55 Grad Süd | Voyage, Bd. 1 [gelesen] |
 | Mai/Juni 1773 | Queen-Charlotte-Sund | Voyage, Bd. 1 [gelesen] |
 | August/September 1773 | Tahiti, Huahine, Raiatea; Porea und Mahine kommen an Bord | Voyage, Bd. 1 [gelesen] |
 | April 1774 | Marquesas | Voyage, Bd. 2 [gelesen] |

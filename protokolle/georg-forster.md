@@ -530,3 +530,7 @@ B01, B02 und B04 bis B23 wurden einzeln im Artikeltext gesucht: Die Änderungen 
 | Nichts verloren, keine ungeprüfte Behauptung hinzugefügt | ja |
 
 **Abgenommen.** Offen ist nur der leichte Befund B30; er löst keine weitere Runde aus. Ob der Artikel wegen der Länge noch ausgebaut wird (B24), entscheidet Elmar.
+
+## Nachtrag 29.12.2026 (nach der Veröffentlichung, nicht erneut geprüft)
+
+- Breitengrad beim ersten großen Eisfeld berichtigt: 55 statt 67 Grad (Voyage 1777, Bd. 1, Eintrag 14. Dezember; englische Wikipedia zur zweiten Reise Cooks: Packeis bei 54°55′ S).
