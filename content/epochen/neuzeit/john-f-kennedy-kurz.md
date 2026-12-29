@@ -44,6 +44,8 @@ Im Oktober 1962 zeigten Luftbilder sowjetische Raketenstellungen auf Kuba. Die R
 
 Öffentlich bot Kennedy an, Kuba nicht anzugreifen, wenn die Raketen verschwänden. Heimlich ließ er seinen Bruder Robert dem sowjetischen Botschafter mehr versprechen: Auch die amerikanischen Raketen in der Türkei würden abgezogen. Chruschtschow lenkte ein. Die Welt sah einen Präsidenten, der standgehalten hatte, bis der Gegner wich. Dass er auch bezahlt hatte, blieb jahrzehntelang verborgen.
 
+![Schema mit zwei Zusagen: Öffentlich baut die Sowjetunion ihre Raketen auf Kuba ab und die USA versprechen, Kuba nicht anzugreifen. Geheim sagt Robert Kennedy zu, dass die US-Raketen in der Türkei verschwinden.](/bilder/john-f-kennedy-kuba-handel.svg "Der Ausweg hatte zwei Teile. Den zweiten sollte die Öffentlichkeit nicht erfahren. | Bild: eigene Darstellung nach [Office of the Historian](https://history.state.gov/historicaldocuments/frus1961-63v11/d96) und [National Security Archive](https://nsarchive.gwu.edu/briefing-book/cuban-missile-crisis-nuclear-vault/2023-04-20/jupiter-missiles-and-cuban-missile).")
+
 ## Spät auf der richtigen Seite
 
 Zu Hause sah er weniger entschlossen aus. Schwarze durften in vielen Städten des Südens nicht mit Weißen essen oder lernen und oft nicht wählen. Kennedy brauchte die Stimmen der Südstaaten im Kongress und wich aus. Andere warteten nicht: Freiheitsfahrer ließen sich in Bussen blutig schlagen, und in Birmingham marschierten Schüler gegen Wasserwerfer und Hunde.

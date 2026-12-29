@@ -16,7 +16,7 @@ bis: 1963
 zeit: "1917–1963"
 farbe: "blau"
 created: 2026-12-29
-updated: 2026-12-29
+updated: "2026-12-29"
 fragen:
   - frage: "War Kennedy ein gesunder, junger Mann?"
     abschnitt: "Das Haus als Bühne"
@@ -273,6 +273,8 @@ Die nächsten Tage waren die gefährlichsten. Am 27. Oktober schoss die sowjetis
 Der erste dieser Briefe war lang und aufgewühlt. Chruschtschow schrieb darin, beide Seiten sollten nicht länger an den Enden eines Seils ziehen, in das sie den Knoten des Krieges geschlungen hätten. Je fester sie zögen, desto enger werde er, bis man ihn nur noch zerschneiden könne.
 
 Kennedy wollte einen Ausweg. Er sagte in der Runde, ein Tausch werde auf jeden vernünftigen Menschen wie ein sehr fairer Handel wirken. Fast alle Berater waren dagegen. Offiziell antwortete er nur auf den ersten Brief und überging den zweiten. Seine Antwort: Wenn die Raketen unter Aufsicht der Vereinten Nationen verschwänden, werde Amerika Kuba nicht angreifen. Am Abend traf sein Bruder Robert den sowjetischen Botschafter Anatoli Dobrynin. Er sagte zu, die Raketen in der Türkei würden nach der Krise bald verschwinden, ohne förmliches Gegengeschäft und unter der Bedingung der Geheimhaltung. Am 28. Oktober lenkte Chruschtschow ein und sagte öffentlich den Abbau der Raketen zu.
+
+![Schema mit zwei Zusagen: Öffentlich baut die Sowjetunion ihre Raketen auf Kuba ab und die USA versprechen, Kuba nicht anzugreifen. Geheim sagt Robert Kennedy zu, dass die US-Raketen in der Türkei verschwinden.](/bilder/john-f-kennedy-kuba-handel.svg "Der Ausweg hatte zwei Teile. Den zweiten sollte die Öffentlichkeit nicht erfahren. | Bild: eigene Darstellung nach [Office of the Historian](https://history.state.gov/historicaldocuments/frus1961-63v11/d96) und [National Security Archive](https://nsarchive.gwu.edu/briefing-book/cuban-missile-crisis-nuclear-vault/2023-04-20/jupiter-missiles-and-cuban-missile).")
 
 Von dem Geheimdeal erfuhr die Welt jahrzehntelang nichts. Robert Kennedy notierte in einem amtlichen Vermerk, ein solcher Handel könne [nicht in Frage kommen](https://history.state.gov/historicaldocuments/frus1961-63v11/d96). Sorensen räumte 1989 ein, dass er Robert Kennedys Buch über die Krise so bearbeitet habe, dass das [Geschäft nicht sichtbar wurde](https://nsarchive.gwu.edu/briefing-book/cuban-missile-crisis-nuclear-vault/2023-04-20/jupiter-missiles-and-cuban-missile). Zum Bild des Präsidenten, der standhaft blieb, bis der Gegner zurückwich, passte der Tausch nicht. Tatsächlich hat Kennedy verhandelt, und er hat etwas bezahlt.
 

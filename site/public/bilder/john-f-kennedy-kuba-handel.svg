@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520">
+<title>Der Ausweg aus der Kubakrise: die öffentliche und die geheime Zusage</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.geheim{fill:#fff;stroke:#9a3324;stroke-width:2;stroke-dasharray:8 6}.kopf{fill:#9a3324}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:19px}
+.name{fill:#fff;font-size:22px;font-weight:700}.art{font-style:italic;fill:#9a3324}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten,.geheim{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.name{fill:#fff}.art{fill:#f0957f}}
+</style>
+<rect class="grund" width="720" height="520"/>
+<text class="art" x="360" y="32" text-anchor="middle">Öffentlich: die Welt erfährt es sofort</text>
+<rect class="kasten" x="10" y="48" width="340" height="150"/><path class="kopf" d="M10 48h340v40H10z"/>
+<text class="name" x="180" y="76" text-anchor="middle">Sowjetunion</text>
+<text x="180" y="128" text-anchor="middle">baut die Raketen auf Kuba</text>
+<text x="180" y="154" text-anchor="middle">wieder ab</text>
+<rect class="kasten" x="370" y="48" width="340" height="150"/><path class="kopf" d="M370 48h340v40H370z"/>
+<text class="name" x="540" y="76" text-anchor="middle">Vereinigte Staaten</text>
+<text x="540" y="128" text-anchor="middle">versprechen, Kuba nicht</text>
+<text x="540" y="154" text-anchor="middle">anzugreifen</text>
+<text class="art" x="360" y="252" text-anchor="middle">Geheim: nicht für die Öffentlichkeit</text>
+<rect class="geheim" x="10" y="268" width="700" height="156"/>
+<text x="360" y="306" text-anchor="middle">Robert Kennedy sagt Botschafter Dobrynin zu:</text>
+<text x="360" y="340" text-anchor="middle" font-weight="700">Die US-Raketen in der Türkei verschwinden bald,</text>
+<text x="360" y="372" text-anchor="middle">ohne förmliches Gegengeschäft</text>
+<text x="360" y="402" text-anchor="middle">und nur, wenn die Zusage geheim bleibt.</text>
+<text x="360" y="466" text-anchor="middle">27. und 28. Oktober 1962</text>
+<text x="360" y="496" text-anchor="middle">Am 28. Oktober lenkt Chruschtschow ein.</text>
+</svg>
