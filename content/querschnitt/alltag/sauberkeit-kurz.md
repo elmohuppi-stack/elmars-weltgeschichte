@@ -40,7 +40,7 @@ Aborte waren meist Gruben, die man nachts leerte. 1858 stank die Themse in Londo
 
 Im 19. Jahrhundert entstanden Volksbäder für Familien ohne Badezimmer. Erst im 20. Jahrhundert zog das Bad in die Wohnungen ein. Und wer als schmutzig galt, war nie nur eine Frage des Wassers. Oft traf es Arme, Fremde oder Menschen in den Kolonien.
 
-Wie die Badestube funktionierte, erzählt [das Kapitel über das Badehaus](/artikel/alltag-sauberkeit/#kapitel-1), warum man aufhörte zu baden [das Kapitel über die Angst vor dem Wasser](/artikel/alltag-sauberkeit/#kapitel-4), und alles [die lange Fassung](/artikel/alltag-sauberkeit/).
+Wie die Badestube funktionierte, erzählt [das Kapitel über das Badehaus](/artikel/alltag-sauberkeit/#kapitel-3), warum man aufhörte zu baden [das Kapitel über die Angst vor dem Wasser](/artikel/alltag-sauberkeit/#kapitel-6), und alles [die lange Fassung](/artikel/alltag-sauberkeit/).
 
 # Quellen und weiterführende Literatur
 

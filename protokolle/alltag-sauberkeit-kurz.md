@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | – | 0 | 1 | 1 | 8 | 1 |
+| Prüfung 2 | 2026-12-29 | 293 | 0 | 0 | 1 | 1 | 0 |
 
 **Abnahme:** offen
 
@@ -59,3 +60,8 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2
+
+Geprüft am 2026-12-29 nach Erweiterung der langen Fassung. B01 bestätigt. B02 offen (leicht). Neue Anker #kapitel-2 und #kapitel-6 stimmen (site/src/lib/text.ts). Keine neuen schweren oder mittleren Befunde; kein Widerspruch zur langen Fassung. Skript-FEHLER (fragen, stationen, Quellenzahl) sind Vorgaben der langen Fassung. Build nicht ausgeführt. Wird in der langen Fassung das Kapitel „Woher das Wasser kam“ verschoben (dort B13), ist der Anker zum Badehaus anzupassen.
+

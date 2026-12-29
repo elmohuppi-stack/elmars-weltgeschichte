@@ -33,6 +33,12 @@ fragen:
   - frage: "Warum ist Sauberkeit auch eine Frage der Macht?"
     abschnitt: "Schmutzig sind die anderen"
     antwort: "Wer arm, fremd oder anders war, wurde oft als schmutzig abgestempelt."
+  - frage: "Seit wann badet man in öffentlichen Bädern?"
+    abschnitt: "Bäder der Antike"
+    antwort: "Schon in der Antike, in Griechenland und Rom. Ein großes Becken im Industal diente wohl religiösen Waschungen."
+  - frage: "Woher kam das Wasser?"
+    abschnitt: "Woher das Wasser kam"
+    antwort: "Aus Flüssen, Quellen und Brunnen, oft in Gefäßen ins Haus getragen."
 stationen:
   - jahr: 900
     wann: "um 900"
@@ -73,6 +79,14 @@ Sauberkeit folgt keiner geraden Linie vom Dreck zur Hygiene. Sie wandelt sich mi
 
 Ein Samstagabend in einer mittelalterlichen Stadt. Aus einem Haus steigt Dampf, drinnen sitzen Menschen im Wasser, reden, lachen, lassen sich die Haare schneiden. Das Bild passt schlecht zu dem, was viele über das Mittelalter glauben. Aber Körperpflege war damals wichtiger, als der Ruf vermuten lässt.
 
+## Woher das Wasser kam
+
+Wer baden wollte, brauchte zuerst Wasser. Die ältesten dauerhaften Brunnen auf Zypern reichen um 8500 vor Christus zurück. Wo Flüsse und Quellen nah waren, wuchsen die Siedlungen, und wo das Wasser fehlte oder die Abwässer nicht wegkamen, breiteten sich Krankheiten aus. Lange trug man Wasser in Gefäßen ins Haus, was viel Zeit und Kraft kostete. Fließendes Wasser in der Wohnung ist eine junge Bequemlichkeit.
+
+## Bäder der Antike
+
+Gebadet wurde lange vor den Badestuben. In Mohenjo-Daro im heutigen Pakistan steht ein großes Becken, so groß wie ein bescheidenes Schwimmbad, mit Treppen an beiden Enden. Die meisten Forscher glauben, dass es religiösen Waschungen diente. Die Griechen wuschen sich an Becken neben den Plätzen, wo sie Körper und Geist übten. Öffentliche Bäder gab es in Athen schon im 5. Jahrhundert vor Christus. Die Römer bauten daraus große Anlagen mit Räumen von kalt bis heiß. Dieses Muster lebte im Dampfbad der islamischen Welt weiter: Auskleideraum, kalter, warmer, heißer Raum, geheizt von Öfen, deren Rauch und heiße Luft unter dem Boden durchzogen.
+
 ## Das Badehaus
 
 Von etwa dem 13. bis zum 16. Jahrhundert gehörten Badestuben in Europa zum Alltag. Ein Bader führte sie im Auftrag der Gemeinde. Man badete vor allem samstags und vor Festtagen, meist nach Geschlechtern getrennt. Die Badestube war auch ein Treffpunkt, und der Bader behandelte kleine Leiden. Hygienisch nach heutigem Maß waren diese Häuser nicht.
@@ -87,13 +101,13 @@ In der arabischen Welt, in Iran und später im Osmanischen Reich war das öffent
 
 ## Seife
 
-Seife entstand aus Fett und Lauge. Seife aus Lauge kannte schon die Antike. Feste, duftende Seife stellte man später in Westasien und Nordafrika her, oft aus Olivenöl. Aleppo und Nablus sind bis heute für ihre Seife bekannt, Marseille wurde in Frankreich zum Zentrum. Lange war gute Seife teuer. Wäsche wusch man oft mit Lauge aus Asche; davon erzählt [der Waschtag](/artikel/alltag-hausarbeit/).
+Seife entstand aus Fett und Lauge. Seife aus Lauge kannte schon die Antike. Feste, duftende Seife stellte man später in Westasien und Nordafrika her, oft aus Olivenöl. Rezepte für Seife beschreibt um 900 der Arzt al-Razi. Aleppo und Nablus sind bis heute für ihre Seife bekannt, Marseille wurde in Frankreich zum Zentrum. Lange war gute Seife teuer. Wäsche wusch man oft mit Lauge aus Asche; davon erzählt [der Waschtag](/artikel/alltag-hausarbeit/).
 
 ## Als Wasser gefährlich schien
 
 Um 1500 geriet das Bad in Verruf. Holz wurde knapper und das Baden teurer. Pest und Syphilis machten Angst; die ersten Fälle von Syphilis in Deutschland wurden 1495 gemeldet, und Städte wie Wien schlossen Badehäuser zeitweise. Ärzte meinten, das Wasser öffne den Körper für Krankheiten. Man reinigte sich eher trocken, mit Tüchern und frischer Wäsche. Sauber war, wer ein weißes Hemd trug.
 
-Ganz verschwunden sind die Badestuben nicht so schnell. 1733 beschreibt Zedlers Universallexikon sie noch, in Mitteleuropa gab es sie da aber kaum mehr.
+Die Badestuben verschwanden nicht überall. 1733 vermerkt Zedlers Universallexikon, in Polen, Russland, Litauen und Skandinavien seien sie noch sehr verbreitet, in Mitteleuropa dagegen fast verschwunden.
 
 ![Aquarell eines weißen Kuppelraums mit Blumenmustern im Boden, darin ein Klavier und eine Bank.](/bilder/alltag-sauber-hamam.jpg "Der Baderaum im Roten Fort von Delhi, um 1830 bis 1840, inzwischen nach englischem Geschmack mit einem Klavier möbliert. Ein Hamam eines Herrscherpalasts, nicht der Alltag der Stadt. | Bild: The Metropolitan Museum of Art, [Sammlung online](https://www.metmuseum.org/art/collection/search/453350), CC0.")
 
@@ -117,6 +131,11 @@ Heute duschen viele täglich. Was wir für normal halten, ist eine junge Gewohnh
 
 # Quellen und weiterführende Literatur
 
+- [Great Bath](https://en.wikipedia.org/wiki/Great_Bath), Wikipedia.
+- [Antike Badefreuden](https://www.fu-berlin.de/en/presse/informationen/wissenschaft/2016/201610/antike-badefreuen.html), FU Berlin.
+- [Public bathing](https://en.wikipedia.org/wiki/Public_bathing), Wikipedia.
+- [Hammam](https://en.wikipedia.org/wiki/Hammam), Wikipedia.
+- [History of water supply and sanitation](https://en.wikipedia.org/wiki/History_of_water_supply_and_sanitation), Wikipedia.
 - [Badehaus](https://de.wikipedia.org/wiki/Badehaus), [Seife](https://de.wikipedia.org/wiki/Seife), [Hamam](https://de.wikipedia.org/wiki/Hamam), deutsche Wikipedia.
 - [Great Stink](https://en.wikipedia.org/wiki/Great_Stink), englische Wikipedia.
 

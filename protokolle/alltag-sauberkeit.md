@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | – | 1 | 5 | 2 | 15 | 4 |
+| Prüfung 2 | 2026-12-29 | 853 | 0 | 5 | 3 | 9 | 3 |
 
 **Abnahme:** offen
 
@@ -103,3 +104,68 @@ keine
 ## Überarbeitung 1 (2026-12-29)
 
 Schwere und mittlere Befunde dieser Prüfung wurden eingearbeitet (Status: behoben, noch nicht nachgeprüft).
+
+## Prüfung 2
+
+Geprüft am 2026-12-29, nach der Erweiterung um zwei Kapitel (nicht committet). Websuche: ja. Ganz gelesen: ja. Skripte: kein FEHLER in der langen Fassung. Build nicht ausgeführt (Auftrag: nur in protokolle/ schreiben).
+
+Nachprüfung: B01, B02 (Wortlaut am Zedler-Zitat, siehe B12), B04, B05, B06 bestätigt. B03 im Fließtext bestätigt, Station siehe B11. B07 nicht behoben (leicht). B08 offen (leicht).
+
+### Behauptungen (neu)
+
+| Nr. | Behauptung | Quelle | Ergebnis | Befund |
+|---|---|---|---|---|
+| A16 | Großes Becken, Schwimmbadgröße, Treppen; als Ort des Badens im Alltagssinn | https://en.wikipedia.org/wiki/Public_bathing, https://en.wikipedia.org/wiki/Great_Bath | umstritten | B09 |
+| A17 | Griechen: Waschbecken neben Übungsplätzen | https://en.wikipedia.org/wiki/Public_bathing | bestätigt | – |
+| A18 | Erst die Römer machten das Bad öffentlich | https://www.fu-berlin.de/en/presse/informationen/wissenschaft/2016/201610/antike-badefreuen.html | falsch | B10 |
+| A19 | Raumfolge, Öfen, Kanäle unter dem Boden, römisches Vorbild | https://en.wikipedia.org/wiki/Hammam | bestätigt | – |
+| A20 | Brunnen auf Zypern um 8500 v. Chr. | https://en.wikipedia.org/wiki/History_of_water_supply_and_sanitation | bestätigt | – |
+| A21 | Siedlungsgröße und Wasser, Krankheiten, Wasser in Gefäßen | ebd. | bestätigt | – |
+| A22 | Rezepte für Seife bei al-Razi (um 900) | https://en.wikipedia.org/wiki/Soap | bestätigt, steht aber nicht im Text | B11 |
+| A23 | Zedler 1733, Badestuben in Mitteleuropa fast verschwunden | https://de.wikipedia.org/wiki/Badehaus | bestätigt | B12 |
+| A24 | Anker #kapitel-2 und #kapitel-6 in der Kurzfassung | site/src/lib/text.ts | bestätigt | – |
+
+### Befunde (neu)
+
+**B09** · Fehler · mittel · Deutung
+- **Stelle:** Bäder der Antike und fragen „Seit wann badet man in öffentlichen Bädern?“
+- **Problem:** Das Becken von Mohenjo-Daro erscheint als Beleg für öffentliches Baden; die meisten Fachleute halten es für ein Becken zu religiösen Zwecken.
+- **Beleg:** A16
+- **Vorschlag:** „mit Treppen an beiden Enden.“ → „mit Treppen an beiden Enden. Die meisten Forscher glauben, dass es religiösen Waschungen diente.“ Antwort: „Schon in der Antike, in Rom und davor im Industal.“ → „Schon in der Antike, in Griechenland und Rom. Ein großes Becken im Industal diente wohl religiösen Waschungen.“
+- **Status:** offen
+
+**B10** · Fehler · mittel · Inhalt
+- **Stelle:** „Die Römer machten aus dem Bad eine öffentliche Einrichtung mit Räumen von kalt bis heiß“
+- **Problem:** Öffentliche Bäder gab es in Athen schon im 5. Jahrhundert v. Chr. Zugleich Satz mit über 35 Wörtern.
+- **Beleg:** A18
+- **Vorschlag:** → „Öffentliche Bäder gab es in Athen schon im 5. Jahrhundert vor Christus. Die Römer bauten daraus große Anlagen mit Räumen von kalt bis heiß. Dieses Muster lebte im Dampfbad der islamischen Welt weiter: …“
+- **Status:** offen
+
+**B11** · Fehler · mittel · Form
+- **Stelle:** Station 900 „Harte Seife … al-Razi“, abschnitt „Seife“
+- **Problem:** al-Razi und das Datum kommen im Kapitel nicht vor; wer der Station folgt, findet nichts.
+- **Vorschlag:** „stellte man später in Westasien und Nordafrika her, oft aus Olivenöl.“ → „stellte man später in Westasien und Nordafrika her, oft aus Olivenöl. Rezepte für Seife beschreibt um 900 der Arzt al-Razi.“
+- **Status:** offen
+
+**B12** · Schwäche · mittel · Deutung
+- **Stelle:** Als Wasser gefährlich schien: „Ganz verschwunden sind die Badestuben nicht so schnell. 1733 beschreibt Zedlers Universallexikon sie noch, in Mitteleuropa gab es sie da aber kaum mehr.“
+- **Problem:** Der zweite Satz nimmt den ersten zurück; wo sie blieben, fehlt.
+- **Vorschlag:** → „Die Badestuben verschwanden nicht überall. 1733 vermerkt Zedlers Universallexikon, in Polen, Russland, Litauen und Skandinavien seien sie noch sehr verbreitet, in Mitteleuropa dagegen fast verschwunden.“
+- **Status:** offen
+
+**B13** · Schwäche · mittel · Aufbau
+- **Stelle:** Reihenfolge: „Woher das Wasser kam“ nach Badehaus und Hamam, beginnt „Bevor man baden konnte“ und springt auf 8500 vor Christus.
+- **Problem:** Nach Mittelalter und Osmanenzeit fällt der Text in die Steinzeit zurück, dann weiter zur Seife.
+- **Vorschlag:** Kapitel vor „Bäder der Antike“ setzen; „Bevor man baden konnte, musste man Wasser holen.“ → „Wer baden wollte, brauchte zuerst Wasser.“ Danach die Anker der Kurzfassung prüfen (Badehaus wird #kapitel-3, „Als Wasser gefährlich schien“ bleibt #kapitel-6).
+- **Status:** offen
+
+Leicht: Nach der mittelalterlichen Eingangsszene springt der Text ohne Überleitung in die Antike.
+
+### Urteil
+
+Nicht abgenommen: fünf mittlere Befunde (B09 bis B13), kein schwerer. Die neuen Quellenlinks tragen.
+
+
+## Überarbeitung 2 (2026-12-29)
+
+B09–B13 eingearbeitet. Keine erneute Prüfung.
