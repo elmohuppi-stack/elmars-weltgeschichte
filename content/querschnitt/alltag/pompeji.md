@@ -33,6 +33,9 @@ fragen:
   - frage: "Wann brach der Vesuv aus?"
     abschnitt: "Der Tag, den niemand erwartete"
     antwort: "Im Jahr 79. Ob am 24. August, wie es die bekannteste Handschrift überliefert, oder erst im Oktober, ist umstritten; vieles spricht für den Herbst."
+  - frage: "Was geschah 59 im Amphitheater?"
+    abschnitt: "Abend"
+    antwort: "Eine tödliche Schlägerei mit Leuten aus Nuceria, danach ein zehnjähriges Verbot."
 stationen:
   - jahr: -20
     wann: "seit etwa 20 vor Christus"
@@ -191,7 +194,7 @@ Sauber im heutigen Sinn wurde man dabei nicht unbedingt. Das Wasser in den Becke
 
 Gegen Ende des Nachmittags kam die Hauptmahlzeit. In reichen Häusern lag man beim Essen auf Liegen, Sklaven brachten die Gänge, und es gab Wein, mit Wasser gemischt. In den kleinen Wohnungen aß man sitzend, aus einem Topf, was der Tag gebracht hatte: Getreidebrei, Gemüse, Hülsenfrüchte, vielleicht etwas Fisch.
 
-An Spieltagen füllte sich das Amphitheater am Rand der Stadt. Die Kämpfe waren ein Ereignis, das die ganze Umgebung anzog. Im Jahr 59 kam es dort zu einer blutigen Schlägerei zwischen Pompejanern und Besuchern aus der Nachbarstadt Nuceria. Rom griff ein und verbot der Stadt solche Veranstaltungen für zehn Jahre. Ein Bild an einer Hauswand zeigt die Szene von oben, mit Menschen, die aufeinander losgehen. Jemand fand das malenswert.
+An Spieltagen füllte sich das Amphitheater am Rand der Stadt, erbaut um 70 vor Christus auf Kosten zweier Bürger, mit Platz für etwa 20.000 Menschen. Die Kämpfe waren ein Ereignis, das die ganze Umgebung anzog. Im Jahr 59 kam es dort zu einer blutigen Schlägerei zwischen Pompejanern und Besuchern aus der Nachbarstadt Nuceria. Rom griff ein und verbot der Stadt Gladiatorenkämpfe für zehn Jahre. Gemalte Ankündigungen an den Wänden warben für die Kämpfe, und in der Gladiatorenkaserne ist eingeritzt, ein Kämpfer namens Celadus sei der Schwarm der Mädchen. Ein Bild an einer Hauswand zeigt die Szene von oben, mit Menschen, die aufeinander losgehen. Jemand fand das malenswert.
 
 Wer keine Lust auf Kämpfe hatte, ging ins Theater. Pompeji besaß ein großes und ein kleineres, überdachtes Haus für Aufführungen. Gegeben wurden vor allem Possen, in denen auch Frauen spielten, und Pantomimen, getanzte Stücke mit Gesang, die meist Männer darboten. Daneben spielte man Würfel. In Gasthäusern und auf den Stufen öffentlicher Gebäude waren Spielbretter in den Stein geritzt, und wo gewürfelt wurde, wurde gewettet und gestritten.
 
@@ -223,6 +226,8 @@ Wer die Anzeige der Julia Felix las, stand auf einer Straße, die nach Brot, Fis
 
 # Quellen und weiterführende Literatur
 
+- [Graffiti der Gladiatoren](https://www.the-colosseum.net/wp/en/graffiti/), the-colosseum.net.
+- [Amphitheatre of Pompeii](https://en.wikipedia.org/wiki/Amphitheatre_of_Pompeii), Wikipedia.
 - Mietanzeige der Julia Felix (CIL IV 1136), lateinischer Text: [Université Grenoble Alpes](https://droitromain.univ-grenoble-alpes.fr/Negotia/Domus_locandae_CIL.htm); zum Haus: [englische Wikipedia](https://en.wikipedia.org/wiki/House_of_Julia_Felix).
 - Einkaufsliste (CIL IV 5380): [Roger Pearse, mit Übersetzung nach Cooley](https://roger-pearse.com/weblog/2019/10/22/bread-for-slaves-2-an-ancient-shopping-list-from-pompeii); zu Ausgabenlisten: [Tracking consumption at Pompeii](https://www.cambridge.org/core/product/E39629AEDBD9B9FBB4643B64EB90EA8D).
 - Bäckerei mit Mühle: [Archaeology Magazine, 2023](https://archaeology.org/news/2023/12/08/231211-pompeii-bakery-slavery/).

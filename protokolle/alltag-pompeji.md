@@ -10,6 +10,7 @@
 | Schritt | Datum | Wörter | offen: schwer | mittel | leicht | Behauptungen geprüft | davon nicht bestätigt |
 |---|---|---|---|---|---|---|---|
 | Prüfung 1 | 2026-12-29 | 3576 | 1 | 6 | 5 | 20 | 7 |
+| Prüfung 2 (nur neues Kapitel) | 2026-12-29 | 3652 | 0 | 2 | 0 | 7 | 1 |
 
 **Abnahme:** offen
 
@@ -163,3 +164,34 @@ Ob 3600 Wörter (Vorgabe der Skripte 10.000 bis 13.000) für diese Reihe gewollt
 ## Überarbeitung 1 (2026-12-29)
 
 Alle schweren und mittleren Befunde dieser Prüfung wurden am Text eingearbeitet (Status: behoben, noch nicht nachgeprüft). Die leichten Befunde bleiben offen. Eine Folgeprüfung steht aus.
+
+## Prüfung 2 (2026-12-29)
+
+Umfang auf Auftrag begrenzt: nur das neue Kapitel, die neue Frage und ihre Einbindung. Die früheren Befunde wurden nicht systematisch nachgeprüft; kein Build. Kein Kapitelanker der Kurzfassung ist verrutscht.
+
+### Behauptungen (neu)
+
+Um 70 v. Chr., zwei Stifter, rund 20.000 Plätze, Schlägerei 59, zehn Jahre Verbot, Tierhetzen und Sport weiter möglich, „eines der ältesten“: bestätigt (https://en.wikipedia.org/wiki/Amphitheatre_of_Pompeii). „Schwarm der Mädchen“ als gemalte Ankündigung: falsch, siehe B13.
+
+### Befunde
+
+**B13** · Fehler · mittel · Inhalt
+- **Stelle:** „Gemalte Ankündigungen an den Wänden priesen Kämpfer mit Spitznamen, einen als Schwarm der Mädchen.“
+- **Problem:** Der „Schwarm der Mädchen“ (Celadus, „suspirium puellarum“) ist keine gemalte Ankündigung, sondern eine eingeritzte Inschrift in der Gladiatorenkaserne; die verlinkte Wikipedia irrt hier.
+- **Beleg:** https://the-colosseum.net/wp/en/graffiti/ (CIL IV 4397, Kaserne der Gladiatoren); Suchauszüge nennen ebenfalls die Säulen der Kaserne.
+- **Vorschlag:** → „Gemalte Ankündigungen an den Wänden warben für die Kämpfe. Und in der Gladiatorenkaserne ist eingeritzt, ein Kämpfer namens Celadus sei der Schwarm der Mädchen.“
+- **Status:** offen
+
+**B14** · Schwäche · mittel · Aufbau
+- **Stelle:** „Zoff im Amphitheater“ und „Abend“ (zweiter Absatz).
+- **Problem:** Schlägerei, Nuceria und zehnjähriges Verbot werden zweimal erzählt; das neue Kapitel unterbricht zudem den Tageslauf zwischen Vormittag, Mittag und Nachmittag. „vor unserem Ausbruch“ ist schief.
+- **Vorschlag:** Kapitel auflösen. In „Abend“ nach „An Spieltagen füllte sich das Amphitheater am Rand der Stadt.“ einfügen: „Es ist eines der ältesten erhaltenen römischen, erbaut um 70 vor Christus auf Kosten zweier Bürger, mit Platz für etwa 20.000 Menschen.“ Dort „verbot der Stadt solche Veranstaltungen“ → „verbot Gladiatorenkämpfe dort“, den Satz zu Tierhetzen und Celadus anschließen. `fragen`: abschnitt „Zoff im Amphitheater“ → „Abend“. Kurzfassungsanker bleiben.
+- **Status:** offen
+
+### Urteil
+
+Die Eckdaten halten, das Kapitel doppelt „Abend“ und enthält eine falsche Zuschreibung. Nicht abgenommen.
+
+## Überarbeitung 2 (2026-12-29)
+
+Schwere und mittlere Befunde zum neuen Kapitel eingearbeitet. Keine erneute Prüfung.
