@@ -221,7 +221,7 @@ export const KULTUREN: Reihe[] = [
   {
     slug: 'amerika', titel: 'Amerika', leittitel: 'Viele Welten, eine Eroberung',
     zeit: 'von den ersten Menschen bis heute', von: -19000,
-    region: 'Amerika', bild: '/bilder/amerika-olmekenkopf.jpg',
+    region: 'Amerika', bild: '/bilder/widerstand-comanche.jpg', ausschnitt: '50% 70%',
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Was in Amerika entstanden war, wie Europa es eroberte, wer widerstand und was daraus wurde.',
     gruppen: [
@@ -251,7 +251,7 @@ export const KULTUREN: Reihe[] = [
   {
     slug: 'asien', titel: 'Asien', leittitel: 'Reiche und Eroberer',
     zeit: '200 v. Chr. – heute', von: -200,
-    region: 'Asien', bild: '/bilder/steppe-kultegin.jpg', ausschnitt: '50% 35%',
+    region: 'Asien', bild: '/bilder/suedost-bagan.jpg', ausschnitt: '50% 60%',
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Wer in Asien wen eroberte, wie die Beherrschten lebten und welche Grenzen davon geblieben sind.',
     gruppen: [
@@ -815,6 +815,7 @@ export const MENSCH_WELT: Reihe[] = [
   {
     slug: 'erforschung-der-welt', titel: 'Die Erforschung der Welt', leittitel: 'Wie die Welt sich kennenlernte',
     zeit: '1000 v. Chr. – 1935', von: -1000,
+    bild: '/bilder/weltumsegelung-agnese-weltkarte.jpg',
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Wer wusste was von der Welt, wie kam das Wissen zusammen, und wer bezahlte dafür?',
     gruppen: [

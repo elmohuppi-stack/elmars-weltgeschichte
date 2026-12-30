@@ -13,7 +13,7 @@ bis: -400
 zeit: "5. Jahrhundert v. Chr."
 region: ["Asien"]
 created: "2026-12-28"
-updated: 2026-12-29
+updated: 2026-12-30
 erschienen: 2026-12-28T12:00:00+01:00
 fragen:
   - frage: "Hat der Buddha wirklich gelebt?"
@@ -432,6 +432,8 @@ Kaum ist das Feuer erloschen, melden sich die Anwärter. Der König von Magadha 
 Ein später Nachklang dieses Streits spielte in unserer Zeit. 1898 grub der britische Gutsbesitzer William Peppé in Piprahwa einen alten Stupa aus und fand darin Gefäße mit Knochenresten und Edelsteinen. Die Gefäße kamen in Museen, ein Teil der Steine blieb bei seiner Familie. 2025 sollten sie in Hongkong versteigert werden. Nach Protest der indischen Regierung wurde die Auktion verschoben. Ein indisches Unternehmen kaufte die Sammlung und brachte sie nach Indien zurück. Wem die Überreste eines Lehrers gehören, fragt man also immer noch.
 
 ## Aus dem Lehrer wird ein Bild
+
+![Stehender Buddha aus grauem Stein in einem Gewand mit tiefen Falten, mit welligem, zum Knoten gebundenem Haar, erhobener rechter Hand und einer runden Scheibe hinter dem Kopf.](/bilder/grosses-fahrzeug-gandhara-buddha.jpg "Buddha aus Gandhara, Schiefer, zwischen 150 und 200 nach Christus. Der Faltenwurf erinnert an die Kunst des Mittelmeerraums. | Bild: [Cleveland Museum of Art](https://clevelandart.org/art/1972.43), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 Je weiter der Tod zurücklag, desto mehr wollte man wissen. Die Lücken der alten Reden wurden gefüllt. Um das erste und zweite Jahrhundert unserer Zeit schrieb der Dichter Ashvaghosha in Sanskrit ein großes Epos über die Taten des Buddha. Andere Werke wie das Mahavastu sammelten Legenden. In Pali entstand jene Einleitung zu den Wiedergeburtsgeschichten mit der nächtlichen Flucht.
 

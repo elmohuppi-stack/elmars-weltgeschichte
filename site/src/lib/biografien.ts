@@ -5,7 +5,7 @@
 export interface Biografie { topic: string; name: string; ordnen: string; bild?: string; ausschnitt?: string }
 
 export const BIOGRAFIEN: Biografie[] = [
-  { topic: 'buddha', name: 'Buddha', ordnen: 'Buddha', bild: '/bilder/buddha-fastender.jpg', ausschnitt: '50% 40%' },
+  { topic: 'buddha', name: 'Buddha', ordnen: 'Buddha', bild: '/bilder/grosses-fahrzeug-gandhara-buddha.jpg', ausschnitt: '50% 8%' },
   { topic: 'julius-caesar', name: 'Julius Caesar', ordnen: 'Caesar', bild: '/bilder/caesar-portraet-tusculum.jpg', ausschnitt: '50% 12%' },
   { topic: 'otto-von-bismarck', name: 'Otto von Bismarck', ordnen: 'Bismarck', bild: '/bilder/bismarck-portraet-1890.jpg', ausschnitt: '50% 35%' },
   { topic: 'cecil-rhodes', name: 'Cecil Rhodes', ordnen: 'Rhodes', bild: '/bilder/rhodes-portraet-bassano.jpg', ausschnitt: 'center 32%' },
@@ -29,5 +29,5 @@ export const BIOGRAFIEN: Biografie[] = [
   { topic: 'ibn-battuta', name: 'Ibn Battuta', ordnen: 'Ibn Battuta', bild: '/bilder/ibn-battuta-bio-aegypten-benett.jpg', ausschnitt: '50% 20%' },
   { topic: 'alexander-von-humboldt', name: 'Alexander von Humboldt', ordnen: 'Humboldt', bild: '/bilder/humboldt-bio-portraet-weitsch-1806.jpg', ausschnitt: '50% 25%' },
   { topic: 'james-cook', name: 'James Cook', ordnen: 'Cook', bild: '/bilder/cook-bio-portraet-dance.jpg', ausschnitt: '50% 15%' },
-  { topic: 'gertrude-bell', name: 'Gertrude Bell', ordnen: 'Bell', bild: '/bilder/binnenland-bell-1909.jpg', ausschnitt: '50% 25%' },
+  { topic: 'gertrude-bell', name: 'Gertrude Bell', ordnen: 'Bell', bild: '/bilder/binnenland-bell-1909.jpg', ausschnitt: '50% 7%' },
 ];
