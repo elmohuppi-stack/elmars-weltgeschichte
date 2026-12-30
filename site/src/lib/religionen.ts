@@ -896,6 +896,35 @@ export const MENSCH_WELT: Reihe[] = [
     ],
     wirkung: ['geschichte-des-rechnens', 'industrielle-revolution', 'geschichte-der-arbeit', 'was-diesmal-anders-ist'],
   },
+  {
+    slug: 'wem-gehoert-der-tod', titel: 'Wem gehört der Tod?', leittitel: 'Sterben, Trauern und Suizid im Wandel der Zeit',
+    bild: '/bilder/tod-toteninsel.jpg',
+    zeit: 'Antike – heute', von: -400,
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wer bestimmt, wie man stirbt, wie getrauert wird und ob man selbst gehen darf? Dreizehn Teile von der Pest bis zum Urteil von Karlsruhe.',
+    gruppen: [
+      { titel: 'Sterben, begraben, trauern', teile: [
+        { topic: 'tod-frueher-sterben', titel: 'Wie starb man früher?', zeit: 'bis 1800', text: 'Seuche, Kindbett und das volle Sterbezimmer.' },
+        { topic: 'tod-richtig-sterben', titel: 'Wie stirbt man richtig?', zeit: '1400 – 1800', text: 'Sterbebüchlein, Teufel am Bettrand und Luther.' },
+        { topic: 'tod-wohin-mit-den-toten', titel: 'Wohin mit den Toten?', zeit: 'Antike – heute', text: 'Kirchhof, Beinhaus, Krematorium und Rasengrab.' },
+        { topic: 'tod-trauer', titel: 'Wie trauert man?', zeit: 'Antike – heute', text: 'Klagefrauen, Trauerkleid und die Trauer ohne Vorschrift.' },
+        { topic: 'tod-massentod', titel: 'Der Tod in Massen', zeit: '1815 – heute', text: 'Soldatengräber, Vernichtung und die Suche nach Namen.' },
+        { topic: 'tod-medizin', titel: 'Wann ist ein Mensch tot?', zeit: '1750 – heute', text: 'Scheintod, Intensivstation, Hirntod und Hospiz.' },
+        { topic: 'tod-verdraengt', titel: 'Haben wir den Tod verdrängt?', zeit: '1886 – heute', text: 'Eine berühmte These und was gegen sie spricht.' },
+      ] },
+      { titel: 'Der Suizid', teile: [
+        { topic: 'suizid-antike', titel: 'Ehre, Freiheit, Verbot', zeit: 'Antike', text: 'Sokrates, Seneca, Cato und die, denen ihr Leben nicht gehörte.' },
+        { topic: 'suizid-suende', titel: 'Sünde und Verbrechen', zeit: '400 – 1700', text: 'Als man Tote bestrafte und Familien mit ihnen.' },
+        { topic: 'suizid-krankheit', titel: 'Vom Verbrechen zur Krankheit', zeit: '1600 – 1961', text: 'Melancholie, Aufklärung, Werther und das Ende der Strafen.' },
+        { topic: 'suizid-gegenwart', titel: 'Was treibt Menschen in die Krise?', zeit: '1897 – heute', text: 'Von Durkheim zur Suizidvorbeugung.' },
+      ] },
+      { titel: 'Wer entscheidet?', teile: [
+        { topic: 'tod-gnadentod', titel: '„Gnadentod“: Mord an Kranken', zeit: '1920 – 1945', text: 'Die „Euthanasie“-Morde und wer widersprach.' },
+        { topic: 'tod-sterbehilfe', titel: 'Wem gehört das eigene Leben?', zeit: 'heute', text: 'Sterbehilfe zwischen Selbstbestimmung und Schutz.' },
+      ] },
+    ],
+    wirkung: ['alltag-alter-und-tod', 'alltag-krankheit'],
+  },
 ];
 
 
