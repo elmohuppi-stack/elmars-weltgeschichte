@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460" font-family="system-ui, sans-serif" role="img" aria-label="Geometrische gegen arithmetische Reihe">
+<style>.bg{fill:#fbf8f1}.t{fill:#23201a}.m{fill:#6b6455}.a{stroke:#6b6455;stroke-width:1.5}.g{stroke:#d8d0bd;stroke-width:1}.c1{fill:#a8432a}.c2{fill:#2f6f4f}.l1{stroke:#a8432a;stroke-width:3;fill:none}.l2{stroke:#2f6f4f;stroke-width:3;fill:none}
+@media (prefers-color-scheme: dark){.bg{fill:#1d1b17}.t{fill:#ece6d8}.m{fill:#b3ab99}.a{stroke:#b3ab99}.g{stroke:#3c382f}.c1{fill:#e58a6c}.c2{fill:#7cc39a}.l1{stroke:#e58a6c}.l2{stroke:#7cc39a}}</style>
+<rect class="bg" width="720" height="460"/>
+<text class="t" x="24" y="34" font-size="22" text-anchor="start">Die Rechnung des Malthus</text>
+<text class="m" x="24" y="62" font-size="18" text-anchor="start">gedachte Einheiten je Zeitschritt von 25 Jahren</text>
+<line class="g" x1="70" x2="690" y1="390.0" y2="390.0"/>
+<text class="m" x="60" y="396.0" font-size="18" text-anchor="end">0</text>
+<line class="g" x1="70" x2="690" y1="317.5" y2="317.5"/>
+<text class="m" x="60" y="323.5" font-size="18" text-anchor="end">32</text>
+<line class="g" x1="70" x2="690" y1="245.0" y2="245.0"/>
+<text class="m" x="60" y="251.0" font-size="18" text-anchor="end">64</text>
+<line class="g" x1="70" x2="690" y1="172.5" y2="172.5"/>
+<text class="m" x="60" y="178.5" font-size="18" text-anchor="end">96</text>
+<line class="g" x1="70" x2="690" y1="100.0" y2="100.0"/>
+<text class="m" x="60" y="106.0" font-size="18" text-anchor="end">128</text>
+<text class="m" x="90.0" y="418" font-size="18" text-anchor="middle">1</text>
+<text class="m" x="170.0" y="418" font-size="18" text-anchor="middle">2</text>
+<text class="m" x="250.0" y="418" font-size="18" text-anchor="middle">3</text>
+<text class="m" x="330.0" y="418" font-size="18" text-anchor="middle">4</text>
+<text class="m" x="410.0" y="418" font-size="18" text-anchor="middle">5</text>
+<text class="m" x="490.0" y="418" font-size="18" text-anchor="middle">6</text>
+<text class="m" x="570.0" y="418" font-size="18" text-anchor="middle">7</text>
+<text class="m" x="650.0" y="418" font-size="18" text-anchor="middle">8</text>
+<text class="m" x="380.0" y="446" font-size="18" text-anchor="middle">Zeitschritt</text>
+<polyline class="l1" points="90,388 170,385 250,381 330,372 410,354 490,318 570,245 650,100"/>
+<circle class="c1" cx="90" cy="388" r="4"/>
+<circle class="c1" cx="170" cy="385" r="4"/>
+<circle class="c1" cx="250" cy="381" r="4"/>
+<circle class="c1" cx="330" cy="372" r="4"/>
+<circle class="c1" cx="410" cy="354" r="4"/>
+<circle class="c1" cx="490" cy="318" r="4"/>
+<circle class="c1" cx="570" cy="245" r="4"/>
+<circle class="c1" cx="650" cy="100" r="4"/>
+<polyline class="l2" points="90,388 170,385 250,383 330,381 410,379 490,376 570,374 650,372"/>
+<circle class="c2" cx="90" cy="388" r="4"/>
+<circle class="c2" cx="170" cy="385" r="4"/>
+<circle class="c2" cx="250" cy="383" r="4"/>
+<circle class="c2" cx="330" cy="381" r="4"/>
+<circle class="c2" cx="410" cy="379" r="4"/>
+<circle class="c2" cx="490" cy="376" r="4"/>
+<circle class="c2" cx="570" cy="374" r="4"/>
+<circle class="c2" cx="650" cy="372" r="4"/>
+<text class="c1" x="556.0" y="237.0" font-size="18" text-anchor="end">Bevölkerung: 1, 2, 4, 8 … 128</text>
+<text class="c2" x="650.0" y="357.875" font-size="18" text-anchor="end">Nahrung: 1, 2, 3 … 8</text>
+</svg>

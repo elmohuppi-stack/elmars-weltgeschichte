@@ -570,6 +570,36 @@ export const UMBRUECHE: Reihe[] = [
     ],
     wirkung: ['vom-fruehen-menschen-zu-zivilisationen', 'ende-der-eiszeit', 'es-braucht-eine-gruppe', 'geschichte-der-lebensmittelversorgung'],
   },
+  {
+    slug: 'klimapolitik', titel: 'Wer treibt die Klimapolitik?', leittitel: 'Ideen, Geld, Einfluss und die Rechnung',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wie wurde aus einer Idee und einem Forschungsbefund ein Umbau, der Billionen bewegt, und wer hat ihn durchgesetzt?',
+    zeit: '1798 bis heute', von: 1798,
+    gruppen: [
+      { titel: 'Womit alles beginnt', teile: [
+        { topic: 'klima-97-prozent', titel: 'Die 97 Prozent', zeit: '1896 – heute', text: 'Wie sicher ist, worauf sich alle berufen, und was ist offen?' },
+      ] },
+      { titel: 'Woher es kommt', teile: [
+        { topic: 'grenzen-des-wachstums', titel: 'Die Grenzen des Wachstums', zeit: '1798 – 1992', text: 'Von Malthus zum Club of Rome: die Idee, dass der Mensch sich begrenzen muss.' },
+        { topic: 'co2-weltpolitik', titel: 'Wie CO₂ zur Weltpolitik wurde', zeit: '1958 – heute', text: 'Hansen, Weltklimarat, Kyoto und Paris.' },
+      ] },
+      { titel: 'Wer treibt und wer verdient', teile: [
+        { topic: 'klimaforschung-und-politik', titel: 'Wer lenkt die Wissenschaft?', zeit: '1988 – heute', text: 'Fördergeld, Gutachter und die Sätze für die Politik.' },
+        { topic: 'klima-geldgeber', titel: 'Wer bezahlt die Bewegung?', zeit: '1980er – heute', text: 'Stiftungen, Milliardäre und Verbände, mit Beträgen.' },
+        { topic: 'klima-lobby', titel: 'Wer drängt die Politik?', zeit: '1989 – heute', text: 'Verbände, Berater, Klagen und Drehtüren.' },
+        { topic: 'klima-profiteure', titel: 'Wer verdient an der Wende?', zeit: '1997 – heute', text: 'Subventionen, Zertifikate, Märkte, und wer am Gegenteil verdient.' },
+      ] },
+      { titel: 'Die Öffentlichkeit', teile: [
+        { topic: 'klima-medien', titel: 'Die Sprache der Krise', zeit: '1986 – heute', text: 'Wie Medien eine Deutung vorherrschend machen.' },
+        { topic: 'greta-und-fridays', titel: 'Ein Gesicht, eine Bewegung', zeit: '2018 – heute', text: 'Greta Thunberg und Fridays for Future.' },
+      ] },
+      { titel: 'Die Folgen', teile: [
+        { topic: 'energiewende-gesetz', titel: 'Vom Weltklimarat zum Heizungskeller', zeit: '1980 – heute', text: 'Wie Deutschland die Energiewende zum Gesetz machte.' },
+        { topic: 'klima-rechnung', titel: 'Die Rechnung', zeit: '2000 – 2045', text: 'Was die Wende kostet und warum die Politik Kurs hält.' },
+      ] },
+    ],
+    wirkung: [],
+  },
 ];
 
 /** Denken & Deuten: Fragen an die Geschichte und an das, was wir aus ihr schließen. */

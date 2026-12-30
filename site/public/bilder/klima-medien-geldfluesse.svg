@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 638" width="720" height="638" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img">
+<title>Geld für Klimajournalismus</title>
+<desc>Vier Förderungen: Schumann Media Center an Covering Climate Now, eine Million Dollar 2019. Fünf Geldgeber an Associated Press, mehr als acht Millionen Dollar, 2022. Mercator und European Climate Foundation an klimafakten und Clean Energy Wire, Betrag unbekannt. Mercator an Correctiv, Betrag unbekannt.</desc>
+<style>
+.bg{fill:#fbf8f1} .t{fill:#222} .m{fill:#555} .a{fill:#2f6f8f} .b{fill:#c8782f} .box{fill:#fff;stroke:#999} .l{stroke:#666;stroke-width:2.5;fill:none} .p{fill:#666}
+@media (prefers-color-scheme: dark){.bg{fill:#1c1b19} .t{fill:#eee} .m{fill:#bbb} .a{fill:#6fb0d0} .b{fill:#e6a25c} .box{fill:#262522;stroke:#777} .l{stroke:#aaa} .p{fill:#aaa}}
+</style>
+<rect class="bg" width="720" height="638"/>
+<text x="24" y="38" class="t" font-size="24" font-weight="700">Geld für Klimajournalismus</text>
+<text x="24" y="66" class="m" font-size="18" >Wer gibt, wer bekommt: die im Artikel belegten Beispiele</text>
+<rect x="16" y="92" width="240" height="96" class="box" rx="8"/>
+<text x="136.0" y="134.0" class="t" font-size="18" text-anchor="middle">Schumann Media</text>
+<text x="136.0" y="158.0" class="t" font-size="18" text-anchor="middle">Center</text>
+<rect x="518" y="92" width="186" height="96" class="box" rx="8"/>
+<text x="611.0" y="134.0" class="t" font-size="18" text-anchor="middle">Covering</text>
+<text x="611.0" y="158.0" class="t" font-size="18" text-anchor="middle">Climate Now</text>
+<path class="l" d="M262 140 H502"/><path class="p" d="M514 140 l-14 -7 v14 z"/>
+<text x="387" y="128" class="t" font-size="18" text-anchor="middle">1 Million Dollar</text>
+<text x="387" y="166" class="m" font-size="18" text-anchor="middle">zugesagt 2019</text>
+<rect x="16" y="214" width="240" height="96" class="box" rx="8"/>
+<text x="136.0" y="244.0" class="t" font-size="18" text-anchor="middle">Hewlett, Howard Hughes,</text>
+<text x="136.0" y="268.0" class="t" font-size="18" text-anchor="middle">Quadrivium, Rockefeller,</text>
+<text x="136.0" y="292.0" class="t" font-size="18" text-anchor="middle">Walton Family</text>
+<rect x="518" y="214" width="186" height="96" class="box" rx="8"/>
+<text x="611.0" y="268.0" class="t" font-size="18" text-anchor="middle">Associated Press</text>
+<path class="l" d="M262 262 H502"/><path class="p" d="M514 262 l-14 -7 v14 z"/>
+<text x="387" y="250" class="t" font-size="18" text-anchor="middle">mehr als 8 Mio. Dollar</text>
+<text x="387" y="288" class="m" font-size="18" text-anchor="middle">über drei Jahre, 2022</text>
+<rect x="16" y="336" width="240" height="96" class="box" rx="8"/>
+<text x="136.0" y="366.0" class="t" font-size="18" text-anchor="middle">Stiftung Mercator,</text>
+<text x="136.0" y="390.0" class="t" font-size="18" text-anchor="middle">European Climate</text>
+<text x="136.0" y="414.0" class="t" font-size="18" text-anchor="middle">Foundation</text>
+<rect x="518" y="336" width="186" height="96" class="box" rx="8"/>
+<text x="611.0" y="378.0" class="t" font-size="18" text-anchor="middle">klimafakten,</text>
+<text x="611.0" y="402.0" class="t" font-size="18" text-anchor="middle">Clean Energy Wire</text>
+<path class="l" d="M262 384 H502"/><path class="p" d="M514 384 l-14 -7 v14 z"/>
+<text x="387" y="372" class="t" font-size="18" text-anchor="middle">Betrag nicht bekannt</text>
+<text x="387" y="410" class="m" font-size="18" text-anchor="middle">klimafakten ab 2011</text>
+<text x="387" y="434" class="m" font-size="18" text-anchor="middle">Energy Wire: Jahr offen</text>
+<rect x="16" y="458" width="240" height="96" class="box" rx="8"/>
+<text x="136.0" y="512.0" class="t" font-size="18" text-anchor="middle">Stiftung Mercator</text>
+<rect x="518" y="458" width="186" height="96" class="box" rx="8"/>
+<text x="611.0" y="500.0" class="t" font-size="18" text-anchor="middle">Correctiv,</text>
+<text x="611.0" y="524.0" class="t" font-size="18" text-anchor="middle">Klimaressort</text>
+<path class="l" d="M262 506 H502"/><path class="p" d="M514 506 l-14 -7 v14 z"/>
+<text x="387" y="494" class="t" font-size="18" text-anchor="middle">Betrag nicht bekannt</text>
+<text x="387" y="532" class="m" font-size="18" text-anchor="middle">Angabe von 2022</text>
+<text x="24" y="604" class="m" font-size="18" >Eine Förderung ist keine Steuerung der Inhalte.</text>
+<text x="24" y="630" class="m" font-size="18" >Die Liste ist nicht vollständig.</text>
+</svg>

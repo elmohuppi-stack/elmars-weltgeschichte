@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" font-family="Helvetica, Arial, sans-serif">
+<style>
+.bg{fill:#fbfaf7}.t{fill:#1f1d1a}.s{fill:#55514a}.a{fill:#1f6f8b}.b{fill:#b5651d}
+@media (prefers-color-scheme: dark){.bg{fill:#171614}.t{fill:#ece9e2}.s{fill:#bdb8ae}.a{fill:#5fb3d0}.b{fill:#e0975a}}
+</style>
+<rect class="bg" width="720" height="560"/>
+<text class="t" x="24" y="40" font-size="24" font-weight="bold">Wer stößt aus, wer hat ausgestoßen?</text>
+<text class="s" x="24" y="68" font-size="18">Anteil am CO₂ aus Kohle, Öl, Gas und Zement, in Prozent</text>
+<rect class="a" x="24" y="90" width="20" height="20"/><text class="t" x="52" y="107" font-size="19">im Jahr 2025</text>
+<rect class="b" x="240" y="90" width="20" height="20"/><text class="t" x="268" y="107" font-size="19">Summe 1850 bis 2025</text>
+
+<text class="t" x="24" y="165" font-size="21">China</text>
+<rect class="a" x="140" y="140" width="480" height="28"/><text class="t" x="630" y="161" font-size="20">32</text>
+<rect class="b" x="140" y="170" width="240" height="28"/><text class="t" x="390" y="191" font-size="20">16</text>
+
+<text class="t" x="24" y="260" font-size="21">USA</text>
+<rect class="a" x="140" y="235" width="195" height="28"/><text class="t" x="345" y="256" font-size="20">13</text>
+<rect class="b" x="140" y="265" width="345" height="28"/><text class="t" x="495" y="286" font-size="20">23</text>
+
+<text class="t" x="24" y="355" font-size="21">EU</text>
+<rect class="a" x="140" y="330" width="90" height="28"/><text class="t" x="240" y="351" font-size="20">6</text>
+<rect class="b" x="140" y="360" width="240" height="28"/><text class="t" x="390" y="381" font-size="20">16</text>
+
+<text class="t" x="24" y="450" font-size="21">Indien</text>
+<rect class="a" x="140" y="425" width="120" height="28"/><text class="t" x="270" y="446" font-size="20">8</text>
+<rect class="b" x="140" y="455" width="60" height="28"/><text class="t" x="210" y="476" font-size="20">4</text>
+
+<text class="s" x="24" y="515" font-size="18">EU: die heutigen 27 Mitglieder. Werte gerundet.</text>
+<text class="s" x="24" y="541" font-size="18">Quelle: Global Carbon Budget 2026, Vorabfassung.</text>
+</svg>

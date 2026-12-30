@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 536" width="720" height="536">
+<title>Deutsche Klimaziele von 1990 bis 2025</title>
+<style>
+.grund{fill:#fff}text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.kopf{font-weight:700}.ja{fill:#9a3324}.nein{fill:#fff;stroke:#566068;stroke-width:2.5}.linie{stroke:#c9cfd3;stroke-width:1.5}.jahr{font-weight:700;fill:#9a3324;font-size:22px}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}text{fill:#e4e8ea}.ja{fill:#f0957f}.nein{fill:#13171a;stroke:#9aa5ac}.linie{stroke:#384148}.jahr{fill:#f0957f}}
+</style>
+<rect class="grund" width="720" height="536"/>
+<line class="linie" x1="112" x2="112" y1="40" y2="456"/>
+<circle class="ja" cx="112" cy="40" r="11"/><text class="jahr" x="24" y="48">1990</text><text class="kopf" x="142" y="46">Kabinett Kohl</text><text x="142" y="72">25 Prozent weniger CO2 bis 2005</text><text x="142" y="97">gemessen an 1987</text>
+<circle class="ja" cx="112" cy="144" r="11"/><text class="jahr" x="24" y="152">1997</text><text class="kopf" x="142" y="150">Kyoto und EU</text><text x="142" y="176">Deutschland: 21 Prozent weniger</text><text x="142" y="201">bis 2008 bis 2012, gemessen an 1990</text>
+<circle class="ja" cx="112" cy="248" r="11"/><text class="jahr" x="24" y="256">2019</text><text class="kopf" x="142" y="254">Klimaschutzgesetz</text><text x="142" y="280">55 Prozent weniger bis 2030</text><text x="142" y="305">gemessen an 1990, erstmals im Gesetz</text>
+<circle class="ja" cx="112" cy="352" r="11"/><text class="jahr" x="24" y="360">2021</text><text class="kopf" x="142" y="358">nach Karlsruhe</text><text x="142" y="384">65 Prozent bis 2030, 88 bis 2040</text><text x="142" y="409">Klimaneutralität 2045 statt 2050</text>
+<circle class="ja" cx="112" cy="456" r="11"/><text class="jahr" x="24" y="464">2025</text><text class="kopf" x="142" y="462">Grundgesetz</text><text x="142" y="488">2045 steht in Artikel 143h</text><text x="142" y="513">als Zweck eines Sondervermögens</text>
+</svg>

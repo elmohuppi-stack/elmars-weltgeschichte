@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+<title>Ausgaben für Klima-Lobbyarbeit in den USA nach Branchen, 2000 bis 2016</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#2f6b4f;stroke-width:2}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.t{font-size:22px;font-weight:700}.f{font-weight:700}.k{fill:#566068}
+.balken{fill:#2f6b4f}.klein{fill:#b4562b}.linie{stroke:#566068;stroke-width:2.5;fill:none}.spitze{fill:#566068}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#6fbf93}text{fill:#e4e8ea}.k{fill:#aab4ba}.balken{fill:#6fbf93}.klein{fill:#f09a70}.linie{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<rect class="grund" width="720" height="380"/>
+<text x="20" y="34" class="t" text-anchor="start">Klima-Lobbyausgaben in Washington</text>
+<text x="20" y="62" class="k" text-anchor="start">Ausgewählte Branchen, 2000 bis 2016, Millionen Dollar</text>
+<text x="20" y="100" class="f" text-anchor="start">Stromversorger</text>
+<rect class="balken" x="20" y="110" width="526" height="30"/>
+<text x="556" y="132" class="" text-anchor="start">554</text>
+<text x="20" y="170" class="f" text-anchor="start">Kohle, Öl und Gas</text>
+<rect class="balken" x="20" y="180" width="351" height="30"/>
+<text x="381" y="202" class="" text-anchor="start">370</text>
+<text x="20" y="240" class="f" text-anchor="start">Verkehr</text>
+<rect class="balken" x="20" y="250" width="239" height="30"/>
+<text x="269" y="272" class="" text-anchor="start">252</text>
+<text x="20" y="328" class="k" text-anchor="start">Laut derselben Studie gaben diese Branchen rund zehnmal so viel</text>
+<text x="20" y="352" class="k" text-anchor="start">aus wie Umweltverbände und erneuerbare Energien zusammen.</text>
+</svg>

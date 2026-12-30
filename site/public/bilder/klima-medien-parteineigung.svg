@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 548" width="720" height="548" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img">
+<title>Welcher Partei Journalisten nahestehen</title>
+<desc>Befragungen in Deutschland 2005 und 2023. Grüne 35,5 und 38 Prozent, SPD 26 und 17, CDU und CSU 8,7 und 9, FDP 6,3 und 4, keine Partei 19,6 und 25 Prozent.</desc>
+<style>
+.bg{fill:#fbf8f1} .t{fill:#222} .m{fill:#555} .a{fill:#2f6f8f} .b{fill:#c8782f} .box{fill:#fff;stroke:#999} .l{stroke:#666;stroke-width:2.5;fill:none} .p{fill:#666}
+@media (prefers-color-scheme: dark){.bg{fill:#1c1b19} .t{fill:#eee} .m{fill:#bbb} .a{fill:#6fb0d0} .b{fill:#e6a25c} .box{fill:#262522;stroke:#777} .l{stroke:#aaa} .p{fill:#aaa}}
+</style>
+<rect class="bg" width="720" height="548"/>
+<text x="24" y="38" class="t" font-size="24" font-weight="700">Welcher Partei Journalisten nahestehen</text>
+<text x="24" y="66" class="m" font-size="18" >Anteil der befragten Journalisten in Deutschland</text>
+<rect x="24" y="82" width="18" height="18" class="a" />
+<text x="50" y="97" class="t" font-size="18" >2005</text>
+<rect x="150" y="82" width="18" height="18" class="b" />
+<text x="176" y="97" class="t" font-size="18" >2023</text>
+<text x="24" y="142" class="t" font-size="20" >Grüne</text>
+<rect x="190" y="112" width="363.9" height="22" class="a" />
+<text x="561.9" y="130" class="t" font-size="18" >35,5 %</text>
+<rect x="190" y="138" width="389.5" height="22" class="b" />
+<text x="587.5" y="156" class="t" font-size="18" >38 %</text>
+<text x="24" y="214" class="t" font-size="20" >SPD</text>
+<rect x="190" y="184" width="266.5" height="22" class="a" />
+<text x="464.5" y="202" class="t" font-size="18" >26 %</text>
+<rect x="190" y="210" width="174.2" height="22" class="b" />
+<text x="372.2" y="228" class="t" font-size="18" >17 %</text>
+<text x="24" y="286" class="t" font-size="20" >CDU und CSU</text>
+<rect x="190" y="256" width="89.2" height="22" class="a" />
+<text x="287.2" y="274" class="t" font-size="18" >8,7 %</text>
+<rect x="190" y="282" width="92.2" height="22" class="b" />
+<text x="290.2" y="300" class="t" font-size="18" >9 %</text>
+<text x="24" y="358" class="t" font-size="20" >FDP</text>
+<rect x="190" y="328" width="64.6" height="22" class="a" />
+<text x="262.6" y="346" class="t" font-size="18" >6,3 %</text>
+<rect x="190" y="354" width="41.0" height="22" class="b" />
+<text x="239.0" y="372" class="t" font-size="18" >4 %</text>
+<text x="24" y="430" class="t" font-size="20" >keine Partei</text>
+<rect x="190" y="400" width="200.9" height="22" class="a" />
+<text x="398.9" y="418" class="t" font-size="18" >19,6 %</text>
+<rect x="190" y="426" width="256.2" height="22" class="b" />
+<text x="454.2" y="444" class="t" font-size="18" >25 %</text>
+<text x="24" y="496" class="m" font-size="18" >Quellen: Weischenberg, Malik, Scholl (2006); TU Dortmund (2023).</text>
+<text x="24" y="524" class="m" font-size="18" >Ausgewählte Antworten; nicht in allem vergleichbar.</text>
+</svg>
