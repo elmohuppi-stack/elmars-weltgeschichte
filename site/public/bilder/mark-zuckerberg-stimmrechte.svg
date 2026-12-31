@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330">
+<title>Zuckerbergs Anteil an Stimmen und Kapital von Meta, Stand 1. Oktober 2026</title>
+<style>
+.grund{fill:#fff}.rest{fill:#d8dde0}.teil{fill:#2a5d86}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:20px}
+.gross{font-size:24px;font-weight:700}.weiss{fill:#fff;font-weight:700}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.rest{fill:#353d43}.teil{fill:#5a9bcb}text{fill:#e4e8ea}.weiss{fill:#0d1114}}
+</style>
+<rect class="grund" width="720" height="330"/>
+<text class="gross" x="20" y="44">Wer bei Meta entscheidet</text>
+<text x="20" y="96">Stimmrechte</text>
+<rect class="rest" x="20" y="110" width="680" height="54"/><rect class="teil" x="20" y="110" width="412" height="54"/>
+<text class="weiss" x="36" y="145">Zuckerberg 60,6 %</text><text x="448" y="145">alle anderen 39,4 %</text>
+<text x="20" y="214">Wirtschaftlicher Anteil am Unternehmen</text>
+<rect class="rest" x="20" y="228" width="680" height="54"/><rect class="teil" x="20" y="228" width="91" height="54"/>
+<text x="127" y="263">Zuckerberg 13,4 %, alle anderen 86,6 %</text>
+<text x="20" y="314">Stand 1. Oktober 2026</text>
+</svg>

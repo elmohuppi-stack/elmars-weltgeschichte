@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460" font-family="system-ui, sans-serif">
+<style>.bg{fill:#fbf8f1}.t{fill:#1f2933}.n{fill:#dbe7f5;stroke:#2f5d8a;stroke-width:2}.big{fill:#b9d0ec}.l{stroke:#4a5a6a;stroke-width:2.5;fill:none}.a{fill:#4a5a6a}@media (prefers-color-scheme:dark){.bg{fill:#171b21}.t{fill:#e8e6df}.n{fill:#23374d;stroke:#8bb6e0}.big{fill:#2f4d6e}.l{stroke:#a9b8c7}.a{fill:#a9b8c7}}</style>
+<rect class="bg" width="720" height="460"/>
+<defs><marker id="p" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path class="a" d="M0,0 L11,5 L0,10 z"/></marker></defs>
+<text class="t" x="360" y="34" text-anchor="middle" font-size="24" font-weight="600">Jeder Link eine Stimme, aber nicht jede gleich schwer</text>
+<line class="l" x1="108" y1="100" x2="238" y2="164.0" style="stroke-width:2.5" marker-end="url(#p)"/>
+<line class="l" x1="108" y1="180" x2="238" y2="180.0" style="stroke-width:2.5" marker-end="url(#p)"/>
+<line class="l" x1="108" y1="260" x2="238" y2="196.0" style="stroke-width:2.5" marker-end="url(#p)"/>
+<line class="l" x1="352" y1="185" x2="488" y2="208" style="stroke-width:6" marker-end="url(#p)"/>
+<line class="l" x1="188" y1="370" x2="488" y2="378" style="stroke-width:1.8" marker-end="url(#p)"/>
+<circle class="n " cx="80" cy="100" r="28"/><text class="t" x="80" y="107" text-anchor="middle" font-size="20">A</text>
+<circle class="n " cx="80" cy="180" r="28"/><text class="t" x="80" y="187" text-anchor="middle" font-size="20">B</text>
+<circle class="n " cx="80" cy="260" r="28"/><text class="t" x="80" y="267" text-anchor="middle" font-size="20">C</text>
+<circle class="n big" cx="296" cy="180" r="56"/><text class="t" x="296" y="187" text-anchor="middle" font-size="20">D</text>
+<circle class="n big" cx="540" cy="218" r="52"/><text class="t" x="540" y="225" text-anchor="middle" font-size="20">E</text>
+<circle class="n " cx="160" cy="370" r="28"/><text class="t" x="160" y="377" text-anchor="middle" font-size="20">F</text>
+<circle class="n " cx="540" cy="378" r="30"/><text class="t" x="540" y="385" text-anchor="middle" font-size="20">G</text>
+<text class="t" x="296" y="268" text-anchor="middle" font-size="18">viele verweisen auf D</text>
+<text class="t" x="540" y="296" text-anchor="middle" font-size="18">ein Link von D: viel Gewicht</text>
+<text class="t" x="350" y="355" text-anchor="middle" font-size="18">ein Link von der unbekannten Seite F</text>
+<text class="t" x="540" y="434" text-anchor="middle" font-size="18">G bleibt leicht</text>
+<text class="t" x="80" y="434" font-size="18">Vereinfachtes Schema</text>
+</svg>

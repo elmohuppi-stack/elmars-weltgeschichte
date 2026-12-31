@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520">
+<title>Chiphersteller mit eigener Fabrik und Arbeitsteilung mit einer Foundry</title>
+<style>.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}.kopf{fill:#9a3324}text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}.name{fill:#fff;font-size:21px;font-weight:700}.titel{font-size:22px;font-weight:700}.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.name{fill:#fff}.pfeil{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="520"/>
+<text class="titel" x="360" y="34" text-anchor="middle">Vorher: alles unter einem Dach</text>
+<rect class="kasten" x="160" y="52" width="400" height="128"/><path class="kopf" d="M160 52h400v40H160z"/>
+<text class="name" x="360" y="79" text-anchor="middle">Ein Chiphersteller</text>
+<text x="360" y="120" text-anchor="middle">entwirft, fertigt in der eigenen</text>
+<text x="360" y="146" text-anchor="middle">Fabrik und verkauft seine Chips</text>
+<text class="titel" x="360" y="232" text-anchor="middle">Seit 1987 möglich: getrennte Arbeit</text>
+<rect class="kasten" x="10" y="254" width="290" height="154"/><path class="kopf" d="M10 254h290v40H10z"/>
+<text class="name" x="155" y="281" text-anchor="middle">Viele Entwerfer</text>
+<text x="155" y="322" text-anchor="middle">haben keine Fabrik,</text>
+<text x="155" y="348" text-anchor="middle">liefern Baupläne,</text>
+<text x="155" y="374" text-anchor="middle">verkaufen die Chips</text>
+<rect class="kasten" x="420" y="254" width="290" height="154"/><path class="kopf" d="M420 254h290v40H420z"/>
+<text class="name" x="565" y="281" text-anchor="middle">Die Foundry</text>
+<text x="565" y="322" text-anchor="middle">fertigt für alle,</text>
+<text x="565" y="348" text-anchor="middle">verkauft keine</text>
+<text x="565" y="374" text-anchor="middle">eigenen Chips</text>
+<path class="pfeil" d="M302 300H416" marker-end="url(#s)"/><path class="pfeil" d="M418 372H304" marker-end="url(#s)"/>
+<text x="360" y="288" text-anchor="middle">Entwurf</text>
+<text x="360" y="398" text-anchor="middle">Chips</text>
+<text x="360" y="454" text-anchor="middle">Die Fabrik wird von vielen Kunden bezahlt und ausgelastet.</text>
+<text x="360" y="484" text-anchor="middle">Ihr Versprechen: nie mit den Auftraggebern zu konkurrieren.</text>
+</svg>

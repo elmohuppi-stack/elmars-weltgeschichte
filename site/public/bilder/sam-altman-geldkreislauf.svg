@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 760" width="720" height="760">
+<title>Geld und Rechenleistung: die Verflechtungen von OpenAI, Stand 2026</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#1d4e6b;stroke-width:2}.kopf{fill:#1d4e6b}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:18px}
+.name{fill:#fff;font-size:21px;font-weight:700}
+.geld{fill:none;stroke:#9a3324;stroke-width:3}.kauf{fill:none;stroke:#566068;stroke-width:3;stroke-dasharray:8 6}.gs{fill:#9a3324}.band{stroke:#1d4e6b;stroke-width:3}.ks{fill:#566068}.rot{fill:#9a3324}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#5f9abb}.kopf{fill:#2f6a8a}text{fill:#e4e8ea}.name{fill:#fff}.rot{fill:#f0957f}.geld{stroke:#e07a64}.gs{fill:#e07a64}.band{stroke:#5f9abb}.kauf{stroke:#9aa5ac}.ks{fill:#9aa5ac}}
+</style>
+<defs><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path class="gs" d="M0 0L10 5L0 10Z"/></marker><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path class="ks" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="760"/>
+<rect class="kasten" x="10" y="20" width="210" height="92"/><path class="kopf" d="M10 20h210v38h-210z"/><text class="name" x="115" y="47" text-anchor="middle">Amazon</text><text x="115" y="90" text-anchor="middle">Cloud und Chips</text>
+<rect class="kasten" x="500" y="20" width="210" height="92"/><path class="kopf" d="M500 20h210v38h-210z"/><text class="name" x="605" y="47" text-anchor="middle">Nvidia</text><text x="605" y="90" text-anchor="middle">Chips</text>
+<rect class="kasten" x="255" y="300" width="210" height="92"/><path class="kopf" d="M255 300h210v38h-210z"/><text class="name" x="360" y="327" text-anchor="middle">OpenAI</text><text x="360" y="370" text-anchor="middle">ChatGPT</text>
+<rect class="kasten" x="10" y="300" width="210" height="92"/><path class="kopf" d="M10 300h210v38h-210z"/><text class="name" x="115" y="327" text-anchor="middle">SoftBank</text><text x="115" y="370" text-anchor="middle">Kapitalgeber</text>
+<rect class="kasten" x="500" y="300" width="210" height="92"/><path class="kopf" d="M500 300h210v38h-210z"/><text class="name" x="605" y="327" text-anchor="middle">Stiftung</text><text x="605" y="370" text-anchor="middle">rund 26 Prozent</text>
+<rect class="kasten" x="10" y="580" width="210" height="92"/><path class="kopf" d="M10 580h210v38h-210z"/><text class="name" x="115" y="607" text-anchor="middle">Microsoft</text><text x="115" y="650" text-anchor="middle">rund 27 Prozent</text>
+<rect class="kasten" x="500" y="580" width="210" height="92"/><path class="kopf" d="M500 580h210v38h-210z"/><text class="name" x="605" y="607" text-anchor="middle">Oracle</text><text x="605" y="650" text-anchor="middle">Rechenzentren</text>
+<path class="geld" marker-end="url(#g)" d="M150 118L285 294"/>
+<path class="kauf" marker-end="url(#k)" d="M335 294L205 118"/>
+<text class="rot" x="10" y="190" text-anchor="start">Zusage</text>
+<text class="rot" x="10" y="214" text-anchor="start">50 Mrd. $</text>
+<text x="278" y="135" text-anchor="start">nutzt</text>
+<text x="278" y="159" text-anchor="start">Chips</text>
+<path class="geld" marker-end="url(#g)" d="M570 118L435 294"/>
+<path class="kauf" marker-end="url(#k)" d="M385 294L515 118"/>
+<text class="rot" x="710" y="190" text-anchor="end">30 Mrd. $</text>
+<text x="442" y="135" text-anchor="end">kauft</text>
+<text x="442" y="159" text-anchor="end">Chips</text>
+<path class="geld" marker-end="url(#g)" d="M222 346L249 346"/>
+<text class="rot" x="115" y="428" text-anchor="middle">30 Mrd. $</text>
+<path class="band" d="M498 346H465"/>
+<text x="605" y="428" text-anchor="middle">Anteil, Aufsicht</text>
+<path class="geld" marker-end="url(#g)" d="M150 576L285 398"/>
+<path class="kauf" marker-end="url(#k)" d="M335 398L205 576"/>
+<text class="rot" x="10" y="510" text-anchor="start">13 Mrd. $</text>
+<text class="rot" x="10" y="534" text-anchor="start">seit 2019</text>
+<text x="280" y="545" text-anchor="start">nutzt</text>
+<text x="280" y="569" text-anchor="start">Cloud</text>
+<path class="kauf" marker-end="url(#k)" d="M435 398L570 576"/>
+<text x="710" y="510" text-anchor="end">rund 300 Mrd. $</text>
+<text x="710" y="534" text-anchor="end">über fünf Jahre</text>
+<path class="geld" d="M40 708H100"/><text x="112" y="714" text-anchor="start">Kapital fließt hinein</text>
+<path class="kauf" d="M380 708H440"/><text x="452" y="714" text-anchor="start">OpenAI kauft ein</text>
+<text x="360" y="748" text-anchor="middle">Angaben teils Zusagen, nicht ausgezahltes Geld</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="system-ui, sans-serif" font-size="19">
+<style>.bg{fill:#fbf8f1}text{fill:#2b2620}.b0{fill:#9a8a6c}.b1{fill:#c07b1e}.s{font-size:18px;fill:#5d544a}
+@media (prefers-color-scheme:dark){.bg{fill:#1f1c18}text{fill:#eee8dc}.b0{fill:#8d8069}.b1{fill:#e09a3c}.s{fill:#bdb4a5}}</style>
+<rect class="bg" width="720" height="520"/>
+<text x="24" y="40" font-size="24" font-weight="600">Amazons Umsatz 2025</text>
+<text x="24" y="68" class="s">in Milliarden US-Dollar, zusammen 717</text>
+<text x="270" y="117" text-anchor="end">Eigener Onlinehandel</text><rect class="b0" x="285" y="96" width="330" height="32" rx="3"/><text x="625" y="119">269</text>
+<text x="270" y="173" text-anchor="end">Dienste für fremde Händler</text><rect class="b1" x="285" y="152" width="211" height="32" rx="3"/><text x="506" y="175">172</text>
+<text x="270" y="229" text-anchor="end">Cloud (AWS)</text><rect class="b0" x="285" y="208" width="158" height="32" rx="3"/><text x="453" y="231">129</text>
+<text x="270" y="285" text-anchor="end">Werbung</text><rect class="b0" x="285" y="264" width="85" height="32" rx="3"/><text x="380" y="287">69</text>
+<text x="270" y="341" text-anchor="end">Abonnements (Prime u. a.)</text><rect class="b0" x="285" y="320" width="61" height="32" rx="3"/><text x="356" y="343">50</text>
+<text x="270" y="397" text-anchor="end">Eigene Läden</text><rect class="b0" x="285" y="376" width="28" height="32" rx="3"/><text x="323" y="399">23</text>
+<text x="270" y="453" text-anchor="end">Sonstiges</text><rect class="b0" x="285" y="432" width="7" height="32" rx="3"/><text x="302" y="455">6</text>
+<text x="24" y="500" class="s">Quelle: Amazon, Jahresergebnisse 2025</text>
+</svg>

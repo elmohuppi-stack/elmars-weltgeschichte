@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460" font-family="system-ui, sans-serif">
+<style>.bg{fill:#ffffff}.t{fill:#1f2933}.g{stroke:#d5dbe1}.b{fill:#2b6cb0}@media (prefers-color-scheme: dark){.bg{fill:#16181c}.t{fill:#e6e8eb}.g{stroke:#3a4048}.b{fill:#6ea8e6}}</style>
+<rect class="bg" width="720" height="460"/>
+<text class="t" x="30" y="42" font-size="26" font-weight="700">Starlink-Kunden in Millionen</text>
+<line class="g" x1="70" x2="690" y1="390" y2="390"/><text class="t" x="55" y="396" font-size="18" text-anchor="end">0</text>
+<line class="g" x1="70" x2="690" y1="290" y2="290"/><text class="t" x="55" y="296" font-size="18" text-anchor="end">5</text>
+<line class="g" x1="70" x2="690" y1="190" y2="190"/><text class="t" x="55" y="196" font-size="18" text-anchor="end">10</text>
+<line class="g" x1="70" x2="690" y1="90" y2="90"/><text class="t" x="55" y="96" font-size="18" text-anchor="end">15</text>
+<rect class="b" x="110" y="344" width="80" height="46"/>
+<text class="t" x="150" y="334" font-size="22" text-anchor="middle">2,3</text>
+<text class="t" x="150" y="425" font-size="20" text-anchor="middle">Ende 2023</text>
+<rect class="b" x="260" y="302" width="80" height="88"/>
+<text class="t" x="300" y="292" font-size="22" text-anchor="middle">4,4</text>
+<text class="t" x="300" y="425" font-size="20" text-anchor="middle">Ende 2024</text>
+<rect class="b" x="410" y="212" width="80" height="178"/>
+<text class="t" x="450" y="202" font-size="22" text-anchor="middle">8,9</text>
+<text class="t" x="450" y="425" font-size="20" text-anchor="middle">Ende 2025</text>
+<rect class="b" x="560" y="118" width="80" height="272"/>
+<text class="t" x="600" y="108" font-size="22" text-anchor="middle">13,6</text>
+<text class="t" x="600" y="425" font-size="20" text-anchor="middle">Sept. 2026</text>
+</svg>

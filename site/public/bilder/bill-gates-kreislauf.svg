@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460">
+<title>Der Kreislauf, der Windows schützte</title>
+<style>
+.grund{fill:#fff}.kasten{fill:#fff;stroke:#9a3324;stroke-width:2}
+text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:20px}
+.mitte{fill:#9a3324;font-weight:700;font-size:22px}
+.pfeil{fill:none;stroke:#566068;stroke-width:2.5}.spitze{fill:#566068}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}.kasten{fill:#1e2428;stroke:#c4604e}text{fill:#e4e8ea}.mitte{fill:#f0957f}.pfeil{stroke:#9aa5ac}.spitze{fill:#9aa5ac}}
+</style>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="spitze" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect class="grund" width="720" height="460"/>
+<rect class="kasten" x="215" y="10" width="290" height="100"/><text x="360" y="54" text-anchor="middle">Die meisten Rechner</text><text x="360" y="82" text-anchor="middle">laufen mit Windows</text>
+<rect class="kasten" x="420" y="180" width="290" height="100"/><text x="565" y="224" text-anchor="middle">Programmierer schreiben</text><text x="565" y="252" text-anchor="middle">zuerst für Windows</text>
+<rect class="kasten" x="215" y="350" width="290" height="100"/><text x="360" y="394" text-anchor="middle">Für Windows gibt es</text><text x="360" y="422" text-anchor="middle">die meisten Programme</text>
+<rect class="kasten" x="10" y="180" width="290" height="100"/><text x="155" y="224" text-anchor="middle">Kunden und Hersteller</text><text x="155" y="252" text-anchor="middle">wählen Windows</text>
+<path class="pfeil" marker-end="url(#s)" d="M510 60Q565 80 565 172"/>
+<path class="pfeil" marker-end="url(#s)" d="M565 285Q565 385 512 400"/>
+<path class="pfeil" marker-end="url(#s)" d="M210 400Q155 385 155 287"/>
+<path class="pfeil" marker-end="url(#s)" d="M155 175Q155 75 208 60"/>
+</svg>

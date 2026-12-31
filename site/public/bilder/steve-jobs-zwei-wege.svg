@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="560" viewBox="0 0 720 560" font-family="system-ui, sans-serif">
+<style>.bg{fill:#fbf8f2}.b{fill:#fff;stroke:#3b5b8c;stroke-width:2}.g{fill:#dde7f5;stroke:#3b5b8c;stroke-width:3}.t{font-size:20px;fill:#222}.h{font-size:24px;font-weight:700;fill:#222}.l{stroke:#3b5b8c;stroke-width:3}.ah{fill:#3b5b8c}@media(prefers-color-scheme:dark){.bg{fill:#1b1c1f}.b{fill:#26282d;stroke:#8fb0e0}.g{fill:#2c3a52;stroke:#8fb0e0}.t,.h{fill:#eee}.l{stroke:#8fb0e0}.ah{fill:#8fb0e0}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path class="ah" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect class="bg" width="720" height="560"/>
+<text class="h" x="180" y="42" text-anchor="middle">Apple II, 1977</text>
+<text class="h" x="540" y="42" text-anchor="middle">iPhone, seit 2008</text>
+<rect class="b" x="70" y="70" width="220" height="60" rx="10"/>
+<text class="t" x="180" y="107" text-anchor="middle">Programmautor</text>
+<rect class="b" x="70" y="370" width="220" height="60" rx="10"/>
+<text class="t" x="180" y="407" text-anchor="middle">Käufer</text>
+<line class="l" x1="180" y1="132" x2="180" y2="205"/>
+<line class="l" x1="180" y1="300" x2="180" y2="366" marker-end="url(#a)"/>
+<text class="t" x="180" y="235" text-anchor="middle">Verkauf über Läden,</text>
+<text class="t" x="180" y="261" text-anchor="middle">Versand, Freunde</text>
+<text class="t" x="180" y="287" text-anchor="middle">ohne Zustimmung</text>
+<rect class="b" x="430" y="70" width="220" height="60" rx="10"/>
+<text class="t" x="540" y="107" text-anchor="middle">Programmautor</text>
+<rect class="g" x="430" y="210" width="220" height="100" rx="10"/>
+<text class="h" x="540" y="245" text-anchor="middle">App Store</text>
+<text class="t" x="540" y="274" text-anchor="middle">Apple prüft und</text>
+<text class="t" x="540" y="298" text-anchor="middle">entscheidet</text>
+<rect class="b" x="430" y="370" width="220" height="60" rx="10"/>
+<text class="t" x="540" y="407" text-anchor="middle">Käufer</text>
+<line class="l" x1="540" y1="132" x2="540" y2="206" marker-end="url(#a)"/>
+<line class="l" x1="540" y1="312" x2="540" y2="366" marker-end="url(#a)"/>
+<text class="t" x="180" y="480" text-anchor="middle">Der Hersteller liefert</text>
+<text class="t" x="180" y="506" text-anchor="middle">nur das Gerät.</text>
+<text class="t" x="540" y="480" text-anchor="middle">Vom Verkaufspreis damals:</text>
+<text class="t" x="540" y="506" text-anchor="middle">70 % Autor, 30 % Apple</text>
+<text class="t" x="360" y="546" text-anchor="middle">In der EU gibt es seit 2024 weitere Wege.</text>
+</svg>
