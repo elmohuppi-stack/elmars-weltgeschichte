@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/meinung/09-assange-und-snowden-kurz.md",
+  "ton": 4,
+  "ton_grund": "Szenen aus Bagdad, Hongkong und Saipan tragen den Text und machen neugierig; zum Ende wird er zum Essay über den Preis der Geheimnisse, bleibt dabei aber lesbar.",
+  "ton_zitat": "Der Titel ist umstritten, denn er spricht ein Urteil, das kein Gericht gefällt hat.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "So bleibt vom Morgen auf Saipan ein Satz, den ein Mann unterschrieben hat, um nach Hause zu dürfen.",
+    "grund": "Der Schluss nimmt die Eröffnungsszene wieder auf und verdichtet die Frage des Textes in ein Bild, ohne sie zu beantworten."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Fünf große Zeitungen, die mit Assange gearbeitet hatten, distanzieren sich.",
+      "problem": "Der Abschnitt „Namen im Klartext“ reiht in drei Absätzen Feldberichte, Tunesien, die Depeschen, eine Zeitungsdistanzierung, einen General, Schweden und Virginia aneinander. Jeder Punkt ist verständlich, aber man muss zurücklesen, um den Faden zwischen Schaden und Verfolgung zu halten."
+    }
+  ],
+  "urteil": "Lesenswerte Kurzfassung mit starkem Einstieg und Schluss; der Mittelteil zu den Depeschen ist dicht und verlangt Aufmerksamkeit.",
+  "datum": "2026-12-31",
+  "stand": "6120cfe0fd3e"
+}

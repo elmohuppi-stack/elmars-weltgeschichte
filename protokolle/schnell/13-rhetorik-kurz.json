@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/meinung/13-rhetorik-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Szenen: Eröffnung und Schluss im Saal des Reichstags, dazwischen werden Argumente aus Antike, USA, Kalter Krieg und DDR verständlich entwickelt; der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Eine Rede kann man beantworten. Ein Schwert beendet das Gespräch.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er redet, obwohl er weiß, dass die Mehrheit sicher ist.",
+    "grund": "Der Einstieg stellt mit Wels einen Redner vor, dessen Rede keinen Ausgang mehr hat, und macht so neugierig, wozu Reden dann dienen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Frage lautet also: Was bleibt übrig, wenn man das Gefühl abzieht?",
+      "problem": "Fragen in Serie und Merksätze am Absatzende (etwa „Die Form allein verrät nichts“) wiederholen sich; das Muster bremst den Lesefluss, ohne dass es den Inhalt schwächt."
+    }
+  ],
+  "urteil": "Lohnt sich: ein dichter, gut verständlicher Kurztext, der mit Wels einsetzt und die Frage nach Überzeugen und Überrumpeln klar stellt; die Fragen- und Merksatzmuster könnten sparsamer sein.",
+  "datum": "2026-12-31",
+  "stand": "6dd058a10587"
+}

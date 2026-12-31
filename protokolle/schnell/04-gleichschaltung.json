@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/meinung/04-gleichschaltung.md",
+  "ton": 4,
+  "ton_grund": "Szenen um Ossietzky, Hübener und die Weiße Rose tragen den Text, dazwischen werden Verfassung, Gerichtsurteile und Gesetze erklärend entwickelt; der Ton bleibt über weite Strecken bei Erzählung mit Substanz.",
+  "ton_zitat": "Wer Rede verbieten darf, verbietet sie selten nur denen, die man selbst nicht mag.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Das Regime antwortete nicht mit einer Widerlegung. Es antwortete mit dem Fallbeil.",
+    "grund": "Ein kurzer Satzpaar, das den Gegensatz zwischen Wort und Gewalt in der Hübener-Geschichte auf den Punkt bringt; der Abschnitt trägt sich selbst."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Was konnte der Staat tun? Seit dem 28. Februar 1933 beinahe alles",
+      "problem": "Die Schlusskapitel arbeiten mit Frage-und-Antwort-Reihen in gleichem Takt; das wirkt wie ein Merkzettel und nimmt dem Ende etwas von seiner Wucht."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Goebbels etwa mit dem Pressechef Otto Dietrich und dem Parteiideologen Alfred Rosenberg.",
+      "problem": "Im Kapitel über das Ministerium und im Preis-Kapitel folgen Namen, Ämter, Daten und Gremien in dichter Folge; man muss zurücklesen, um Akteure und Reihenfolge zu halten."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Am Ende stehen die vier Fragen dieser Reihe.",
+      "problem": "Der Schluss fasst in drei Absätzen zusammen, was die Kapitel vorher schon gezeigt haben; der Leser hört Bekanntes, bevor der Text mit dem Telegramm zurückkehrt."
+    }
+  ],
+  "urteil": "Das Lesen lohnt sich, weil Ossietzky, Hübener und die Scholls den Gedanken tragen; die Schlussreihen und die dichten Namenspassagen bremsen den Lesefluss etwas.",
+  "datum": "2026-12-31",
+  "stand": "d0ebc45a799f"
+}

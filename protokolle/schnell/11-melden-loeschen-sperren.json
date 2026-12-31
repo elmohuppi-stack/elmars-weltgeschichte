@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/meinung/11-melden-loeschen-sperren.md",
+  "ton": 3,
+  "ton_grund": "Essayistische Analyse mit eingestreuten Fallgeschichten; Menschen tragen vor allem Hamburg, Doğru und Ahmed, die Mitte bleibt erklärend, bleibt aber in sich klar.",
+  "ton_zitat": "Der Konstruktionsfehler liegt in der Schieflage.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im September 2021, um sechs Uhr morgens, standen in Hamburg-St. Pauli sechs Polizisten vor einer Wohnung.",
+    "grund": "Ein konkreter Morgen führt den Leser in die Leitfrage, und der Schluss nimmt dieselbe Szene wieder auf, so dass der Text zusammengehalten wird."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im März 2026 stellten die Behörden auch Konten seiner Frau sicher, weil sie eine Umgehung der Sanktionen vermuteten; die Familie widerspricht.",
+      "problem": "Der Abschnitt zu Doğru stapelt Daten, Beträge, Gerichte und Verfahrensstände in kurzen Absätzen; man muss zurücklesen, um den Stand der Sperren zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ein Recht, das nur den Angenehmen zusteht, ist keines.",
+      "problem": "Fast jeder Abschnitt schließt mit einem Merksatz dieser Art; das wirkt nach einer Weile wie ein Muster und nimmt dem Schluss seine Wirkung."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Im August 2024 stoppte das Bundesverwaltungsgericht im Eilverfahren die sofortige Vollziehung teilweise.",
+      "problem": "Begriffe wie Eilverfahren und sofortige Vollziehung werden nicht erklärt; ohne Vorwissen bleibt unklar, was dieser Schritt bewirkt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, weil der Text eine klare Leitfrage hat und sie am Ende beantwortet; wer die vielen Daten und Verfahrensstände nicht im Kopf behalten will, muss sich in den Sanktions- und Verbotskapiteln Zeit nehmen.",
+  "datum": "2026-12-31",
+  "stand": "87b046d0a81b"
+}

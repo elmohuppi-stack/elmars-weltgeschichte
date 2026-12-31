@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/meinung/09-assange-und-snowden.md",
+  "ton": 3,
+  "ton_grund": "Die Szenen am Anfang (Saipan, Bagdad, das Hotelzimmer in Hongkong) und am Schluss tragen den Text; in der Mitte überwiegen Gesetzesdarstellung, Gerichtsverfahren und Einordnung, die erklärt statt erzählt.",
+  "ton_zitat": "Die Liste der Grenzen ist ebenso lang.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Morgen des 26. Juni 2024 betrat ein Mann mit weißem Haar ein Gerichtsgebäude auf Saipan.",
+    "grund": "Ein konkreter Moment eröffnet den Text, und die Leitfrage ergibt sich daraus, ohne dass sie vorab erklärt werden muss."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im Mai 2015 entschied ein Bundesberufungsgericht in New York im Fall ACLU gegen Clapper, das Gesetz decke diese massenhafte Sammlung nicht.",
+      "problem": "Der Abschnitt „Nein, Sir“ stapelt Gerichte, Parlamente, Länder, Jahreszahlen und Gesetze in dichter Folge, bis hin zu Abschnitt 702 und dem Festplattenbruch beim Guardian. Man muss mehrfach zurücklesen, und die Linie des Arguments, dass die Veröffentlichung etwas bewirkt hat, geht darin teilweise verloren."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist ermutigend und zugleich ernüchternd.",
+      "problem": "„Das ist …“-Ansagen tauchen in der Schlussphase mehrfach auf, etwa auch bei „Das ist bitter.“ und „Das ist richtig.“. Sie kündigen Bewertungen an, die der Text ohnehin liefert, und bremsen den Lesefluss."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Frage ist trotzdem unbequem.",
+      "problem": "Auch Merksätze am Ende von Absätzen wiederholen sich („Eine Freiheit, die man sich mit dem Gefängnis erkaufen muss …“, „Gegen diese Lage hilft weder guter Wille …“). Einzeln wirken sie stark, in dieser Menge nutzen sie sich ab."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Die vier Fragen, die am Ende jedes Teils dieser Reihe stehen, zeigen, was das bedeutet.",
+      "problem": "Der Verweis spricht von vier Fragen, der Abschnitt „Wer zwingen kann“ stellt aber fünf, zuletzt „Was müsste sich also ändern?“. Ein Leser, der die Reihe kennt, stolpert darüber."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text hat einen starken Einstieg, eine klare Leitfrage und ein Ende, das die Szene wieder aufnimmt; die Mitte mit ihren Gerichtsdaten und Gesetzesfolgen verlangt aber viel Aufmerksamkeit.",
+  "datum": "2026-12-31",
+  "stand": "8b8b895c0c01"
+}

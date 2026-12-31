@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/meinung/14-mittel-und-abwehr.md",
+  "ton": 3,
+  "ton_grund": "Szenen am Anfang, bei Klemperer und bei Uncle Sam, sonst Erklärung mit Beispielen und Gegenfragen; der Ton bleibt im ganzen Verlauf gleich.",
+  "ton_zitat": "Das Mittel wirkt, weil es eine Abkürzung anbietet.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sie braucht keine Geheimakten und kein Geld, nur ein Notizheft und Geduld.",
+    "grund": "Die Abschnitte beginnen mit konkreten Menschen und Daten, und die Reihe prüft auch sich selbst, etwa im Teil über die Reihe auf dem Prüfstand."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Die fünfte lautet, dass Beschränkung als Schutz auftritt.",
+      "problem": "Der Schluss unter „Wer darf was sagen?“ zählt die sieben Vermutungen der Reihe noch einmal auf und fasst die Reihe zusammen, statt sie einmal zu Ende zu denken. Das zieht den Schluss in die Länge."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Die europäische Debatte über die sogenannte Chatkontrolle zeigt, wie umkämpft das ist.",
+      "problem": "Der Abschnitt „Was ein Einzelner nicht kann“ reiht sieben Fälle und Gesetze aneinander, und der Absatz über Akten, Eigentümer und Chatkontrolle häuft Daten und Verhandlungsstände. Beim Vorlesen verliert man den Faden."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Gegenfragen: Welche konkrete Maßnahme meint das große Wort, und was kostet sie wen?",
+      "problem": "Die Formel „Gegenfragen:“ kehrt fast in jedem Teil am Ende wieder und wirkt bald wie ein Merksatz nach Schema. Die Fragen sind gut, aber ihr Auftritt wiederholt sich."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, denn die sieben Griffe sind klar und konkret erzählt, doch der Schluss wiederholt die Reihe und die Gegenfragen werden formelhaft.",
+  "datum": "2026-12-31",
+  "stand": "644b35fb1a0b"
+}

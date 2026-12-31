@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/meinung/02-schere-und-guillotine.md",
+  "ton": 4,
+  "ton_grund": "Szenen am Anfang, bei Heines Strichkapitel, bei der roten Nummer und im Schluss tragen den Text; die Abschnitte über Gesetzestexte und Wahlergebnisse werden sachlicher, bleiben aber erzählerisch eingebettet.",
+  "ton_zitat": "Der Fortschritt darin ist gewaltig. Niemand muss mehr vorher um Erlaubnis bitten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Keine fünf Jahre danach, am 5. April 1794, fährt derselbe Mann auf einem Karren zum Schafott.",
+    "grund": "Der Szenenkontrast eröffnet den Text, stellt die Leitfrage ohne Vorrede und hält den Leser bis zum Ende des Absatzes."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Zensur, Konzessionen, Sicherheitsleistungen, Staatsabgaben, Beschränkungen der Druckereien und des Buchhandels",
+      "problem": "In der Paulskirchen-Passage wird in einem Absatz eine lange Aufzählung von Verbotsformen mit Gesetzeswortlaut, Hintertür und Folgen verbunden. Man muss zurücklesen, um Vorbeugung, Strafverfolgung und Geschworene auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Man muss sich das Ungewöhnliche klarmachen.",
+      "problem": "Die Ansage wiederholt, was der folgende Satz ohnehin zeigt. Sie drängt den Leser in eine Haltung, statt ihn den Fall selbst sehen zu lassen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "verboten haben nicht nur Könige und Kaiser, sondern auch Revolutionäre",
+      "problem": "Die Formel „nicht nur …, sondern auch“ steht gleich im Einstieg der Deutung. Sie ist klar, wirkt aber wie ein Muster, das später in ähnlicher Form wiederkehrt."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut gebauter Längsschnitt mit starken Szenen und einer klaren Leitfrage; er ist in der Mitte dicht und hat ein paar Stilmuster, die man straffen könnte, lohnt sich aber ohne Einschränkung.",
+  "datum": "2026-12-31",
+  "stand": "ae11b4103510"
+}

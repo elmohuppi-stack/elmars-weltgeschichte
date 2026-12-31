@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/meinung/05-glavlit-und-schwarzer-kanal.md",
+  "ton": 4,
+  "ton_grund": "Szenen aus Moskau, Leipzig und dem Gericht tragen den Text, doch in den Abschnitten zu Glavlit, Antennen und Presselenkung überwiegen Zusammenhänge und Einordnung, so dass der Ton zwischen Erzählung und Erklärung wechselt.",
+  "ton_zitat": "Es war Arbeit, Vorsicht und Mut, und es war nur möglich, weil viele Menschen ein kleines Risiko trugen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 25. August, einem Sonntag, setzten sich gegen Mittag acht Menschen an das Lobnoje Mesto, ein altes steinernes Podest auf dem Roten Platz.",
+    "grund": "Ein konkreter Ort, eine Uhrzeit und ein Bild, das den Leser sofort in die Szene holt und die Frage nach dem Monopol auf die Wahrheit verkörpert."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im September 1965 verhaftete man zwei Schriftsteller, Andrei Sinjawski und Juli Daniel.",
+      "problem": "Im Abschnitt zum Tauwetter folgen Namen, Daten, Urteile und Strafen dicht aufeinander, so dass man zurücklesen muss, wer wann was war. Ein paar Namen weglassen würde die Linie klarer machen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Man kann das leicht für eine Posse halten. Es war keine.",
+      "problem": "Solche Kurzsätze mit Gegenbehauptung kehren oft wieder, etwa „Gleich ist es darum nicht“ und „Die Reihe bleibt dabei“. Am Ende vieler Absätze steht ein Merksatz, der das Gesagte noch einmal bestätigt, und das nimmt dem Text etwas von seiner Kraft."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Ein Film aus Hamburg tat das nicht von selbst.",
+      "problem": "Der Bezug ist unklar: Im Text ist vorher kein Film aus Hamburg genannt, und ohne Vorwissen weiß der Leser nicht, was gemeint ist. Der Satz braucht eine Erklärung oder sollte gestrichen werden."
+    }
+  ],
+  "urteil": "Ein starker, gut erzählter Text mit Szenen, die im Gedächtnis bleiben; das Lesen lohnt sich, auch wenn die Mitte mit Namen und Daten dicht und die Schlussfolgerungen etwas oft wiederholt sind.",
+  "datum": "2026-12-31",
+  "stand": "f7b96f13fe8e"
+}

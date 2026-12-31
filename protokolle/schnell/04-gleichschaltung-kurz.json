@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/meinung/04-gleichschaltung-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ossietzky, die Scholls und Hübener tragen den Text; die Mitte wird stellenweise erklärender, bleibt aber bei Menschen und Konflikten.",
+  "ton_zitat": "Die Antwort lautet: Beides wirkte, und keines erklärt für sich allein das Ganze.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Als Häftling bleibe er eine lebendige Demonstration gegen das Urteil.",
+    "grund": "Der Einstieg verbindet eine konkrete Person mit einer klaren Frage, die der Text bis zum Schluss verfolgt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Reihenfolge ist wichtig: Die Werbung begann, als viele, die antworten konnten, bereits stumm gemacht waren.",
+      "problem": "Ansage und Merksatz am Absatzende stehen wiederholt im Text (dazu „weder … noch“ und „Entschuldigt ist damit niemand“); in der Mitte wirkt das schematisch und lenkt von den Menschen ab."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, als Kurzfassung mit starkem Einstieg und einer offenen Frage, getragen von Ossietzky und den Geschwistern Scholl; die Mitte fällt durch formelhafte Sätze etwas ab.",
+  "datum": "2026-12-31",
+  "stand": "011bd6e18106"
+}

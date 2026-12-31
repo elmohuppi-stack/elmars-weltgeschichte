@@ -1,0 +1,21 @@
+{
+  "datei": "content/querschnitt/meinung/01-verboten-und-erlaubt-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt und verläuft mit Szenen (Galilei kniet in Rom, der Prozess in New York, Wilkes vor dem Gefängnis); nur der Schluss mit „Wer also?“ wird analytischer, bleibt aber lesbar.",
+  "ton_zitat": "Vor Gericht galt eine harte Regel. Ob die Vorwürfe stimmten, spielte keine Rolle.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Zenger hatte keine Erlaubnis, aber zwölf Nachbarn.",
+    "grund": "Die Gegenüberstellung bündelt den Kern des Textes in einem Satz und verbindet Galilei und New York ohne Erklärung."
+  },
+  "befunde": [],
+  "urteil": "Ein dichter, gut erzählter Überblick, der sich ohne Vorwissen lesen lässt und neugierig auf die lange Fassung macht.",
+  "datum": "2026-12-31",
+  "stand": "707544fc2dae"
+}

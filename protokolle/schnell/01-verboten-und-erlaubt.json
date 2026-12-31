@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/meinung/01-verboten-und-erlaubt.md",
+  "ton": 4,
+  "ton_grund": "Die Szenen um Galilei, Zenger, Wilkes und Kant tragen den Text, dazwischen werden Gründe und Einwände erklärend entwickelt; der Ton bleibt über weite Strecken bei Erzählung mit Substanz.",
+  "ton_zitat": "Die Antwort darauf ist keine Verspottung des Glaubens, sondern eine Frage: Wer prüft den Prüfer?",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Hamilton begann mit einem Zugeständnis: Sein Mandant habe diese beiden Nummern gedruckt und veröffentlicht.",
+    "grund": "Ein Zugeständnis, das den Fall scheinbar erledigt und genau darin den Hebel für die Verteidigung legt; die Szene trägt den Abschnitt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Am 3. Februar 1769 schloss das Unterhaus Wilkes mit 219 gegen 137 Stimmen aus.",
+      "problem": "Im Wilkes-Kapitel folgen Ausschluss, Wiederwahl, Ungültigkeitserklärung und Luttrells Sieg mit Zahlen und Daten dicht aufeinander; man muss zurückblättern, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Freiheit wird oft von Unbequemen erstritten, und das macht sie nicht weniger wert.",
+      "problem": "Solche Merksätze stehen am Ende vieler Abschnitte und wirken wie Lehren, die der Text schon gezogen hat; die Wiederholung macht den Schluss der Kapitel vorhersehbar."
+    }
+  ],
+  "urteil": "Das Lesen lohnt sich, weil Zenger, Wilkes und Galilei den Gedanken tragen; die Wilkes-Passage verlangt wegen ihrer Dichte Konzentration und die Schlussmerksätze wirken etwas formelhaft.",
+  "datum": "2026-12-31",
+  "stand": "c5b2f1edfde6"
+}

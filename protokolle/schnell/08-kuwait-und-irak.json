@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/meinung/08-kuwait-und-irak.md",
+  "ton": 3,
+  "ton_grund": "Der Anfang mit der weinenden Zeugin und der Powell-Auftritt sind erzählt; dazwischen überwiegen Zusammenhänge, Namen und Daten, die erklärt werden. Die Erzählung kehrt nur punktuell zurück, vor allem im Schluss der Gliederungspunkte.",
+  "ton_zitat": "Am 8. September erschien in der New York Times auf der Titelseite ein Bericht von Judith Miller und Michael Gordon.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Sie liest von Blättern ab, ihre Stimme bricht, sie weint.",
+    "grund": "Ein Bild, das sofort trägt und zugleich den Ausgangspunkt der ganzen Reihe setzt: eine Zeugin, deren Herkunft niemand fragt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im Oktober veröffentlichte die CIA ein Papier über die irakischen Waffenprogramme.",
+      "problem": "Im Kapitel „Der Sommer der Gewissheiten“ folgen Daten, Namen, Papiere und Ausschüsse dicht aufeinander. Man muss mehrfach zurücklesen, wer wann was gesagt hat, und die Linie der Argumentation geht darin teilweise verloren."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist der entscheidende Satz.",
+      "problem": "Solche Ansagen stehen in mehreren Kapiteln, dazu Merksätze, die jedes Mal die Lehre nachreichen. Das schiebt sich vor die Erzählung und wirkt belehrend."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Werbung wirkt sofort, die Berichtigung kommt, wenn die Toten begraben sind.",
+      "problem": "Am Ende vieler Absätze steht ein pointierter Merksatz. Gute Pointen, aber in dieser Menge nutzen sie sich ab und verdecken den Gedankengang."
+    },
+    {
+      "feld": "form",
+      "zitat": "auf Deutsch etwa: Erinnern Sie sich an Nayirah, die Zeugin für Kuwait?",
+      "problem": "Im Text mischen sich typografische und gerade Anführungszeichen, etwa bei der Überschrift des MacArthur-Beitrags und bei einigen Zitaten. Das wirkt unsauber und ist zu vereinheitlichen."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text hat einen starken Einstieg und eine klare Leitfrage, doch im Mittelteil werden Daten und Namen so dicht gestapelt, dass die Erzählung mehrfach an Schwung verliert.",
+  "datum": "2026-12-31",
+  "stand": "63d7d6b6fbed"
+}

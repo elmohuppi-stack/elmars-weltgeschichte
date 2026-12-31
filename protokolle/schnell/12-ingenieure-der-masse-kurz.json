@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/meinung/12-ingenieure-der-masse-kurz.md",
+  "ton": 4,
+  "ton_grund": "Szenen aus Barnum, Bernays und dem Asch-Versuch tragen den Text und machen neugierig; der Schlussteil wird argumentativer, bleibt aber mit Beispielen verbunden.",
+  "ton_zitat": "Doch alle anderen nennen nacheinander eine falsche.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Getäuschten konnten nach Hause gehen. Die Frau, die vorgeführt wurde, konnte es nicht.",
+    "grund": "Ein kurzes, scharfes Satzpaar, das die Täuschung Barnums greifbar macht und zugleich die Frage nach Verantwortung stellt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Hat er damit die Frauen zum Rauchen gebracht?",
+      "problem": "Rhetorische Fragen eröffnen mehrere Absätze hintereinander (auch „Hat er die Menschen gesteuert wie eine Maschine?“ und „Sind wir also Wachs in fremden Händen?“). Das wirkt beim Vorlesen wie ein wiederkehrendes Muster und nimmt Spannung, weil die Antwort meist schon folgt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: Die Anekdoten tragen die Gedanken, und der Schluss setzt die Frage nach Lenkung klar um; die wiederkehrenden Fragen fallen auf.",
+  "datum": "2026-12-31",
+  "stand": "f36aa279a4ca"
+}

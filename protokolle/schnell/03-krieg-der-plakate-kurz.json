@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/meinung/03-krieg-der-plakate-kurz.md",
+  "ton": 3,
+  "ton_grund": "Beginnt als Szene am Podium in Canton, wird in den Mittelteilen zur Erklärung mit Zusammenhängen und Vergleichen und endet in Fazit-Sätzen; die Szene trägt nur den Anfang und die Schlussbilanz.",
+  "ton_zitat": "Niemand hatte zeigen müssen, dass auch nur ein Mann wegen seiner Rede dem Heer ferngeblieben war.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Stenograf hatte bloß mitgeschrieben.",
+    "grund": "Ein kurzer Schlusssatz, der die Szene vom Anfang wieder aufnimmt und das Thema der Überwachung zuspitzt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Er war kein Beamter aus der Hauptstadt, sondern jemand aus der Nachbarschaft.",
+      "problem": "Die Formel „kein X, sondern Y“ kommt im Text mehrfach vor und wirkt als Muster; der Satz ist klar, aber die Wendung wiederholt sich zu oft."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Freigesprochen war er damit nicht: Seine Strafe wurde verkürzt, das Urteil blieb. Der Stenograf hatte bloß mitgeschrieben. Mehr brauchte es nicht.",
+      "problem": "Die Merksatz-Kette am Ende („Mehr brauchte es nicht.“) ist eine Ansage, die den Schluss pathetischer macht, als die Fakten es brauchen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine klare Geschichte mit Fakten und einem Anfang, der hineinzieht; sie verliert nur gegen Ende etwas an Stil durch Formeln und Merksätze.",
+  "datum": "2026-12-31",
+  "stand": "8eb042a797a5"
+}

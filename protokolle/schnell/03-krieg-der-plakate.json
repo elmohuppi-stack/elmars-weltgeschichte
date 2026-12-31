@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/meinung/03-krieg-der-plakate.md",
+  "ton": 3,
+  "ton_grund": "Die Erzählung trägt Einstieg und Canton-Szene mit Debs und Liebknecht, doch die Mittelteile sind überwiegend erklärend und argumentierend; Spannung entsteht nur punktuell.",
+  "ton_zitat": "Die Regierung behauptete die Geschichte also nicht. Sie ließ sie laufen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Debs wusste, worauf er sich einließ.",
+    "grund": "Die Canton-Szene verbindet Menschen, Ort und Konflikt zu einer Geschichte, und die Fakten stehen dort, wo die Handlung sie braucht."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wo nichts Verlässliches gesagt werden darf, wird alles geglaubt oder nichts.",
+      "problem": "Merksätze schließen fast jeden Abschnitt, und Formeln wie „Das ist der Punkt“ oder „Wer hätte ihn aufhalten können?“ wiederholen sich. Das wirkt beim Vorlesen wie ein Muster und nimmt den Schlüssen etwas von ihrer Wucht."
+    }
+  ],
+  "urteil": "Lohnt sich: ein dicht gebauter, gut gegliederter Text mit starken Szenen, dessen Mitte und Schluss etwas weniger Merksatz-Rhetorik vertragen könnten.",
+  "datum": "2026-12-31",
+  "stand": "da1c8d796b40"
+}

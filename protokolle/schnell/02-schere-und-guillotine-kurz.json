@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/meinung/02-schere-und-guillotine-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein Anwalt steigt szenisch auf einen Tisch, danach folgen konkrete Fälle wie Heines Striche und Motteler mit falschen Absendern; der Ton bleibt erzählend, nur die Chronik-Abschnitte werden dichter.",
+  "ton_zitat": "Es sieht aus wie eine zusammengestrichene Seite.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Desmoulins rief ihm zu, verbrennen heiße nicht antworten.",
+    "grund": "Ein kurzer, schlagender Dialogfetzen, der Robespierres Antrag und Desmoulins' Schicksal verbindet, ohne es zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Sie bekamen 1819 die Karlsbader Beschlüsse.",
+      "problem": "Das Subjekt „Sie“ bezieht sich nur locker auf die Deutschen aus dem Satz davor. Ohne Vorwissen muss man kurz überlegen, wer gemeint ist. Dazu tauchen „Konzessionen“ im Abschnitt zu 1851 ohne Erklärung auf."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text trägt mit Szenen und Beispielen durch, und nur ein unklarer Bezug stört an einer Stelle.",
+  "datum": "2026-12-31",
+  "stand": "f8ebbf7fc0a6"
+}

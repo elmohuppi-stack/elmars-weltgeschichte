@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/meinung/07-spiegel-affaere-kurz.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Augstein, Ahlers, Strauß und Adenauer tragen den Text, und die Fakten kommen dort, wo die Geschichte sie braucht; der Ton bleibt im Verlauf erzählend, wird gegen Ende aber argumentativer.",
+  "ton_zitat": "Doch hier schob ein betroffener Minister nachts persönlich die Festnahme eines Journalisten an, der über ihn geschrieben hatte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Beamte des Bundeskriminalamts und der Polizei betreten die Redaktion des „Spiegel“.",
+    "grund": "Der Einstieg setzt eine konkrete Szene mit Ort, Datum und Akteuren, und die Leitfrage wird früh gestellt und am Ende beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Und wer ihn bremsen will, darf nicht warten, bis die Richter fertig sind.",
+      "problem": "Mehrere Abschnitte enden mit einem zugespitzten Merksatz im gleichen Rhythmus, etwa auch „Amtshilfe sieht gewöhnlich anders aus“. Das wirkt im Vorlesen gewollt und nimmt dem Schluss etwas Gewicht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine dichte, gut erzählte Kurzfassung, deren Schlusssätze etwas zu oft zuspitzen.",
+  "datum": "2026-12-31",
+  "stand": "17b0c2271290"
+}

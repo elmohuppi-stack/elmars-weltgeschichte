@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/meinung/12-ingenieure-der-masse.md",
+  "ton": 4,
+  "ton_grund": "Die Szenen um Barnum, Forer, Boulanger, Asch und Milgram tragen den Text, dazwischen werden Befunde und Methoden erklärt; gegen Ende überwiegt die Einordnung, die Erzählung bleibt aber spürbar.",
+  "ton_zitat": "Ein junger Mann sitzt 1951 in einem Raum mit mehreren anderen und soll Linien vergleichen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Frau, die vorgeführt wurde, konnte es nicht.",
+    "grund": "Der Abschnitt über Joice Heth verbindet die Schaustellerei mit dem Unrecht der Zeit und wird an dieser Stelle zur Pointe, ohne den Ton zu erhöhen."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Vier Jahre später, 1895, veröffentlicht der französische Arzt und Schriftsteller Gustave Le Bon sein Buch über die Psychologie der Massen.",
+      "problem": "Die Jahreszahlen passen nicht zusammen: Boulanger wird 1889 gewählt, und vier Jahre später wäre 1893, nicht 1895. Der Fehler fällt jedem auf, der die Stationen mitliest."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Gegenfrage lautet: Wer hat dieses Ereignis bestellt?",
+      "problem": "Fast jedes Kapitel endet mit derselben Formel „Die Gegenfrage lautet“ und einer Lehre für heute. Nach dem dritten Mal stolpert man darüber, und der Schluss jedes Abschnitts wird vorhersehbar."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich, weil die Szenen stark sind und die Methoden klar auseinandergehalten werden; die Reihe der immer gleichen Schlussfragen und der eine falsche Jahresangabe schwächen es etwas.",
+  "datum": "2026-12-31",
+  "stand": "a917c3af4af2"
+}

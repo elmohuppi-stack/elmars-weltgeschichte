@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/meinung/06-demokratien-taeuschen.md",
+  "ton": 3,
+  "ton_grund": "Szenen setzen am Anfang und in einzelnen Abschnitten ein (Cam Ne, das Life-Foto, der Kopierer), doch die meiste Zeit werden Argumente abgewogen; der Ton bleibt im ganzen Text gleich und verliert nur im Schlussteil etwas an Anschaulichkeit.",
+  "ton_zitat": "An dieser Szene lässt sich zeigen, wie Druck ohne Gesetz aussieht.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Doch beide standen vor derselben Frage.",
+    "grund": "Der Artikel stellt Orwell und Ellsberg als Gegenbilder nebeneinander und führt die Leitfrage über den ganzen Text, bis sie im Schluss beantwortet wird."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wer die Presse als Verräter an der Truppe hinstellt, überschätzt ihre Macht und ihren Mut.",
+      "problem": "Die Antithese Wer X, der Y, wird im Text mehrfach in Serie gesetzt, auch mit Merksätzen wie Das ist eine unbequeme Lehre für beide Lager. Beim Vorlesen wirkt das gleichförmig und bremst den Lesefluss."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Der Senator Mike Gravel aus Alaska las große Teile in das Protokoll eines Unterausschusses",
+      "problem": "Im Abschnitt über die Pentagon-Papiere und den Prozess folgen Studie, Verfügung, Zeitungen, Gericht, Senat und Verfahrensfragen dicht aufeinander; man muss zurücklesen, um den Stand der Verfahren zu behalten."
+    }
+  ],
+  "urteil": "Ein gut gebauter und überwiegend erzählter Längsschnitt mit starkem Rahmen, dessen Lesefluss durch Gleichförmigkeit der Thesensätze und einige überladene Passagen in den Gerichtsabschnitten etwas leidet.",
+  "datum": "2026-12-31",
+  "stand": "5d5f105aa703"
+}

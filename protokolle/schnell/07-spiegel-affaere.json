@@ -1,0 +1,47 @@
+{
+  "datei": "content/querschnitt/meinung/07-spiegel-affaere.md",
+  "ton": 4,
+  "ton_grund": "Szenen und Personen tragen die Kapitel über Festnahme, Abgrund im Bundestag und Nacht in Spanien; die Schlussteile werden erklärender, bleiben aber am Geschehen.",
+  "ton_zitat": "Damit hatte der Regierungschef ein Urteil gesprochen, ehe ein Gericht auch nur verhandelt hatte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Staat ist stärker als jeder, der über ihn schreibt.",
+    "grund": "Der Artikel stellt die stärksten Argumente des Staates fair dar, bevor er sie abwägt, und die Schlussfolgerung bleibt nachprüfbar."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die andere Hälfte sah in der knappen Bezeichnung der Tat keinen schweren Mangel.",
+      "problem": "Im Abschnitt über das Urteil heißt es mehrfach „Die andere Hälfte“, ohne dass klar wird, welche Richter gemeint sind. Wer nicht mitzählt, verliert beim Zuhören den Faden des Streits."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Die andere Hälfte, deren Ansicht den Ausschlag gab, stützte sich auf das Gutachten",
+      "problem": "Bei Stimmengleichheit gibt es keinen Ausschlag, und der Artikel sagt selbst, die Beschwerde sei abgewiesen worden. Der Satz widerspricht dem Rest des Abschnitts."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Am 8. November nutzte der SPD-Politiker Karl Wittrock die Stunde für einen Vergleich, der bis heute unbequem ist.",
+      "problem": "Im Kapitel „Drei Tage“ folgen Wittrock, Höcherl, der Fall Zind, Interpol und die Redezeiten dicht aufeinander. Man muss mehrfach zurücklesen, um die Argumente auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ein Irrtum der Macht wird entschuldigt, den der Bürger erst einmal absitzt.",
+      "problem": "Am Ende vieler Absätze steht ein zugespitzter Merksatz. Häufen sie sich, wirkt der Text belehrend, weil jede Passage ihr Fazit schon mitliefert."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Am Ende bleibt die Szene vom Freitagabend.",
+      "problem": "Der Schluss geht die vier Fragen der Reihe noch einmal durch und fasst Gesagtes zusammen, statt einen neuen Gedanken zu setzen. Das Ende wird dadurch länger, als es nötig wäre."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich, weil Menschen und Konflikte die Kapitel tragen; die Schwächen liegen in der Unübersichtlichkeit der Gerichtspassage und in den häufigen Merksätzen.",
+  "datum": "2026-12-31",
+  "stand": "fc865e506953"
+}

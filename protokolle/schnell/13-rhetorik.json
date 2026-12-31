@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/meinung/13-rhetorik.md",
+  "ton": 3,
+  "ton_grund": "Szenische Einstiege bei Wels, Lincoln, Ulbricht und Cicero tragen den Text und halten ihn lebendig, dazwischen wird aber meist erklärt und eingeordnet; der Ton bleibt über den ganzen Text ähnlich.",
+  "ton_zitat": "Das ist der Angriff auf die Person in seiner schwersten Form. Er sollte Kings Argumente nicht widerlegen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er redet trotzdem.",
+    "grund": "Ein kurzer Satz nach einer Szene mit bewaffneten Männern im Saal macht die Lage spürbar und weckt die Neugier auf die Rede."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Gegenfrage lautet: Was wird durch die Wiederholung nur lauter?",
+      "problem": "Die Formel Die Gegenfrage lautet kehrt am Ende fast jedes Unterkapitels wieder. Sie wirkt schematisch, und nach mehreren Wiederholungen liest man sie nur noch als Rhythmus, nicht mehr als Gedanke."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "In Wahrheit waren es weit mehr, nach heutigen Schätzungen rund 27 Millionen.",
+      "problem": "Der Absatz über Stalins Antwort an Churchill bringt Prawda, den Vergleich mit Hitler, die Länderliste, die Verlustzahlen und das Gegenargument in einem Zug. Die Kapitel über Radulovich und Kings Überwachung sind ähnlich dicht, man muss an mehreren Stellen zurücklesen."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, die Szenen und die Gegenfragen tragen den Text, doch die wiederkehrende Formel und die dichten Kapitel verlangen viel Aufmerksamkeit.",
+  "datum": "2026-12-31",
+  "stand": "275ab46444e9"
+}

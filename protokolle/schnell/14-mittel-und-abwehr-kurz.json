@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/meinung/14-mittel-und-abwehr-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein Institut, ein Heft und konkrete Fälle wie Lüth und der Pillenalarm tragen den Text; die Mitte wird gegen Ende etwas belehrender, bleibt aber bei Menschen und Konflikten.",
+  "ton_zitat": "Ein solches Misstrauen ist keine Abwehr.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Schutz kam, aber spät, und er kam, weil jemand klagte.",
+    "grund": "Ein kurzer Satz fasst den Lüth-Fall zusammen und verbindet Rechtsschutz mit dem Einzelnen, der ihn erstreitet."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Studie war klein, ihr Rat ist trotzdem gut: Wer wissen will, ob eine Seite taugt, fragt nicht die Seite.",
+      "problem": "Der Absatz endet auf einen Merksatz im Doppelpack mit Ansage; solche Schlusssätze wiederholen sich im Text und klingen beim Vorlesen wie Lehrbuchsprache."
+    }
+  ],
+  "urteil": "Lohnt sich: eine klare, mit Menschen erzählte Lupe auf Propaganda, deren Stärke der Abschnitt über Recht, Gerichte und Presse ist.",
+  "datum": "2026-12-31",
+  "stand": "a47058c0317c"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/meinung/10-china-und-russland.md",
+  "ton": 4,
+  "ton_grund": "Den Anfang tragen Li Wenliang und Marina Owsjannikowa als Menschen mit Konflikt; die Mitte und der Schluss werden argumentativer, bleiben aber über Beispiele mit Personen verbunden.",
+  "ton_zitat": "Die Forscher zogen daraus eine unbequeme Folgerung.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 3. Januar 2020 sitzt ein Augenarzt in einer Polizeiwache in Wuhan.",
+    "grund": "Eine konkrete Szene mit einem Namen, einem Ort und einem Dokument trägt den Einstieg und macht neugierig auf die Frage der Reihe."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Man sollte hier nicht übertreiben.",
+      "problem": "Der Satz steht im Vorlesetext als Ansage, die Muster wie „Man muss genau sagen“ und „Das ist das Muster, das man sich merken sollte“ wiederholen sich, und am Ende vieler Absätze steht ein Merksatz; das macht den Ton zeitweise belehrend."
+    }
+  ],
+  "urteil": "Lohnt sich: ein starker Längsschnitt mit konkreten Menschen und klarer Haltung, dessen Mitte stellenweise lehrhafter wird als seine Szenen.",
+  "datum": "2026-12-31",
+  "stand": "9c5d346f73bf"
+}
