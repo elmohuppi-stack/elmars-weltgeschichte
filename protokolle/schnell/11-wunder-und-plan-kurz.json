@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/macht/11-wunder-und-plan-kurz.md",
+  "ton": 3,
+  "ton_grund": "Szenischer Einstieg an der Musterküche und Schluss mit Zitat tragen den Text, der Mittelteil über Wachstum und Rüstung bleibt aber überwiegend berichtend mit Zahlen; der Ton bleibt im Verlauf stabil.",
+  "ton_zitat": "Die Planung konnte Stahlmengen befehlen, aber schlecht belohnen, was neu war.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Armee ist nicht der Feind des Wohlstands an sich.",
+    "grund": "Der Schlussteil nimmt die naheliegende Lehre zurück und differenziert, statt eine Moral aufzudrängen; die Frage, ob der geliehene Schutz allein getragen hätte, bleibt offen und wird als nicht prüfbar benannt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Westdeutschland kam 1948 die D-Mark, Ludwig Erhard gab viele Preise frei",
+      "problem": "Der Absatz über das Wirtschaftswunder reiht in kurzer Folge Währungsreform, Preisfreigabe, Wachstum, Vertriebene, Schuldenerlass und den Käfer aneinander; beim Vorlesen verliert man den Faden, weil jeder Halbsatz einen neuen Namen oder eine neue Zahl bringt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Macht mit den Raketen zerbrach an dem, was in Chruschtschows Versprechen die Küche war: am Alltag.",
+      "problem": "Ein Schlussbild mit Merksatzcharakter, wie es der Text öfter setzt; es klingt nach Pointe, die die vorangehenden Fakten nicht mehr braucht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Verrückt klang das nicht.",
+      "problem": "Kurzer Ansagesatz im Einstieg, der die Spannung behauptet, statt sie aus dem Szenischen zu entwickeln."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Küchen-Szene und die Gegenüberstellung der beiden Wege tragen den Text, schwach ist allein die gedrängte Zahlenfolge im zweiten Kapitel und der Merksatz am Ende.",
+  "datum": "2026-12-31",
+  "stand": "8559625f6efa"
+}

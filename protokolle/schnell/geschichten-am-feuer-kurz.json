@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/geschichten-am-feuer-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein Forscher, ein Jäger und ein Festmahl tragen den Anfang; in der Mitte wird mehr erklärt, doch Menschen und Gespräche bleiben präsent, und der Schluss kehrt zur Frage zurück.",
+  "ton_zitat": "Lee zog daraus selbst eine nüchterne Lehre: Völlig selbstlose Gaben gebe es nicht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Dann wurde geschlachtet, und unter der Haut an der Brust lag eine dicke Schicht Fett.",
+    "grund": "Die Szene am Feuer kippt die Erwartung des Lesers mit einem einzigen konkreten Bild; die Pointe trägt, ohne erklärt zu werden."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Ob sie den Zusammenhalt schufen oder nur begleiteten, weiß niemand sicher.",
+      "problem": "Am Ende vieler Absätze steht ein Merksatz nach dem Muster „Ob … bleibt offen“ oder „weiß niemand sicher“. Das wiederholt sich dreimal und wirkt am Schluss wie eine Formel, die den Lesefluss bremst."
+    }
+  ],
+  "urteil": "Lohnt sich: eine anschauliche, gut lesbare Kurzfassung mit starkem Einstieg, deren Merksätze am Ende der Absätze etwas zu gleichförmig klingen.",
+  "datum": "2026-12-31",
+  "stand": "bb1b8d4ad65a"
+}

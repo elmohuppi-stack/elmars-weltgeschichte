@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/afrika-nord-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Perpetua ist szenisch, danach überwiegen Erklärung und Einordnung; einzelne Szenen wie der Mann in der Burg bleiben die Ausnahme.",
+  "ton_zitat": "Um 1375 zog sich ein erfahrener Staatsmann aus Tunis in eine Burg zurück und fragte, warum Reiche entstehen und vergehen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine junge Mutter wird in die Arena geführt.",
+    "grund": "Der Einstieg zeigt einen konkreten Menschen in einer konkreten Lage und stellt die Frage, die den ganzen Text trägt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Aus der Sahara kamen die Almoraviden mit verschleierten Gesichtern, gründeten Marrakesch und herrschten bis nach Spanien.",
+      "problem": "Der Absatz reiht in wenigen Zeilen Fatimiden, Almoraviden, Almohaden, Kairo, Marrakesch und Sevilla aneinander; ohne Vorwissen verliert man bei den Dynastien leicht den Faden."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Kämpfer aus den algerischen Bergen halfen den Fatimiden an die Macht, die 969 Ägypten nahmen und Kairo gründeten.",
+      "problem": "Die Dynastien Fatimiden, Almoraviden und Almohaden werden nicht erklärt, auch nicht als Gruppen oder Herrscherhäuser; das stört das Verständnis der Mitte des Textes."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Frage nach Afrika und Mittelmeer wird klar beantwortet; die Dynastienfolge im Mittelteil ist für Leser ohne Vorwissen dicht und unerklärt.",
+  "datum": "2026-12-31",
+  "stand": "b79fd223f310"
+}

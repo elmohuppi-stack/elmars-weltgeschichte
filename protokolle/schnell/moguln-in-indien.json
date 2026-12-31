@@ -1,42 +1,42 @@
 {
   "datei": "content/epochen/mittelalter/moguln-in-indien.md",
   "ton": 4,
-  "ton_grund": "Szenisch im Einstieg und bei Babur, Akbar und Dara, in den Kapiteln Die Gegner und Der Zerfall eher Erklärung; insgesamt Erzählung mit Substanz.",
+  "ton_grund": "Szenen wie Fatehpur Sikri, Razia und Dara tragen den Text; die Abschnitte Zerfall und Die Gegner fallen dagegen zeitweise in den Berichtston zurück.",
   "ton_zitat": "Er war ein unruhiger, körperlich starker Mann, der wilde Elefanten ritt, nachts wenig schlief und in Werkstätten selbst Hand anlegte.",
-  "dichte": "dicht",
+  "dichte": "passend",
   "verstaendlichkeit": "gut",
   "stil": "teils",
-  "inhalt": "gut",
+  "inhalt": "teils",
   "deutung": "gut",
   "aufbau": "teils",
-  "form": "teils",
+  "form": "gut",
   "staerke": {
-    "zitat": "Er selbst konnte vermutlich nicht lesen, ließ sich aber vorlesen und fragte unermüdlich.",
-    "grund": "Ein konkretes Bild eröffnet den Text und verbindet Akbar mit der Leitfrage, ohne sie zu erklären."
+    "zitat": "Dara, der Liebling des Vaters, war gelehrt und im Feld unerfahren.",
+    "grund": "Der Thronkampf wird über Menschen erzählt, und man versteht, warum das System scheitert."
   },
   "befunde": [
     {
       "feld": "aufbau",
-      "zitat": "1398 traf es die Stadt dennoch: Timur plünderte sie und ließ die Menschen massenweise töten.",
-      "problem": "Timurs Plünderung Delhis 1398 wird im Kapitel Sklaven als Sultane zweimal erzählt, und der Zerfall wiederholt den Zug Nadir Shahs von 1739. Der Leser stolpert über dieselben Ereignisse und fragt sich, ob er etwas überlesen hat."
+      "zitat": "1398 verwüstete Timur, der Eroberer aus Mittelasien, Delhi so gründlich, dass die Stadt Jahrzehnte brauchte, um sich zu erholen.",
+      "problem": "Derselbe Überfall wird im Abschnitt Sklaven als Sultane und später noch einmal im Abschnitt Sufis, Sänger und die Sikhs erzählt (1398 traf es die Stadt dennoch). Der Leser bekommt dieselbe Szene zweimal, ohne dass die zweite etwas Neues bringt. Ähnlich doppelt wirken die Mongolen, die im 13. und 14. Jahrhundert vor Delhi stehen, und Razia, die zuerst nur beiläufig erwähnt und dann ausführlich erzählt wird."
     },
     {
-      "feld": "dichte",
-      "zitat": "Die Sultane des 14. Jahrhunderts versuchten erstaunlich viel.",
-      "problem": "Der Absatz über Ala-ud-din, Muhammad bin Tughluq, die Kupfermünzen und Ibn Battuta bringt in kurzer Folge vier Namen und mehrere Maßnahmen. Man muss zurücklesen, wer was getan hat."
+      "feld": "inhalt",
+      "zitat": "Sein Nachfahre auf dem Thron, Muhammad bin Tughluq, gab Kupfermünzen aus",
+      "problem": "Verdacht: Der Text macht Muhammad bin Tughluq zum Nachfahren Ala-ud-din Khaljis. Nach meiner Kenntnis stammte er aus der Dynastie der Tughluq, die Khalji-Linie endete vorher. Nicht an Quellen geprüft, da kein Internet."
     },
     {
       "feld": "stil",
-      "zitat": "Der Streit dreht sich um einen Toten und meint die Lebenden.",
-      "problem": "Viele Abschnitte enden mit einem Merksatz (Eine einzige Ursache gibt es nicht; Wer nur das eine sieht, muss das andere weglassen). Das wirkt bald als Muster und nimmt dem Schluss die Wirkung."
+      "zitat": "Wer nur das eine sieht, muss das andere weglassen.",
+      "problem": "Merksatz am Schluss des Kapitels Beides. Die Formel wiederholt sich im Text in ähnlicher Form (Der Streit dreht sich um einen Toten und meint die Lebenden), und sie wirkt als Lehre für den Leser, nicht als Schluss aus der Erzählung."
     },
     {
-      "feld": "form",
-      "zitat": "1739 marschierte der persische Herrscher Nadir Shah nach Delhi",
-      "problem": "Die Schreibweise schwankt: Im Abschnitt Der Zerfall steht zuerst Nadir Schah, im zweiten Absatz derselben Stelle Nadir Shah. Sonst steht überall Shah; eine Form genügt."
+      "feld": "aufbau",
+      "zitat": "1739 marschierte der persische Herrscher Nadir Shah nach Delhi, ließ nach einem Aufruhr die Bevölkerung niedermetzeln und schleppte den Pfauenthron fort.",
+      "problem": "Der Abschnitt Der Zerfall nennt den Überfall des Nadir Schah schon einmal, im Absatz, der mit Das Ende kam langsam beginnt, noch einmal ausführlich. Die Wiederholung bremst den Schluss der Kette aus."
     }
   ],
-  "urteil": "Lesenswert, mit starkem Einstieg, klarer Leitfrage und einem Schluss, der die Frage offen lässt; Doppelungen im 14. Jahrhundert und im Zerfall bremsen den Fluss.",
-  "datum": "2026-12-28",
-  "stand": "6928bb55859d"
+  "urteil": "Lohnt sich: Die Herrscher sind lebendige Figuren und die Leitfrage wird am Ende ernst genommen, doch Wiederholungen und ein paar trockene Abschnitte im hinteren Drittel schwächen den Fluss.",
+  "datum": "2026-12-31",
+  "stand": "de5cb973f66e"
 }

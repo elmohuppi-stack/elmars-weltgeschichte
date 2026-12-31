@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/mittelalter/wikinger-atlantik.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt und endet mit der Szene in der Kirche von Hvalsey und trägt seine Abschnitte über Erik, Thorbjörn und Gudrid als Geschichte mit Menschen; in den Abschnitten zu Schiffen, Ernährung und Walrosshandel wie in der Vinland-Forschung wird er sachlicher und stellenweise zum Forschungsbericht.",
+  "ton_zitat": "Der Königsspiegel schildert, wie Schiffsleute im Treibeis festsaßen und ihre Boote vier oder fünf Tage über die Schollen zogen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Sie ordnet das Geschehene zu einer guten Geschichte, mit Vorzeichen, Träumen und klaren Charakteren.",
+    "grund": "Der Text erklärt, warum die Sagas Quellen mit eigenem Willen sind, und nutzt diese Einsicht, um die Vinland-Erzählungen zu lesen, statt sie einfach zu glauben."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Eine bekannte Karte, die Vinland zeigen sollte, ist eine Fälschung",
+      "problem": "Der Absatz „Wo lag nun Vinland?“ bündelt Butternüsse, Wallace, das Ehepaar Ingstad, die Sprachforscher und die Yale-Karte in einem Block. Man muss zurücklesen, um zu wissen, welche Behauptung zu wem gehört."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ob es den Sonnenstein als Werkzeug an Bord gab, ist also offen.",
+      "problem": "Die Formel „ist offen“, „weiß niemand“, „lässt sich nicht sagen“ und „bleibt offen“ kehrt im Text immer wieder, oft am Absatzende. Die Vorsicht ist berechtigt, doch der Text wirkt dadurch stellenweise nach Muster statt nach Stoff."
+    },
+    {
+      "feld": "form",
+      "zitat": "Und gab es es überhaupt?",
+      "problem": "Doppeltes „es“: ein Tippfehler, der beim Vorlesen stolpert."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, die Geschichte der Nordleute ist gut erzählt und quellenbewusst; die dichten Forschungsabschnitte und die wiederkehrende Vorsichtsformel verlangen aber Aufmerksamkeit.",
+  "datum": "2026-12-31",
+  "stand": "2da1b8e6cca5"
+}

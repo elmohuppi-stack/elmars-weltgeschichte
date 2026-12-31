@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/antike/indus-und-veda-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eröffnung mit einer Siegel-Szene und den Würfelspielern der Hymnen erzählt, dazwischen überwiegen Erklärungen und Einordnungen; der Ton bleibt im Verlauf etwa gleich.",
+  "ton_zitat": "Die Geschichte von Eroberern, die sie gestürmt hätten, ist nicht zu halten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "er komme von den Würfeln nicht los, habe seine Frau verstoßen und laufe doch wieder hin",
+    "grund": "Eine einzelne Szene macht die Hymnen greifbar und bringt die Lesenden näher an die Menschen dieser Zeit, ohne dass Fakten fehlen."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Jemand hat sie vor rund viereinhalbtausend Jahren sorgfältig in den Stein geschnitten",
+      "problem": "Der Einstieg rechnet rund viereinhalbtausend Jahre zurück, also etwa bis 2500 v. Chr. Die Bildunterschrift setzt das Siegel aber um 2000 v. Chr., das wären gut viertausend Jahre. Die beiden Angaben sollten zusammenpassen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein klar gebauter, gut verständlicher Überblick, dessen Stärke die Szenen sind; eine Datierung sollte noch abgeglichen werden.",
+  "datum": "2026-12-31",
+  "stand": "a375c45cbe5c"
+}

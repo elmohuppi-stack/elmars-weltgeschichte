@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/china-und-europa-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärender Essay mit Zahlen und Abwägungen, der mit einer Messehalle und einer Brüsseler Sitzung beginnt; die Spannung hält sich bis zum Schluss, Erzählung trägt den Text kaum.",
+  "ton_zitat": "Ob amerikanische Zölle chinesische Waren nach Europa drängen oder Europas Firmen einfach schwächer geworden sind, ist umstritten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Schnell ist die Erzählung fertig: dort der Aufsteiger, hier der Absteiger. Stimmt sie?",
+    "grund": "Der Einstieg stellt eine Frage, die der Text dann Stück für Stück beantwortet, und hält den Faden bis zum Schluss."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "2025 führte die EU aus China Waren für rund 560 Milliarden Euro ein und lieferte für knapp 200 Milliarden dorthin.",
+      "problem": "Im Abschnitt Zwei Zahlen stehen kurz hintereinander Wachstumsraten, Pro-Kopf-Werte, Jahreszahlen und Handelssummen; man muss zurücklesen, um die Vergleichsgrößen zu behalten. Eine Zahl weniger je Absatz würde reichen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Wer vor hundert Jahren den Untergang des Abendlandes verkündete, lag falsch in seinem Zeitplan.",
+      "problem": "Der Untergangsprophet bleibt namenlos, und der Satz über seinen Zeitplan ist schief: Ohne Vorwissen weiß man nicht, wen oder was der Schluss meint. Ein Name und ein Halbsatz zur Prophezeiung würden genügen."
+    }
+  ],
+  "urteil": "Lohnt sich: ein klarer, fair abwägender Gedankengang mit starkem Einstieg, dessen Zahlenblock in der Mitte und der offene Schlusssatz aber Aufmerksamkeit verlangen.",
+  "datum": "2026-12-31",
+  "stand": "d33f87b04d83"
+}

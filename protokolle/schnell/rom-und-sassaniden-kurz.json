@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/rom-und-sassaniden-kurz.md",
+  "ton": 3,
+  "ton_grund": "Szenischer Anfang und starkes Ende, dazwischen liest sich vor allem der Abschnitt „Glanz und Pest“ wie ein Bericht mit Jahreszahlen; der Ton wechselt im Verlauf, bleibt aber insgesamt erzählend.",
+  "ton_zitat": "532 kauften sie sich einen „Ewigen Frieden“, 540 brach ihn der Perser.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Reiter am Felsen hatte seine Gegner knien lassen. Sein Reich kniete nun selbst.",
+    "grund": "Der Schluss greift die Szene vom Anfang auf und macht aus dem Bild eine Pointe, ohne es zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Seine Sassaniden bauten ein strafferes Reich mit Beamten, Priestern und dem Zoroastrismus als Staatsreligion.",
+      "problem": "Der Zoroastrismus wird im Artikel nicht erklärt, ebenso wenig die Kirche des Ostens weiter unten; Leser ohne Vorwissen können die Religionsfragen nicht einordnen."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Die Perser nahmen 614 Jerusalem und führten das Kreuz fort, 619 Ägypten, 626 standen sie am Bosporus.",
+      "problem": "Eine Reihe von Jahreszahlen und Eroberungen in einem Satz; beim Vorlesen und Mitlesen muss man zurückblättern, um den Faden zu halten."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Bogen vom Felsrelief zum Schluss trägt; gebremst wird er nur durch die Jahreszahlendichte im letzten Krieg und die unerklärten Religionsbegriffe.",
+  "datum": "2026-12-31",
+  "stand": "074038f3ce2e"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/macht/09-rechnung-des-krieges-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit der Panzerfabrik, danach überwiegend Erklärung und Einordnung; Spannung entsteht durch die Leitfrage, nicht durch Handlung.",
+  "ton_zitat": "Die Mittel entschieden nicht jede Schlacht. Sie bestimmten aber, wie oft eine Seite verlieren konnte, ohne am Ende zu sein.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Waffenzahlen sagen nichts über Mut, Führung und Zufall.",
+    "grund": "Die Leitfrage „Entscheiden Fabriken den Krieg?“ wird nicht mit einem Ja oder Nein beantwortet, sondern differenziert, und der Schlussabschnitt fasst das ohne Pathos zusammen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Keine dieser Schlachten war eine Rechenaufgabe. Aber von da an konnte die Gegenseite Verluste ersetzen und die Achse kaum noch.",
+      "problem": "„die Achse“ wird im Kurztext nicht erklärt; ohne Vorwissen bleibt offen, wer gemeint ist. Eine kurze Klammer oder ein Halbsatz (die Achsenmächte um Deutschland, Italien und Japan) würde genügen."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, klug gebauter Kurztext, der die Leitfrage ernst nimmt; lohnt sich, weil die Antwort nuanciert und die Zahlen anschaulich sind.",
+  "datum": "2026-12-31",
+  "stand": "3e477796193e"
+}

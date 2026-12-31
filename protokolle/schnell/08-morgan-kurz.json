@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/geld-macht/08-morgan-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eine Eingangsszene in der Bibliothek und Fragen am Ende der Abschnitte tragen Spannung, die Mitte erklärt Bahnen, Gold und Trusts dagegen in Sachreihen; der Ton bleibt durchgehend erklärend.",
+  "ton_zitat": "Der Bankier gewann Sitze, Gebühren und Einfluss.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Macht aus jener Nacht an der Madison Avenue hing daran, dass niemand sonst die Tür öffnen konnte.",
+    "grund": "Der Schluss beantwortet die Eingangsfrage ohne Pathos und hält die Abwägung fest: Morgans Macht war geliehen, aus der Lücke des Staates."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Was aber, wenn ihm das Werkzeug fehlte?",
+      "problem": "Vor den Kapitelwechseln stehen rhetorische Fragen („Und was tat er …?“, „Was aber, wenn ihm das Werkzeug fehlte?“, „Und die Nacht in der Bibliothek?“). Das gibt Schwung, wird aber nach dem dritten Mal zum Griff, den man vorhersieht."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Morgan senkte die festen Lasten, verlangte von den Aktionären Nachschuss",
+      "problem": "„Nachschuss“ und „Dachgesellschaft“ bleiben ohne Erklärung; ein Leser ohne Vorwissen weiß nicht, was der Bankier dort konkret verlangt hat."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Wie eine Handvoll Männer offiziell zur Entenjagd fuhr",
+      "problem": "Die Entenjagd ist ein Verweis auf das Treffen auf Jekyll Island, das hier nur angedeutet und erst im Kapitel dazu erklärt wird; als Vorschau hinter einem Link ist das verständlich, im Fließtext bleibt es rätselhaft."
+    }
+  ],
+  "urteil": "Lesenswert: Die Eingangsszene trägt, die Abwägung am Ende ist sauber; die Mitte liest sich stellenweise wie eine Folge von Ereignissen mit Fragen dazwischen.",
+  "datum": "2026-12-31",
+  "stand": "e172e8122844"
+}

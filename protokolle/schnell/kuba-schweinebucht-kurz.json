@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/kuba-schweinebucht-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene mit dem Mädchen und den Schuhen, danach herrscht Erklärung vor: Zusammenhänge werden entwickelt, Menschen treten nur kurz auf, und der Ton bleibt bis zum Schluss sachlich.",
+  "ton_zitat": "Die Gefangenen kamen erst nach mehr als anderthalb Jahren, Ende 1962, frei, im Tausch gegen Lebensmittel und Medikamente.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Mädchen fährt mit neuen, weißen Schuhen durch die Sümpfe.",
+    "grund": "Der Einstieg holt mit einer konkreten Szene und einem Datum sofort in die Geschichte, und die Frage am Ende der Einleitung gibt dem Text eine klare Richtung."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Dazu kam die Geheimhaltung selbst, denn was eine Regierung nicht zugeben muss, das muss sie auch nicht öffentlich begründen.",
+      "problem": "Der Schluss der Kapitel endet mehrfach auf einen zugespitzten Merksatz, etwa auch „Erreicht wurde damit das Gegenteil.“. Das wirkt als Muster und nimmt dem Ende etwas von seiner Schärfe, weil die Pointe schon vorher erklärt wurde."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text ist klar, gut gegliedert und hält die Frage bis zum Schluss offen; er bleibt ab dem zweiten Abschnitt aber eher Bericht als Erzählung.",
+  "datum": "2026-12-31",
+  "stand": "694ba3a41b2a"
+}

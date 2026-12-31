@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/iran-moderne-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit der Ankunft Chomeinis ist szenisch und trägt, die Mitte wird aber sachlich erklärend, und der Schlussteil reiht Ereignisse wieder dichter aneinander.",
+  "ton_zitat": "Der Schah feierte 1971 in Persepolis ein Prunkfest, während Dörfer keinen Strom hatten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 1. Februar 1979 stieg in Teheran ein alter Mann aus einem Flugzeug, nach fast fünfzehn Jahren Exil.",
+    "grund": "Die Eröffnung stellt eine konkrete Szene und die Leitfrage zugleich, und der Artikel löst beides im Schlusskapitel „Antwort“ ein."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Revolutionsgarde wurde zum Unternehmer, religiöse Stiftungen halten große Vermögen.",
+      "problem": "Revolutionsgarde und Hisbollah werden nirgends erklärt; ohne Vorwissen bleibt unklar, was diese Kräfte sind und welche Rolle sie spielen."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Am 28. Februar 2026 begann ein größerer Krieg, Ali Khamenei wurde getötet, sein Sohn Modschtaba Nachfolger.",
+      "problem": "Der Abschnitt „Protest und Krieg“ drängt Proteste, Atomangriffe, Krieg und Nachfolge in einen Absatz; man muss mehrfach zurücklesen, um die Reihenfolge zu behalten."
+    }
+  ],
+  "urteil": "Ein lesenswerter Kurztext, der mit einer starken Szene beginnt und klar auf seine Frage zuläuft; die Mitte und der Schlussteil sind dichter und setzen zu viele Namen und Daten in Folge.",
+  "datum": "2026-12-31",
+  "stand": "a898cf0a0590"
+}

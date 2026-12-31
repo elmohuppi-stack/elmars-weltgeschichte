@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/mittelalter/wikinger-atlantik-kurz.md",
+  "ton": 4,
+  "ton_grund": "Eine Szene in Hvalsey rahmt den Text, und Erik, Leif und die letzten Höfe tragen die Erzählung; die Forschungsabschnitte bleiben kurz und sachlich.",
+  "ton_zitat": "Zuerst wurde die nördliche der beiden Siedlungen leer.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Kirche steht noch. Ihr Dach fehlt, die Giebel ragen in den Himmel.",
+    "grund": "Das Schlussbild greift die Hochzeit vom Anfang wieder auf und macht das Verschwinden anschaulich, ohne es zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Welches Gewicht jede Ursache hatte, ist offen.",
+      "problem": "Die Vorsichtsformel „ist offen“ und „nicht sagen“ kehrt in den letzten Absätzen am Ende mehrerer Abschnitte wieder. Die Vorsicht ist berechtigt, doch die Wiederholung wirkt wie ein Muster."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine gut erzählte, quellenbewusste Kurzfassung mit klarem Bogen von der Hochzeit zurück zu den leeren Höfen.",
+  "datum": "2026-12-31",
+  "stand": "a759db8e1203"
+}

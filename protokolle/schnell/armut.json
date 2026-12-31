@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/armut.md",
+  "ton": 3,
+  "ton_grund": "Überwiegend Erklärung mit Zusammenhängen und Beispielen; szenische Momente am Anfang, bei der Pest in England und bei der Fuggerei, der Ton bleibt aber im Verlauf gleich.",
+  "ton_zitat": "Als die Pest ab 1348 in England vielleicht ein Drittel der Menschen oder mehr hinwegraffte, fehlten plötzlich Hände.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Arm sein hieß nicht nur hungern. Es hieß auch, keinen Ofen zu heizen und keine gute Kleidung zu haben.",
+    "grund": "Armut wird als Alltag konkret, nicht als Zahl beschrieben; der Abschnitt macht greifbar, was Armut bedeutete."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "Der Obrigkeit ging es hier nicht ums Helfen, sondern darum, dass gearbeitet wurde.",
+      "problem": "Der Satz urteilt pauschal über die Motive der Obrigkeit, als wäre das gesichert. Er vereinfacht die Lage von 1349, in der Arbeitszwang und Sorge um die Ernte durchaus zusammengehörten, und fehlt in der Abwägung."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, klar gegliederter Überblick, der die Frage nach Hilfe und Würde durchgehend trägt; lohnt sich, weil er Konkretes mit Einordnung verbindet.",
+  "datum": "2026-12-31",
+  "stand": "4d437da8c234"
+}

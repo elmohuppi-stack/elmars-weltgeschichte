@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/william-shakespeare.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit einer Szene im Gasthof und erzählt das Leben als Geschichte mit Menschen und Konflikten; die Mitte zwischen Teilhaberschaft und Globe wird sachlicher, der Schluss wieder erzählend.",
+  "ton_zitat": "Für Shakespeare bedeutete das: Er lebte nicht davon, Stücke zu verkaufen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 25. Oktober 1598 sitzt ein Mann aus Stratford-upon-Avon im Gasthof „The Bell“ in der Londoner Carter Lane und schreibt um Geld.",
+    "grund": "Ein konkreter Moment, ein Mensch mit einem Problem und eine Frage, die der Artikel über zehn Kapitel hinweg einlöst."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Judith heiratete erst am 10. Februar 1616, mit 31 Jahren, den Weinhändler Thomas Quiney",
+      "problem": "Der Absatz reiht Heirat, Exkommunikation, den Tod einer jungen Frau, die Buße und die Zahlung in einem Atemzug. Man muss zurücklesen, um zu wissen, wer wem was getan hat."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ob der junge Mann das je so abgewogen hat, weiß niemand.",
+      "problem": "„Ob … weiß niemand“, „ist umstritten“ und „bleibt offen“ kehren immer wieder, dazu kurze Merksätze am Absatzende wie „Am Ärger ändert das nichts.“. Das Muster wirkt bald wie ein Ritual der Vorsicht und nimmt den Sätzen Gewicht."
+    }
+  ],
+  "urteil": "Lohnt sich, weil die Geschichte aus Geldakten eine Figur macht; der Text krankt an Dichte im Familienteil und an einem Vorsicht-Muster in den Sätzen.",
+  "datum": "2026-12-31",
+  "stand": "4e73534d06d4"
+}

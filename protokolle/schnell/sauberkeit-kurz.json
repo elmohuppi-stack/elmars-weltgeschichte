@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/sauberkeit-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit einer Szene am Anfang und einzelnen erzählerischen Momenten bei der Themse; die Mitte bleibt sachlich erklärend und wird nicht spannend.",
+  "ton_zitat": "Falsch, aber die Kanäle halfen: Die Cholera, die in Wahrheit durch verseuchtes Wasser übertragen wird, wurde weitgehend verdrängt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Samstagabend in einer mittelalterlichen Stadt. Aus einem Haus steigt Dampf, drinnen sitzen Menschen im Wasser und reden.",
+    "grund": "Der Einstieg holt den Leser mit einer konkreten Szene hinein und stellt gleich ein Vorurteil infrage."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Und wer als schmutzig galt, war nie nur eine Frage des Wassers.",
+      "problem": "Die Frage aus dem Vorspann, wer als schmutzig galt, wird im letzten Abschnitt nur in zwei Sätzen beantwortet, und der Schluss ist ein Verweisabsatz auf andere Kapitel statt eines eigenen Abschlusses. Das Ende wirkt angehängt und bleibt hinter dem Versprechen des Anfangs zurück."
+    }
+  ],
+  "urteil": "Lesenswert und gut verständlich; der Text trägt seine Gliederung, schwächelt aber im letzten Abschnitt, der die Leitfrage nur anreißt.",
+  "datum": "2026-12-31",
+  "stand": "5612a89f2ecd"
+}

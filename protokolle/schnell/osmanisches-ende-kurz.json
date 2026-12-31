@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/osmanisches-ende-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene in Istanbul, danach überwiegen Zusammenhänge und Chronologie, und die Kapitel über das Dorf und 1915 bringen wieder Menschen in den Text.",
+  "ton_zitat": "Die Briten versprachen dem Scherifen von Mekka ein arabisches Reich, worauf er 1916 aufstand.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Abend des 24. April 1915 klopfte in Istanbul die Polizei an die Türen.",
+    "grund": "Der Einstieg setzt mit einer konkreten Nacht, Zahl und Personengruppe ein und stellt die Frage des Textes."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Bezahlt haben vor allem Menschen ohne Stimme: die Verschleppten, die Verhungerten, die Vertriebenen.",
+      "problem": "Ein pathetischer Merksatz, der die Deutung im Schlusskapitel zusammenfasst, obwohl der Text sie schon gezeigt hat; wirkt wie ein Muster am Ende."
+    }
+  ],
+  "urteil": "Ja, lohnenswert: ein dichter, klar gegliederter Kurztext mit einer tragenden Frage, dessen Schlussabsatz etwas zu sehr zusammenfasst.",
+  "datum": "2026-12-31",
+  "stand": "8e21b0d4e954"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/china-beamte-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene um Fan Jin, danach überwiegt Erklärung von Zusammenhängen; nur der Abschnitt über Hai Rui hat wieder szenischen Zug, der Ton bleibt aber bei 3.",
+  "ton_zitat": "1566 schrieb der Beamte Hai Rui dem Kaiser, er vernachlässige das Regieren.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er klatscht, lacht und verliert den Verstand.",
+    "grund": "Der Einstieg zeigt in einem Satz eine Person und ein Paradox, das neugierig macht, und führt sofort zur Frage des Artikels."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Bereits die Zhou erklärten, der Himmel gebe die Macht nur auf Bewährung.",
+      "problem": "Die Dynastien Zhou, Han und Song tauchen ohne Einordnung auf. Ohne Vorwissen weiß man nicht, in welcher Epoche man ist, und Zeitangaben wie „Unter den Song“ bleiben leer."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut geschriebener Kurztext, der nach dem Einstieg zwar eher erklärt als erzählt, aber durch die Szenen um Fan Jin und Hai Rui zusammenhält; die fehlende Einordnung der Dynastien ist der einzige nennenswerte Mangel.",
+  "datum": "2026-12-31",
+  "stand": "d7b37b6e49b2"
+}

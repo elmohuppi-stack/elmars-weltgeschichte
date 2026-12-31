@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/alltag/nacht.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Glocke, Dunkelheit und Nachtwächter ist szenisch, danach überwiegt die Erklärung mit Zusammenhängen und Belegen; einzelne Szenen tauchen auf, ohne dass der Ton sich durchgehend ändert.",
+  "ton_zitat": "Das klingt überzeugend und wird oft als feste Tatsache weitergegeben.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer keine hat, tastet sich an Hauswänden entlang und fürchtet Gruben, Hunde und Räuber.",
+    "grund": "Ein konkretes Bild aus dem Alltag macht die Dunkelheit fühlbar, ohne dass es ausgemalt wird."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Vor gut zwanzig Jahren machte der amerikanische Historiker Roger Ekirch eine Entdeckung",
+      "problem": "Verdacht: Der Artikel ist von 2026, Ekirchs Aufsatz laut Stationen von 2001, also liegen rund 25 Jahre dazwischen. Das ist eine Zahl, die man nachrechnen und korrigieren sollte."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Sicher ist eines: Wie man schläft, hängt nicht nur vom Körper ab.",
+      "problem": "Gegen Ende stehen mehrere Merksätze in Folge („Die Nacht war nie leer.“, „Das ist ein Gewinn“, „Sicher ist eines“). Sie erklären den Gedanken, den die Szenen schon getragen haben, und bremsen den Schluss."
+    }
+  ],
+  "urteil": "Lesenswert und gut vorzulesen; der Ton trägt, die Mitte bleibt dicht, und die Mängel sind klein und punktuell.",
+  "datum": "2026-12-31",
+  "stand": "8d34a66ec18b"
+}

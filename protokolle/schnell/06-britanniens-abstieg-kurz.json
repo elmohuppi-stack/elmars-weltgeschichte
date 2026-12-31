@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/macht/06-britanniens-abstieg-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eine Szene am Anfang (der Journalist mit dem Stempel), danach überwiegend Erklärung und Abwägung; der Ton wechselt im Verlauf nicht zur Erzählung.",
+  "ton_zitat": "Sobald die anderen industrialisierten, ließ sich der alte Vorsprung nicht halten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Jahr 1896 forderte ein Londoner Journalist seine Leser auf, sich in der eigenen Wohnung umzusehen.",
+    "grund": "Der Einstieg stellt die Frage an einem greifbaren Bild, und der Artikel löst sie in der Mitte mit Zahlen und Abwägung ein."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Etwa die Hälfte des Welthandels wurde mit Wechseln auf London bezahlt.",
+      "problem": "Der Begriff „Wechsel“ wird nicht erklärt; ohne Vorwissen bleibt unklar, was damit gemeint ist, obwohl der Satz eine tragende Aussage über die City stützt."
+    }
+  ],
+  "urteil": "Lohnt sich: ein knapper, klarer Längsschnitt mit einer scharf gestellten Frage, der an einer Stelle einen Fachbegriff ohne Erklärung stehen lässt.",
+  "datum": "2026-12-31",
+  "stand": "2c88b48200d7"
+}

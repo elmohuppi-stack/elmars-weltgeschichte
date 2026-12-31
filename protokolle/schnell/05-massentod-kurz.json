@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/tod/05-massentod-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Szene am Anfang und die Kapitel über Briefe und Denkmäler erzählen mit Menschen, der Abschnitt über Verscharrte und das Schlusskapitel bleiben aber bei Zahlen und Erklärung; der Ton ändert sich nicht grundlegend, bleibt also Erklärung.",
+  "ton_zitat": "Der gute Tod wurde nachträglich hergestellt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Acht Särge mit unbekannten Gefallenen stehen nebeneinander. Ein junger Soldat soll einen auswählen.",
+    "grund": "Die Szene am Anfang macht die Frage des Artikels sofort greifbar, ohne sie zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "Warum brauchte das Jahrhundert solche Toten?",
+      "problem": "Die Frage steht am Anfang, wird aber nicht beantwortet: Der Schluss handelt vom Anspruch, jeden Toten zu benennen, nicht davon, warum das Jahrhundert so viele Tote brauchte."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Gerade darin liegt der Sinn: Jede Mutter eines Vermissten darf denken, vielleicht ist er es.",
+      "problem": "Der Sinn des Unbekannten Soldaten wird als feststehende Deutung formuliert, ohne zu sagen, dass es eine Deutung unter mehreren ist."
+    }
+  ],
+  "urteil": "Ein dichter, gut lesbarer Kurztext mit starkem Einstieg, dessen Deutung am Ende schwächer wird als die Szene zu Beginn.",
+  "datum": "2026-12-31",
+  "stand": "9342839d3e7b"
+}

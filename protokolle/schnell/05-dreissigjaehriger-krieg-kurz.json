@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/soldaten/05-dreissigjaehriger-krieg-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit einer Szene vor Magdeburg und bleibt erzählend, weil Hagendorf, seine Familie und die Bauern tragen; im letzten Drittel wird er etwas erklärender, bleibt aber lebendig.",
+  "ton_zitat": "Er notiert Geburten und Tode meist in wenigen Worten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Er blieb, weil das Heer sein Leben geworden war.",
+    "grund": "Die Schlussfrage wird aus dem Heft beantwortet und zugleich als Deutung markiert, die man nachlesen kann."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "schrieb auf, was Brot kostete und wann seine Kinder starben",
+      "problem": "Die Zusammenfassung verspricht, was Brot kostete; der Text nennt nur, dass Hagendorf am Karfreitag Brot und Fleisch hatte und am Ostersonntag nichts. Der Leser erwartet einen Preis, der nicht kommt."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Erzählung über Hagendorf und sein Heft trägt den Text bis zum Schluss; nur die Zusammenfassung verspricht etwas, das im Artikel fehlt.",
+  "datum": "2026-12-31",
+  "stand": "77912bc56dfb"
+}

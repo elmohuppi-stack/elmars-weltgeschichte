@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/alltag/nacht-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text erklärt die Nacht in thematischen Abschnitten, eröffnet mit einer dichten Szene am Abend und endet mit einer Deutung; Menschen bleiben meist Berufe und Gruppen, Spannung entsteht selten.",
+  "ton_zitat": "Elektrisches Licht löste den Kreis auf: Jeder kann in seinem Zimmer sitzen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Auf Französisch hieß das couvre-feu, „Feuer bedecken“, im Englischen wurde daraus curfew",
+    "grund": "Der Einstieg verbindet eine konkrete Abendszene mit einer Wortgeschichte, die die Sperrstunde anschaulich macht und neugierig auf den Rest macht."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Gewonnen haben wir Sicherheit und Zeit.",
+      "problem": "Der Schluss setzt einen Merksatz in Form einer Gegenüberstellung („Gewonnen … Verloren …“) und wirkt wie eine Formel, die eine Deutung mehr behauptet als zeigt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer nachts arbeitet, bezahlt das mit seinem Körper.",
+      "problem": "Ein pauschaler, pathetischer Satz ohne Beleg steht zwischen sachlichen Absätzen und klingt nach einer Ansage statt nach einer Beobachtung."
+    }
+  ],
+  "urteil": "Lohnt sich als kurze Einführung mit gutem Einstieg; der Mittelteil ist sachlich und die Schlussformeln sind glatter als nötig.",
+  "datum": "2026-12-31",
+  "stand": "bb8a56022a2f"
+}

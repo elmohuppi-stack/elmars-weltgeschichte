@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/zukunft-der-demokratie.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Szenen: Der Text entwickelt Zusammenhänge Schritt für Schritt, Wuhan, Bergamo, Seoul und Stuttgart tragen die Mitte nur kurz, und der Ton bleibt im Verlauf gleich nüchtern.",
+  "ton_zitat": "Wer China nur als Zwangsanstalt beschreibt, erklärt nicht, warum so viele Menschen dort zufrieden wirken.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Wer nur China und Italien verglich, verglich zwei Fälle und nannte es ein System.",
+    "grund": "Ein knapper Satz widerlegt die Eingangsgegenüberstellung, bevor der Text die Gegenbeispiele ausbreitet, und so entsteht der Faden der ganzen Reihe."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Besser ist es, die Herausforderung anzunehmen",
+      "problem": "Die Ansage kündigt eine Haltung an, die der Satz danach erst zeigen müsste. Wiederholt man das Muster der Merksätze am Absatzende, klingt der Text beim Vorlesen wie ein Vortrag mit Pausenzeichen."
+    },
+    {
+      "feld": "form",
+      "zitat": "Sie hatten Glück, das man nicht in eine Verfassung schreiben kann.",
+      "problem": "Der Bezug ist grammatisch schief: Nach „Glück“ fehlt ein „dessen“. Der Satz stolpert, obwohl die Aussage stimmt."
+    }
+  ],
+  "urteil": "Lesenswert: Der Text stellt die Frage ernsthaft, bleibt auch in den Gegenargumenten fair und endet mit offenen Fragen; die Schwächen sind Stilmuster und ein schiefer Relativsatz.",
+  "datum": "2026-12-31",
+  "stand": "85cb149e945b"
+}

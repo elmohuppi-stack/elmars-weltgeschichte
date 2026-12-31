@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/freiheit-und-teilung-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Nehrus Mitternachtsrede und Gandhi im leeren Haus ist szenisch, danach wechseln die Abschnitte zwischen Erklärung und kurzen Berichtssätzen; die Pointe der Schlusskapitel ist erklärend.",
+  "ton_zitat": "Frauen wurden verschleppt, Züge überfallen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Methode hatte Grenzen.",
+    "grund": "Ein kurzer Satz setzt eine Wende: Der gewaltlose Kampf wird im nächsten Absatz mit dem Rückschlag von 1922 begründet, und der Leser versteht, warum die Geschichte nicht geradlinig verläuft."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Nehru träumte von Fabriken, Bose stellte im Krieg mit japanischer Hilfe eine Armee auf.",
+      "problem": "Nehru und Bose werden hier und beim ersten Auftreten in der Mitternachtsrede nicht vorgestellt; ohne Vorwissen weiß man nicht, wer sie sind und welche Rolle sie im Kongress spielen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Indien erinnert die Teilung als Wunde, Pakistan als Geburt.",
+      "problem": "Der Merksatz schließt das letzte Kapitel wie einen Schlusspunkt, und Absätze wie „Gandhi fastete gegen die Gewalt.“ folgen ähnlichen Mustern. Beim Vorlesen wirkt das gleichförmig und wie eine Formel."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine dichte, gut begründete Kurzfassung mit klarer Leitfrage; sie braucht nur an zwei Stellen eine kurze Vorstellung der Personen und weniger Merksätze am Absatzende.",
+  "datum": "2026-12-31",
+  "stand": "22657b949fe6"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/portugal-seeweg.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text, vom Feld in Lagos über Ceuta bis Calicut; die Mitte mit Kartenkunde und Seefahrtstechnik wird sachlicher, bleibt aber erzählend.",
+  "ton_zitat": "Die Szene zeigt, was in Lissabon niemand bedacht hatte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Gerade deshalb wiegt, was er festhält.",
+    "grund": "Der Artikel öffnet mit einer Szene, die den Preis des Seewegs zeigt, und stellt die Quelle ehrlich als Lobschrift ein, deren Zeugnis trotzdem schwer wiegt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das Bündnis unter Christen schützte sein Reich nicht.",
+      "problem": "Am Ende vieler Abschnitte steht ein kurzer Merksatz, der die Pointe noch einmal ausspricht, etwa „Nichts davon beherrschte er.“ oder „Der Haken liegt auf der Hand“. Das Muster wiederholt sich und nimmt den Schlüssen einzelner Passagen etwas von ihrer Wirkung."
+    }
+  ],
+  "urteil": "Das Lesen lohnt sich: ein dicht recherchierter Text, der vorn wie hinten erzählt und Fakten dort bringt, wo die Geschichte sie braucht; die wiederkehrenden Merksätze am Abschnittsende bremsen ihn etwas.",
+  "datum": "2026-12-31",
+  "stand": "aa0a3d9a000e"
+}

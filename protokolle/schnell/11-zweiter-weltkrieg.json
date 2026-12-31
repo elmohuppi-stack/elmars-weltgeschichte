@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/soldaten/11-zweiter-weltkrieg.md",
+  "ton": 4,
+  "ton_grund": "Drei Zeugen tragen den Text, und die Szene am Bahndamm kehrt im Verlauf wieder; die Abschnitte zu Befehlen, Justiz und Forschung bleiben aber sachlich erklärend, ohne dass die Spannung abreißt.",
+  "ton_zitat": "Die Männer lebten so zwischen zwei Gewalten. Die eine kam von vorn, als Artillerie, Scharfschützen und Sturmangriffe.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Mann im Schneeloch konnte frieren wie ein Opfer und am selben Tag einem Gefangenen in den Kopf schießen.",
+    "grund": "Der Einstieg stellt die Leitfrage an einem Bild, und der Artikel löst sie danach über drei Zeugen und die Befehle ein."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Dass sie so lange über das Entscheidende schwiegen, lag nicht an Verboten, sondern an ihnen selbst und an denen, die nicht fragten.",
+      "problem": "Der Satzbau „nicht … sondern“ und das Muster „wer … , wer …“ kehren in den Schlussabschnitten mehrfach wieder und lassen die letzten Absätze nach Merksätzen klingen."
+    }
+  ],
+  "urteil": "Lohnt sich, weil drei Zeugen und die Befehlslage einander erhellen; die Schlussabschnitte wirken etwas formelhaft, die Erzählung trägt trotzdem bis zum Ende.",
+  "datum": "2026-12-31",
+  "stand": "6578698f3007"
+}

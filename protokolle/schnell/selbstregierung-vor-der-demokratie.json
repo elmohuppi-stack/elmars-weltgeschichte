@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/selbstregierung-vor-der-demokratie.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg am Scherbenzaun ist szenisch, die Mittelteile zu Losverfahren und Ämtern erklären überwiegend, und einzelne Menschen wie Zanobi oder die Ciompi tragen wieder Erzählung, bevor der Schluss zurückkehrt.",
+  "ton_zitat": "Die Namen der geeigneten Männer werden auf Streifen aus Palmblättern geschrieben, gebündelt und in einen Topf gelegt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Antreten konnte er es nicht, denn da war er schon tot.",
+    "grund": "Ein Name aus dem Losbeutel wird zur Person mit Lebensende, und der Leser versteht an einem Fall, wie Zufall und Tod die Ämter durcheinanderbrachten."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die neun wählten vierzig, das Los verringerte sie auf zwölf, die zwölf wählten fünfundzwanzig.",
+      "problem": "Die Zahlenkette des Venedig-Abschnitts steht ohne Anker im Satz. Der Leser muss mitzählen, und das Schaubild kommt erst danach. Die Stelle ist überladen, weil Zahlen und Verfahren in einem Zug stehen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Bemerkenswert ist, wer sie aussuchte.",
+      "problem": "Derselbe Ansagesatz kehrt mit Varianten wieder (Bemerkenswert ist der Ton des Verbundbriefs, Auffällig ist immerhin, Das ist kein Zufall, Das war ein weiter Schritt). Die Wiederholung macht aus Beobachtungen Ankündigungen und lässt den Text bei jedem Absatz gleich klingen."
+    },
+    {
+      "feld": "form",
+      "zitat": "Spätere Exemplare solcher Geräte sind auf dem Marktplatz ausgegraben worden",
+      "problem": "Nach dem Semikolon steht ein großes S. Das ist ein Rechtschreibfehler an einer einzelnen Stelle, leicht zu beheben."
+    }
+  ],
+  "urteil": "Lohnt sich, vor allem wegen Aristides, Zanobi und den Ciompi; der Mittelteil zu Losverfahren und Ämtern ist dicht und verliert zeitweise den Faden.",
+  "datum": "2026-12-31",
+  "stand": "ae6b959fb7f0"
+}

@@ -1,0 +1,47 @@
+{
+  "datei": "content/querschnitt/theravada.md",
+  "ton": 4,
+  "ton_grund": "Szenen wie Faxian, Dutthagamani, Rajakumar und Taksin tragen den Text mit Menschen und Konflikten; die Abschnitte dazwischen erklären Zusammenhänge, ohne dass der Ton abfällt.",
+  "ton_zitat": "Die Könige nahmen Partei, manchmal brutal.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Vor ihm ragte eine Buddhafigur aus grüner Jade auf",
+    "grund": "Der Text beginnt mit einem Menschen, einem Bild und einer Frage; der Schluss nimmt den Fächer und die Frage wieder auf."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Aus Ayutthaya kam 1753 eine Gesandtschaft mit dem Mönch Upali und einer Gruppe von Mönchen und Novizen.",
+      "problem": "Im Kapitel über die Weihen folgen Könige, Klöster, Jahreszahlen und Orte dicht aufeinander; wer die Ketten nicht im Kopf hat, muss mehrfach zurücklesen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Als der singhalesische Herrscher Vijayabahu I. um 1070 die Chola vertrieben hatte",
+      "problem": "Die Chola werden nie erklärt, ebenso wenig das Mahayana im Abhayagiri-Abschnitt. Ohne Vorwissen fehlt der Rahmen für diese Stellen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wieder war es der Herrscher, der einem Streit ein Ende setzte.",
+      "problem": "Merksätze stehen am Ende fast jedes Abschnitts, etwa auch „Kaum eine Tat konnte ihn höher heben.“ Das Muster wiederholt sich und bremst den Schwung."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "In Siam wurde im 18. Jahrhundert ein Extrem sichtbar.",
+      "problem": "Auf das Kapitel, das 1800 endet, folgt ein Rückgriff auf die Jahre 1767 bis 1788. Der Sprung ist erklärbar, aber nicht angekündigt."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Forscher sind sich einig, dass es einen Gelehrten dieses Namens gab, dessen Werke um das Jahr 400 entstanden.",
+      "problem": "Verdacht: Der Text setzt Buddhaghosa kurz zuvor „nur wenige Jahre nach Faxians Besuch“ (411) an, hier aber um 400. Die Datierung passt nicht ganz zueinander."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, eine erzählerisch starke Längsschnitt-Reihe mit konkreten Menschen; die Hürde sind die dichten Kapitel über die Weihen und die Ketten von Namen.",
+  "datum": "2026-12-31",
+  "stand": "33cc371f7d1f"
+}

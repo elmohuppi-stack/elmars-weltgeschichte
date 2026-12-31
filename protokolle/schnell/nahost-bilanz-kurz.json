@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/nahost-bilanz-kurz.md",
+  "ton": 3,
+  "ton_grund": "Essayistisch-erklärend: ein szenischer Einstieg am Tor, dann Argumentation und ein Merksatz am Schluss; der Ton bleibt im Verlauf gleich.",
+  "ton_zitat": "Wo Gerichte und Parteien dem Herrscher dienen, wird jeder Machtwechsel zum Kampf um alles.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "An jeder Antwort ist etwas, keine reicht.",
+    "grund": "Die fünf bequemen Antworten werden einzeln geprüft und jede mit ihrem wahren Kern gewürdigt, statt sie einfach zu verwerfen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wer durch das Tor geht, kann wissen: Die Geschichte dahinter ist nicht zu Ende.",
+      "problem": "Merksatz am Schluss, wie er in diesem Text als Muster auftritt; er wiederholt den Gedanken des Einstiegs und wirkt als Ansage statt als neue Einsicht."
+    }
+  ],
+  "urteil": "Lesenswert und gut lesbar; der Text ist mit rund 350 Wörtern deutlich kürzer als die üblichen 800 einer Kurzfassung, trägt die Argumentation aber sauber.",
+  "datum": "2026-12-31",
+  "stand": "4e5c02cd434d"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/macht/05-kontinent-als-fabrik-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg in der Fabrikhalle, danach ein sachlicher Erklärtext mit kurzen Zusammenhängen; der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Friedlich war das Land deshalb nicht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Im Oktober 1913 wurde in Fords Werk bei Detroit ein unfertiges Fahrgestell an ein Seil gebunden und langsam durch die Halle gezogen.",
+    "grund": "Die Szene holt den Leser mit einem konkreten Bild in die Halle und stellt die Frage, die der Text dann beantwortet: Wie passt die größte Industrie zu einem so kleinen Heer?"
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Was Britannien tat, während Deutschland und Amerika vorbeizogen",
+      "problem": "Der Satz ist verschachtelt, und „vorbeizogen“ ist unklar: Gemeint ist, dass Britannien in der Zeit des Krieges Zeit verlor, während die anderen beiden Mächte an ihm vorbeizogen. Beim Vorlesen stolpert man über diesen Nebensatz."
+    },
+    {
+      "feld": "form",
+      "zitat": "1913 zieht in Detroit eine Winde Autos durch die Halle.",
+      "problem": "Der Einstieg im Kopf (Winde, Autos) passt nicht genau zum Text, der von einem unfertigen Fahrgestell an einem Seil spricht. Das ist eine kleine Unstimmigkeit zwischen Summary und Text."
+    }
+  ],
+  "urteil": "Ein lesenswerter, klar gegliederter Kurztext mit starkem Einstieg, dessen Schluss ein wenig zu knapp und dessen Satzbau an einer Stelle hakt.",
+  "datum": "2026-12-31",
+  "stand": "301234f9e45e"
+}

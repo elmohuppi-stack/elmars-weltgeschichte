@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/tod/03-wohin-mit-den-toten.md",
+  "ton": 3,
+  "ton_grund": "Eine Szene am Pariser Friedhof der Unschuldigen eröffnet den Text, danach überwiegen Zusammenhänge und Einordnung; einzelne Bilder wie das Beinhaus in Hallstatt tragen kurz, Spannung entsteht selten.",
+  "ton_zitat": "Der Ort der Erinnerung ist nicht der Stein, sondern das Ritual, das die Nachkommen wiederholen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Grube des Mittelalters war anonymer als jedes Rasenfeld, doch sie lag an der Kirche, wo jeden Sonntag für alle Toten gebetet wurde.",
+    "grund": "Der Schluss verwirft den geraden Weg vom Gemeinsamen zum Einsamen und nimmt die These mit einem Gegenbeispiel zurück, statt nur zusammenzufassen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wie man seine Toten behandelt, ließ sich nicht einfach verordnen.",
+      "problem": "Merksätze wie dieser oder „Ein Grab braucht es dann nicht.“ schließen fast jeden Abschnitt. Das Muster bremst den Lesefluss, obwohl die Sätze inhaltlich tragen."
+    }
+  ],
+  "urteil": "Lohnt sich: eine klar gegliederte Geschichte der Bestattung mit einer starken Eröffnungsszene und einem Schluss, der die These differenziert; der Mittelteil ist sachlicher und die Merksätze am Absatzende häufen sich.",
+  "datum": "2026-12-31",
+  "stand": "4b2987da81d5"
+}

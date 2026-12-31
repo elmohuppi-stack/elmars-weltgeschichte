@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/britannien-sklaverei-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Zong-Szene und die Schlussfrage tragen eine Erzählung, die Mitte erklärt Bewegung, Gesetz und Deutungsstreit in knappen Zusammenhängen; der Ton bleibt über den ganzen Text gleich.",
+  "ton_zitat": "Frauen wie Elizabeth Heyrick aus Leicester verlangten die sofortige Abschaffung, als die Männer noch von allmählicher sprachen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Verdient hatten sehr viele. Und am Schluss bekamen die Verdiener noch einmal Geld.",
+    "grund": "Der Schluss fasst die Leitfrage in zwei knappen Sätzen zusammen, ohne Merksatz-Pathos, und lässt die Ironie der Entschädigung wirken."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Thomas Clarkson sammelte in den Häfen Beweise und wurde in Liverpool beinahe ins Hafenbecken gestoßen.",
+      "problem": "Der Absatz „Eine Bewegung entsteht“ reiht Richter, Komitee, Clarkson, Wilberforce, Equiano, Cugoano und Wedgwood in einen Atemzug; beim Vorlesen muss man sich viele Namen auf einmal merken."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Dann kam der Krieg mit Frankreich, und in Saint-Domingue erhoben sich die Versklavten.",
+      "problem": "Saint-Domingue wird nicht erklärt; ohne Vorwissen weiß man nicht, dass es das spätere Haiti ist, und der Sprung zur Bedeutung für Britannien bleibt offen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "die Gewinne hätten die Industrialisierung bezahlt und abgeschafft worden sei erst",
+      "problem": "Der Satz über Eric Williams ist ein verschachtelter Konjunktiv-Satz mit doppeltem Nebensatz; beim Vorlesen verliert man den Faden, wer was behauptet."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich: eine starke Erzählung mit Zong-Szene und klarer Leitfrage; die Mitte mit den Namenreihen ist die schwächste Stelle.",
+  "datum": "2026-12-31",
+  "stand": "a1b279446003"
+}

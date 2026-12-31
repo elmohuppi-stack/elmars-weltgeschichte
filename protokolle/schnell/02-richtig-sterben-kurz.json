@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/tod/02-richtig-sterben-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Szene am Anfang und die Sterbeszenen bei Luther und Hume tragen den Text, die Mitte erklärt den Ritus; der Ton bleibt über den ganzen Artikel gleich.",
+  "ton_zitat": "Wer je bei einem Sterbenden gesessen hat, kennt diese Zustände.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Mann liegt im Bett, abgemagert, die Augen weit.",
+    "grund": "Der Einstieg setzt eine konkrete Szene, die sofort Neugier auf die Anleitung weckt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Geblieben ist der Wunsch, dass jemand da ist.",
+      "problem": "Der Schlusssatz ist ein Merksatz, wie er im Text sonst selten vorkommt; er wirkt etwas glatt, ohne den Gedanken zu vertiefen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text ist kurz, anschaulich und gut verständlich; schwächer wirkt nur der Schluss, der zu sehr auf eine Formel zielt.",
+  "datum": "2026-12-31",
+  "stand": "915d7b754441"
+}

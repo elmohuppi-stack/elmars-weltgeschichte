@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/jp-morgan.md",
+  "ton": 4,
+  "ton_grund": "Der Text trägt sich über Menschen und Konflikte, vom Vater-Sohn-Verhältnis über den Gold-Handel bis zum Verhör in Washington; die Kapitel über Bahnen, Strom und Verwaltungsräte werden zwischendurch erklärender, bleiben aber an konkrete Personen gebunden.",
+  "ton_zitat": "Morgan liebte, was neu war und funktionierte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Antwort beginnt nicht in New York, sondern bei einem Vater, der seinen Sohn sehr genau beobachtete.",
+    "grund": "Der Einstieg mit der Frage nach dem Vertrauen führt über den Vater in die Kindheit und zieht den Leser in die Erzählung, und die Leitfrage wird am Ende wieder aufgegriffen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Der Eisenbahnunternehmer E. H. Harriman, unterstützt vom Bankier Jacob Schiff von Kuhn, Loeb and Company",
+      "problem": "Im Abschnitt über die Bahnen und Roosevelt reihen sich Namen, Gesellschaften, Jahreszahlen und Gerichtsentscheide in einer Dichte, bei der man zurücklesen muss, wer gegen wen kämpft."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Man kann darin die Verdrängung des Erfinders durch das Geld sehen. Man kann auch sagen:",
+      "problem": "Das Muster „Man kann … Man kann auch …“ kehrt in mehreren Abschnitten wieder, besonders bei Edison und in den Schlussgedanken, und wirkt dadurch formelhaft statt abwägend."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen? Ja, die Erzählung trägt von der ersten bis zur letzten Szene; die Dichte im Bahn- und Staatskapitel verlangt aber Aufmerksamkeit.",
+  "datum": "2026-12-31",
+  "stand": "0fa65e990df8"
+}

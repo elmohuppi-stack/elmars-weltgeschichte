@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/klima-rechnung.md",
+  "ton": 3,
+  "ton_grund": "Der Text ist überwiegend Erklärung und Abwägung mit vielen Zahlen; nur der Einstieg und einzelne Abschnitte werden szenisch, der Ton bleibt danach gleichbleibend sachlich.",
+  "ton_zitat": "Die Frage der Verteilung ist deshalb mindestens so wichtig wie die Frage der Summe.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sein Präsident Kay Scheller fand dafür einen Satz, der hängen blieb.",
+    "grund": "Der Einstieg setzt eine konkrete Person und einen Konflikt, aus dem die ganze Leitfrage des Artikels entwickelt wird."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "müssten es laut Umweltbundesamt von 2026 bis 2030 im Schnitt 42 Millionen Tonnen im Jahr sein",
+      "problem": "Verdacht: Bei rund 649 Millionen Tonnen Ausstoß im Jahr 2025 kann 42 Millionen Tonnen nicht der Ausstoß sein. Gemeint ist wohl die jährliche Minderung, der Satz verwechselt beides und verwirrt an einer Stelle, die für die Rechnung zentral ist."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Eine Variante mit mehr Spielraum kommt auf etwa 5 Milliarden.",
+      "problem": "Im Ariadne-Absatz stehen in wenigen Sätzen Prozentwerte, Milliardenbeträge, Netto-Gegenrechnung, Annahmen und Preisstand hintereinander. Man muss zurücklesen, um zu wissen, welche Zahl mit welcher Bedingung gilt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Davon dürfen ab 2036 bis zu fünf Punkte mit Gutschriften aus dem Ausland erfüllt werden.",
+      "problem": "„Gutschriften“ und „Punkte“ bleiben unerklärt. Wer das Emissionshandelssystem nicht kennt, kann nicht sagen, was hier erlaubt ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist der unbequemste Befund dieser Prüfung.",
+      "problem": "Ansage und Merksatz zugleich. Solche Sätze kündigen den Befund an, statt ihn zu zeigen, und kehren im Schlussteil mehrfach wieder („Das ist ein Ja zum Wohin …“, „Das Bild ist also zweigeteilt“)."
+    }
+  ],
+  "urteil": "Ein gut gebauter, faktenreicher Text mit klarer Leitfrage und offen gekennzeichneter Wertung, der im Mittelteil durch Zahlendichte und eine offenbar verrutschte Angabe zum Klimaziel gebremst wird.",
+  "datum": "2026-12-31",
+  "stand": "2a0f8f366304"
+}

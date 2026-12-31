@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/exil-und-zweiter-tempel-kurz.md",
+  "ton": 4,
+  "ton_grund": "Erzählung mit Substanz: Die Szene aus Al-Jahudu und die Gestalten von Jeremia, Kyros und den Elephantine-Söldnern tragen den Text; im Abschnitt über Tora und Esra wird er stellenweise erklärender, bleibt aber in der Erzählform.",
+  "ton_zitat": "Das Bild aber ist neu: Nicht ein König befiehlt, sondern ein Text wird ausgelegt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Ein Dorf in Babylonien heißt bei den Schreibern Al-Jahudu, die Stadt Judas.",
+    "grund": "Der Einstieg zeigt einen konkreten Ort und einen überraschenden Befund, und die Frage am Ende des Absatzes zieht in den Text hinein."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Sein Sohn Judas, der Makkabäer, weihte 164 den Tempel neu.",
+      "problem": "Der Name Makkabäer wird nicht erklärt, und die Pharisäer erscheinen nur als „Fromme Gruppen“, ohne dass ihre Rolle klar würde. Ohne Vorwissen bleibt offen, wer die Familie ist."
+    },
+    {
+      "feld": "form",
+      "zitat": "Fünfhundert Jahre später pilgern Juden aus aller Welt nach Jerusalem.",
+      "problem": "Die Zusammenfassung verspricht Pilgerreisen aus aller Welt, die im Text nicht vorkommen. Der Text zeigt nur den Tempel als Zentrum, nicht die Pilger."
+    }
+  ],
+  "urteil": "Ein lesenswerter Kurztext mit einer klaren Frage und einem überzeugenden Bogen; die Makkabäer-Stelle und die Zusammenfassung brauchen eine Nachbesserung.",
+  "datum": "2026-12-31",
+  "stand": "db3eec7206dd"
+}

@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/ausbreitung-des-menschen-kurz.md",
+  "ton": 4,
+  "ton_grund": "Szenen und Menschen (Denisova-Fund, Lucy, Speerjäger) tragen Anfang und Schluss; die Mitte listet Fundorte, bleibt aber lesbar und erzählt weiter.",
+  "ton_zitat": "Wer so vorgeht, muss sich absprechen, den Wind bedenken und darauf vertrauen, dass die anderen an ihrem Platz bleiben.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Das Kind, dem es gehört hatte, war weder ein Neandertaler noch ein Mensch wie wir.",
+    "grund": "Der Einstieg setzt mit einem konkreten Fund und einem Rätsel ein, das den ganzen Text trägt."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Er überdauerte damit weit länger, als unsere Art bisher existiert.",
+      "problem": "Widerspruch im Text: Homo erectus soll bis vor etwa 110.000 Jahren auf Java gelebt haben, unsere Art laut Text aber schon seit rund 300.000 Jahren. Die Aussage kann so nicht stimmen und verdreht das Größenverhältnis, das der Absatz zeigen will."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Höchstwahrscheinlich waren es Neandertaler.",
+      "problem": "Verdacht: Die Schöninger Holzspeere werden in der Forschung meist dem Homo heidelbergensis zugeschrieben, nicht dem Neandertaler. Der Satz steht hier ohne Beleg und ohne Hinweis auf die Forschungslage. Bitte gegenprüfen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer das für eine Randnotiz hält, verpasst das Erstaunliche",
+      "problem": "Ansage an den Leser, die vorgibt, was er empfinden soll; der Satz wirkt wie ein Muster, das sich über mehrere Absätze wiederholt (Merksätze am Absatzende)."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "in Südafrika der seltsame Homo naledi",
+      "problem": "Homo naledi, Homo erectus und Homo floresiensis werden nicht erklärt. Für Leser ohne Vorwissen bleibt offen, wie diese Arten zu unserer Art stehen; ein Halbsatz zur Einordnung würde genügen."
+    }
+  ],
+  "urteil": "Lohnt sich: ein dichter, gut erzählter Überblick mit Anfang und Schluss, dessen Wert durch einen Zeitwiderspruch und eine nicht belegte Zuordnung der Speere geschmälert wird.",
+  "datum": "2026-12-31",
+  "stand": "022bfa3e7d15"
+}

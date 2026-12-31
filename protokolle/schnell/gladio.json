@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/gladio.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Anfang in Peteano, danach überwiegend erklärend; die Spannung kommt aus dem Fall selbst, nicht aus der Erzählweise, und bleibt bis zum Schluss gleich.",
+  "ton_zitat": "Wer beides gleichsetzt, fügt zwei belegte Dinge zu einem dritten zusammen, das nicht belegt ist.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Mai 1972 ging bei den Carabinieri im nordostitalienischen Dorf Peteano ein anonymer Anruf ein",
+    "grund": "Ein konkreter Anfang mit Ort, Tat und Opfern, der die Frage des Textes sofort greifbar macht."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "2005 hielt das Kassationsgericht fest, dass die Neofaschisten Franco Freda und Giovanni Ventura verantwortlich waren.",
+      "problem": "Im Abschnitt „Spannung als Strategie“ folgen Mailand, Verfahren, Bologna, Bellini und P2 dicht aufeinander; Namen und Jahre häufen sich, und man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die italienische Justiz hat festgestellt, dass es Verbindungen in Teile der Dienste und zur Geheimloge P2 gab",
+      "problem": "Die Geheimloge P2 und das Kassationsgericht werden nicht erklärt. Ohne Vorwissen bleibt unklar, was das für ein Gremium und was für eine Verbindung war."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die nützlichste Haltung ist mühsam: jeden Anschlag einzeln, jede Person einzeln, jedes Dokument auf seine Herkunft prüfen.",
+      "problem": "Der Merksatz am Ende des Schlussteils wiederholt die Warnung, die der Text schon mehrfach gegeben hat, und klingt wie eine aufgesetzte Lehre."
+    }
+  ],
+  "urteil": "Lesenswert und sauber belegt im Ton; die Mitte ist dichter als der Anfang, und einige Begriffe bräuchten einen Satz Erklärung.",
+  "datum": "2026-12-31",
+  "stand": "5281931d869c"
+}

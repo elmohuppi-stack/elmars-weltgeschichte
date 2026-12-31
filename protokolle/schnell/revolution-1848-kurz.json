@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/revolution-1848-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein Einstieg mit Szene und Zitat, dann tragen Tocqueville, Metternich, Blum und der Erzbischof den Text; in der Mitte wird er erklärender, bleibt aber erzählend bis zum Schluss.",
+  "ton_zitat": "Die Höfe waren überrascht und wussten nicht, ob ihre Soldaten auf eine ganze Stadt schießen würden.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Man schlafe auf einem Vulkan, sagte Alexis de Tocqueville.",
+    "grund": "Der Einstieg verbindet eine konkrete Szene mit einem Zitat und bereitet die Leitfrage vor, warum die Revolution siegte und wieder verlor."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im Juni beschossen Truppen Prag, im Oktober eroberten sie Wien. Der Frankfurter Abgeordnete Robert Blum glaubte sich durch sein Mandat geschützt und wurde erschossen.",
+      "problem": "Der Absatz reiht in wenigen Sätzen Prag, Wien, Blum, Berlin, Rom, Ungarn und Venedig aneinander. Man muss sich die Ereignisse einzeln merken, statt ihnen zu folgen; zwei oder drei Stationen würden reichen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "die Bauern Österreichs wurden im September von Frondiensten befreit",
+      "problem": "Der Begriff Frondienst wird nirgends erklärt. Wer ihn nicht kennt, versteht nicht, was die Bauern verloren haben, und der Satz verliert an Gewicht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein gut erzählter Überblick mit klarer Leitfrage und sauberer Deutung; die dichte Passage über die Schauplätze und der unerklärte Frondienst bremsen nur wenig.",
+  "datum": "2026-12-31",
+  "stand": "207ec1982158"
+}

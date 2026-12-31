@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/china-und-die-welt-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Einstiegsszene mit Macartney und dem Kotau trägt den Anfang, danach wechselt der Text zwischen Erzählung bei Zheng He und Aufzählung der Kriege; insgesamt bleibt es bei Erklärung mit szenischen Inseln.",
+  "ton_zitat": "Zwischen 1405 und 1433 führte Zheng He große Flotten bis Ostafrika.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Hof verlangt den Kotau. Man einigt sich.",
+    "grund": "Der Einstieg zeigt in wenigen Sätzen einen Konflikt mit Menschen und einem Ausgang; die Frage nach der Ordnung der Nachbarn ist sofort gesetzt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Seitdem fragte man nicht mehr, ob sich das Land ändern müsse, sondern wie.",
+      "problem": "Die Form „nicht X, sondern Y“ steht im Schlussabsatz des Hauptteils und kehrt in der Kurzfassung als Muster wieder; am Ende des Textes wirkt sie wie eine Merkformel und bremst den Schluss."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der Hof verlangt den Kotau.",
+      "problem": "„Kotau“ wird in der Kurzfassung nicht erklärt; wer den Begriff nicht kennt, versteht die Einstiegsszene nur halb, obwohl gerade sie den Leser gewinnen soll."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Szene mit Macartney und die Zheng-He-Flotten geben dem Thema Menschen und Gewicht, die Kriegsfolge im Mittelteil ist knapper, als sie sein könnte.",
+  "datum": "2026-12-31",
+  "stand": "f6a47288c971"
+}

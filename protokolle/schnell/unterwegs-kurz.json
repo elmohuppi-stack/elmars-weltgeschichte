@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/alltag/unterwegs-kurz.md",
+  "ton": 2,
+  "ton_grund": "Der Text wechselt zwischen einer kurzen Szene am Anfang und einem sachlichen Bericht, der im Abschnitt „Langsam“ vor allem Fakten und Jahreszahlen aneinanderreiht; Menschen kommen dort kaum vor.",
+  "ton_zitat": "Die meisten Menschen gingen zu Fuß, viele selten weiter als in die nächsten Orte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Vor ihm liegen Tage auf schlammiger Straße.",
+    "grund": "Die Eröffnung mit dem Gesellen und dem Bündel stellt das Thema sinnlich und knapp vor Augen."
+  },
+  "befunde": [
+    {
+      "feld": "ton",
+      "zitat": "Rom unter Augustus eine staatliche Beförderung, die aber nicht für jedermann war.",
+      "problem": "Der Abschnitt „Langsam“ reiht Perser, Rom, Karawansereien und Taxis aneinander; die Sätze ließen sich umstellen, ohne dass etwas fehlt, und der Text wird trocken."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Ein Geselle schnürt sein Bündel.",
+      "problem": "Der Geselle taucht nach dem Einstieg nicht mehr auf; die Szene bleibt eine Ankündigung, die nicht eingelöst wird, und der Schluss ist nur ein Verweis auf die lange Fassung."
+    }
+  ],
+  "urteil": "Ein lesbarer, kurzer Überblick mit gutem Einstieg, der aber in der Mitte trocken wird und seinen Gesellen am Ende vergisst; lohnt sich als Appetithappen, ist aber im Mittelteil eine Reihe von Fakten statt einer Geschichte.",
+  "datum": "2026-12-31",
+  "stand": "dfd15737687c"
+}

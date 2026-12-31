@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/leben-im-plan-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene in der Schlange, danach wechselt der Text in Erklärung und Ereignisfolge; zum Schluss wird wieder zugespitzt.",
+  "ton_zitat": "Statt Preisen entschied eine Planbehörde, was wie viel hergestellt wurde.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine Frau, die wir uns als Galina denken, steht in einer Schlange und weiß nicht, was verkauft wird.",
+    "grund": "Die Szene mit der Frau in der Schlange holt den Leser in einem Satz ins Moskau der 1960er Jahre und weckt die Frage, was hier fehlt."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "Was gab dieses Land den Menschen, und was nahm es ihnen?",
+      "problem": "Die Leitfrage aus dem Einstieg wird nie ausdrücklich beantwortet; der Leser muss sich die Bilanz aus Schule, Wohnung und Grenzen selbst ziehen."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Am Ende baute das Land Raketen und hatte zu wenig Seife.",
+      "problem": "Der Schluss besteht aus einer Pointe und einem Verweis auf die lange Fassung statt aus einem Abschnitt, der die Bilanz zieht; der Text endet deshalb eher abrupt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Ökonomen Mises und Hayek hatten vorhergesagt, ohne Privateigentum fehle die Rechnung.",
+      "problem": "Die Namen werden nicht erklärt, und die Aussage über die fehlende Rechnung bleibt ohne Erläuterung, was damit gemeint ist; ein Leser ohne Vorwissen kommt hier nicht mit."
+    }
+  ],
+  "urteil": "Ein lesenswerter Kurztext mit starkem Einstieg, dessen Leitfrage am Ende offen bleibt und dessen Schluss zu abrupt kommt.",
+  "datum": "2026-12-31",
+  "stand": "a0765383fe79"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/weltumsegelung.md",
+  "ton": 4,
+  "ton_grund": "Durchgehend erzählt, mit Menschen (Magellan, Enrique, Elcano, Pigafetta, Lapulapu) und Szenen von Meuterei bis Gewürzladung; in den Kapiteln zu Mactan und zur Meuterei wird die Erzählung kurz zum Lagebericht, im Schluss kehrt sie zurück.",
+  "ton_zitat": "Am Strand warteten mehr als tausend Krieger in drei Gruppen, so jedenfalls Pigafetta.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 9. September 1522 gehen in Sevilla achtzehn Männer barfuß durch die Straßen.",
+    "grund": "Der Einstieg mit einer Szene und einem Rätsel (wer kommt da von welcher Seite?) zieht hinein, und die Frage des Artikels ist von Anfang an gestellt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Cartagena, inzwischen wieder auf freiem Fuß an Bord, und Gaspar de Quesada, Kapitän der Concepción",
+      "problem": "Im Kapitel zur Meuterei in San Julián folgen Namen, Schiffe und Rollen in dichter Reihe (Cartagena, Quesada, Mesquita, Elorriaga, Elcano, Espinosa, Mendoza). Ohne Vorwissen verliert man leicht, wer auf welcher Seite steht und welches Schiff gerade wo ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Bezahlt hatten das nicht nur die Krone und ein Kaufmann aus Burgos, sondern vor allem die Toten, auf den Schiffen und an den Stränden.",
+      "problem": "Mehrere Kapitel enden mit einem Merksatz, der die Pointe schon ausspricht (Ausgang, Ironie, Erkenntnis). Das wirkt routiniert und nimmt dem Leser den eigenen Schluss; auch der Schlusssatz des Artikels folgt diesem Muster."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Zehn Tage später erreichten die Schiffe die Inseln, die später nach dem spanischen Thronfolger Philipp die Philippinen heißen sollten.",
+      "problem": "Die Zeitangabe passt nicht zu den Daten davor und danach: Guam ist am 6. März erreicht, nach drei Tagen verlassen, und Limasawa wird am 28. März angelaufen. Das sind etwa 19 Tage bis zu den Philippinen, nicht zehn. Vermutlich ein Rechen- oder Übertragungsfehler, den der Leser sofort bemerkt."
+    }
+  ],
+  "urteil": "Lohnt sich: eine gut erzählte, faktenreiche Fahrt mit starken Figuren und einer klaren Leitfrage; die Lesbarkeit leidet in den Namenskapiteln zur Meuterei und in den Merksätzen am Ende vieler Abschnitte, und der Zeitsprung vor den Philippinen sollte geprüft werden.",
+  "datum": "2026-12-31",
+  "stand": "4b0a3b38baa7"
+}

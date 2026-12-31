@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/antike/hellenismus-parther-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Schlachtszene, danach folgen die Abschnitte in erklärenden Sätzen, nur das Ende mit der Propaganda-Pointe wird wieder lebendig.",
+  "ton_zitat": "Die Parther herrschten locker, mit Königen und mächtigen Adelsfamilien unter einem „König der Könige“.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Bei Karrhae, im Norden Mesopotamiens, warfen im Jahr 53 v. Chr. Reiter ihre Decken ab, und das Feld blitzte von Stahl.",
+    "grund": "Der Einstieg setzt eine konkrete Szene mit Ort, Datum und Bewegung und weckt sofort Spannung."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Am Ende saßen die Ptolemäer in Ägypten und die Seleukiden in Syrien und Mesopotamien.",
+      "problem": "Im Abschnitt Griechische Städte folgen in wenigen Sätzen Alexanders Tod, die Diadochenkämpfe, Afghanistan, die Übersetzung in Alexandria und der Makkabäeraufstand aufeinander. Die Namen und Jahreszahlen überladen den Hintergrundabsatz, und man muss zurücklesen, um den Faden zu halten."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut geschriebener Kurztext mit starkem Einstieg, dessen Hintergrundabschnitt zu dicht mit Namen und Daten gepackt ist.",
+  "datum": "2026-12-31",
+  "stand": "2156b6630050"
+}

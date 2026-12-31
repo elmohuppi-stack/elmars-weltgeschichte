@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/macht-der-apparate.md",
+  "ton": 3,
+  "ton_grund": "Eine Eingangsszene, danach überwiegend Erklärung und Abwägung; nur die Washington-Episode erzählt wieder szenisch, und zum Schluss kehrt die Mappe als Bild zurück.",
+  "ton_zitat": "Eine Behörde, die auf jede Laune eines Ministers springt, schützt niemanden.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Die Mappe weiß schon, was davon rechtlich geht, was Geld kostet, das nicht da ist, und was die Vorgängerin versucht hat.",
+    "grund": "Die Eingangsszene macht das Problem an einem Gegenstand greifbar, der Leser sieht die Macht, bevor sie benannt wird."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Belegt ist, dass Verwaltungen eigene Interessen, Routinen und Vorlieben haben.",
+      "problem": "Die Formel „Belegt ist, dass … Belegt ist auch … Nicht belegt ist …“ kehrt im Abschnitt zum tiefen Staat wieder und macht die Argumentation schematisch, obwohl die Sätze inhaltlich tragen."
+    },
+    {
+      "feld": "form",
+      "zitat": "Die Presse nannte das das „Massaker am Samstagabend“",
+      "problem": "Die doppelte Wortfolge „nannte das das“ stolpert beim Lesen und Vorlesen; ein Satz wie „Die Presse sprach vom „Massaker am Samstagabend““ würde sauberer klingen."
+    }
+  ],
+  "urteil": "Lohnt sich: eine klar gegliederte Abwägung mit Eingangsszene und einer erzählten Episode aus Washington, deren Erklärungsteile etwas schematisch formuliert sind.",
+  "datum": "2026-12-31",
+  "stand": "75dd7cffa82c"
+}

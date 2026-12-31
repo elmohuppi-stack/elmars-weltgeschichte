@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/klima-profiteure-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit dem jubelnden Lobbyisten ist szenisch, der Mittelteil mit Emissionshandel, Solar und Waldgutschriften erklärt Zusammenhänge sachlich, und der Schluss bleibt im Erklärton.",
+  "ton_zitat": "Die Nachfrage ließ eine deutsche Solarindustrie wachsen, und sie brach großteils wieder weg.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Dezember 1997 jubelt in Japan ein Lobbyist.",
+    "grund": "Der Einstieg stellt mit einer konkreten Person und einem Satz aus dem Jahr 1997 die Frage des ganzen Artikels, ohne Vorwissen vorauszusetzen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der führende Prüfstandard Verra bestreitet die Methoden solcher Studien.",
+      "problem": "Verra wird nur als „führender Prüfstandard“ eingeführt, nicht erklärt. Ein Leser ohne Vorwissen weiß nicht, welche Rolle Verra bei Klimagutschriften spielt, und der Satz hängt damit in der Luft."
+    }
+  ],
+  "urteil": "Lesenswert: Der Text hat einen klaren Anker-oder-Motor-Gedanken, und der Einstieg zieht hinein; die Mitte ist etwas sachlicher, bleibt aber gut verständlich.",
+  "datum": "2026-12-31",
+  "stand": "996fda802702"
+}

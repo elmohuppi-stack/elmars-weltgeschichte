@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/vietnam-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit erzählendem Auftakt (die Schwestern auf Elefanten) und einer Frage; die Mitte ist sachlicher Bericht mit Jahreszahlen, der Schluss erklärt wieder.",
+  "ton_zitat": "Sie wehrten die Mongolen ab, mit dem gleichen Trick am selben Fluss, und später nach zehn Jahren Krieg die Ming.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Um das Jahr 40 reiten zwei Schwestern an der Spitze eines Aufstands, so erzählt man, auf Elefanten.",
+    "grund": "Ein konkreter Einstieg mit Szene und Vorbehalt, der sofort neugierig macht und die Frage des Artikels vorbereitet."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Vietnamesen hatten von China nicht nur die Verwaltung gelernt.",
+      "problem": "Die Formel „nicht nur … sondern auch“ kehrt im Absatz wieder und wirkt als Muster, das den Satzrhythmus glättet."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Die Antwort auf die Frage: Werkzeuge aus China, Druck der wachsenden Bevölkerung und schwache Nachbarn.",
+      "problem": "Die Erklärung wird als einzige Antwort hingestellt, ohne zu zeigen, welche Ursachen sicher und welche umstritten sind."
+    }
+  ],
+  "urteil": "Ein lesenswerter Kurztext mit starkem Einstieg, dessen Schluss zu glatt geraten ist, was am Ende aber nicht den Lesewert schmälert.",
+  "datum": "2026-12-31",
+  "stand": "7c6cee6371fb"
+}

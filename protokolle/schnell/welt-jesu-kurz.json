@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/welt-jesu-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eine Szene am Anfang mit Pompeius im Tempel, danach überwiegend erklärend mit einzelnen Figuren wie Herodes und Pilatus; der Ton bleibt im Verlauf gleich.",
+  "ton_zitat": "Die Sadduzäer, vornehme Priesterfamilien, hielten sich an den Wortlaut und arbeiteten meist mit den Römern.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er findet nichts. Der Raum ist leer.",
+    "grund": "Zwei kurze Sätze setzen die Pointe des Einstiegs, und der Text baut die Frage von dort auf."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "In eine, in der man darüber stritt, was Treue heißt, und in der viele spürten, dass es so nicht bleiben konnte.",
+      "problem": "Der Schlussabsatz reiht „In eine … In eine …“ aneinander und setzt Merksätze in Serie. Das Muster bremst den Lesefluss am Ende, wo der Text sonst leise ausklingen könnte."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "In welche Welt also? In eine, in der ein Gott für viele alles bedeutete und doch eine fremde Macht regierte.",
+      "problem": "Der letzte Abschnitt wiederholt die Eingangsfrage und fasst das Vorherige nur zusammen, danach folgen nur Verweise auf die Kapitel des langen Artikels. Der Schluss wirkt angehängt statt als Bild oder Pointe."
+    }
+  ],
+  "urteil": "Lohnt sich: ein anschaulicher Einstieg in die Welt Jesu mit einer klaren Szene und verständlichen Erklärungen, dessen Schluss aber zusammenfasst und in Verweisen ausläuft.",
+  "datum": "2026-12-31",
+  "stand": "b34387bec044"
+}

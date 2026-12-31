@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/church-committee-kurz.md",
+  "ton": 4,
+  "ton_grund": "Szenen am Anfang (Einbruch in Media, Boxkampf) und Menschen wie King und Olson tragen den Text; die Mitte wird sachlicher, bleibt aber durch die Frage nach der Kontrolle in Bewegung und endet mit einer Antwort.",
+  "ton_zitat": "Church selbst sprach im Sommer 1975 von einer CIA, die wie ein wild gewordener Elefant toben könne.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Männer und Frauen von Media hatten dafür eine Tür aufbrechen müssen.",
+    "grund": "Der Schluss nimmt den Einbruch vom Anfang wieder auf und beantwortet die Ausgangsfrage, ohne eine Lehre anzuhängen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Auf einem Blatt stand ein unbekanntes Kürzel: COINTELPRO.",
+      "problem": "Das Kürzel wird im ganzen Artikel nie erklärt. Der Text spricht später nur von einem FBI, das King verwanzt, aber nicht, was COINTELPRO war. Ohne Vorwissen fehlt ein Glied der Kette."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, weil Szenen, Fakten und die Frage nach der Kontrolle zusammen tragen; die Schwäche liegt nur in dem unerklärten Kürzel.",
+  "datum": "2026-12-31",
+  "stand": "82bc00f81202"
+}

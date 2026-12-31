@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/mittelalter/indischer-ozean-reisende-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein Mann, ein Sturm und ein gesunkenes Schiff tragen den Anfang, in der Mitte wechseln Erzählung und Erklärung zu Wind, Flotte und Navigation, am Ende kehrt die Szene in der Moschee zurück.",
+  "ton_zitat": "Doch die Flotte war auch schwer bewaffnet.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Ein Sturm zieht über Calicut auf. In einer Moschee der indischen Hafenstadt betet Ibn Battuta, ein Gelehrter aus Marokko.",
+    "grund": "Der Einstieg setzt eine Person und einen Ort in eine konkrete Lage, und der Schluss nimmt die Szene wieder auf."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Ein Richter, ein Sturm und ein Meer mit Fahrplan",
+      "problem": "Der Titel nennt Ibn Battuta einen Richter. Im Text wird er nie so genannt, und auch das Amt eines Qadi kommt nicht vor."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine lebendig erzählte Kurzfassung mit klaren Erklärungen; der Titel sollte zum Text passen.",
+  "datum": "2026-12-31",
+  "stand": "3f9db75c80e9"
+}

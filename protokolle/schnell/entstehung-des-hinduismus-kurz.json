@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/antike/entstehung-des-hinduismus-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene um Heliodoros und fällt dann in einen erklärenden Ton, der nur in kurzen Abschnitten wieder szenisch wird; er bleibt bis zum Schluss sachlich.",
+  "ton_zitat": "Dann bestritten Buddhisten und Jainas den Wert der Opfer, und viele Menschen suchten eine Religion, die ihnen näher war.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Niemand hat ihn getauft, er hat kein Bekenntnis gesprochen. Er verehrt einfach.",
+    "grund": "Der Einstieg stellt mit einem konkreten Menschen und einem knappen Satz die Frage des Artikels, ohne Vorwissen vorauszusetzen."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Heliodoros fand keine Tür vor, die ihm jemand hätte schließen können. Andere standen vor sehr hohen.",
+      "problem": "Der Satz „Andere standen vor sehr hohen.“ bricht ab, es fehlt das Wort, das ihn beendet. Beim Vorlesen und Lesen fällt das sofort auf."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Erzählbücher, die auch Frauen und niedrige Stände hören durften, machten jeden Fluss und Berg zu einem heiligen Ort.",
+      "problem": "Der Absatz „Aufnehmen“ beziehungsweise „Tempel, Lieder, ferne Küsten“ trägt Erzählbücher, Pilger, Bildsprache, Lehrbücher, Könige und Landschenkungen in einem Atemzug. Jeder Gedanke ist nur kurz angerissen und lässt sich kaum behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der Hinduismus wuchs, indem er einverleibte, was Menschen verehrten, unter dem losen Dach der alten Veden.",
+      "problem": "Die Veden und die Jainas werden nicht erklärt; wer sie nicht kennt, verliert an dieser Stelle den Faden, obwohl der Satz selbst klar ist."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Einstieg mit Heliodoros zieht hinein und die Frage des Artikels bleibt präsent, doch die dichten Absätze, die ungeklärten Begriffe und der abgebrochene Satz bremsen den Lesefluss.",
+  "datum": "2026-12-31",
+  "stand": "c315cdf965a5"
+}

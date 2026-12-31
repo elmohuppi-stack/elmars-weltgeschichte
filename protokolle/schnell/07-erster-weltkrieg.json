@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/macht/07-erster-weltkrieg.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit der Times-Meldung und den Menschen im Krieg (Lloyd George, Haber, Holtzendorff, die Frauen in Bootle) trägt den Text; in den Abschnitten Salpeter und Die Rechnung wird er sachlicher, bleibt aber erklärend und lesbar.",
+  "ton_zitat": "Die Zahlen schienen zuerst recht zu geben.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Am 14. Mai 1915 stand in der Londoner Times eine Meldung, die kaum ein Offizier gern gelesen hat.",
+    "grund": "Eine konkrete Szene mit Datum und Streit öffnet den Text und stellt die Leitfrage ohne Umweg."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die Reichsschuld stieg auf über 150 Milliarden Mark, der Geldumlauf von etwa sieben auf rund 30 Milliarden.",
+      "problem": "Im Abschnitt Einkaufen auf Kredit und in Die Rechnung folgen Summen, Anleihen und Jahreszahlen dicht aufeinander; man muss zurücklesen, um die Schulden von den Käufen zu trennen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Mittel zählen erst, wenn sie fließen.",
+      "problem": "Viele Absätze enden mit einem Merksatz dieser Art; in der Reihe wiederholt sich das und wirkt bald wie ein Muster."
+    },
+    {
+      "feld": "form",
+      "zitat": "als deutsche Truppen am 22. April 1915 bei Ypern Chlor abbliesen",
+      "problem": "Das Verb heißt „abblasen“, Präteritum „blies ab“; „abbliesen“ ist ein Tippfehler. Er stört beim Lesen und beim Vorlesen."
+    }
+  ],
+  "urteil": "Ein gut erzählter, lesenswerter Artikel, der seine These trägt; die Finanzabschnitte verlangen Aufmerksamkeit, und die Merksätze am Absatzende könnten seltener sein.",
+  "datum": "2026-12-31",
+  "stand": "6b9ea0b407c8"
+}

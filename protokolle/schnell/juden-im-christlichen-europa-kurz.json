@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/mittelalter/juden-im-christlichen-europa-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene am Speyerer Bischofshof und arbeitet dann überwiegend erklärend mit Zusammenhängen und Jahreszahlen; die Glikl-Passage gibt ihm in der Mitte wieder Erzählung.",
+  "ton_zitat": "England vertrieb seine Juden 1290, Frankreich tat es mehrmals, Spanien 1492.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Aus ihren Seiten spricht keine Opferfigur, sondern eine Frau, die rechnet, streitet, betet und hofft.",
+    "grund": "Die Glikl-Passage bringt einen konkreten Menschen in den Text und bricht das Bild vom Opfer, ohne es zu beschönigen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Warum manche Haggada Menschen mit Vogelköpfen zeigt",
+      "problem": "Die Haggada wird nirgends erklärt; ohne Vorwissen weiß der Leser nicht, dass es sich um ein Pessach-Erzählbuch handelt. Der Begriff steht nur im Verweis am Schluss."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Wer Schulden hatte, war sie danach los.",
+      "problem": "Unklar, worauf „sie“ sich bezieht: die Schulden oder die Verfolgung. Der Satz muss ausformuliert werden, sonst stolpert man beim Vorlesen."
+    }
+  ],
+  "urteil": "Ein dichter, gut gegliederter Überblick mit starkem Schluss; lohnt das Lesen, bis auf zwei unklare Stellen in Verständlichkeit.",
+  "datum": "2026-12-31",
+  "stand": "8ec806645724"
+}

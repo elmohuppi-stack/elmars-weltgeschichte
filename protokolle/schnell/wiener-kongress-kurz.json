@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/wiener-kongress-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit dem 7. März 1815 und dem Mann bei Laffrey ist szenisch, die Mitte über Verhandlungen und Verträge bleibt erklärend, und der Schluss kehrt zur Erzählung zurück.",
+  "ton_zitat": "Am 3. Januar 1815 schlossen Österreich, Großbritannien und Frankreich heimlich ein Verteidigungsbündnis.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer seinen Kaiser erschießen wolle, könne es jetzt tun.",
+    "grund": "Die Szene bei Laffrey wird in einem Satz zugespitzt, und der Leser sieht sofort, warum der Friede in Gefahr gerät."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Sie musste standhalten, bis die Preußen unter Blücher eintrafen.",
+      "problem": "Wellington und Blücher werden nicht vorgestellt. Wer die Namen nicht kennt, weiß nicht, wer hier kämpft und warum es zählt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Menschen in diesen Ländern wurden nicht gefragt.",
+      "problem": "Der Satz steht am Ende eines Absatzes und fasst ihn noch einmal zusammen. Das gilt auch für einige andere Absätze und wirkt dann wie eine Merkformel."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut erzählter Kurztext, der mit der Szene bei Laffrey beginnt und klar sagt, worum es geht; die Schwäche liegt bei einigen unerklärten Namen in den Kriegsabschnitten.",
+  "datum": "2026-12-31",
+  "stand": "ffea977978cc"
+}

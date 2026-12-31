@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-spanien-kurz.md",
+  "ton": 4,
+  "ton_grund": "Eine Szene und Figuren wie Blanco White, Ferdinand und Wellington tragen den Text; der Schlussabschnitt wird analytischer, bleibt aber erzählend gerahmt.",
+  "ton_zitat": "Dann reiste er ab und kehrte nie zurück.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 2. Mai 1808 sitzt Joseph Blanco White hinter verriegelter Tür und dreht Patronen.",
+    "grund": "Ein konkreter Einstieg mit einer Figur und einer Bedrohung, aus dem die Leitfrage nach der ausbleibenden Herrschaft folgt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Keine dieser Kräfte hätte wohl allein genügt. Zusammen waren sie zu viel.",
+      "problem": "Der Absatz endet auf einen Merksatz in Serie, dieses Muster wiederholt sich in mehreren Abschnitten; beim Vorlesen wirkt das wie eine Pointe, die man schon kennt."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Einstieg zieht hinein und die Leitfrage wird am Ende beantwortet, die Merksätze am Absatzende sind der einzige Schwachpunkt.",
+  "datum": "2026-12-31",
+  "stand": "66a93b8efa5a"
+}

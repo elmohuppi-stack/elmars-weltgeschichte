@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/arktis.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Rae, Dickens, Jane Franklin, Nansen und Henson tragen den Text durch Konflikte um Wissen und Glaubwürdigkeit; die Mittelkapitel werden an manchen Stellen etwas sachlicher, bleiben aber erzählt.",
+  "ton_zitat": "Die öffentliche Meinung folgte dem Schriftsteller eher als dem Arzt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Oktober 1854 konnte ganz England lesen, was die Helden des Eises angeblich zuletzt getan hatten.",
+    "grund": "Ein knapper Satz zeigt den Konflikt zwischen Admiralität, Zeugen und Öffentlichkeit und trägt die ganze Kapitelfolge um Rae und Dickens."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Ein großer Verband unter Edward Belcher ließ vier Fahrzeuge im Eis zurück.",
+      "problem": "Im Kapitel „Eine Witwe führt die Suche“ folgen Schiffe, Namen und Jahreszahlen in dichter Reihe (Belcher, McClure, Resolute, Investigator, Schreibtisch im Weißen Haus). Beim Vorlesen verliert man leicht den Faden, wer die Leitlinie der Suche ist."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Peary ließ in den folgenden Jahren alle drei großen Stücke auf sein Schiff schaffen, zuletzt 1897 den gewaltigen Block, der über dreißig Tonnen wiegt.",
+      "problem": "Im Kapitel über die Inughuit werden Meteoriten, Verkauf, Ausstellung und Begräbnisse in einem Absatz zusammengedrängt. Ein Gedanke pro Absatz würde die Stelle entlasten."
+    }
+  ],
+  "urteil": "Ja, eine stark erzählte, klar geordnete Geschichte mit eigener Deutung; die Länge und die dichten Namensketten in einigen Mittelkapiteln verlangen Ausdauer.",
+  "datum": "2026-12-31",
+  "stand": "556d30451841"
+}

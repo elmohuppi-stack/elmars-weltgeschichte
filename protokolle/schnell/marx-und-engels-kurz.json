@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/marx-und-engels-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Eröffnung im Londoner Druckhaus und die Soho-Zimmer tragen Szenen, die Abschnitte über den Mehrwert und die Diktatur bleiben erklärend; der Ton bleibt über den ganzen Text auf dieser Linie.",
+  "ton_zitat": "Dort lebte die Familie in zwei Zimmern in Soho, drei Kinder starben in diesen Jahren.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er saß im Lesesaal des Britischen Museums, Engels verdiente in Manchester das Geld und schickte es.",
+    "grund": "Zwei Männer und ein Geldweg werden in einem Satz zur Lebensbedingung: Man sieht, wie die Theorie aus einer Freundschaft und einer Fabrik entstand."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Marx ließ ihn 1872 aus der Internationale ausschließen.",
+      "problem": "„Die Internationale“ wird nie erklärt: weder als Arbeiterverband noch als Gegenstück zu Bakunins Anhängern. Wer den Namen nur als Lied kennt, verliert an dieser Stelle den Zusammenhang."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text erzählt die Entstehung von Marx' Lehre als Lebensgeschichte und fragt am Ende ehrlich, was eintraf; die fehlende Erklärung der Internationale ist die einzige spürbare Lücke.",
+  "datum": "2026-12-31",
+  "stand": "f2986c4d674e"
+}

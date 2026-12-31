@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/buddhismus-und-moderne.md",
+  "ton": 3,
+  "ton_grund": "Die Szenen am Anfang und die Porträts von Dharmapala, Ambedkar, Siwichai und Ghosananda erzählen, die Kapitel über Sri Lanka, Myanmar und die Mongolei laufen dagegen als Chronik mit vielen Jahreszahlen; der Ton bleibt deshalb über weite Strecken erklärend.",
+  "ton_zitat": "Im Mai 1995 erkannte der Dalai Lama einen sechsjährigen Jungen namens Gedhun Choekyi Nyima als Panchen Lama an, den zweithöchsten Würdenträger seiner Schule.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Dann wendet er sich an die Menge und führt selbst Hunderttausende in den neuen Glauben.",
+    "grund": "Der Einstieg zeigt einen konkreten Moment mit Menschen und Gesten, und die Leitfrage des Textes wird am Ende in der Nagpur-Szene wieder aufgenommen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "2019 begnadigte ihn der Präsident. 2024 und 2025 folgten zwei weitere Urteile wegen religiöser Hetze.",
+      "problem": "Im Abschnitt über Sri Lanka folgen Urteile, Haftstrafen, Begnadigungen und Gerichtsentscheidungen in dichter Reihe, fast ohne Atempause. Ohne Vorwissen verliert man bei den Daten schnell den Überblick, obwohl der Kern (der Mönch verliert seine Robe) klar bleibt."
+    },
+    {
+      "feld": "form",
+      "zitat": "Nach den Ermittlungen war er verärgert, weil Bandaranaike ihm erhoffte Geschäfte verweigert hatte.",
+      "problem": "Die Formulierung ist verschrieben: „ihm erhoffte Geschäfte“ ergibt keinen Sinn. Gemeint ist wohl, dass ihm erhoffte Geschäfte verweigert wurden. Die Stelle stolpert beim Lesen und beim Vorlesen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Andere sehen in ihm den Vater eines Nationalismus, der später schweres Unheil anrichtete. Beides hat Gründe.",
+      "problem": "Am Ende vieler Abschnitte steht ein kurzer Merksatz nach dem Muster „Beides hat Gründe“, „Mehr lässt sich heute nicht sagen“ oder „Diese Frage ist offen“. Das ist bei den Deutungsfragen sinnvoll, wiederholt sich aber so oft, dass es die Schlüsse einzelner Passagen abnutzt."
+    }
+  ],
+  "urteil": "Das Lesen lohnt sich: ein kenntnisreicher, abgewogener Text mit starkem Einstieg und Schluss, dessen Chronikpassagen zu dicht sind und dessen wiederkehrende Merksätze und ein verschriebener Satz die Wirkung etwas mindern.",
+  "datum": "2026-12-31",
+  "stand": "cd3fb3c517f0"
+}

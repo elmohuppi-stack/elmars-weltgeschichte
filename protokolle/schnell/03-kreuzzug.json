@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/soldaten/03-kreuzzug.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Joinville, Stephan von Blois und Richard Löwenherz tragen den Text, und die Fakten kommen dort, wo die Geschichte sie braucht; im letzten Drittel wird das Argument etwas abstrakter, der Erzählfaden bleibt aber erhalten.",
+  "ton_zitat": "Das ist eine erstaunliche Antwort aus dem Mund eines frommen Mannes.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Mann erinnert sich an eine Heilige, an eine Formel, aber sein Kopf nimmt nichts mehr auf.",
+    "grund": "Die Szene am Boot zeigt Todesangst aus dem Inneren, ohne Pathos, und lässt die Frage nach dem Glauben offen, ohne sie zu beantworten."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Hier ist kein Held und kein Märtyrer, nur ein Mann, der abgewogen hat.",
+      "problem": "Die Formel „kein X, nur Y“ kehrt in der Gefangenschaftsfolge mehrfach wieder und bringt jeweils eine kleine Pointe am Absatzende. Das macht den Ton an dieser Stelle gleichförmig, obwohl die Szenen selbst stark sind."
+    }
+  ],
+  "urteil": "Lohnenswert: Der Artikel erzählt die Kreuzzüge über Menschen wie Joinville und Stephan von Blois, mit klarer Leitfrage und einer ehrlichen Antwort; die wiederkehrenden Merksätze schwächen ihn nur leicht.",
+  "datum": "2026-12-31",
+  "stand": "69cd9e3feac2"
+}

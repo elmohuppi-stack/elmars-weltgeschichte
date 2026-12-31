@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/buddhismus-lehre.md",
+  "ton": 4,
+  "ton_grund": "Szenen aus den Lehrreden tragen den Text, und zwischen ihnen wird Begriff für Begriff erklärt; der Ton bleibt von Anfang bis Ende gleich, die Erklärung wird in den hinteren Teilen nur dichter.",
+  "ton_zitat": "Ein Lehrer nach dem anderen kam durch den Ort, jeder pries seine Lehre und verriss die anderen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Dann gibt er dem Alten einen Satz zum Üben: Mag mein Körper krank sein, mein Geist soll nicht krank sein.",
+    "grund": "Ein kleiner Auftritt mit einem Satz, den man behält, und darin steckt schon die ganze Grundfrage des Artikels."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "K. R. Norman schloss aus der Sprache der ersten Rede, dass das Wort „edel“ dort erst später eingefügt wurde.",
+      "problem": "Im Abschnitt „Eine Handvoll Blätter“ folgen Gelehrte mit Namen und Thesen dicht aufeinander (Norman, Schmithausen, Anderson, Bronkhorst, Drewes, Wynne). Man muss zurücklesen, um die Positionen auseinanderzuhalten. Eine Gruppierung nach Thesen oder ein Namen weniger würde den Abschnitt entlasten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Der Schöpferglaube erscheint als verständlicher Irrtum.",
+      "problem": "Ein Merksatz am Ende des Absatzes, wie er im Artikel mehrfach vorkommt (ähnlich „Das ist eine Ethik ohne Gesetzgeber im Himmel.“). Er fasst zusammen, was der Absatz schon gezeigt hat, und klingt nach Lehrbuch."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, anschaulicher Überblick, der sich mit Szenen und klaren Erklärungen durch eine schwierige Lehre führt; im Abschnitt über die Textüberlieferung wird es dicht.",
+  "datum": "2026-12-31",
+  "stand": "4afe867b6d11"
+}

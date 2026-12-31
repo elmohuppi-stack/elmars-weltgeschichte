@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/georg-forster.md",
+  "ton": 4,
+  "ton_grund": "Szenisch eröffnet am Strand von Tanna und mit Menschen, Orten und Konflikten erzählt; in den Kapiteln über Mainz und den Eid wird der Ton chronikartiger, mit Datum auf Datum.",
+  "ton_zitat": "Die Franzosen kamen nicht mit leeren Händen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er fragte, wer das Recht zum Töten gegeben hatte.",
+    "grund": "Die Szene am Strand von Tanna gibt dem ganzen Text eine klare Frage, zu der er immer wieder zurückkehrt, und die Leitfrage wird am Ende ausdrücklich eingelöst."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Am 17. März trat im Deutschhaus der Rheinisch-Deutsche Nationalkonvent zusammen, das erste Parlament dieser Art auf deutschem Boden.",
+      "problem": "Im Kapitel über den Eid folgen Datum auf Datum (14., 17., 18., 21., 23., 25. März) und dazu Zahlen wie 40 Gemeinden, 29, 126 Städte und 128 Abgeordnete. Man muss zurücklesen, um zu wissen, wer wann was tat, und die Wirkung auf die Leser bleibt flach."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Noch einmal zurück in den November 1773.",
+      "problem": "Die Kapitel springen zeitlich: Auf Tahiti folgt ein Rücksprung zu den Marquesas und zur Osterinsel, danach ein weiterer Rücksprung in den November 1773. Die Ordnung nach Orten wäre sinnvoll, aber der Leser verliert in diesen Kapiteln leicht den Faden."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Er war kein moderner Ethnologe. Er war ein Zweiundzwanzigjähriger",
+      "problem": "Der Satz Es war kein X, es war ein Y kehrt im Text mehrfach wieder, etwa bei der Begegnung in der Dusky Bay, und oft endet ein Absatz mit einem kurzen Merksatz. Das gibt dem Text Rhythmus, wird aber zur Masche, wenn es fast in jedem Kapitel vorkommt."
+    }
+  ],
+  "urteil": "Ja, der Text ist eine starke, gut erzählte Biografie mit einer klaren Leitfrage; die Schwächen liegen in den chronikartigen Mainzer Kapiteln und in den Zeitsprüngen der Südsee-Kapitel.",
+  "datum": "2026-12-31",
+  "stand": "71e98f38a31d"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/geld-macht/07-pfand-kurz.md",
+  "ton": 3,
+  "ton_grund": "Zusammenhänge werden erklärt und mit wenigen Szenen belegt, etwa Boyer in Port-au-Prince oder die Bauern am Nil; Spannung entsteht selten, nur in Einzelstellen.",
+  "ton_zitat": "Schmuggler boten das Zwei- bis Dreifache, und der Kampf gegen sie soll Tausende das Leben gekostet haben.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Präsident Boyer nimmt an. Er will ungestört handeln und fürchtet einen neuen Angriff.",
+    "grund": "Der Einstieg zeigt eine Entscheidung unter Druck und führt mit einer Frage zur Kernthese des Artikels; der Text trägt seine Fakten in Handlung."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Nach dem Boxeraufstand verlangten die Siegermächte 1901 eine Entschädigung von 450 Millionen Tael Silber",
+      "problem": "Die Währungseinheit Tael wird nirgends erklärt; ohne Vorwissen bleibt offen, wie groß die Summe ist."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Vor Venezuela erschienen 1902 britische und deutsche Kriegsschiffe, Italien schloss sich an.",
+      "problem": "Der Absatz über China, Venezuela, Honduras und Japan reiht in kurzer Folge Länder, Jahre und Ereignisse; man muss zurücklesen, um den Faden zu halten."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, klar gegliederter Kurztext mit starkem Einstieg, dessen mittlerer Teil durch die Länderreihe etwas gedrängt wirkt.",
+  "datum": "2026-12-31",
+  "stand": "63b30d4c3776"
+}

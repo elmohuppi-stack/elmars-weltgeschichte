@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/church-committee.md",
+  "ton": 4,
+  "ton_grund": "Der Text lebt von Szenen wie dem Einbruch in Media und dem Glas Cointreau und hält die Frage nach Kontrolle über den ganzen Verlauf; im Mittelteil über Briefe, Telegramme und Karteikarten und in den Zahlenreihen des Ausschusskapitels wird er eher berichtend.",
+  "ton_zitat": "Zwei Behörden teilten sich also ein Verfahren, das keine von beiden hätte anwenden dürfen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Olson trank ein Glas, ohne es zu wissen.",
+    "grund": "Ein knapper Satz macht aus einem Verwaltungsvorgang eine Tragödie, ohne dass der Text laut werden muss."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die CIA öffnete und fotografierte zwischen 1953 und 1973 fast 250.000 Briefe, vor allem Post aus dem und in das Ausland.",
+      "problem": "Der Abschnitt reiht Zahlen, Behörden, Programmnamen und Jahre in dichter Folge; man muss zurücklesen, um zu behalten, wer was getan hat. Ein Bild oder ein Beispiel je Behörde würde den Absatz tragen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer unterschreibt, kann später schlecht behaupten, er habe nichts geahnt.",
+      "problem": "Gleich mehrere Absätze schließen mit einem zugespitzten Merksatz (\"Freispruch war das allerdings nicht\", \"Die Wahrheit über die Droge erfuhr die Familie erst 1975\"). Das wiederholt sich so oft, dass es als Muster auffällt."
+    }
+  ],
+  "urteil": "Ein fesselnder Text mit starkem Einstieg und klarer Frage, dessen Mittelteil zu viele Zahlen auf einmal bringt und dessen Schlusssätze zu oft gleich klingen.",
+  "datum": "2026-12-31",
+  "stand": "9b06ea95c7b0"
+}

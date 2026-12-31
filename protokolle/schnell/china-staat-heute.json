@@ -1,8 +1,8 @@
 {
   "datei": "content/querschnitt/china-staat-heute.md",
   "ton": 3,
-  "ton_grund": "Der Text beginnt mit Szenen (Nagelhaus, Shekou, Dengs Reise), danach überwiegt die erklärende Entwicklung von Zusammenhängen mit Fakten und Vergleichen; der Ton bleibt bis zum Schluss erklärend.",
-  "ton_zitat": "Dennoch hat dieses System etwas, das man in Deutschland selten findet.",
+  "ton_grund": "Der Text erklärt Zusammenhänge im Lexikon-Ton, öffnet mit einer Szene und kehrt in den Abschnitten zu Städten, Kadern und Finanzen wiederholt zur Erklärung zurück; Szenen gibt es nur punktuell, zum Schluss nimmt die Lehre für Europa den Raum ein.",
+  "ton_zitat": "Die Debatte findet vorher statt, innerhalb der Verwaltung und der Partei.",
   "dichte": "passend",
   "verstaendlichkeit": "gut",
   "stil": "teils",
@@ -11,32 +11,22 @@
   "aufbau": "gut",
   "form": "gut",
   "staerke": {
-    "zitat": "Ein Nagel, den man nicht aus dem Brett bekommt.",
-    "grund": "Das Wort Nagelhaus wird im Bild erklärt, und der Einstieg mit einer Szene trägt den Text bis zur Leitfrage."
+    "zitat": "Die beiden Bilder führen zu derselben Frage, nur von zwei Seiten.",
+    "grund": "Das Bildpaar aus Chongqing und Berlin öffnet den Text mit einer klaren Frage, die der Artikel bis zum Schluss hält."
   },
   "befunde": [
     {
       "feld": "stil",
-      "zitat": "Interessant sind die Gründe, die sie nennt.",
-      "problem": "Ansage, die der Leser nicht braucht: Der nächste Satz zeigt das Interesse schon am Inhalt. Sie verzögert den Übergang zur Begründung der Schnellbahn."
-    },
-    {
-      "feld": "stil",
-      "zitat": "Hier liegt der erste große Teil der Erklärung.",
-      "problem": "Merksatz am Absatzende, der das Gesagte noch einmal zusammenfasst. Ähnlich bei „Wer schneller werden will, muss erst messen.“ Häufen sich solche Sätze, wirkt der Text belehrend."
-    },
-    {
-      "feld": "stil",
-      "zitat": "die Schulden der Gebietskörperschaften und dieser Gesellschaften",
-      "problem": "Bürokratendeutsch. Der Begriff steht direkt nach der Erklärung „Provinzen und Kommunen“ und wirkt deshalb nur wie ein Fachwort, das nichts Neues bringt."
+      "zitat": "Richtig ist in jedem Fall: Wer schnell baut, merkt seine Irrtümer erst, wenn der Beton steht.",
+      "problem": "Merksätze stehen am Ende vieler Absätze und wiederholen oft, was schon gesagt ist; das wirkt belehrend und macht den Text vorhersehbar."
     },
     {
       "feld": "deutung",
-      "zitat": "Für Europa bleibt eine unbequeme Lehre.",
-      "problem": "Eine Lehre für heute am Ende, obwohl der Text vorher abwägt, was sich übernehmen lässt und was nicht. Die Schlussfolgerung wirkt aufgesetzt, weil sie nach mehreren ähnlichen Lehren kommt."
+      "zitat": "Dass sie aber ohne lange Debatte über Standort und Kosten verkündet wird und sofort Geld fließt, ist typisch chinesisch.",
+      "problem": "Ein Pauschalurteil über das ganze Land, das aus einem einzelnen Beispiel gezogen wird und die Deutung einseitig macht."
     }
   ],
-  "urteil": "Lohnt sich das Lesen: ja, weil die Geschichte vom Nagelhaus bis zum Stuttgarter Bahnhof den Text trägt und die Erklärung nachvollziehbar bleibt; die Mahnungen am Ende und einige Merksätze schwächen ihn ein wenig.",
-  "datum": "2026-12-28",
-  "stand": "595102662685"
+  "urteil": "Lohnt sich das Lesen: ja, der Text erklärt ein schwieriges Thema klar und mit guten Beispielen; er hängt aber an der Lehre für Europa, die er einige Male vorwegnimmt.",
+  "datum": "2026-12-31",
+  "stand": "082cdad32e2d"
 }

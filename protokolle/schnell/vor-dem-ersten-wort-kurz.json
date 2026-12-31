@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/vor-dem-ersten-wort-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit einzelnen Szenen: Der Anfang und Stellen wie die Sprachschule erzählen, die übrigen Abschnitte erklären; der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Seine Äußerungen blieben kurz und folgten meist auf das, was der Lehrer gerade gezeigt hatte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Ein Affe hat den Satz nie gesagt. Er stammt aus einem Computer.",
+    "grund": "Die Eröffnung führt mit einem überraschenden Bild in das Thema, und der Text löst die Verwunderung gleich auf, ohne sie zu verspielen."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Lippen und Zunge in der richtigen Folge zu bewegen,, führte zum Gen FOXP2",
+      "problem": "Doppeltes Komma; beim Vorlesen eine kleine Stolperstelle, im Lesen nur ein Versehen. Ein Komma streichen."
+    }
+  ],
+  "urteil": "Ja, lohnt sich: Der Text erklärt den Forschungsstand verständlich, sagt offen, was gesichert und was offen ist, und hält seine Szenen kurz; das Doppelkomma ist die einzige Schwäche.",
+  "datum": "2026-12-31",
+  "stand": "7e4a40db08fd"
+}

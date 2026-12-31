@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/regieren-mit-maschinen.md",
+  "ton": 3,
+  "ton_grund": "Ein Brief als Szene eröffnet den Text, danach überwiegen Zusammenhänge und Einordnung; Menschen tragen die Mitte kaum, die Spannung bleibt gering, der Ton bleibt bis zum Schluss erklärend.",
+  "ton_zitat": "Wer die Maschine verantwortlich macht, lässt die Menschen davonkommen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Wer nachfragt, erfährt wenig.",
+    "grund": "Die Eröffnung macht mit wenigen Sätzen die Lage der Familien greifbar und führt in das Thema, bevor die Erklärung beginnt."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Beamte hatten den Auftrag, Betrug zu bekämpfen,.",
+      "problem": "Komma und Punkt hintereinander; der Satz wirkt unfertig und stört beim Lesen und Vorlesen."
+    },
+    {
+      "feld": "form",
+      "zitat": "Die Behörde nutzte Risikomodelle, die Anträge zur Prüfung auswählten, Im Risikomodell galt es als Warnzeichen",
+      "problem": "Vor „Im Risikomodell“ fehlt der Punkt; der Satz geht ohne Pause in den nächsten über, was den Absatz unruhig macht."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Was aus all dem für die Frage nach den Herrschenden folgt, zieht der letzte Teil zusammen.",
+      "problem": "Der Schlussabschnitt kündigt einen angeblich letzten Teil an, den es nicht gibt; der Schluss wirkt dadurch angehängt und verweist auf einen fehlenden Schritt."
+    }
+  ],
+  "urteil": "Ein lesenswerter, klar gegliederter Text mit einem starken Einstieg, dessen Mitte und Schluss sich vor allem durch die zwei Tippfehler und den ins Leere zeigenden Schlusssatz abnutzen.",
+  "datum": "2026-12-31",
+  "stand": "c3a735f4c397"
+}

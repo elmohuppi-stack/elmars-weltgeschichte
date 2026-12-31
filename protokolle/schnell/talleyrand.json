@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/talleyrand.md",
+  "ton": 4,
+  "ton_grund": "Ein Sterbebett öffnet den Text, danach tragen Talleyrand, seine Herzogin und die Machthaber den Text; die Kapitel über Geld und Länder werden nüchterner, bleiben aber erzählend.",
+  "ton_zitat": "Wenn es darauf ankommt, arbeitet der Außenminister Tag und Nacht.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Alle warten auf dieselbe Sache: zwei Schriftstücke und eine Unterschrift.",
+    "grund": "Die Sterbeszene öffnet den Text mit einer klaren Frage, und die Unterschrift kehrt am Ende als Bilanz zurück, ohne dass der Text sich wiederholt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Nach Austerlitz führt ihn Marschall Lannes über das Schlachtfeld.",
+      "problem": "Der Abschnitt über Ulm, Austerlitz, Pressburg, den Fürstentitel und den Rheinbund packt Feldzüge, Verträge und Namen in wenige Absätze. Man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Es ist aber auch die Erklärung eines Mannes, der sich Jahrzehnte später rechtfertigen muss.",
+      "problem": "Viele Absätze enden mit einem zugespitzten Merksatz nach demselben Muster („Das ist …“, „Es ist aber auch …“). Wiederholt, verliert der Schluss seine Wirkung und klingt nach Formel."
+    },
+    {
+      "feld": "form",
+      "zitat": "am 11. soll heimlicher die in der Kirche gefolgt sein",
+      "problem": "Tippfehler und fehlendes Wort: Statt „heimlicher“ müsste es „heimlich“ heißen, und der Satz hat kein klares Subjekt für die Trauung. Die Stelle stolpert beim Lesen und beim Vorlesen."
+    },
+    {
+      "feld": "form",
+      "zitat": "sobald sie dessen Interessen persönlichen geopfert hätten",
+      "problem": "Grammatikfehler: „dessen Interessen persönlichen“ ist falsch gebeugt; richtig wäre „dessen persönlichen Interessen“. Die Stelle ist im Wortlaut des Briefes an den Außenminister formuliert und sollte nachgebessert werden."
+    }
+  ],
+  "urteil": "Das Lesen lohnt sich: ein szenisch eröffnetes, gut erzähltes Porträt mit klarer Leitfrage; die Schwächen sind dichte Mittelteile und einige Formfehler, die sich leicht beheben lassen.",
+  "datum": "2026-12-31",
+  "stand": "0b427334e7bd"
+}

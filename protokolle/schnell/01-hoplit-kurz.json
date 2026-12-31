@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/soldaten/01-hoplit-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Text erzählt mit einzelnen Menschen und Szenen, von Archilochos über Aristodemos bis zu den Männern an der warmen Quelle; zur Mitte hin wird er sachlicher, bleibt aber im erzählenden Ton.",
+  "ton_zitat": "Männer erfroren sich die Zehen, andere blieben an einer warmen Quelle sitzen und wollten nicht mehr weiter.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Keiner wollte ihm auch nur Glut für den Herd geben oder ein Wort an ihn richten.",
+    "grund": "Die Verachtung gegen Aristodemos zeigt, wie die Gemeinschaft der Nachbarn ihre Mitglieder bestraft, ohne dass der Text es erklären muss."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wie viele kamen überhaupt heim?",
+      "problem": "Rhetorische Fragen stehen am Anfang vieler Abschnitte („Was hielt sie in der Reihe?“, „Wie hält man also stand?“). Sie kündigen jeweils eine Antwort an und werden zum wiederkehrenden Muster, das den Lesefluss bremst."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Sicher ist, dass der Gegner nah war.",
+      "problem": "Die Formel „Sicher ist“ und das Gegenstück „umstritten“ wiederholen sich im Text. Das Muster der vorsichtigen Einordnung wird so zur Routine statt zum Gedanken."
+    }
+  ],
+  "urteil": "Lohnt sich: eine dichte, anschauliche Kurzfassung mit starken Szenen, deren Wirkung an wenigen Stellen durch wiederkehrende Fragen und Einordnungsformeln abgeschwächt wird.",
+  "datum": "2026-12-31",
+  "stand": "fbdbea35f0a6"
+}

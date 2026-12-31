@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/britische-wissenschaft-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit einzelnen Szenen (Wright-Gemälde, Harrisons Probefahrt, Faraday im Labor), die Mitte ist aber dicht mit Namen und Ereignissen gefüllt und bleibt eher berichtend; der Ton ändert sich im Verlauf nicht wesentlich.",
+  "ton_zitat": "Frei war das Denken nicht überall: 1791 brannte in Birmingham das Haus des Chemikers und Predigers Joseph Priestley.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein weißer Vogel ringt in einer Glaskugel nach Luft.",
+    "grund": "Der Einstieg mit dem Gemälde holt sofort in die Szene und stellt die Frage des Textes, ohne Vorwissen vorauszusetzen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Abseits der Universitäten lehrten Akademien der protestantischen Außenseiter, und in Birmingham trafen sich Fabrikanten",
+      "problem": "Der Absatz um Harrison, die Kommission, Akademien, Birmingham, Schottland und Priestley springt in wenigen Sätzen durch Jahrzehnte und Orte; man muss mehrmals zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ein einzelner Grund genügt nicht.",
+      "problem": "Die Schlusskapitel setzen Ansagen und Merksätze in Serie („Ein einzelner Grund genügt nicht“, „Frauen durften zusehen und zuarbeiten, mitbestimmen nicht“); das wirkt wie eine Zusammenfassung statt wie eine Pointe."
+    }
+  ],
+  "urteil": "Lohnenswert: Der Text hat starke Szenen und klare Fragen, die Mitte ist aber dicht gepackt und das Schlusskapitel fasst nur zusammen.",
+  "datum": "2026-12-31",
+  "stand": "14e55d96ac22"
+}

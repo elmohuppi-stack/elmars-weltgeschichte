@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/grenzen-des-wachstums-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eine Anfangsszene mit dem Scheck, danach überwiegend erklärende Abschnitte, die das Argument Schritt für Schritt entwickeln; Spannung entsteht aus der Wette und dem Streit, nicht aus Figuren.",
+  "ton_zitat": "Im Zentrum stand das Gas jedoch nicht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Niemand hat diesen Kreis gewählt, und befehlen kann er nichts, aber er kann Fragen stellen.",
+    "grund": "Ein knapper, konkreter Satz, der den Club of Rome in einem Bild erklärt und zugleich seine Grenzen zeigt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Was ein oft zitierter Satz über den „gemeinsamen Feind“ wirklich besagt",
+      "problem": "Der Satz vom „gemeinsamen Feind“ wird nirgends im Text eingeführt oder erklärt; im Schlussabsatz taucht er nur als Verweis auf, ohne dass der Leser weiß, worum es geht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Nicht die Natur setze die engste Schranke, sondern die Verteilung.",
+      "problem": "Die Formel „nicht X, sondern Y“ und Merksätze am Ende mehrerer Absätze wiederholen sich; das Muster fällt auf, ist aber nicht aufdringlich."
+    }
+  ],
+  "urteil": "Lohnt sich: eine klare, gut gegliederte Längsschnitt-Kurzfassung mit einer packenden Eröffnung; der Schluss verweist mehr auf den langen Artikel, als er ihn selbst beantwortet.",
+  "datum": "2026-12-31",
+  "stand": "da657426ae07"
+}

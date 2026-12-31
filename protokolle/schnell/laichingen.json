@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/alltag/laichingen.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Gerichtsszene, danach überwiegen thematische Erklärkapitel mit einzelnen Szenen (Webstuhl, Sonntagsgericht); der Ton bleibt bis zum Schluss gleich.",
+  "ton_zitat": "Das Gewerbe wuchs im 18. Jahrhundert, ohne dass die meisten dadurch zu besitzlosen Lohnarbeitern wurden.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Im Januar 1757 sitzt in Laichingen ein Gericht über eine Ohrfeige.",
+    "grund": "Der Artikel beginnt mit einer konkreten Szene, an der sich Gewerbe, Familie und Kirchenzucht gleich zeigen; die Quellenlage wird dabei ehrlich benannt."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Geheiratet wurde meist mit Mitte zwanzig, Kinder kamen viele,",
+      "problem": "Der Satz steht fast gleich zweimal, im Kapitel über die Kinder und im Kapitel über Europa. Der Tagesfaden, der mit dem Morgen beginnt, verliert sich in der Mitte, und der Schluss fasst die Thesen nur noch zusammen."
+    },
+    {
+      "feld": "form",
+      "zitat": "Wie viel davon schon 1757 gekauft wurde, weiß ich nicht.",
+      "problem": "Die Ich-Form der Recherche (ich habe, mir vorliegt, weiß ich nicht) wirkt wie ein Rest aus einem Gespräch und passt nicht zu einem Text, der für Leser geschrieben ist."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "zahlten je ein halbes Pfund Heller.",
+      "problem": "Heller, Kreuzer, Gulden und der Heiligenpfleger werden nicht erklärt. Ohne Vorwissen bleibt die Höhe der Strafen unklar."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Man muss sich die Schreiber vorstellen, wie sie durch die Stube gehen.",
+      "problem": "Die Ansage „Man muss sich … vorstellen“ und die Merksätze am Ende von Abschnitten („Das Dorf war keine Gemeinschaft der Gleichen.“) kehren mehrfach wieder und bremsen den Lesefluss."
+    }
+  ],
+  "urteil": "Lohnend, mit einer starken Eröffnung und einer ungewöhnlichen Alltagsperspektive; der Mittelteil ist sachlich stark, doppelt sich aber und verliert den Tagesfaden.",
+  "datum": "2026-12-31",
+  "stand": "45178c596700"
+}

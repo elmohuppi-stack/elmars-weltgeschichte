@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/buergerraete-und-losverfahren-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg in Dublin ist szenisch, die Mitte erklärt Athen, Frankreich und Ostbelgien sachlich, und der Schluss wird wieder reflektierend; insgesamt eine Erklärung mit erzählerischen Inseln.",
+  "ton_zitat": "Am Ende sprach sich die Versammlung für eine weit größere Liberalisierung aus, als viele erwartet hatten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die 99 in Dublin haben Irland nicht regiert.",
+    "grund": "Der Schluss zieht eine klare, überraschende Linie aus dem Anfang und löst die Frage aus der Einleitung ein."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Was lässt sich also sagen?",
+      "problem": "Die Formel steht vor dem Fazit und wirkt wie eine Überleitung aus dem Schreibbaukasten; der Ton wird dadurch für einen Moment bürokratisch statt erzählend."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen, weil der Dublin-Einstieg neugierig macht und der Text die Frage nach Macht und Losverfahren sauber aufrollt; die Mitte bleibt etwas sachlicher als der Anfang.",
+  "datum": "2026-12-31",
+  "stand": "8e56d969277e"
+}

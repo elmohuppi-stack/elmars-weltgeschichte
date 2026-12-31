@@ -1,27 +1,27 @@
 {
   "datei": "content/querschnitt/kaste-und-gesellschaft.md",
   "ton": 4,
-  "ton_grund": "Mahad und Ambedkar tragen den Text mit Menschen und Konflikten; im Abschnitt „Gleichheit auf dem Papier“ wird er für einige Absätze sachlicher, bleibt aber bei Erklärung mit Substanz.",
-  "ton_zitat": "Ambedkar wollte für sie eigene politische Vertretung.",
+  "ton_grund": "Der Einstieg am Teich von Mahad und die Ambedkar-Abschnitte erzählen mit Menschen und Konflikten, die Mitte mit Vier Ständen, Gesetzbuch und Genetik bleibt eher Erklärung, und der Schluss greift die Szene wieder auf.",
+  "ton_zitat": "Er organisierte, gab Zeitungen heraus, führte den Zug zum Teich von Mahad und verbrannte öffentlich das Buch des Manu.",
   "dichte": "passend",
   "verstaendlichkeit": "gut",
-  "stil": "gut",
-  "inhalt": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
   "deutung": "gut",
   "aufbau": "gut",
   "form": "gut",
   "staerke": {
-    "zitat": "Er beugte sich hinunter, schöpfte Wasser mit der Hand und trank.",
-    "grund": "Die Szene am Teich von Mahad steht gleich am Anfang, konkret und ohne Ausschmückung, und verbindet sich mit der Leitfrage nach der Ordnung."
+    "zitat": "Ein Schluck Wasser, für die meisten Menschen der Welt nichts, war dort eine Revolution.",
+    "grund": "Der Schlussabsatz nimmt die Szene vom Anfang auf und macht aus einem Schluck Wasser das Thema des ganzen Artikels, ohne eine Lehre anzuhängen."
   },
   "befunde": [
     {
-      "feld": "inhalt",
-      "zitat": "das Gesetzbuch des Manu, entstanden etwa um die Zeitenwende",
-      "problem": "Die Stationen-Angabe steht auf jahr: -200 (rund 200 v. Chr.), der Text im Abschnitt „Das Buch der Regeln“ datiert auf die Zeitenwende. Ein Leser sieht hier zwei verschiedene Jahrhunderte. Die Datierung im Text ist das Ungefähre; die Zahl im Kopf sollte dazu passen."
+      "feld": "stil",
+      "zitat": "Es gibt also nicht die eine indische Frau.",
+      "problem": "Die Formel „Es gibt also nicht die eine …“ und das Muster „nicht … sondern“ kehren in mehreren Abschnitten wieder; ein Satz wie „Die Leiter blieb dabei stehen.“ wirkt als Merksatz am Absatzende. Das bremst den Fluss, weil der Leser merkt, wann ein Absatz schließen will."
     }
   ],
-  "urteil": "Ein dichter, gut geschriebener Längsschnitt, der mit Mahad einsetzt und die Ordnung ohne Pauschalurteil erklärt; der Leser folgt ihm gern bis zum Schluss, nur die Manu-Datierung im Kopf passt nicht zum Text.",
-  "datum": "2026-12-28",
-  "stand": "df32f75e9897"
+  "urteil": "Lohnt sich das Lesen: ja, der Text erzählt von Mahad und Ambedkar lebendig und führt dann klar durch Stände, Kolonialzeit und Gegenwart; die Mitte ist gelegentlich nur Erklärung, und einige Wendungen wiederholen sich.",
+  "datum": "2026-12-31",
+  "stand": "b6850b1fc313"
 }

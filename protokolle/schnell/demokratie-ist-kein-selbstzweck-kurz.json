@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/demokratie-ist-kein-selbstzweck-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein Meinungsartikel, der mit zwei Szenen (Wilhelmshaven, Fukuyama) beginnt und danach argumentierend Zusammenhänge entwickelt; der Ton bleibt sachlich und wird nicht spannend, erzählt aber verständlich und mit konkreten Bildern.",
+  "ton_zitat": "Zu viele Stellen können Nein sagen, gut organisierte Gruppen verteidigen ihren Anteil, und Lasten wandern zu den Jüngeren.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine Diktatur ist eine Wette darauf, wer gerade oben sitzt.",
+    "grund": "Ein knapper Satz macht ein abstraktes Argument sofort anschaulich und trägt den Gedanken, dass Autokratien auf Glück beruhen."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Was aus dem Vorschlag wird, Stimmen nach Wissen zu gewichten, steht unter",
+      "problem": "Der Vorschlag, Stimmen nach Wissen zu gewichten, wird im Kurztext nie eingeführt; der Verweis auf ihn hängt in der Luft. Ein Satz zur Erklärung würde genügen."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, klar argumentierender Meinungsartikel mit einer starken Mitte; lohnt sich, weil er eine Frage wirklich durchdenkt, nur der Verweis auf einen nicht eingeführten Vorschlag stört.",
+  "datum": "2026-12-31",
+  "stand": "508e4e359e77"
+}

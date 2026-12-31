@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/chemnitz.md",
+  "ton": 4,
+  "ton_grund": "Paul Göhre trägt den Text als Hauptfigur, und die Halle, die Kneipe und der Zahltag sind anschaulich; in der Mitte kippen einige Abschnitte in Erklärung und Zahlen, das Ende kehrt zur Erzählung zurück.",
+  "ton_zitat": "Was die Männer wollten, war nach Göhres Gesprächen nicht der Umsturz.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Punkt zwölf Uhr gellen die Pfeifen.",
+    "grund": "Ein hörbarer Einstieg in die Fabrikwelt, danach führt ein Mensch von außen hinein, und der Text sagt von Anfang an, wessen Blick er ist."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "gute Dreher im Akkord bis 30, wenige noch mehr.",
+      "problem": "Akkord wird nicht erklärt; ohne Vorwissen bleibt offen, dass es um Stücklohn geht."
+    }
+  ],
+  "urteil": "Lesenswert, weil Göhre als Figur trägt und der Text seine Quelle ehrlich einordnet; die Schwächen sind klein und punktuell.",
+  "datum": "2026-12-31",
+  "stand": "8424a3d5d869"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/cia-in-afghanistan-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Eröffnungsszene am Flughafen von Dschalalabad und die Frage nach dem Gewinn tragen den Anfang; die Mitte wird über weite Strecken berichtend und verwandelt sich im Schluss wieder in Einordnung, ohne dass die Spannung ganz verloren geht.",
+  "ton_zitat": "Pakistan hatte eigene Gründe. Es wollte in Kabul eine Regierung, die ihm an der alten Grenze keinen Ärger machte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Rakete darin heißt Stinger, kommt aus den USA und folgt der Wärme eines Triebwerks.",
+    "grund": "Die Szene mit dem Kämpfer und der Rakete bringt Thema, Waffe und Folgen in einem Bild zusammen und zieht die Leser sofort in den Text."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Rakete von Dschalalabad traf ihr Ziel.",
+      "problem": "Mehrere Abschnitte enden mit einem kurzen Merksatz, der das Gesagte noch einmal zuspitzt, etwa dieser Schlusssatz. Beim Vorlesen wirkt das wie ein Stempel unter jedem Absatz und nimmt dem Schluss etwas von seiner Wucht."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text verbindet eine starke Eröffnung mit einer klaren Frage nach dem Preis des Sieges und hält die Fakten dort, wo sie die Geschichte tragen; der Stil wird am Ende etwas formelhaft.",
+  "datum": "2026-12-31",
+  "stand": "8d51942189fe"
+}

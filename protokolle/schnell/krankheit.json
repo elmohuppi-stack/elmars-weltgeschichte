@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/krankheit.md",
+  "ton": 3,
+  "ton_grund": "Der szenische Einstieg mit Fieber, Mutter und Tee trägt nur den Anfang; danach überwiegt die Erklärung von Heilgott, Säften, Spital und Impfen, und die Menschen aus der Eingangsszene kehren nicht zurück.",
+  "ton_zitat": "Im Mittelalter trugen Klöster, Stifter und Städte sie.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Fieber in der Nacht. Die Mutter legt kalte Tücher auf, die Großmutter kennt einen Tee, die Nachbarin schwört auf ein Gebet.",
+    "grund": "Der Einstieg holt die Leser mit einer konkreten Szene ins Thema, und die Schlusssätze über Versicherung und Bezahlung nehmen die Frage aus der Arbeitsthese wieder auf."
+  },
+  "befunde": [
+    {
+      "feld": "ton",
+      "zitat": "Im Mittelalter trugen Klöster, Stifter und Städte sie.",
+      "problem": "Der Mittelteil ist sachlich erklärend und hat wenige Menschen, an denen sich die Spannung festmachen ließe. Der Text bleibt damit unter der Zielstufe 4, obwohl die Geschichte gut erzählbar wäre."
+    }
+  ],
+  "urteil": "Lesenswert, mit klarem Einstieg und Schluss; der Mittelteil liest sich stärker als Erklärung denn als Erzählung.",
+  "datum": "2026-12-31",
+  "stand": "34ad25a685e3"
+}

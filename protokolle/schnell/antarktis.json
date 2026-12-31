@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/antarktis.md",
+  "ton": 4,
+  "ton_grund": "Der Text erzählt über weite Strecken szenisch und mit Menschen im Zentrum, Fakten kommen dort, wo die Geschichte sie braucht; im letzten Drittel wird er einordnender, bleibt aber bei der Erzählung.",
+  "ton_zitat": "Am 14. Dezember 1911 um drei Uhr nachmittags riefen die Schlittenlenker Halt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Man findet ihn nur durch Messen der Sonne, und diese Messungen können täuschen.",
+    "grund": "Der Text macht aus einem scheinbar simplen Punkt auf der Karte ein Problem aus Messung und Zweifel und hält so die Spannung aus Sachlichkeit und Ungewissheit."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Am 18. Januar fanden sie ein kleines Zelt, gestützt von einer einzigen Bambusstange.",
+      "problem": "Der Einstieg setzt den Fund des Zeltes auf den 16. bis 17. Januar, die Stationen nennen den 17. Januar, der Fließtext hier den 18. Januar. Die Daten sollten einheitlich sein."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Achtzehn zogen mit drei Schlitten weiter.",
+      "problem": "Die Zahlen gehen nicht auf: Am Start waren 52 Hunde, 24 wurden geschlachtet, dann blieben 28, nicht 18. Der Text erklärt nicht, wo die übrigen Hunde geblieben sind."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Heldentum erklärt wenig davon.",
+      "problem": "Am Ende vieler Abschnitte steht ein Merksatz, der die Aussage zusammenfasst. Das wirkt wie ein Muster, und einige dieser Sätze verlieren dadurch an Gewicht."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Am 10. November 1912 brach Mawson mit dem britischen Leutnant Belgrave Ninnis und dem Schweizer Bergsteiger Xavier Mertz nach Osten auf.",
+      "problem": "Im Abschnitt über Australien und Mawson folgen viele Namen, Gruppen und Daten dicht hintereinander, so dass man zurücklesen muss, wer wo steht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, es ist ein gut erzählter Bericht mit starken Szenen und klarer Deutung, getrübt durch wenige Zahlen und Daten, die nicht zusammenpassen.",
+  "datum": "2026-12-31",
+  "stand": "7679e5a24ece"
+}

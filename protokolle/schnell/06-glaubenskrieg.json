@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/habsburg/06-glaubenskrieg.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit einer Szene am Fenster und hält Menschen und Konflikte bis zum Ende; in den Abschnitten zu Erbfolge und Westfälischem Frieden wird er stellenweise erklärender, ohne zu kippen.",
+  "ton_zitat": "Rudolf ließ Akten liegen und Gesandte monatelang warten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Am Vormittag des 23. Mai 1618 steigen in Prag bewaffnete Herren zur Burg hinauf.",
+    "grund": "Der Einstieg setzt eine konkrete Szene mit Datum, Ort und Akteuren, und der Leser will wissen, was als Nächstes passiert."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Rechnung dafür lag bei den Ständen, schriftlich und mit Siegel.",
+      "problem": "Diese Art Merksatz schließt fast jeden Abschnitt mit einer Pointe ab; in Serie wirkt das eingeübt und nimmt dem Text etwas von seiner Spannung."
+    },
+    {
+      "feld": "form",
+      "zitat": "Westfälische Frieden",
+      "problem": "Als Abschnittsname in Fragen und Stationen stimmt das nicht: die Überschrift lautet „Der Westfälische Frieden, von Wien aus gesehen“, und die grammatische Form ist falsch (Westfälischer Friede)."
+    }
+  ],
+  "urteil": "Ein gut erzählter, lesenswerter Artikel mit starkem Einstieg und klarer Deutungsfrage; die Merksatz-Pointen und ein fehlerhafter Abschnittsname in den Metadaten sind die sichtbaren Schwächen.",
+  "datum": "2026-12-31",
+  "stand": "097e29e28b6f"
+}

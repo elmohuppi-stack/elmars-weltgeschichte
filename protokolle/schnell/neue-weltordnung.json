@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/neue-weltordnung.md",
+  "ton": 3,
+  "ton_grund": "Die Erklärung dominiert: Der Einstieg im Hotel in Oosterbeek ist szenisch, danach werden Zusammenhänge sachlich entwickelt, und die Mitte bleibt ohne Spannung, aber mit klarer Frage.",
+  "ton_zitat": "Die Erzählung braucht eine Hand hinter allen Ereignissen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Das ist Macht, auch wenn sie nicht geheim kommandiert.",
+    "grund": "Der Artikel trennt sauber zwischen Einfluss, der belegt ist, und einem geheimen Kommando, das nicht belegt ist, und zieht daraus einen klaren Schluss."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das ist keine Randnotiz: Aus einem Deutungsmuster wurde Gewalt.",
+      "problem": "Die Formel „Das ist keine Randnotiz“ wird mehrfach als Ansage gebraucht und wirkt beim Vorlesen wie ein Merksatz am Absatzende; einige Absätze enden so, ohne dass ein neuer Gedanke folgt."
+    }
+  ],
+  "urteil": "Ein sorgfältig gebauter, ruhig erzählter Längsschnitt, der lohnt, weil er Einfluss und Verschwörungserzählung klar auseinanderhält; die Stilmuster am Absatzende fallen beim Vorlesen auf.",
+  "datum": "2026-12-31",
+  "stand": "0655d04bd608"
+}

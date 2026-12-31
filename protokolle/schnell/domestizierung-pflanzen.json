@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/domestizierung-pflanzen.md",
+  "ton": 3,
+  "ton_grund": "Starke Szenen am Anfang (Harlan am Hang, die Müllerin am Euphrat, der Mais-Kolben) und ein gut erklärter Zusammenhang, doch die Mitte mit den Forscherstreiten und den vielen Fundorten wird eher berichtend erklärt.",
+  "ton_zitat": "Die Verwandlung war damit längst nicht abgeschlossen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Gärtnerin kennt jede Pflanze einzeln, und was ihr gefällt, vermehrt sie gleich am nächsten Tag.",
+    "grund": "Eine konkrete Figur und ein klarer Gegensatz zwischen Getreidefeld und Garten machen einen Gedanken anschaulich, ohne Fakten zu verlieren."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wer davon den Nutzen hatte, war eine Frage der Macht, nicht der Botanik.",
+      "problem": "Die Formel „nicht X, sondern Y“ steht am Ende eines Absatzes wie ein Merksatz und klingt nach Zusammenfassung. Der Abschnitt über die Zahlungen und Gewinne wird dadurch etwas glatter, als er sein müsste."
+    }
+  ],
+  "urteil": "Ja, ein dichter und gut erklärter Längsschnitt; die Mitte mit den Forscherstreiten liest sich trockener als die Szenen am Anfang.",
+  "datum": "2026-12-31",
+  "stand": "dce7348c92cc"
+}

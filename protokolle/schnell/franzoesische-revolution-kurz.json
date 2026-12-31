@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/franzoesische-revolution-kurz.md",
+  "ton": 4,
+  "ton_grund": "Jeder Abschnitt trägt eine Szene oder einen Menschen, etwa die Kutsche von Varennes oder der Regentag auf dem Marsfeld, und der Text bleibt bis zum Schluss bei der Frage nach der Ruhe; die Zusammenhänge der Schuldenkrise und des Terrors werden nur knapp erklärt und bleiben dadurch leichter als reine Erzählung.",
+  "ton_zitat": "Im Juni 1791 rollte eine schwere Kutsche nachts aus Paris.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Es goss in Strömen, und trotzdem ging niemand nach Hause.",
+    "grund": "Der Einstieg setzt mit einem konkreten Bild und einem Rätsel ein, das den Leser sofort in die Geschichte zieht, und die Frage am Ende des Einstiegs gibt dem Text ein Ziel."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Antwort auf unsere Frage liegt weniger in einem einzelnen Unglück als in einer Lücke.",
+      "problem": "Die Formel „weniger … als“ mit der Ansage „Die Antwort auf unsere Frage“ kündigt die Deutung an, statt sie zu zeigen; am Schluss klingt das wie ein Merksatz, den der Text vorher nicht vorbereitet hat."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, weil der Text mit Menschen und Szenen trägt und seine Frage bis zum Ende hält; die Schwäche ist nur die Schlussformel.",
+  "datum": "2026-12-31",
+  "stand": "3dc3972c28c1"
+}

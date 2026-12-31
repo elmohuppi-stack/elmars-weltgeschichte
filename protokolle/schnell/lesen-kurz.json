@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/alltag/lesen-kurz.md",
+  "ton": 2,
+  "ton_grund": "Nach einer Eröffnungsszene folgt ein Lexikonton: Jahreszahlen und Ereignisse reihen sich aneinander, Menschen kommen kaum vor.",
+  "ton_zitat": "Um 1440 entwickelte Gutenberg den Druck mit beweglichen Lettern in Europa.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Kind fährt mit dem Finger unter den Buchstaben entlang.",
+    "grund": "Der Einstieg holt die Leserin mit einem alltäglichen Bild in die Frage hinein, wie selbstverständlich Lesen heute ist."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1592 führte Pfalz-Zweibrücken eine Schulpflicht für Mädchen und Jungen ein, Österreich folgte 1774, ganz Deutschland mit der Verfassung von 1919.",
+      "problem": "Der Absatz zur Schulpflicht reiht Orte und Jahreszahlen in dichter Folge; man muss zurücklesen, um den Faden zu behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "die Koranschulen oder die japanischen Terakoya",
+      "problem": "Terakoya und Koranschulen werden nicht erklärt; ohne Vorwissen bleibt offen, was diese Schulen waren."
+    },
+    {
+      "feld": "ton",
+      "zitat": "Um 1440 entwickelte Gutenberg den Druck mit beweglichen Lettern in Europa.",
+      "problem": "Der Mittelteil folgt einem Lexikonton mit Datum auf Datum; Menschen und Orte treten zurück, der Text wird zur Chronik."
+    }
+  ],
+  "urteil": "Ein knapper, sauberer Überblick mit gutem Einstieg; der Schulabschnitt ist zu gedrängt und zwei Begriffe bleiben unerklärt.",
+  "datum": "2026-12-31",
+  "stand": "eebd20971741"
+}

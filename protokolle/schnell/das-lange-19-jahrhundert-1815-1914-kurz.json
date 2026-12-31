@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/das-lange-19-jahrhundert-1815-1914-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene in der Kutsche und einem Gegenbild, danach überwiegt die Erklärung in kurzen Abschnitten; die Spannung bleibt im Mittelteil meist aus.",
+  "ton_zitat": "Zuerst in Großbritannien, dann auf dem Festland verwandelte die Industrie das Leben.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer damals von Wien nach Paris reiste, saß tagelang in der Kutsche, und die meisten Menschen lebten als Bauern kaum anders als ihre Großeltern.",
+    "grund": "Die Eröffnung setzt ein anschauliches Gegenbild aus Verkehr und Alltag, das den Umbruch des Jahrhunderts sofort greifbar macht."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Nach 1871 entstanden zwei Bündnisblöcke.",
+      "problem": "Die Bündnisse werden weder benannt noch in ihrer Zusammensetzung erklärt. Ohne Vorwissen bleibt offen, wer mit wem verbunden war, obwohl der Abschnitt darauf den Weg in den Krieg aufbaut."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Die Verantwortlichen hätten anders handeln können.",
+      "problem": "Der Schluss stellt eine Schuldfrage, ohne zu sagen, wer gemeint ist und welche Entscheidungen gemeint sind. Die Frage wird aufgeworfen, aber nicht entfaltet."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die meisten Revolutionen wurden niedergeschlagen. Ihre Fragen aber blieben auf dem Tisch.",
+      "problem": "Der Merksatz mit „aber“ am Absatzende kehrt in mehreren Abschnitten ähnlich wieder und setzt jeweils eine Pointe, die der Leser schon ahnt. Das bremst den Lesefluss."
+    }
+  ],
+  "urteil": "Lohnt sich als Überblick mit guter Eröffnung; im Mittelteil fehlen Namen und Erklärungen, und der Schluss bleibt bei einer Frage stehen.",
+  "datum": "2026-12-31",
+  "stand": "945ebe70defd"
+}

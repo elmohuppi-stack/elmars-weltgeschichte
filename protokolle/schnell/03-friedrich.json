@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/habsburg/03-friedrich.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Konflikte und Schicksale tragen den Text vom Belagerungsbeginn bis zum Tod in Linz; im hinteren Teil wird er etwas referierender, bleibt aber durch die Gegnerschicksale spannend.",
+  "ton_zitat": "Am 1. Juni 1485 ergibt sich Wien und bittet, seine Vorrechte behalten zu dürfen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Schlimmer als die Kugeln ist der Hunger.",
+    "grund": "Ein konkretes Bild aus der Belagerung verbindet Fakten und Menschen und führt sofort in die Lage des Kaisers hinein."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Ebenfalls 1490 gelingt es, den verschwenderischen Vetter Siegmund in Tirol zum Verzicht zu bewegen.",
+      "problem": "Ein Absatz muss Matthias' Tod, Maximilians Rückgewinn Wiens, Tirol und den Vertrag von Pressburg zugleich tragen. Beim Vorlesen verliert man leicht den Faden; das Ende des Absatzes könnte man für sich lassen oder auf zwei Absätze verteilen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Auch dieses Werk brauchte Jahrzehnte und überlebte seinen Meister.",
+      "problem": "Der Merksatz am Schluss des Grabmal-Absatzes gehört zu einem Muster, das sich durch den Text zieht (etwa „Er war nur noch da, als sie es nicht mehr waren.“). Die Wirkung ist pointiert, wird aber durch die Häufung vorhersehbar."
+    },
+    {
+      "feld": "form",
+      "zitat": "Im Winter zu 1452 zieht Friedrich nach Süden.",
+      "problem": "Die Zeitangabe „Im Winter zu 1452“ ist ungewöhnlich formuliert und ließe sich eindeutig als Winter 1451/52 schreiben."
+    }
+  ],
+  "urteil": "Ja, ein gut erzählter und substanzreicher Artikel, dessen Thesen am Ende aufgehen; die Dichte im Matthias-Abschnitt und die Häufung von Merksätzen bremsen ihn leicht.",
+  "datum": "2026-12-31",
+  "stand": "dfed47a237f9"
+}

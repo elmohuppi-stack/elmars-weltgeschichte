@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/habsburg/01-graf.md",
+  "ton": 4,
+  "ton_grund": "Ein Mann, eine Fehde, eine Wahl und Schlachten tragen den Text; die Fakten kommen dort, wo die Geschichte sie braucht, nur der letzte Abschnitt wird etwas erklärender.",
+  "ton_zitat": "Dem König, rund sechzig Jahre alt, wurde das Pferd niedergestochen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Dann kam der Schachzug, der den Tag entschied.",
+    "grund": "Der Text baut auf die Schlacht hin, und ein Satz setzt den Wendepunkt, bevor die Einzelheiten kommen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das klingt nach einer Nebensache. Es wird sich als folgenreich erweisen, denn nur ein Kaiser hätte leicht durchsetzen können",
+      "problem": "Vorausdeutungen und Merksätze wie „Es wird sich als folgenreich erweisen“ oder „Ein Punkt für die Krone“ kehren in mehreren Abschnitten wieder. Das Muster bremst den Lesefluss, obwohl die Sätze inhaltlich tragen."
+    }
+  ],
+  "urteil": "Lohnt sich: eine gut erzählte Dynastiegeschichte mit Schlachten, Anekdoten und klaren Gegnern, deren Stil am Ende etwas zu oft Merksätze setzt.",
+  "datum": "2026-12-31",
+  "stand": "70f46b3d1413"
+}

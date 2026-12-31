@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/amerika-1776.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Boston King, Dunmore und Harry Washington tragen den Text, Fakten kommen dort, wo die Geschichte sie braucht; der Ton bleibt über die ganze Länge gleich, nur die Mitte ist sachlicher.",
+  "ton_zitat": "Die Menge war nützlich, solange sie gegen London zog.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Jeder erhielt vom britischen Kommandanten einen Schein, der die Freiheit bestätigte.",
+    "grund": "Ein kleiner, konkreter Moment macht die große Frage des Artikels anschaulich, ohne sie zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Freiheit hatten sie gewonnen, Gleichheit noch nicht.",
+      "problem": "Merksatz am Ende eines Abschnitts, der in diesem Artikel mehrfach wiederkehrt; wirkt wie eine Formel, die den Absatz schließt, statt ihn weiterzuführen."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Ein junger Mann, der in New Jersey aus der Sklaverei bei einem Quäker geflohen war, führte als",
+      "problem": "Im Abschnitt „Freiheit bei den Briten“ folgen Dunmore, Harry Washington, Clinton, Tye, Mount Vernon und Nova Scotia dicht aufeinander; Namen und Orte müssen schnell behalten werden."
+    }
+  ],
+  "urteil": "Lohnt sich: ein stark erzählter Artikel mit klarer Leitfrage und einem guten Schluss; die Mitte mit den vielen Namen und die wiederkehrenden Merksätze bremsen etwas.",
+  "datum": "2026-12-31",
+  "stand": "3809da1fd555"
+}

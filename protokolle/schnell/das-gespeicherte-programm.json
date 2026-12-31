@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/das-gespeicherte-programm.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Anekdoten tragen den Text, und die Fakten kommen dort, wo die Geschichte sie braucht; die Kapitel zur Lochkarte und zum Ostblock werden sachlicher, bleiben aber erzählend, und der Schluss greift die Wahlnacht wieder auf.",
+  "ton_zitat": "Man kannte sie vorher. Darum ging es auch nicht.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sie sahen eine Attrappe, einen verlegenen Reporter und ein Gerät, das offenbar klüger war als seine Besitzer.",
+    "grund": "Die Wahlnacht öffnet den Text mit einer konkreten Szene und einem Missverständnis, das der Schluss am Ende wieder aufnimmt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Kiew entwickelte Kateryna Juschtschenko schon Mitte der fünfziger Jahre eine Programmiersprache, die das Arbeiten mit Speicheradressen erleichterte, vor FORTRAN.",
+      "problem": "Im Abschnitt „Kiew, Moskau, Dresden“ folgen in wenigen Absätzen Lebedew, MESM, BESM, Juschtschenko, Gluschkow, OGAS und der EC 1040 in dichter Reihe mit Jahreszahlen. Man muss zurücklesen, um die Linie zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Man könnte sagen: IBM verkaufte eine Gewohnheit.",
+      "problem": "Mehrere Kapitel enden mit einem Merksatz, der die Pointe noch einmal ausspricht („Bis dahin hatten alle geglaubt, das Schwierige sei die Maschine.“, „Die Zukunft des Computers lag hier und nicht bei den Geschossen.“). Das Muster wiederholt sich und nimmt einzelnen Schlüssen die Wirkung."
+    }
+  ],
+  "urteil": "Das Lesen lohnt sich: eine gut erzählte Geschichte mit starker Wahlnacht und Schluss, deren dichte Ostblock-Passagen und wiederkehrende Merksätze sie etwas bremsen.",
+  "datum": "2026-12-31",
+  "stand": "93755b22bd01"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/wer-soll-herrschen.md",
+  "ton": 4,
+  "ton_grund": "Szenen aus Athen, Persien, Platons Schiff und Mengzis Hof tragen den Text mit Menschen und Konflikten; im letzten Drittel (Was das Loswerden nicht kann, Fünf Fragen) wird stärker erklärt, die Erzählung bleibt aber erkennbar.",
+  "ton_zitat": "Ein Schiff. Der Eigner ist größer und stärker als alle an Bord, aber etwas schwerhörig, sieht schlecht und versteht von der Seefahrt wenig.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Hier herrschte nicht ein Tyrann, sondern das Volk selbst.",
+    "grund": "Der Einstieg mit dem Prozess gegen die Feldherren der Arginusen zieht hinein und legt die Leitfrage an einem konkreten Fall fest; der Schluss kehrt zu derselben Szene zurück und bindet den Bogen zusammen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Antwort ist schwerer, als man denkt.",
+      "problem": "Mehrere Abschnitte enden mit einem Merksatz nach dem gleichen Muster (Ansage oder Zuspitzung wie „Das klingt wie eine Bestätigung Poppers durch die Hintertür“). Wiederholt gelesen, fällt das Muster auf und nimmt dem Schluss des Absatzes etwas von seiner Wirkung."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine gut erzählte Reise von Athen bis zu Popper mit klarer Frage und nachvollziehbarer Deutung; der Stil wird am Ende der Abschnitte etwas formelhaft.",
+  "datum": "2026-12-31",
+  "stand": "f6a5a3488985"
+}

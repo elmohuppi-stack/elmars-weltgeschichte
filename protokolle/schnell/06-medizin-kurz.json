@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/tod/06-medizin-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene aus Kopenhagen, danach überwiegen Erklärung und Zusammenhänge; Spannung entsteht nur gelegentlich, etwa beim Blick auf die Organspende.",
+  "ton_zitat": "Wann jemand tot ist, schien lange klar: kein Atem, kein Herzschlag.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sie brachte auch etwas Neues hervor: Menschen, die atmen, weil eine Maschine atmet, und deren Gehirn nie wieder arbeiten wird.",
+    "grund": "Der Einstieg führt aus einer konkreten Szene zu einer offenen Frage, die den ganzen Text trägt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Was davor geschehen soll, kann nur vorher besprochen werden.",
+      "problem": "Der Merksatz am Ende des Kapitels wiederholt, was der Absatz schon gesagt hat, und wirkt wie eine Lehre, die der Text nicht braucht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Jemand will nicht allein sein. Jemand will wissen, wer den Hund nimmt.",
+      "problem": "Die gleich gebaute Parallele ist wirkungsvoll, wird aber mit ähnlichen kurzen Sätzen wiederholt; bei der dritten Wiederkehr dieses Musters fällt es auf."
+    }
+  ],
+  "urteil": "Ein lesenswerter Kurztext mit klarer Frage und guter Gliederung, der in den Kapiteln eher erklärt als erzählt; er lohnt sich, weil der Stoff trägt.",
+  "datum": "2026-12-31",
+  "stand": "e1da3717ae87"
+}

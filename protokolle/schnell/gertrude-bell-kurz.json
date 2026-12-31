@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/gertrude-bell-kurz.md",
+  "ton": 4,
+  "ton_grund": "Die Szene in Bagdad 1921 und die Zelte und Festungen von Ha'il tragen den Text, die Abschnitte über Politik und Aufstand bleiben im Erzählton mit Fakten, nur das Schlusskapitel wird etwas reflektierender, ohne den Faden zu verlieren.",
+  "ton_zitat": "Eine freie Wahl war das kaum.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Darf ein Fremder kommen und sein Haus übernehmen, fragt er.",
+    "grund": "Die Eingangsszene mit dem Naqib stellt die Leitfrage des ganzen Artikels, wer hier entscheidet, und der Schlusssatz nimmt sie wieder auf, sodass der Kurztext rund wirkt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Sie hatte diese Macht geliehen, solange jemand ihr zuhörte.",
+      "problem": "Mehrere Absätze enden mit einem Merksatz wie „Darin lag ihre Macht.“ oder „Damals war das Reisewissen.“. Das gibt dem Text eine gleichmäßige Schlussbewegung, die beim Vorlesen auffällt und die Spannung etwas bremst."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "1920 sprachen die Siegermächte Großbritannien ein Mandat über das Land zu.",
+      "problem": "Der Begriff Mandat wird nicht erklärt. Wer den Völkerbund nicht im Kopf hat, versteht nicht, warum Großbritannien den Irak verwaltet, obwohl das Land nicht annektiert wird."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text erzählt eine dichte Lebensgeschichte mit einer klaren Leitfrage, die bis zum Schluss trägt; der Begriff Mandat und die gleichförmigen Merksätze am Absatzende sind die Stellen, die man beim Lesen und Vorlesen spürt.",
+  "datum": "2026-12-31",
+  "stand": "54f5d72c5958"
+}

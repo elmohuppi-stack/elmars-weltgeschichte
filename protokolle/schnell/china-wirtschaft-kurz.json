@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/china-wirtschaft-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit dem Qingming-Bild, danach überwiegend Erklärung in kurzen Abschnitten; die Spannung kommt nur aus der Titelfrage.",
+  "ton_zitat": "Joseph Needham fragte, warum die moderne Wissenschaft in Europa entstand, wo China doch so lange vorn lag.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Auf einem fünf Meter langen Bild drängen sich Kähne, Reiter und Händler durch eine Stadt der Song-Zeit.",
+    "grund": "Das Bild holt die Leser mit einer konkreten Szene in die Zeit, bevor die Erklärung beginnt."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "Warum ging die Industrie dennoch von England aus?",
+      "problem": "Die Titelfrage wird im Text nur gegenübergestellt, nicht beantwortet. Der Schluss wiederholt den Abstand und lässt die Frage offen, was den Text unfertig wirken lässt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Ob ein Stocken des Zustroms zum Sturz der Ming beitrug, ist umstritten.",
+      "problem": "Die Ming und das Jangtsedelta werden nicht erklärt; ohne Vorwissen fehlt der Rahmen für den Vergleich mit England."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Aber wer vorn liegt, liegt nicht sicher vorn, das gilt für Europa ebenso.",
+      "problem": "Ein Merksatz am Ende des Textes, der wie eine Lehre für heute klingt und die Schlusspointe zu sehr glättet."
+    }
+  ],
+  "urteil": "Ein lesenswerter Kurztext mit guter Szene am Anfang, dessen Titelfrage am Ende offen bleibt und dem an zwei Stellen Erklärungen fehlen.",
+  "datum": "2026-12-31",
+  "stand": "ef7065525fe7"
+}

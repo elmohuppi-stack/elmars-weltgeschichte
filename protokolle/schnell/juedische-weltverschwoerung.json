@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/juedische-weltverschwoerung.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt als Szene im Büro des Korrespondenten und trägt danach Menschen und Konflikte (Joly, Nilus, Graves, der Berner Prozess), wird in der Mitte analytischer, bleibt aber erzählend.",
+  "ton_zitat": "Der Text selbst bleibt seltsam unbestimmt. Die Redner haben keine Namen, die Sitzungen kein Datum und keinen Ort.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Menschenalter später nahm jemand diesen Text, strich Machiavelli und setzte an seine Stelle die angeblichen Weisen von Zion.",
+    "grund": "Eine klare Verschiebung, die die Fälschung anschaulich macht und die Lesenden sofort in den Bann zieht; die Herkunft des Textes wird anhand einer konkreten Handlung erzählt."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Das Verfahren in Bern dauerte bis 1935.",
+      "problem": "Das Kapitel über den Berner Prozess (1933 bis 1935) steht nach dem Kapitel zu 1941 und dem Völkermord. Die Zeitfolge springt zurück, und der Leser muss die Jahreszahlen selbst zusammensetzen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Schweizer jüdische Verbände verklagten 1933 Frontisten, die die Protokolle verteilt hatten.",
+      "problem": "„Frontisten“ wird nicht erklärt. Ohne Vorwissen bleibt unklar, wer gemeint ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Erfundene Verschwörungen sind kein Zeitvertreib. Diese hier hat Menschen beigebracht, in ihren Nachbarn Feinde der Menschheit zu sehen.",
+      "problem": "Der Schlusssatz ist ein Merksatz nach dem Muster, das im Text schon mehrfach auftritt (etwa „Auch eine eingängige Geschichte über Fälscher braucht Belege.“). Die Wirkung ist eine gewollte Pointe, die das Ende etwas zu sehr zusammenfasst."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein klar gebauter, gut erzählter Text, dessen Zeitfolge in einem Kapitel springt und dessen Schluss etwas zu deutlich mahnt.",
+  "datum": "2026-12-31",
+  "stand": "bab01789fcf8"
+}

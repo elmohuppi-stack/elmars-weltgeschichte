@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/habsburg/12-ende-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Anfangsszene mit Karl in Schönbrunn und die Schlangen vor den Bäckereien tragen; die Mitte und der Schluss werden dann überwiegend erklärend abgehandelt.",
+  "ton_zitat": "Entschieden wird in einem kleinen Kreis. Der Außenminister und der Generalstabschef drängen auf Krieg.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Draußen in Wien haben längst andere das Sagen.",
+    "grund": "Ein konkreter Moment mit Karl in Schönbrunn öffnet den Text und stellt die Frage des Artikels in einem Bild."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Musste es so kommen? Darüber streiten Historiker. Ungelöst war jedenfalls viel.",
+      "problem": "Die rhetorischen Fragen als Gliederungsgeste kehren mehrfach wieder (Und das Danach? Warum also so lange oben?), was die Abschnitte nach demselben Muster öffnet und den Ton etwas formelhaft macht."
+    }
+  ],
+  "urteil": "Lesenswert: ein starker Einstieg und eine klare Leitfrage, die Mitte bleibt sachlich dicht, und der Schluss hält den Faden, auch wenn der Stil gegen Ende etwas nach Schema klingt.",
+  "datum": "2026-12-31",
+  "stand": "38a91bf1ec38"
+}

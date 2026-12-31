@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/amerika-zucker-sklaverei-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Equiano und dem Netz am Schiffsrand ist szenisch, danach überwiegen erklärende Abschnitte mit Zusammenhängen und Zahlen, der Ton bleibt im Verlauf gleich.",
+  "ton_zitat": "Die Niederländer eroberten den Zuckerdistrikt 1630, wurden vertrieben und brachten die Technik in die Karibik.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Er beschreibt die Enge unter Deck und das Netz am Schiffsrand, das Menschen am Sprung ins Meer hindern sollte.",
+    "grund": "Konkrete Bilder und das Zeugnis eines Betroffenen öffnen den Text und bringen die Leser sofort in die Lage der Verschleppten."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Die Zuckermühle war eine Fabrik, in der in der Ernte Tag und Nacht gearbeitet wurde.",
+      "problem": "Das doppelte „in der in der“ ist ein Tippfehler, der beim Lesen und beim Vorlesen stolpern lässt. Er steht am Anfang des Abschnitts und fällt deshalb auf."
+    }
+  ],
+  "urteil": "Ja, lesenswert: ein dichter, konkreter Überblick mit Zeugen und Zahlen, den nur ein Tippfehler und eine etwas knappe Schlussfassung trüben.",
+  "datum": "2026-12-31",
+  "stand": "0c9566bab6a5"
+}

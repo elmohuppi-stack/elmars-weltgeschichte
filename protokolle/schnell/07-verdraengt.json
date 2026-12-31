@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/tod/07-verdraengt.md",
+  "ton": 3,
+  "ton_grund": "Ein essayistischer Erklärton, der mit eingestreuten Szenen arbeitet (Gorer, Tolstoi, Aids-Quilt, das Kind am Krankenbett); er bleibt im Verlauf gleich und gewinnt erst im Gegenspiel von These und Einwänden an Schwung.",
+  "ton_zitat": "Philippe Ariès machte daraus eine große Geschichte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Nur ein junger Diener hält ihm die Beine hoch und sagt offen, dass er bald sterben werde.",
+    "grund": "Die Tolstoi-Szene macht das Verschweigen an einem Bild greifbar und trägt den Gedanken des Abschnitts, ohne ihn auszusprechen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die These trägt als Richtung, nicht als Gesetz.",
+      "problem": "Der Schlusssatz wiederholt sich als Merksatz am Ende mehrerer Abschnitte („Ist sie damit erledigt? Nicht ganz.“, „Ganz glatt ist auch das nicht.“, „Ob … ist offen.“). Das Muster wird im Lesen spürbar und nimmt dem Ende Gewicht."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Kübler-Ross füllte Säle.",
+      "problem": "Der Name wird nicht erklärt; wer die Psychiaterin und ihr Werk über Sterbephasen nicht kennt, kann die Aussage nicht einordnen."
+    }
+  ],
+  "urteil": "Ein klar gebauter, ausgewogener Längsschnitt, der seine Leitfrage mit Gegenrede und Gegenwartsbeispielen beantwortet; lohnend, weil die Einwände ernsthaft geführt werden und der Schluss die These präzise einschränkt.",
+  "datum": "2026-12-31",
+  "stand": "398804967999"
+}

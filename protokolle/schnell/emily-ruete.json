@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/emily-ruete.md",
+  "ton": 4,
+  "ton_grund": "Der Text trägt Menschen und Konflikte von der Flucht aus Sansibar bis zum Grab; in den Abschnitten über Sklaverei, Quellenlage und Deutung wird er sachlicher, bleibt aber bis zum Schluss eine Erzählung mit Substanz.",
+  "ton_zitat": "Die Schwestern fassten einen Plan, der zum Berühmtesten in Salmes Erinnerungen gehört.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Dieser Halbsatz sagt mehr als lange Erklärungen.",
+    "grund": "Der Text vertraut seinen Lesern und lässt eine Szene mit einem Halbsatz für sich sprechen: Die Herrin ist freundlich zu den Kindern der Versklavten und rechnet sie zu ihrem Vermögen, und beides steht für sie nicht im Widerspruch."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das erklärt ihre Haltung. Es entschuldigt sie nicht.",
+      "problem": "Die Merksätze am Ende vieler Absätze („Das macht ihr Buch lebendig.“, „Man sollte diese Szene nicht zu groß machen.“, „Wer also zahlte für die Welt“) setzen sich in den Deutungsabschnitten zu einem Muster. Bei einem Text, der bewusst Urteile fällt, wirkt die Wiederholung stellenweise wie eine Zusicherung statt wie ein Gedanke."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Nach achtzehn Stunden Fahrt erreichte sie Port Said und wechselte dort auf die Adler, ein Versorgungsschiff des deutschen Geschwaders.",
+      "problem": "Der Abschnitt „Unter deutscher Flagge“ drängt Schutzbrief, Ultimatum, Reiseweg, Schiffsnamen, Kanal und Rotes Meer in einen einzigen langen Absatz. Beim Vorlesen verliert man bei den Schiffsnamen und Ortswechseln schnell den Faden; die Reise-Details könnten ausgedünnt werden."
+    },
+    {
+      "feld": "form",
+      "zitat": "Ihr glücklichen Seelen dort drüben",
+      "problem": "Die wörtlichen Zitate stehen mit geraden Anführungszeichen statt mit deutschen Gänsefüßchen („ “), etwa bei der Briefstelle im Kapitel „Schreiben auf Kamelknochen“ und bei den Buchtiteln im Kapitel „Das Buch“."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine dicht erzählte, quellenbewusste Lebensgeschichte mit klarer Frage und einem starken Schluss; die Reise-Passagen und einige Merksätze bremsen beim Vorlesen.",
+  "datum": "2026-12-31",
+  "stand": "5a591bc44273"
+}

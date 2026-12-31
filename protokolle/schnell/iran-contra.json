@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/iran-contra.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit einer Abschussszene und trägt Menschen und Konflikte durch die Kapitel, Hasenfus, Reagan, North und die Contra-Bauern bleiben greifbar; die Passagen über Geldwege und Kongressbeschlüsse werden trockener, der Schluss kehrt zur Frage zurück.",
+  "ton_zitat": "Die Trennung zwischen erlaubter und verbotener Hilfe löste sich dabei auf.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein CIA-Beamter beschrieb das später so: tagsüber die staatliche Hilfsstelle, nachts die privaten Gönner.",
+    "grund": "Ein einziger Satz macht das Grundproblem der Affäre anschaulich, ohne Erklärung nachzuschieben, und trägt die Deutung, dass das Verbot über Mittelsmänner unterlaufen wurde."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Menschen in den Dörfern Nicaraguas hatten an dieser Debatte keinen Anteil, obwohl sie den höchsten Preis zahlten.",
+      "problem": "Der Schluss setzt auf eine Pathos-Formel, die man am Ende fast jedes Abschnitts findet („Belegt ist also …“, „Das Nein hatte also nicht für immer gegolten.“). Die Merksätze wiederholen, was der Absatz schon gezeigt hat, und wirken beim Vorlesen wie ein Schlussstrich, den der Text nicht braucht."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Im Herbst 1986 handelte Albert Hakim, der Geschäftspartner aus dem Unternehmen, mit diesen Leuten einen Plan in neun Punkten aus.",
+      "problem": "Im Mittelteil (Unternehmen, Brunei, Teheran-Kanal) folgen Personen, Decknamen, Firmen und Summen dicht aufeinander. Man muss an mehreren Stellen zurücklesen, wer gerade wer ist; eine Zwischenzusammenfassung der Akteure würde helfen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine gut erzählte und sauber belegte Affäre mit klarer Leitfrage; der Mittelteil verlangt Aufmerksamkeit bei den vielen Akteuren, und die Schlussformeln wirken etwas gleichförmig.",
+  "datum": "2026-12-31",
+  "stand": "ed52611e0adf"
+}

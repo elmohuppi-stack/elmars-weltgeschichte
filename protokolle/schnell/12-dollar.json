@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/geld-macht/12-dollar.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg in London 1956 und Szenen wie Macmillans Rechnung, Silva Herzog in Mexiko und das Foto von Jakarta tragen den Text; die Kapitel über Bretton Woods, den Marshallplan und den Eurodollarmarkt werden erklärender, bleiben aber bei Menschen und Entscheidungen.",
+  "ton_zitat": "Also gab der Fonds den Takt vor, und Washington saß in der ersten Reihe.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Soldaten sind nicht geschlagen worden. Kein Feind hat sie zurückgeworfen.",
+    "grund": "Der Satz kehrt die gewohnte Vorstellung von Krieg um und zeigt in zwei kurzen Sätzen, dass hier das Geld die Entscheidung trifft."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "So wirken Einrichtungen.",
+      "problem": "Solche Merksätze nach einem Absatz, zusammen mit „Das ist eine freundliche Form von Macht.“ und „Hier zeigt sich eine Eigenart solcher Einrichtungen.“, wiederholen sich in den Abschnitten zur Macht und klingen beim Vorlesen wie Wegweiser, die den Gedanken schon vorab erklären."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Die Zahlen wuchsen mit unheimlichem Tempo.",
+      "problem": "Im Kapitel zum Ölgeld folgen Schuldenstände, Banken, Konsortien und Zinsmechanik dicht aufeinander; beim Vorlesen muss man an mehreren Stellen zurücklesen, um den Faden zu halten."
+    }
+  ],
+  "urteil": "Lohnenswert, weil der Suez-Einstieg und die Krisenszenen tragen und die Leitfrage bis zum Schluss beantwortet wird; die Macht-Kapitel sind dicht und bedienen sich etwas zu oft derselben Merksätze.",
+  "datum": "2026-12-31",
+  "stand": "bf558dfcb9e5"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/es-braucht-eine-gruppe-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit dem kranken Welpen und die Szenen mit den Hadza-Frauen, dem Shanidar-Neandertaler und den Nachtwachen tragen den Text; die Abschnitte „Ein Kind, das nichts kann“ und „Die andere Seite“ werden stellenweise sachlicher, bleiben aber bei Menschen und Fragen.",
+  "ton_zitat": "Ein Skelett sagt nichts über Gefühle. Es sagt nur, dass jemand lange genug lebte, damit etwas heilen konnte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Warum pflegt jemand ein Wesen, das nichts zurückgeben kann?",
+    "grund": "Die Leitfrage steht im Einstieg, nachdem der Welpe mit konkreten Zahlen und einer Grabgeschichte vorgestellt wurde, und führt den ganzen Text an einer Frage entlang."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "In Tansania beobachteten Forscher bei den Hadza, wie ältere Frauen Knollen aus der Erde gruben",
+      "problem": "Wer die Hadza sind, erfährt der Leser nirgends; ebenso bleibt der Begriff „Wildbeutern“ im Abschnitt „Ein Kind, das nichts kann“ ohne Erklärung. Ohne Vorwissen fehlt damit der Rahmen für die Großmutter-Beobachtung."
+    }
+  ],
+  "urteil": "Lohnt sich: Ein kranker Welpe und eine klare Leitfrage führen durch Geburt, Nachtwache und Gewalt in der Frühzeit, und die Deutungen sind sauber als sicher, vermutet und umstritten getrennt; die Erklärungen zu Hadza und Wildbeutern sollten allerdings nachgeholt werden.",
+  "datum": "2026-12-31",
+  "stand": "df0e237eda57"
+}

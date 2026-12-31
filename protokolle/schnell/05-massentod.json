@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/tod/05-massentod.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit Szenen (acht Särge 1920, Vera Brittain, Kollwitz vor dem Denkmal), danach überwiegt die sachliche Entwicklung von Zusammenhängen; das Niveau der Erzählung hält nicht durchgehend.",
+  "ton_zitat": "Ein Kriegstod ließ wenig von dem zu, was die früheren Teile beschrieben haben.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Niemand wusste, wer diese beiden Männer waren. Gerade darin lag der Sinn.",
+    "grund": "Der Einstieg zieht hinein: eine konkrete Szene und eine Deutung, die der Leser gleich nachvollzieht."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Beweis und Ruhe der Toten stehen hier gegeneinander.",
+      "problem": "Am Ende vieler Abschnitte steht ein gleich gebauter Merksatz; das wirkt beim Vorlesen wie eine Formel und nimmt dem Schluss die Wirkung."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Das Oberrabbinat in Israel bestimmte deshalb den Fastentag am 10. Tewet zum gemeinsamen Tag des Totengebets.",
+      "problem": "Der Monat Tewet wird nicht erklärt; ohne Vorwissen bleibt offen, welcher Tag gemeint ist. Auch „Aktion Reinhardt“ im nächsten Abschnitt ist nicht erläutert."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, die Gliederung führt sauber durch das Thema, nur die Schlussformeln und zwei unerklärte Begriffe trüben den Eindruck.",
+  "datum": "2026-12-31",
+  "stand": "64442871a42d"
+}

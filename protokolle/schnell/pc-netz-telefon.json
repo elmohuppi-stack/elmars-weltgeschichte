@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/pc-netz-telefon.md",
+  "ton": 4,
+  "ton_grund": "Eine Szene mit Pointe, dann Menschen und Konflikte wie Engelbart, Gates oder Suri und Bateman tragen den Text; die Abschnitte zu Heimcomputern und zu Konzernen werden zwischendurch erklärender, bleiben aber im Erzählfluss.",
+  "ton_zitat": "Im Januar 1975 lag an amerikanischen Kiosken eine Elektronikzeitschrift mit einem blauen Kasten auf dem Titel.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er drückt das L und fragt, ob es angekommen ist. Es ist angekommen.",
+    "grund": "Eine konkrete Szene mit Zeitdruck und Pointe führt sofort ins Thema, ohne dass Begriffe vorher erklärt werden müssen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Dieses Muster kehrt in der Geschichte noch mehrmals wieder.",
+      "problem": "Die Ansage und der Merksatz am Ende eines Abschnitts stehen mehrmals im Text (ähnlich bei „Die Arbeit verschwand auch diesmal nicht.“). Sie wirken beim Vorlesen wie Pausenzeichen und bremsen den Fluss."
+    }
+  ],
+  "urteil": "Ja, der Text lohnt sich: eine Geschichte mit klarer Leitfrage und lebendigen Figuren, die nur an einigen Stellen durch wiederholte Merksätze an Schwung verliert.",
+  "datum": "2026-12-31",
+  "stand": "dd7f76a5bae1"
+}

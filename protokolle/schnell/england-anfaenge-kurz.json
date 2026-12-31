@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/england-anfaenge-kurz.md",
+  "ton": 4,
+  "ton_grund": "Szenen mit Menschen tragen den Text, Abschnitte wie Eine Insel mit vielen Ankünften bleiben etwas lexikonhaft, bleiben aber kurz.",
+  "ton_zitat": "Bald stritten die kleinen Königreiche um Vorrang.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Im Sommer 1939 kniet ein Mann, der sich die Archäologie selbst beigebracht hat, in einem Grashügel in Suffolk.",
+    "grund": "Der Einstieg holt mit einer konkreten Szene und einem Fund in den Text, und die Frage nach dem Königreich ergibt sich daraus."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Vom Singen verstand er nichts, und machte beim Fest die Harfe die Runde, schlich er sich davon.",
+      "problem": "Der Satz bricht: Es fehlt ein „wenn“ nach „und“, so dass der Nebensatz beim Lesen stolpert und beim Vorlesen holprig klingt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Alfreds Tochter Æthelflæd führte als Herrin der Mercier Feldzüge, die die Chronik ihres eigenen Hauses kaum erwähnt.",
+      "problem": "Die Mercier werden nie als Königreich vorgestellt, so dass Leser ohne Vorwissen nicht wissen, wer hier gemeint ist."
+    }
+  ],
+  "urteil": "Lohnt sich: ein lebendiger Längsschnitt mit sauberer Deutung, dessen Sätze an zwei Stellen noch klarer werden könnten.",
+  "datum": "2026-12-31",
+  "stand": "8f679d3d0a94"
+}

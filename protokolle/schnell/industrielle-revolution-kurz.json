@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/industrielle-revolution-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Glocke, Perückenmacher und Kindern erzählt, die Mittelteile wechseln zu Erklärung und Faktenreihe; der Ton bleibt im Verlauf ähnlich.",
+  "ton_zitat": "Die Maschinen schufen Arbeit und vernichteten sie zugleich, nur selten bei denselben Menschen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Kinder in den Kellern Manchesters waren in der Ausstellung nicht zu sehen.",
+    "grund": "Der Schluss setzt das Gegenbild zur Glanzschau von 1851 und lässt das Leid der Kinder nachwirken, ohne es zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "Hier traf alles zur selben Zeit zusammen.",
+      "problem": "Der Abschnitt „Warum hier?“ stellt mehrere, einander widersprechende Thesen dar, und der Schluss erklärt die Frage dann ohne Begründung für beantwortet. Das Urteil wirkt sicherer, als die Forschung es erlaubt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Antwort auf die Frage lautet: Kohle und Geschick, teure Handarbeit, ein Markt, ein Staat und ein Reich trafen zusammen.",
+      "problem": "Die Ansage „Die Antwort auf die Frage lautet“ und die Aufzählung mit lauter Gleichgewicht wirken wie eine Formel aus dem Lehrbuch und bremsen den Schluss aus."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Auf See übernahm der Dampfer, über dem Meer der Telegraf: 1866 kam eine Nachricht über den Atlantik in Minuten an.",
+      "problem": "Der Abschnitt „Schienen und Drähte“ springt in einem Absatz über Bahn, Uhrzeit, Dampfschiff und Telegraf mit mehreren Jahreszahlen. Man muss hier zurücklesen, um den Faden zu behalten."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, wegen Einstieg und Schluss, aber die Mitte ist dicht und der Schluss beantwortet eine Frage, die der Text vorher selbst als offen dargestellt hat.",
+  "datum": "2026-12-31",
+  "stand": "02715e539e5e"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/mittelalter/deutschland-reich-im-mittelalter-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Zusammenhängen und einzelnen Szenen (Krönung 800, Canossa, Pestpogrom); der Ton bleibt im Verlauf gleich und erzählt selten, was als Nächstes passiert.",
+  "ton_zitat": "Ein Datum, an dem Deutschland geboren wäre, findet die Forschung nicht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der König zog von Pfalz zu Pfalz, hielt Gericht, verteilte Güter und verließ sich auf die Treue der Großen.",
+    "grund": "Ein konkretes Bild vom Regieren ohne Hauptstadt macht das Reich ohne Verwaltung greifbar."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "1077 wartete Heinrich IV. drei Tage lang vor der Burg Canossa, bis der Papst ihn vom Bann löste.",
+      "problem": "Begriffe wie „Bann“ und „Pfalz“ werden nicht erklärt; ohne Vorwissen bleibt unklar, was der Kirchenausschluss bedeutet und warum der König ausgerechnet vor einer Burg wartet."
+    }
+  ],
+  "urteil": "Ein gut gebauter, klar geschriebener Überblick, der mit der Krönung von 800 beginnt und mit einer offenen Rechnung endet; lesenswert, auch wenn die Erzählung in der Mitte etwas trocken wird.",
+  "datum": "2026-12-31",
+  "stand": "3f9647c635c9"
+}

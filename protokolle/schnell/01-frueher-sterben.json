@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/tod/01-frueher-sterben.md",
+  "ton": 3,
+  "ton_grund": "Die Boccaccio-Szene und die Hinrichtung tragen die Erzählung, die Mitte kippt in Zahlen und Einordnung, sodass der Ton insgesamt bei Erklärung mit szenischen Inseln bleibt.",
+  "ton_zitat": "Daraus hat man früher geschlossen, Eltern hätten an ihren Kindern wenig gehangen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Man ließ einen Sterbenden nicht allein.",
+    "grund": "Der Einstieg zeigt an einer Szene, was der Alltag war, indem er dessen Zusammenbruch beschreibt, und gibt dem Thema sofort Menschen und Gewicht."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Ein Sterbender war nicht Patient, sondern Hauptperson.",
+      "problem": "Die Form „nicht X, sondern Y“ kehrt in mehreren Abschnitten wieder („Am häufigsten starben nicht die Alten, sondern die Kleinsten“, „nicht aus Trübsinn, sondern“). Beim Vorlesen fällt das Muster auf und bremst den Lesefluss."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text verbindet Szenen aus Florenz, Hausbüchern und Hinrichtungen mit klaren Zahlen und einer echten Frage nach Vertrautheit und Furcht; die Mitte wird etwas trockener, bleibt aber tragfähig.",
+  "datum": "2026-12-31",
+  "stand": "bf34904ce573"
+}

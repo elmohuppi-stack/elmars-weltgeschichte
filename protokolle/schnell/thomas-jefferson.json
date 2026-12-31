@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/thomas-jefferson.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text vom Philadelphia-Zimmer bis zum Januar 1827, die Finanz- und Verfassungspassagen werden stellenweise trockener, bleiben aber erzählt.",
+  "ton_zitat": "Jefferson hatte den Prozess verloren, das Argument behielt er.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Oben unter dem Dach schlief vermutlich ein Junge, für den davon nichts galt.",
+    "grund": "Die Eröffnungsszene stellt den Widerspruch zwischen dem Satz über die Gleichheit und dem Leben im Haus an einem einzigen Bild dar und lässt den Leser selbst die Frage stellen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1805 führte ein ehemaliger Konsul mit einer Handvoll Marinesoldaten und einigen hundert angeworbenen Kämpfern einen Marsch durch die Wüste gegen die Stadt Derna.",
+      "problem": "Der Absatz über Tripolis drängt Ereignisse, Zahlen und Nebenfiguren in einen Atemzug. Beim Vorlesen verliert man bei Derna und dem Thronanwärter schnell den Faden, obwohl die Episode für die Marine-Frage wichtig ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Arbeit verschwand damit nicht, sie verschwand nur aus dem Blick.",
+      "problem": "Am Ende vieler Absätze steht ein Merksatz, der die Aussage des Abschnitts wiederholt, etwa auch „Die Geschichte gab ihm nicht recht.“. Das Muster wirkt wie eine Formel und nimmt dem Schluss des Textes ein Stück Frische."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Geschichte gab ihm nicht recht.",
+      "problem": "Derselbe Kunstgriff, ein knapper Schlusssatz nach dem Bild vom Wolf an den Ohren, kehrt an mehreren Stellen wieder. Gehäuft verliert er seine Wirkung."
+    }
+  ],
+  "urteil": "Lohnt sich, eine dicht erzählte Biografie mit starken Szenen, deren Verfassungs- und Tripolis-Passagen mehr Aufmerksamkeit verlangen.",
+  "datum": "2026-12-31",
+  "stand": "1b922aca789a"
+}

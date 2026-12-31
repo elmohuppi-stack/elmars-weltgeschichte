@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/habsburg/01-graf-kurz.md",
+  "ton": 4,
+  "ton_grund": "Eine Szene vor Basel, dann Menschen und Konflikte: Rudolf, Ottokar, der Hinterhalt auf dem Marchfeld; Fakten kommen dort, wo die Geschichte sie braucht, und die Spannung hält bis zum Schluss.",
+  "ton_zitat": "Stundenlang rang man in der Sommerhitze, der alte König wurde aus dem Sattel geworfen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Geschichte passt aber zu dem Mann, den man sich erzählte: schlagfertig, unfeierlich, praktisch.",
+    "grund": "Die unbelegte Anekdote wird als solche markiert und trotzdem zur Figur Rudolfs gemacht; so entsteht Charakter aus vorsichtiger Quellenlage."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Vor Basel war er ein Graf mit einer Fehde.",
+      "problem": "Der Begriff „Fehde“ wird nicht erklärt; ohne Vorwissen bleibt offen, was damit gemeint ist. Die Goldene Bulle im letzten Absatz ist ähnlich unerklärt, wirkt aber nicht so tragend."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine lebendige Kurzfassung mit klarem Faden, die auf den langen Artikel neugierig macht.",
+  "datum": "2026-12-31",
+  "stand": "cc74505ec492"
+}

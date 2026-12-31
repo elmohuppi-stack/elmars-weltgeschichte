@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/england-seemacht-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein szenischer Einstieg mit Pepys und Erzählung mit Menschen wie Drake und den Siedlern von Jamestown; im letzten Drittel wird der Ton trockener, wenn Jahreszahlen und Verträge aneinandergereiht werden.",
+  "ton_zitat": "Die Schiffe schützten Zucker und Sklavenhandel in der Karibik ebenso wie die eigene Küste.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Was für Spanien Raub war, hieß in England bald Dienst am Vaterland.",
+    "grund": "Ein knapper Gegensatz, der den Kern des Artikels vorwegnimmt: Dieselbe Tat heißt je nach Seite Raub oder Dienst."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Von etwa 240 Menschen, die im November 1609 dort waren, lebten im Mai noch 60.",
+      "problem": "Verdacht, keine Tatsache: Die Zahl für Jamestown im Herbst 1609 wirkt niedrig; gängige Darstellungen nennen eher mehrere hundert Siedler. Vor der Veröffentlichung an der Quelle prüfen."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "1704 besetzte eine englisch-niederländische Flotte Gibraltar. 1707 entstand Großbritannien.",
+      "problem": "Der Absatz „Der Staat als Reeder“ reiht in einem Zug Jahreszahlen und Ereignisse (1688, 1704, 1707, 1713) aneinander. Der Faden bleibt, aber man muss sich bei den Daten konzentrieren; ein Satz weniger würde reichen."
+    }
+  ],
+  "urteil": "Lohnt sich: Ein lebendiger Einstieg führt zu einer klaren Linie vom Freibeuter zum Staat; im letzten Drittel wird es dichter und in den Zahlen trockener.",
+  "datum": "2026-12-31",
+  "stand": "41babe7f6b6f"
+}

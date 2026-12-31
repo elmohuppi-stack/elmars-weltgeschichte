@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/geschichte-der-usa-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text ist eine zusammenhängende Erklärung mit einzelnen szenischen Einstiegen (Jefferson, die Ankunft auf Ellis Island, der Mond), die Mitte und das Ende werden jedoch stellenweise zu kurzer Chronik.",
+  "ton_zitat": "Nach dem Krieg wurden die Befreiten Bürger, durften wählen und saßen sogar im Kongress.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Sommer 1776 erklärten dreizehn Kolonien am Rand eines riesigen Erdteils, sie seien von nun an frei.",
+    "grund": "Der Einstieg setzt mit einer Szene und einem Widerspruch ein, der den ganzen Text trägt, und gibt der Erzählung sofort Gewicht."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das Experiment ist nicht abgeschlossen.",
+      "problem": "Mehrere Abschnitte enden mit einem allgemeinen Merksatz („Über das richtige Verhältnis streitet man bis heute.“, „Das währte nicht lange.“). Das wiederholte Muster wirkt beim Vorlesen wie ein Ritual und nimmt dem Schluss etwas von seiner Kraft."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text führt mit einem klaren Widerspruch durch 250 Jahre und hält eine offene Frage bis zum Ende, die Abschnitte der Gegenwart sind allerdings knapper und etwas gleichförmiger als die Anfänge.",
+  "datum": "2026-12-31",
+  "stand": "74fc2e921ef0"
+}

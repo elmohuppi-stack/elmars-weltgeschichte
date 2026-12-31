@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/klima-medien-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung, die Zusammenhänge Schritt für Schritt entwickelt; der Einstieg mit dem Dom im Meer ist eine Szene, danach bleibt der Text bei Argumenten und Belegen und wird nicht mehr szenisch.",
+  "ton_zitat": "Eine Steuerung der Texte ist nicht belegt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer eine Rangfolge vorschlägt, ist selbst Teil der Debatte.",
+    "grund": "Der Text trennt gemessene Werte von Urteilen und Deutungen und benennt auch die eigene Position der Berichterstattung."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Beim Start 2019 sagte das Schumann Media Center dem Bündnis eine Million Dollar zu.",
+      "problem": "Die Bildunterschrift zum Geldfluss nennt vier belegte Förderungen, der Text selbst nennt aber nur zwei Beträge, die Million Dollar für das Bündnis und die mehr als acht Millionen der AP. Die anderen beiden Geldflüsse im Schema tauchen im Fließtext nicht auf, ein Leser kann sie nicht nachprüfen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Eine Parteineigung ist auch noch kein Artikel.",
+      "problem": "Der Text setzt immer wieder dasselbe Gegenstück aus Verneinung und „noch kein“ („Eine Mehrheit ist das nicht.“, „Eine Förderung ist noch keine Steuerung.“, „bestreitet damit noch keine Physik“). Die Wiederholung macht das Argumentieren zum Muster, das den Lesefluss bremst."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen? Ja, ein klarer und gut gegliederter Essay über Deutung und Einfluss im Klimajournalismus, der die offene Frage ehrlich stehen lässt; Abzüge gibt es für die Geldgrafik, die mehr zeigt, als der Text belegt.",
+  "datum": "2026-12-31",
+  "stand": "984a236f667b"
+}

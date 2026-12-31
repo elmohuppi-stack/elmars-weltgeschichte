@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/nahost-reformen-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene, die Mitte, besonders der Abschnitt „Der Preis“, wird eine Chronologie mit Jahreszahlen, am Ende kehrt die Erzählung mit Bauern und Gelehrten zurück.",
+  "ton_zitat": "1875 kaufte Disraeli die Kanalaktien, 1876 war das Land zahlungsunfähig, britische und französische Kontrolleure übernahmen den Haushalt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wie konnte ein Versuch, stärker zu werden, so enden?",
+    "grund": "Die Eröffnungsszene mit Feuerwerk und Gästen mündet in eine Frage, die den ganzen Kurztext zusammenhält und zum langen Artikel lockt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Fellachen am Nil zahlten Steuern oft unter Schlägen",
+      "problem": "Der Begriff Fellachen wird nirgends erklärt; ohne Vorwissen bleibt offen, wer die Bauern sind, die hier gemeint sind."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Als Offiziere unter Urabi „Ägypten den Ägyptern“ forderten",
+      "problem": "Urabi wird nie als Offizier und Anführer vorgestellt, so dass der Sprung zu den britischen Truppen von 1882 ohne Erklärung bleibt."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Um die Rechte der Frauen wurde öffentlich gestritten. 1908 holten junge Offiziere die Verfassung zurück.",
+      "problem": "Der Absatz „Was wuchs, was blieb“ bündelt Nahda, Tahtawi, Bustani, eine Zeitung, Frauenrechte und 1908 in wenigen Sätzen; man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Der Kanal gab den Fremden einen Grund zu bleiben.",
+      "problem": "Der Schlusssatz des Absatzes ist ein Merksatz nach dem Muster „Die Schiffe von 1869 zeigten den Traum“; das wirkt wie eine Lehre, die der Text vorab verkündet."
+    }
+  ],
+  "urteil": "Ein dichter, gut gebauter Kurztext mit starkem Einstieg, der beim Erklären unbekannter Begriffe wie Fellachen und Urabi nachlassen könnte; das Lesen lohnt sich.",
+  "datum": "2026-12-31",
+  "stand": "dc5164740867"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/adam-schall-von-bell.md",
+  "ton": 4,
+  "ton_grund": "Szenen mit Dialog, Stimmung und Menschen tragen den Text durch Kapitel wie Die Werkstatt, Maffa und Das Urteil; Kalender- und Prozessfragen werden erklärt, ohne dass der Faden reißt.",
+  "ton_zitat": "Die Werkstatt ist kein friedlicher Ort.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Kaiser sagt, er wolle. Getan hat er es nicht.",
+    "grund": "Ein knapper Schlag, der die Lücke zwischen Bekenntnis und Tat zeigt, ohne dass der Text kommentieren muss."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Darin liegt der Kern der Sache.",
+      "problem": "Die Absätze enden oft mit einer pointierten Kurzformel, dazu kommen Ansagen wie „Man muss sich klarmachen“ und das häufige „nach dem Bericht“. Das gleichmäßige Muster verflacht den Rhythmus, wo der Text sonst konkret erzählt."
+    }
+  ],
+  "urteil": "Ja, eine erzählerische Biografie mit Substanz, deren Deutung der Schluss offen und sauber lässt; die Muster im Satzbau stören dabei eher als die Fakten.",
+  "datum": "2026-12-31",
+  "stand": "c94bfed72ea9"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/antike/arabien-vor-dem-islam-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit der Schlacht von Nadschran erzählt eine Szene, danach überwiegen erklärende Abschnitte, die den Zusammenhang sachlich entwickeln; die Spannung steigt im Mittelteil kaum.",
+  "ton_zitat": "Ein Anführer befahl wenig. Er musste großzügig sein, klug reden und vorangehen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Sieger, ein König namens Yusuf, bekennt sich zum Judentum und lässt viele von ihnen töten.",
+    "grund": "Der Einstieg mit einer konkreten Tat und einem Namen zieht hinein und stellt die Frage des Artikels vor."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das war eine gefährliche Lehre.",
+      "problem": "Der Satz steht als Merksatz am Ende eines Absatzes und wiederholt, was der Absatz schon gezeigt hat; ähnlich schließen mehrere Abschnitte mit einem kurzen Fazit, was den Rhythmus gleichförmig macht."
+    }
+  ],
+  "urteil": "Lohnt sich: der Einstieg ist stark, die Gliederung trägt bis zum Schluss, und die Frage wird beantwortet; die Sprache wird gegen Ende etwas formelhaft.",
+  "datum": "2026-12-31",
+  "stand": "4eaa380eea67"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/amerika-aufbruch-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene am Strand, danach überwiegen erklärende Abschnitte; Spannung entsteht vor allem in den Abschnitten über die Encomienda, Hatuey und Montesinos.",
+  "ton_zitat": "Ein Spanier bekam Menschen „anvertraut“, die für ihn arbeiten mussten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Woher kommt ein solcher Gedanke, bevor überhaupt etwas geschehen ist?",
+    "grund": "Die Eingangsfrage hält den Text zusammen und wird im Abschnitt „Die Antwort“ tatsächlich beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Neu war 1492 nicht das Betreten, sondern die Verbindung, die nun nicht mehr abriss.",
+      "problem": "Die Formel „nicht … sondern“ mit Merksatz am Absatzende taucht im Text mehrfach auf und wirkt wie ein Muster, das den Schluss vorhersehbar macht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein klar gebauter Überblick mit einer starken Eingangsfrage; die Erzählung trägt vor allem im Mittelteil, und die Schlussformeln sind etwas schematisch.",
+  "datum": "2026-12-31",
+  "stand": "c81da8ed7925"
+}

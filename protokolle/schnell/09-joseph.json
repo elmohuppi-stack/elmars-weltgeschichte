@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/habsburg/09-joseph.md",
+  "ton": 4,
+  "ton_grund": "Ein Mensch und ein Konflikt tragen den Text vom Hofburg-Auftakt über Pflug, Papst und Sarg bis zum Widerruf; die Abschnitte über Beales, Ottinger und die Krone sind analytischer, bleiben aber an Joseph gebunden.",
+  "ton_zitat": "Ein Landtag, auf dem sie hätten widersprechen können, wurde nicht einberufen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Menschen aber sahen, wie ihre Mutter oder ihr Kind wie eine Last aus einer Kiste geschüttet wurde.",
+    "grund": "Die Szene am Grab macht die Sparlogik der Begräbnisordnung fühlbar und zeigt zugleich, warum sie scheiterte, ohne dass der Text moralisiert."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Ein Reformer, der allein regiert, steht am Ende auch allein.",
+      "problem": "Merksatz am Ende eines Abschnitts; ähnliche Schlusssätze wie „Mitbestimmen sollte es nicht“ und „Dass Leopold vieles retten konnte, war wiederum Glück der Erbfolge“ wiederholen sich, und der Text wirkt dadurch etwas belehrend."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Der Sparsarg wird Pflicht und nach wenigen Monaten wieder abgeschafft.",
+      "problem": "Der Abschnitt zum Sarg nennt im Text „nach etwa einem halben Jahr“, die Zeitleiste dagegen „nach wenigen Monaten“. Ein Widerspruch innerhalb des Artikels, an einer Stelle."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut erzählter Artikel, dessen Stärke die konkreten Menschen und Szenen sind; zwei kleine Stellen (Merksätze, Sarg-Zeitangabe) sollten noch angeglichen werden.",
+  "datum": "2026-12-31",
+  "stand": "1529388373ce"
+}

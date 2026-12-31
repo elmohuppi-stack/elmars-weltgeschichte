@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/co2-weltpolitik.md",
+  "ton": 3,
+  "ton_grund": "Der szenische Einstieg in Washington trägt, danach wechselt der Text in der Mitte und im letzten Drittel überwiegend in Erklärung und Einordnung, mit einzelnen Szenen wie Thatcher und Paris.",
+  "ton_zitat": "Der Weltklimarat wurde nicht von Aktivisten erfunden, die Regierungen übergehen wollten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 23. Juni 1988 war es in Washington drückend heiß.",
+    "grund": "Der Einstieg setzt eine konkrete Szene, einen Menschen und eine Frage, die den ganzen Artikel trägt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Es lohnt, sich den Stand vor jenem Sommer klarzumachen.",
+      "problem": "Ansage vor dem Gedanken, dazu Merksätze am Ende vieler Absätze und Paare wie „Wer X sagt, … Wer Y sagt“. Das wiederholt sich über den Text und lässt die Erzählung wie einen Vortrag klingen."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Die 100 Milliarden Dollar aus Kopenhagen kamen nach Zählung der Industrieländerorganisation OECD erstmals 2022 zusammen",
+      "problem": "Im Geldabschnitt folgen Zahlen, Institutionen und Summen dicht aufeinander (100, 115,9, 300, 1300 Milliarden), was beim Zuhören schwer zu behalten ist."
+    }
+  ],
+  "urteil": "Ein gut recherchierter, klar gegliederter Längsschnitt mit starkem Einstieg, dessen Mitte und Schluss trockener und dichter werden als der Anfang.",
+  "datum": "2026-12-31",
+  "stand": "aead5194bb98"
+}

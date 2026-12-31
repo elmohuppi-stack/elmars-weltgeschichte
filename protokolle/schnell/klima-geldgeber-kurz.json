@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/klima-geldgeber-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene in New York, danach überwiegt die Erklärung von Zusammenhängen über Geldgeber und Gegenseite; Spannung entsteht nur punktuell.",
+  "ton_zitat": "Agora legt offen, woher ihr Geld kommt, und die Liste überrascht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Geld kann eine Mehrheit nicht kaufen, jedenfalls gelang das 2010 nicht.",
+    "grund": "Die Schlussfolgerung ist vorsichtig, nimmt die Enttäuschung aus der Szene am Anfang auf und stellt die Frage nach dem Einfluss offen."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Klimageld: Der große Plan, der im Senat scheiterte",
+      "problem": "Der Titel nennt das Klimageld, ein eigenes politisches Instrument, das im Text nicht vorkommt. Der Artikel handelt von Stiftungen und Milliardären; der Titel führt in die Irre und passt nicht zur Zusammenfassung."
+    }
+  ],
+  "urteil": "Ein lesenswerter Kurztext mit klarer Frage und gutem Schluss; der Titel sollte zum Thema Geldgeber der Klimapolitik passen.",
+  "datum": "2026-12-31",
+  "stand": "d4ff051f116f"
+}

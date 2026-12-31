@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/geld-macht/10-reparationen-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene um Berta und den Salzhering, danach überwiegt die Erklärung der Zusammenhänge; der Ton bleibt in der Mitte gleich und kehrt am Ende zu Berta zurück.",
+  "ton_zitat": "Frankreich und Großbritannien bestanden auf dem Geld.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Plötzlich zahlt eine Schwester die volle Summe zurück, in Papiergeld und völlig legal.",
+    "grund": "Die Szene mit Berta führt die Inflation an einem Einzelschicksal vor, bevor die Zahlen kommen, und die Frage des Artikels wird mit dem Erbe sichtbar."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "bis auf eine Schlussrate, die nie gezahlt wurde",
+      "problem": "Verdacht: Der Satz sagt, die Schlussrate sei nie gezahlt worden, der Abschnitt über Lausanne spricht aber davon, dass noch 2010 eine letzte Rate auslief. Die beiden Aussagen passen nicht ohne Erklärung zusammen; der Leser weiß nicht, was genau gemeint ist."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text erzählt die Geschichte des Kreislaufs aus Krediten und Reparationen klar und mit einem guten Einstieg; die Lausanner Schlussrate sollte man an einer Stelle klären.",
+  "datum": "2026-12-31",
+  "stand": "8b5b6a73705d"
+}

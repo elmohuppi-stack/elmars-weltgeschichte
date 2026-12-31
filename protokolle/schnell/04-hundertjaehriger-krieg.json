@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/soldaten/04-hundertjaehriger-krieg.md",
+  "ton": 4,
+  "ton_grund": "Jeder Abschnitt öffnet mit einer Szene oder einem Menschen (Rouen, Crécy, Longueil, Towton), und die Fakten kommen dort, wo die Geschichte sie braucht; gegen Ende überwiegen die Einordnungen, der Ton bleibt aber erzählend.",
+  "ton_zitat": "Die meisten Tage eines Feldzugs sah niemand einen Gegner.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Winter 1418 liegen vor den Mauern von Rouen Menschen im Graben.",
+    "grund": "Die Eröffnungsszene zeigt sofort, wovon der Krieg für die meisten handelte, und der Text kehrt im Schluss zu diesen Menschen zurück."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Von ihrem Schweigen darf man nicht auf Gleichmut schließen.",
+      "problem": "Mehrere Abschnitte enden mit einem Merksatz, der die Aussage des Absatzes noch einmal bekräftigt (etwa bei den Kranken, bei den Frauen, beim Schluss über die Knochen). In Serie wirkt das belehrend und nimmt dem Ende die Wucht."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut gebauter Längsschnitt, der Menschen statt Schlachten in den Mittelpunkt stellt; die Merksatz-Enden sind das Einzige, das beim Vorlesen auffällt.",
+  "datum": "2026-12-31",
+  "stand": "3b7dae03f485"
+}

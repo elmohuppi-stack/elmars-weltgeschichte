@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/soldaten/01-hoplit.md",
+  "ton": 4,
+  "ton_grund": "Der Text erzählt mit Menschen und Szenen, von Archilochos bis zum Marsch der Zehntausend; in den Abschnitten zur Forschungsdebatte wird er sachlicher, bleibt aber im erzählenden Ton.",
+  "ton_zitat": "Diese Sätze gehen nah, weil sie ohne jedes Pathos sind.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Kein Feind stand in diesem Augenblick vor diesen Männern.",
+    "grund": "Der Abschnitt über die Männer an der warmen Quelle zeigt Erschöpfung ohne Pathos und lässt die Szene für sich wirken."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Man muss sich das vorstellen.",
+      "problem": "Diese Ansage taucht im Text mehrfach auf und kündigt eine Einsicht nur an, statt sie zu zeigen; sie wirkt wie eine Formel des Erklärers."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Und was geschah mit ihm, wenn es nicht reichte?",
+      "problem": "Die Frage-Antwort-Folge am Anfang und in den Zwischenstücken („Und was brach?“, „Und die Heimkehrer?“) wird zum Muster und bremst den Lesefluss."
+    }
+  ],
+  "urteil": "Lohnt sich: eine der dichtesten Erzählungen der Reihe mit starken Szenen, deren Sprache an manchen Stellen aber durch wiederkehrende Ansagen und Fragen an Kraft verliert.",
+  "datum": "2026-12-31",
+  "stand": "50a5394234fa"
+}

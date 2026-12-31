@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/wer-waehlt-den-chef.md",
+  "ton": 3,
+  "ton_grund": "Szenen aus der Brigantine, aus Viterbo und vom Clan der Haudenosaunee tragen den Text, die Abschnitte zu Genossenschaft, Aktiengesellschaft und den Verfahren werden aber erklärend, sodass der Ton insgesamt bei Erklärung mit szenischen Inseln bleibt.",
+  "ton_zitat": "Der Gedanke vom „gesünderen Teil“ ist allerdings gefährlich.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Männer setzen die schwarze Flagge.",
+    "grund": "Der Einstieg auf der Brigantine vor Kuba stellt eine konkrete Szene mit einem Konflikt an den Anfang und kehrt am Schluss zu ihr zurück, wodurch der Aufbau den ganzen Text zusammenhält."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Bemerkenswert an der Aktiengesellschaft ist, dass sie selten versucht, den besten Menschen zu finden.",
+      "problem": "Ansagen wie „Bemerkenswert an …“ und „Die Reihenfolge ist bemerkenswert.“ kehren in mehreren Abschnitten wieder und kündigen Erkenntnisse an, statt sie zu zeigen. Beim Vorlesen wirkt das wie ein Hinweisschild vor jeder Einsicht und bremst den Lesefluss."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text führt von Piraten über Klöster und Konklave bis zur Aktiengesellschaft mit klaren Fragen und einem schlüssigen Bogen zurück zur Brigantine; die Abschnitte zu Genossenschaft und Vorstand sind trockener, bleiben aber gut verständlich.",
+  "datum": "2026-12-31",
+  "stand": "ec7d6df5a2b5"
+}

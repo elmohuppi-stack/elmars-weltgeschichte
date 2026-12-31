@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/bilanz-geheime-aussenpolitik.md",
+  "ton": 3,
+  "ton_grund": "Eine szenische Eröffnung mit Kennedy in Langley und einige plastische Stellen (Schweinebucht, Polen-Täuschung), dazwischen aber vor allem Abwägung von Zahlen und Maßen; der Ton bleibt bis zum Schluss erklärend.",
+  "ton_zitat": "Die Zahl 39 Prozent ist also kein Naturgesetz.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Wenn eine Operation gelingt, soll niemand merken, dass es sie gab.",
+    "grund": "Der Eingang stellt eine klare Frage, die der ganze Text über die Maße und Fälle hinweg verfolgt und am Ende mit Kennedys Satz wieder aufnimmt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Botschafter Green berichtete im August 1966 nach Washington, was mit den Listen der Botschaft über führende Kommunisten geschehen war.",
+      "problem": "Im Indonesien-Abschnitt folgen Listen, Daten, Namen und Gegenbehauptungen dicht aufeinander; man muss zurücklesen, um Botschaft, Green und Martens auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Gemessen an den Menschen in den betroffenen Ländern: in vielen Fällen verheerend, und nie zu verrechnen.",
+      "problem": "Die Schlussreihe „Gemessen an …“ wiederholt dasselbe Muster viermal hintereinander und wirkt dadurch eher wie eine Formel als wie eine Abwägung."
+    },
+    {
+      "feld": "form",
+      "zitat": "Ein Abschuss über Nicaragua deckt auf, dass ein Stab im Weißen Haus ein Verbot des Kongresses umging.",
+      "problem": "Die Stationen sind nicht in chronologischer Reihenfolge: Iran-Contra (1986) steht vor der Solidarność-Hilfe (1982)."
+    }
+  ],
+  "urteil": "Ein kluger, sorgfältig abwägender Text mit gut gewählten Fällen, der sich lohnt, weil die Schlussreihe und die Stationenfolge hinter der Qualität des Hauptteils zurückbleiben.",
+  "datum": "2026-12-31",
+  "stand": "5b941c81dc22"
+}

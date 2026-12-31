@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/grenzen-des-wachstums.md",
+  "ton": 3,
+  "ton_grund": "Überwiegend Erklärung mit Zusammenhängen und einzelnen Szenen (Rom 1968, Malthus’ Pfarrhaus, Indira Gandhis Notstand), im letzten Drittel wird der Ton eher argumentierend und bleibt ohne szenische Dichte.",
+  "ton_zitat": "Das Buch zieht daraus keine dramatische Folgerung.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im April 1968 kommen in Rom etwa dreißig Menschen aus zehn Ländern zusammen.",
+    "grund": "Der Einstieg setzt eine konkrete Szene und ein Rätsel (ein Industrieller lädt Wissenschaftler ein, um über die Menschheit zu reden) und zieht den Leser sofort hinein."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Antwort auf die Leitfrage lautet also: Der Gedanke, dass der Mensch sich begrenzen muss, ist zwei Jahrhunderte alt.",
+      "problem": "Der Schluss der Abschnitte setzt oft eine Merkformel oder Ansage, etwa „Das ist der wichtigste Befund“ oder „Daraus folgt auch eine Regel“. Das wirkt routiniert und nimmt dem Leser einen Teil der eigenen Schlussfolgerung ab."
+    }
+  ],
+  "urteil": "Lohnt sich: ein gut erzählter, fair abwägender Längsschnitt mit starken Szenen von Malthus bis Rio; der Schluss wiederholt die Erkenntnisse etwas zu ausdrücklich, aber die Lesbarkeit bleibt durchgehend gut.",
+  "datum": "2026-12-31",
+  "stand": "73730fae5aa2"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/john-f-kennedy-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eine Szene am Anfang und das Kuba-Kapitel tragen Spannung, dazwischen werden Lebensdaten und Ereignisse sachlich in Reihe gesetzt; der Ton bleibt durchgehend erklärend.",
+  "ton_zitat": "Eine von der CIA ausgerüstete Landung auf Kuba scheiterte nach drei Tagen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Den strahlend gesunden Helden hat es also nie gegeben, auch nicht den Vorkämpfer von Anfang an.",
+    "grund": "Der Schluss nimmt das Eingangsbild wieder auf und dreht es um, ohne Umweg über Zusammenfassung."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "Die Archive haben inzwischen ein anderes geliefert, mit mehr Schatten und mehr Leben.",
+      "problem": "Der Schlusssatz behauptet ein neues Gesamtbild, ohne zu sagen, welche Archive oder Akten es belegen. Das Urteil wirkt dadurch gesichert, obwohl es nur angedeutet ist."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Die Stabschefs rieten zum Angriff, der Luftwaffenchef hielt eine bloße Sperre für fast so schlimm wie das Nachgeben gegenüber Hitler 1938.",
+      "problem": "Ein Satz bringt fünf Akteure und zwei Optionen zusammen. Beim Lesen muss man zurückblättern, wer welche Position vertrat."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer jung stirbt, kann nicht mehr scheitern, und jeder darf sich ausmalen, was er noch vollbracht hätte.",
+      "problem": "Ein allgemeiner Merksatz, wie er am Ende mehrerer Abschnitte vorkommt. Er wirkt wie eine Formel, die den Gedanken eher verwässert, als ihn konkret zu machen."
+    }
+  ],
+  "urteil": "Lesenswert: Die Dramaturgie vom Bild der Witwe zum Kuba-Handel und zurück trägt, und die Mitte ist dicht, aber klar, sodass der Text trotz Faktenreihen einen Bogen behält.",
+  "datum": "2026-12-31",
+  "stand": "0e9387c21596"
+}

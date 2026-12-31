@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/macht/08-vier-auswege-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg in Marienthal ist szenisch, danach wechselt der Text zu einer erklärenden Folge aus Ländern und Zusammenhängen, die Spannung trägt vor allem Jarrow und das Lager der Veteranen.",
+  "ton_zitat": "Aus Jarrow marschierten arbeitslose Männer nach London, und ihre Bittschrift wurde nicht einmal debattiert.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Das Elend machte die Menschen nicht aufrührerisch, sondern still.",
+    "grund": "Der Einstieg setzt mit einer überraschenden Beobachtung an, die neugierig macht und die Frage des Artikels vorbereitet."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der große Posten war die Rüstung, zum Teil versteckt durch Wechsel einer Scheinfirma.",
+      "problem": "Die Wechsel und die Scheinfirma werden nicht erklärt; ohne Vorwissen bleibt unklar, wie die Rüstung verborgen wurde."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Die Regierung Brüning kürzte, während Millionen ohne Arbeit waren.",
+      "problem": "Der Deutschland-Abschnitt drängt Brüning, Arbeitslosigkeit, Autobahnen, Rüstung, Devisen und Verfolgung auf wenige Absätze; man muss an mehreren Stellen zurücklesen."
+    }
+  ],
+  "urteil": "Ein klar gebauter Überblick mit einem starken Einstieg und einem überzeugenden Schluss, der aber im Deutschland-Abschnitt zu dicht gepackt und an einer Stelle zu knapp erklärt ist.",
+  "datum": "2026-12-31",
+  "stand": "3c823c624b6b"
+}

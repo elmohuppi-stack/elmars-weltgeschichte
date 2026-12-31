@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/soldaten/06-drill-kurz.md",
+  "ton": 4,
+  "ton_grund": "Zwei Männer tragen den Text, Bräker und Martin, mit Szenen vom Lager, vom Gefecht und vom Hunger; Fakten kommen dort, wo die Geschichte sie braucht, und das Ende bleibt bei der Frage nach dem Halt.",
+  "ton_zitat": "Der Drill hatte ihn feuern lassen. Gehalten hatte er ihn nicht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Angst war die alte. Neu war vielleicht, dass gemeine Männer sie selbst erzählten.",
+    "grund": "Der Schluss gibt eine eigene, zugespitzte Antwort auf die Eingangsfrage, ohne sie bloß zu wiederholen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Was Markoni dem Jungen versprach und wie dieser doch zum Rekruten wurde",
+      "problem": "Markoni taucht im ganzen Artikel nur in diesem Verweis am Ende auf und wird nirgends eingeführt. Ohne Vorwissen weiß der Leser nicht, wer das ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Was hielt diese Männer? Weder der Stock noch die Überzeugung allein.",
+      "problem": "Die Frage nach dem, was in der Reihe hielt, und das Muster „Weder … noch“ kehren mehrfach wieder und rahmen den Text. Das wirkt am Schluss wie ein Merksatz, den der Text schon einmal gesagt hat."
+    }
+  ],
+  "urteil": "Lohnt sich: Die beiden Männer tragen die Kurzfassung, und die Frage bleibt bis zum Schluss offen; nur der unerklärte Markoni und die wiederkehrende Rahmenfrage stören.",
+  "datum": "2026-12-31",
+  "stand": "2eb6f6e18f4c"
+}

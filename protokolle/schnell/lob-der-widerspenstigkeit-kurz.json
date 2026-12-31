@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/lob-der-widerspenstigkeit-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein Meinungsartikel mit szenischem Einstieg bei Galilei und Ludwig XIV.; die Mitte und der Schluss sind argumentierend, wobei der Zollverein- und der Johannisbeerlikör-Absatz die Erklärung erzählerisch auflockern.",
+  "ton_zitat": "Die Meinung dieses Textes: Die Europäische Union ist zum Bürokratiemonster geworden.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ob die Einheit China wirklich gebremst hat, ist umstritten, denn unter den Song war das zentral regierte Land sehr erfinderisch.",
+    "grund": "Die Meinung wird vertreten, aber der Text benennt die Gegenargumente und trennt Gesichertes von Umstrittenem."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Ein neues Zentrum in Berlin würde daran nichts ändern.",
+      "problem": "Ohne Vorwissen bleibt offen, welches Zentrum gemeint ist und was es tun soll. Der Satz hängt an einer Debatte, die der Kurztext nicht erklärt, und trägt dort ein Argument."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Galilei brauchte ein Europa mit mehr als einer Tür. Seine Nachfahren brauchen es auch.",
+      "problem": "Der Schlussabsatz endet auf einen Merksatz mit Wiederholung, wie ihn der Abschnitt über Frankreich mit „Der Fehler des mächtigsten Königs wurde zum Gewinn seiner Nachbarn“ schon vorher nutzt. Das wirkt wie eine Formel, die die Meinung zusammenfasst, statt sie zu schärfen."
+    }
+  ],
+  "urteil": "Ein lesenswerter, meinungsstarker Kurztext mit einem gelungenen Einstieg; die Berlin-Stelle und der formelhafte Schluss bremsen etwas.",
+  "datum": "2026-12-31",
+  "stand": "d9125d198174"
+}

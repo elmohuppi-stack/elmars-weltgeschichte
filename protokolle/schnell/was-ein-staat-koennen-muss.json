@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/was-ein-staat-koennen-muss.md",
+  "ton": 4,
+  "ton_grund": "Die Kapitel zu Dänemark und dem Kongo erzählen mit Königen, Beamten und Kautschuksammlern; das letzte Drittel mit den fünf Fragen und dem Streit um die Reihenfolge wird erklärender, bleibt aber am Fall.",
+  "ton_zitat": "Der Befund ist unbequem. Er zeigt, dass Verwaltung nicht aus guten Absichten entstehen muss.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer in Dänemark geboren wird, ist für den Staat vorhanden, bevor er ein Wort sprechen kann.",
+    "grund": "Der Einstieg macht die Staatsfähigkeit an einer Geburtsurkunde greifbar, und die Kapitel folgen dem Faden bis zur Urkunde am Schluss."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das klingt nach Routine, war es aber nicht.",
+      "problem": "Dieselbe Formel kehrt im Kananga-Kapitel innerhalb weniger Absätze wieder (ein Satz später: „Das klingt wenig, ist aber mehr als das Hundertfache.“). Beim Vorlesen fällt das Muster auf, und der Erzähler wirkt, als wolle er Überraschungen ansagen, statt sie zu zeigen."
+    }
+  ],
+  "urteil": "Lohnt sich, weil der Vergleich Dänemark und Kongo konkrete Fälle und Menschen trägt; die Schlussabschnitte zu den fünf Fragen sind etwas trockener, aber die Reihe kommt darin zu ihrem Zweck.",
+  "datum": "2026-12-31",
+  "stand": "141b7e7c4a23"
+}

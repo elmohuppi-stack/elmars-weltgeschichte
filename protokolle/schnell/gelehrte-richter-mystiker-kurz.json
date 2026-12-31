@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/mittelalter/gelehrte-richter-mystiker-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Eröffnung und die Szene um al-Ghazali erzählen mit Menschen und Konflikten, die Abschnitte dazwischen erklären Schulen, Begriffe und Quellenkritik sachlich; der Ton wechselt also, bleibt aber meist bei der Erklärung.",
+  "ton_zitat": "Die Gelehrten prüften deshalb jeden Menschen in der Kette, sein Gedächtnis, seinen Ruf, ob er den Lehrer je getroffen haben konnte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er wird ausgepeitscht, bis er ohnmächtig wird.",
+    "grund": "Die Eröffnung zeigt in einem kurzen Satz Gewalt, Standhaftigkeit und die Machtfrage des Kalifen, ohne Erklärung nötig zu machen."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "Es erklärt auch, warum heute viele Stimmen im Namen des Glaubens reden und keine der anderen das Wort entziehen kann.",
+      "problem": "Der Schluss zieht eine gegenwartsbezogene Folgerung als feste Erklärung, ohne sie als Deutung zu kennzeichnen. Das wirkt wie eine aufgesetzte Lehre für heute und behauptet mehr Sicherheit, als die Erzählung hergibt."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Knapp zwanzig Jahre später gibt ein Nachfolger das Verfahren auf.",
+      "problem": "Verdacht: Die Inquisition gegen Ibn Hanbal (Mihna) ging von etwa 833 bis 848, die Auspeitschung war 835. Der Abstand von gut einem Jahrzehnt weicht deutlich von „knapp zwanzig“ ab. Bitte an Quellen prüfen."
+    }
+  ],
+  "urteil": "Lesenswert: Die Eröffnung zieht stark hinein, die Mitte erklärt verständlich, und das Ende ist schlüssig; am Schluss und bei einer Jahreszahl sollte man nachprüfen.",
+  "datum": "2026-12-31",
+  "stand": "2e011996d23a"
+}

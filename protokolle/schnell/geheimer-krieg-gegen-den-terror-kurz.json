@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/geheimer-krieg-gegen-den-terror-kurz.md",
+  "ton": 4,
+  "ton_grund": "Gul Rahman, Abu Zubaydah, Nabila und Khaled el-Masri tragen die Erzählung; im Abschnitt über den Senatsbericht wird der Ton trockener, bevor der Schluss wieder an Menschen anknüpft.",
+  "ton_zitat": "Der Ausschuss prüfte auch die Erfolge, die der Dienst am häufigsten angeführt hatte, und fand sie falsch dargestellt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Für Gul Rahman kam es viel zu spät, und seine Familie erhielt nicht einmal seinen Leichnam.",
+    "grund": "Der Einstieg mit dem Tod in der Zelle zieht durch den Text und kehrt im Schluss als persönliche Bilanz zurück, sodass die Politik am Ende an einem Menschen gemessen wird."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Auch gelauscht wurde im Verborgenen. 2013 machte Edward Snowden öffentlich, wie weit der Abhördienst NSA Telefondaten und Internetverkehr erfasste.",
+      "problem": "Der Abschnitt „Waffen, die es nicht gab“ handelt vom Irak-Irrtum und den Drohnen, und die NSA-Überwachung wird nur angehängt. Der Sprung wirkt wie ein Nachtrag und lenkt vom Hauptthema des Kapitels ab."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text erzählt von Gefangenen und Opfern, bringt die Fakten dort, wo sie die Geschichte tragen, und endet mit einer klaren Bilanz; nur der angehängte NSA-Absatz im Waffen-Kapitel fällt aus dem Gang.",
+  "datum": "2026-12-31",
+  "stand": "859fd541460e"
+}

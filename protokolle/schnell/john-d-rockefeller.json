@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/john-d-rockefeller.md",
+  "ton": 4,
+  "ton_grund": "Szenen wie die Auktion, der Streit mit Hanna und Ludlow tragen den Text; dazwischen stehen viele Namen und Zahlen, der Ton bleibt aber über das ganze Stück erzählend.",
+  "ton_zitat": "Die Stärke dieser Ordnung lag darin, dass sie aus Konkurrenten Mitarbeiter machte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer das Werk nicht hergab, hatte die Aussicht, den Gewinn des Käufers mit jeder eigenen Fracht zu bezahlen.",
+    "grund": "Ein Satz bringt die Mechanik des Zwangs auf den Punkt, ohne Schuldspruch und ohne Ausflug; der Leser versteht sofort, warum der Verkauf kein echter Verkauf war."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Drei Männer aus Titusville, B. D. Benson, David McKelvy und Robert E. Hopkins, planten sie mit dem Ingenieur Herman Haupt.",
+      "problem": "Drei Namen mit Initialen und ein Ingenieur in einem Satz, dazu die Tidewater Pipe Company und die Strecke: Wer nicht zurückliest, verliert den Faden. Der Abschnitt über die Fernleitung braucht weniger Namen oder einen Satz mehr Gewicht je Person."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Beides kann zugleich wahr sein.",
+      "problem": "Der Satz steht zweimal als Schlussformel, bei den Verkäufen von 1872 und bei den Spenden. Die Wiederholung wirkt als Muster statt als Argument, und sie nimmt dem zweiten Mal die Wirkung."
+    }
+  ],
+  "urteil": "Lohnt sich: eine Erzählung mit Substanz, die vom Auktionsabend bis Ludlow trägt; in den Rabatt- und Leitungskapiteln wird sie dicht und in den Schlussformeln etwas formelhaft.",
+  "datum": "2026-12-31",
+  "stand": "0903fc1197ad"
+}

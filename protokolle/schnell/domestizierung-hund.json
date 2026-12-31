@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/domestizierung-hund.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit dem kranken Welpen von Oberkassel rahmt den Text, doch in der Mitte überwiegt die erklärende Forscherdebatte mit vielen Namen und Studien; erst der Schluss wird wieder erzählend.",
+  "ton_zitat": "Der Tierverhaltensforscher James Serpell hält diese Erzählung für unhaltbar.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "In Oberkassel aber lag vor gut 14.000 Jahren ein junger Hund, der wochenlang zu nichts zu gebrauchen war.",
+    "grund": "Der Welpe von Oberkassel eröffnet den Text und kehrt am Schluss zurück; dadurch bekommt die lange Forschungsdebatte einen Bogen und eine Frage, die am Ende beantwortet wird."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Dieselbe Studie fand im Schweizer Kesslerloch einen Hund, der rund 14.200 Jahre alt ist.",
+      "problem": "Im Abschnitt „Was Knochen und Erbgut verraten“ folgen Fundorte, Studien, Jahreszahlen und Alter in dichter Reihe, über mehrere Absätze hinweg. Man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist eine Modellrechnung und kein Fund.",
+      "problem": "Das Muster „Das ist … und kein …“ kehrt im Text mehrfach wieder, etwa bei der Ernährungsfrage und der Fuchsforschung. Es verliert dadurch seine Wirkung als Einschub, der den Leser warnt."
+    }
+  ],
+  "urteil": "Lesenswert: ein szenisch eröffneter, gut gegliederter Text mit klarer Leitfrage, dessen Mitte durch Studien und Jahreszahlen dicht gepackt ist und ihn etwas bremst.",
+  "datum": "2026-12-31",
+  "stand": "70ee293348b0"
+}

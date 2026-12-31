@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/china-raender-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärender Ton mit Zusammenhängen (Han, Qing, Taiwan); die Ränder-Passage reiht Jahreszahlen wie ein Bericht, bleibt aber im Erklärton und ändert sich im Verlauf kaum.",
+  "ton_zitat": "In Tibet marschierte 1950 die Armee ein, 1959 floh der Dalai Lama nach Indien.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sie sind durch Jahrhunderte der Wanderung entstanden, als Bauern aus dem Norden nach Süden zogen und andere Völker aufnahmen oder verdrängten.",
+    "grund": "Die Herkunft der Han wird als Wanderungsgeschichte erzählt, die den Leser die Vielfalt hinter dem Begriff verstehen lässt."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "An den Rändern hört man andere Antworten, und sie zählen wenig.",
+      "problem": "Die Behauptung, andere Stimmen zählten wenig, wird nicht belegt: Der Text nennt keine Stimme vom Rand und keinen Mechanismus. Das wirkt als Pauschalurteil, obwohl der Rest des Textes sachlich bleibt."
+    }
+  ],
+  "urteil": "Lohnt sich: eine kurze, dichte Einführung mit konkreten Fakten, deren Wert an der Schlussfolgerung zum Wer-entscheidet-Abschnitt hängt.",
+  "datum": "2026-12-31",
+  "stand": "4884f006d969"
+}

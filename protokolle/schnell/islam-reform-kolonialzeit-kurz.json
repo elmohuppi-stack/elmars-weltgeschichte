@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/islam-reform-kolonialzeit-kurz.md",
+  "ton": 3,
+  "ton_grund": "Szenischer Einstieg 1798 und ein Schluss mit Rückbezug, dazwischen werden Jahreszahlen und Ereignisse im Berichtston aneinandergereiht, vor allem in den Abschnitten zu Kemal, Nasser und Iran.",
+  "ton_zitat": "1928 gründete ein junger Lehrer, Hasan al-Banna, die Muslimbruderschaft: Der Islam sei Glaube und Staat.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Frage, wie das möglich war, beantworteten Muslime sehr verschieden, bis 1979 in Iran ein Schah floh.",
+    "grund": "Der Einstieg mit der Landung Napoleons und dem Flugblatt führt sofort in eine Frage, und der Schluss nimmt diese Frage wieder auf."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "1924 schaffte die Türkei unter Mustafa Kemal das Kalifat ab.",
+      "problem": "Das Kalifat wird nirgends erklärt. Ohne Vorwissen weiß man nicht, welches Amt abgeschafft wurde und warum es für die Muslime so zentral war. Ein Halbsatz zur Bedeutung würde genügen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Sie ist modern, und sie ist nicht dasselbe wie Frömmigkeit.",
+      "problem": "Der Merksatz am Ende des Abschnitts wiederholt eine Aussage, die dort schon steht, und klingt belehrend. Das Muster „Sie ist …, und sie ist nicht …“ taucht im Text mehrfach auf."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein lebendiger Einstieg und ein runder Schluss, die Mitte bleibt aber nüchterner Bericht mit vielen Jahreszahlen in kurzer Folge.",
+  "datum": "2026-12-31",
+  "stand": "bd0d7d8e2f51"
+}

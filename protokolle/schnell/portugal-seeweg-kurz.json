@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/portugal-seeweg-kurz.md",
+  "ton": 4,
+  "ton_grund": "Beginnt mit einer Szene auf dem Feld von Lagos, wird in der Mitte zur knappen Erzählung über Calicut und endet mit einem deutenden Schluss; die Erzählung bleibt durchgehend getragen, nur der Anfang des Kapitels zu Heinrich ist sachlicher.",
+  "ton_zitat": "Die Seeleute sterben am Skorbut, ein Schiff muss verbrannt werden, weil die Überlebenden keine drei mehr bemannen können.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Dann legt da Gama die Geschenke für den Herrscher zurecht, darunter Hüte, Korallen, Waschbecken und Honig.",
+    "grund": "Die Geschenkeszene zeigt das Missverständnis zwischen zwei Welten konkret, ohne es zu erklären; die Pointe trägt das Kapitel."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Portugal hat den Weg zu einem Markt gefunden, auf dem es kaum etwas zu bieten hat.",
+      "problem": "Merksatz am Ende des Kapitels, der die Pointe noch einmal ausspricht; ähnlich wie der Schlusssatz „Auf dem Feld von Lagos hatte dieselbe Geschichte klein begonnen.“ Die Wiederholung wirkt belehrend, weil die Szene die Pointe schon gesagt hat."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, die Erzählung trägt von der Szene in Lagos bis zum Schluss, nur die Merksätze am Ende der Kapitel nehmen etwas Wirkung.",
+  "datum": "2026-12-31",
+  "stand": "53c15dfae9ae"
+}

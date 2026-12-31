@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/afrika-befreiung-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg in Accra ist szenisch, danach folgen Länderabschnitte im Erklärton mit Jahreszahlen und Zusammenhängen, und der Schluss bleibt erklärend; die Spannung hält sich in Grenzen.",
+  "ton_zitat": "Tage später meuterte die Armee, die reiche Provinz Katanga spaltete sich ab.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die britische Flagge sinkt, eine neue mit schwarzem Stern steigt.",
+    "grund": "Der Einstieg in Accra macht mit einem konkreten Bild neugierig und stellt die Frage des Textes vor."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1960 erschoss die Polizei in Sharpeville 69 Menschen, der ANC ging in den Untergrund, Mandela saß 27 Jahre in Haft.",
+      "problem": "Der Südafrika-Abschnitt reiht Jahreszahlen, Ereignisse und Personen dicht aneinander, bis 1994 in wenigen Sätzen; man muss zurücklesen, um den Faden zu behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "der ANC ging in den Untergrund",
+      "problem": "Der ANC wird nirgends ausgeschrieben oder erklärt, ebenso wenig der Mau-Mau-Aufstand oder der CFA-Franc; für Leser ohne Vorwissen bleiben diese Begriffe stehen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Und Freiheit von fremder Herrschaft war noch nicht Freiheit im eigenen Land.",
+      "problem": "Der Schluss setzt auf einen Merksatz nach dem anderen (Wo …, Wo …, Wo …; „weniger … als“), was wie eine Formel wirkt und die Erklärung stärker klingen lässt, als sie belegt ist."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Wo Rohstoffe lagen und niemand vorbereitet war, zerfiel der neue Staat.",
+      "problem": "Vier Fälle werden zu allgemeinen Gesetzen verdichtet, ohne dass Ausnahmen oder die Unsicherheit der Ursachen benannt werden; der Kalte Krieg wird als Hintergrund gesetzt, ohne seine Wirkung zu messen."
+    }
+  ],
+  "urteil": "Lesenswert wegen des starken Einstiegs und der klaren Gliederung nach Ländern; die dichte Südafrika-Passage und der zu glatte Schlussabschnitt bremsen.",
+  "datum": "2026-12-31",
+  "stand": "158c93741fc5"
+}

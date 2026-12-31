@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-sturz-kurz.md",
+  "ton": 4,
+  "ton_grund": "Szenen und Menschen tragen die Kapitel, Fakten kommen dort, wo die Geschichte sie braucht; die Schlussabschnitte werden etwas abstrakter, bleiben aber Erzählung mit Substanz.",
+  "ton_zitat": "Ein Leipziger Verantwortlicher hielt ihm später Übertreibung vor und erklärte, die Stadt sei mit dem Elend alleingelassen worden.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Deutsche Patrioten machten daraus den Augenblick, in dem Deutsche nicht mehr auf Deutsche schießen wollten.",
+    "grund": "Die Eröffnungsszene wird als Deutung ausgewiesen und gleich in Frage gestellt; die Titelfrage bleibt so offen und wird am Ende beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Deutsche standen damit auf beiden Seiten, denn die Fürsten des Rheinbundes schuldeten ihm noch immer Truppen.",
+      "problem": "Der Rheinbund wird nicht erklärt; ohne Vorwissen bleibt offen, wer diese Fürsten sind und warum sie Napoleon Truppen schulden. Ein Halbsatz genügt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, die Frage nach Volk oder Bündnis wird ernsthaft und mit benannten Historikern beantwortet; nur der unerklärte Rheinbund stört.",
+  "datum": "2026-12-31",
+  "stand": "ae33f8610858"
+}

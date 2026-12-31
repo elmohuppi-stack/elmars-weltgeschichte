@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/soldaten/15-bilanz-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein Szenenanfang mit Archilochos und Ruslan trägt den Text, danach folgen Zeugnisse, Argumente und Gegenbeispiele, bis der Schluss die Ausgangsszene wieder aufnimmt.",
+  "ton_zitat": "Manche töteten ohne erkennbare Mühe, andere litten schwer daran.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Kameraden, Überzeugung und leerer Magen stehen in einer einzigen Szene.",
+    "grund": "Eine Szene aus 1780 zeigt drei Gründe des Haltens zugleich und macht die These des Abschnitts anschaulich, ohne sie zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Angst ist alt, ihre Deutung war es nicht immer.",
+      "problem": "Der Satz über die alte Angst kehrt in ähnlicher Form mehrfach wieder und wirkt als Merksatz am Ende eines Abschnitts. Beim Vorlesen fällt das Muster auf."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text erzählt die Frage nach Angst und Zerbrechen mit konkreten Menschen durch und prüft seine eigene Vermutung ehrlich; die Wiederholungen am Ende der Abschnitte sind das Einzige, was ihn bremst.",
+  "datum": "2026-12-31",
+  "stand": "fadda8b05e81"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/amerika-widerstand-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text erklärt den Zusammenhang, warum sich Widerstand so lange hielt; einzelne Szenen wie Lautaro, Popé und die Comanche-Reiter tragen ihn, Spannung entsteht aber nur selten.",
+  "ton_zitat": "Im heutigen New Mexico organisierte der Religionsführer Popé 1680 einen Aufstand der Pueblo-Völker.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein fest geordneter Großstaat konnte erstaunlich leicht den Herrn wechseln.",
+    "grund": "Der Abschnitt macht die zentrale These anschaulich: Ein Großstaat mit einem Herrscher lässt sich leicht übernehmen, verstreute Dörfer nicht."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Hauptstadt der Itzá fällt an einem Tag.",
+      "problem": "Wer die Itzá sind, wird nirgends erklärt; der Leser weiß nicht, dass es sich um ein Maya-Volk handelt, und verliert an dieser tragenden Stelle den Faden."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Auf den Plains nahmen Lakota und Comanche das Pferd an",
+      "problem": "„Plains“ bleibt ein unerklärter englischer Begriff; ein deutscher Leser braucht eine Angabe, dass damit die Prärie Nordamerikas gemeint ist."
+    }
+  ],
+  "urteil": "Ja, der Text hat einen klaren Faden und starke Beispiele; die unerklärten Begriffe Itzá und Plains sind leicht zu beheben.",
+  "datum": "2026-12-31",
+  "stand": "7c26a42f9fa6"
+}

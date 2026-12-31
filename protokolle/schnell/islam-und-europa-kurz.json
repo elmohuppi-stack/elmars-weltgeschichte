@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/islam-und-europa-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg erzählt mit Mekka und der Hidschra, der Mittelteil wird über lange Strecken zum Jahreszahlen-Bericht, der Schluss kehrt zur Erklärung zurück.",
+  "ton_zitat": "1099 nahmen Kreuzfahrer Jerusalem in einem Blutbad, möglich auch, weil ihre Gegner zerstritten waren.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "In Bagdad übersetzten Gelehrte die Griechen, in Kairo und Córdoba saßen eigene Kalifen.",
+    "grund": "Zwei konkrete Bilder zeigen in einem Satz, wie aus einem Reich viele wurden."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "750 stürzte eine Revolution die Umayyaden, und die Abbasiden verlegten das Zentrum in den Irak.",
+      "problem": "Die Dynastien Umayyaden, Abbasiden, Seldschuken und Safawiden werden als bekannt vorausgesetzt. Ein Satz, der sagt, wer sie waren, würde den Faden für Leser ohne Vorwissen halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Bald gab es nicht mehr ein Reich, sondern viele.",
+      "problem": "Die Formel „nicht X, sondern Y“ kehrt im Text mehrfach wieder und wirkt in einem Artikel dieser Länge als Muster."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Bei alldem lohnt ein zweiter Blick.",
+      "problem": "Die Ansage kündigt einen Gedanken an, statt ihn zu geben. Der folgende Satz über Handel und Austausch trägt auch ohne sie."
+    }
+  ],
+  "urteil": "Lesenswert und straff erzählt; der Mittelteil ist trockener als der Einstieg, und einige Dynastienamen bleiben unerklärt.",
+  "datum": "2026-12-31",
+  "stand": "aa77d754a6e2"
+}

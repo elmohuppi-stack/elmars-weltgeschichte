@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/talleyrand-kurz.md",
+  "ton": 4,
+  "ton_grund": "Eine Szene am Sterbebett rahmt den Text, und die Anekdoten über Macht, Geld und Verrat tragen die Mitte; einzelne Abschnitte werden sachlicher, bleiben aber erzählt.",
+  "ton_zitat": "Die, mit deren Gut bezahlt wird, fragt niemand.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Friedensliebe und Kasse liegen bei diesem Mann dicht beisammen.",
+    "grund": "Ein Satz bündelt das Porträt, ohne es zu verkürzen, und hält die Spannung zwischen Frieden und Geschäft offen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Als amerikanische Gesandte über französische Kaperschiffe verhandeln wollen",
+      "problem": "Kaperschiffe werden nicht erklärt; ohne Vorwissen bleibt unklar, was sie waren und warum die Verhandlung heikel ist."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text zeigt in kurzer Form einen Mann, der jede Herrschaft überlebte, und lässt die Deutung beim Leser.",
+  "datum": "2026-12-31",
+  "stand": "3083eef54d32"
+}

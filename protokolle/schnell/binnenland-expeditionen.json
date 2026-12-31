@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/binnenland-expeditionen.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text vom Missouri bis Arabien; nur der Mittelteil über Triangulation und Pandits wird stellenweise erklärender, ohne den Faden zu verlieren.",
+  "ton_zitat": "Der Erfolg hatte von Anfang an seinen Preis.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sie war in jenem Land geboren, das angeblich niemand betreten hatte, und sie wurde dort bald als Dolmetscherin gebraucht.",
+    "grund": "Die Eröffnung stellt eine Frau in den Mittelpunkt, die das weiße Erkundungsnarrativ auf den Kopf stellt, und setzt damit die Leitfrage nach Wissen und Macht in Gang."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das Wissen darin hatte viele Urheber.",
+      "problem": "Der Schlusssatz ist ein Merksatz, und solche Sätze stehen am Ende fast jedes Abschnitts (etwa „Wer vermisst, legt etwas fest, das andere erben.“). Die Wiederholung macht die Lehre vorhersehbar und lässt den Leser weniger selbst schlussfolgern."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer vermisst, legt etwas fest, das andere erben.",
+      "problem": "Gleiches Muster wie der Satz über die Urheber: eine zugespitzte Deutung als Schlusspunkt, die nach dem Konkreten der Karten, Dreiecke und Verträge wie eine Formel wirkt."
+    }
+  ],
+  "urteil": "Ein lebendig erzählter, gut gegliederter Artikel, der sich lohnt; die Merksätze am Ende der Abschnitte sind das Einzige, was wiederholt auffällt.",
+  "datum": "2026-12-31",
+  "stand": "488688b8e157"
+}

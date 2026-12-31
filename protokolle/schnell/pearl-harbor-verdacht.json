@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/pearl-harbor-verdacht.md",
+  "ton": 3,
+  "ton_grund": "Ein Radarmorgen und der Tagebucheintrag tragen den Anfang, danach überwiegt die Auseinandersetzung mit den Akten; der Ton bleibt von Anfang bis Ende erklärend und ändert sich kaum.",
+  "ton_zitat": "Kein amerikanischer Flugzeugträger lag am Morgen des Angriffs im Hafen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Kurz nach sieben Uhr am 7. Dezember 1941 sahen zwei junge Soldaten auf der Nordspitze der Insel Oahu etwas Merkwürdiges auf ihrem Schirm.",
+    "grund": "Ein konkreter Moment am Radarschirm holt den Leser sofort in den Morgen, bevor der Text die Frage nach dem Vorwissen aufmacht."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Hier zeigt sich ein Muster, das den ganzen Fall durchzieht.",
+      "problem": "Solche Ansagen und Merksätze am Ende von Abschnitten kehren mehrfach wieder (etwa „Der Fall lehrt etwas für alle folgenden.“). Sie erklären vorweg, was der Leser ohnehin sieht, und bremsen den Fluss."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Der Fall lehrt etwas für alle folgenden.",
+      "problem": "Der Schlusssatz des Artikels setzt einen Merksatz, wie er im Text schon mehrfach vorkam. Die Wirkung wird dadurch etwas belehrend statt einer offenen Frage."
+    },
+    {
+      "feld": "form",
+      "zitat": "einem Richter am Obersten Gerichtshof,, Kimmel und Short hätten ihre Pflicht versäumt",
+      "problem": "Doppeltes Komma nach „Gerichtshof“, ein Tippfehler, der beim Lesen auffällt und beim Vorlesen eine Pause an falscher Stelle erzeugt."
+    }
+  ],
+  "urteil": "Lohnt sich: eine sorgfältige Prüfung des Verdachts, die Akten gegen Gerüchte stellt; der Stil setzt gegen Ende etwas zu oft Merksätze.",
+  "datum": "2026-12-31",
+  "stand": "e1da962e8ef9"
+}

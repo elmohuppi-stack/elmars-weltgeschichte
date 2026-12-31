@@ -1,37 +1,27 @@
 {
   "datei": "content/querschnitt/lob-der-widerspenstigkeit.md",
-  "ton": 4,
-  "ton_grund": "Der Text trägt sich über Szenen und Menschen (Galilei in Leiden, die Spatzen, Rjasan, Xiaogang), wird im letzten Drittel argumentativer, bleibt aber an konkreten Fällen wie der Entwaldungsverordnung.",
-  "ton_zitat": "Die Planwirtschaft konnte Stahlwerke aus dem Boden stampfen und Raketen ins All schießen.",
-  "dichte": "dicht",
+  "ton": 3,
+  "ton_grund": "Ein Meinungsartikel, der seine Kraft aus Anekdoten zieht (Galilei, Spatzen, Bauern, Cassis de Dijon) und in den Kapiteln zur EU und zu den Einwänden in reine Argumentation wechselt; die Spannung bleibt dort, wo Geschichte erzählt wird.",
+  "ton_zitat": "Das Problem beginnt, wenn sie sich irrt oder ihre Meinung ändert.",
+  "dichte": "passend",
   "verstaendlichkeit": "gut",
   "stil": "teils",
   "inhalt": "gut",
-  "deutung": "teils",
+  "deutung": "gut",
   "aufbau": "gut",
   "form": "gut",
   "staerke": {
-    "zitat": "Sicher ist: Die mächtigste geistliche Behörde Europas konnte das Buch in ihrem Bereich verhindern, aber nicht auf der Welt.",
-    "grund": "Ein konkreter Fall (Galileis Buch in Leiden) trägt die abstrakte These, und der Text trennt dabei, was sicher und was unklar ist."
+    "zitat": "Es war so regiert, dass Dummheit Konkurrenz hatte.",
+    "grund": "Die Pointe fasst die Gegenthese zur Zentrale in einen Satz, der sich merkt und im Text Gewicht hat."
   },
   "befunde": [
     {
-      "feld": "deutung",
-      "zitat": "Jede Krise ist ein Grund für mehr Europa. Gelingt etwas, zeigt das den Wert Europas.",
-      "problem": "Diese Sätze stehen als Pauschalurteil da, ohne Beleg und ohne Gegenbeispiel. Der Abschnitt „Die stumpfe Bremse“ und das „Sperrrad“ wirken dadurch eher wie Polemik als wie belegte Wertung."
-    },
-    {
-      "feld": "dichte",
-      "zitat": "Berichten muss nun nur noch, wer mehr als tausend Beschäftigte und mehr als 450 Millionen Euro Umsatz hat.",
-      "problem": "Im Omnibus-Absatz und in den EU-Kapiteln stehen Schwellen, Summen und Prozentwerte dicht hintereinander. Man muss zurücklesen, um den Faden zu halten; wenige Zahlen je Absatz würden genügen."
-    },
-    {
       "feld": "stil",
-      "zitat": "Europa war nicht klüger regiert. Es war so regiert, dass Dummheit Konkurrenz hatte.",
-      "problem": "Der Text setzt oft auf die Formel „nicht X, sondern Y“ und auf Merksätze am Ende von Absätzen („Das ist mit Selbstgerechtigkeit gemeint.“). Das wirkt in Serie gesetzt und nimmt den guten Pointen etwas von ihrer Kraft."
+      "zitat": "Geteilte Macht war nicht der Unfall, den man reparieren musste. Sie war die Reparatur.",
+      "problem": "Die Formel „war nicht X, sondern Y“ und die Merksätze am Ende von Abschnitten („Das ist komisch, und es ist mehr als komisch“, „Das Monster ist nicht dick. Es schreibt nur sehr viel.“) kehren oft wieder. Das Muster setzt Pointen in Serie, bis sie sich abnutzen und der Lesefluss stockt."
     }
   ],
-  "urteil": "Lohnt sich: Die historischen Kapitel sind stark erzählt und tragen eine klare These; im EU-Teil wird die Argumentation dünner und lauter, was die Lesbarkeit mindert, aber nicht den Gedanken.",
-  "datum": "2026-12-28",
-  "stand": "059bb054e76b"
+  "urteil": "Lohnt sich: ein belesener, gut erzählter Essay mit starken Beispielen und fairen Gegenargumenten, dessen Pointen-Muster allerdings auffällt.",
+  "datum": "2026-12-31",
+  "stand": "029565528011"
 }

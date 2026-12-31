@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/kleidung.md",
+  "ton": 3,
+  "ton_grund": "Sachlich erklärend, mit einer Szene am Anfang und einer Schlussbetrachtung; in der Mitte bleibt der Text im Erklärmodus und wird nicht spannender.",
+  "ton_zitat": "Dass die Gesetze so oft erneuert wurden, deutet darauf hin, dass sie wenig befolgt wurden.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Blick genügte, und jeder wusste, mit wem er es zu tun hatte.",
+    "grund": "Die Eröffnungsszene zeigt das Thema in einem Bild, und der Schluss greift es wieder auf: Kleidung sagt auch heute etwas, ob man will oder nicht."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Was wie eine Kleinigkeit aussieht, wurde zum Werkzeug der Verfolgung.",
+      "problem": "Merksatz am Ende des Absatzes, der dasselbe noch einmal sagt, was der Absatz schon gezeigt hat; wirkt belehrend statt überzeugend."
+    }
+  ],
+  "urteil": "Ein klar gegliederter, gut verständlicher Längsschnitt mit starkem Einstieg und Schluss; die Mitte ist sachlicher, aber das Lesen lohnt sich.",
+  "datum": "2026-12-31",
+  "stand": "c06f77399dac"
+}

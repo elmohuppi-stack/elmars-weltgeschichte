@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/antike/christentum-eigene-religion-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg in Antiochia und der Abend in Korinth tragen mit Menschen und Konflikten; die Abschnitte dazwischen werden sachlicher, bleiben aber mit Namen wie Plinius und Marcion im Erzählton.",
+  "ton_zitat": "Plinius ließ überführte Christen hinrichten, der Kaiser fand das richtig, wollte sie aber nicht aufspüren lassen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "An einem Abend kommen ein Gerber, eine Witwe, ein städtischer Beamter und ein paar Sklaven, die erst nach der Arbeit fortkonnten.",
+    "grund": "Eine konkrete Szene mit Menschen aus verschiedenen Schichten macht die kleine Gemeinde anschaulich und trägt die Mitte des Artikels."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Worum ging es? Um nichts Geringeres als die Frage, wer dazugehört.",
+      "problem": "Frage-Antwort-Muster als Einstieg in mehreren Abschnitten, dazu die Fragenreihe am Schluss; das wirkt nach Formel und nimmt dem Einstieg etwas Schwung."
+    }
+  ],
+  "urteil": "Lesenswert: Ein klarer Faden von Antiochia bis zur Trennung, mit guten Szenen; der Text hält sich an Fakten und lohnt sich, weil er den Leser auf den langen Artikel neugierig macht.",
+  "datum": "2026-12-31",
+  "stand": "d06eed1e42a0"
+}

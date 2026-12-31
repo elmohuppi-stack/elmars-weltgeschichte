@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/domestizierung-katze-huhn-seide-kurz.md",
+  "ton": 4,
+  "ton_grund": "Eine Szene am Anfang und Menschen wie der Kater aus Hierakonpolis oder die Mönche am Hof Justinians tragen den Text; in den Abschnitten über Huhn und Biene wird stärker erklärt, der Ton bleibt aber erzählend.",
+  "ton_zitat": "Auf einem Friedhof der Mächtigen in Hierakonpolis lag ein junger Kater mit verheilten Knochenbrüchen, den jemand wochenlang versorgt haben muss.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Kostbar war vor allem das Wissen um seine Pflege.",
+    "grund": "Ein kurzer Satz setzt den Wert der Sache, bevor die Geschichte der Mönche und des Kaisers erzählt wird."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Ein gepflegtes Tier ist demnach noch lange kein Haustier.",
+      "problem": "Am Ende vieler Abschnitte steht ein Merksatz, und „Offenbar“ leitet mehrere Vermutungen ein. Das wiederholt sich so oft, dass der Text an diesen Stellen eher belehrt als erzählt."
+    }
+  ],
+  "urteil": "Lohnt sich: eine kurze, gut lesbare Geschichte mit konkreten Funden und Menschen, deren Merksätze und Wiederholungen von „Offenbar“ den Lesefluss etwas bremsen.",
+  "datum": "2026-12-31",
+  "stand": "9d57f96677d4"
+}

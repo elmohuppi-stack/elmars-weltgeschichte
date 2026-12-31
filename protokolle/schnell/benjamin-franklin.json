@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/benjamin-franklin.md",
+  "ton": 4,
+  "ton_grund": "Menschen und Konflikte tragen den Text vom Druckerlehrling über London bis Passy und zurück zur Frage des Anfangs; der Mittelteil um Passy und das Buch wird an einigen Stellen anekdotischer und dichter, bleibt aber erzählend.",
+  "ton_zitat": "Die Befragung selbst war ein Stück Theater, und Franklin beherrschte es.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer dafür bezahlt hat, muss man suchen.",
+    "grund": "Der Einstieg stellt die Frage nach den Bezahlenden, und der Schluss nimmt sie wieder auf; der Text löst sein Versprechen ein, indem er Deborah, William, Jane und die Versklavten in die Erzählung holt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das ist eine der ehrlichsten Stellen seines Buches: Tugend war ihm auch ein Ladenschild.",
+      "problem": "Der Merksatz am Ende eines Absatzes wiederholt sich in vielen Abschnitten („Das ist …“, „Es war …“, „So schreibt jemand …“). Beim Vorlesen wirkt das stellenweise wie ein Muster, das den Fluss der Erzählung unterbricht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Es war seine letzte große Kunstfigur, und vielleicht die schärfste.",
+      "problem": "Gleich mehrere Absätze schließen mit einer solchen Zuspitzung. Die Häufung nimmt dem Schluss einzelner Kapitel die Wirkung, weil der Leser das Muster früh erkennt."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "1759 reiste er nach Schottland, traf den Philosophen David Hume und berichtete, diese sechs Wochen seien die dichtesten Glücksstunden seines Lebens gewesen.",
+      "problem": "Der Absatz über Musik, Äther, Schnee und die Schottlandreise reiht in einem Zug fünf Anekdoten aneinander. Man muss zurücklesen, um zu wissen, was davon für Franklins Leben wichtig war."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine gut gebaute und quellenbewusste Lebensgeschichte mit klarem Faden; die Schwächen liegen in wiederkehrenden Merksätzen und in einigen anekdotenreichen Absätzen des Mittelteils.",
+  "datum": "2026-12-31",
+  "stand": "6569370950ae"
+}

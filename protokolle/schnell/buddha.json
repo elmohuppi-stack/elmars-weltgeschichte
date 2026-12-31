@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/antike/buddha.md",
+  "ton": 4,
+  "ton_grund": "Der Text bleibt durchgehend erzählend: Er beginnt mit der Szene am Türpfosten, führt über Quellenfragen und Lebensstationen bis zur letzten Reise und schließt mit einer ruhigen Deutung, ohne den Erzählton zu verlieren.",
+  "ton_zitat": "Der Asket Gotama macht uns kinderlos, klagten die Leute, er macht Frauen zu Witwen, er zerbricht Familien.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Hier spricht kein Held ohne Zittern, sondern einer, der das Zittern kennt.",
+    "grund": "Ein Satz, der die Askese- und Angstszene in der Mitte verdichtet und dabei die Legende vom Helden zurücknimmt, ohne ihn zu verkleinern."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Ob dieses Gespräch so stattfand, weiß niemand.",
+      "problem": "Die Formel „Ob … weiß niemand“ und die Merksätze am Absatzende (etwa „Das war seine Weihe.“ oder „Dieser Lehrer ließ sich überzeugen, aber nur halb.“) kehren oft wieder. Der Text wirkt dadurch stellenweise nach Muster statt nach Stoff und bremst den Lesefluss an den Übergängen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text ist eine gut erzählte, quellenbewusste Lebensgeschichte, deren Stil an einigen Stellen mit wiederkehrenden Wendungen ermüdet.",
+  "datum": "2026-12-31",
+  "stand": "daa84c4cf4ae"
+}

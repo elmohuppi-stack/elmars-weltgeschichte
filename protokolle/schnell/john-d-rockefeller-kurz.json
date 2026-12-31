@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/john-d-rockefeller-kurz.md",
+  "ton": 4,
+  "ton_grund": "Die Auktion in Cleveland und das Zeltlager in Ludlow tragen den Text; die Mitte und der Schluss werden sachlicher, bleiben aber erzählend.",
+  "ton_zitat": "Die Eigentümer behielten Anteile an allen Teilen, und Rockefeller wurde dadurch noch reicher.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Februar 1865 boten in Cleveland Geschäftspartner gegeneinander.",
+    "grund": "Der Einstieg setzt mit einer konkreten Szene ein, die eine Frage aufwirft und den ganzen Text trägt."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Zwei Wochen später, am 20. April 1914, griffen bei Ludlow Bewaffnete einander an.",
+      "problem": "Verdacht: Der Satz hängt das Massaker an die Aussage des Sohnes im Kongress, die im Text als Ereignis davor steht. Die Zeitfolge ist so nicht klar; der Bezug sollte geprüft und gegebenenfalls präzisiert werden."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Szenen in Cleveland und Ludlow und die Frage nach dem Preis des Erfolgs tragen den Text; die Zeitangabe bei Ludlow braucht eine Prüfung.",
+  "datum": "2026-12-31",
+  "stand": "5a12fca09b2e"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/macht/02-kohle-und-kredit-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit dem Dampfschiff ist szenisch, danach wechselt der Text in Erklärung mit Zusammenhängen; nur das Kapitel über China hat wieder kurze Szenenmomente.",
+  "ton_zitat": "Wo das nicht reichte, sprachen die Kanonen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eher hat der Kredit die Großmacht geschaffen und die Industrie ihr eine Reichweite gegeben",
+    "grund": "Die Leitfrage wird am Ende beantwortet, und zwar mit einer abgewogenen Deutung statt einer Pauschalthese."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "So konnte er im Krieg ein Vielfaches seiner Jahreseinnahmen ausgeben.",
+      "problem": "Das Pronomen „er“ bezieht sich auf „dem Staat“ im Satz davor, der Bezug ist aber nicht eindeutig. Wer beim Vorlesen nicht aufpasst, hält einen Gläubiger für den Handelnden."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Zugleich verdrängte Maschinentuch aus England die indischen Weber und Spinnerinnen.",
+      "problem": "„Maschinentuch“ ist ein ungewohntes Wort, das ohne Erklärung bleibt. Gemeint sind wohl maschinell gefertigte Stoffe; das sollte ausgeschrieben werden."
+    }
+  ],
+  "urteil": "Ein lesenswerter Kurztext mit klarer Linie vom Dampfschiff zur Staatskasse; die beiden unklaren Stellen lassen sich mit wenigen Worten beheben.",
+  "datum": "2026-12-31",
+  "stand": "7263086f2c87"
+}

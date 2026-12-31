@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/m-n-roy.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text, und man will wissen, wie es weitergeht; in den Berliner Jahren, der Haft und den Nachkriegsjahren weicht die Szene häufiger einer zusammenfassenden Erklärung.",
+  "ton_zitat": "Roy saß, als die Urteile fielen, in Europa.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Der Zwischenrufer ließ nicht locker.",
+    "grund": "Die Szene in New York zeigt in wenigen Sätzen, wie aus Mitgefühl eine Frage an den Nationalismus wird, und die Frage kehrt am Ende des Textes wieder."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Taschkent sollte er zusammen mit den russischen Genossen Grigori Sokolnikow und Georgi Safarow ein Zentralasiatisches Büro der Komintern bilden.",
+      "problem": "Der Abschnitt „Zwei Züge nach Taschkent“ reiht Kabul, Buchara, Baku, die Paschas, Sinowjew und die Muhajirs aneinander; ohne Vorwissen muss man oft zurücklesen, wer wer ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist der Satz, auf den sich seine Anhänger berufen.",
+      "problem": "Die Ansage vor einem Zitat und die Merksätze am Ende mancher Abschnitte („Das ist Roys Rückblick, und er entlastet ihn.“) ähneln sich; sie geben dem Text einen belehrenden Ton, den die Szenen nicht brauchen."
+    },
+    {
+      "feld": "form",
+      "zitat": "war noch im Gründer der Studienlager zu erkennen",
+      "problem": "Der Satz ist grammatisch verrutscht; es fehlt ein Wort oder die Wortstellung stimmt nicht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: Der Text ist eine dichte, gut erzählte Lebensgeschichte mit klaren Fragen, die Mitte in Taschkent überlädt, und der Schluss hält das Gewicht.",
+  "datum": "2026-12-31",
+  "stand": "c455da964b17"
+}

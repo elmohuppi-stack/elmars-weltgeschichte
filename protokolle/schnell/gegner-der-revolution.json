@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/gegner-der-revolution.md",
+  "ton": 4,
+  "ton_grund": "Szenen und Menschen tragen den Text von Burkes Unterhaus-Auftritt über Warschau bis zur Vendée; die Abschnitte über Denken und Ordnung nach 1815 und der Schlussteil „Darüber lässt sich streiten“ werden analytischer, bleiben aber an Personen gebunden.",
+  "ton_zitat": "Auch Rom hatte seine Gründe.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Dann stand Edmund Burke auf und sprach über Frankreich.",
+    "grund": "Ein trockener Parlamentsvorgang wird in einem Satz zur Szene; die Frage des Artikels und die Freundschaft mit Fox werden am Schluss wieder aufgenommen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Hier liegt die Grenze seiner Einsicht.",
+      "problem": "Viele Absätze enden mit einem Merksatz, der den Gedanken noch einmal deutet („Die Vendée zeigt, was die Anhänger der Revolution leicht übersahen.“, „Ein vorsichtiges Urteil ist möglich.“). Beim Vorlesen wirkt das in den Deutungsabschnitten gleichförmig und nimmt den Absätzen die Spannung."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Viele Offiziere quittierten den Dienst, darunter Tadeusz Kościuszko, der schon für die amerikanische Unabhängigkeit gekämpft hatte.",
+      "problem": "Im Kapitel über die Teilungen Polens folgen Verträge, Daten, Heere und Namen dicht aufeinander (Targowica, Poniatowski, Kościuszko, Teilungen 1793 und 1795). Ohne Vorwissen muss man hier zurücklesen, um den Faden zu halten."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein gut erzählter Essay mit starken Szenen und klarer Leitfrage; der Stil wird in den Deutungsabschnitten schematisch, und das Polen-Kapitel ist dicht.",
+  "datum": "2026-12-31",
+  "stand": "55ffd0012c80"
+}

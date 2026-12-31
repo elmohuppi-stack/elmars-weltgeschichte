@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/buddhismus-in-ostasien-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Szenen am Anfang (Zenshin, Tran Nhan Tong, Honen); die Mitte und der Schluss bleiben bei Zusammenhängen und Einordnung, ohne Spannung zu entwickeln.",
+  "ton_zitat": "Ein Fischer steht damit nicht schlechter da als ein Abt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Beamte nehmen den dreien die Gewänder ab, sperren sie ein und schlagen sie öffentlich am Markt.",
+    "grund": "Ein konkreter Anfang mit Gewalt, Ort und Personen, der sofort Neugier auf Zenshin und die Lehre weckt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Was haben die drei Länder daraus gemacht?",
+      "problem": "Mehrere Fragen stehen als Ansage vor den Abschnitten, etwa auch „Und die alten Götter, die Kami?“. Sie wirken als Muster und nehmen dem Text einen Teil seines Tempos."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Keines blieb eine bloße Kopie Chinas.",
+      "problem": "Der Merksatz am Ende des Schlussabschnitts ist eine Formel, wie sie am Ende fast jedes Absatzes steht. Er fasst zusammen, was der Text bereits gezeigt hat."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Anfang und die Beispiele aus Korea und Japan tragen; die Fragen und Merksätze bremsen etwas.",
+  "datum": "2026-12-31",
+  "stand": "79a64ed72830"
+}

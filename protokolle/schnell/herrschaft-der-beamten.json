@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/herrschaft-der-beamten.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt in einer Zelle in Nanjing und trägt seine Abschnitte über Menschen wie Ouyang Xiu, den Müller Arnold und Virchow; die Erklärstrecken dazwischen bleiben in der Erzählung, der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Ein Beamtenethos ist keine Verfassung. Es ist trotzdem mehr als nichts.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Raum ist kaum größer als eine Besenkammer. Anderthalb Quadratmeter, drei Wände, nach vorn offen zu einem schmalen Gang.",
+    "grund": "Der Einstieg holt den Leser sofort in die Szene, und der Rest des Artikels löst die Frage nach der Prüfung aus diesem Bild heraus."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Frankreich gründete 1945 die ENA, eine Verwaltungshochschule, aus der viele Minister und Präsidenten kamen.",
+      "problem": "Im Abschnitt „Als die Leiter wegfiel“ drängen sich in einem Absatz Frankreich, Großbritannien, Venedig und die Präfekturstudie. Wer das behalten will, muss mehrfach zurücklesen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Prüfung stellte Wissen fest. Ob jemand dazugehörte, entschieden andere.",
+      "problem": "Viele Absätze enden mit einem kurzen Merksatz nach dem gleichen Muster, das den Schluss jedes Gedankens vorwegnimmt und beim Vorlesen gleichförmig klingt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Man muss diese Position ernst nehmen, weil sie viel erreicht hat.",
+      "problem": "Die Formel „Man muss … nehmen“ kehrt in mehreren Abschnitten wieder und wird zur Gesprächsfloskel, obwohl der Abschnitt selbst die Position gut erklärt."
+    }
+  ],
+  "urteil": "Lohnt sich: eine starke Zelle am Anfang, ein klarer Gedankengang über Fähigkeit und Macht und eine Mitte um Müller Arnold und Virchow, die trägt; das Dichtegedränge im Abschnitt über Frankreich und Venedig und die wiederkehrenden Merksätze bremsen.",
+  "datum": "2026-12-31",
+  "stand": "f8b9371ddf31"
+}

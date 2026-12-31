@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/arabischer-nationalismus-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit Codewort und Balkon, danach wird der Zusammenhang überwiegend erklärt; die Spannung kehrt im Schlussteil kaum zurück.",
+  "ton_zitat": "Kairo regierte die Syrer wie eine Provinz",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Es war das Codewort: Während er redete, besetzten ägyptische Beamte die Büros der Kanalgesellschaft.",
+    "grund": "Der Einstieg setzt eine konkrete Szene und stellt die Frage, die der Text am Ende beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Grenzen der Mandatszeit hielten viele für künstlich.",
+      "problem": "„Mandatszeit“ und „Mandatsmächten“ werden nie erklärt; ohne Vorwissen bleibt unklar, was ein Mandat war. Auch die Baath-Partei und die Freien Offiziere bleiben ohne Einordnung."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Die Einheit scheiterte an eigenen Eliten und Interessen.",
+      "problem": "Die Ursachen des Scheiterns werden als gesichert vorgetragen, obwohl es Deutungen sind. Die Begründung „fremdes Geld und Öl“ steht ohne Hinweis auf Streit darüber."
+    }
+  ],
+  "urteil": "Ja, der Text lohnt sich: klarer Aufbau und eine gute Fragestellung, doch die Erklärung am Ende wirkt zu sicher und einige Begriffe hätten eine Zeile mehr verdient.",
+  "datum": "2026-12-31",
+  "stand": "d6200acad33e"
+}

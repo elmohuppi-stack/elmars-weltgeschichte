@@ -1,32 +1,37 @@
 {
   "datei": "content/epochen/neuzeit/das-lange-19-jahrhundert-1815-1914.md",
   "ton": 3,
-  "ton_grund": "Erklärung, die mit wenigen Szenen arbeitet (Waterloo am Anfang, der Blutsonntag, Sarajevo am Ende) und dazwischen Zusammenhänge entwickelt; der Ton bleibt über den ganzen Text gleich.",
-  "ton_zitat": "Die Eisenbahn war mehr als ein Verkehrsmittel.",
+  "ton_grund": "Der Text erklärt Zusammenhänge der Epoche und setzt einzelne Szenen (Waterloo, Peterloo, Blutsonntag, Lin Zexu) als Akzente; die Kapitel zu Industrie und Bevölkerung werden zur Faktenaufzählung, die Spannung kehrt in Balkan, Afrika und zur Julikrise zurück.",
+  "ton_zitat": "Der Friede von Frankfurt verpflichtete Frankreich zu fünf Milliarden Francs und zur Abtretung des Elsass und eines Teils Lothringens.",
   "dichte": "dicht",
   "verstaendlichkeit": "gut",
   "stil": "teils",
   "inhalt": "gut",
   "deutung": "gut",
-  "aufbau": "gut",
+  "aufbau": "teils",
   "form": "gut",
   "staerke": {
-    "zitat": "Eine Antwort erhielt er nicht, vermutlich erreichte der Brief sie nie.",
-    "grund": "Ein konkreter Moment, der das Opiumproblem aus der Sicht Chinas greifbar macht, ohne Kommentar; die Szene trägt die Aussage selbst."
+    "zitat": "Im Juni 1815 donnern südlich von Brüssel die Kanonen.",
+    "grund": "Ein szenischer Einstieg, der mit Waterloo und Sarajevo die ganze Epoche zwischen zwei Daten spannt und die Leitfrage vorbereitet."
   },
   "befunde": [
     {
       "feld": "dichte",
-      "zitat": "Dessen Schwäche ermutigte Serbien, Bulgarien, Griechenland und Montenegro, 1912 gemeinsam loszuschlagen.",
-      "problem": "Der Abschnitt „Die Krisen“ reiht Marokko 1905, Bosnien 1908, Agadir 1911, Libyen und die Balkankriege in wenigen Absätzen aneinander; Namen und Jahreszahlen folgen so dicht, dass man für den Faden zurückblättern muss. Eine der Krisen mehr ausführen oder die anderen knapp zusammenfassen würde helfen."
+      "zitat": "1875 erhoben sich Christen in Bosnien und der Herzegowina, 1876 schlugen osmanische Truppen und Freischärler einen Aufstand in Bulgarien mit Massakern nieder",
+      "problem": "Im Balkan- und Afrikaabschnitt folgen Jahreszahlen, Orte, Staaten und Verträge dicht aufeinander; der Leser muss mehrfach zurücklesen, um den Faden zu halten."
     },
     {
       "feld": "stil",
-      "zitat": "Das Jahrhundert war deshalb weder die gute alte Zeit, als die es nach 1918 vielen erschien, noch bloß die Vorgeschichte der Katastrophe.",
-      "problem": "Die Gegenüberstellung „weder … noch“ und ähnliche Formeln (Kapitel wie „Es war kein Völkerbund“) kehren an den Kapitelenden und im Schluss wieder; im Schluss wirken die fett gesetzten Merksätze wie eine Liste. Die Wirkung ist eine feierliche Abrundung, die man nach dem dritten Mal als Muster erkennt."
+      "zitat": "Es war kein Völkerbund, hatte weder Satzung noch Verwaltung",
+      "problem": "Das Muster „Es war kein X, es war ein Y“ und die Merksätze am Ende vieler Absätze (etwa „Handel schafft Gründe für den Frieden, er erzwingt ihn nicht“) wiederholen sich und machen den Text an mehreren Stellen vorhersehbar."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "1853 gerieten Russland und das Osmanische Reich in Krieg.",
+      "problem": "Nach den thematischen Kapiteln zu Ideen und Glauben springt der Text zurück in die 1850er-Jahre; die Chronologie des Abschnitts zu Nationalstaaten und Krimkrieg wird dadurch unterbrochen."
     }
   ],
-  "urteil": "Ein solide gebauter und gut verständlicher Überblick, der sich lohnt, wenn man sich im Krisenteil auf eine dichte Folge von Namen und Jahreszahlen einlässt.",
-  "datum": "2026-12-28",
-  "stand": "0dbdef7ec8d4"
+  "urteil": "Ein gut erklärter und ausführlicher Überblick mit starken Szenen, dessen Lesen sich lohnt, auch wenn Dichte, wiederkehrende Stilmuster und einzelne Sprünge in der Chronologie den Fluss bremsen.",
+  "datum": "2026-12-31",
+  "stand": "67932cbbd03e"
 }

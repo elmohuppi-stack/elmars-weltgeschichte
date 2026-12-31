@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/indien-und-der-westen-kurz.md",
+  "ton": 3,
+  "ton_grund": "Szenen am Anfang (Schopenhauer am Abend, Vivekananda in Chicago), danach überwiegend erklärende Absätze mit Thesen und einem reflektierenden Schluss; der Ton bleibt durchgehend gleich.",
+  "ton_zitat": "Indische Reformer hatten die alten Texte bereits neu gelesen, ohne Götterbilder und ohne Kaste.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Saal stand auf. Nun bot ein Inder dem Westen Geist an.",
+    "grund": "Ein konkreter Moment mit Publikum und Wendung macht die Kurzfassung neugierig und trägt den Anfang des Mittelteils."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Dabei hat es sich ständig verändert, gestritten und von anderen gelernt, wie die ganze Reihe zeigt.",
+      "problem": "Der Absatz endet auf einer Merkformel mit Verweis auf die Reihe. Solche Schlusssätze wiederholen sich in mehreren Abschnitten und drücken die Erzählung kurz zur Belehrung."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine kurze, neugierig machende Erzählung, die den langen Artikel gut anreißt; die Merkformeln am Ende mancher Abschnitte bremsen den Schwung ein wenig.",
+  "datum": "2026-12-31",
+  "stand": "11d3576201a1"
+}

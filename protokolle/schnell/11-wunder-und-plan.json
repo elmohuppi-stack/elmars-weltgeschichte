@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/macht/11-wunder-und-plan.md",
+  "ton": 3,
+  "ton_grund": "Der Abschnitt über die Küche und Nowotscherkassk ist szenisch, die Mitte mit Wirtschaftsrechnungen und Ökonomennamen erklärt; der Ton bleibt im Verlauf überwiegend bei der Erklärung.",
+  "ton_zitat": "Die Planung konnte Stahlmengen vorschreiben, aber schlecht bestimmen, was Kunden wollten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Staat, der den Kommunismus für 1980 versprochen hatte, musste auf Arbeiter schießen, die Fleisch wollten.",
+    "grund": "Ein konkretes Bild verbindet das Versprechen des Parteiprogramms mit dem Mangel an Fleisch und trägt den Abschnitt ohne Zusatzerklärung."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "William Easterly und Stanley Fischer argumentierten 1995, die Sowjetunion habe immer mehr Kapital auf dieselbe Arbeit gesetzt",
+      "problem": "Im Sowjet-Abschnitt folgen Ökonomen, Jahreszahlen und konkurrierende Thesen dicht aufeinander; Allen, Easterly und Fischer lassen sich ohne Zurücklesen kaum auseinanderhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist eine Warnung, die über die Sowjetunion hinausreicht.",
+      "problem": "Viele Absätze enden mit einem Merksatz dieser Art; das wiederholt sich und nimmt dem Schluss der Absätze die Wirkung."
+    }
+  ],
+  "urteil": "Ein lesenswerter Längsschnitt mit klarer Leitfrage und guter Gliederung, der in den Wirtschaftskapiteln dichter wird als im Erzählton des Anfangs.",
+  "datum": "2026-12-31",
+  "stand": "e2de978c66cd"
+}

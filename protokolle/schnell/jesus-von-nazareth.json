@@ -1,9 +1,9 @@
 {
   "datei": "content/epochen/antike/jesus-von-nazareth.md",
   "ton": 4,
-  "ton_grund": "Menschen, Orte und Konflikte tragen den Text, von der Kreuzigung-Szene am Anfang bis zum Verhör; in den Kapiteln zu Quellen und Forschung wird er stellenweise erklärender (3), bleibt aber insgesamt bei 4.",
-  "ton_zitat": "Wer in die Quellen schaut wie in einen Brunnen, erblickt leicht sein eigenes Spiegelbild.",
-  "dichte": "passend",
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text vom Dorf am See bis zur Tafel am Kreuz; Forschungsdebatten bremsen die Mitte, doch die Erzählung kehrt jeweils zurück.",
+  "ton_zitat": "Eine Frau, die seit zwölf Jahren an Blutungen litt, galt nach dem Reinheitsgesetz die ganze Zeit als unrein.",
+  "dichte": "dicht",
   "verstaendlichkeit": "gut",
   "stil": "teils",
   "inhalt": "gut",
@@ -11,17 +11,22 @@
   "aufbau": "gut",
   "form": "gut",
   "staerke": {
-    "zitat": "Wer nach dem Menschen dahinter sucht, muss deshalb lesen wie ein Ermittler",
-    "grund": "Der Einstieg stellt die Quellenfrage als Arbeitsmethode dar, und dieser Ermittler-Blick trägt die folgenden Kapitel über Briefe, Evangelien und Zeugen."
+    "zitat": "Warum lässt ein römischer Beamter so jemanden hinrichten wie einen Rebellen?",
+    "grund": "Die Eröffnung stellt eine Frage, die der Text bis zum Schluss hält und mit Quellenprüfung und Deutung beantwortet."
   },
   "befunde": [
     {
       "feld": "stil",
-      "zitat": "Das bedeutet nicht, dass alles erfunden wäre. Es bedeutet, dass Erinnerung und Deutung von Anfang an verwoben sind.",
-      "problem": "Die Formel „nicht X, sondern Y“ mit anschließendem Merksatz kehrt in mehreren Kapiteln wieder („Die Frage klingt einfach, sie ist es aber nicht.“, „Ein sicherer Schluss ist das freilich nicht.“). Gelegentlich wirkt das wie eine Ansage, die den Leser an die Hand nimmt, obwohl der Gedanke schon klar ist."
+      "zitat": "Die Frage bleibt bei den Zuhörern.",
+      "problem": "Viele Abschnitte enden mit einem Merksatz nach demselben Muster (Ob man ihm folgt, entscheidet sie nicht; Ein sicherer Schluss ist das freilich nicht). Das wirkt bei jedem Absatz wie eine Pointe von Hand und nimmt den Schlüssen die Wirkung."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Einige Jahre später führte ein gewisser Theudas viele Menschen an den Jordan, der sich auf sein Wort teilen sollte.",
+      "problem": "Der Absatz über die Aufstände unter Pilatus reiht drei Fälle mit Namen, Ereignissen und Ausgängen in einer Folge; man muss zurücklesen, um die Fälle auseinanderzuhalten."
     }
   ],
-  "urteil": "Lohnt sich das Lesen: ja, der Text argumentiert sauber zwischen sicher, wahrscheinlich und umstritten; er wird nur an einigen Stellen durch Muster in der Formulierung gebremst.",
-  "datum": "2026-12-28",
-  "stand": "5304df47e9ac"
+  "urteil": "Ein lesenswerter, gut gebauter Überblick, der Quellen und Deutung sauber trennt; die Merksätze am Absatzende und der dichte Aufständeabsatz bremsen den Lesefluss.",
+  "datum": "2026-12-31",
+  "stand": "b295d8e47f86"
 }

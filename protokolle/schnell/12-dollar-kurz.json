@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/geld-macht/12-dollar-kurz.md",
+  "ton": 4,
+  "ton_grund": "Szenen aus London, Jakarta und Mexiko tragen den Text und die Frage bleibt offen bis zum Schluss; die Kapitel dazwischen erklären etwas trockener, bleiben aber erzählend.",
+  "ton_zitat": "Im August 1982 teilte Mexikos Finanzminister Jesús Silva Herzog den Bankern mit, sein Land könne nicht zahlen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Kein Feind hat ihre Soldaten geschlagen. Doch das Pfund wankt, und der wichtigste Geldgeber sagt Nein.",
+    "grund": "Der Einstieg setzt den Widerspruch zwischen militärischem Erfolg und finanzieller Abhängigkeit sofort scharf und stellt die Leitfrage des Artikels."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Dann trieb die amerikanische Notenbank die Zinsen drastisch nach oben.",
+      "problem": "Der Satz nennt weder die Notenbank noch den Grund für die Zinserhöhung und erklärt nicht, warum das die Schuldnerländer traf. Ohne Vorwissen bleibt die Kette von Ölgeld zu Zinsschock zu Zahlungsunfähigkeit an dieser Stelle lose."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Das Wochenende, an dem Mexiko nicht mehr konnte",
+      "problem": "Die Zwischenüberschrift verspricht eine Wochenend-Szene, der Abschnitt berichtet aber nur, dass Mexikos Finanzminister im August 1982 den Banken eine Mitteilung macht. Das Versprechen der Überschrift wird nicht eingelöst."
+    }
+  ],
+  "urteil": "Lohnt sich: eine klar erzählte Geschichte mit starken Szenen und einer offenen Frage, deren Schwächen eine unerklärte Zinswende und eine Überschrift ohne Entsprechung im Text sind.",
+  "datum": "2026-12-31",
+  "stand": "d6499f056751"
+}

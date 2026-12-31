@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/karriere-im-parteistaat.md",
+  "ton": 3,
+  "ton_grund": "Die Szene am Anfang und die Bo-Xilai-Geschichte erzählen, dazwischen überwiegen Zusammenhänge und Studien; der Ton bleibt erklärend und wird im letzten Drittel nicht spannender.",
+  "ton_zitat": "Das ergibt ein weniger glattes Bild als das Schlagwort von der Meritokratie.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Fall taugt nicht als Beweis, dass das System Unfähige erkennt oder Korrupte verschont.",
+    "grund": "Der Bo-Xilai-Abschnitt wägt ab, statt eine Lehre zu verkünden, und hält die Frage nach Recht und Machtpolitik offen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das ist eine Parteilaufbahn, die im Büro beginnt und nicht im Ortsverein",
+      "problem": "Der Satzanfang „Das ist“, „Das sind“, „Das klingt“, „Das ergibt“ kehrt in vielen Absätzen wieder und wirkt wie ein Muster, das den Text gleichförmig macht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist die Stärke und die Schwäche zugleich",
+      "problem": "Die Formel „die Stärke und die Schwäche zugleich“ setzt einen Merksatz an das Ende eines Absatzes; solche Schlusssätze wiederholen sich und nehmen dem Gedanken die Wirkung."
+    }
+  ],
+  "urteil": "Lohnt sich: ein klar gebauter, gut erklärter Text mit starkem Einstieg und Bo-Xilai-Abschnitt, dessen Sprache an einigen Stellen zu gleichförmig gebaut ist.",
+  "datum": "2026-12-31",
+  "stand": "92e9e02cd747"
+}

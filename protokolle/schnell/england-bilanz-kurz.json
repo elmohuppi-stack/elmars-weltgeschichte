@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/england-bilanz-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eine Szene am Anfang mit Voltaire an der Börse, danach Erklärung in kurzen Abschnitten mit Zahlen und Forschern; der Ton bleibt sachlich bis zum Schluss.",
+  "ton_zitat": "Die Insellage half. Sie ersparte ein großes Heer an den Grenzen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ungläubig, schrieb er, heiße dort nur, wer bankrott gehe.",
+    "grund": "Ein Zitat aus Voltaires Augen bringt den Leser sofort in die Szene und stellt die Leitfrage auf anschauliche Weise."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Manches Erbe findet man eben weit weg.",
+      "problem": "Eine Ansage, die das Schlussbild als Merksatz zusammenfasst, obwohl die Szene vom Runnymede-Denkmal schon für sich spricht. Solche Sätze am Ende von Abschnitten wiederholen sich im Text."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Entscheidend war das Zusammentreffen. Gerade deshalb hielt der Vorsprung nicht ewig, denn andere konnten ihn nachbauen.",
+      "problem": "Die Antwort endet mit einer Reihe kurzer Merksätze, die dasselbe Muster wie die Zwischenabschnitte fortsetzen. Das bremst den Schluss."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Jane Humphries hält dagegen, dass viele Familien von der schlecht bezahlten Arbeit ihrer Frauen und Kinder lebten.",
+      "problem": "Die Forscher Robert Allen, Jane Humphries und Joel Mokyr werden ohne Rolle oder Fachgebiet eingeführt. Ein Leser ohne Vorwissen weiß nicht, warum gerade diese Stimmen zählen."
+    }
+  ],
+  "urteil": "Lohnt sich: eine klar gegliederte und gut lesbare Bilanz, die ihre Leitfrage ernst nimmt, deren Schlussabschnitte aber etwas zu oft in Merksätze fallen und einige Forscher ohne Vorstellung nennen.",
+  "datum": "2026-12-31",
+  "stand": "c5580f1fdaf3"
+}

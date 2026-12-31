@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/oel-und-golf-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eine Szene am Anfang und einzelne Bilder wie das Perlenfischen tragen den Text, doch die Abschnitte kippen oft in Jahreszahlen und Einordnung; der Ton bleibt über die Strecke Erklärung.",
+  "ton_zitat": "Wer keine Steuern zahlt, verlangt oft weniger Mitsprache, lautet eine These, die umstritten ist.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Mai 1908 schoss im Südwesten Irans eine schwarze Fontäne aus einem Bohrloch.",
+    "grund": "Der Einstieg setzt mit einem konkreten Bild und einer Frage ein und zieht den Leser sofort in das Thema hinein."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "2026 sperrte Iran im Krieg die Meerenge von Hormus, die Preise stiegen, die Emirate verließen die OPEC, und die Huthi griffen saudische Anlagen an.",
+      "problem": "Ein Satz bündelt vier Ereignisse ohne Pause. Man muss zurücklesen, um zu behalten, was wovon ausgelöst wurde, und beim Vorlesen geht die Luft aus."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "1960 gründeten die Förderländer die OPEC.",
+      "problem": "Die OPEC wird nicht ausgeschrieben, und die Huthi erscheinen später ohne Erklärung, wer sie sind. Ohne Vorwissen bleibt beides unklar."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Öl machte arme Küsten reich und Herrscher unabhängiger.",
+      "problem": "Der Schluss fällt in ein Muster aus kurzen Merksätzen („Es baute Kliniken und bezahlte Waffen. Ob daraus ein guter Staat wird, hängt an Institutionen.“), das die Schlussworte fast gleich klingen lässt."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "die Emirate verließen die OPEC, und die Huthi griffen saudische Anlagen an",
+      "problem": "Verdacht, keine Feststellung: Die Ereignisse von 2026 stehen ohne Beleg im Text. Ob sie so stimmen, konnte ohne Internet nicht geprüft werden."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text bringt über 118 Jahre Öl eine klare Frage, Szenen und mehrere Thesen unter, verdichtet die Zeitgeschichte aber stellenweise zu stark und lässt Begriffe wie OPEC oder Huthi unerklärt.",
+  "datum": "2026-12-31",
+  "stand": "d8bcabd43259"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/vor-und-fruehgeschichte/ende-der-eiszeit-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist szenisch, danach überwiegt die Erklärung von Klima, Küsten und Sesshaftigkeit; Menschen treten selten als Figuren auf, nur als Gruppen.",
+  "ton_zitat": "Wer diese Umbrüche erlebte, war uns in vielem ähnlich.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wo heute Schiffe fahren, lag festes Land, und in den Jahrtausenden danach wuchsen dort Wälder, glitzerten Seen und lebten Menschen.",
+    "grund": "Der Einstieg holt die Leser in eine vertraute Landschaft und zeigt sofort den Umbruch, ohne Vorwissen zu verlangen."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Gut 8.000 Jahre vor unserer Zeit traf zudem eine Flutwelle die Küsten der Nordsee",
+      "problem": "Die Zeitangabe ist mehrdeutig: Im Kontext der Warmzeit vor 11.700 Jahren liest man „vor unserer Zeit“ leicht als v. Chr. Verdacht: Gemeint ist offenbar vor heute, das sollte ausgeschrieben werden, damit die Zahlen nicht gegeneinander laufen."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut erklärter Kurzartikel, dessen Stärke der szenische Einstieg ist; der Mittelteil bleibt sachlich, und eine Zeitangabe sollte eindeutig formuliert werden.",
+  "datum": "2026-12-31",
+  "stand": "3045e5d3baec"
+}

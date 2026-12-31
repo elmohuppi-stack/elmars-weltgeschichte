@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/deutschland-glaube-und-krieg-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text öffnet mit einer Szene (Fenstersturz) und wird danach zu einer Erklärung der Zusammenhänge zwischen Reformation, Bauernkrieg, Augsburger Religionsfrieden und Dreißigjährigem Krieg, ohne im letzten Drittel an Spannung zu gewinnen.",
+  "ton_zitat": "Das war keine Freiheit des Einzelnen. Aber es machte aus einem Ketzerprozess eine Rechtsfrage.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Prag, im Mai 1618. Protestantische Adlige stürmen die Kanzlei der Burg und werfen zwei kaiserliche Statthalter und einen Schreiber aus dem Fenster.",
+    "grund": "Ein konkreter Einstieg mit Ort, Datum und Bild, der sofort neugierig macht und die Frage des Textes vorbereitet."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Acht traf ihn, doch sein Kurfürst versteckte ihn.",
+      "problem": "Die Reichsacht wird nicht erklärt, ebenso wenig die Täufer und die Reformierten weiter hinten. Ohne Vorwissen bleibt unklar, was es bedeutet, geächtet zu sein."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die einen sehen in den Bauern Vorläufer der Freiheitsrechte, die anderen warnen davor, sie zu modern zu lesen.",
+      "problem": "Das Muster „die einen … die anderen“ kehrt in mehreren Absätzen wieder (Bauern, Mitglieder der Bewegung, Fenstersturz-Deutungen), was den Text gleichförmig macht."
+    },
+    {
+      "feld": "form",
+      "zitat": "Begonnen hatte alles ein Jahrhundert früher, mit der Frage",
+      "problem": "Die Metadaten geben als Beginn „von: 1495“ an, der Text setzt aber mit dem Ablassstreit 1517 ein. Der Zeitraum im Kopf passt nicht zum Text."
+    }
+  ],
+  "urteil": "Ein lesenswerter Kurzartikel mit starkem Einstieg, dessen Mitte sprachlich zu gleichförmig gerät und an zwei, drei Stellen Vorwissen voraussetzt.",
+  "datum": "2026-12-31",
+  "stand": "2bd5e982d060"
+}

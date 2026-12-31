@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/wer-erfand-den-computer.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit Szenen (Richter Larson, die Nachtfahrt in Iowa, das Treffen in Pyry, Bletchley Park) und trägt sie über weite Strecken; die Kapitel „Die gedachte Maschine“ und „Führte von hier ein Weg?“ werden erklärender, bevor die Erzählung im Schlussteil wieder Fahrt aufnimmt.",
+  "ton_zitat": "Wer die Bomben bediente, taucht in diesen Filmen selten auf.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Minneapolis, 19. Oktober 1973. Bundesrichter Earl Larson legt sein Urteil in einem Streit vor, der ihn seit Jahren beschäftigt.",
+    "grund": "Der Einstieg setzt eine konkrete Szene und einen Menschen an den Anfang und stellt die Leitfrage über ein Urteil, das niemand ernst nahm. Die Frage nach dem Erfinder wird so aus einem Gerichtsfall heraus entwickelt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Honeywell zahlte nicht, sondern klagte.",
+      "problem": "Die Form „X nicht, sondern Y“ und ähnliche Gegenüberstellungen kehren in vielen Abschnitten wieder, etwa bei Zuse („Zuse war kein Mitglied der NSDAP“) und bei der Bombe („Ein Computer war die Bombe nicht.“). Jedes Mal wirkt die Wendung pointiert, bei der Häufung aber wie ein Muster, das beim Vorlesen auffällt."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text verbindet Szenen aus Minneapolis, Iowa, Berlin, Pyry und Bletchley mit klaren Daten und einer echten Frage nach Erfindung und Anerkennung; der Stil wiederholt eine Wendung zu oft, der Inhalt trägt.",
+  "datum": "2026-12-31",
+  "stand": "2f01593ba6fe"
+}

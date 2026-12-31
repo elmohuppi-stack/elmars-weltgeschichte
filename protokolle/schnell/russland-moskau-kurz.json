@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/mittelalter/russland-moskau-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Eröffnung mit dem Glockenschlitten und die Hinrichtungs- und Terrorszenen tragen den Text, die Mitte mit Fürstenpolitik und Kirchenverlagerung bleibt im Lexikonton, sodass der Ton insgesamt bei Erklärung mit szenischen Inseln liegt.",
+  "ton_zitat": "Dann wandte er sich gegen die eigenen Leute.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "In seinem Land, so die Chronik, werde es keine Versammlungsglocke geben.",
+    "grund": "Der Einstieg verdichtet eine Frage in eine Szene: Iwan verweigert Geld und Zugeständnisse, und die Glocke rollt nach Moskau. Das gibt dem Artikel sofort Gewicht und einen Grund weiterzulesen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Aus dem Land der Rus wurde ein Reich vieler Völker.",
+      "problem": "„Rus“ wird nirgends erklärt, obwohl der Begriff im Text zweimal als Bezeichnung für das alte Land steht. Ohne Vorwissen bleibt offen, welches Land und welche Herrschaft gemeint sind, was an dieser Stelle die Einordnung des Reichs schwächt."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Kurzfassung erzählt Moskaus Aufstieg, den Terror der Opritschnina und die Wirren als Geschichte mit Personen und Zahlen; der Begriff „Rus“ ist die einzige spürbare Lücke für Leser ohne Vorwissen.",
+  "datum": "2026-12-31",
+  "stand": "662e798858d1"
+}

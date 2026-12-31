@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-russland-kurz.md",
+  "ton": 4,
+  "ton_grund": "Erzählt wird mit Szenen am Njemen, an der Beresina und mit Walters Kochtopf; die Kapitel zu Plan und Rückzug erklären dazwischen Ursachen, und der Schluss kehrt zur Erklärung zurück.",
+  "ton_zitat": "Auf schwüle Hitze folgten Wolkenbrüche, die Wagen blieben im Schlamm stecken.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Das Blut stockte über dem Feuer, dann aß er die Brocken, ohne ein Körnchen Salz.",
+    "grund": "Eine konkrete Einzelheit aus Walters Bericht macht den Hunger greifbar, ohne ihn zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Woran also ging es zugrunde?",
+      "problem": "Die Zwischenüberschriften und Absätze stellen sich immer wieder als Frage, was den Rhythmus gleichförmig macht und die Antwort vorwegnimmt."
+    }
+  ],
+  "urteil": "Lesenswert, weil Walters Bericht und die Schilderung des Rückzugs tragen; die wiederholten Fragen im Mittelteil nutzen sich ab.",
+  "datum": "2026-12-31",
+  "stand": "2a1158a5664b"
+}

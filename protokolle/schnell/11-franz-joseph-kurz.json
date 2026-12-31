@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/habsburg/11-franz-joseph-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein szenischer Einstieg in Buda und die Fragen nach Andrássy und den Völkern tragen den Text; die Mitte wird stellenweise sachlicher, bleibt aber mit Menschen wie Deák und dem Kaiser erzählt, und der Schluss nimmt den Faden wieder auf.",
+  "ton_zitat": "Gefragt werden dabei nur die Stärksten, während Tschechen, Slowaken, Rumänen und viele andere nicht mit am Tisch sitzen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der alte Mann steht weiter früh auf und liest seine Akten, als könne die Ordnung am Schreibtisch auch das Unglück in Grenzen halten.",
+    "grund": "Ein konkretes, eigenes Bild, das den Kaiser als Menschen zeigt und die Schlussgedanken über Einsamkeit und Macht vorbereitet."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Ein Parlament, das an einer Verfassung arbeitet, lässt seine Regierung bald auflösen.",
+      "problem": "Der Satz kehrt das Geschehen um: Nicht das Parlament löst die Regierung auf, sondern der Kaiser löst das Parlament auf. Ein Leser ohne Vorwissen bekommt hier ein falsches Bild vom Anfang der Herrschaft."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ein Kerker war es nicht. Ein Haus, in dem alle gleich wohnten, war es auch nicht.",
+      "problem": "Die doppelte Verneinung steht im Schlussteil nach der Ansage „vielleicht so“. Sie wirkt wie eine vorgefertigte Pointe und nicht wie eine aus dem Stoff gewonnene Antwort."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine lebendige Erzählung mit klarer Frage und Antwort, deren Anfang und Schluss den Text tragen; der Mittelteil über Ausgleich und Sprachenstreit ist sachlicher, und zwei Stellen brauchen eine Korrektur.",
+  "datum": "2026-12-31",
+  "stand": "c36a0442c538"
+}

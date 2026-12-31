@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/pompeji-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene an der Hauswand und bleibt in den Mittelabschnitten eine Erklärung mit vielen Fakten, am Ende wird er zur Zusammenfassung.",
+  "ton_zitat": "Walker wuschen Stoffe in Becken mit Wasser, Soda und Urin.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Rote Buchstaben an einer Hauswand in Pompeji warben für Mieter.",
+    "grund": "Der Einstieg mit der Mietanzeige stellt eine konkrete Szene vor, die neugierig macht und den Ton für den ganzen Artikel setzt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Reich und Arm, frei und unfrei teilten Straßen und oft Häuser, aber nicht dasselbe Leben.",
+      "problem": "Der Merksatz fasst das Ergebnis am Ende noch einmal in einer Formel zusammen, die man schon vorher wusste. Er wirkt wie eine Lehre, die der Text nicht braucht."
+    }
+  ],
+  "urteil": "Lohnt sich, denn die Mietanzeige und die vergitterte Mühle tragen den Text, nur der Schluss fasst zu glatt zusammen.",
+  "datum": "2026-12-31",
+  "stand": "73abdcabd811"
+}

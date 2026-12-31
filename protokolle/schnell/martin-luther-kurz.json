@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/martin-luther-kurz.md",
+  "ton": 4,
+  "ton_grund": "Menschen und Konflikte tragen den Text, Szenen aus Worms und vom Bauernkrieg wechseln mit erklärenden Abschnitten; zum Ende hin wird er etwas sachlicher, bleibt aber erzählend.",
+  "ton_zitat": "Die Heere der Fürsten schlagen die Bauern nieder, bei Frankenhausen sterben Tausende.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am ersten Tag bittet Martin Luther um Bedenkzeit.",
+    "grund": "Die Szene in Worms ist konkret und zieht sofort hinein; die Leitfrage aus dem Einstieg wird am Ende beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Später billigt Luther sogar die Todesstrafe für Täufer.",
+      "problem": "Der Begriff „Täufer“ wird nirgends erklärt, obwohl er im Text mehrfach vorkommt. Ein Leser ohne Vorwissen weiß nicht, wer gemeint ist und warum die Todesstrafe hier brisant ist."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein lebendiger, gut gebauter Kurzartikel, dem nur eine unerklärte Gruppenbezeichnung fehlt.",
+  "datum": "2026-12-31",
+  "stand": "55842c1fa9eb"
+}

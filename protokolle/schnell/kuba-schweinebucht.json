@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/kuba-schweinebucht.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text, von der Szene der weißen Schuhe bis zur Freilassung der Gefangenen; im Mittelteil zu Mongoose und den Mordplänen wird er sachlicher, bleibt aber erzählend.",
+  "ton_zitat": "Im Weißen Haus gab es Widerspruch.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Mutter stirbt, die Großmutter bleibt gelähmt, Brüder sind verletzt.",
+    "grund": "Der Einstieg mit den weißen Schuhen führt in die Geschichte, und der Schluss nimmt das Bild wieder auf, sodass der Text rund wirkt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Am 20. August billigte Kennedy eine verschärfte Fassung des Programms mit mehr als 600 Mitarbeitern der CIA",
+      "problem": "Im Abschnitt „Mongoose und ein Schiff, das sinken sollte“ folgen Termine, Behörden, Decknamen und Personen in dichter Reihe, oft zwei Ereignisse pro Absatz. Man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist die Lehre, die Washington zog.",
+      "problem": "Mehrere Abschnitte enden mit einem kurzen Merksatz nach dem Muster „Das ist …“, „Die Wahrheit liegt nicht einfach in der Mitte.“, „Das muss man betonen“. Das Muster wiederholt sich und nimmt den Schlüssen einzelner Passagen etwas von ihrer Wirkung."
+    }
+  ],
+  "urteil": "Das Lesen lohnt sich: ein stark einsetzender, gut erzählter und sorgfältig abwägender Text, dessen dichter Mittelteil und die wiederkehrenden Merksätze ihn etwas bremsen.",
+  "datum": "2026-12-31",
+  "stand": "a3a15812e033"
+}

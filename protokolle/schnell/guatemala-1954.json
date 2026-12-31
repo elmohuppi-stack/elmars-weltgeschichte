@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/guatemala-1954.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt szenisch am Sender und erzählt die Invasion und die Tage des Rücktritts mit Menschen und Konflikten; in den Kapiteln über Washington und in „Was ans Licht kam“ reiht er dagegen mehr Akten, Daten und Namen aneinander, so dass der Ton zwischen Erzählung und Erklärung schwankt.",
+  "ton_zitat": "Am 18. Juni 1954 um 20.20 Uhr überschreitet Castillo Armas die Grenze von Honduras",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer den Apparat in Guatemala-Stadt aufdreht, soll glauben, irgendwo in den Bergen säßen mutige Männer am Mikrofon und narrten die Polizei.",
+    "grund": "Der Einstieg setzt eine konkrete Szene und löst sie gleich auf: Die Stimme aus dem Urwald sitzt in Miami. Das trägt die Leserin bis zur These."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Ihr Werbefachmann Edward Bernays, ein Pionier der Öffentlichkeitsarbeit, versorgt Journalisten mit Berichten über die rote Gefahr.",
+      "problem": "Der Absatz über die Lobby der Firma bringt in kurzer Folge Bernays, Corcoran, zwei Dulles-Brüder und Smith mit Ämtern und Verbindungen. Ohne Vorwissen behält man kaum, wer wen kennt, und der Faden zur Frage des Umsturzes geht unter."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das wird im Juni 1954 wichtig.",
+      "problem": "Solche Ankündigungen am Ende von Abschnitten kommen mehrfach vor. Sie geben dem Text einen Vorausblick-Ton, der sich wiederholt und den Leser nicht braucht, weil der Zusammenhang aus dem Text ohnehin folgt."
+    }
+  ],
+  "urteil": "Ja: ein gut erzählter, sauber belegter Text, dessen Mitte mit Lobby-Namen und Akten zu dicht gepackt ist.",
+  "datum": "2026-12-31",
+  "stand": "6d6b19788185"
+}

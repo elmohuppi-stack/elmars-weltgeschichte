@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/mittelalter/afrika-wald-savanne-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärender Ton mit szenischem Einstieg in Benin 1897; die Mitte entwickelt Zusammenhänge zwischen Land, Handel und Herrschaft, Spannung kommt nur punktuell auf.",
+  "ton_zitat": "Land gab es in vielen Gegenden reichlich, Menschen waren knapp.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Auf den Platten stand das Gedächtnis eines Hofes.",
+    "grund": "Der Schluss verbindet die Beute von 1897 mit dem Hauptgedanken des Artikels, dass Herrschaft sich über Erinnerung sichert."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im Kongo wurde nach einer verlorenen Schlacht um den Thron gekämpft",
+      "problem": "Der Absatz reiht Thronstreit, Beatriz Kimpa Vita, den heiligen Antonius und die Aussage über Christus in einer Kette, man muss zurücklesen, um die Beziehungen zu fassen. Ein Mittelpunkt, etwa Beatriz Kimpa Vita, würde den Absatz tragen."
+    }
+  ],
+  "urteil": "Ein gut lesbarer kurzer Text mit starkem Einstieg und klarem Schluss, dessen Mitte etwas zu dicht gepackt ist.",
+  "datum": "2026-12-31",
+  "stand": "da4ba1df1a29"
+}

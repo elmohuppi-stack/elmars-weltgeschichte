@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/eroberung-perus-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein Szenenanfang im Cajamarca-Platz und Atahualpas Gefangennahme trägt den Text; die Mitte erklärt das Inkareich und Wirtschaft ruhig, im letzten Drittel kehrt die Erzählung mit Manco und Vilcabamba zurück.",
+  "ton_zitat": "Das Reich lebte davon, dass oben gegeben und unten gearbeitet wurde.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Träger bringen eine Sänfte herein, darin sitzt Atahualpa, der Herr eines Reiches von Ecuador bis Chile.",
+    "grund": "Ein knapper Szenenbeginn mit Person, Ort und Gegensatz zwischen großem Reich und wenigen Männern, der sofort Neugier weckt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Ob der Herrscher jenes Buch wirklich zu Boden warf, erzählen nur die Sieger.",
+      "problem": "„Jenes Buch“ wurde im Text nie eingeführt. Der Schluss verweist auf eine Szene, die dem Leser fehlt, und die Pointe verpufft."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Dass es misslang, lag an der Aussaat, an Verstärkung und an indigenen Völkern",
+      "problem": "„Aussaat“ wird nicht erklärt. Ohne Vorwissen bleibt offen, warum die Belagerung an der Jahreszeit scheiterte."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine lebendige Erzählung mit klarer Frage und guter Gliederung; zwei unerklärte Stellen am Schluss und in der Mitte trüben das Verständnis ein wenig.",
+  "datum": "2026-12-31",
+  "stand": "a913dac36acd"
+}

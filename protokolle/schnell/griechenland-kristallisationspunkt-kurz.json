@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/griechenland-kristallisationspunkt-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein Erzählanfang mit Thales in Milet, danach überwiegend erklärende Abschnitte mit kurzen Szenen; der Ton bleibt im Verlauf gleich und wird zum Schluss etwas belehrend.",
+  "ton_zitat": "Sokrates schrieb nichts auf. Er ging durch die Stadt und fragte Leute, die sich für klug hielten, so lange, bis sie ins Stocken gerieten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Er suchte die Erklärung in der Natur selbst, und man durfte ihm widersprechen.",
+    "grund": "Der Einstieg zeigt in wenigen Sätzen, worum es geht, und setzt mit einer konkreten Person ein."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "greift nach einem Becher, um ihn trauern Freunde",
+      "problem": "In der Bildunterschrift fehlt das Wort „trauernde“; der Satz ist grammatisch falsch und stolpert beim Lesen und Vorlesen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Griechen haben uns selten die richtige Antwort hinterlassen. Aber sie haben uns gezeigt, wie man fragt, begründet und widerspricht.",
+      "problem": "Der Merksatz am Schluss ist ein Muster, das der Text vorher nicht gebraucht hat; er fasst zusammen, was die Geschichte schon gezeigt hat."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text ist anschaulich und klar; die Schwächen sind ein Schreibfehler in einer Bildunterschrift und ein Merksatz zum Schluss.",
+  "datum": "2026-12-31",
+  "stand": "355313e6b7f9"
+}

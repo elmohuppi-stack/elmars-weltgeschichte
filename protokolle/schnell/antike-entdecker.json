@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/antike-entdecker.md",
+  "ton": 4,
+  "ton_grund": "Der Text trägt Menschen und Konflikte, von Hanno über Zhang Qian bis Gan Ying; im Ptolemäus-Teil und bei den Quellenfragen wird er lexikonhafter, bleibt aber erzählend.",
+  "ton_zitat": "Erkundung war hier ein Teil der Eroberung.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Hanno hört nachts Trommeln und versteht sie nicht.",
+    "grund": "Der Rahmen aus zwei Küsten gibt dem Text einen klaren Bogen, den die Schlussabschnitte wieder aufnehmen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Kenntnis der Antike ging nicht verloren, aber sie wurde zu Büchern, und Bücher fahren nicht zur See.",
+      "problem": "Viele Abschnitte enden mit einem knappen Merksatz, etwa „Geholfen hat es ihm wenig.“ oder „Und den Preis zahlten oft andere.“. Wenn fast jeder Abschnitt so schließt, wirkt es wie ein Muster und nimmt den Schlüssen die Wirkung."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Ein Mann namens Diogenes, so gibt Ptolemäus seinen Vorgänger wieder, sei auf der Rückfahrt von Indien",
+      "problem": "Im Ptolemäus-Abschnitt folgen viele Namen, Länder und Zahlen dicht aufeinander; man muss zurücklesen, um die Quellen auseinanderzuhalten."
+    }
+  ],
+  "urteil": "Ein lesenswerter Längsschnitt mit starken Szenen; die Ptolemäus-Passagen und die Merksätze am Absatzende kosten etwas Tempo.",
+  "datum": "2026-12-31",
+  "stand": "4a2b6b1d1b66"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/alltag/fustat-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit dem Brief des Kaufmanns ist erzählerisch, die Kapitel dazwischen werden sachlich-erklärend; das Ende kehrt zur Szene nur leise zurück.",
+  "ton_zitat": "Wer nicht selbst fährt, vertraut Waren einem Partner an.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Weggeworfen hat ihn niemand, weil man Schriften mit dem Namen Gottes nicht vernichten durfte.",
+    "grund": "Der Text beginnt mit einem Brief und einer Erklärung, die Neugier weckt und zugleich die Kammer als Ort einführt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Rund 400.000 Fragmente sammelten sich in der Geniza der Ben-Esra-Synagoge an.",
+      "problem": "Der Absatz „Die Kammer“ drängt Zahlen, Namen und Jahre in kurzer Folge: 400.000, 1897, 193.000, zwei Schwestern, Goitein, 35.000, Maimonides. Man muss an mehreren Stellen zurücklesen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Rund 400.000 Fragmente sammelten sich in der Geniza der Ben-Esra-Synagoge an.",
+      "problem": "„Geniza“ wird im Kurztext nie erklärt. Der Leser ohne Vorwissen weiß nicht, dass es ein Lagerraum für Schriften ist, in dem man beschriebenes Papier aufbewahrte."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Jahrzehnte später erschloss Shelomo Dov Goitein die Papiere in einem großen Werk, mit rund 35.000 Menschen darin.",
+      "problem": "„Mit rund 35.000 Menschen darin“ stolpert: Gemeint sind Personen, die in den Papieren genannt werden. Der Satz sollte das klar sagen."
+    }
+  ],
+  "urteil": "Lohnt sich: ein lebendiger Einstieg und ein anschauliches Bild der Händlerwelt, dessen Mitte mit Zahlen und Namen dichter ist, als die Kürze verträgt.",
+  "datum": "2026-12-31",
+  "stand": "8a46ae050d8c"
+}

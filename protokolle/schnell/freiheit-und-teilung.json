@@ -1,42 +1,27 @@
 {
   "datei": "content/epochen/neuzeit/freiheit-und-teilung.md",
   "ton": 4,
-  "ton_grund": "Menschen wie Gandhi, Dyer, Jinnah und die Bauern tragen den Text, und die Fakten kommen dort, wo die Geschichte sie braucht; in den Abschnitten über Liga, Krieg und Hunger wird er zwischendurch dichter und sachlicher, bleibt aber erzählend.",
-  "ton_zitat": "Die Geste verstand jeder Bauer. Überall begannen Menschen Salz zu sieden.",
+  "ton_grund": "Der Text trägt Menschen und Konflikte von Nehrus Mitternachtsrede über Amritsar bis zu den Zügen der Teilung und zum Mord an Gandhi; in den Abschnitten zu Wahlen, Krieg und Verhandlungen wird er für einige Absätze sachlicher, kehrt aber zu Szenen zurück.",
+  "ton_zitat": "Trupps zogen mit Listen durch die Viertel, um Häuser der anderen zu finden.",
   "dichte": "passend",
-  "verstaendlichkeit": "teils",
+  "verstaendlichkeit": "gut",
   "stil": "teils",
   "inhalt": "gut",
   "deutung": "gut",
   "aufbau": "gut",
   "form": "gut",
   "staerke": {
-    "zitat": "Der Mann, den viele den Vater dieser Freiheit nannten, war nicht dabei.",
-    "grund": "Der Anfang setzt die Nehru-Rede mit der Nacht der Unabhängigkeit gegen einen abwesenden Gandhi; daraus folgt die Leitfrage sofort, und der Leser will wissen, wie beides zusammenpasst."
+    "zitat": "Gewaltfrei war der Kampf gegen die Briten weitgehend, das Verhältnis zwischen den Indern war es nicht.",
+    "grund": "Die Leitfrage vom Anfang wird am Ende in einer knappen Deutung beantwortet, die Gandhis Kampf und die Teilung zusammenbindet, ohne den Text zu wiederholen."
   },
   "befunde": [
     {
-      "feld": "verstaendlichkeit",
-      "zitat": "Die Regierung verbot vorübergehend die Organisation RSS, in deren Umfeld Godse gestanden hatte.",
-      "problem": "Die RSS wird nirgends erklärt, weder als Organisation noch als Teil der hindu-nationalistischen Bewegung. Ohne Vorwissen bleibt offen, was verboten wurde und warum es für Godse wichtig ist."
-    },
-    {
-      "feld": "verstaendlichkeit",
-      "zitat": "Die Fürstenstaaten mussten sich für eine Seite entscheiden.",
-      "problem": "Der Begriff Fürstenstaaten wird nicht erklärt. Der Leser muss raten, dass es sich um die halbunabhängigen Königreiche unter britischer Oberhoheit handelt."
-    },
-    {
-      "feld": "verstaendlichkeit",
-      "zitat": "Vertrieben wurden je nach Schätzung mehr als zehn bis achtzehn Millionen Menschen.",
-      "problem": "Die Angabe „mehr als zehn bis achtzehn Millionen“ ist sprachlich schief: „mehr als“ und eine Spanne passen nicht zusammen. Gemeint ist wohl etwa zehn bis achtzehn Millionen; die Frage im Kopf nennt dagegen „mehr als zehn Millionen“."
-    },
-    {
       "feld": "stil",
-      "zitat": "Aber die Frage war nicht mehr, ob Indien sich regieren würde, sondern wann und wie.",
-      "problem": "Die Formel „nicht mehr …, sondern …“ kehrt im Text oft wieder, etwa bei „Das war keine Passivität“ und bei „nicht vernichtet, sondern beschämt und gewonnen“. Einzeln wirkt sie treffend, in Serie wird sie zum Muster."
+      "zitat": "Beide Erinnerungen haben ihre Toten.",
+      "problem": "Die Merksätze am Ende mancher Abschnitte, etwa „Beide Erinnerungen haben ihre Toten.“ oder „Die Vorstellung, Indien sei allein durch Fasten und Beten frei geworden, lässt viel weg.“, kommen in mehreren Kapiteln wiederholt vor. Beim Vorlesen wirkt das gleichförmig, weil jeder Abschnitt mit einer ähnlich gebauten Pointe schließt."
     }
   ],
-  "urteil": "Ja, das Lesen lohnt sich: Gandhi, Jinnah und die Menschen in Amritsar, am Salzwerk und in den Zügen tragen den langen Text; ein paar unerklärte Begriffe und die Formel „nicht mehr … sondern“ bremsen ihn nur leicht.",
-  "datum": "2026-12-28",
-  "stand": "3cb957948230"
+  "urteil": "Lohnt sich das Lesen: ja, eine gut erzählte, quellenbewusste Geschichte der Unabhängigkeit mit klarer Leitfrage; die Merksätze am Ende vieler Abschnitte sind das Einzige, was den Lesefluss gelegentlich bremst.",
+  "datum": "2026-12-31",
+  "stand": "914b3b6bbc67"
 }

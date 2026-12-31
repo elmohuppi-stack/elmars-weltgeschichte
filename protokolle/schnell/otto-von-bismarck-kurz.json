@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/otto-von-bismarck-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt und endet mit einer Szene am Telegramm und am Sarg, dazwischen tragen Menschen und Konflikte die Erzählung; der Mittelteil zu den Kriegen wird berichtender, der Ton bleibt aber durchgehend erzählend.",
+  "ton_zitat": "Er regiert trotzdem jahrelang ohne gebilligten Haushalt, lässt Steuern einziehen und die Armee umbauen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Mann, der an jenem Juliabend den Stift nahm, hatte sich die Erlaubnis dazu vom König geholt.",
+    "grund": "Ein Satz schließt den Bogen von der Anfangsszene zur Frage nach der Macht des Kanzlers und macht die Abhängigkeit vom König greifbar."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Aus dem Gegner wird für Jahrzehnte ein Feind.",
+      "problem": "Ein Merksatz am Ende des Absatzes, wie er mehrfach vorkommt. Er wiederholt, was der Absatz schon gezeigt hat, und nimmt dem Leser den Schluss ab."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Menschen dort bekommen eine Herrschaft, die sie nicht gewählt haben.",
+      "problem": "Wieder ein Merksatz nach einer Sachaussage. Zusammen mit den anderen Absatzenden entsteht ein Muster, das den Text belehrender wirken lässt, als er ist."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Zwei Jahre später streiten die Sieger um die Beute, und die preußische Armee schlägt Österreich bei Königgrätz.",
+      "problem": "Im Kapitel „Drei Kriege“ folgen Jahreszahlen, Gebiete, Parlamentsbeschluss und Schlachten dicht aufeinander. Ohne Vorwissen verliert man bei Dänemark, Österreich und dem Haushaltskonflikt schnell den Faden."
+    }
+  ],
+  "urteil": "Eine lesenswerte, gut erzählte Kurzfassung mit klarem Faden; der Mittelteil zu den Kriegen ist dichter und trockener, und die Merksätze am Absatzende bremsen den Lesefluss etwas.",
+  "datum": "2026-12-31",
+  "stand": "334d56a38c7d"
+}

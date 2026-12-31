@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/macht/07-erster-weltkrieg-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit der Times-Meldung und den Frauen in Petrograd trägt, doch der Großteil erklärt Zusammenhänge zwischen Fabriken, Äckern und Banken; der Ton bleibt über den ganzen Text auf der Erklärungsebene.",
+  "ton_zitat": "Britannien zerlegte die Arbeit gelernter Männer in kleine Schritte und gab sie an Ungelernte, vor allem an Frauen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Menschen und Korn waren da. Sie kamen nur nicht zusammen.",
+    "grund": "Ein knapper Satz bringt die Hungerkrise in Russland auf den Punkt, ohne Erklärung und ohne Pathos."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Kette aus Schulden und Reparationen hielt nur, solange neue amerikanische Kredite flossen.",
+      "problem": "Reparationen wird nirgends erklärt; ohne Vorwissen fehlt der Begriff an einer tragenden Stelle des Schlusses. Ein Halbsatz zur Bedeutung würde genügen."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Am Ende schuldete Europa den USA mehr als zehn Milliarden Dollar.",
+      "problem": "Der Schluss besteht aus Zahlen, Ausblick und drei Verweisen auf andere Teile und die lange Fassung; die Frage aus dem Einstieg wird nur nebenbei beantwortet, und der letzte Absatz wirkt angehängt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein klarer, anschaulicher Kurztext, dessen Schluss schwächer ist als sein Anfang und die Mitte.",
+  "datum": "2026-12-31",
+  "stand": "a1618f255cbb"
+}

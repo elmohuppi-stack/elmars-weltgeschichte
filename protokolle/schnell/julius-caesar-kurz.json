@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/antike/julius-caesar-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein Ereignis trägt den Text: Caesars Gnade und ihr Preis; die Szenen (Pharsalos, Cato in Utica, die Iden des März) tragen die Fakten, und die Spannung hält bis zum Schluss.",
+  "ton_zitat": "Er lässt ihn gehen und gibt ihm sein Geld mit.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Augusttag in Griechenland, 48 vor Christus.",
+    "grund": "Der Einstieg setzt mit einer konkreten Szene und einem Satz Caesars ein und stellt die Frage des Textes, ohne ihn zu verraten."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Caesar ging so weit, wie die Lage es zuließ, und dann noch weiter.",
+      "problem": "Die Antithese und die Formel in Serie („Er borgte, bevor er besaß, führte Krieg ohne Auftrag“) wirken wie ein Merksatz am Schluss; die Muster häufen sich im letzten Drittel und machen den Ton etwas pathetisch."
+    }
+  ],
+  "urteil": "Ja, der Text ist eine spannende, gut lesbare Kurzfassung; er verliert nur am Schluss etwas an Konkretheit durch Merksätze.",
+  "datum": "2026-12-31",
+  "stand": "bc91ba3cf22a"
+}

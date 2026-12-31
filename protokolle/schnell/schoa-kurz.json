@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/schoa-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text ist ein Bericht mit Erklärung, getragen von zwei Szenen am Anfang und am Ende (Anwalt Siegel in München, Stolperstein); die Mitte bleibt sachlich-chronologisch, ohne dass der Ton kippt.",
+  "ton_zitat": "In Vernichtungsorten wie Treblinka und Auschwitz wurden Menschen aus ganz Europa mit Gas getötet, die meisten am Tag ihrer Ankunft.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Zwölf Jahre später finden sowjetische Soldaten in Auschwitz Lagerhäuser voller Koffer mit Namen.",
+    "grund": "Der Einstieg setzt zwei Bilder gegeneinander, die den ganzen Weg von der Entrechtung bis zum Mord vorwegnehmen, und gibt dem Thema sofort Menschen und Gewicht."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Seit 1941 erschossen Einsatzgruppen, Polizei und Helfer hinter der Ostfront",
+      "problem": "Einsatzgruppen, Wannsee und Judenältester bleiben ohne Erklärung. Die Kurzfassung muss für sich stehen und ist dort nicht ganz verständlich, wenn man den Begriff nicht schon kennt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Juden waren keine stummen Opfer.",
+      "problem": "Die Form „keine X, sondern Y“ und die Serie kurzer Merksätze („Die meisten schauten weg.“, „Unvermeidlich war nichts davon“) prägen die Schlussabschnitte und fallen beim Vorlesen auf."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text verbindet eine starke Eröffnung mit einem klaren Gang von Boykott zu Mord und Widerstand, und die Kurzfassung macht neugierig auf den langen Artikel; die Begriffe der Mitte könnten etwas mehr erklärt werden.",
+  "datum": "2026-12-31",
+  "stand": "a3e48d150c4c"
+}

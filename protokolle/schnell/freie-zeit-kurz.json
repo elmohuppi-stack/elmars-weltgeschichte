@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/freie-zeit-kurz.md",
+  "ton": 2,
+  "ton_grund": "Die Szene am Fabriktor eröffnet den Text, danach folgt der Abschnitt „Erkämpfte Stunden“ als Kette aus Jahreszahlen und Ereignissen, sodass der Ton im Verlauf ins Lexikonhafte kippt.",
+  "ton_zitat": "1856 setzten Bauarbeiter in Melbourne den Achtstundentag durch, Deutschland führte ihn 1918 ein.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Fabriktor läutet die Glocke. Bis zum Abend gehört der Tag dem Betrieb.",
+    "grund": "Ein konkretes Bild eröffnet das Thema und stellt die Frage nach der Arbeitszeit ohne Umweg."
+  },
+  "befunde": [
+    {
+      "feld": "ton",
+      "zitat": "Seit 1963 gilt in der Bundesrepublik ein bundesweiter Mindesturlaub.",
+      "problem": "Der Abschnitt „Erkämpfte Stunden“ reiht Personen, Jahre und Gesetze aneinander, ohne Menschen oder Konflikte zu zeigen. Die Szene vom Anfang trägt nicht bis in den Mittelteil, deshalb wirkt der Text dort wie ein Bericht."
+    }
+  ],
+  "urteil": "Lohnt sich als kurze Einführung, weil der Anfang neugierig macht, während der Mittelteil nur Daten nennt.",
+  "datum": "2026-12-31",
+  "stand": "a3e571017bba"
+}

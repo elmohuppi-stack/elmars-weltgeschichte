@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/israel-und-diaspora-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eröffnung und einzelne Passagen erzählen szenisch, die Abschnitte dazwischen erklären Zusammenhänge in knappen Jahreszahlen; die Erzählung trägt den Text nur am Anfang.",
+  "ton_zitat": "Israel führte Krieg in Gaza, dessen Gesundheitsministerium bis Ende 2026 knapp 75.000 Tote zählte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Flugzeug aus Bagdad landet, und eine Gemeinde, die mehr als zweitausend Jahre im Irak gelebt hatte, verlässt ihre Heimat.",
+    "grund": "Ein konkreter Moment auf dem Flughafen öffnet den Text und macht die Vertreibung und den Neuanfang sofort anschaulich."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Ägypten (1979) und Jordanien (1994) schlossen Frieden. Oslo brachte 1993 einen Händedruck",
+      "problem": "Im Abschnitt „Kriege und Frieden“ folgen Jahreszahlen und Namen in dichter Reihe, und die Chronologie springt zurück von 1994 auf 1993. Man muss zurücklesen, um die Reihenfolge zu erkennen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Oslo brachte 1993 einen Händedruck, doch Attentate, Siedlungsbau und gescheiterte Gespräche zerstörten die Hoffnung.",
+      "problem": "Oslo und die Hamas (2023 als „die Hamas“ eingeführt) werden nicht erklärt. Wer die Abkommen nicht kennt, versteht den Verlauf nur mit Mühe."
+    }
+  ],
+  "urteil": "Lohnt sich als dichter Überblick mit einer starken Eröffnung; die Mitte liest sich wie eine Chronik, und ohne Vorwissen fehlen Oslo und die Hamas als Erklärungen.",
+  "datum": "2026-12-31",
+  "stand": "d49a6574efab"
+}

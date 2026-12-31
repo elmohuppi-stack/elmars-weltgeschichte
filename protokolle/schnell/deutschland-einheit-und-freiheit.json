@@ -1,42 +1,42 @@
 {
   "datei": "content/epochen/neuzeit/deutschland-einheit-und-freiheit.md",
-  "ton": 3,
-  "ton_grund": "Szenen stehen am Anfang (Hambach, Versailles), bei den Barrikaden und in den Kapiteln über Weber und Köpenick; dazwischen überwiegen erklärende Zusammenhänge, und dieser Wechsel bleibt bis zum Schluss gleich.",
-  "ton_zitat": "Dann regierte er vier Jahre ohne bewilligten Haushalt.",
+  "ton": 4,
+  "ton_grund": "Szenen wie Hambach, die Barrikaden in Berlin, der Spiegelsaal und Köpenick tragen die Abschnitte; die Kapitel über Bund, Zollverein und Verfassung erklären dagegen ruhig, der Ton bleibt über den ganzen Text gleich.",
+  "ton_zitat": "Es ging um mehr als Geld: Wem gehörte die Armee, dem König oder dem Land?",
   "dichte": "dicht",
   "verstaendlichkeit": "teils",
   "stil": "teils",
   "inhalt": "gut",
   "deutung": "gut",
   "aufbau": "gut",
-  "form": "gut",
+  "form": "teils",
   "staerke": {
-    "zitat": "Keine vierzig Jahre später, am 18. Januar 1871, stehen in einem anderen Schloss andere Menschen.",
-    "grund": "Die beiden Szenen von Hambach und Versailles stellen die Leitfrage schon im Einstieg, und der Leser will wissen, wie man von der einen zur anderen kommt."
+    "zitat": "Am 27. Mai 1832 zieht eine lange Menschenkette den Berg zu einer Burgruine in der Pfalz hinauf.",
+    "grund": "Der Einstieg setzt eine Szene mit Menge, Fahnen und Anlass, und die Leitfragen des Textes ergeben sich daraus von selbst."
   },
   "befunde": [
     {
       "feld": "stil",
-      "zitat": "War das Verrat an der Freiheit? Oder die kluge Einsicht, dass Einheit zuerst komme und Freiheit folgen werde?",
-      "problem": "Rhetorische Fragen kehren in fast jedem Kapitel wieder („War das eine schlechte Ordnung?“, „War das Fürsorge oder Bestechung?“, „War das eine Verfassung mit Zukunft?“). Sie wirken nach einigen Kapiteln wie ein Griff, der die Antwort schon vorwegnimmt."
-    },
-    {
-      "feld": "stil",
-      "zitat": "Auch das gehört in jede Bilanz des Kaiserreichs.",
-      "problem": "Am Ende mehrerer Abschnitte steht ein Merksatz nach demselben Muster („Auch das gehört zur deutschen Geschichte“, „Auch das gehört in jede Bilanz“). Die Wiederholung macht den Text formelhaft."
+      "zitat": "Man kann darin den Rückzug eines Bürgertums sehen, das von der Politik ausgeschlossen war.",
+      "problem": "Das Muster „Man kann … Man kann aber auch …“ und die Schlusssätze „Beides ist wahr“ oder „Auch das gehört“ kehren in vielen Abschnitten wieder und wirken als Formel, nicht als Abwägung im Einzelfall."
     },
     {
       "feld": "verstaendlichkeit",
-      "zitat": "Wer im Vormärz politisch lernen wollte, konnte es in Karlsruhe oder Stuttgart eher als in Berlin oder Wien.",
-      "problem": "Der Begriff Vormärz wird nirgends erklärt, ebenso wenig Restauration, Landwehr und Demagogen. Ein Leser ohne Vorwissen muss hier raten; die Erklärung könnte in einem Satz stehen."
+      "zitat": "Nun lief der Rückversicherungsvertrag mit Russland aus, Russland und Frankreich rückten zusammen.",
+      "problem": "Der Rückversicherungsvertrag wird nicht erklärt; wer die Bündnislage nicht kennt, versteht den Sprung in der Außenpolitik nicht."
     },
     {
       "feld": "dichte",
-      "zitat": "Um Schleswig geriet das Parlament in Streit mit Dänemark und erlebte, dass es keine eigene Armee besaß, sondern auf Preußen angewiesen war.",
-      "problem": "Der Absatz über die Nationalversammlung bringt in kurzer Folge Posen, Schleswig, Wien, Blum, die Reichsverfassung und Rastatt. Man muss sich mehrere Ereignisse gleichzeitig merken, bevor der Faden wieder aufgenommen wird."
+      "zitat": "Robert Koch entdeckte die Erreger der Tuberkulose und der Cholera",
+      "problem": "Im Kapitel über Fabriken, Labore und Frauenvereine stehen Namen, Erfindungen und Bewegungen dicht in Reihe, sodass man für einzelne Absätze zurücklesen muss."
+    },
+    {
+      "feld": "form",
+      "zitat": "Der Maler Anton von Werner war dabei und hat den Augenblick später mehrfach gemalt",
+      "problem": "Die Bildzeile zum Kaiserproklamations-Gemälde trägt einen kaputten Quellenlink: Statt einer Klammer steht „%28“ im Text, der Rohcode ist unter dem Bild sichtbar."
     }
   ],
-  "urteil": "Lohnt sich das Lesen: Ja, der Text zieht mit zwei Szenen hinein und beantwortet seine Leitfrage ehrlich mit Für und Wider; er wird aber an einigen Stellen durch rhetorische Fragen, Merksätze und unerklärte Fachbegriffe gebremst. Zusätzlich zeigt die Bildunterschrift zur Kaiserproklamation einen kaputten Quellenlink als Rohtext (Formfehler).",
-  "datum": "2026-12-28",
-  "stand": "4232e78dddaa"
+  "urteil": "Lohnt sich: Szenen und klare Leitfragen tragen den Text, nur die Erklärpassagen zu Bund und Zollverein sind etwas trocken und die Formeln im Abwägen fallen auf.",
+  "datum": "2026-12-31",
+  "stand": "3fc320b47def"
 }

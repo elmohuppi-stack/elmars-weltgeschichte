@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/naturforscher-reisen-kurz.md",
+  "ton": 4,
+  "ton_grund": "Die Erzählung trägt sich über Merian, Humboldt und Wallace mit Menschen und Konflikten; im letzten Abschnitt wird sie etwas abstrakter, bleibt aber bei Menschen.",
+  "ton_zitat": "Ein junger Malaie namens Ali kochte für ihn, lernte schießen und präparieren und brachte es auf rund 5.000 Vogelbälge.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im August 1852 brennt mitten auf dem Atlantik ein Schiff.",
+    "grund": "Der Einstieg setzt mit einer konkreten Szene ein, und der Bogen von der Blechkiste zur Malerin des 17. Jahrhunderts trägt durch den ganzen Text."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wo ein Tier lebt, erzählt also von der Vergangenheit der Erde.",
+      "problem": "Mehrere Absätze schließen mit einem Merksatz (auch „Ein Tier versteht man erst mit seiner Umgebung.“). Das Muster verflacht die Szenen am Ende der Abschnitte und wirkt vorlesend belehrend."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine lebendige Kurzfassung mit guten Figuren; die Merksätze am Absatzende sind der einzige Schwachpunkt.",
+  "datum": "2026-12-31",
+  "stand": "e378f7f6a9be"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/soldaten/02-legion.md",
+  "ton": 4,
+  "ton_grund": "Ligustinus, Pullo und Vorenus, Apion und Polion tragen den Text, und die Fakten kommen dort, wo die Geschichte sie braucht; gegen Ende wird der Ton reflektierender, bleibt aber erzählerisch.",
+  "ton_zitat": "Pullo geriet in Bedrängnis, ein Speer verklemmte seine Schwertscheide, Vorenus hieb ihn heraus.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wettstreit und Rettung lagen in derselben Minute.",
+    "grund": "Die Anekdote um Pullo und Vorenus verdichtet, was den Legionskampf ausmachte, in einen einzigen Satz."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Caelius war wie Ligustinus über fünfzig und noch immer im Dienst.",
+      "problem": "Der Abschnitt „Wer nicht heimkam“ lässt Marcus Caelius im Jahr 9 fallen, hier steht er aber als noch dienender Mann. Der Widerspruch fällt beim Lesen auf und muss korrigiert werden."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Entzündete Augen klingen harmlos. Für einen Mann, der Wache stehen soll, waren sie es nicht.",
+      "problem": "Am Ende vieler Absätze steht ein Merksatz, der die Pointe schon erklärt, etwa auch „Kein Schlachtbericht sagt so viel über das, was lange Dienstzeiten bedeuteten.“ Die Wiederkehr dieses Musters bremst den Lesefluss."
+    }
+  ],
+  "urteil": "Lohnt sich: eine lebendig erzählte, gut verständliche Reise durch das Leben im Legionsdienst, deren Schwächen ein Widerspruch zu Caelius und die vielen Merksätze am Absatzende sind.",
+  "datum": "2026-12-31",
+  "stand": "e51a27f1ee6f"
+}

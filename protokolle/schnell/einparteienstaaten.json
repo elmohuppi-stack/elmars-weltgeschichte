@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/einparteienstaaten.md",
+  "ton": 4,
+  "ton_grund": "Szenen und Menschen wie Hu Jintao, Calles, Tlatelolco und Chruschtschow tragen die Abschnitte; die Kapitel über China und den Streit der Schulen werden erklärender, bleiben aber an Fällen festgemacht.",
+  "ton_zitat": "Damit war eine Regel geboren, die erstaunlich lange hielt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Hu wirkt, als wolle er nicht gehen.",
+    "grund": "Die Eröffnungsszene zeigt einen Vorgang, den niemand klären kann, und hält damit die Frage offen, die der Artikel dann beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die eine Schule, zu der Geddes und Svolik gehören, erklärt sie vor allem mit den Einrichtungen",
+      "problem": "Der Abschnitt »Darüber lässt sich streiten« reiht in kurzer Folge Geddes, Svolik, Levitsky, Way, Besley, Kudamatsu, Nathan, Mao und Xi aneinander. Ohne Vorwissen muss man sich zu viele Namen und Lager gleichzeitig merken. Eine Schule pro Absatz würde reichen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Eine Regel hält erst, wenn sie auch gegen ihren Urheber gilt.",
+      "problem": "Der Merksatz steht am Ende eines Absatzes, der schon alles gesagt hat. Solche Schlusssätze kommen im späten Teil mehrfach vor und klingen nach Lehrsatz statt nach Erzählung."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich: Die Leitfrage wird über drei Fälle durchgehalten, doch der Streitabschnitt verlangt viele Namen auf einmal und die Merksätze am Ende der Absätze wiederholen sich.",
+  "datum": "2026-12-31",
+  "stand": "38ba2aebddcb"
+}

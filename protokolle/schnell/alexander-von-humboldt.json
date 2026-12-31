@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/alexander-von-humboldt.md",
+  "ton": 4,
+  "ton_grund": "Szenen wie der Trauerzug von 1848 und die Frau am Atabapo tragen den Text, im Mittelteil über Paris und Kosmos wird er stellenweise sachlicher, bleibt aber erzählerisch.",
+  "ton_zitat": "Die Reihe war kein einzelnes Buch, sondern ein Gebäude mit vielen Flügeln.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er gehört zu beiden Seiten, oder zu keiner ganz.",
+    "grund": "Die Eingangsszene verdichtet das Thema des Textes, den Mann zwischen Hof und Volk, in einem Satz, und der Text löst das Versprechen danach ein."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Der Botaniker Carl Sigismund Kunth, Neffe des alten Hauslehrers, übernahm große Teile.",
+      "problem": "In den Abschnitten über das Reisewerk und den Pariser Alltag reiht sich Name an Name und Jahr an Jahr; man muss zurücklesen, um zu behalten, wer was tat."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Er verspottete die Berliner Kreuzzeitung und die Geistlichen",
+      "problem": "Die Kreuzzeitung wird nicht erklärt; ohne Vorwissen bleibt offen, wer damit gemeint ist und warum die Zeitung hier zählt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Freiheit kostet, und er hatte sie großzügig ausgegeben.",
+      "problem": "Der Text setzt gern pointierte Merksätze an das Ende von Abschnitten, zum Beispiel auch „Das ist kein Diebstahl im heutigen Sinn“. Gleichen sie einander, wirkt das nach einer Masche und nimmt den Schlüssen etwas Gewicht."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Im April 1789, wenige Wochen vor dem Sturm auf die Bastille, wechselte er nach Göttingen.",
+      "problem": "April und Juli 1789 liegen gut drei Monate auseinander, nicht wenige Wochen. Verdacht auf eine ungenaue Zeitangabe; im Text selbst nicht zu klären."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut erzählter Text, dessen Mitte mit Namen und Zahlen zu dicht gepackt ist und dessen Merksätze gelegentlich zu gleichförmig sind.",
+  "datum": "2026-12-31",
+  "stand": "f520abfae046"
+}

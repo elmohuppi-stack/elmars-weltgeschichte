@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/selbstregierung-vor-der-demokratie-kurz.md",
+  "ton": 4,
+  "ton_grund": "Jeder Kapitelanfang setzt eine Szene oder einen Ort (Athen, Uttaramerur, Venedig, Florenz, Nordamerika), Menschen und Konflikte tragen den Text; die Kapitel zum Losen und zur Gleichheit werden zwischendurch erklärender, bleiben aber konkret.",
+  "ton_zitat": "Wer wählt, bevorzugt den Bekannten, den Redegewandten, den Sohn aus gutem Haus.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein kleiner Junge zieht, weil er niemanden begünstigen kann.",
+    "grund": "Ein einzelnes, konkretes Bild erklärt das Losverfahren und die Grenzen der Gleichheit zugleich, ohne es auszusprechen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Was fast überall fehlte, war nicht das Verfahren, sondern der allgemeine Anspruch.",
+      "problem": "Die Formel „nicht …, sondern …“ kommt im Schlussteil mehrmals vor und klingt nach einer gesetzten Pointe; ein konkreter Satz würde mehr tragen."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut erzählter Überblick, der mit konkreten Orten und Menschen neugierig auf den langen Artikel macht.",
+  "datum": "2026-12-31",
+  "stand": "7e37b32919de"
+}

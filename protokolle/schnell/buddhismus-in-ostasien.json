@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/buddhismus-in-ostasien.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Streite und Szenen tragen den Text (Nonnen, Wonhyo, Honen, Nichiren, Dogen), die Erklärung der Schulen und Machtverhältnisse kommt dazwischen; der Ton bleibt von Anfang bis zum Schluss gleich, die Schlussabschnitte werden etwas summarischer.",
+  "ton_zitat": "Dann nahmen Beamte den drei Nonnen ihre Gewänder ab, sperrten sie ein und schlugen sie öffentlich am Markt von Tsubakiichi.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Man nahm, was man finden konnte.",
+    "grund": "Ein kurzer Satz, der die Lage der ersten Nonnen mit einer Pointe fasst und sofort neugierig macht."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Sie bauten 1601 bei Hue die Pagode Thien Mu und holten Mönche aus China.",
+      "problem": "Der Abschnitt über Vietnams Süden reiht in wenigen Sätzen Pagode, Meister, Reisebericht, Schulzweig und Linie aneinander, mit Namen wie Dashan, Lam Te und Lieu Quan. Man muss zurücklesen, um die Linien auseinanderzuhalten; hier genügten zwei der Namen."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Der Mönch Genshin schilderte 985 in einem viel gelesenen Buch die Höllen in grausigen Einzelheiten und daneben das reine Land in leuchtenden Farben.",
+      "problem": "Im Kapitel „Ein Name genügt“ drängen sich Jahreszahlen, Namen und Bauwerke (Genshin, Kuya, Phönixhalle, Honen) in einem Absatz. Der Gedanke, dass Amida ein Ausweg aus der verfallenden Zeit war, geht darin etwas unter."
+    }
+  ],
+  "urteil": "Ein dichter, aber gut erzählter Längsschnitt, der sich lohnt; die Dichte liegt in den Abschnitten über Vietnam und das Reine Land, nicht im Gesamtbogen.",
+  "datum": "2026-12-31",
+  "stand": "65cfdf273296"
+}

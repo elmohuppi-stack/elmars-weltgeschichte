@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/habsburg/04-heiraten-kurz.md",
+  "ton": 4,
+  "ton_grund": "Eine Szene in Gent öffnet den Text, Maria, Maximilian und die Krone tragen die Erzählung, und die Fakten kommen dort, wo die Geschichte sie braucht; der Schlussabsatz wird argumentativer, bleibt aber am Thema.",
+  "ton_zitat": "Gegen Frankreich sucht Maximilian Verbündete in Spanien.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Braut von Gent brauchte Schutz und brachte ein Reich.",
+    "grund": "Der Schluss nimmt die Eingangsfrage auf und beantwortet sie knapp, ohne den Text zu wiederholen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Ungarn gibt es plötzlich zwei Könige, Bürgerkrieg und bald drei Teile.",
+      "problem": "Der Abschnitt „Eine Wette und ihr Preis“ bringt Doppelhochzeit, Tod Maximilians, Königswahl, Fugger, Mohács und den Erbfall in Ungarn in wenigen Absätzen. Man muss zurücklesen, um die Reihenfolge und die Beteiligten zu behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Jagiellonen, denen er angehört, haben damals allen Grund, sich selbst für die künftigen Erben zu halten.",
+      "problem": "Die Jagiellonen werden nicht erklärt; ohne Vorwissen ist unklar, wer sie sind und warum sie Ansprüche auf Böhmen und Ungarn haben. Auch „Kurfürsten“ und die Königswahl bleiben ohne Erklärung."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Länder ließen sich erben, Geld dagegen nicht befehlen.",
+      "problem": "Die Gegenüberstellung in Merksätzen wie „Geerbt ist dort vor allem eine Front.“ kommt am Ende mehrerer Abschnitte vor und klingt nach Lehrsatz statt nach Szene. Das bremst den Schluss, der sonst gut trägt."
+    }
+  ],
+  "urteil": "Ein lesenswerter Kurztext, der mit der Gent-Szene anfängt und seine Frage gut beantwortet; die dichte Mitte mit den Jagiellonen und den Königswahlen verlangt aber ohne Vorwissen Zurücklesen.",
+  "datum": "2026-12-31",
+  "stand": "c026df84148f"
+}

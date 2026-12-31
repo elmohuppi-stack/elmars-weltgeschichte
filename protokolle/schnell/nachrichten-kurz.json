@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/nachrichten-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Kurzfassung eröffnet mit zwei Szenen, Brunnen und Sturmglocken, die Mitte wechselt dann in eine Reihe von Beispielen, die als Erklärung dienen.",
+  "ton_zitat": "1870 kürzte Bismarck ein Telegramm so geschickt, dass es den Krieg mit Frankreich beschleunigte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Bis zum Abend ist er schon zweimal gestorben.",
+    "grund": "Ein knapper Einstieg mit Pointe, der sofort zeigt, worum es geht: Nachrichten, die sich verselbständigen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1605 begann in Straßburg die wöchentliche „Relation“, die als älteste Zeitung gilt, und ab 1650 erschien in Leipzig ein Blatt sechsmal in der Woche.",
+      "problem": "Der Absatz „Wege der Nachricht“ reiht acht Orte, Jahreszahlen und Ereignisse aneinander. Man behält kaum mehr als die Pointen, und der Absatz liest sich wie eine Aufzählung innerhalb der Erzählung."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, die beiden Szenen am Anfang tragen, die dichte Mitte muss man eher als Anekdotenreihe lesen.",
+  "datum": "2026-12-31",
+  "stand": "cf5593f3c1e8"
+}

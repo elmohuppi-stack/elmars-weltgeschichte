@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/cia-in-afghanistan.md",
+  "ton": 4,
+  "ton_grund": "Die Erzählung trägt sich über Carters Schreibtisch, Herat und die Stinger; in der Mitte, bei Parteien, Geldsummen und Waffenverteilung, wird der Text zeitweise trocken, bleibt aber bei Menschen und Konflikten.",
+  "ton_zitat": "Die Waffen sollten möglichst nicht amerikanisch aussehen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein amerikanisches Gewehr mit Seriennummer sollte nicht in einem afghanischen Dorf auftauchen.",
+    "grund": "Ein konkretes Bild erklärt, warum die Anordnung zum Abstreiten gebaut war, ohne Schlagwort."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "die sunnitische Gruppe von Abd al-Rasul Sayyaf und die schiitische Partei der Hasara unter Abdul Ali Mazari",
+      "problem": "Im Kapitel Kabul brennt und im Abschnitt zu den Parteien reihen sich Namen und Gruppen so dicht, dass man beim Hören den Faden verliert; ein Teil der Namen könnte entfallen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die ehrliche Antwort lautet also: beides.",
+      "problem": "Die Ansage und die Merksätze am Ende mehrerer Abschnitte, etwa „Das Ergebnis lässt sich so fassen“, wiederholen dieselbe Bewegung und machen den Text stellenweise vorhersehbar."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, die Leitfrage trägt den Text bis zum Schluss; die Namen- und Zahlenketten in der Mitte bremsen.",
+  "datum": "2026-12-31",
+  "stand": "b886c38bca40"
+}

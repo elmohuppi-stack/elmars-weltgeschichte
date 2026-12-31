@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/irland-england-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit Bridget O’Donnell, danach überwiegend Erklärung in Abschnitten; zum Ende hin wieder etwas Erzählung, aber die Mitte bleibt sachlich.",
+  "ton_zitat": "Ab 1609 vergab die Krone beschlagnahmtes Land im Norden, in Ulster, an Siedler aus Schottland und England.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Eine Frau in Lumpen, zwei Kinder an ihrer Seite, alle barfuß",
+    "grund": "Der Einstieg gibt dem Text eine konkrete Person und ein Bild, bevor die Geschichte in Zusammenhängen erklärt wird."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Auch die Sicherheitskräfte standen nicht über dem Streit und wurden mehrfach beschuldigt, mit Loyalisten zusammengearbeitet zu haben.",
+      "problem": "Im Nordirland-Abschnitt folgen Gewalt, Gruppen, Vorwürfe und Gedenken dicht hintereinander; der Leser muss zurücklesen, wer mit wem gemeint ist."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Dort regierten fünfzig Jahre lang die Unionisten",
+      "problem": "Der Begriff Unionisten wird nicht erklärt; ohne Vorwissen bleibt offen, für welche Seite er steht und warum die Protestanten in Ulster so heißen."
+    },
+    {
+      "feld": "form",
+      "zitat": "Der Jurist Daniel O'Connell erzwang 1829 mit einer Massenbewegung, dass Katholiken ins Parlament einziehen durften.",
+      "problem": "Die Apostrophe sind uneinheitlich: O'Connell und O'Donnell im Text stehen als gerade Anführungszeichen, in der Bildunterschrift und bei Black ’47 als typografische Apostrophe."
+    }
+  ],
+  "urteil": "Lesenswert: ein klarer Längsschnitt mit starkem Einstieg, der in der Mitte dichter und trockener wird, aber nirgends den Faden verliert.",
+  "datum": "2026-12-31",
+  "stand": "20703905395b"
+}

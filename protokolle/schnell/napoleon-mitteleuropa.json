@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-mitteleuropa.md",
+  "ton": 4,
+  "ton_grund": "Der Artikel beginnt mit einer Szene in Wetzlar und trägt Menschen wie Reigersberg, Luise und Goethes Mutter durch den Text; die Abschnitte über Verträge und Zahlen wirken sachlicher, ohne dass der Faden reißt.",
+  "ton_zitat": "Deutsche Fürsten kämpften damit offen gegen ihren eigenen Kaiser.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Diese ordentliche Auflösung kam nie.",
+    "grund": "Der Artikel beginnt mit einer gewöhnlichen Sitzung und kommt am Ende des Absatzes auf die Ironie zurück: Das Gericht wurde nie aufgelöst. So wird das Ende des Reiches spürbar, bevor es erklärt wird."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Der Brief fasst vieles zusammen: Der Tod kam nicht völlig überraschend, er traf trotzdem, und das Leben ging sofort unter anderem Namen weiter.",
+      "problem": "Der Merksatz am Ende eines Absatzes erklärt die Szene, die er gerade gezeigt hat. Das wirkt belehrend und nimmt dem Brief seine Wirkung, weil der Leser den Gedanken schon selbst gezogen hat."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Dalberg erhielt den Titel Fürstprimas und die Stadt Frankfurt dazu.",
+      "problem": "Der Begriff Fürstprimas wird nirgends erklärt. Ohne Vorwissen bleibt offen, welche Stellung Dalberg damit im Reich hatte. Ähnlich ist es bei Reichskreisen, die ohne Erklärung auftauchen."
+    }
+  ],
+  "urteil": "Ein gut erzählter, dichter Artikel mit klarer Leitfrage und ehrlicher Abwägung, dessen Sprache an einzelnen Stellen Fachbegriffe ohne Erklärung lässt und gelegentlich seine Szenen mit Merksätzen erläutert.",
+  "datum": "2026-12-31",
+  "stand": "191bf1ceb63a"
+}

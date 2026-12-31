@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/reformation-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein Mönch, ein Brief, ein Kaiser: Menschen und Konflikte tragen den Text, die Mitte mit der Aufzählung der Reformationen bleibt aber eine Reihe von Fakten und wird etwas trockener.",
+  "ton_zitat": "Der gelehrte Erasmus, der selbst viel an der Kirche verspottet hatte, sah entsetzt zu, wie aus Kritik ein Bruch wurde.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Gerade deshalb empörte die Menschen, dass Bischöfe ihre Bistümer nie sahen und das Heil wie eine Ware erschien.",
+    "grund": "Die Vorgeschichte wird mit wenigen Fakten und einer klaren Pointe erklärt, so dass der Streit Gewicht bekommt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Zürich ging Zwingli eigene Wege, in Genf formte Calvin eine strenge und widerstandsfähige Kirche.",
+      "problem": "Im Absatz „Es blieb nicht bei einem“ folgen Zürich, Genf, Täufer, England, Bauern, Frauen, Skandinavien, Polen, Siebenbürgen, Augsburg, Frankreich und Trient dicht aufeinander. Man muss zurücklesen, um die Linie zu behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Täufer wurden von allen Seiten verfolgt.",
+      "problem": "Die Täufer werden nicht erklärt, auch Zwingli und Calvin bleiben ohne Einordnung. Ohne Vorwissen fehlt hier ein Satz, wer sie waren."
+    }
+  ],
+  "urteil": "Lesenswert und gut erzählt, der Einstieg mit dem Brief und dem Kaiser trägt; im Mittelteil nimmt die Namensreihe etwas Tempo, was in der Kurzfassung verschmerzbar ist.",
+  "datum": "2026-12-31",
+  "stand": "50a394c6eb50"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/weltumsegelung-kurz.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Magellan, Enrique und Elcano und eine klare Frage tragen den Text; im Mittelteil wird es sachlicher, bleibt aber erzählend bis zum Schluss.",
+  "ton_zitat": "Die Karten hatten sich gründlich geirrt: Zwischen Amerika und Asien lag der größte Ozean der Erde.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Nun war er die Stimme der Flotte.",
+    "grund": "Enrique wird als Mensch mit Geschichte eingeführt, dadurch bekommt die Fahrt Gesichter und Konflikt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Merken Sie sich den Namen.",
+      "problem": "Die Anrede mit Sie bricht die sonst wir-nahe Erzählstimme; der Satz wirkt wie eine Ansage an den Leser und stört den Fluss an der Stelle, wo Elcano eingeführt wird."
+    },
+    {
+      "feld": "stil",
+      "zitat": "nicht aus einem Plan, sondern aus Not und Verlust",
+      "problem": "Die Formel „nicht X, sondern Y“ taucht im Text mehrfach als Gelenk auf und wirkt als Merksatz am Absatzende."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine dramatische Fahrt mit klarem Faden und ehrlich markierten Unsicherheiten; die Stilmuster am Rand schwächen sie leicht.",
+  "datum": "2026-12-31",
+  "stand": "1a36f8044a3b"
+}

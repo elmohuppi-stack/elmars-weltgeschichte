@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/soldaten/15-bilanz.md",
+  "ton": 3,
+  "ton_grund": "Ein Essay, der Zusammenhänge abwägt und dafür Szenen aus den Zeugnissen nimmt; der Ton bleibt von Anfang bis Ende gleich, die Erzählung trägt die Abwägung nur an einzelnen Stellen.",
+  "ton_zitat": "Vielen Menschen fällt das Töten aus der Nähe schwer, das zeigen die Zeugnisse.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der andere wartete darauf, dass ihn jemand ablöste.",
+    "grund": "Der Schluss setzt die Vergleichsfrage aus dem Anfang in zwei kurze Sätze, ohne eine Lehre anzuhängen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Mykalessos erschlugen Söldner in athenischem Dienst sogar Schulkinder.",
+      "problem": "Der Absatz über die Taten an Wehrlosen reiht in einem Zug Melos, Mykalessos, Neukarthago, Mainz, Jerusalem, Rouen, Hagendorf, 1812, den Zweiten Weltkrieg und My Lai aneinander. Man behält Namen und Jahre kaum, der Gedanke dahinter geht unter."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Worte öffnen Türen, sie schließen auch welche.",
+      "problem": "Am Ende mehrerer Abschnitte steht ein Merksatz in dieser Form („Das klingt einleuchtend, und gerade deshalb lohnt das Misstrauen“). Das Muster setzt jeweils eine Pointe, die der Absatz schon getragen hat, und wird dadurch vorhersehbar."
+    }
+  ],
+  "urteil": "Lohnt sich: eine nachdenkliche Bilanz, die ihre These prüft und dabei die Zeugnisse der Reihe gut nutzt; die Absätze mit vielen Namen am Stück und die Merksätze am Ende bremsen sie an einigen Stellen.",
+  "datum": "2026-12-31",
+  "stand": "ecf8e013891b"
+}

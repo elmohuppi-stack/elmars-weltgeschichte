@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/deutschland-1914-1945-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Anfang ist eine Szene mit Kreide und Handwagen, danach werden Ereignisse und Zusammenhänge erklärt; der Ton bleibt bis zum Schluss auf dieser Linie und wird nicht wieder szenisch.",
+  "ton_zitat": "1929 kam die Weltwirtschaftskrise. Sechs Millionen waren arbeitslos gemeldet, die Nationalsozialisten wuchsen auf über ein Drittel der Stimmen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Mai 1945: Frauen ziehen mit Handwagen durch Trümmer, in befreiten Lagern liegen Menschen, die kaum noch gehen können.",
+    "grund": "Der Gegensatz zum Jubel von 1914 im Einstieg trägt die Frage des Artikels in wenigen Sätzen und macht neugierig."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Es war ein Irrtum von wenigen mit Folgen für Millionen.",
+      "problem": "Der Satz ist eine gut gebaute Pointe, doch in dieser Kurzfassung steht er als Merksatz am Ende eines Absatzes, und ähnliche Schlusssätze (etwa „Die Ursache ändert das nicht“) wiederholen das Muster; das Pendeln zwischen Pointe und Erklärung wird dadurch berechenbar."
+    }
+  ],
+  "urteil": "Ein dichter, gut verständlicher Überblick mit starkem Einstieg, der beim Lesen trägt; der Schluss wirkt etwas zu sehr wie ein Merksatz, das Lesen lohnt sich trotzdem.",
+  "datum": "2026-12-31",
+  "stand": "d80a98344ada"
+}

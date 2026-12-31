@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/habsburg/10-metternich-kurz.md",
+  "ton": 4,
+  "ton_grund": "Die Eröffnung ist eine Szene im Mietwagen, danach tragen Franz, Ferdinand und Metternich den Text; der Mittelteil erklärt die Ordnung nüchterner, bleibt aber erzählend.",
+  "ton_zitat": "Metternichs Lehre aus den Kriegsjahren war einfach: Eine Revolution endet im Weltbrand, also darf keine mehr gelingen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im März 1848 steigt ein alter Mann in einen Mietwagen.",
+    "grund": "Der Einstieg zieht sofort hinein, und das Schlussbild von der geliehenen Stille greift den Anfang auf."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Kossuths Ruf nach einer Verfassung",
+      "problem": "Kossuth wird nie vorgestellt, und Kolowrat erscheint nur als Name. Ohne Vorwissen fehlt hier die Erklärung, wer diese Männer sind."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Familie hoffte, mit dem Kopf des Kanzlers die Stadt zu beruhigen.",
+      "problem": "Unklar, wer „die Familie“ ist, und das Bild vom Kopf des Kanzlers wirkt grob und schief, weil es an eine Hinrichtung denken lässt statt an einen Rücktritt."
+    }
+  ],
+  "urteil": "Lohnt sich: ein spannender Einstieg und ein starker Schluss, im Mittelteil nur an zwei Stellen unerklärt.",
+  "datum": "2026-12-31",
+  "stand": "827e58cb8356"
+}

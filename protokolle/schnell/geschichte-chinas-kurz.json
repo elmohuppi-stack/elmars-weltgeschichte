@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/geschichte-chinas-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein Szenenbeginn mit dem Gesandten Macartney trägt den Anfang, danach überwiegt ein sachlicher Erklärton mit Jahreszahlen, der nur selten wieder zur Szene zurückkehrt.",
+  "ton_zitat": "Es folgten Aufstände, Niederlagen und Bürgerkrieg.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "1793 steht ein britischer Gesandter vor dem Kaiser von China.",
+    "grund": "Der Einstieg mit einer konkreten Szene und einer Frage, die den ganzen Text trägt, zieht den Leser sofort hinein."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Einheit war kein Naturgesetz, sondern wurde jedes Mal neu erkämpft.",
+      "problem": "Die Formel „kein X, sondern Y“ steht als Merksatz am Ende des Abschnitts und wirkt wie eine Zusammenfassung, die der Leser schon kennt; vergleichbar der Schluss „Tradition ist also kein Schicksal.“"
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Heute rechtfertigt die Partei ihre Herrschaft mit Wohlstand und Stärke, was an das alte Mandat des Himmels erinnert.",
+      "problem": "„Mandat des Himmels“ und das Volk der Dsungaren werden nicht erklärt; ohne Vorwissen bleibt offen, was der Begriff bedeutet und warum die Anspielung trägt."
+    }
+  ],
+  "urteil": "Ein lesenswerter, klar gegliederter Überblick mit gutem Einstieg, dessen Erzählton im Mittelteil zu einem Lexikonton zurückfällt und zwei Begriffe unerklärt lässt.",
+  "datum": "2026-12-31",
+  "stand": "28f9a434e40a"
+}

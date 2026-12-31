@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/guatemala-1954-kurz.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Árbenz, Castillo Armas und die Offiziere tragen den Text, die Fakten kommen dort, wo die Geschichte sie braucht, und der Ton bleibt über den ganzen Artikel gleich.",
+  "ton_zitat": "Die Offiziere fürchten nicht die Rebellen, sie fürchten die amerikanischen Marines.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Stimme aus dem Urwald, die in Miami auf Band gesprochen wurde, hatte am Ende auch ihre Urheber überzeugt.",
+    "grund": "Der Schluss nimmt den Einstieg auf und dreht ihn um: Die erfundene Stimme überzeugt sogar ihre Macher. So endet die Kurzfassung mit einem Bild statt mit einer Zusammenfassung."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Zwei waren binnen eines Jahres gelungen, und beide Male hatten Offiziere im Land den Ausschlag gegeben, in Teheran wie in Zacapa.",
+      "problem": "Zacapa taucht im Text nur auf der Karte und in einem Link auf. Der Satz setzt einen Aufstand der Kasernen voraus, den die Kurzfassung nie erzählt, und ein Leser ohne Vorwissen weiß nicht, was dort geschah."
+    }
+  ],
+  "urteil": "Lohnt sich: eine dichte, gut erzählte Kurzfassung mit klaren Akteuren und einem guten Schluss, deren Schluss allerdings auf einen Ort verweist, den sie nicht erklärt.",
+  "datum": "2026-12-31",
+  "stand": "21910b3dc1eb"
+}

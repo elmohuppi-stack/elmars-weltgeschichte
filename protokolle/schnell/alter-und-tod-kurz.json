@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/alter-und-tod-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit dem alten Mann am Herd ist eine Szene, danach folgt sachlicher Erklärungston mit Jahreszahlen und Zusammenhängen, ohne dass die Spannung wieder aufgenommen wird.",
+  "ton_zitat": "Seit dem 16. Jahrhundert wanderten erste Friedhöfe vor die Stadt, oft aus Furcht vor Seuchen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ob er satt wird, hängt am Sohn, und vielleicht an einem Vertrag.",
+    "grund": "Der Einstieg stellt in einem Satz eine konkrete Frage nach Alter, Besitz und Abhängigkeit und führt damit direkt in das Thema."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Gestorben wurde meist zu Hause; heute oft in Klinik und Heim.",
+      "problem": "Der Text endet nach dem Kapitel Sterben mit einem Verweis auf die lange Fassung und den Quellen, ohne eigenen Schluss; das letzte Kapitel bricht ab, statt die Frage vom Anfang (Versorgung im Alter) zurückzuführen."
+    }
+  ],
+  "urteil": "Ein kurzer, klar gebauter Einstieg, der mit einer Szene beginnt und die Fakten gut verständlich ordnet; er lohnt sich, auch wenn der Schluss fehlt.",
+  "datum": "2026-12-31",
+  "stand": "51fd7e8b8f26"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/alltag/spiele.md",
+  "ton": 3,
+  "ton_grund": "Zusammenhänge werden über Spielarten und Jahrhunderte erklärt; der Einstieg ist eine Szene, danach überwiegen Berichtssätze, und die Mitte bleibt sachlich ohne viel Spannung.",
+  "ton_zitat": "Viele davon brauchen nichts, was man kaufen müsste: einen Stock, einen Knochen, ein Fass, ein paar Kameraden.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Zwei Männer hocken am Boden, ein Becher klappert, die Würfel fallen.",
+    "grund": "Eine konkrete Szene öffnet den Text und setzt das Thema, bevor die Fakten beginnen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Florenz schließlich traten Männer beim Calcio in einem rauen Gedränge gegeneinander an.",
+      "problem": "Im Abschnitt „Der Ball“ folgen in wenigen Absätzen Mittelamerika, China mit Cuju und Tang-Zeit, Florenz, die Belagerung von 1530 und England 1863. Viele Orte und Jahreszahlen in Reihe, man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Im Totenbuch spielt der Verstorbene gegen einen unsichtbaren Gegner.",
+      "problem": "Das Totenbuch wird nicht erklärt. Ohne Vorwissen bleibt offen, was es ist und warum dort ein Spiel vorkommt."
+    }
+  ],
+  "urteil": "Das Lesen lohnt sich: ein anschaulicher Längsschnitt mit gutem Einstieg, dessen dichte Ballkapitel und ein unerklärter Begriff den Fluss etwas bremsen.",
+  "datum": "2026-12-31",
+  "stand": "24cc21bceb5a"
+}

@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/frauenwahlrecht-kurz.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Olympe de Gouges, Frederick Douglass und Clara Zetkin tragen den Text, und die Szene am Platz in Appenzell rahmt ihn; die Passage über Neuseeland und Finnland wird stellenweise zur Aufzählung.",
+  "ton_zitat": "Frankreich kämpfte vier Jahre und gab den Frauen nichts.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Wo der berühmte Text vom Mann sprach, stellte sie die Frau daneben.",
+    "grund": "Ein konkreter Kunstgriff macht die Lage von 1791 anschaulich, ohne dass der Text erklären muss, was er meint."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Auf dem Platz in Appenzell standen die Frauen im Frühjahr 1991 zum ersten Mal.",
+      "problem": "Der Text reicht bis 1991, die Kopfzeilen aber geben als Ende „bis: 1971“ und „zeit: 1791 bis 1971“ an. Das passt nicht zusammen und sollte angeglichen werden."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Frauen um Kate Sheppard sammelten Unterschriften, 1893 fast 32.000.",
+      "problem": "Der Neuseeland-Absatz setzt in kurzer Folge Unterschriftenzahl, Alkoholhandel, Premierminister, Oberhaus, 20 zu 18 Stimmen, Finnland, Generalstreik und 19 Abgeordnete. Zu viele Zahlen und Namen für einen Absatz, eine Zahl oder ein Name weniger würde reichen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der Alkoholhandel kämpfte dagegen, denn viele der Frauen wollten auch den Alkohol bekämpfen.",
+      "problem": "Der Grund ist nicht klar: Warum kämpft der Alkoholhandel gegen das Frauenstimmrecht, und was bedeutet das „auch“? Ohne zweiten Lesedurchgang stolpert man. Dazu bleiben „Oberhaus“ und „Verfassungszusatz“ unerklärt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Nirgends genügte es, dass das Argument gut war.",
+      "problem": "Der Merksatz steht fast wortgleich schon in der Zusammenfassung („ein gutes Argument allein nirgends genügte“) und wird am Ende ein drittes Mal gesagt. Die Wiederholung nimmt dem Schluss die Wirkung."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, lebendiger Längsschnitt, der mit der Szene in Appenzell beginnt und dort endet; die Mitte ist an einigen Stellen zu dicht gepackt, und die Kopfzeilen müssen zum Text passen.",
+  "datum": "2026-12-31",
+  "stand": "fa6b767a8429"
+}

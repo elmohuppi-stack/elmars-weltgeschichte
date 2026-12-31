@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/england-geld-krieg-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene um Thomas Paine, danach überwiegen Zusammenhänge und Erklärungen mit einzelnen Szenen; der Ton bleibt bis zum Schluss erklärend.",
+  "ton_zitat": "1720 platzte die Südseeblase, als eine Gesellschaft Staatsschulden gegen eigene Aktien tauschte",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Geld allein segelt nicht. Im Krieg holten Presskommandos Männer mit Gewalt auf die Schiffe",
+    "grund": "Ein kurzer Satz leitet vom Geld zu den Seeleuten über und verbindet so die Kapitel."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Napoleon versuchte, die Briten mit einer Handelssperre über die Kasse zu treffen, und scheiterte an den Löchern in seiner Sperre.",
+      "problem": "Im Kapitel „Seeleute, Gold und Waterloo“ folgen Meuterei, Bankrestriktion, Einkommensteuer, Trafalgar, Handelssperre und Waterloo in wenigen Absätzen dicht aufeinander. Man muss an mehreren Stellen zurücklesen, um den Faden zu behalten."
+    }
+  ],
+  "urteil": "Ein lesenswerter Kurztext mit Szene, klarer Frage und guter Antwort; das Kapitel zu den Kriegsjahren ist zu gedrängt und würde mit weniger Ereignissen gewinnen.",
+  "datum": "2026-12-31",
+  "stand": "0e4e53551dff"
+}

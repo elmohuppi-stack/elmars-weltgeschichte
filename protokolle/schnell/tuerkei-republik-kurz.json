@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/tuerkei-republik-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eine Szene am Anfang und eine Frage, die der Schluss aufgreift, dazwischen erklärt der Text in Berichtssätzen, die Mitte liest sich eher wie ein Lexikon.",
+  "ton_zitat": "Die Wirtschaft wuchs, die Frommen bekamen Würde, die Armee verlor Macht.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Kann man eine Nation von oben schaffen?",
+    "grund": "Die Szene am Tafel-Anfang führt in die Frage, und der Schluss nimmt sie mit dem Alphabet wieder auf."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Atatürk schaffte das Kalifat ab, führte Zivilrecht und Frauenwahlrecht ein, verbot den Fez.",
+      "problem": "Der Absatz „Die neue Republik“ reiht Reformen, Vertreibungen, Zensur und Aufstände in vier Sätzen; man muss mehrfach zurücklesen, und „Kritiker wurden verboten“ bleibt ohne Subjekt und Zeitpunkt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Seit 1984 kämpfte die PKK, rund 40.000 Menschen starben.",
+      "problem": "PKK wird nie ausgeschrieben oder erklärt; ebenso bleiben Gezi-Proteste und Aleviten ohne Erklärung, was ohne Vorwissen an tragenden Stellen hakt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen, ja: Eine Szene und eine Frage tragen den Text, die dichte Mitte mit unerklärten Begriffen bremst aber.",
+  "datum": "2026-12-31",
+  "stand": "9338a2b5f39e"
+}

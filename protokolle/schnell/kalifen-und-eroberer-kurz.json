@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/mittelalter/kalifen-und-eroberer-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene in der Halle von Medina, danach überwiegt die Erklärung mit einzelnen Szenen wie Kerbela; zum Schluss wird wieder erklärt.",
+  "ton_zitat": "Der dritte Kalif, Uthman, gab dem Koran seine verbindliche Gestalt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Da nimmt Umar die Hand Abu Bakrs, eines alten Gefährten, und huldigt ihm.",
+    "grund": "Der Einstieg setzt eine Szene mit konkreten Personen und einer Entscheidung, die die Frage des Artikels aufwirft."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "750 stürzten die Abbasiden die Umayyaden.",
+      "problem": "Die Abbasiden werden nur genannt, nicht erklärt; ohne Vorwissen weiß man nicht, wer sie sind und warum ihr Sturz zählt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Der Mann, der in der Halle die Hand ergriff, begründete ein Amt, aber keine Kirche.",
+      "problem": "Merksatz am Ende des Kapitels in der Form „nicht X, sondern Y“; wirkt als aufgesetzte Pointe, die den Gedanken schon ausgesprochen hat."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Einstieg und die Antwort auf die Eingangsfrage tragen; die Abbasiden-Stelle und die Merksätze am Ende schwächen den Text leicht.",
+  "datum": "2026-12-31",
+  "stand": "0328dd24e1fa"
+}

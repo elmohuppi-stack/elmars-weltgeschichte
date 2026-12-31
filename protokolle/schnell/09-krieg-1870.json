@@ -1,0 +1,47 @@
+{
+  "datei": "content/querschnitt/soldaten/09-krieg-1870.md",
+  "ton": 4,
+  "ton_grund": "Zwei Soldaten tragen den Text mit Szenen, Namen und Orten; im Schlussdrittel rückt die Deutung nach vorn und der Ton wird stellenweise lehrhaft.",
+  "ton_zitat": "Ein Freund, ein junger Kavallerist, schenkt ihm seinen Zwieback und stirbt am nächsten Tag.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Neben ihm liegt ein Jäger, die Fotografie vermutlich seiner Braut und Papier und Bleistift neben der Hand.",
+    "grund": "Ein Detail, das den Tod nennt, ohne ihn zu kommentieren; der Leser ergänzt den Rest selbst."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die These dieser Reihe lautet, die Angst sei alt.",
+      "problem": "Der Schluss wird mit Ansage und Merksatz abgeschlossen, wie in einem Lehrbuch. Das bremst gerade nach den starken Szenen und nimmt dem Ende etwas von seiner Wirkung."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Dieser Humor ist offenbar kein Schmuck, sondern ein Werkzeug zum Durchhalten.",
+      "problem": "Die Formel „kein ... sondern“ mit anschließender Deutung kehrt am Ende mehrerer Absätze wieder. Der Satz erklärt, was die Szene schon gezeigt hat."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Bis Mitte Februar 1871 saßen rund 384.000 französische Soldaten in deutscher Gefangenschaft, verteilt auf zahlreiche Lager.",
+      "problem": "Der Abschnitt „Die Pocken und die Gefangenen“ reiht Verlustzahlen, Sterbequoten, Studienergebnisse und Zivilopfer in dichter Folge. Man muss zurücklesen, um Soldaten, Gefangene und Zivilisten auseinanderzuhalten."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Zu Hause in Deutschland wurde aus dem Krieg bald eine Erinnerung mit festem Termin.",
+      "problem": "Nach der Heimkehr folgen Sedantag, Witwenversorgung und französische Gedenkmedaille als angehängte Passagen. Sie gehören zur Wirkung des Krieges, unterbrechen aber den Abschluss der beiden Lebensgeschichten."
+    },
+    {
+      "feld": "form",
+      "zitat": "Elf Monate nach dem Abschied ist das Regiment zurück und zieht in Parade durch die Stadt.",
+      "problem": "Die Station datiert die Parade auf Juli 1871. Der Text nennt die Ankunft in Hildesheim am 25. Juni und die Parade danach in Hannover. Das Datum im Kopf passt nicht zum Text."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich: Zwei Stimmen tragen die Szenen, doch das Schlussdrittel wird lehrhaft und der Zahlenabschnitt zu dicht.",
+  "datum": "2026-12-31",
+  "stand": "77dd386656d4"
+}

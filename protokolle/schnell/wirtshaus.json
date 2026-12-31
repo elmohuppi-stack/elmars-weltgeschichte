@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/wirtshaus.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Stube, Ofen und Fass ist szenisch, danach überwiegt sachliche Erklärung in Kapiteln; die Spannung bleibt im Mittelteil gering.",
+  "ton_zitat": "Nüchterner als die Schenke war das Café, und darum eine neue Art von Ort.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine niedrige Stube, ein Ofen, ein Fass. Wer eintritt, sieht Gesichter, die er kennt, und eines, das er nicht kennt.",
+    "grund": "Der Einstieg holt den Leser sofort in den Raum und stellt die Leitfrage des Wirtshauses als Gegensatz von Vertrautem und Fremdem."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Wirtinnen und Schankmägde gab es viele.",
+      "problem": "Das Kapitel über Frauen und Arbeiter kommt erst nach dem Rausch-Kapitel und wirkt wie angehängt, obwohl die Frage schon in der Liste der Fragen früh gestellt wird. Die Gruppen, die den Ort prägten, hätten näher an die Verdacht-Kapitel gehört."
+    }
+  ],
+  "urteil": "Ja, der lebendige Einstieg und die klaren Fragen tragen; der sachliche Mittelteil und das angehängte Schlusskapitel über Frauen und Arbeiter schwächen den Sog etwas.",
+  "datum": "2026-12-31",
+  "stand": "87e4aa039ade"
+}

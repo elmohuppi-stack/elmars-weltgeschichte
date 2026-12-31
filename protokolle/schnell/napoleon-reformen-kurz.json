@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-reformen-kurz.md",
+  "ton": 3,
+  "ton_grund": "Szene zu Beginn und einzelne Anekdoten, dazwischen Erklärung der Zusammenhänge; der Abschnitt über Präfekten, Banknoten und Ordenskreuze reiht eher Fakten, der Ton bleibt aber über den ganzen Verlauf gleich.",
+  "ton_zitat": "Der Innenminister schwärmte, der Wille der Regierung laufe nun so schnell wie ein elektrischer Funke.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ob beide gleich stark waren, fragte das Gesetz freilich nicht.",
+    "grund": "Der Satz fasst den Widerspruch zwischen Rechtsgleichheit und Vertrag in einem Gedanken zusammen und lässt den Leser selbst weiterdenken."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Als die Kammern sich sperrten, ließ er sie von Kritikern säubern.",
+      "problem": "Die Kammern werden nicht benannt und nicht erklärt; ohne Vorwissen bleibt offen, welche Gremien gemeint sind und warum sie sich sperrten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Offen bleibt manches, das sich nachzulesen lohnt.",
+      "problem": "Der Schluss ist eine Ansage in Werbeton, der auf die lange Fassung verweist. Er wirkt wie ein Angebot und nicht wie ein Abschluss des Textes."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wie passt das zusammen?",
+      "problem": "Die Fragen und die Formel „Die Antwort fällt zweiteilig aus“ kehren als Muster wieder; sie strukturieren den Text, nehmen ihm aber etwas Eigenes."
+    }
+  ],
+  "urteil": "Ein gut lesbarer Kurztext mit einer klaren Frage und einer starken Pointe; er wird schwächer, wo Fachbegriffe wie die Kammern ohne Erklärung bleiben und der Schluss in Verweise übergeht.",
+  "datum": "2026-12-31",
+  "stand": "5810184f1406"
+}

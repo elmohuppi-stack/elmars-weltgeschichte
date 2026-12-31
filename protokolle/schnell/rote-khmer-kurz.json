@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/rote-khmer-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg und ein Schluss mit Gewicht tragen den Text, dazwischen wechselt er in sachliche Berichtsabschnitte, die in der Mitte am dichtesten sind.",
+  "ton_zitat": "Wer angeblich Verrat beging, kam in ein Gefängnis in einer früheren Schule.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Noch am selben Tag müssen alle die Stadt verlassen, auch die Kranken.",
+    "grund": "Der Einstieg verdichtet Ereignis und Schrecken in wenigen Sätzen und macht neugierig auf die Frage, wie das geschehen konnte."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Kader meldeten erfundene Erfolge und lieferten den Reis ab, die Menschen hungerten auf Reisfeldern.",
+      "problem": "Das Wort „Kader“ wird nirgends erklärt. Ohne Vorwissen bleibt unklar, wer diese Funktionäre waren und welche Rolle sie im System hatten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "2018 verurteilte ein Sondergericht zwei Führer auch wegen Völkermords an Vietnamesen und Cham.",
+      "problem": "Die Gruppe der Cham und das Sondergericht werden nicht vorgestellt. Der Satz setzt Vorwissen voraus, das der Text an dieser Stelle nicht liefert."
+    }
+  ],
+  "urteil": "Lesenswert: Der Einstieg zieht hinein und der Text bleibt bei den Menschen, nur an zwei Stellen fehlen Erklärungen für Leser ohne Vorwissen.",
+  "datum": "2026-12-31",
+  "stand": "4beb22a45d7f"
+}

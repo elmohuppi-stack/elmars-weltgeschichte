@@ -1,37 +1,42 @@
 {
   "datei": "content/epochen/neuzeit/republik-indien.md",
-  "ton": 4,
-  "ton_grund": "Die Eröffnung mit der Wahl von 1951 und die Szenen aus dem Notstand und um Mayawati tragen Menschen und Konflikte; in den Kapiteln über Nachbarn und Hindutva wird der Text vorübergehend zum Bericht mit Jahreszahlen.",
-  "ton_zitat": "Sie ließ Parks mit Statuen Ambedkars und ihrer selbst errichten.",
+  "ton": 3,
+  "ton_grund": "Eine lebendige Eröffnung mit der Wahl von 1951 und einzelnen Menschen wie Mayawati, sonst überwiegend erklärende Zusammenhänge mit Namen und Zahlen; der Ton bleibt über den Text ähnlich.",
+  "ton_zitat": "Die Öffnung veränderte auch den Alltag. Wer in den achtziger Jahren ein Telefon wollte, wartete oft Jahre.",
   "dichte": "dicht",
   "verstaendlichkeit": "teils",
   "stil": "teils",
   "inhalt": "gut",
   "deutung": "gut",
-  "aufbau": "gut",
+  "aufbau": "teils",
   "form": "gut",
   "staerke": {
-    "zitat": "Beamte reisten mit Elefanten, Booten und zu Fuß in entlegene Dörfer.",
-    "grund": "Ein konkretes Bild am Anfang, das den Leser sofort in die Wahl von 1951 hineinzieht und zugleich zeigt, wie aufwendig die Demokratie damals war."
+    "zitat": "Im Winter 1951 auf 1952 ging ein Land zur Wahl, in dem die meisten Menschen nicht lesen konnten.",
+    "grund": "Der Einstieg setzt mit einer konkreten Szene und einem überraschenden Gegensatz ein und macht neugierig auf das Thema."
   },
   "befunde": [
     {
+      "feld": "dichte",
+      "zitat": "Mit Pakistan führte Indien Kriege 1947, 1965, 1971 und 1999.",
+      "problem": "Im Abschnitt „Die Nachbarn“ folgen Kriege, Aufstände, Atommacht, Sri Lanka und Nepal dicht aufeinander; man muss zurücklesen, um den Faden zu behalten."
+    },
+    {
       "feld": "verstaendlichkeit",
-      "zitat": "Damit endete die Zeit, in der der Kongress fast selbstverständlich regierte.",
-      "problem": "Der Kongress wird nie erklärt, weder als Partei noch als die Kongresspartei, die fast die ganze Zeit nach 1947 regierte. Auch Ambedkar erscheint ohne Vornamen und ohne Einordnung, und „Dalit“ bleibt unerklärt. Ein Leser ohne Vorwissen verliert hier den Faden."
+      "zitat": "Eine von ihnen war Mayawati, Tochter einer Dalit-Familie",
+      "problem": "„Dalit“ wird nirgends erklärt, ebenso wenig „Kasten“ in der Eröffnung; ohne Vorwissen fehlt hier ein Begriff, der für das ganze Thema trägt."
     },
     {
       "feld": "stil",
       "zitat": "Das Neue hebt das Alte nicht einfach auf.",
-      "problem": "Mehrere Absätze enden mit einem Merksatz, der die Lehre ausspricht, die der Absatz schon gezeigt hat, etwa „Die Vielfalt ist also kein Selbstläufer.“ oder „Die Teilung ist in diesem Sinn nie ganz zu Ende gegangen.“ Das wirkt belehrend, und der Schluss tut es am Ende noch einmal."
+      "problem": "Ein Merksatz am Ende eines Abschnitts, wie er sich im Text mehrfach wiederholt; er wirkt eher als Lehre als als Ergebnis der Erzählung."
     },
     {
-      "feld": "dichte",
-      "zitat": "2014 gewann die BJP unter Modi die absolute Mehrheit, 2019 erneut.",
-      "problem": "Im Kapitel Hindutva reihen sich Jahreszahlen, Ereignisse und Namen (1923, 1925, 1992, 2002, 2014, 2019, 2024 zweimal, 2026) in kurzer Folge. Man muss beim Lesen zurückblättern, um zu sehen, welche Partei wann was war."
+      "feld": "aufbau",
+      "zitat": "Was hält die Menschen jenseits der Politik zusammen?",
+      "problem": "Der Abschnitt „Alltag und Leinwand“ mit Kino, Cricket und Eisenbahn wirkt wie ein angehängtes Kapitel vor dem Schluss, weil er den Gang der Argumentation unterbricht."
     }
   ],
-  "urteil": "Ja, das Lesen lohnt sich: Die Eröffnung zieht hinein, und der Schluss fragt ehrlich nach dem Heute; das Kapitel über Hindutva verlangt Geduld, und ohne Vorwissen fehlen einige Begriffe.",
-  "datum": "2026-12-28",
-  "stand": "620271f57831"
+  "urteil": "Ein lesenswerter Überblick mit starkem Einstieg, dessen Lesbarkeit an einzelnen unerklärten Begriffen, dichten Aufzählungen in der Mitte und einem lose angehängten Kapitel hängt.",
+  "datum": "2026-12-31",
+  "stand": "6b8e60f40669"
 }

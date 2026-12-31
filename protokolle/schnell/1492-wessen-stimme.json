@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/1492-wessen-stimme.md",
+  "ton": 4,
+  "ton_grund": "Die Szenen an Bord, in Kuba und auf Hispaniola tragen den Text mit Menschen und Konflikten; die Kapitel zu Quellen, Wörtern und Erinnerung werden erklärender, bleiben aber im Ganzen eine Erzählung mit Substanz.",
+  "ton_zitat": "Sie sollten gute und kluge Diener sein, heißt es, und sie ließen sich leicht zu Christen machen, da sie anscheinend keine Religion hätten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 12. Oktober 1492 steht ein Genuese im Dienst der spanischen Krone auf einer Insel, die ihre Bewohner Guanahani nennen.",
+    "grund": "Der Einstieg setzt mit einer konkreten Szene und dem Bordbuch als Quelle ein, und die Leitfrage nach der einen Seite, die schreibt, ist sofort da."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Katastrophe wird dadurch nicht kleiner, sie trifft eine kleinere Welt.",
+      "problem": "Der Absatz endet mit einem Merksatz, und solche Schlusssätze kehren oft wieder (etwa „Schweigen ist nicht dasselbe wie Verschwinden.“). Beim Vorlesen wirkt das schnell gleichförmig und nimmt den Absätzen etwas von ihrer Wucht."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "1516 schlug er vor, Sklaven aus Afrika zu holen, um die Inselbewohner zu entlasten.",
+      "problem": "Im Lebensbild des Las Casas folgen Jahreszahlen, Ämter, Orte und Bücher in wenigen Absätzen dicht aufeinander (1514, 1516, 1542, 1550, 1551, 1552), sodass man zurücklesen muss, um den Faden zu behalten."
+    }
+  ],
+  "urteil": "Lohnenswert und gut erzählt: Die Quellenkritik sitzt in packenden Szenen, nur die Merksätze am Absatzende und die Zahlenkette um Las Casas bremsen den Lesefluss.",
+  "datum": "2026-12-31",
+  "stand": "b22bda2b2aed"
+}

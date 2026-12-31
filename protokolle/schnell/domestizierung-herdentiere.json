@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/domestizierung-herdentiere.md",
+  "ton": 3,
+  "ton_grund": "Ein starker Einstieg mit Ganj Dareh und den Böcken und ein Schluss mit Menschen und Tieren, dazwischen aber meist Erklärung nach Studien; die Szenen tragen nur einzelne Kapitel.",
+  "ton_zitat": "Man lege zwei Fußknochen von Ziegen nebeneinander auf einen Grabungstisch, der eine kräftig und lang, der andere zierlich.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Das Schaf braucht den Hirten, und der Hirte braucht das Schaf.",
+    "grund": "Der Schluss führt die Einzelbefunde zu einer klaren Frage zurück, was Jäger tun, wenn sie ihre Beute behalten, und beantwortet sie ohne Pathos."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die Masern sind eng mit der Rinderpest verwandt, einer Seuche der Rinder.",
+      "problem": "Der Krankheitsabschnitt drängt Masern, Rinderpest, Pocken, Tuberkulose, Wikingerzeit, Peru und Robben in wenige Absätze mit vielen Jahreszahlen. Man muss zurücklesen, um die Abfolge der Erreger zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Krankheit hat also viele Wege genommen, und der Stall ist nur einer.",
+      "problem": "Die Merksätze am Ende vieler Absätze, etwa „Die Krankheit hat also viele Wege genommen, und der Stall ist nur einer.“, folgen einem Muster und bremsen den Lesefluss. Einzelne Absätze wirken dadurch wie Lehrbuch-Zusammenfassungen."
+    }
+  ],
+  "urteil": "Ein gut recherchierter und klar aufgebauter Artikel, dessen Lesefluss im Krankheitsabschnitt und bei den Merksätzen am Ende der Absätze leidet.",
+  "datum": "2026-12-31",
+  "stand": "3e30ba314b74"
+}

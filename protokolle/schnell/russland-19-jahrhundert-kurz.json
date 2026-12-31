@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/russland-19-jahrhundert-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg auf dem Senatsplatz ist eine Szene, danach trägt den Text eine erklärende Chronik mit Zusammenhängen; die Stimmung bleibt bis zum Schluss sachlich erklärend.",
+  "ton_zitat": "Die Niederlage machte klar, dass etwas geschehen musste.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Fünf Anführer werden gehängt.",
+    "grund": "Der Einstieg zeigt in wenigen Sätzen eine Szene mit Menschen und Gewalt und stellt sofort die Leitfrage des Textes, ob sich das Reich von innen ändern lässt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1905 schossen Soldaten auf Arbeiter, die dem Zaren eine Bittschrift bringen wollten.",
+      "problem": "Im Abschnitt „Schornsteine und Gewehrsalven“ folgen auf wenigen Zeilen Hungersnot, Massaker, Duma, Auflösungen, Wahlrecht und Stolypins Tod. Man muss beim Vorlesen mehrfach zurückblättern, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "So blieben Reformen Geschenke, die man zurücknehmen konnte.",
+      "problem": "Der Schluss setzt einen Merksatz, der den Titel wiederholt, und davor steht die Ansage „Sicher ist:“. Das Muster wirkt eingeübt und nimmt dem Ende etwas von seiner Wirkung."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Kurzfassung hat einen starken Einstieg und stellt eine echte Frage, der Mittelteil ist aber dicht gepackt und der Schluss etwas formelhaft.",
+  "datum": "2026-12-31",
+  "stand": "89a622068304"
+}

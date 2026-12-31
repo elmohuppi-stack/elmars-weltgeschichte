@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/mittelalter/england-spaetmittelalter-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Eröffnung mit den Schiffen in Melcombe und der Aufstand von 1381 erzählen mit Menschen und Konflikten; der Abschnitt über Krieg, Sprache und Rosenkriege wird dagegen sachlich aufgezählt, sodass der Ton insgesamt bei der Erklärung bleibt.",
+  "ton_zitat": "Im Frühjahr 1381 jagten Dorfbewohner in Essex den königlichen Beauftragten davon.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Frühjahr 1381 jagten Dorfbewohner in Essex den königlichen Beauftragten davon.",
+    "grund": "Eine konkrete Szene mit Menschen und einem klaren Auslöser trägt den Text und führt zum Aufstand, der im Artikel als Wendepunkt dient."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Ihre Folgen reichten weiter als alles, was die Könige planten.",
+      "problem": "Der Schlusssatz des letzten Abschnitts ist ein Merksatz nach dem Muster der Ansage; er wiederholt, was der Text bereits gezeigt hat, und wirkt deshalb etwas feierlich."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, dank der Eröffnung und des Aufstands von 1381; der Mittelteil über Krieg und Sprache bleibt sachlich.",
+  "datum": "2026-12-31",
+  "stand": "c749c2c8698c"
+}

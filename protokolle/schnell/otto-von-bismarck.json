@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/otto-von-bismarck.md",
+  "ton": 4,
+  "ton_grund": "Der Text erzählt über weite Strecken mit Szenen, Menschen und Konflikten, etwa Babelsberg, Nikolsburg und die Entlassung; in den Kapiteln zu Kolonien und Außenpolitik überwiegen Erklärung und Einordnung, der Ton bleibt aber durchgehend erzählend.",
+  "ton_zitat": "Die Kirche gehorchte nicht. Also bestrafte der Staat.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Aus dem wütenden Konservativen war ein kalt rechnender Spieler geworden.",
+    "grund": "Ein knapper Satz fasst den Wandel des Mannes zusammen, bevor die Diplomatie-Jahre erzählt werden, und setzt den Bogen für alles Folgende."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das ist der Moment, in dem man erkennt, wie modern und wie alt er zugleich war.",
+      "problem": "Eine Ansage, die das Urteil vorwegnimmt, und dazu die Formel „nicht X, sondern Y“ wie in „Das war nicht Friedensliebe aus Prinzip, sondern Rechnung.“ Mehrfach wiederholt, sie wirken als Muster und nehmen dem Leser die Arbeit des Schlusses ab."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut erzählter Langtext mit klarer Gliederung und abgewogenen Deutungen; die wiederkehrenden Ansagen und Formeln im Ton bremsen ihn stellenweise.",
+  "datum": "2026-12-31",
+  "stand": "277af4070e79"
+}

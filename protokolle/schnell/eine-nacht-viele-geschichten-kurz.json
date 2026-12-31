@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/eine-nacht-viele-geschichten-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit der Szene am Schlagbaum und hält die Erzählung über Jäger, Schefke und Krenz; zum Schluss wird er reflektierender, bleibt aber bei Menschen und Konflikten.",
+  "ton_zitat": "Jeder blickte von seinem Platz aus auf dieselbe Stadt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Mann, der sich erinnert, ist nicht mehr ganz der Mann mit dem Abendbrot.",
+    "grund": "Die Erzählerin oder der Erzähler macht die Erinnerung selbst zum Thema, ohne den Text zu verkomplizieren."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Ein Befehl lässt sich prüfen. Ein Gefühl darf man glauben.",
+      "problem": "Der Parallelbau mit gleich kurzen Sätzen wirkt im Schlussteil wie ein Muster; im Vorlesen klingt das eher nach Predigt als nach Erzählung."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Drei Männer, drei Antworten. Jede nennt etwas, das es gab. Keine nennt alles.",
+      "problem": "Ein Merksatz am Ende des Absatzes, der die Pointe schon gesagt hat, bevor der Leser sie selbst findet."
+    }
+  ],
+  "urteil": "Lohnt sich: eine starke Szene und klare Fragen, die der Text bis zum Schluss hält; der Schlussteil könnte etwas weniger Merksätze haben.",
+  "datum": "2026-12-31",
+  "stand": "66ed8d706a33"
+}

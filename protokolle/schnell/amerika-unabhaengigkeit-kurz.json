@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/amerika-unabhaengigkeit-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene mit einer Frage, danach überwiegen sachlich erklärende Abschnitte mit Faktenketten; der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Im Norden ging es um Steuern und Mitsprache, der Krieg wurde mit französischer Hilfe gewonnen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Hauptverfasser Thomas Jefferson hielt Menschen als Eigentum.",
+    "grund": "Der Einstieg setzt mit einem Widerspruch von 1776 an, und dieser Widerspruch trägt die ganze Kurzfassung."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Nach langen Kriegen siegten Bolívar, San Martín und ihre Mitstreiter, 1824 bei Ayacucho.",
+      "problem": "San Martín, Ayacucho und Araukanien werden nicht erklärt; wer die Namen nicht kennt, verliert hier den Faden, obwohl der Text sonst klar bleibt."
+    }
+  ],
+  "urteil": "Ja, der Text lohnt sich: Der Widerspruch des Einstiegs führt durch den Artikel, nur die Mitte ist eine Faktenkette mit ungeklärten Namen.",
+  "datum": "2026-12-31",
+  "stand": "7fb0e7abad86"
+}

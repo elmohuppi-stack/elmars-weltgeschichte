@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/macht/08-vier-auswege.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg in Marienthal und die Szenen in Washington, Jarrow, Kalifornien und Magnitogorsk tragen den Text; im Mittelteil zum Goldstandard und zur Rüstung wird er sachlicher und bleibt doch erzählend.",
+  "ton_zitat": "Das Gold war eine Fessel, aus der man sich nur mit politischem Mut lösen konnte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Winter 1931 auf 1932 standen in Marienthal, einem Ort südlich von Wien, fast alle Männer auf der Straße, ohne ein Ziel.",
+    "grund": "Der Text beginnt mit einer konkreten Szene, stellt danach die Leitfrage und kehrt am Ende zu einer Bilanz zurück, die sie beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Sie wuchs von weniger als einer Milliarde Reichsmark vor 1933 auf 5,4 Milliarden im Jahr 1935 und auf 17,2 Milliarden 1938.",
+      "problem": "Im Abschnitt „Deutschland rüstet“ folgen Milliardenbeträge, Prozentzahlen, Schacht, Mefo, Tooze und Harrison in wenigen Absätzen dicht aufeinander; man muss zurücklesen, um die Vergleiche zu behalten."
+    }
+  ],
+  "urteil": "Ja, ein klar gegliederter Text, der Menschen und Orte als Anker nutzt; die Zahlendichte im Rüstungsteil verlangt aber genaues Lesen.",
+  "datum": "2026-12-31",
+  "stand": "f39820abc3dd"
+}

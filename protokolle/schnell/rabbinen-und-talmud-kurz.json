@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/rabbinen-und-talmud-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit Rauchsäule und Triumphzug, dann überwiegend erklärende Abschnitte mit Zusammenhängen; die Spannung kommt von der Frage, wie es weitergeht, bleibt aber gleichmäßig.",
+  "ton_zitat": "Um das Jahr 200 ließ der Patriarch Jehuda die Lehrmeinungen sammeln.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Jahr 70 steht über Jerusalem eine Rauchsäule.",
+    "grund": "Der Einstieg holt in einem Bild die Zerstörung des Tempels und macht neugierig, wie die Religion danach weiterlebt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Diese Mischna nennt auch die unterlegenen Ansichten.",
+      "problem": "Mischna und Talmud werden nie erklärt, auch der Patriarch Jehuda nicht; ohne Vorwissen bleibt unklar, was diese Sammlung ist und warum sie zählt."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Und wie in Südarabien Könige zum einen Gott fanden, steht im",
+      "problem": "Der Schlussabschnitt Was blieb hängt zwei Verweise auf andere Kapitel an und fasst nur zusammen; das Ende wirkt eher wie ein Anhang als wie ein Abschluss."
+    }
+  ],
+  "urteil": "Ein lesenswerter, klar erzählter Kurztext, der vor allem bei Mischna und Talmud Vorwissen voraussetzt und im Schluss an Kraft verliert.",
+  "datum": "2026-12-31",
+  "stand": "8029ffbcc9bd"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/tod/10-suizid-krankheit-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein szenischer Einstieg mit Burton und Menschen wie Werther und Chatterton tragen den Text; die Mitte mit Strafrecht und Datenreihe wird erklärender, bleibt aber lebendig.",
+  "ton_zitat": "Die Theorie war falsch. Sie machte aber aus einem Zustand der Seele etwas, das man behandeln konnte, mit Schlaf, Bewegung, Musik und Gesellschaft.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Was geschieht in einem Menschen, bevor er handelt?",
+    "grund": "Die Frage aus dem Einstieg gibt dem Text einen klaren Faden, den die Kapitel bis zum Schluss aufnehmen."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Der französische Arzt Esquirol schrieb, fast immer trübe Verwirrung oder Leidenschaft den Verstand.",
+      "problem": "Der Satz hat kein „dass“ und kein klares Verb: „trübe“ wird als Verb gelesen und bricht den Satz. Beim Vorlesen und Lesen muss man zweimal ansetzen. Die Stelle ist zu reparieren; es fehlt ein Verb wie „verdunkle“ oder ein eingeschobenes „dass“."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein dichter, sauber gebauter Überblick, der neugierig auf den langen Artikel macht; ein Satz im Mittelteil ist zu reparieren.",
+  "datum": "2026-12-31",
+  "stand": "a2da1a53e9b1"
+}

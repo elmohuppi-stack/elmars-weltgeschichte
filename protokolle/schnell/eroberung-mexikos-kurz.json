@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/eroberung-mexikos-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein Szenenbeginn im Damm von 1519 und Menschen wie Malintzin und Moctezuma tragen den Text; die Belagerung im dritten Drittel wird knapper und lexikalischer erzählt, bleibt aber insgesamt eine Erzählung.",
+  "ton_zitat": "Die Verbündeten hielten den Sieg für ihren eigenen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Malintzin übersetzte nicht nur Wörter.",
+    "grund": "Die Dolmetscherin wird als eigene handelnde Figur eingeführt, deren Sprachkenntnis zugleich Macht bedeutet; der Absatz erklärt die höfische Sprache, ohne zu dozieren."
+  },
+  "befunde": [
+    {
+      "feld": "ton",
+      "zitat": "Sie beherrschten den See, die Trinkwasserleitung wurde zerstört.",
+      "problem": "Die Belagerung, der dramatische Höhepunkt, wird in zwei knappen Sätzen als Bericht abgehakt; hier sinkt der Text von der Szene zum Lexikon, und die Spannung des letzten Drittels geht verloren."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text trägt von der Szene im Damm bis zum Schluss mit offenen Fragen; die Belagerung ist die schwächste Stelle.",
+  "datum": "2026-12-31",
+  "stand": "f6fcb4573c8c"
+}

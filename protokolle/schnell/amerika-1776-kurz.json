@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/amerika-1776-kurz.md",
+  "ton": 4,
+  "ton_grund": "Die Eröffnung mit Boston King und der Schluss mit Kings Weg tragen Menschen und Konflikt; die Mitte um Steuern und Stempelsteuer wird dagegen eher erklärend.",
+  "ton_zitat": "Aus Protest wurden Boykotte, aus einer Ladung Tee im Hafen von Boston wurde eine Strafaktion gegen die ganze Stadt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Gerücht sagt, alle Geflohenen müssten an ihre alten Besitzer zurück.",
+    "grund": "Ein konkretes Gerücht mitten in einer Szene bringt sofort Angst und Zeitdruck in den Text."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "ließ Washington die Dörfer und Vorräte der mit den Briten verbündeten Haudenosaunee verwüsten",
+      "problem": "Der Name Haudenosaunee wird nur dieses eine Mal genannt und nicht erklärt. Ohne Vorwissen weiß man nicht, wer gemeint ist, und das Argument über das Land der Indigenen verliert an Griff."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Verteidigten die Aufständischen also auch die Sklaverei?",
+      "problem": "Die Übergänge laufen oft über rhetorische Fragen mit „also“, zuletzt als Kapitelanfang. Das wiederholt sich und wirkt nach dem dritten Mal wie ein festes Muster."
+    }
+  ],
+  "urteil": "Lohnenswert: eine lebendige Erzählung über Freiheit und Gegensatz mit klarer Deutung; die Schwächen sind Erklärung einzelner Begriffe und wiederkehrende Fragen.",
+  "datum": "2026-12-31",
+  "stand": "9934d80bcfa6"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/geld-macht/11-ruestung-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein szenischer Einstieg mit Göring, Hitler und Schacht und Menschen wie Schacht und den Direktoren tragen den Text; die Mitte wird in den Abschnitten zu Steuern und Ländern sachlicher, bleibt aber erzählend.",
+  "ton_zitat": "Wer trug mehr, die Fremden oder die eigene Bevölkerung?",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Gefragt worden war niemand von ihnen.",
+    "grund": "Der Schluss führt die Männer vom Februar 1933 und die Sparer von 1948 zusammen und gibt der Frage nach der Rechnung eine klare Antwort, ohne eine Lehre für heute aufzudrängen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Und das Geld? Das holt er sich nun anderswo.",
+      "problem": "Frage-und-Antwort-Muster wie „Und die Deutschen selbst?“ oder „Aber was geschieht, wenn alle Arbeit haben?“ kehren in mehreren Abschnitten wieder; sie wirken am Ende eines Absatzes als Taktgeber und nutzen sich ab."
+    },
+    {
+      "feld": "form",
+      "zitat": "Dann geht er, und Hjalmar Schacht, früher Chef der Reichsbank, bittet zur Kasse.",
+      "problem": "Die Zusammenfassung im Kopf sagt, Hitler, Göring und Schacht hätten um Wahlgeld gebeten; im Text bittet nur Schacht zur Kasse, Hitler spricht vorher über Kommunismus und Eigentum. Kopf und Text passen hier nicht genau zueinander."
+    }
+  ],
+  "urteil": "Lesenswert: ein klarer Längsschnitt mit starkem Einstieg und einer Schlussfrage, der Stil wird gegen Ende aber durch wiederkehrende Fragen eintönig.",
+  "datum": "2026-12-31",
+  "stand": "5999489d9647"
+}

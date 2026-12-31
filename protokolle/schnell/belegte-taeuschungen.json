@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/belegte-taeuschungen.md",
+  "ton": 4,
+  "ton_grund": "Die drei Abschnitte tragen Menschen und Szenen, etwa die Ärzte in Macon County und die Nacht im Golf von Tonkin, und die Tabakabschnitte bleiben in der Erzählung; der Ton kippt nur am Ende der Abschnitte in Belehrung.",
+  "ton_zitat": "Die eigenen Labore kamen bald zu Ergebnissen, die in die falsche Richtung wiesen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sonarleute hörten Torpedos, Radarschirme zeigten Ziele.",
+    "grund": "Ein kurzer Satz mit zwei konkreten Sinneseindrücken versetzt den Leser sofort in die Nacht auf dem Meer und macht die Unsicherheit der Entscheidung spürbar."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wer dieses Misstrauen als Aberglauben abtut, hat die Geschichte nicht gelesen.",
+      "problem": "Der Satz ist ein Merksatz am Ende des Absatzes, wie er im Text mehrfach vorkommt (etwa Die Wahrheit ist also schlimm genug). Die Belehrung wirkt wie eine Ansage an den Leser, die dem sachlichen Ton des Absatzes widerspricht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Wahrheit ist also schlimm genug, und sie ist genauer als das Gerücht.",
+      "problem": "Das Muster der Schlusssätze mit Wertung wiederholt sich in mehreren Abschnitten. Bei dreimaligem Gebrauch fällt es auf und bremst den Lesefluss, weil der Leser den Schluss schon ahnt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text erzählt drei belegte Täuschungen mit Szenen und trennt Gesichertes von Umstrittenem sauber; die Schlusssätze der Abschnitte belehren öfter, als der Stoff es verlangt.",
+  "datum": "2026-12-31",
+  "stand": "f711f449a972"
+}

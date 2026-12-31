@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/antike/israel-und-juda-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein szenischer Einstieg mit der Siegesstele trägt den Text, Amos, Josia und die Babylonier-Listen halten die Spannung; die Abschnitte über Dörfer und Königreiche sind sachlicher, der Schluss nimmt den Ton wieder auf.",
+  "ton_zitat": "Israel entstand überwiegend im Land selbst, aus Bauern, Hirten und wohl einigen Zuwanderern.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Dort haben Ausgräber Listen über Ölzuteilungen gefunden.",
+    "grund": "Ein konkreter Fund bringt die Geschichte des Königs Jojachin nahe, ohne dass der Text etwas ausschmücken muss."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Der Pharao hatte das Ende zu früh gemeldet, und die Babylonier besiegelten es auch nicht.",
+      "problem": "Der Schluss des Artikels setzt auf Pointen am Absatzende (dazu „Diesmal nicht.“ und „Sicher scheint: …“). Das Muster wirkt beim Vorlesen gleichförmig, obwohl die Sätze klar sind."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein gut erzählter Überblick mit klaren Fragen und sauber getrennten Sicherheitsgraden; die Pointen am Absatzende könnten sparsamer sein.",
+  "datum": "2026-12-31",
+  "stand": "6da02eae8847"
+}

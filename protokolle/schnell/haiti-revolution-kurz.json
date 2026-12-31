@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/haiti-revolution-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit der Flotte und die Nacht im August erzählen mit Menschen und Konflikten; die Kriegsabschnitte werden berichtshafter, und das Schlusskapitel kehrt zur erzählenden Deutung zurück.",
+  "ton_zitat": "Die Aufständischen warteten nicht auf Paris.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Unter den Kanonen nimmt Präsident Jean-Pierre Boyer an.",
+    "grund": "Der Einstieg verdichtet den Widerspruch der Geschichte in einen Satz und zieht den Leser sofort in die Szene."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "wechselten die schwarzen und farbigen Generäle, die nun für Frankreich dienten, zurück zu den Aufständischen.",
+      "problem": "Im Abschnitt Krieg, Freiheit, Blut folgen Jahreszahlen, Generäle, Orte und Ereignisse in dichter Reihe; man muss zurücklesen, um die Lage von 1802 bis 1804 zu behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der Kommissar Sonthonax versprach 1793 die Freiheit, erst den Kämpfern, dann allen im Norden.",
+      "problem": "Wer Sonthonax ist und welche Macht er für Paris vertritt, wird nicht erklärt; auch der Konvent bleibt ohne Erläuterung."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Reihenfolge zählt: erst der Aufstand, dann die Not, zuletzt das Gesetz.",
+      "problem": "Ein Merksatz nach dichtem Absatz, der die Deutung vorwegnimmt; mehrere rhetorische Fragen im Text wirken ähnlich schematisch."
+    }
+  ],
+  "urteil": "Ein lebendiger, gut lesbarer Kurztext mit starkem Einstieg und klarer Deutung, dessen Kriegsabschnitt zu dicht gepackt ist.",
+  "datum": "2026-12-31",
+  "stand": "488ce089a248"
+}

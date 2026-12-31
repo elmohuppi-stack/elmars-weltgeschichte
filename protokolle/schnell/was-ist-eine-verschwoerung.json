@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/was-ist-eine-verschwoerung.md",
+  "ton": 4,
+  "ton_grund": "Beginnt szenisch mit dem Klebestreifen und erzählt die Watergate-Kapitel mit Menschen und Konflikten; die Begriffsklärung in der Mitte ist erklärend, bleibt aber in Spannung eingebettet.",
+  "ton_zitat": "Ohne Menschen, die einem Verdacht nachgehen, wäre Watergate als gewöhnlicher Einbruch zu den Akten gelegt worden.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Als er später wieder vorbeikam, klebte dort ein neues.",
+    "grund": "Die Szene vom Klebeband führt konkret in den Fall und stellt die Frage, die die ganze Reihe trägt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wahr wurde Watergate nicht dadurch, dass es unwahrscheinlich klang, sondern weil am Ende Beweise auf dem Tisch lagen",
+      "problem": "Die Formel „nicht … sondern“ wird zum Argumentationsmuster; die Kernaussage ist richtig, wirkt aber wie eine Schablone."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Eine reine Seele braucht man nicht, um eine Lüge aufzudecken.",
+      "problem": "Merksatz am Ende eines Absatzes, der den Gedanken eher zuspitzt als trägt; mehrere solcher Sätze wiederholen sich in den Schlussabschnitten."
+    }
+  ],
+  "urteil": "Lohnt sich: ein klar gebauter, gut lesbarer Text mit Szenen und Argumenten, dessen Schlussabschnitte etwas zu oft zu Merksätzen greifen.",
+  "datum": "2026-12-31",
+  "stand": "0c43ad806d2d"
+}

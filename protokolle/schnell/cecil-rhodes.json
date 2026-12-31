@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/cecil-rhodes.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text vom Pfarrhaus bis zum Matobo-Gespräch; die Schlussabschnitte werden reflektierender und setzen mehr Merksätze, bleiben aber erzählerisch.",
+  "ton_zitat": "Rhodes jubelte. Die Konzession sei so riesig, schrieb er, als gebe man jemandem ganz Australien.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Eroberer kam da nicht an, eher ein Junge, für den man zu Hause keinen rechten Platz gefunden hatte.",
+    "grund": "Eine persönliche Szene am Anfang, die den Gegensatz zum Bild des Kolossen vorbereitet und den Mann vor dem Mythos zeigt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das allein sagt etwas darüber, wessen Tote wichtig waren.",
+      "problem": "Der Merksatz schließt einen Absatz, wie in den meisten Absätzen der letzten Kapitel. Die Wirkung ist eine Lehre, die der Text schon gezeigt hat; wiederholt sie sich, wirkt er belehrend."
+    }
+  ],
+  "urteil": "Ein dicht erzählter, gut lesbarer Artikel, der Eroberung und Gewalt nicht beschönigt; die Schlussabschnitte wiederholen zu oft dieselbe Lehre am Absatzende.",
+  "datum": "2026-12-31",
+  "stand": "483b43823676"
+}

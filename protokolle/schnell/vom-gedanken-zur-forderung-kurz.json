@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/vom-gedanken-zur-forderung-kurz.md",
+  "ton": 4,
+  "ton_grund": "Szenen aus Putney, dem Kaffeehaus, den Kornwagen und dem Dritten Stand tragen den Text, die Erklärung von Wahlrecht und Öffentlichkeit steht dazwischen; der Ton bleibt über die Länge gleich und gerät nur in den Schlussabschnitten etwas ins Erklärende.",
+  "ton_zitat": "Ende April verwüstete eine Menge die Fabrik des Tapetenherstellers Réveillon, der selbst zum Dritten Stand gehörte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Was ist der Dritte Stand, also fast jeder, der weder Geistlicher noch Adliger ist? Alles.",
+    "grund": "Die Dreifrage Sieyès' wird als Rhythmus gesetzt und trägt den ganzen Abschnitt, ohne dass man die Schrift kennen muss."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Not erklärt, warum man gerade jetzt handelte. Die Ideen erklären mit, was man verlangte und von wem.",
+      "problem": "Der Absatz schließt mit einem parallel gebauten Merksatz, der die Frage nur noch einmal zusammenfasst. Das bremst den Schwung des Abschnitts, der gerade den Streit zwischen Historikern aufgebaut hat."
+    }
+  ],
+  "urteil": "Lohnt sich: eine dichte, gut erzählte Kurzfassung mit Szenen, die neugierig auf die Kapitel macht, deren Schlussabsätze etwas zu sehr zusammenfassen.",
+  "datum": "2026-12-31",
+  "stand": "7215727bbdf7"
+}

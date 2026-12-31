@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/islam-heute-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene in Jakarta, danach überwiegen Zusammenhänge und Erklärung; die Passagen zu Staaten und Krieg reihen Fakten nur aneinander, der Schluss erklärt wieder.",
+  "ton_zitat": "Der Staat schlug 2022 und Anfang 2026 Proteste blutig nieder",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Frauen streiten selbst darum: Manche lesen den Koran neu, andere verlangen Gleichheit ohne religiöse Begründung, wieder andere verteidigen die alte Ordnung.",
+    "grund": "Der Text zeigt die Vielfalt innerhalb des Glaubens statt eines Pauschalurteils, und er erklärt, warum sie entsteht."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "im Februar 2026 wurde Ali Chamenei bei amerikanisch-israelischen Angriffen getötet, sein Sohn folgte nach.",
+      "problem": "Der Absatz zu den Staaten bringt fünf Länder, mehrere Jahreszahlen und zwei Ereignisse in einen Atemzug; Pakistan steht nur mit einem Satz da, und man muss zurücklesen, um die Reihenfolge zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Deshalb beginnt ein ehrlicher Satz nicht mit „Der Islam ist“, sondern mit der Frage: welche Menschen, wo und wann?",
+      "problem": "Das Muster „nicht …, sondern“ mit einer Merkformel am Schluss steht in den Absätzen zu Glauben und Recht mehrfach; der Satz fasst den Gedanken gut zusammen, wirkt aber wie ein Merksatz, den der Text schon vorher eingelöst hat."
+    }
+  ],
+  "urteil": "Ein lesenswerter, klar gegliederter Überblick, dessen Staaten-Passage dicht gepackt ist, sonst aber ruhig und verständlich bleibt.",
+  "datum": "2026-12-31",
+  "stand": "b2a9b46b7efd"
+}

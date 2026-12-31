@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/christentum-protestantismus-aufstieg-europas-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit Ricci in Peking und ein Schluss mit den Uhren rahmen eine Erklärung, die Zusammenhänge entwickelt; die Mitte bleibt sachlich und thesenhaft.",
+  "ton_zitat": "Verbreitet haben ihn die Gegner des Handels, unter ihnen viele fromme Christen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ricci wollte 1601 von Gott sprechen. Seine Gastgeber interessierten sich mehr für die Uhren.",
+    "grund": "Der Schluss kehrt zur Eröffnungsszene zurück und verdichtet die Frage des Artikels in einem Bild, ohne Merksatz-Ton."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Forscher verglichen Versuche über Grenzen und Bekenntnisse hinweg.",
+      "problem": "Welche Forscher und welche Versuche gemeint sind, bleibt offen; die Behauptung zum Norden steht dadurch ohne Beleg im Text da."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "wandte sich Martin Luther gegen den Handel mit Ablässen.",
+      "problem": "Der Begriff Ablass wird nicht erklärt; ein Leser ohne Vorwissen kann den Anlass der Reformation nicht einordnen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der Plan eines britischen Schiffs zeigt, wie eng.",
+      "problem": "Der Satz bricht nach „wie eng“ ab und wirkt unfertig, obwohl die Bildunterschrift das Gemeinte schon sagt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text stellt eine klare Frage, wägt Thesen sauber ab und endet stark; schwächer ist nur der Mittelteil, der Befunde und Namen aneinanderreiht.",
+  "datum": "2026-12-31",
+  "stand": "0472a84c7443"
+}

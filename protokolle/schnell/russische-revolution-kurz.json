@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/russische-revolution-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit den Frauen in der Brotschlange trägt; Lenins Zug und der Winterpalast halten die Mitte als Erzählung mit Menschen und Konflikten, nur der Abschnitt über die Wahl wird etwas nüchterner.",
+  "ton_zitat": "Im April brachte ein von Deutschland durchgelassener Zug Lenin aus der Schweiz.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "das spätere Heldenbild größer als der Sturm.",
+    "grund": "Ein knapper, konkreter Satz, der die Legende der Revolution gegen die Tatsachen stellt, ohne zu belehren."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Im Sommer schien seine Partei erledigt.",
+      "problem": "Lenins Partei wird erst hier und ohne Namen erwähnt; der Name Bolschewiki fällt erst beim Kornilow-Marsch. Wer die Bolschewiki nicht kennt, weiß im April nicht, wer da gerade eingetroffen ist."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein dichter, anschaulicher Überblick mit starkem Einstieg und einem klaren Schluss; die Partei hätte beim ersten Auftreten einen Namen verdient.",
+  "datum": "2026-12-31",
+  "stand": "821db338284f"
+}

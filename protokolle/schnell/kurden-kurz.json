@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/kurden-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Szene von Halabja am Anfang trägt, danach wird der Text sachlich erklärend, ohne dass die Erzählung im Mittelteil wieder aufnimmt.",
+  "ton_zitat": "Seit 1984 kämpfte die PKK, Zehntausende starben.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Dann roch die Luft nach Äpfeln, sagen Überlebende.",
+    "grund": "Der Einstieg verbindet ein konkretes Bild mit der Frage, die der Artikel beantwortet, und hält die Spannung bis zum Schluss."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im Irak schuf sich die kurdische Region nach 1991 und 2005 eine Selbstverwaltung",
+      "problem": "Der Absatz über vier Länder reiht in wenigen Sätzen fast ein Dutzend Jahreszahlen und Ereignisse aneinander, sodass man beim Lesen zurückblättern muss, um den Faden zu behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "1920 versprach der Vertrag von Sèvres Autonomie.",
+      "problem": "Der Vertrag wird als bekannt vorausgesetzt; ohne Vorwissen bleibt offen, wer ihn geschlossen hat und warum er nach 1923 nichts mehr galt."
+    }
+  ],
+  "urteil": "Ein lesenswerter Kurzartikel mit starkem Einstieg, der in den Länderabsätzen dicht wird und an zwei Stellen Erklärung braucht.",
+  "datum": "2026-12-31",
+  "stand": "d89d797d053b"
+}

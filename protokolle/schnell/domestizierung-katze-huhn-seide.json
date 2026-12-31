@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/domestizierung-katze-huhn-seide.md",
+  "ton": 4,
+  "ton_grund": "Die Erzählung aus der Dorfnacht trägt den Text, und die Kapitel über Zähmung, Erbgut und Chinas Katzen erklären Zusammenhänge, ohne den Faden zu verlieren; der Ton bleibt über weite Strecken erzählend.",
+  "ton_zitat": "Die Katze aus dem zyprischen Grab kann also sehr wohl zahm gewesen sein, ohne einer domestizierten Art anzugehören.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Tal des Gelben Flusses, vor gut fünftausend Jahren, wird es Nacht über einem Dorf.",
+    "grund": "Der Einstieg setzt eine konkrete Szene mit Mäusen, Vorräten und einem Schatten, und die Leitfrage ergibt sich daraus, statt angekündigt zu werden."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Katze findet zur Not allein nach draußen. Die Biene schwärmt. Der Seidenfalter bleibt sitzen.",
+      "problem": "Der Schluss setzt auf eine Reihe kurzer Merksätze mit gleichem Bau; die Wirkung ist eindrucksvoll, doch so ein Rhythmus wiederholt sich am Ende mehrerer Kapitel und wirkt beim Vorlesen gleichförmig."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Sie brauchten Wissen über das Verhalten der Völker, über Trachtpflanzen und über den richtigen Zeitpunkt der Ernte.",
+      "problem": "Der Begriff Trachtpflanzen wird nicht erklärt; ein Leser ohne Imkerwissen stolpert kurz, der Faden reißt aber nicht."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich: eine klar gestellte Leitfrage, starke Szenen und eine gut begründete Antwort; die Schlussreihen wiederholen sich aber etwas zu sehr im Merksatz-Rhythmus.",
+  "datum": "2026-12-31",
+  "stand": "52723f63ec72"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/ostblock-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Eröffnung mit dem Stalindenkmal und die Szene des Alltags tragen den Text, die Mitte über die Staaten des Blocks bleibt berichtend und erklärend, ohne sich im Verlauf zu ändern.",
+  "ton_zitat": "Dann schalteten sie Gegner nacheinander aus, man nannte das Salami-Taktik.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Viele lernten, öffentlich zu nicken und zu Hause anders zu reden.",
+    "grund": "Der Abschnitt über den Alltag zeigt das System an Menschen und einer einfachen Beobachtung statt an Zahlen und gibt dem Kurztext seinen stärksten Moment."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "in der sowjetischen Zone Deutschlands wurde die SPD mit der KPD zwangsvereinigt",
+      "problem": "Der Abschnitt „Stück für Stück“ reiht in einem Absatz Polen, Prag, die Zone, Jugoslawien und die Jahreszahlen 1945, 1948 und 1948 aneinander. Ohne Vorwissen muss man an dieser Stelle mehrmals zurücklesen, um den Faden zu behalten."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text stellt die Frage nach dem Weg von der Befreiung zur Besatzung klar und beantwortet sie mit Szenen und Zahlen; die dichte Aufzählung der Länder in der Mitte kostet etwas Atem.",
+  "datum": "2026-12-31",
+  "stand": "a6d8763d5a0d"
+}

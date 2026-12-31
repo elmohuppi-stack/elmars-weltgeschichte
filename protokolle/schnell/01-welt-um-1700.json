@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/macht/01-welt-um-1700.md",
+  "ton": 3,
+  "ton_grund": "Szenen am Anfang (Surat 1695), bei Aurangzeb und im Delta, dazwischen Erklärung mit Zahlen und Zusammenhängen; das passt zur Wirtschaftsfrage, wird aber in den Mittelkapiteln trocken und bleibt bis zum Schluss bei der Erklärung.",
+  "ton_zitat": "Der Wohlstand je Kopf stieg aber selten auf Dauer.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Spätsommer 1695 wartete in Surat, dem großen Hafen an der Westküste Indiens, eine Gruppe englischer Kaufleute auf ihr Schicksal.",
+    "grund": "Der Einstieg zeigt die Umkehrung der erwarteten Machtverhältnisse in einer Szene, die sofort neugierig macht und die Leitfrage vorbereitet."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "Das Mogulreich verlor den Zugriff auf seinen Reichtum.",
+      "problem": "Im Kapitel zu Aurangzeb steht, die Krise sei umstritten und Habib deute sie nur als einen Ansatz. Im Abschnitt „Was daraus für die Macht folgt“ wird dieselbe Deutung dann als feststehend formuliert. Der Leser merkt nicht, dass hier eine umstrittene These zur Grundlage der Schlussfolgerung wird."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "1693 bot sie Anlegern eine lebenslange Rente zu vierzehn Prozent an, ein teures Geschäft.",
+      "problem": "Im Kapitel „Eine Insel mit drei Vorteilen“ folgen Kohle, Löhne, Steuern, Renten, Bankkapital und Zinssätze dicht hintereinander, mit vielen Zahlen je Absatz. Man muss mehrmals zurücklesen, um den Faden zu behalten, und die Pointe des Kapitels (Verbindung von Steuern und Kredit) geht darin etwas unter."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Aus der Abwehr wurde eine Lehrzeit.",
+      "problem": "Die Wendung „wurde aus X ein Y“ kehrt mehrfach wieder („wie aus Schwäche Stärke werden kann“, „wurde aus der Tugend ein Problem“). Solche Pointen am Absatzende wirken routiniert und nehmen dem Leser die Schlussfolgerung weg."
+    }
+  ],
+  "urteil": "Lohnt sich: eine klare, gut gegliederte Leitfrage mit starkem Einstieg und stimmiger Schlussbilanz; die Mitte verlangt Zahlenfestigkeit, und die Deutung ist an einer Stelle zu bestimmt.",
+  "datum": "2026-12-31",
+  "stand": "c26c09277a7c"
+}

@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/habsburg/04-heiraten.md",
+  "ton": 4,
+  "ton_grund": "Ein Einstieg mit Szene und Personen, dann tragen Gent, Brügge, Tordesillas und Mohács den Text; die Abschnitte „Zwischenstand“ und „Alles auf einen Enkel“ werden argumentativer.",
+  "ton_zitat": "Ein König konnte Länder erben, aber kein Geld befehlen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im August 1477 reitet ein Achtzehnjähriger in Gent ein.",
+    "grund": "Die Szene nennt Ort, Datum und Person und stellt sofort eine Frage: Was hat ein armer Bräutigam mit einer begehrten Erbin vor?"
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Dazu kam eine neue Steuer, der Gemeine Pfennig, die alle treffen sollte.",
+      "problem": "Im Reichstags-Abschnitt folgen Landfriede, Reichskammergericht, Gemeiner Pfennig, Reichsregiment und Reichsmatrikel dicht aufeinander. Man muss zurücklesen, um die Institutionen auseinanderzuhalten."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "1501 heiratete sie ein drittes Mal in eine Zukunft hinein",
+      "problem": "Der Text zählt zwei Ehen, mit Juan und mit Philibert, und nennt Margarete im Titel „zweimal Witwe“. Das dritte Mal passt dazu nicht, der Widerspruch fällt auf."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Papier war billiger als Siege.",
+      "problem": "Der Satz ist gut, steht aber am Ende des Abschnitts wie fast jeder andere auch. Die Pointe wiederholt sich als Muster und nutzt sich ab."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Die Nachfolge war auch nicht so friedlich, wie die Theorie verspricht.",
+      "problem": "Der Zwischenstand „Besser mit Krone?“ mitten im Text und der Schlussabschnitt „Alles auf einen Enkel“ fassen Gesagtes erneut zusammen. Das bremst den Schluss."
+    }
+  ],
+  "urteil": "Ein spannend erzählter Text mit starkem Einstieg und Brügger Gefangenschaft, den die dichten Reichstagsabschnitte und die Bilanzen in der Mitte etwas bremsen.",
+  "datum": "2026-12-31",
+  "stand": "2c8b8593536d"
+}

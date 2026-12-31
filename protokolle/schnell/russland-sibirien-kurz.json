@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/russland-sibirien-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit Kosaken am Irtysch, danach überwiegend Erklärung und Fakten; die Mitte bleibt sachlich, das Ende kehrt zur Antwort auf die Eingangsfrage zurück.",
+  "ton_zitat": "Getrieben wurde das alles vom Zobel.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "1867 verkaufte Russland die ferne Kolonie für 7,2 Millionen Dollar. Die Bewohner fragte niemand.",
+    "grund": "Der Schluss setzt die Pointe kurz und ohne Kommentar, und die Kürze trägt den Vorwurf."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "An wichtigen Stellen bauten die Russen Holzforts, Jakutsk 1632. 1648 fuhr ein Kosak namens Deschnjow um die Spitze Asiens.",
+      "problem": "Im Abschnitt Flüsse, Forts und Pelze folgen Orte, Jahreszahlen und Personen dicht aufeinander, ohne dass Zusammenhänge oder Figuren Halt geben; man muss zurücklesen, um die Lage zu behalten."
+    }
+  ],
+  "urteil": "Lohnt sich als knappe, gut lesbare Kurzfassung mit klarem Einstieg und einem guten Schluss; nur die Mitte ist faktenreich und reiht Orte und Jahreszahlen.",
+  "datum": "2026-12-31",
+  "stand": "934c809d31fa"
+}

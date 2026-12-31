@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/tod/04-trauer-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg in Windsor, danach überwiegend Erklärung mit einzelnen Beispielen; die Spannung kommt aus der Frage, ob Trauerregeln eine Last oder eine Hilfe waren.",
+  "ton_zitat": "Man trug Schmuck aus dem Haar Verstorbener und fotografierte tote Kinder, wie schlafend gebettet.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Aber Victoria übertrieb etwas, das alle kannten: Trauer hatte eine Kleidung, eine Dauer und Vorschriften.",
+    "grund": "Die Figur der Königin verbindet den Einstieg mit der allgemeinen Frage und trägt in den Abschnitt über die Trauerregeln hinein."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das Trauerjahr hat dafür gesorgt, dass so etwas von selbst geschah. Heute muss jemand daran denken.",
+      "problem": "Der Schlusssatz „Heute …“ kehrt im Text mehrfach wieder („Heute wirkt das verstörend“, „Heute dürfen Eltern“). Die Wiederholung macht die Schlussgedanken vorhersehbar und gibt dem Text einen belehrenden Ton."
+    }
+  ],
+  "urteil": "Lesenswert: Der Text hat einen klaren Faden von Victoria zur Frage nach Regeln und Hilfe, und die Darstellung bleibt konkret; die Merksätze am Ende der Abschnitte sind das Schwächste.",
+  "datum": "2026-12-31",
+  "stand": "a02707b3a6f8"
+}

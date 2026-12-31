@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/pompeji.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Szenen: Anfang und Ende sind erzählt, in der Mitte überwiegt die Einordnung von Gewerbe, Wasser und Wohnen, ohne dass sich der Ton im Verlauf stark ändert.",
+  "ton_zitat": "Man wartete, bis man an der Reihe war, und dabei erfuhr man, wessen Tochter heiraten sollte und wo gerade etwas frei wurde.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wir sehen Pompeji durch ein Fenster, das an manchen Stellen klar und an anderen blind ist.",
+    "grund": "Der Artikel macht die Lücken der Quellen zum Bild und bleibt dabei konkret, statt nur zu warnen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Kein Geruch also, den man versteckte, sondern Teil des Wirtschaftens.",
+      "problem": "Die Formel „kein X, sondern Y“ kehrt in Abschnitten immer wieder (dazu „Das ist eine Umkehrung …“). Sie wirkt wie Muster, nicht wie Beobachtung, und bremst den Lesefluss an den Stellen, wo der Text gerade Fahrt aufnimmt."
+    }
+  ],
+  "urteil": "Lohnt sich: Szenen und Fundstücke fügen sich zu einem dichten Bild der Stadt; die Muster in den Einordnungssätzen fallen auf, schaden dem Text aber nicht wesentlich.",
+  "datum": "2026-12-31",
+  "stand": "9b16bd2dadab"
+}

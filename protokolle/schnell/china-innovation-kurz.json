@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/china-innovation-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit dem Santana in Shanghai und die Szene um Wang Chuanfu sind erzählt, der Mittelteil über Forschung, Wettbewerb und Preis dagegen überwiegend erklärend; der Schluss kehrt in die Erklärung zurück.",
+  "ton_zitat": "Wer morgens ein Teil entwarf, hatte nachmittags ein Muster.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Santana war ein deutsches Auto für Chinesen ohne Auswahl.",
+    "grund": "Ein knapper Satz am Schluss verbindet die Anfangsszene mit der Frage nach Freiheit und Erfindergeist, ohne sie auszusprechen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Neu ist vor allem die Größe",
+      "problem": "Die Ansage „Neu ist vor allem …“ und die Wendung „Wichtiger war“ stehen am Anfang von Absätzen wie Gliederungsschilder. Das erzeugt ein wiederkehrendes Muster, das den Text etwas schematisch wirken lässt."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Europa sollte daraus lernen, dass Fabriken und Forschung nicht von selbst bleiben, ohne die Willkür zu kopieren.",
+      "problem": "Die Lehre für Europa wird als Pointe am Ende eines Abschnitts gesetzt, die Frage des Abschnitts vorher bleibt dabei offen. Die Aussage „braucht kein Parlament“ steht zugespitzter da, als die Belege im Text tragen."
+    }
+  ],
+  "urteil": "Ein lesbarer, gut gegliederter Kurztext mit erzählendem Einstieg, der sich lohnt; er wird im Mittelteil erklärender, und die Schlussgedanken sind etwas zu glatt formuliert.",
+  "datum": "2026-12-31",
+  "stand": "c0a25be857ec"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-aufstieg-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit der Szene im Saal von Saint-Cloud, erzählt dann Schritt für Schritt Menschen, Orte und Konflikte und bleibt bis zum Schluss in dieser Erzählweise; die Frage nach Genie, Glück oder Gelegenheit trägt ihn.",
+  "ton_zitat": "Die Menschen in Italien erlebten die Befreier auch als Plünderer.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Gemalt wurde später nur der kühne Augenblick.",
+    "grund": "Ein kurzer Satz zeigt, wie die Legende vom Bild der Wirklichkeit abweicht, und der Text lässt den Leser daraus selbst die Folgerung ziehen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "in der Regierung suchte Sieyès längst einen General für einen Umsturz",
+      "problem": "Sieyès, die Jakobiner, das Direktorium und die Mamluken werden im Kurztext nicht erklärt. Ein Leser ohne Vorwissen weiß nicht, wer genau gegen wen steht, und der Faden der Staatsstreich-Passage wird dünner."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Einstieg zieht hinein, der Aufbau ist klar und die Deutung beantwortet ihre Frage; Hauptmangel sind einige unerklärte Namen und Begriffe.",
+  "datum": "2026-12-31",
+  "stand": "9fdbc2ccaecc"
+}

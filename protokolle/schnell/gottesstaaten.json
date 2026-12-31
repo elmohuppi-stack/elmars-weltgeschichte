@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/gottesstaaten.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Mortara und die Porta-Pia-Szene erzählen, die Mitte zum Kirchenstaat und zu Chomeini erklärt Zusammenhänge, und der Schluss wägt ab; der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Das ist die Selbstbegründung in ihrer stärksten Form.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Abend des 23. Juni 1858 klopften päpstliche Gendarmen an eine Wohnungstür in Bologna.",
+    "grund": "Die Eingangsszene macht einen abstrakten Streit um Herrschaft und Recht sofort an einem einzelnen Kind und seiner Familie greifbar."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das ist eine überraschende Wendung.",
+      "problem": "Ansagen wie „Das ist eine überraschende Wendung“, „Das ist allerdings ein Urteil im Rückblick“ oder „Die Lage ist also paradox“ kehren in den Erklärpartien mehrfach wieder und wirken beim Vorlesen wie Wegweiser statt wie Erzählung."
+    }
+  ],
+  "urteil": "Lohnend, weil Fall Mortara und Porta Pia tragen und die Fragen des Reihenteils klar beantwortet werden; die Erklärabschnitte in der Mitte sind mit wiederkehrenden Ansagen etwas glatt.",
+  "datum": "2026-12-31",
+  "stand": "6fe6262efc08"
+}

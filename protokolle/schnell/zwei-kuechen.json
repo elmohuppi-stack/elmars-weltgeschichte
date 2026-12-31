@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/zwei-kuechen.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit zwei Frauen, danach wechselt der Text in erklärende Abschnitte mit Zahlen und Zusammenhängen, die bis zum Schluss sachlich bleiben.",
+  "ton_zitat": "Für die Bundesrepublik lässt sich der Abstand an der Produktion ablesen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "In Leipzig holt die andere die Butter aus dem kühlen Fenstereck, denn einen Kühlschrank hat sie nicht.",
+    "grund": "Der Einstieg macht den Unterschied zwischen Ost und West an einem Abend greifbar, ohne ihn zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Beide Bilder sagen mehr über Wünsche als über den Abend nach der Schicht.",
+      "problem": "Ein Merksatz am Ende des Absatzes, wie er sich im Text wiederholt; er wirkt fertig, bevor der Gedanke ausgeführt ist."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Einstieg zieht hinein, die Zahlen sind klar und die These wird am Ende eingelöst; der Mittelteil ist sachlich und etwas trocken.",
+  "datum": "2026-12-31",
+  "stand": "37446186ca42"
+}

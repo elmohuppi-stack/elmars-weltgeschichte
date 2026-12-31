@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/macht/01-welt-um-1700-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Auftakt mit dem überfallenen Schiff und den festgesetzten Kaufleuten ist eine Szene, danach wird der Text zur Erklärung, die einzelne Bilder und Vergleiche trägt; der Ton bleibt bis zum Schluss in dieser Lage.",
+  "ton_zitat": "Hieß das nicht doch, dass Europa längst voraus war, mit seinen Universitäten, Druckerpressen und Forschern?",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Spätsommer 1695 überfiel der englische Seeräuber Henry Every ein großes Pilgerschiff aus Indien.",
+    "grund": "Ort, Täter und Beute in einem Satz, dazu die Frage nach der Umkehrung, die den Leser in die Erklärung mitnimmt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Hinter diesem Schutz lernten englische Handwerker, Baumwolle selbst zu verarbeiten. Aus der Abwehr wurde eine Lehrzeit.",
+      "problem": "Der Schlusssatz eines Absatzes als Merksatz ist ein wiederkehrendes Muster, das sich auch bei „Billig war der Kredit anfangs noch nicht.“ und „Und in Surat baten die Europäer um Gnade.“ zeigt; so wird die Pointe jedes Abschnitts vorgegeben."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Das Mogulreich zog gewaltige Summen aus seinen Feldern.",
+      "problem": "Das Mogulreich wird nie erklärt; ein Leser ohne Vorwissen weiß nicht, wann und wo es herrschte, und die Bildunterschrift zu Aurangzeb hilft nur am Rand."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "England hatte von allem etwas, und niemand konnte wissen, was daraus werden würde.",
+      "problem": "Der Schluss wiederholt in „Was offen war“ die vier Gegenden noch einmal Satz für Satz, statt die Antwort auf die Einstiegsfrage knapp zu geben; das Kapitel wirkt wie eine Zusammenfassung."
+    }
+  ],
+  "urteil": "Lesenswert, weil der Einstieg neugierig macht und die Erklärung mit Bildern und Vergleichen trägt; das Mogulreich bleibt unerklärt und der Schluss wiederholt zu viel.",
+  "datum": "2026-12-31",
+  "stand": "e5b285691fdf"
+}

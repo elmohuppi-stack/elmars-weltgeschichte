@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/tod/12-gnadentod-kurz.md",
+  "ton": 4,
+  "ton_grund": "Die Kurzfassung beginnt mit einer Szene in Münster und hält Menschen wie Galen, Kreyssig und Braune im Text; der Mittelteil „Ein Zeichen auf einem Bogen“ wird dagegen berichtender, bleibt aber im Zusammenhang.",
+  "ton_zitat": "Gutachter, die die Patienten oft nie gesehen hatten, entschieden mit einem Zeichen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der katholische Bischof Clemens August Graf von Galen predigt ohne Andeutungen.",
+    "grund": "Ein konkreter Ort, eine Zeit und ein Mensch eröffnen den Text und machen neugierig, wie es so weit kommen konnte."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Eugenik hatte auch in Demokratien Anhänger.",
+      "problem": "Der Begriff Eugenik wird im Artikel nicht erklärt; ohne Vorwissen bleibt offen, was damit gemeint ist."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, die Kurzfassung führt packend in den Krankenmord ein, und nur der Begriff Eugenik bleibt ohne Erklärung.",
+  "datum": "2026-12-31",
+  "stand": "6ad629a5182b"
+}

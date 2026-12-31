@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/buergerraete-und-losverfahren.md",
+  "ton": 4,
+  "ton_grund": "Menschen und Orte tragen die Kapitel über Athen, Irland, Frankreich und Eupen, und die Szene vom Anfang kehrt am Ende wieder; die Kapitel 10 und 11 werden argumentativer und erklärender, bleiben aber im Erzählton.",
+  "ton_zitat": "Das Versprechen war damit von Anfang an ein Versprechen mit Ausnahmen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 15. Oktober 2016 kommen im Dubliner Schloss 99 Menschen zusammen, die niemand gewählt hat.",
+    "grund": "Eine konkrete Szene eröffnet den Text, und die Frage, wer hier eigentlich regiert, zieht sich bis zum Schluss, der an die 99 in Dublin zurückkehrt."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "kommen im Dubliner Schloss 99 Menschen zusammen",
+      "problem": "Der Ort der Versammlung bleibt widersprüchlich: Der Einstieg nennt das Dubliner Schloss, der Abschnitt danach sagt, die Versammlung treffe sich an Wochenenden in einem Hotel in Malahide, und die Stationen nennen Dublin Castle als ersten Zusammentritt. Ein Leser fragt sich, wo sie nun tagte. Das ist eine Stelle, kein Gesamtmangel."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Deutschland hat eine dritte Variante erlebt.",
+      "problem": "Der Abschnitt 9 springt innerhalb weniger Absätze zwischen Irland 2024, Kanada 2004 bis 2009 und Deutschland 2023 bis 2026 mit Namen, Jahren und Prozentzahlen. Man muss zurückblättern, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Auch das ist kein Regieren durch das Los.",
+      "problem": "Abschnitte enden oft mit einem Merksatz nach dem Muster „Das ist kein …“, „Entschieden war damit nichts.“, „Entschieden haben die Abgeordneten.“ Das Muster wiederholt sich und nimmt den Schlüssen die Wirkung."
+    }
+  ],
+  "urteil": "Das Lesen lohnt sich: eine gut erzählte, faire Auseinandersetzung mit Menschen und Szenen, deren Argumentationsteil am Ende etwas trockener wird und an einer Stelle den Ort der Versammlung offenlässt.",
+  "datum": "2026-12-31",
+  "stand": "f830ee8dd6a1"
+}

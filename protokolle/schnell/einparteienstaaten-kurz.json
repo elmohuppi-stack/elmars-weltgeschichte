@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/einparteienstaaten-kurz.md",
+  "ton": 4,
+  "ton_grund": "Erzählung mit Substanz: Die Szene in Peking und die Entmachtung Chruschtschows tragen den Text, die Fakten kommen dort, wo die Geschichte sie braucht; gegen Ende wechselt er stärker in die Einordnung, bleibt aber lesbar.",
+  "ton_zitat": "Ein Präsident regierte sechs Jahre mit gewaltiger Machtfülle, bestimmte in der Praxis seinen Nachfolger und durfte nie wiederkommen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Das war neu: Wer verlor, durfte weiterleben.",
+    "grund": "Ein kurzer, klarer Satz markiert den Bruch zwischen sowjetischer und früherer Machtpraxis und trägt die Szene."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "wurde von der Polizei gerügt und starb an ihr",
+      "problem": "Das Pronomen „ihr“ bezieht sich grammatisch auf die Polizei, gemeint ist aber die Krankheit. Ohne vorherige Lektüre des Satzes stolpert man an dieser Stelle, und der Schluss des Absatzes wirkt unklar."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Eine lange Dauer beweist keine Güte.",
+      "problem": "Ein Merksatz am Ende eines Absatzes, wie er mehrfach vorkommt. Er wirkt als Ansage und nimmt dem Schluss etwas von seiner Wirkung, weil die Aussage schon im Absatz steht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, die Szenen und das Fallbeispiel Mexiko tragen den Text; die Schwächen sind lokal und betreffen vor allem den Schluss der Absätze.",
+  "datum": "2026-12-31",
+  "stand": "5b4e9cda6f36"
+}

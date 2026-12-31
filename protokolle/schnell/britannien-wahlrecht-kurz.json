@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/britannien-wahlrecht-kurz.md",
+  "ton": 4,
+  "ton_grund": "Eine Szene am Anfang und die Chartisten sowie die Suffragettes tragen den Text; die Abschnitte über die Reformgesetze bleiben sachlich, der Schluss wird erklärend.",
+  "ton_zitat": "Dreimal legten sie dem Unterhaus riesige Petitionen vor, dreimal vergeblich.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ganz in Weiß führten Frauen den Redner Henry Hunt zur Tribüne.",
+    "grund": "Ein einzelnes Bild aus Manchester macht die Menge sichtbar und lässt die Szene vor dem Massaker stehen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1867 und 1884 kamen dann Millionen Männer ins Wählerverzeichnis, auch weil die Parteien einander überbieten wollten.",
+      "problem": "In diesem Absatz folgen Zollstreit, Irland, Peel, Oberhaus, Zündholzarbeiterinnen, Hafenarbeiter und Labour Party dicht aufeinander. Man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Lords sperrten sich, in Bristol tobte drei Tage lang Aufruhr",
+      "problem": "Whigs, Lords und Unterhaus werden nicht erklärt. Wer Britanniens Ständehaus nicht kennt, kann die Machtverhältnisse der Reform von 1832 nicht einordnen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Türen gingen nie von allein auf und selten auf einen einzigen Stoß.",
+      "problem": "Der Schluss besteht aus Merksätzen und einer Aufzählung von Ursachen. Die Wirkung ist eher Zusammenfassung als Pointe, und der Text endet mit einem Satz nach diesem Schema."
+    }
+  ],
+  "urteil": "Lohnt sich, weil die Reformgeschichte an Menschen und Konflikten erzählt wird; die Dichte im Mittelteil und einige unerklärte Begriffe bremsen beim Lesen und Vorlesen.",
+  "datum": "2026-12-31",
+  "stand": "e7d13372bc2d"
+}

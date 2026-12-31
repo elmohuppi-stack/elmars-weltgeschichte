@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/militaer-und-zivilisation-kurz.md",
+  "ton": 3,
+  "ton_grund": "Sachlicher Erklärton mit einzelnen Szenen (Tonarmee, Konstantinopel, Colossus), der Ton bleibt im Verlauf stabil und wird zum Schluss nur etwas mahnender.",
+  "ton_zitat": "Aus dieser Not wuchs, so sehen es viele Historiker, ein gutes Stück des modernen Staates.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer so etwas befehlen kann, hat nicht nur Krieger. Er hat Listen, Werkstätten, Speicher, Straßen und Beamte.",
+    "grund": "Der Eröffnungsgedanke macht die Frage greifbar und legt das Thema Verwaltung statt Heldentum an."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Rom wiederum verband seine Provinzen durch Straßen, auf denen erst Legionen und dann Händler gingen.",
+      "problem": "Im Abschnitt „Vom Getreidespeicher zum Weltreich“ folgen Mesopotamien, Assyrer, Athen, Rom, China und Mongolen in wenigen Absätzen aufeinander; man muss zu viele Stationen auf einmal behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der Sieger vereinheitlichte Maße, Schrift und Münzen und herrschte mit großer Härte.",
+      "problem": "Der Herrscher aus der Eröffnung wird nie namentlich eingeführt, und „Streitenden Reiche“ ist nicht erklärt; der Faden zu China reißt an dieser Stelle kurz ab."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Auch diese Lehre hat viel Blut gekostet.",
+      "problem": "Der Merksatz am Ende des Absatzes wiederholt, was der Absatz schon gesagt hat, und wirkt wie eine Lehre, die der Text vorgibt zu ziehen."
+    }
+  ],
+  "urteil": "Lesenswert und gut erzählt, die Gegenrechnung trägt den Text; die Mitte ist durch die dichte Aufzählung von Reichen und den unbenannten Herrscher etwas zu gedrängt.",
+  "datum": "2026-12-31",
+  "stand": "d0583f27f449"
+}

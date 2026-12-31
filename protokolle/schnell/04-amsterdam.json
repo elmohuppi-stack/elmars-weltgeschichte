@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/geld-macht/04-amsterdam.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Neeltgen Cornelis, de Witt und Le Maire tragen den Text, und die Mitte mit den Zahlenreihen bleibt erklärend, ohne die Spannung zu verlieren.",
+  "ton_zitat": "Ein König hätte bei solchen Zahlen längst Wucherzinsen gezahlt oder den Bankrott erklärt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sie verdiente keinen halben Gulden am Tag.",
+    "grund": "Eine Magd, die hundert Gulden zeichnet, macht einen abstrakten Kapitalmarkt sofort greifbar."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Zwischen 1599 und 1603 brachten solche Zwangsanleihen 3,2 Millionen Gulden ein, freiwillige Renten dagegen nicht einmal eine Million.",
+      "problem": "Der Abschnitt über die Rasur stapelt Zahlen aus mehreren Jahren; wer nur die Größenordnung behalten will, muss zurücklesen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist wichtig für alles Weitere.",
+      "problem": "Die Ansage vor einer Erklärung kehrt in mehreren Kapiteln wieder und wirkt im Vorlesen wie ein Gerüst, das man hört."
+    }
+  ],
+  "urteil": "Lohnt sich: ein dichter, aber gut erzählter Längsschnitt, dessen Zahlenpassagen beim Hören anstrengender sind als beim Lesen.",
+  "datum": "2026-12-31",
+  "stand": "9afccef0c517"
+}

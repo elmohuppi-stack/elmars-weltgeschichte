@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/brexit-und-union-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit dem singenden Parlament und die Szene der Austrittsbefürworter tragen den Text, die Mitte wird zur Erklärung von Verträgen und Zahlen, und der Schluss bleibt in dieser Erklärung mit einer klaren Frage.",
+  "ton_zitat": "Die Gemeinschaft aber wurde tiefer und politischer.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Parlament singt zum Abschied.",
+    "grund": "Der Einstieg setzt eine konkrete Szene in Brüssel an den Anfang und stellt sofort die Frage, ob ein Land Freiheit gewonnen oder etwas verloren hat."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Margaret Thatcher warnte 1988 vor einem europäischen Superstaat, und unter ihrem Nachfolger John Major spaltete der Vertrag von Maastricht die Konservativen.",
+      "problem": "Der Abschnitt „Ein Beitritt ohne Begeisterung“ bringt in zwei Absätzen de Gaulle, Heath, das Referendum von 1975, Thatcher, Major, Maastricht, Osterweiterung und die Europawahl 2014 unter. Beim Vorlesen muss man stellenweise zurückhören, um den Faden zu halten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Erst der Windsor-Rahmen von 2023 entschärfte den Streit.",
+      "problem": "Der Windsor-Rahmen wird nicht erklärt. Wer ihn nicht kennt, weiß nicht, was er regelt, weil nur die Folgen für die irische Grenze genannt werden."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text setzt mit einer starken Szene ein und stellt die Frage nach dem Zusammenhalt des Königreichs, die Mitte ist dicht mit Namen und Daten, bleibt aber gut verfolgbar.",
+  "datum": "2026-12-31",
+  "stand": "8734671d0f32"
+}

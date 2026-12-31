@@ -1,42 +1,37 @@
 {
   "datei": "content/querschnitt/demokratie-ist-kein-selbstzweck.md",
   "ton": 3,
-  "ton_grund": "Ein Meinungsartikel, der mit einer Szene in Wilhelmshaven beginnt und dann Thesen entwickelt, Fälle wie Fukuyama, Churchill und Südkorea als Anschauung nutzt; im letzten Drittel überwiegen Argumente und Ansagen, der Ton bleibt aber Erklärung.",
-  "ton_zitat": "Eine Diktatur ist also eine Wette auf eine Person.",
-  "dichte": "dicht",
+  "ton_grund": "Ein Meinungsessay, der seine Thesen entwickelt und mit Szenen wie Wilhelmshaven, Südkorea und Fukuyama belegt; die Argumentation bleibt bis zum Schluss im Vordergrund und erzählt kaum Spannung.",
+  "ton_zitat": "Wer die Demokratie für den Endpunkt hält, hört auf, sie zu prüfen.",
+  "dichte": "passend",
   "verstaendlichkeit": "gut",
   "stil": "teils",
   "inhalt": "gut",
-  "deutung": "teils",
+  "deutung": "gut",
   "aufbau": "gut",
   "form": "teils",
   "staerke": {
-    "zitat": "Der Zug, der pünktlich kommt, die Schule, in der es nicht durchregnet, das Gesetz, das man wieder abschafft, wenn es nichts taugt",
-    "grund": "Der Schluss holt die Bahn-Zahl und den Anleger aus dem Anfang zurück und macht aus der Leitfrage eine Prüfung des Alltags, ohne die Antwort zu wiederholen."
+    "zitat": "Der Staat konnte, als er musste, und er konnte, indem er Regeln beiseiteschob, die er sonst für unverzichtbar hält.",
+    "grund": "Die Eingangsszene in Wilhelmshaven stellt die These in einem konkreten Fall vor und trägt den Text bis in den Mittelteil."
   },
   "befunde": [
     {
-      "feld": "deutung",
-      "zitat": "Es ist das Ergebnis vieler Jahre, in denen Regierungen, die alle frei gewählt waren, das Netz verschleißen ließen.",
-      "problem": "Eine kausale Deutung wird als gesichert hingestellt, obwohl sie umstritten sein kann: Die Ursachen der Verspätungen (Sparkurs, Baustellen, Planung, Konzernführung) werden nicht gegeneinander abgewogen. Der Text markiert das Gesagte weder als Vermutung noch als Wertung, und der Verweis auf die Regierungen trägt die Aussage allein."
+      "feld": "form",
+      "zitat": "Die Song in China erfanden Großes ohne Wahlen, und manche Demokratie erfindet seit Langem wenig.",
+      "problem": "Der Artikel fehlt bei „Die Song“ (Song-Dynastie), beim Vorlesen stolpert man darüber."
     },
     {
-      "feld": "dichte",
-      "zitat": "Adam Przeworski und Fernando Limongi fanden, dass Demokratien oberhalb eines gewissen Einkommens so gut wie nie zusammenbrachen",
-      "problem": "Im Abschnitt „Was die Zahlen hergeben“ folgen auf gut zwei Seiten sechs Forscher mit Befunden, Gegenbefunden und Zahlen (Eberhardt, Colagrossi, Przeworski, Limongi, Sen, OECD, Pew). Man muss zurückblättern, um die Studien auseinanderzuhalten, und der rote Faden zwischen ihnen geht im Zahlenstrom verloren."
+      "feld": "stil",
+      "zitat": "Das ist keine Naturkatastrophe. Es ist das Ergebnis vieler Jahre",
+      "problem": "Das Muster „Das ist kein X. Es ist Y“ kehrt im Text öfter wieder und wirkt wie eine Formel."
     },
     {
       "feld": "stil",
       "zitat": "Gerade das macht die Szene so aufschlussreich.",
-      "problem": "Ansage, die den Leser auf etwas hinweist, statt es zu zeigen. Im Text kehrt die Wendung mit „Aufschlussreich ist eine andere Beobachtung.“ wieder, dazu „Das muss ein Demokratieskeptiker schlucken.“ Das wirkt wie ein Erzählerkommentar, der die Stelle vorab adelt."
-    },
-    {
-      "feld": "form",
-      "zitat": "Die Song in China erfanden Großes ohne Wahlen",
-      "problem": "Grammatikfehler: Es fehlt der Artikel (die Song-Dynastie). Die Dynastie wird nirgends erklärt, ein Leser ohne Vorwissen weiß nicht, wer gemeint ist. Der Satz steht im Abschnitt „Erfinden ohne zu wählen“ und sollte korrigiert und kurz eingeordnet werden."
+      "problem": "Eine Ansage an den Leser, die er auch ohne sie verstünde; sie erklärt, was die Szene leistet, statt es zu zeigen."
     }
   ],
-  "urteil": "Lohnt sich das Lesen: ja, ein gut gebauter Meinungsartikel mit konkreten Fällen und einem Schluss, der zum Anfang zurückführt; Abzüge gibt es für Ansagen in der Mitte, einen dichten Zahlenabschnitt und eine Ursachenbehauptung im Einstieg, die als sicher auftritt.",
-  "datum": "2026-12-28",
-  "stand": "0b71b45ea6b1"
+  "urteil": "Lohnt sich: ja, ein klar gebauter Essay mit starken Beispielen; die Schwächen sind Stilformeln und ein fehlender Artikel.",
+  "datum": "2026-12-31",
+  "stand": "0be513edde6d"
 }

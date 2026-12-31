@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/geld-macht/03-fugger.md",
+  "ton": 4,
+  "ton_grund": "Ein Kaufmann, ein Kaiser und die Frage, was Geld kaufen kann, tragen den Text; die Erzählung springt vom Brief 1523 zurück in die Jugend Jakobs und bleibt bis zum Schluss erzählend, wobei die Abschnitte zu Venezuela und den Zahlungsstopps etwas stärker in Erklärung übergehen.",
+  "ton_zitat": "Die Gegenprobe lautet also: Wäre Franz I. gewählt worden, wenn er mehr gezahlt hätte?",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Anrede ist, wie es sich gehört, tief unterwürfig.",
+    "grund": "Der Brief wird mit seinem Gegensatz von Form und Drohung vorgestellt, und die Leserin spürt sofort, dass hier etwas auf dem Spiel steht."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Elf Jahre nach der Wahl standen davon noch gut hunderttausend Gulden offen.",
+      "problem": "Der Satz springt ins Jahr 1530, während der Abschnitt im Rahmen des Briefs von 1523 steht; ohne Hinweis auf den Zeitsprung wirkt die Zahl wie ein Widerspruch. Verdacht: vermutlich gemeint ist ein kürzerer Abstand oder ein späterer Hinweis."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das sagt viel über die Galeeren.",
+      "problem": "Ein Merksatz am Ende eines Absatzes, der das Gesagte nur wiederholt. Gleiche Schlussfiguren kehren mehrfach wieder (\"Das ist kein Nebenkapitel\", \"Das war die Bilanz eines Mannes\"), was den Text an einigen Stellen ins Muster fallen lässt."
+    }
+  ],
+  "urteil": "Lohnt sich, weil der Text eine klare Frage verfolgt und sie mit Belegen statt mit Schlagworten beantwortet; der Zeitsprung und die vielen Merksätze am Absatzende kosten etwas von der Spannung.",
+  "datum": "2026-12-31",
+  "stand": "70b5637cebb8"
+}

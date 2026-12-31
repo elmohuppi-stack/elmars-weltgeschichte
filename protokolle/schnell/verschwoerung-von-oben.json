@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/verschwoerung-von-oben.md",
+  "ton": 4,
+  "ton_grund": "Szenischer Einstieg am Brandort, danach Gerichtssäle, Verhöre und Senatsbühne, in denen Fakten im Erzählfluss stehen; das Schlusskapitel wird essayistischer, bleibt aber Erzählung mit Substanz.",
+  "ton_zitat": "Ausländische Beobachter saßen im Saal, und nicht wenige waren überzeugt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Dimitroff verteidigte sich selbst und brachte den Zeugen Hermann Göring so in Rage, dass dieser ihm im Saal drohte.",
+    "grund": "Ein konkreter Konflikt im Gerichtssaal trägt die Szene und zeigt die Lage, ohne sie zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Gleich wer zündelte, die Behauptung vom Aufstand war erfunden, und sie war es, die die Diktatur möglich machte.",
+      "problem": "Der Schluss des Absatzes ist eine Merksatz-Formel, die das Gesagte zuspitzt, aber die Pointe mit dem Wort „war“ doppelt und das Verb „zündelte“ unpassend leichtfertig klingen lässt."
+    }
+  ],
+  "urteil": "Lohnt sich: eine klar geführte Erzählung mit guter Leitfrage, deren Schlusskapitel etwas belehrender ausfällt als der Rest.",
+  "datum": "2026-12-31",
+  "stand": "b19269dfb77d"
+}

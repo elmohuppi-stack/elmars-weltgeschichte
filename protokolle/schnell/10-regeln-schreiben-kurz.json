@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/macht/10-regeln-schreiben-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg im Berghotel von Bretton Woods, danach überwiegend erklärend; Spannung kommt nur an wenigen Stellen auf, etwa bei Nixons Entscheidung von 1971.",
+  "ton_zitat": "Europa hatte nichts, womit es seine Einfuhren bezahlen konnte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Keynes hatte die elegantere Idee. White hatte das Geld hinter sich.",
+    "grund": "Zwei kurze Sätze machen das Kräfteverhältnis der Runde sofort anschaulich, ohne Erklärung."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Iran half die CIA 1953, eine Regierung zu stürzen, die das Öl verstaatlicht hatte.",
+      "problem": "Im Abschnitt „Geld für die Konkurrenten“ folgen Marshallplan, Handelsabkommen, NATO, Iran, Suez, Öl und Frankreich in vier Absätzen aufeinander, oft mit einem Satz je Ereignis. Der Faden zwischen Geld und Macht geht dabei unter, und man muss zurücklesen, um die Linie zu finden."
+    }
+  ],
+  "urteil": "Lohnt sich: ein klar gebauter, konkreter Text mit starkem Einstieg, dessen Mittelteil zu viele Ereignisse in kurzer Folge aufreiht.",
+  "datum": "2026-12-31",
+  "stand": "10d1ad6ecf48"
+}

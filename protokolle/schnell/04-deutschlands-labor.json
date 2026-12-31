@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/macht/04-deutschlands-labor.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit dem Fass in Broad Oak und der Bihar-Teil erzählen mit Menschen und Konflikten, die Kapitel über Strom, Kohle und den Einwand sind dagegen überwiegend Erklärung.",
+  "ton_zitat": "Der Weg vom Schaustück zum Geschäft war dennoch weit.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 17. August 1897 traf in der britischen Kattundruckerei Broad Oak ein kleines Fass aus Deutschland ein.",
+    "grund": "Ein konkreter Ort, ein Datum und ein Preis holen den Leser sofort in die Geschichte, bevor die Frage nach dem Labor folgt."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Ähnlich wie in der Chemie verlief es in der Elektrotechnik.",
+      "problem": "Das Kapitel über Strom und Elektrokonzerne hängt nur über diesen Satz an der Chemie; es wirkt wie ein angehängter Exkurs, dessen Bezug zur Leitfrage erst spät klar wird."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Vor dem Krieg gehörten Siemens und AEG neben den amerikanischen Firmen General Electric und Westinghouse zu den führenden Elektrokonzernen der Welt.",
+      "problem": "Im Kapitel Strom folgen Jahreszahlen, Firmen und Personen (Siemens, Rathenau, Edison, AEG, Lichterfelde) dicht aufeinander; man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ein Gesetz, das Lücken ließ, trieb so zu mehr Forschung.",
+      "problem": "Der Merksatz schließt einen Absatz, der schon alles gesagt hat, und ist eine der vielen Zuspitzungen am Absatzende; in Serie wirkt das wie ein Muster."
+    }
+  ],
+  "urteil": "Lesenswert, weil der Einstieg und der Bihar-Teil erzählen und die Hauptfrage klar beantwortet wird; das Kapitel über Strom und die Merksätze am Absatzende bremsen.",
+  "datum": "2026-12-31",
+  "stand": "428858b2ef4a"
+}

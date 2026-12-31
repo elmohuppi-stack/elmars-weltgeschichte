@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/thomas-jefferson-kurz.md",
+  "ton": 4,
+  "ton_grund": "Eine Szene am Anfang und am Ende, dazwischen Erklärungen mit Menschen und Konflikten im Mittelpunkt; der Ton bleibt über den ganzen Text erzählend und wird in der Hemings-Passage am dichtesten.",
+  "ton_zitat": "Um Gläubiger zu bedienen, verkaufte er Menschen und trennte sie von ihren Familien.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Wort der weißen Familie zählte als Beweis, ein Wort der Schwarzen als Gerede.",
+    "grund": "Der Abschnitt zur Hemings-Überlieferung benennt die ungleiche Beweislast knapp und ohne Urteilsfloskel, und der Satz trägt die Deutung selbst."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die Geschichte hatte schon 1802 ein verbitterter Journalist verbreitet.",
+      "problem": "Der Absatz zu Sally Hemings bündelt Paris, Madison Hemings, Gentest, Mehrheitsmeinung und Quellenlage in einem langen Block; man muss zurücklesen, um die Reihenfolge der Belege zu behalten. Ein Umbruch nach der Paris-Szene würde den Absatz entlasten."
+    }
+  ],
+  "urteil": "Ja, der Artikel lohnt sich: Er erzählt die Widersprüche Jeffersons an konkreten Menschen und Orten, und nur der dichte Hemings-Absatz verlangt etwas mehr Aufmerksamkeit.",
+  "datum": "2026-12-31",
+  "stand": "9d1acb81fc38"
+}

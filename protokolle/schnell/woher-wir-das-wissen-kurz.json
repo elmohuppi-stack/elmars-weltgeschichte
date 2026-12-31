@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/woher-wir-das-wissen-kurz.md",
+  "ton": 4,
+  "ton_grund": "Valla und Konstantin tragen den Anfang und die Mitte; die Abschnitte über Chladenius und Ranke werden erklärender, bleiben aber bei Menschen und Orten.",
+  "ton_zitat": "Ein Text kann nichts kennen, was erst nach ihm entsteht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine Fälschung lässt sich prüfen, weil sie da ist.",
+    "grund": "Der Einstieg mit der Urkunde stellt eine klare Frage, und der Text beantwortet sie Schritt für Schritt mit konkreten Beispielen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Auswahl ist kein Makel. Man muss nur sagen, wonach man wählt, und andere nachprüfen lassen.",
+      "problem": "Kurze Merksätze stehen am Ende mehrerer Abschnitte hintereinander, das wirkt belehrend und gleichförmig."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text führt klar durch die Quellenprüfung; die Merksätze am Ende der Abschnitte sind das Einzige, was man glättet.",
+  "datum": "2026-12-31",
+  "stand": "b2a9b8ed3c25"
+}

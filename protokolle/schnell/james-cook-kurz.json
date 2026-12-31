@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/james-cook-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit Horeta und dem Schiffsnagel trägt den Text, die Mitte wird durch Cooks Entscheidungen erzählerisch gehalten, und der Schluss kehrt zum Nagel zurück.",
+  "ton_zitat": "Cook wusste also durchaus, dass er Unheil mitbrachte, wenigstens einen Teil davon. Er befahl Zurückhaltung und übte sie oft selbst.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Den Nagel nannte Horeta seinen Gott, später schnitzte er damit.",
+    "grund": "Ein kleines, konkretes Detail trägt die Frage nach Macht, Missverständnis und Folgen, ohne dass es erklärt werden muss."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Nicht mehr zu kommen, lag freilich außerhalb dessen, was ein Offizier denken konnte.",
+      "problem": "Der Satz hängt in der Luft: Unklar bleibt, ob Cook an eine Rückkehr zu den Inseln oder an das Ende der Reisen denkt. Ein Halbsatz mehr würde den Gedanken tragen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Offen bleibt manches, das sich nachzulesen lohnt.",
+      "problem": "Eine Ansage an den Leser, die vor den Verweisen steht und den Text kurz in Werbung verwandelt. Die Verweise trügen auch ohne diesen Satz."
+    }
+  ],
+  "urteil": "Ja, lohnt sich: ein dichter, gut erzählter Bogen von Horetas Nagel bis zu Cooks Tod, dessen Schwäche nur in einzelnen Sätzen liegt.",
+  "datum": "2026-12-31",
+  "stand": "15103d21c5af"
+}

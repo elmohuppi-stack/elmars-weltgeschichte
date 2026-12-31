@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/tod/08-suizid-antike.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Sokrates im Gefängnis ist szenisch, danach überwiegt die Erklärung von Ansichten und Umständen; nur Cato, Seneca und Lucretia tragen kurze Erzählbögen.",
+  "ton_zitat": "Die Antike hatte kein einziges Wort für die Selbsttötung und kein einziges Urteil.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Er fragte nach Besitz, Dienst und Schuld.",
+    "grund": "Die Frage des Artikels, wer über das Leben entschied, wird an den Rechtstexten konkret beantwortet, ohne Pauschalurteil."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "hebt den Zeigefinger, um ihn trauern seine Freunde.",
+      "problem": "Der Bildtext ist grammatisch kaputt (es fehlt ein Bindewort wie „während“); die Zeile wirkt wie ein Rest und fällt beim Vorlesen auf."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Kyniker wiederum spitzten auch diese Frage gern schroff zu.",
+      "problem": "Die Kyniker werden nie erklärt; ein Leser ohne Vorwissen weiß nicht, wofür die Schule stand, und die Stelle bleibt im Raum hängen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Berühmt wurde nur das erste.",
+      "problem": "Wiederkehrende Merksätze am Ende von Absätzen („Frei war daran wenig.“, „Man sieht daran, worum es dem Staat ging.“) geben dem Text eine belehrende Schlusspointe, die oft schon im Absatz gesagt ist."
+    }
+  ],
+  "urteil": "Ein gut gebauter, gut begründeter Längsschnitt, dessen Lesbarkeit an einer kaputten Bildzeile, einem unerklärten Begriff und vielen Merksätzen am Absatzende hängt.",
+  "datum": "2026-12-31",
+  "stand": "988096be933b"
+}

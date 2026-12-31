@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/energiewende-gesetz.md",
+  "ton": 3,
+  "ton_grund": "Der Text erklärt Gesetze, Zahlen und Zusammenhänge; die Szenen zu Beginn, bei Fukushima und beim Haushaltsgeld-Vergleich tragen einzelne Absätze, der Ton ändert sich im Verlauf aber kaum.",
+  "ton_zitat": "Die Kommission ist ein gutes Beispiel dafür, wie in Deutschland Interessen in Gesetze wandern.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer in der ersten Monatshälfte fast alles ausgibt, lebt in der zweiten sehr knapp.",
+    "grund": "Der Haushaltsgeld-Vergleich macht den Gedanken des CO2-Budgets greifbar, bevor die Frage nach dem Gericht kommt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "2035 sollen bei neuen Pkw 95 Prozent Minderung genügen, mit angerechnetem europäischem Stahl mit wenig CO2 rechnerisch sogar 87,5 Prozent.",
+      "problem": "Der Verbrenner-Absatz im Kapitel „Brüssel oder Berlin“ drängt Zahlen, Ausnahmen und Verfahrensstand in einen Satz. Man muss zurücklesen, um Minderung, Stahlanrechnung und Gültigkeit des alten Rechts auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das Wort Energiewende klingt nach einem einzigen großen Entschluss.",
+      "problem": "Die Gegenüberstellung „klingt nach … In Wahrheit ist es …“ und ähnliche Ansagen wie „Der Überblick zeigt, was eine verbreitete Erzählung übersieht“ kehren mehrfach wieder und wirken wie Lehrbuchsprache."
+    }
+  ],
+  "urteil": "Ja, der Artikel ist gut lesbar und belegt seine Leitfrage mit klaren Abstimmungen und Personen; die dichten Zahlenabsätze zur EU und die wiederkehrenden Merksätze bremsen aber etwas.",
+  "datum": "2026-12-31",
+  "stand": "5256a04bf5c6"
+}

@@ -1,37 +1,32 @@
 {
   "datei": "content/epochen/antike/griechenland-kristallisationspunkt.md",
   "ton": 3,
-  "ton_grund": "Der Text beginnt mit einer Szene vor Gericht, wird danach überwiegend erklärend und kehrt nur bei Sokrates und Alexander zur Erzählung zurück; er bleibt bis zum Schluss im Erklärmodus, was zum Thema Philosophie und Wissenschaft passt.",
-  "ton_zitat": "Dennoch entstand eine bemerkenswerte politische Kultur.",
+  "ton_grund": "Der Text ist überwiegend Erklärung mit Zusammenhängen, die Spannung kommt nur im Einstieg (Sokrates vor Gericht) und in einzelnen Szenen wie dem Prozess; danach bleibt er über weite Strecken im Erklärton.",
+  "ton_zitat": "Euklid ordnete die Geometrie ausgehend von Definitionen, Axiomen und Postulaten.",
   "dichte": "passend",
   "verstaendlichkeit": "gut",
   "stil": "teils",
   "inhalt": "gut",
   "deutung": "gut",
   "aufbau": "teils",
-  "form": "teils",
+  "form": "gut",
   "staerke": {
-    "zitat": "Wie konnte in einer Welt kleiner Städte das Fragen so wichtig werden, dass ein Mensch dafür zu sterben bereit war?",
-    "grund": "Die Eingangsfrage verbindet die Szene vor Gericht mit dem Thema des ganzen Artikels und macht neugierig, warum dieser Text lang ist."
+    "zitat": "Sie fragten nicht mehr nur, wie man ein bestimmtes Problem praktisch lösen könne, sondern zunehmend, warum etwas überhaupt funktioniert.",
+    "grund": "Der Text fasst den Kern des griechischen Neuansatzes klar und ohne Fachjargon, und er bleibt dabei konkret."
   },
   "befunde": [
     {
-      "feld": "aufbau",
-      "zitat": "In den bisherigen Kapiteln kamen fast nur Männer vor.",
-      "problem": "Das Kapitel über die vergessenen Frauen steht zwischen Rom und Christentum und unterbricht den Übergang von Rom zur christlichen Überlieferung; die vier kurzen Porträts sind außerdem vor allem durch Vorbehalte getragen."
-    },
-    {
-      "feld": "form",
-      "zitat": "Ein alter Mann auf einem Lager hebt den Zeigefinger und greift nach einem Becher, um ihn trauern Freunde.",
-      "problem": "Die Bildunterschrift ist grammatisch kaputt: ‚um ihn trauern Freunde‘ fehlt ein Verb oder eine Konjunktion (etwa ‚während Freunde um ihn trauern‘)."
-    },
-    {
       "feld": "stil",
-      "zitat": "Die Renaissance war nicht einfach eine Wiederbelebung der griechischen und römischen Kultur.",
-      "problem": "Die Formel ‚nicht einfach X, sondern Y‘ und ‚Damit wurde …‘ kehrt in fast jedem Kapitel wieder; der Text wirkt dadurch streckenweise nach Schema gebaut."
+      "zitat": "Hier muss man differenzieren. Es wäre historisch falsch, die Entwicklung als eine einfache Geschichte zu erzählen",
+      "problem": "Die Abwägungsformel mit „Man sollte … nicht übertreiben“ und „Es wäre historisch falsch“ kehrt in vielen Abschnitten wieder; sie wirkt als Muster und lässt die Behauptungen vorsichtiger klingen, als sie sind."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Die griechischen Städte hatten Demokratie, Oligarchie und Herrschaft einzelner praktisch erprobt und dann auch darüber nachgedacht.",
+      "problem": "Der Abschnitt zur Demokratie steht nach der Renaissance und wiederholt das Athen-Kapitel, das schon ausführlich auf die Demokratie einging; er wirkt angehängt, nicht eingebaut."
     }
   ],
-  "urteil": "Ein lesenswerter, sauber gegliederter Überblick mit starken Porträts der Denker, dessen Lesefluss an einzelnen Übergängen, einer Bildunterschrift und Wiederholungen in der Satzmelodie hakt.",
-  "datum": "2026-12-28",
-  "stand": "6fc1c4472d04"
+  "urteil": "Ein lesenswerter, klar gebauter Überblick, der vor allem im Einstieg und in den Schlussabschnitten erzählt, in der Mitte aber oft nur erklärt und sich in Abwägungsformeln wiederholt.",
+  "datum": "2026-12-31",
+  "stand": "780f1eca7324"
 }

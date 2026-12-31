@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/was-ein-staat-koennen-muss-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit dem Formular im Kongo und die Szene in Kananga tragen den Text; der Mittelteil über die leeren Kassen und die Verwaltungsreform fällt stellenweise in Erklärung zurück, bleibt aber mit Personen wie dem Richter von 1824 lebendig.",
+  "ton_zitat": "Die Antwort kam langsam. Prüfer reisten durchs Land, Kassen wurden getrennt, das Borgen wurde verboten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer im Kongo ein Kind anmeldet, braucht ein Formular mit vier Durchschlägen.",
+    "grund": "Ein konkretes Bild führt sofort in die Frage des Textes, ohne Vorwissen zu verlangen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Je mehr ein Staat kann, desto wichtiger wird, wer ihm widersprechen darf.",
+      "problem": "Der Schluss der Abschnitte ist oft eine Merkformel (etwa „Je mehr ein Staat kann, desto wichtiger wird, wer ihm widersprechen darf.“); wiederholt gesetzt wirkt das belehrend und nimmt der Szene die Wirkung."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, die Kongo- und Dänemark-Szenen tragen, die Frage Staat gegen Mitsprache ist klar gestellt, und das Schlussbild der Urkunde rundet den Text.",
+  "datum": "2026-12-31",
+  "stand": "0bd1cdf1c4c3"
+}

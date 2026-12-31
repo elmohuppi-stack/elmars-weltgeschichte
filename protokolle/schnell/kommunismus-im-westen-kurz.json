@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/kommunismus-im-westen-kurz.md",
+  "ton": 3,
+  "ton_grund": "Szenischer Einstieg und der Berlinguer-Abschnitt erzählen, dazwischen stehen Lexikonsätze in Reihe; der Ton wechselt mehrfach, bleibt aber insgesamt erklärend.",
+  "ton_zitat": "In den 1970er Jahren versuchte Enrico Berlinguer in Italien einen eigenen Weg: Wahlen, Grundrechte, Abstand zu Moskau.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Sommerabend in der Emilia um 1970. Rote Fahnen, Teigtaschen, eine Kapelle: das Fest der kommunistischen Zeitung.",
+    "grund": "Der Einstieg holt mit einer konkreten Szene hinein und stellt die Leitfrage, wie das zusammenpasst."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "1978 ermordeten die Roten Brigaden den Christdemokraten Aldo Moro, seinen wichtigsten Partner.",
+      "problem": "Die Roten Brigaden werden nicht erklärt; ohne Vorwissen bleibt offen, wer sie waren und warum sie gegen die Partei handelten. Auch Berlinguers Rolle in der Partei wird nur angedeutet."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "In Paris gehörte Sympathie für die Partei bei vielen Gebildeten fast zum guten Ton.",
+      "problem": "Der Abschnitt springt von Italien nach Paris und kehrt danach ohne Übergang zu den roten Rathäusern zurück; der Faden der Mitte reißt dadurch kurz ab."
+    }
+  ],
+  "urteil": "Ein lesbarer, gut geschriebener Überblick mit einem starken Einstieg; die Mitte springt etwas zwischen Italien und Paris, und einzelne Begriffe bleiben unerklärt.",
+  "datum": "2026-12-31",
+  "stand": "89c44c93f549"
+}

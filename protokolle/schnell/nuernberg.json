@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/nuernberg.md",
+  "ton": 3,
+  "ton_grund": "Anfang und Schluss erzählen mit Menschen und Bildern, die Mitte über Handwerk, Rat und Reformation erklärt Zusammenhänge; die Spannung kommt vor allem aus den Porträts alter Handwerker.",
+  "ton_zitat": "In Nürnberg lag sie beim Rat, dem Kreis der führenden Familien.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wir kennen Gesichter wie seines, weil man sie gemalt hat.",
+    "grund": "Der Text holt den Leser mit einem konkreten Menschen in den Morgen und führt von ihm zu den Hausbüchern, das trägt den ganzen Artikel."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Nicht die berühmten Bürger, sondern alte Handwerker, denen zwei Stiftungen ein Dach gaben.",
+      "problem": "Die Gegenüberstellung „nicht X, sondern Y“ ist eine bekannte Formel und klingt hier nach Ansage; der Satz käme auch ohne sie konkret aus."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Anfang und das Ende tragen, die Mitte ist sachlich und verständlich, und der Text bleibt bei konkreten Menschen und Bildern.",
+  "datum": "2026-12-31",
+  "stand": "1673fbdbed3b"
+}

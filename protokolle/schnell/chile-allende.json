@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/chile-allende.md",
+  "ton": 4,
+  "ton_grund": "Ein szenischer Einstieg mit Helms im Oval Office und Menschen wie Frei, Korry und Schneider tragen den Text; in den Abschnitten zu Krediten, Inflation und Geld kippt er stellenweise in Zahlenketten, bleibt aber erzählend.",
+  "ton_zitat": "Ende 1972 meldete das chilenische Wirtschaftsministerium, fast ein Drittel der Diesellastwagen im Kupferbergwerk Chuquicamata stehe still.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Besprechung dauert etwa zwanzig Minuten, und Helms schreibt mit der Hand mit.",
+    "grund": "Ein konkreter Moment mit Ort, Datum und Personen führt in die Frage ein, die der Artikel am Ende beantwortet, und die Leitfrage bleibt über alle Abschnitte im Blick."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die Interamerikanische Entwicklungsbank kürzte ihre Zusagen von 46 Millionen im Jahr 1970 auf 2 Millionen zwei Jahre später.",
+      "problem": "In den Abschnitten „Kredite, die ausbleiben“ und „Lastwagen, Zeitungen, Geld“ folgen Summen, Jahre und Institutionen in dichter Reihe. Man muss zurücklesen, um den Faden zu behalten; der Ertrag der Zahlen liegt jeweils im letzten Satz eines Absatzes."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Schulden über 800 Millionen wurden im Pariser Club umgeschuldet.",
+      "problem": "Der Pariser Club wird nicht erklärt, ebenso wenig die Escudos. Das 40 Committee fällt im Abschnitt „Fünfzehnter September“ schon, ehe es erklärt wird. Ohne Vorwissen bleiben hier Begriffe offen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer hatte den Mord befohlen?",
+      "problem": "Mehrere Abschnitte beginnen mit einer Frage, die sofort beantwortet wird („Wer bezahlte die Streikenden?“, „War die CIA an diesem Tag beteiligt?“, „Was brachte es den USA?“). Das Muster wiederholt sich über den ganzen Text und wirkt nach einer Zeit wie eine feste Gliederungsformel."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut erzählter Artikel mit klarer Leitfrage; die Zahlenketten in der Mitte verlangen Ausdauer, und die Fragen als Abschnittsanfänge werden mit der Zeit eintönig.",
+  "datum": "2026-12-31",
+  "stand": "f8e0db8abdb9"
+}

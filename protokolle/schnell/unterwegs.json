@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/unterwegs.md",
+  "ton": 3,
+  "ton_grund": "Erklärender Ton mit erzählenden Inseln: der Geselle am Anfang, Ibn Battuta und das Zwischendeck; die Abschnitte zu Japan, Kutsche und Bahn bleiben sachlich.",
+  "ton_zitat": "Er sei allein losgezogen, ohne Gefährten und ohne Karawane, getrieben von einem starken Drang, so beschreibt er es.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er kehrte erst nach 24 Jahren zurück und zog dann weiter.",
+    "grund": "Ein kurzer Satz trägt eine ganze Lebensgeschichte, ohne Erklärung darüber zu legen."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Die Perser hatten um 500 v. Chr. Königsstraßen; die berühmteste führte rund 2600 km von Susa nach Sardes.",
+      "problem": "Die Abschnitte springen in der Zeit: Antike, Mittelalter, Walz, dann wieder Antike im Kapitel „Boten und Karawanen“, danach 17. Jahrhundert und 1490. Das Thema ist klar, aber die Reihenfolge verlangt, dass man sich die Zeitachse selbst zurechtlegt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text ist anschaulich und klar, und die Leitfrage nach Kosten und Zugang wird beantwortet; die zeitlich wechselnde Gliederung ist der Schwachpunkt.",
+  "datum": "2026-12-31",
+  "stand": "d8be9df5bb2b"
+}

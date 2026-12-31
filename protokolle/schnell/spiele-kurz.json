@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/alltag/spiele-kurz.md",
+  "ton": 2,
+  "ton_grund": "Sachlicher Bericht mit Jahreszahlen und Orten; nur der Auftakt ist eine Szene, danach folgt Fakt auf Fakt ohne Menschen.",
+  "ton_zitat": "Weil um Geld gespielt wurde, verboten Obrigkeiten sie immer wieder, in Mailand 1396 bei hoher Strafe.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Becher klappert, die Würfel fallen, einer flucht.",
+    "grund": "Der Auftakt holt mit einer kleinen Szene ins Spiel und macht neugierig."
+  },
+  "befunde": [
+    {
+      "feld": "ton",
+      "zitat": "In China spielte man ein fußballähnliches Spiel, in Florenz seit dem 15. Jahrhundert den rauen Calcio.",
+      "problem": "Der Abschnitt reiht Länder und Jahre aneinander; niemand spielt oder erlebt etwas, deshalb wirkt er wie ein Lexikoneintrag."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "in Florenz seit dem 15. Jahrhundert den rauen Calcio",
+      "problem": "Calcio wird nicht erklärt; ohne Vorwissen ist nicht klar, dass es ein Vorläufer des Fußballs war."
+    }
+  ],
+  "urteil": "Eine lesbare, anschauliche Kurzfassung, die neugierig macht, deren Ton aber nüchtern bleibt und die mit unter 200 Wörtern deutlich kürzer ist als die etwa 800 Wörter einer Kurzfassung.",
+  "datum": "2026-12-31",
+  "stand": "22e1607563a4"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/eine-welt-wird-verbunden-1450-1750-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt und endet mit einer Szene in Potosí, dazwischen überwiegen Zusammenhänge und knappe Berichte; die Mitte wird trockener, die Schlüsse werden wieder anschaulich.",
+  "ton_zitat": "Seit 1571 fuhren große Schiffe von Mexiko nach Manila, voll Silber für China, zurück mit Seide und Porzellan.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "In China bezahlt ein Bauer damit seine Steuern, ohne je von den Anden gehört zu haben.",
+    "grund": "Ein konkretes Bild verbindet Potosí und China und trägt die Frage des Textes gleich am Anfang."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "1793 ließ Chinas Kaiser eine britische Gesandtschaft wissen, man habe an Waren alles, was man brauche.",
+      "problem": "Der Text soll die Jahre 1450 bis 1750 erzählen, springt hier aber ans Ende des 18. Jahrhunderts, bevor er mit „Um 1750“ zurückkehrt. Das wirkt wie ein Zeitsprung ohne Begründung (Verdacht, nicht geprüft)."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Pflanzen und Tiere reisten mit: Kartoffel, Mais und Tomate ostwärts, Pferd und Weizen westwärts.",
+      "problem": "Der Abschnitt „Silber nach Osten“ reiht in wenigen Sätzen Jahreszahlen, Orte, Pflanzen und Handelsfolgen aneinander. Man muss zurücklesen, um den Faden zu behalten."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein starker Einstieg und Schluss mit einem klaren Gedanken; die Dichte im Silber-Abschnitt und der Zeitsprung in der Mitte bremsen etwas.",
+  "datum": "2026-12-31",
+  "stand": "31c55364484d"
+}

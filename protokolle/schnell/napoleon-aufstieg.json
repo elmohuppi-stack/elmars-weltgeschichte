@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-aufstieg.md",
+  "ton": 4,
+  "ton_grund": "Szenen aus Brienne, Arcole und Jaffa tragen den Text und Menschen stehen im Mittelpunkt; die Abschnitte zu Revolution, Direktorium und Gelehrten in Ägypten sind erklärender, bleiben aber erzählt.",
+  "ton_zitat": "Bonaparte verstand, dass ein Sieg erst zählt, wenn man ihn erzählt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Nicht jede Heldenszene trug sich so zu, wie man sie später malte.",
+    "grund": "Die Erzählung prüft das eigene Heldenbild an Quellen und Gemälden, ohne den Lesefluss zu brechen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im November siegte er bei Arcole, im Januar 1797 bei Rivoli, kurz darauf fiel die Festung Mantua.",
+      "problem": "Gefechte und Festungen folgen in dichter Reihe mit Datum und Ort; ohne Vorwissen verliert man bei den Italienfeldzügen leicht den Überblick, und man muss zurücklesen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Sie zeigen aber, wie schmal der Weg war, den die spätere Erzählung als vorgezeichnet darstellt.",
+      "problem": "Gegen Ende vieler Absätze steht ein Merksatz, der die Aussage des Absatzes noch einmal zusammenfasst; das wiederholt sich im letzten Drittel und wirkt wie ein Muster."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen, ja: eine gut erzählte Aufstiegsgeschichte mit fairen Deutungsangeboten; die Italien- und Ägypten-Passagen sind dicht, die Merksätze am Absatzende könnten seltener sein.",
+  "datum": "2026-12-31",
+  "stand": "f37e1c7fe41e"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/herrschaft-der-koenige.md",
+  "ton": 3,
+  "ton_grund": "Der Text erklärt Zusammenhänge und setzt nur am Anfang mit der Szene aus Maskat und an einzelnen Stellen mit Personen ein; die Mitte bleibt analytisch, und zum Ende hin verdichtet sich der Ton wieder.",
+  "ton_zitat": "Entscheidungen brauchten das Einverständnis mehrerer Onkel.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Abend des 10. April 1940 war der König von Norwegen auf der Flucht.",
+    "grund": "Ein konkreter Moment mit Zeit, Ort und Gegenspieler bringt den Leser in die Frage, was ein Thron im Ernstfall wert ist, bevor der Text sie erklärt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Saudi-Arabien folgte 1953 auf den Gründer sein Sohn Saud.",
+      "problem": "Der Abschnitt „Absetzen im eigenen Haus“ reiht Saudi-Arabien, Katar, Oman und Kuwait mit Namen, Jahren und Vorgängen in einem Zug aneinander. Wer nicht mitschreibt, verliert den Faden, und die Beispiele wirken eher aufgezählt als gegeneinander abgewogen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Leistung und Unrecht stehen hier nebeneinander. Die eine hebt das andere nicht auf.",
+      "problem": "Ein Merksatz nach dem Muster, den der Text am Ende mehrerer Abschnitte wiederholt. Er trifft den Gedanken, wirkt aber wie eine Pointe, die man schon erwartet."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Am Ende stehen die fünf Fragen, die diese Reihe jeder Ordnung stellt.",
+      "problem": "Der Schlussabschnitt beantwortet fünf Fragen in Serie und fasst damit Gesagtes noch einmal zusammen. Das trägt die Gliederung nicht weiter, und der Abschnitt „Reform von oben“ steht mitten zwischen den Schah-Kapiteln, was den Verlauf zusätzlich zerreißt."
+    }
+  ],
+  "urteil": "Lesenswert und klar gebaut, mit einem starken Einstieg und einem durchgehend belegten Kern; die Familienabschnitte sind dicht, und der Schluss wiederholt sich, doch das Thema trägt die Lektüre.",
+  "datum": "2026-12-31",
+  "stand": "bdaa951212c1"
+}

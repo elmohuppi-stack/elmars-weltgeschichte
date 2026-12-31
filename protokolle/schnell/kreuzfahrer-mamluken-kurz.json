@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/mittelalter/kreuzfahrer-mamluken-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit der Schlacht bei Hattin und der Abschnitt zu Saladin erzählen szenisch, die Mamluken-Passage wird dagegen zur Jahreszahlenreihe und fällt auf Bericht zurück.",
+  "ton_zitat": "Kairo wurde zur Pracht- und Handelsstadt, bis die Pest ab 1348 wiederholt Menschen und Kassen leerte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Das Bild vom edlen Saladin, das wir kennen, stammt zum Teil aus Europa, von Lessing bis zu den Romanen Walter Scotts.",
+    "grund": "Der Text stellt eine Legende in ihren historischen Zusammenhang und gibt der Deutung damit eine überraschende, belegte Wendung."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1250 ergriffen sie selbst die Macht. 1260 besiegten sie bei Ain Dschalut in Palästina ein mongolisches Heer",
+      "problem": "In diesem Absatz folgen Jahreszahlen und Ereignisse dicht aufeinander (1250, 1260, 1291, 1348, 1516, 1517); ohne Vorwissen muss man zurücklesen, um den Faden zu halten. Ein Ereignis oder ein Ort weniger würde den Absatz tragen."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, klug gebauter Kurztext, der neugierig auf die lange Fassung macht; die Mamluken-Passage ist die schwächste Stelle.",
+  "datum": "2026-12-31",
+  "stand": "706baf9152cc"
+}

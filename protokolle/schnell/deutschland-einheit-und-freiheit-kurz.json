@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/deutschland-einheit-und-freiheit-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eine Szene am Anfang und ein Blick in den Spiegelsaal, dazwischen werden Zusammenhänge verständlich entwickelt; Spannung entsteht selten, der Ton bleibt bis zum Schluss gleich sachlich-erklärend.",
+  "ton_zitat": "Die großen Fragen, erklärte er, entscheide man durch Eisen und Blut.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Die Menschen auf dem Hambacher Schloss hätten wohl gesagt: Die Einheit haben wir bekommen, die Freiheit nur zur Hälfte.",
+    "grund": "Der Schluss gibt keine Lehre vor, sondern stellt drei Blickwinkel nebeneinander und lässt den Leser die Frage selbst abwägen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Nicht alles daran war Uniform und Gehorsam.",
+      "problem": "Gegenüberstellungen wie „Nicht alles daran war Uniform und Gehorsam“ oder „Dann aber stritten sie“ setzen den Abschnitt fast immer auf dieselbe Weise an. Das wirkt formelhaft, bremst aber den Lesefluss kaum."
+    },
+    {
+      "feld": "form",
+      "zitat": "Gemälde eines prunkvollen Saals: Offiziere heben Säbel und Helme, auf einem Podest steht der Kaiser",
+      "problem": "In der Bildzeile zu diesem Gemälde (Kaiserproklamation) ist der Nachweis kaputt: Vor der Adresse zu Wikimedia Commons steht „%28“ statt einer öffnenden Klammer, der Link führt also nicht zur Quelle. Die Bildbeschreibung selbst ist in Ordnung."
+    }
+  ],
+  "urteil": "Lohnt sich: ein klar gegliederter, ausgewogener Gang von 1832 bis 1871 und 1910, dessen Mitte etwas trockener ist als der Anfang.",
+  "datum": "2026-12-31",
+  "stand": "b63d27caf299"
+}

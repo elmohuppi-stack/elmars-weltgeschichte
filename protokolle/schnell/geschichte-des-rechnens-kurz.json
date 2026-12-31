@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/geschichte-des-rechnens-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene am Rechenbrett, wird danach informierend und zählt Stationen auf; zum Schluss kehrt er mit einer reflektierenden Frage zur Gegenwart zurück.",
+  "ton_zitat": "Schickard, Pascal und Leibniz bauten Rechenmaschinen, doch die Mechanik ihrer Zeit war zu ungenau.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Druckfehler konnte ein Schiff auf ein Riff führen.",
+    "grund": "Ein knapper, konkreter Satz macht die Folgen trockener Tabellenarbeit greifbar, ohne Pathos."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Schickard, Pascal und Leibniz bauten Rechenmaschinen, doch die Mechanik ihrer Zeit war zu ungenau.",
+      "problem": "Der Abschnitt „Zahnräder“ reiht in wenigen Zeilen Logarithmen, Rechenschieber, Raketen und drei Erfinder mit Namen aneinander; beim Lesen bleibt wenig haften."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Noch 1946 schlug in Tokio ein Mann mit Soroban in den meisten Aufgaben einen Soldaten mit elektrischer Rechenmaschine.",
+      "problem": "Das Soroban wird nie als japanischer Rechenrahmen erklärt; ohne Vorwissen bleibt offen, was der Mann benutzte."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Nicht abgenommen hat es uns die Frage, ob das Ergebnis überhaupt stimmen kann.",
+      "problem": "Der Schlusssatz folgt dem Muster „Abgenommen hat es uns … Nicht abgenommen hat es uns …“ und wirkt wie ein angehängter Merksatz."
+    }
+  ],
+  "urteil": "Ein kurzer, gut lesbarer Überblick mit einer klaren Frage, der lohnt, wenn man den langen Artikel danach lesen will; die Mittelpassage ist etwas gedrängt und der Schluss etwas zu glatt.",
+  "datum": "2026-12-31",
+  "stand": "3277d90c4313"
+}

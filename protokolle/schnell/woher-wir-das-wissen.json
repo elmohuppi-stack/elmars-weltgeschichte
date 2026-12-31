@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/woher-wir-das-wissen.md",
+  "ton": 3,
+  "ton_grund": "Essayistische Erklärung, die mit szenischen Einstiegen (Berliner Rundtafel, Valla, Oxyrhynchos, der 12. Mai 1937) beginnt und in der Mitte überwiegend argumentiert; die Fallgeschichten Valla und Vinland tragen Spannung, die Methodenpassagen nicht.",
+  "ton_zitat": "Alle bisherigen Fälle setzen voraus, dass es etwas zu prüfen gibt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er konnte Konstantin nicht befragen. Er brauchte es nicht.",
+    "grund": "Der Schluss greift den Anfang mit Valla wieder auf und zeigt die Leitfrage am konkreten Fall, ohne sie zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Hier hat nicht die Sprache entschieden, sondern die Chemie.",
+      "problem": "Viele Absätze enden mit einem gleich gebauten Merksatz oder einer Gegenüberstellung („nicht X, sondern Y“, „Das ist keine Schwäche“). Die Wirkung ist ein Gleichklang, der nach einigen Kapiteln vorhersehbar wird und die Aufmerksamkeit beim Vorlesen bremst."
+    }
+  ],
+  "urteil": "Ja: Die Fälle von Valla, der Vinland-Karte und dem Kölner Archiv tragen den Text; die Methodenpassagen in der Mitte verlangen mehr Geduld, und die Schlussmuster ließen sich seltener setzen.",
+  "datum": "2026-12-31",
+  "stand": "647a3ceae640"
+}

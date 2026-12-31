@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/mittelalter/die-welt-vor-dem-westen-1200-1500-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene am Hof in der Steppe und einem Gefangenen mit Silberbaum, wird dann aber in den Mittelteilen zu einem Überblick über Regionen und Jahrhunderte, in dem Fakten vor den Menschen stehen.",
+  "ton_zitat": "Dann kam aus den Grasländern ein Mann namens Temüdschin, der als Kind gehungert hatte und 1206 Dschingis Khan wurde.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Franziskaner aus Flandern steht vor einem Baum aus Silber, aus dessen Röhren Wein, Stutenmilch und Honigtrank fließen.",
+    "grund": "Das Bild des silbernen Brunnenbaums in der Steppe trägt die Neugier auf die Geschichte, und die Frage, wie ein Pariser dorthin kommt, gibt dem Text einen klaren Faden."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Korea druckte man schon 1377 mit beweglichen Lettern aus Metall, und ein König ließ ein eigenes Alphabet erfinden, damit einfache Leute lesen konnten.",
+      "problem": "Der Absatz „Auch an den Rändern“ reiht Korea, Japan und die Polynesier mit je einem Satz aneinander. Jede Station verlangt einen eigenen Gedanken, und ohne Verbindung bleibt wenig haften."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Auch an den Rändern geschah Erstaunliches.",
+      "problem": "Der Ansage-Satz kündigt nur an, was dann folgt. Mit ähnlichen Sätzen wie „Freilich lebten die meisten Menschen nicht in solchen Städten“ und „Und dann?“ fallen die Übergänge als Muster auf, zusammen mit dem Merksatz am Ende des Schlusses."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Venedig und Genua verdienten am Gewürzhandel, lernten die indisch-arabischen Ziffern und erfanden den Wechselbrief.",
+      "problem": "Der Wechselbrief wird nicht erklärt, und auch die Moguln im Schlusskapitel bleiben ohne Einordnung. Ein Leser ohne Vorwissen verliert hier den Faden der Wirtschaftsgeschichte."
+    }
+  ],
+  "urteil": "Lohnt sich: ein Anfang mit starker Szene und viele anschauliche Einzelbilder, deren Mitte mit Namen, Jahreszahlen und Regionswechseln dicht gepackt ist.",
+  "datum": "2026-12-31",
+  "stand": "cc8e6709b80b"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/england-tudors-kurz.md",
+  "ton": 4,
+  "ton_grund": "Eine Dorfszene, ein Priester und ein Aufstand tragen den Anfang; danach bleibt der Text bei Königen, Gemeinden und Schicksalen, und die Fakten kommen dort, wo die Geschichte sie braucht.",
+  "ton_zitat": "Protestant wurde Heinrich nicht. Er wollte die alte Kirche, nur ohne Papst, ließ aber in jeder Pfarrkirche eine englische Bibel auslegen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Doch wer lange genug in einer Kirche betet, wird in ihr zu Hause, und gegen Ende des Jahrhunderts war England ein protestantisches Land.",
+    "grund": "Der Schluss verbindet die Dorfszene vom Anfang mit der großen Linie und beantwortet die Frage des Einstiegs, ohne zusammenzufassen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Aus dem Sieg wurde eine Legende.",
+      "problem": "Die Formel „Aus X wurde Y“ kehrt in mehreren Absätzen wieder („Aus diesen Worten wurde später ein Zitat“, „Aus dem Trotz eines Dorfes wurde ein Aufstand“). Der Satz wirkt als Merksatz am Absatzende und macht den Ton gleichförmig."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Aus diesen Worten wurde später ein Zitat der Königin selbst.",
+      "problem": "Dieselbe Pointe setzt sich über zwei Sätze fort, mit der Wirkung eines Merksatzes, der die Stelle eher zudeckt als öffnet."
+    }
+  ],
+  "urteil": "Lohnt sich: eine dichte, gut lesbare Kurzfassung mit einer starken Dorfszene und klarem Bogen, deren Stil an mehreren Stellen zu sehr auf Merksätze am Absatzende setzt.",
+  "datum": "2026-12-31",
+  "stand": "de0f54e807db"
+}

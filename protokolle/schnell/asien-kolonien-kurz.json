@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/asien-kolonien-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg vor Malakka, danach ein Erklärtext mit Zusammenhängen und einzelnen Bildern; die Spannung bleibt im Mittelteil meist bei Fakten.",
+  "ton_zitat": "Gesellschaften mit eigenem Heer handelten und führten Krieg.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "1511, vor Malakka. Eine kleine portugiesische Flotte greift eine der reichsten Städte der Welt an, und sie fällt.",
+    "grund": "Der Einstieg setzt eine konkrete Szene und einen Widerspruch in zwei Sätzen, der den Leser in den Text zieht."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "In Indien nutzten die Briten den Zerfall der Moguln.",
+      "problem": "Die Moguln werden nirgends erklärt; ohne Vorwissen bleibt offen, wer das war und warum ihr Zerfall zählt."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Auf Java kämpfte Diponegoro, in Indien erhoben sich 1857 Soldaten und Bauern, auf den Philippinen die Unabhängigkeitsbewegung.",
+      "problem": "Im Absatz Widerstand und Mitarbeit stehen drei Länder, ein Name und eine Jahreszahl dicht hintereinander, und die folgenden Sätze über Kaffee, Eisenbahnen und Siam setzen noch einen drauf; man muss zurücklesen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Am Anfang stand ein Händler, am Ende ein Gouverneur.",
+      "problem": "Der Schluss setzt eine griffige Merkformel als Ergebnis; zusammen mit der Antwort-Zeile davor wirkt das wie ein Fazit nach Muster."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Einstieg und die Bandasepisode tragen, doch die Dichte in der Mitte und die unerklärten Begriffe bremsen.",
+  "datum": "2026-12-31",
+  "stand": "25533e6ace38"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/geschichte-japans-kurz.md",
+  "ton": 3,
+  "ton_grund": "Anfang und Schluss tragen Szenen wie Perrys Schiffe und die Flagge; die Mitte der Umbau-Abschnitte reiht dagegen Jahreszahlen und Ergebnisse, und die Erklärung überwiegt.",
+  "ton_zitat": "Die Samurai, jahrhundertelang die herrschenden Krieger, verloren ihre Einkommen und durften ihre Schwerter nicht mehr öffentlich tragen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Als Perry 1854 wiederkam, brachte er als Geschenk eine kleine Eisenbahn mit, die auf Schienen fuhr.",
+    "grund": "Ein konkretes Ding trägt das Argument: Die Modelleisenbahn zeigt den Abstand, ohne dass der Text ihn erklären muss."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "Um nicht selbst Kolonie zu werden, war es Kolonialmacht geworden.",
+      "problem": "Die Motivation der japanischen Expansion wird als Tatsache hingestellt, obwohl sie umstritten ist. Der Text ist sonst vorsichtig, etwa beim Atombomben-Satz, und hier fehlt diese Unterscheidung."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Manches an diesem Weg verblüfft erst aus der Nähe.",
+      "problem": "Eine Ansage, die den folgenden Verweis nur ankündigt. Der Satz ist harmlos, wiederholt aber ein Muster, das sich durch den Text zieht."
+    }
+  ],
+  "urteil": "Lohnt sich: ein starker Einstieg und ein Schluss, der zu Perrys Schiffen zurückkehrt, dazwischen eine Mitte, die eher berichtet als erzählt; für eine Kurzfassung solide.",
+  "datum": "2026-12-31",
+  "stand": "b9f1e2ee031a"
+}

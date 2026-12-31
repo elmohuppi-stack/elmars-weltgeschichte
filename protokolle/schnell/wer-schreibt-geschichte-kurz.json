@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/wer-schreibt-geschichte-kurz.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte (Lee-Denkmal, Mitchell, Harriet Jacobs, Thukydides) tragen den Text, und die Fakten kommen dort, wo die Geschichte sie braucht; der Ton bleibt von Anfang bis Ende gleich, im Schlussteil wird er etwas sachlicher.",
+  "ton_zitat": "Die Verteidiger der verlorenen Sache waren ebenfalls Besiegte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Niemand hatte dieses Zeugnis vernichtet. Es stand in den Bibliotheken. Es genügte, ihm nicht zu glauben.",
+    "grund": "Drei kurze Sätze bringen die Quellenfrage auf den Punkt, ohne Erklärung und ohne Schulmeisterton."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Befreiten standen auf der Seite der Sieger und hatten davon lange wenig.",
+      "problem": "„Die Befreiten“ wird nirgends eingeführt. Der Leser muss erraten, dass die früher Versklavten gemeint sind; an dieser tragenden Stelle des Schlussteils bleibt der Faden kurz hängen."
+    }
+  ],
+  "urteil": "Lohnt sich: eine gut erzählte Spurensuche mit klarer Leitfrage und sauberer Antwort; die Schwäche ist ein einzelner, nicht erklärter Begriff im Schlussteil.",
+  "datum": "2026-12-31",
+  "stand": "fc729b53116c"
+}

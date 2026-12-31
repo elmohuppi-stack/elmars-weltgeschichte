@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/antike/rom-untergang-europa-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg erzählt eine Szene aus dem Jahr 410, danach überwiegt die Erklärung von Zusammenhängen, ohne dass der Ton im Verlauf kippt.",
+  "ton_zitat": "Odoaker rief keinen neuen Kaiser aus. Er regierte Italien selbst und erkannte dem Namen nach den Herrscher in Konstantinopel als Oberherrn an.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ohne Geld kein Heer, ohne Heer kein Staat.",
+    "grund": "Ein knapper Merksatz, der die Ursache des Zerfalls in einer Zeile erklärt und dem Text Schwung gibt."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Und im 7. Jahrhundert stieg mit dem Islam eine neue Macht auf, die den Süden und Osten des Mittelmeers eroberte.",
+      "problem": "Der Abschnitt heißt „Drei Erben“, doch der Islam ist kein Erbe Roms, sondern eine Macht, die daneben entsteht. Die Überschrift und der Inhalt passen nicht zusammen, und der Sprung vom Osten zum Islam wirkt angehängt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: Der Text ist knapp, klar und mit einem starken Einstieg gebaut; die Schwäche liegt nur im Abschnitt über die Erben, dessen Überschrift nicht zum Inhalt passt.",
+  "datum": "2026-12-31",
+  "stand": "2c46ebfcc07b"
+}

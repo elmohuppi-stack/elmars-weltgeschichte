@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/bronzezeit-maechte-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Text erzählt mit Menschen und Orten, dem Schwammtaucher, Rib-Hadda und den streikenden Arbeitern am Nil; im letzten Abschnitt wird er sachlicher und endet mit einer Zusammenfassung ohne Szene.",
+  "ton_zitat": "Rib-Hadda von Byblos flehte Brief um Brief um Soldaten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ramses lief in eine Falle, hielt stand und ließ sich als Sieger feiern.",
+    "grund": "Der Einstieg mit dem Schwammtaucher und den Metallbiskuits holt den Leser sofort in die Geschichte, und der Bogen zurück zum Schiffbruch trägt den Text bis zum Schluss."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "Die vernetzte Welt brach, weil sie voneinander abhing und niemand mehr helfen konnte.",
+      "problem": "Der Satz nennt eine Ursache als Gewissheit, obwohl der Text wenige Absätze vorher sagt, Forscher sähen ein Bündel von Krisen und was den Ausschlag gab, bleibe offen. Die Behauptung sollte als Deutung gekennzeichnet werden."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "die Herrscher von Babylon und von Mitanni, später Assyrien",
+      "problem": "Mitanni wird nirgends erklärt; ein Leser ohne Vorwissen weiß nicht, welches Reich gemeint ist, und die Liste der vier Großmächte bleibt dadurch lückenhaft."
+    }
+  ],
+  "urteil": "Lohnt sich: ein kurzer, lebendiger Einstieg in das Ende der Bronzezeit mit starken Szenen, der an zwei Stellen Erklärung und Einordnung schuldig bleibt.",
+  "datum": "2026-12-31",
+  "stand": "03dc851e6c03"
+}

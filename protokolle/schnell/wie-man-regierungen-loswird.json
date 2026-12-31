@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/wie-man-regierungen-loswird.md",
+  "ton": 3,
+  "ton_grund": "Der Text öffnet mit einer Szene im Bonner Bundestag von 1972 und wechselt dann zu Erklärung und Vergleich der Notbremsen; nur die Nacht in Seoul und Kalifornien sind kurz szenisch, die Mitte bleibt sachlich.",
+  "ton_zitat": "Die Schwelle schützt vor Missbrauch, sie macht das Werkzeug aber in Zeiten starker Parteibindung fast stumpf.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine Regel auf Papier nützt nichts, wenn die, die sie anwenden sollen, zu Hause bleiben.",
+    "grund": "Der Schlusssatz der Seoul-Passage macht aus einem Verfassungsthema einen konkreten Gedanken über Menschen, die handeln müssen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Das ist der Kern von Poppers Argument",
+      "problem": "Popper taucht nur hier auf und wird nicht erklärt; wer den ersten Teil nicht kennt, weiß nicht, welches Argument gemeint ist. Der Verweis auf den ersten Teil hilft nur, wenn man ihn gelesen hat."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Bemerkenswert ist die Verbindung der Wege: Straße, Parlament, Gericht. Keiner hätte allein genügt.",
+      "problem": "Der Text kündigt Bedeutung an, statt sie zu zeigen, und Merksätze wie „Beides zusammen ist oft das Beste, was man hat“ stehen am Ende vieler Abschnitte. Die Muster häufen sich in der Mitte und lassen den Text etwas belehrender wirken, als er ist."
+    }
+  ],
+  "urteil": "Ein gut gebauter, sachlicher Text mit klarer Leitfrage, dessen Lesen sich lohnt; er wird durch die Mitte nicht spannender, aber die Seoul-Passage und der Schluss in Bonn tragen ihn.",
+  "datum": "2026-12-31",
+  "stand": "21485c085d6d"
+}

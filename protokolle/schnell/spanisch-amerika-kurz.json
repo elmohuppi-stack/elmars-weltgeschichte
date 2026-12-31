@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/spanisch-amerika-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit dem Brief Guaman Poma de Ayalas ist szenisch, danach überwiegen Erklärungen und Zusammenhänge, nur der Streit in Valladolid und Túpac Amaru tragen kurz Spannung.",
+  "ton_zitat": "Der eine sah in manchen Völkern Diener von Natur, der andere Menschen mit Vernunft und Ordnung.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "man nannte das gehorchen, ohne zu erfüllen.",
+    "grund": "Ein einzelnes Detail zeigt in einem Satz, wie das Reich mit Befehlen aus der Ferne umging, und macht die Frage des Einstiegs konkret."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Auf dem Papier war alles getrennt, im Leben ständig gemischt.",
+      "problem": "Antithese in Serie: Das Muster „auf dem Papier … im Leben“ steht mehrfach im Text und wirkt bei jeder Wiederholung eine Spur zu glatt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Und viele bezahlten, ohne je gefragt worden zu sein.",
+      "problem": "Merksatz am Ende des Schlussabsatzes mit der gleichen Figur („Viele … Und viele …“), der die Antwort eher verstärkt als neu bestimmt."
+    }
+  ],
+  "urteil": "Ein kurzer, gut lesbarer Überblick, der mit einer Frage beginnt und sie am Schluss beantwortet; die Mitte ist sachlich und trägt, der Stil wird am Ende etwas formelhaft.",
+  "datum": "2026-12-31",
+  "stand": "17389261f40b"
+}

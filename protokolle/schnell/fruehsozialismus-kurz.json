@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/fruehsozialismus-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Szenen am Anfang und die Passagen über Owen und die Frauen erzählen, die Porträts der Mitte (Saint-Simon, Fourier, Proudhon) reihen Fakten und bleiben in der Erklärung; der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Charles Fourier, ein Handlungsreisender, fragte, warum man gern spielt und ungern arbeitet.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Arbeiter mit rechtloser Frau, schrieb sie, bleibe selbst unfrei.",
+    "grund": "Der Abschnitt über die Frauen verbindet das Thema mit einer persönlichen Erfahrung Flora Tristans und macht den Anspruch der Utopisten konkret."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Um dieselbe Zeit tauchte in Paris ein neues Wort auf, communisme.",
+      "problem": "Der Absatz mit Proudhon, dem Wort communisme und Flora Tristan drängt vier Gedanken und mehrere Namen in wenige Zeilen; wer die Kurzfassung ohne Vorwissen liest, muss an dieser Stelle zurückblättern, um den Faden zu halten. Ein Gedanke pro Absatz würde reichen."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut gegliederter Einstieg, dessen Mitte mit den kurzen Porträts etwas gedrängt ist, sonst aber trägt.",
+  "datum": "2026-12-31",
+  "stand": "26f5e8d28be9"
+}

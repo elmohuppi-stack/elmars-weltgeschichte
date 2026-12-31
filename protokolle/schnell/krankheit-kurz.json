@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/krankheit-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Eröffnung ist eine kleine Szene mit Mutter und Nachbarin, danach folgt der Text als knapper Bericht ohne Figuren, der nur gelegentlich in Bilder wie das vom Aderlass zurückfindet.",
+  "ton_zitat": "Spitäler nahmen Arme, Alte, Pilger und Kranke auf; dort ging es mehr um Essen, Bett und Seelsorge als um Heilung.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Fieber in der Nacht. Die Mutter legt Tücher auf, die Nachbarin weiß ein Mittel, und ein Arzt wäre für die Familie zu teuer.",
+    "grund": "Die Eröffnung holt in wenigen Sätzen in den Alltag einer Familie und stellt die Frage, um die es im Artikel geht: wer half, wenn man krank war."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1796 zeigte Edward Jenner, dass Kuhpocken vor den tödlichen Pocken schützen; 1980 galten die Pocken als ausgerottet.",
+      "problem": "Der Absatz „Impfen und Kasse“ packt Impfung, Keimlehre, Antibiotika, die deutsche Krankenversicherung von 1883 und die heutigen Kosten auf wenige Zeilen. Man muss zurücklesen, um die Linie zu behalten, und die Kasse kommt zu kurz."
+    }
+  ],
+  "urteil": "Ja, der Artikel zeigt anschaulich, wer Kranke pflegte und wer die Kosten trug; der letzte Absatz ist für eine Kurzfassung gedrängt, trägt die Aussage aber.",
+  "datum": "2026-12-31",
+  "stand": "737db452dd62"
+}

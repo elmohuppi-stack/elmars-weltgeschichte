@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/klima-medien.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt szenisch mit dem Dom im Meer, wird dann aber überwiegend erklärend und abwägend, mit eigener Einschätzung in der Ich-Form; die Spannung kommt aus den Fragen, nicht aus Personen.",
+  "ton_zitat": "Wer in der Kreisstadt am Abend drei Seiten füllen muss, prüft keine Klimamodelle.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Zwanzig neue Reporter schreiben, was zwanzig Reporter eben schreiben, und ihre Texte landen in Zeitungen, deren Leser von den Stiftungen nie gehört haben.",
+    "grund": "Der Text zeigt, wie eine Förderung wirkt, ohne dass jemand einen Text vorgibt, und macht den Gedanken an einem anschaulichen Beispiel fassbar."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Als aktuelle Geldgeber nennt die Seite Actions@EBMF, die Green South Foundation, die Michaux Family Foundation, die Park Foundation",
+      "problem": "Der Abschnitt reiht Stiftungsnamen in einer langen Kette aneinander, ohne dass sich der Leser etwas davon merken kann. Die Beträge fehlen, die Namen bleiben bloße Liste. Kürzen auf die wichtigsten Geldgeber und den Rest in die Quellen verschieben würde den Absatz entlasten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Gewünscht ist kein neues Etikett, gewünscht ist eine andere Verteilung von Personal, Sendezeit und Seiten.",
+      "problem": "Die Formel „kein X, gewünscht ist Y“ kehrt im Text mehrfach wieder, etwa bei der Frage nach der Rangfolge. Beim ersten Mal wirkt sie, bei der Wiederholung klingt sie nach Schema und nimmt dem Gedanken etwas Schärfe."
+    }
+  ],
+  "urteil": "Lesenswert, weil der Text Belege von Vermutungen trennt und offenlegt, wo die Prüfung endet; die Namenslisten im Geld-Abschnitt und die wiederkehrende Gegenüberstellungsformel bremsen beim Lesen und Vorlesen.",
+  "datum": "2026-12-31",
+  "stand": "fcad181461e7"
+}

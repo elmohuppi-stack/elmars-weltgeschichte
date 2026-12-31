@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/mittelalter/mongolenzeit-reisende-kurz.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Rubruk, Marco Polo und Sauma tragen den Text; die Mitte bleibt berichtend, wird aber durch Anekdoten und Zitate aus dem Buch lebendig.",
+  "ton_zitat": "Dort entstand 1298 mit einem Verfasser von Ritterromanen das Buch über die Welt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Eingang des Palastes steht ein Baum aus Silber.",
+    "grund": "Ein konkretes, merkwürdiges Bild öffnet den Text und macht neugierig, wie dieser Baum in die Welt der Steppe gekommen ist."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "gehörte zur Kirche des Ostens",
+      "problem": "Der Begriff wird nicht erklärt; ohne Vorwissen weiß man nicht, welche Christen gemeint sind. Ein halber Satz Erklärung würde genügen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text ist anschaulich, dicht genug und hat einen klaren Faden; die Kurzfassung trägt, weil die Reisenden im Mittelpunkt stehen.",
+  "datum": "2026-12-31",
+  "stand": "ba4595d8cd4e"
+}

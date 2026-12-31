@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/wie-klug-ist-die-mehrheit.md",
+  "ton": 3,
+  "ton_grund": "Ein Essay, der Zusammenhänge entwickelt und mit kurzen Szenen (Condorcet am Schreibtisch, die Haie von New Jersey, Tocqueville) auflockert; der Ton bleibt vom Anfang bis zum Schluss gleich, ohne echte Spannung.",
+  "ton_zitat": "Die Idee ist so alt wie Platon, und so alt ist auch der Einwand: Wer entscheidet, wer wissend ist?",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wenn alle drei dieselbe Zeitung lesen und dieselbe Lüge glauben, zählen sie wie eine.",
+    "grund": "Ein greifbares Rechenbeispiel mit drei Personen macht die Bedingung der Unabhängigkeit anschaulich, ohne Fachjargon."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Stimme ist nicht nur ein Mittel, die richtige Antwort zu finden, sondern auch ein Mittel, sich zu wehren.",
+      "problem": "Die Formel „nicht nur … sondern auch“ kehrt mehrfach wieder, dazu Ansagen wie „Das verschiebt die Frage“. Einzeln unauffällig, im Ganzen wird der Duktus gleichförmig."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein klar gebauter und gut belegter Essay; wer Theorie ohne viele Szenen mag, wird hier gut bedient.",
+  "datum": "2026-12-31",
+  "stand": "83f56126e4f7"
+}

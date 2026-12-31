@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/guetergemeinschaft-kurz.md",
+  "ton": 3,
+  "ton_grund": "Anfang, Babeuf-Abschnitt und Schluss erzählen mit Personen und Konflikt, der Mittelteil „Vier alte Antworten“ reiht Namen und Fakten nacheinander; der Ton bleibt also im Erklärenden mit erzählenden Inseln.",
+  "ton_zitat": "1516 erfand der Engländer Thomas Morus die Insel Utopia.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Verräter lieferte sie aus, 1797 starb Babeuf unter dem Fallbeil.",
+    "grund": "Ein kurzer, konkreter Abschnitt mit Person, Verrat und Ende trägt die Spannung ohne Ausschmückung."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "1516 erfand der Engländer Thomas Morus die Insel Utopia.",
+      "problem": "Die Überschrift „Vier alte Antworten“ verspricht vier Positionen, der Abschnitt bringt aber nur drei: Platon, die Klöster mit der Apostelgeschichte und Morus. Der Leser sucht die vierte vergeblich und merkt, dass die Gliederung nicht stimmt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Kurzartikel erzählt Müntzer und Babeuf anschaulich und lässt Lust auf die lange Fassung; die Zählung in der Mittelüberschrift sollte zum Inhalt passen.",
+  "datum": "2026-12-31",
+  "stand": "9698c1025220"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/tibetischer-buddhismus.md",
+  "ton": 4,
+  "ton_grund": "Szenische Stücke um Sangye Gyatso, Milarepa, Lhazang und Bogle tragen den Text vom Einstieg bis zum Schluss; die Abschnitte über Schulen, Klosterwirtschaft und Verwaltung werden sachlicher, bleiben aber meist spannend.",
+  "ton_zitat": "Ein Kloster brauchte nun keinen Sohn und keinen Neffen, um seinen Besitz und seine Lehre weiterzugeben.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Regent war mehr gewesen als ein Verschweiger.",
+    "grund": "Der Satz nimmt dem Regenten die Schablone des bloßen Lügners und baut eine Figur auf, die man am Ende besser versteht."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Ein Kloster war eben nicht nur ein Haus des Gebets, sondern auch ein Machtzentrum mit Verbündeten und Feinden.",
+      "problem": "Das Muster „nicht nur …, sondern auch“ und ähnliche Gegensatzpaare wie „Es war kein … , es war …“ tauchen über den Text verteilt immer wieder auf. Dazu kommen Formeln wie „ist unter Forschern strittig“ und „bis heute umstritten“, die die Unsicherheit austauschbar klingen lassen."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Nach einem Bürgerkrieg in den Jahren 1727 und 1728 setzte sich ein Laie durch, der Adlige Polhane.",
+      "problem": "Im Abschnitt über die Qing-Zeit folgen Umbauten, Jahreszahlen, Ämter und Kriege dicht aufeinander (Kashag, Ambane, Lhasa-Aufstand, Gurkha-Kriege, 29 Artikel). Beim Vorlesen muss man an mehreren Stellen zurückhören, um den Faden zu halten."
+    }
+  ],
+  "urteil": "Ein lebendig erzählter, gut gegliederter Artikel mit sauber getrennter Deutung, der sich lohnt; die Mitte über die Qing-Zeit ist sehr dicht und die Muster in der Sprache fallen stellenweise auf.",
+  "datum": "2026-12-31",
+  "stand": "1ed9868ac988"
+}

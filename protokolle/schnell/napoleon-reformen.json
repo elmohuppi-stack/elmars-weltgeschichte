@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-reformen.md",
+  "ton": 4,
+  "ton_grund": "Erzählung mit Substanz: Die Eröffnung im Staatsrat und die Bonaparte-Szenen tragen den Text, im Bank- und Verwaltungsteil wird stärker erklärt, und das Ende nimmt die Eröffnung wieder auf.",
+  "ton_zitat": "Die Bank war eine private Gesellschaft mit öffentlichem Auftrag.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Bonaparte antwortet mit der Bibel",
+    "grund": "Die Eröffnungsszene mit Zitat und Zeugen zieht hinein, und der Gegensatz von Gleichheit und Gehorsam trägt den Text bis zum Schluss."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Davon waren 2.400 für Söhne verdienter Soldaten und Beamter bestimmt",
+      "problem": "Im Lyzeen-Abschnitt stehen Zahlen in Reihe (6.400, 2.400, 4.000, zehn Jahre, 45 Lyzeen). Man muss zurücklesen, um die Stellenkategorien auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das Dekret ging als das schändliche in die Erinnerung ein.",
+      "problem": "Einige Absätze enden mit einem Merksatz, etwa auch „Ein Bruch mit allem war das nicht.“ Das wirkt wie ein Muster und nimmt dem Schluss etwas von seiner Wucht."
+    }
+  ],
+  "urteil": "Ja, ein kluger und gut erzählter Überblick, dessen Lyzeen- und Präfektenabschnitte allerdings dicht gepackt sind.",
+  "datum": "2026-12-31",
+  "stand": "69f8ba2c05ff"
+}

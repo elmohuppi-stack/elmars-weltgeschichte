@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/elfter-september.md",
+  "ton": 3,
+  "ton_grund": "Der Text erklärt Zusammenhänge und Gegenargumente sauber und bleibt dabei ein Längsschnitt mit klaren Fragen; szenische Momente gibt es nur am Anfang, die Mitte ist Erklärung.",
+  "ton_zitat": "Er war spät eingesetzt, mit Widerstand des Weißen Hauses, unter Zeitdruck und angewiesen auf das, was Behörden lieferten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine Sprengung dieser Größe erfordert Wochen an Arbeit in bewohnten Gebäuden",
+    "grund": "Die Gegenthese wird an einer konkreten, prüfbaren Vorstellung von Aufwand und Mitwissern gemessen, statt nur abgelehnt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wer mehr Offenheit fordert, hat also Gründe.",
+      "problem": "Merksatz am Ende eines Absatzes; solche Schlusssätze wiederholen sich in mehreren Abschnitten und wirken belehrend, obwohl der Absatz schon alles gesagt hat."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist das Muster aus den Prüffragen.",
+      "problem": "Ein Verweis, der den Absatz mit einem Etikett abschließt, statt die Pointe in eigenen Worten zu setzen; zusammen mit den anderen Abschlusssätzen entsteht ein Muster."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein klarer, sauber belegter Längsschnitt, dessen Sprache an einigen Absatzenden zu sehr auf Merksätze setzt.",
+  "datum": "2026-12-31",
+  "stand": "07cd0b922b22"
+}

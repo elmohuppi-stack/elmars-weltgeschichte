@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/deutung-und-faelschung.md",
+  "ton": 3,
+  "ton_grund": "Ein Essay über Quellenkritik, der mit Szenen beginnt (Gerichtssaal, Pressekonferenz, Kanal, Bornholm) und danach überwiegend argumentiert; die Erzählung trägt die Abschnitte, die Analyse die Mitte.",
+  "ton_zitat": "Am 22. April verkündete das Hamburger Magazin „Stern“, man habe die Tagebücher Adolf Hitlers gefunden.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Richter hielt also auch dort an der Trennung fest, wo sie den Siegern unbequem war: Belegt ist belegt, der Rest nicht.",
+    "grund": "Der Schluss des Gerichtsteils zeigt die Grenze der Deutung an einem konkreten Fall, ohne Pathos."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das ist eine Wertung. Man kann sie nicht belegen, nur begründen.",
+      "problem": "Der Abschnitt „Fünf Sätze über eine Nacht“ setzt jedem Satz dieselbe Bestimmung voran („Er ist belegt“, „Das ist eine Deutung“, „Das ist eine Wertung“, „Er ist falsch“). Das ist beim Vorlesen gut zu folgen, wirkt aber nach dem dritten Mal wie ein Muster."
+    }
+  ],
+  "urteil": "Lesenswert: Der Text erklärt die Grenze zwischen Deutung und Fälschung an greifbaren Fällen wie Himmlers Notiz, den Hitler-Tagebüchern und der Kanalretusche, und endet mit einem klaren Schluss; die Sprache ist klar, nur die Satzmuster im Fünf-Sätze-Abschnitt fallen auf.",
+  "datum": "2026-12-31",
+  "stand": "195593ab6b86"
+}

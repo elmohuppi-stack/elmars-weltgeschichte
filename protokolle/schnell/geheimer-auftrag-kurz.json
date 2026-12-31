@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/geheimer-auftrag-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg ist eine Erzählung mit Spannung, die Kapitel über die Entstehung der CIA und den Nationalen Sicherheitsrat werden dann etwas sachlicher, bleiben aber mit Menschen und Konflikten verbunden.",
+  "ton_zitat": "Entscheidend war die Form. Alles sollte so geplant werden, dass die Regierung im Fall der Entdeckung jede Verantwortung glaubhaft abstreiten konnte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wie kam eine Republik, die Geheimdiensten misstraute, dazu?",
+    "grund": "Die Frage am Anfang ist konkret und trägt den ganzen Text; der Leser will die Antwort wissen."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Offen bleibt manches, was die ganze Geschichte braucht.",
+      "problem": "Der Schluss zählt offene Fragen auf und verweist auf andere Kapitel der langen Fassung; er wirkt wie ein angehängter Anhang statt wie ein Abschluss der Erzählung."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Vor den eigenen Bürgern blieb vieles jahrzehntelang verborgen.",
+      "problem": "Merksatz am Ende des Absatzes; ähnlich wie „Die Gegenseite war mit ihren eigenen geheimen Apparaten längst da.“ wird eine Pointe ausgesprochen, die der Text schon gezeigt hat."
+    }
+  ],
+  "urteil": "Ein spannender, gut lesbarer Text, der mit einer Frage beginnt und die Geheimdienstgeschichte klar erklärt; die Schlussabschnitte sind etwas schwächer als der Rest.",
+  "datum": "2026-12-31",
+  "stand": "a400092e9651"
+}

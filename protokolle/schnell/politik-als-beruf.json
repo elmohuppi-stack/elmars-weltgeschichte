@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/politik-als-beruf.md",
+  "ton": 3,
+  "ton_grund": "Zusammenhänge werden entwickelt, und einzelne Szenen (Buchhandlung, Ochsentour, Merkel) geben Gewicht; der Ton bleibt im Verlauf überwiegend erklärend und wird im Schluss wieder szenisch.",
+  "ton_zitat": "Wer alle Konflikte an die nächste Ebene weitergeben kann, lernt es vielleicht nie.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "In der Buchhandlung Steinicke haben sich Studenten eines freistudentischen Bundes versammelt, um einen Gelehrten zu hören, der sich nicht leicht gewinnen ließ.",
+    "grund": "Ein konkreter Ort und eine Situation führen in den Text, und die Frage nach dem Beruf des Politikers wird daraus entwickelt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das ist kein Skandal, sondern die Art, wie eine Partei viele Interessen unter ein Dach bringt.",
+      "problem": "Das Muster „kein X, sondern Y“ kehrt in mehreren Abschnitten wieder (etwa auch bei Verfall und Bedingung), und Sätze mit Merkcharakter stehen oft am Ende eines Absatzes. Das wirkt beim Vorlesen wie eine Formel, die sich wiederholt."
+    }
+  ],
+  "urteil": "Ein lesenswerter, klar gegliederter Längsschnitt mit Substanz; er bleibt im Mittelteil oft erklärend, und das Muster der Gegenüberstellungen ließe sich an einigen Stellen auflösen.",
+  "datum": "2026-12-31",
+  "stand": "d0a2f133c202"
+}

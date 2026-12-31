@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/alltag/hausarbeit.md",
+  "ton": 3,
+  "ton_grund": "Erklärender Ton mit einzelnen erzählten Szenen am Anfang, am Feuer und am Bach; die Mitte über die Maschinen wird zur Datenreihe, am Ende kehrt die Erzählung zurück.",
+  "ton_zitat": "Die Frauen standen dort nebeneinander, halfen sich und redeten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Man dreht einen Knopf und vergisst, dass Wärme einmal etwas war, das jemand herbeischaffen musste.",
+    "grund": "Ein kurzer Satz verbindet den Herd mit dem heutigen Alltag und lässt die Mühe der Vergangenheit spürbar werden, ohne zu belehren."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im 18. Jahrhundert wurde in Yorkshire ein Bottich mit drehbarer Holzscheibe beschrieben",
+      "problem": "Im Abschnitt „Die Maschine“ folgen Jahreszahlen, Namen und Patente dicht aufeinander; man muss zurücklesen, um den Faden zu halten. Hier wäre weniger mehr."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Wer zu Hause blieb, führte den Haushalt, oft mit Schlafleuten, und verdiente daneben etwas dazu",
+      "problem": "„Schlafleute“ wird nicht erklärt. Wer das Wort nicht kennt, stolpert an einer Stelle, die für das Verständnis der Stadtarbeit wichtig ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Er war kein Nebenbei. Er war ein Ereignis, das den ganzen Haushalt umkrempelte.",
+      "problem": "Die Formel „Er war kein X. Er war ein Y“ ist ein wiederkehrendes Muster im Text und wirkt bei mehreren Absätzen gleich gebaut."
+    },
+    {
+      "feld": "form",
+      "zitat": "Vom 18. Jahrhundert bis heute",
+      "problem": "Die Zeitangabe im Kopf passt nicht zum Text: Der Mangelbrett-Fund ist auf 1444 datiert und das Patent von 1691 liegt vor 1700. Der Zeitraum im Kopf müsste ab dem 17. Jahrhundert reichen oder die Angabe angepasst werden."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, vor allem wegen der Szenen am Feuer, am Bach und in der Mitte der Mangel; die Maschinenabschnitte in der Mitte sind trockener als der Rest.",
+  "datum": "2026-12-31",
+  "stand": "616c646a19e8"
+}

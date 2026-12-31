@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/klimaforschung-und-politik-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Jim Skea und die Anekdoten aus Norwich und zu Willie Soon tragen den Text, dazwischen überwiegen erklärende Abschnitte, und der Ton bleibt im Verlauf Erklärung.",
+  "ton_zitat": "Mehrere Gremien prüften die Vorwürfe und fanden keine gefälschten Daten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im April 2022 riss einem britischen Professor der Geduldsfaden.",
+    "grund": "Ein konkreter Mensch, ein Ärger und ein Ort stehen im ersten Satz, und der Leser will wissen, wie es weitergeht."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Er zeigt dennoch, worum es ging: nicht um neue Messungen, sondern um den Eindruck in der Öffentlichkeit.",
+      "problem": "Die Gegenüberstellung „nicht X, sondern Y“ taucht im Text mehrfach auf und wirkt als Merksatz am Absatzende; das Muster fällt auf, schadet aber dem Lesefluss nur wenig."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Meine Einschätzung lautet so:",
+      "problem": "Die Ankündigung einer Einschätzung ist eine Formel, die man vor einer Schlussfolgerung erwartet; der Satz würde auch ohne sie tragen und klingt beim Vorlesen steif."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Anfang packt, die Mitte ist sauber belegt und verständlich, und der Schluss trennt Gesichertes von Vermutetem; an der Stelle mit den Formeln könnte der Stil noch etwas eigener sein.",
+  "datum": "2026-12-31",
+  "stand": "ecd6b38e5977"
+}

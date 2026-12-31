@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/lesen.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene am Tontäfelchen und lebt in der Mitte von Einzelfiguren wie Augustinus, Douglass und Sequoyah, doch die meisten Abschnitte entwickeln Zusammenhänge erklärend; zum Schluss kehrt er zur Tafel zurück.",
+  "ton_zitat": "Wer allein und still im Bett las, war den Blicken der Familie entzogen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Junge in Mesopotamien hält eine kleine runde Tontafel in der Hand.",
+    "grund": "Der Einstieg zeigt eine konkrete Person in einer konkreten Situation und stellt die Leitfrage ganz von selbst; der Schluss nimmt das Bild wieder auf."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Ein Gesetz machte noch keine Leser.",
+      "problem": "Mehrere Absätze enden mit einem kurzen Merksatz nach demselben Muster („Gerade deshalb sind so wenige erhalten.“, „Er hatte Leute dafür.“), was den Erzählfluss etwas nach Lehrbuch klingen lässt."
+    }
+  ],
+  "urteil": "Lesenswert und gut gebaut; die Mitte ist sachlich, aber durch Figuren und klare Fragen getragen, und der Text geht mit Vorsicht bei Zahlen und Deutungen um.",
+  "datum": "2026-12-31",
+  "stand": "f4b0bef381cd"
+}

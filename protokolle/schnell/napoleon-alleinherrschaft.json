@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-alleinherrschaft.md",
+  "ton": 4,
+  "ton_grund": "Szenen wie der Esel vor Notre-Dame, Staël mit den zehn Absagen oder die Bombe in der Rue Saint-Nicaise tragen den Text; dazwischen stehen längere Erklärstrecken wie Konkordat und Militärdiktatur, der Faden bleibt aber bis zur Krönung erhalten.",
+  "ton_zitat": "Das war eine neue Art von Herrschaft.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Bis fünf Uhr nachmittags hatte Staël zehn Absagen auf dem Tisch.",
+    "grund": "Eine Szene zeigt, wie die neue Ordnung wirkt, ohne dass jemand etwas verboten hat; der Leser sieht die Macht, bevor er sie benennen muss."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Garant dieses Tauschs war ein einziger Mann. Solange er regierte, galt er.",
+      "problem": "Der Absatz endet mit einem Merksatz nach dem Muster Pointe am Schluss, den der Text in ähnlicher Form mehrfach wiederholt. Beim Vorlesen wirkt das wie ein Stempel, der den Gedanken schon vorher ausgesprochen hat."
+    }
+  ],
+  "urteil": "Ja, eine gut geschriebene Erzählung über den Weg zur Krone, deren Szenen und Erklärungen sauber wechseln; die Merksätze am Absatzende bremsen den Lesefluss ein wenig.",
+  "datum": "2026-12-31",
+  "stand": "d8c14c9a9962"
+}

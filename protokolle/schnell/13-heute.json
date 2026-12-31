@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/geld-macht/13-heute.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg am Wochenende in New York ist szenisch, danach wechselt der Text zwischen Erklärung und Bericht; die Länderkapitel bleiben Zusammenhänge, nur selten Spannung, und der Schluss wird eher abgewogen als erzählt.",
+  "ton_zitat": "Ein Versprechen genügte, weil alle wussten, wer es gab.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Hier ist die Macht des Geldgebers mit Händen zu greifen.",
+    "grund": "Der Athen-Abschnitt verbindet Zahlen, Verhandlung und Volksabstimmung zu einer klaren Gegenüberstellung von Parlament und Gläubigern und zeigt, warum der Geldgeber hier gewinnt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Erst im Juni 2023 einigten sich die staatlichen Geldgeber auf Erleichterungen, der größte Teil der Forderungen lag bei China.",
+      "problem": "Der Sambia-Absatz reiht Zahlungsstopp 2020, Juni 2023, November 2023, März 2024 und die Wartezeit von über drei Jahren in einem Zug aneinander. Ohne Zeitleiste muss man zurücklesen, um zu behalten, wer wann was abgelehnt hat."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Kehren wir zu jenem Freitagabend in New York zurück.",
+      "problem": "Der Schluss wiederholt die Urteile der Reihe in mehreren Absätzen und stellt die Leitfrage zugleich in der Fragenliste, im Schlussabsatz und im Kapitel selbst. Das wirkt eher wie ein Abbau als ein Abschluss, der eine Frage zu Ende führt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Für unsere Frage ist das lehrreich.",
+      "problem": "Die Formel „Für unsere Frage“ kehrt in den Kapiteln immer wieder und dazu „Entschieden haben trotzdem nicht sie, sondern diejenigen“. Solche Gelenkformeln bremsen den Erzählfluss und klingen nach Lehrbuch."
+    }
+  ],
+  "urteil": "Ja, der letzte Teil zieht mit Lehman, Athen und den russischen Reserven einen klaren Faden durch die Reihe; die dichte Zahlenfolge zu Sambia und der wiederholende Schluss schwächen ihn etwas.",
+  "datum": "2026-12-31",
+  "stand": "0f5d5be22ce0"
+}

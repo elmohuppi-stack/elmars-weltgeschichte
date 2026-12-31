@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/feuer-und-stein-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene im Trockental, danach erklärt der Text Funde und Zusammenhänge sachlich, und zum Schluss kehrt er mit den Speeren am See und dem Satz über das Hüten des Feuers zur Erzählung zurück.",
+  "ton_zitat": "Dass Menschen nicht nur aßen, was Raubtiere liegen ließen, zeigt Boxgrove in Südengland.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Kein Feuer brennt, wenn niemand Holz holt, und niemand hütet es allein.",
+    "grund": "Der Abschnitt über Pincevent schließt mit einem Satz, der die Fundlage in eine klare Aussage über das Zusammenleben übersetzt."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "wer bei Lehringen einem Waldelefanten eine Lanze zwischen die Rippen stieß",
+      "problem": "Der Weiterlesen-Absatz verweist auf einen Fund bei Lehringen, der im Text nirgends vorkommt. Der Abschnitt Speere am See nennt nur Schöningen, Leser ohne Vorwissen finden den Verweis deshalb ins Leere."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Danach kamen Kleider, deren Spuren man an Läusen abliest, Nadeln mit Öhr, Teer aus Birkenrinde und in Südafrika kleine Spitzen, die zu Pfeilen passen.",
+      "problem": "Der Absatz reiht fünf Funde ohne Pause aneinander, jeder mit eigener Erklärung. Man muss zurücklesen, um zu behalten, was wozu gehört."
+    }
+  ],
+  "urteil": "Ein lesenswerter Überblick mit gutem Einstieg und klarer Schlusslinie; die Lücke beim Lehringen-Verweis und der dichte Absatz zu den Funden aus der Spätzeit sind leicht zu beheben.",
+  "datum": "2026-12-31",
+  "stand": "41d0ac3dcf04"
+}

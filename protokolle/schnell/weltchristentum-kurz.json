@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/weltchristentum-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit eingestreuten Szenen (Edinburgh, Ricci, Kimbangu, Seymour), die den Text tragen; der Ton bleibt über den ganzen Artikel gleich.",
+  "ton_zitat": "Rom verbot sie später. Damit war eine Chance vertan.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer selbst las, fand Befreiung und Gleichheit.",
+    "grund": "Die Bibelübersetzung der Missionare wird als Werkzeug gezeigt, das den Missionaren aus der Hand glitt. Damit kippt die Perspektive vom Sender zum Empfänger, ohne dass es belehrend wird."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Europa trug den Glauben um die Erde. Heimisch wurde er, wo Menschen ihn selbst in die Hand nahmen.",
+      "problem": "Der Merksatz am Ende des Absatzes wiederholt die Pointe in einer Formel, die zu fertig klingt. Ähnlich der Bau „weder reiner Fortschritt noch reine Unterdrückung“. Beim Vorlesen wirkt das wie eine Ansage, die den Leser nicht mehr selbst schließen lässt."
+    }
+  ],
+  "urteil": "Lohnt sich: ein dichter, gut lesbarer Überblick mit starken Figuren und einem klaren Bogen vom Westen zu den Gemeinden des Südens; die Formeln am Absatzende bremsen nur leicht.",
+  "datum": "2026-12-31",
+  "stand": "89134529dd6f"
+}

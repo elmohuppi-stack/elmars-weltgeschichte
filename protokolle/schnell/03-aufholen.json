@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/macht/03-aufholen.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Slater und die Szenen um Lowell, Borsig und Japan sind erzählt, die Mittelkapitel sind aber überwiegend Erklärung und ändern den Ton im Verlauf nicht.",
+  "ton_zitat": "Dass es nicht gelang, hat auch mit den Handwerkern selbst zu tun.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Dass Indien zur Industrie unfähig gewesen wäre, widerlegt die Fortsetzung.",
+    "grund": "Der Bengalen-Abschnitt schiebt das Vorurteil über Indien beiseite und setzt ihm mit Davar einen belegten Gegenbeweis entgegen."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Möglich war damit: sich von der britischen Ware unabhängig machen und, in Deutschland, Kriege mit Eisenbahn und Gussstahl führen.",
+      "problem": "Der Artikel endet auf einer Bilanzliste und einer Grafik, statt zur Szene um Slater zurückzukehren und die Leitfrage ausdrücklich zu beantworten. Die Antwort steht verstreut im Einwand- und Japan-Kapitel, der Schluss fällt deshalb flach aus."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Der Verein war kein Staat und kein Parlament. Er war ein Vertrag über Geld, und er band die Mitglieder enger aneinander als manche Verfassung.",
+      "problem": "Die Formel „kein X, sondern Y“ und die Schlusspointe mit der Verfassung klingen nach Lehrbuch. Solche Sätze tauchen in mehreren Kapiteln auf und machen den Ton gleichförmig."
+    }
+  ],
+  "urteil": "Lohnenswert: Der Artikel erzählt den Wissenstransfer mit guten Figuren und klarer These; die Bilanzliste am Ende und die gleichförmigen Merksätze in den Mittelkapiteln schwächen ihn etwas.",
+  "datum": "2026-12-31",
+  "stand": "28a811e9e955"
+}

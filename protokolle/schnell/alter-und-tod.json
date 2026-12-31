@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/alltag/alter-und-tod.md",
+  "ton": 3,
+  "ton_grund": "Eine szenische Eröffnung am Herd, danach überwiegend erklärende Abschnitte mit einzelnen anschaulichen Bildern (Ars moriendi, Lekythos, Beinhaus); die Spannung bleibt im Mittelteil gedämpft.",
+  "ton_zitat": "Ob alle Söhne so handelten, wie die Lehrbücher es wollten, ist eine andere Frage.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein guter Tod wollte gelernt sein. Nach den großen Pestzeiten entstand im 15. Jahrhundert eine kleine Gattung von Büchern",
+    "grund": "Ein kurzer, konkreter Einstieg in ein unbekanntes Phänomen; die Ars moriendi wird mit Entstehung, Verbreitung und Bildern anschaulich erklärt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wie eine Gesellschaft ihre Alten und Toten behandelt, sagt viel über sie. Das gilt auch für unsere.",
+      "problem": "Der Merksatz am Schluss ist ein aufgesetztes Fazit für heute; er wirkt belehrend und fällt gegenüber dem konkreten Schluss vom Abschied zu Hause ab."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Oft liest man, früher sei niemand alt geworden. Das täuscht.",
+      "problem": "Die Ansage mit Kurzsatz ist ein wiederkehrendes Muster der Einleitungen; es wirkt hier eher wie eine Pointe als eine Erklärung, ist aber nur eine einzelne Stelle."
+    }
+  ],
+  "urteil": "Lohnt sich: ein gut verständlicher, klar gegliederter Längsschnitt mit lebendigen Bildern, dessen Erzählstrom im Mittelteil nur leicht nachlässt und dessen Schluss ein Fazit mehr aufsetzt, als er braucht.",
+  "datum": "2026-12-31",
+  "stand": "ab5b23f5df85"
+}

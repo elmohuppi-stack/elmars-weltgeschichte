@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/gottesstaaten-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene um Edgardo Mortara, danach überwiegt die Erklärung der Machtstrukturen; einzelne erzählerische Stellen, etwa Pius IX. auf der Flucht, halten den Ton bei Erklärung mit Szenen.",
+  "ton_zitat": "Dazwischen sitzt ein Wächterrat, der Gesetze prüft und entscheidet, wer kandidieren darf.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Eltern können bitten, aber nirgends anfechten.",
+    "grund": "Der Einstieg verdichtet die Lage der Familie in einen Satz und führt die Leitfrage des Artikels ein."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Für jene, die um den Jahreswechsel 2025 auf 2026 begannen, nannte die Regierung 3117 Tote, eine Menschenrechtsorganisation mindestens 7068.",
+      "problem": "In diesem Abschnitt folgen kurz nacheinander Jahreszahlen, Bewerberzahlen und zwei Opferzahlen aufeinander; ohne Anker muss der Leser die Zahlen zurücklesen, um den Gedankengang zu behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der Expertenrat wählte seinen Sohn Modschtaba, unter Berichten über Druck der Revolutionsgarden.",
+      "problem": "Expertenrat und Revolutionsgarden werden nicht erklärt; ohne Vorwissen bleibt unklar, wer hier wen gewählt hat und welche Macht die Garden haben."
+    },
+    {
+      "feld": "stil",
+      "zitat": "So schließt sich ein Kreis: Der Führer beeinflusst, wer in das Gremium gelangt, das ihn beaufsichtigen soll.",
+      "problem": "Der Merksatz mit dem Bild vom Kreis wiederholt, was das Schema im Absatz davor und in der Bildunterschrift schon zeigt, und wirkt wie eine Formel, die den Absatz beschließt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text hat einen starken Einstieg und einen klaren Kern; die Zahlenpassage und einige unerklärte Begriffe bremsen den Lesefluss.",
+  "datum": "2026-12-31",
+  "stand": "b3518cb0f6a7"
+}

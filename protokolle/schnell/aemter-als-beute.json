@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/aemter-als-beute.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene am Bahnhof, danach überwiegen Zusammenhänge und Abwägungen; die Erzählung kehrt nur am Ende zur Szene zurück.",
+  "ton_zitat": "Man sollte den Gedanken nicht zu rasch abtun.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Der Proporz war ein Friedensvertrag in Stellenplänen.",
+    "grund": "Ein knapper, treffender Satz, der ein abstraktes Verwaltungsthema in ein anschauliches Bild fasst und die Abwägung des Abschnitts trägt."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Wo genau die Grenze liegt, hat kein Land ein für alle Mal entschieden.",
+      "problem": "Derselbe Satz steht zweimal, im Abschnitt „Die Rückkehr der Frage“ und gleich danach im Absatz „Beide Seiten beschreiben ein wirkliches Risiko“. Beim Vorlesen und Lesen fällt die Wiederholung auf und wirkt wie ein Versehen."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Venedig verstand es lange, keine einzelne Familie übermächtig werden zu lassen.",
+      "problem": "Der Abschnitt über Venedig ist ein Seitenast, der auf einen anderen Artikel verweist und das Thema der Ämterbesetzung nur mit einem Vergleich weiterführt. Dasselbe gilt für den Abschnitt zu Österreich, der zwar die Lösungsfrage erweitert, aber eher als angehängtes Beispiel wirkt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Geschichte zeigt, dass eine Lösung, die in einer Lage Frieden schafft, in einer anderen Lage Vetternwirtschaft heißt.",
+      "problem": "Viele Absätze enden mit einem Merksatz nach demselben Muster („Die Geschichte zeigt“, „Dass ein solcher Schutz einmal errungen ist, heißt nicht“). Wiederholt, wirkt das belehrend und nimmt dem Schluss jeder Passage die Wucht."
+    }
+  ],
+  "urteil": "Ja, der Text lohnt sich: Er führt mit einer Szene ein, stellt eine klare Frage und wägt die Gegenargumente fair ab; gebremst wird er durch wiederholte Merksätze am Absatzende, einen doppelt stehenden Satz und zwei Seitenäste.",
+  "datum": "2026-12-31",
+  "stand": "ff8f842948be"
+}

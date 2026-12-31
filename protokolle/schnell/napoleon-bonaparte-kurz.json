@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-bonaparte-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein Mann, sein Ehrgeiz und seine Gegner tragen den Text von der Szene in Dresden bis Sankt Helena; die Mitte bleibt in Ordnung und Siege etwas berichthaft, aber die Fakten folgen dem Gang der Geschichte.",
+  "ton_zitat": "Er ist dreißig.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Satz ist nur durch den Gegner überliefert. Trotzdem führt er mitten in ein Rätsel.",
+    "grund": "Der Einstieg setzt eine Szene mit einem Zitat und stellt sofort die Frage, die der Artikel beantwortet, ohne dass der Text sich darüber erhebt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Jedes Nachgeben sah für ihn aus wie der Anfang vom Ende.",
+      "problem": "Am Ende mehrerer Abschnitte stehen kurze Merksätze wie „Freunde gewinnt er so keine.“ und „Bezahlt haben andere.“, dazu wiederholtes „Doch“ am Satzanfang. Das Muster wird vorhersehbar und bremst die Erzählung, obwohl die Sätze inhaltlich tragen."
+    }
+  ],
+  "urteil": "Lohnt sich: eine dichte, gut erzählte Lebensgeschichte mit klarer Frage, deren Stil an den Absatzenden etwas zu oft Merksätze setzt.",
+  "datum": "2026-12-31",
+  "stand": "aac2f8d7a94d"
+}

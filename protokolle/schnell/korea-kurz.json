@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/korea-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist szenisch, die Kapitel über Jahrhunderte berichten und erklären mit Jahreszahlen, und der Schluss deutet, ohne zur Erzählung zurückzukehren.",
+  "ton_zitat": "Im 7. Jahrhundert rief das Königreich Silla die chinesischen Tang zu Hilfe gegen seine Nachbarn und musste sie dann wieder hinausdrängen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ihr Befehlshaber Yi Sun-sin wählt die engste Stelle, wo die Strömung plötzlich die Richtung wechselt.",
+    "grund": "Ein konkreter Moment mit Ort, Figur und Wendung; der Leser sieht die Lage sofort vor sich."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1876 erzwang Japan mit Kriegsschiffen die Öffnung. 1894 erhoben sich Bauern, China und Japan schickten Truppen.",
+      "problem": "Der Abschnitt reiht Jahreszahlen und Ereignisse in kurzen Sätzen aneinander; der Faden zwischen den Daten bleibt dünn und man muss zurücklesen, um die Lage zu behalten."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Die Frage nach dem Platz zwischen den Großen stellt sich heute auf beiden Seiten des 38. Breitengrads.",
+      "problem": "Die aufgesetzte Verbindung zur Gegenwart am Schluss wirkt wie eine Lehre für heute und passt nicht zur sonst historischen Deutung."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Antwort ist nicht eine einzige.",
+      "problem": "Die Formel „Die Antwort ist nicht eine einzige“ kündigt eine Erklärung nur an; sie ist ein typisches Muster, das die Deutung am Ende eher einleitet als trägt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "1905 wurde Korea Protektorat, 1910 annektiert.",
+      "problem": "Der Begriff Protektorat wird nicht erklärt; ohne Vorwissen bleibt offen, was der Schritt von 1905 bedeutete."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, mit einem starken Einstieg und einer klaren Frage; der Chronik-Abschnitt in der Mitte bremst und der Schluss deutet zu eilig für heute.",
+  "datum": "2026-12-31",
+  "stand": "0952325ca292"
+}

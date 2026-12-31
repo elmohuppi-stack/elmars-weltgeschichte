@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/geld-macht/10-reparationen.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Szenen: Roggenbrot, Betty Scholem, Tapete und Danatbank tragen einzelne Abschnitte, dazwischen wird viel über Summen und Verträge erklärt; der Ton bleibt im Verlauf etwa gleich.",
+  "ton_zitat": "Ein Gläubiger, der mit Geld statt mit Soldaten kommt, hat andere Mittel.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 15. Oktober kostete ein Brot 540 Millionen Mark.",
+    "grund": "Eine Familie aus Berlin macht die Inflation greifbar: Brot, Löhne und Wechselkurse werden am Alltag gezeigt, bevor die Zahlen kommen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Innerhalb eines Jahres verlor das Land seinen Finanzminister, seinen Reichsbankpräsidenten und seine Regierung.",
+      "problem": "Im Absatz über 1929 und 1930 stehen Kreuger, Schacht, Müller und der Koalitionsbruch dicht hintereinander; der Leser muss zurückblättern, um die Reihenfolge zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Eine Goldmark war keine Münze, die jemand in der Tasche trug.",
+      "problem": "Der Satz ist gut, aber er gehört zu einem Muster aus Verneinung und Gegenstück („kein X, sondern ein Y“), das im Text mehrfach wiederkehrt und ihn nach einer Weile vorhersehbar macht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein klar gebauter Längsschnitt mit einem starken Schluss; die Anstrengung liegt in den Zahlenabsätzen zu Anleihen und Krediten.",
+  "datum": "2026-12-31",
+  "stand": "17ae966d830e"
+}

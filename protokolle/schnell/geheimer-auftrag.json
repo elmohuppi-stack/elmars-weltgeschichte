@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/geheimer-auftrag.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Plakaten und Koffern erzählt, danach überwiegt die Erklärung mit vielen Zitaten, und nur die Kapitel über Albanien und Polen werden wieder szenischer.",
+  "ton_zitat": "Die Umstände waren behelfsmäßig. Es gab keine eingespielten Kanäle, keine Regeln und wenig Erfahrung.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Männer im Land konnten das nicht.",
+    "grund": "Ein kurzer Satz, der nach dem langen Albanien-Kapitel die Ungleichheit zwischen Emigranten und Auftraggebern zuspitzt, ohne zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Sechs Wochen blieben, um mit rechtzeitiger Hilfe für die gemäßigten Parteien den Trend zu bremsen oder umzukehren.",
+      "problem": "Das Kapitel über Italien stapelt Dokumentnamen, Daten, Telegramme und Summen in kurzen Absätzen. Der Leser muss vieles zurücklesen, und der Faden über die Wahl geht darin zeitweise verloren."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das war kein Zufall, sondern Handwerk.",
+      "problem": "Der Satz steht in einer Reihe mit anderen Kontrastformeln wie „Man muss das in Ruhe lesen“ und „Das war ein klarer Satz aus dem eigenen Haus“. Die Muster verstärken den Eindruck eines Erzählers, der jeden Absatz zugespitzt abschließen muss."
+    }
+  ],
+  "urteil": "Lesenswert, weil die Erzählung um den verdeckten Auftrag trägt und der Einstieg hineinzieht; die dichte Mitte über Italien verlangt aber Geduld.",
+  "datum": "2026-12-31",
+  "stand": "5e42c9f3d979"
+}

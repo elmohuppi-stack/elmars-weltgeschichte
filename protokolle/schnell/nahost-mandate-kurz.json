@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/nahost-mandate-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Szene am Anfang und der Rückbezug auf die Hymne am Ende tragen den Text, dazwischen wird die Ordnung der Mandate meist sachlich erklärt, mit wenig Spannung.",
+  "ton_zitat": "Der Irak vereinte drei Provinzen mit Schiiten, Sunniten, Kurden, Juden und Christen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine Kapelle spielt „God Save the King“, denn der neue Staat hat noch keine Hymne.",
+    "grund": "Die Eingangsszene ist konkret und ironisch, und der Schluss greift die Hymne wieder auf, sodass der Text rund wirkt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Unter den neuen Herrschern saßen alte Familien: Großgrundbesitzer, Notabeln der Städte, Stammesführer.",
+      "problem": "Das Wort „Notabeln“ wird nicht erklärt. Ohne Vorwissen bleibt offen, wer gemeint ist, obwohl die Stelle erklären will, wer die Macht hatte."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, als kurze, gut erzählte Einführung; die Mitte bleibt sachlicher als der Anfang.",
+  "datum": "2026-12-31",
+  "stand": "07c3e94ea69b"
+}

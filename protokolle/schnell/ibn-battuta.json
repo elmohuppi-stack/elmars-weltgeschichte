@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/mittelalter/ibn-battuta.md",
+  "ton": 4,
+  "ton_grund": "Erzählung mit Substanz: Szenen wie die Gefangenschaft in Delhi und die Malediven-Episode tragen den Text, Fakten kommen dort, wo die Geschichte sie braucht; in den Kapiteln zu Anatolien und zur Steppe wird die Erzählung kurz zur Ortsliste, bleibt aber erzählerisch.",
+  "ton_zitat": "Der Sultan ließ ihn wieder rufen und schickte Gewänder, Pferde und Sklavinnen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am ersten Freitag, so erzählt er später, wiederholte er ihn dreiunddreißigtausendmal.",
+    "grund": "Der Einstieg setzt eine Szene mit Gefahr und einer Figur, die man sofort wissen will, und der Text hält dieses Interesse bis zum Schluss, weil die Fragen nach Schuld, Dank und Wahrheit mitlaufen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Diese Unruhe war seine eigene.",
+      "problem": "Viele Absätze enden mit einem Merksatz, der das Gesagte noch einmal zuspitzt, etwa auch „Die meisten, die seinen Weg kreuzten, konnten das nicht.“ Das wiederholt sich oft und wirkt auf Dauer belehrend."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "In Konya besuchte er das Grab des Mystikers Rumi.",
+      "problem": "Im Kapitel Brüder in Anatolien folgen Orte, Fürsten, Gaben und Sklavenkäufe in kurzen Abständen aufeinander. Man muss an mehreren Stellen zurücklesen, um den Weg zu behalten."
+    }
+  ],
+  "urteil": "Ein lesenswerter Artikel mit starkem Einstieg und klarer Frage, dessen Ton in den Reisekapiteln zur Ortsliste neigt und dessen Schlusssätze der Absätze etwas zu oft belehren.",
+  "datum": "2026-12-31",
+  "stand": "91e48bc39550"
+}

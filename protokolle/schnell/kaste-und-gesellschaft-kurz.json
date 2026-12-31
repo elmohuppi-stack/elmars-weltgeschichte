@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/kaste-und-gesellschaft-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene am Teich von Mahad, danach überwiegt die Erklärung von Ordnung, Heirat und Widerstand; zum Schluss kehrt der Text mit dem Schluck Wasser zur Szene zurück.",
+  "ton_zitat": "Die Gruppen stehen übereinander, begründet mit Reinheit und Unreinheit.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wie konnte eine solche Ordnung entstehen, und warum hält sie bis heute?",
+    "grund": "Die Szene am Teich stellt eine klare Frage, die der Text bis zum Schluss beantwortet und zu der er am Ende zurückkehrt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "griff Periyar die Herrschaft der Brahmanen und die Unterordnung der Frau zugleich an",
+      "problem": "Periyar und die Brahmanen werden nicht erklärt; ohne Vorwissen bleibt offen, wer diese Männer waren und was die Brahmanen zu dieser Ordnung beitrugen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Doch die Ordnung im Dorf überstand Reiche und Eroberer.",
+      "problem": "Karma, Kabir und Savitribai Phule tauchen ohne Erklärung auf; der Leser erfährt nicht, wer Kabir war oder was Savitribai Phule 1848 für die Mädchenbildung leistete."
+    }
+  ],
+  "urteil": "Ein gut lesbarer Kurztext mit starkem Einstieg und klarer Gliederung, dem nur an wenigen Stellen Erklärungen zu Personen und Begriffen fehlen.",
+  "datum": "2026-12-31",
+  "stand": "112131c9b515"
+}

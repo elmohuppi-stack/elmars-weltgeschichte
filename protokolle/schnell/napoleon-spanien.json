@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-spanien.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit einer dichten Szene am Königspalast und bleibt in Saragossa und im Schluss erzählerisch; die Kapitel zu Guerilla, Verfassung und Wellington werden dazwischen eher erklärend, tragen aber Menschen wie Matías Calvo, Blanco White und Palafox.",
+  "ton_zitat": "Ein Heer, das beisammenblieb, hungerte nach kurzer Zeit, und ein verteiltes Heer war angreifbar.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Morgen des 2. Mai 1808 drängt sich vor dem Königspalast in Madrid eine große Menge",
+    "grund": "Der Einstieg setzt Menschen, Ort und Anlass in einem Satz und führt ohne Umweg in die Szene, die der Artikel dann Schritt für Schritt aufbaut."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Zusammen waren sie zu viel.",
+      "problem": "Viele Abschnitte schließen mit einem zugespitzten Merksatz wie diesem. Gelesen wirkt das am Ende des Textes wie eine wiederkehrende Formel und nimmt den Schlüssen ihre Schärfe."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine gut gebaute, spannende Darstellung mit klarer Leitfrage, deren wiederkehrende Schlusssätze mit der Zeit zu sehr nach Muster klingen.",
+  "datum": "2026-12-31",
+  "stand": "03fcf4f94a04"
+}

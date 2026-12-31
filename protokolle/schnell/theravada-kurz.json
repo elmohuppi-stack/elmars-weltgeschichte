@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/theravada-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein Mönch, eine Stadt und ein goldener Pflug tragen den Anfang; die Mitte wird sachlicher, bleibt aber erzählerisch durch Könige, Konflikte und Personen, ohne Stimmungsbruch.",
+  "ton_zitat": "Er konnte Mitglieder ausschließen, aber kaum erzwingen, dass sie auch gingen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Mönch soll weder säen noch ernten, kein Geld führen und nichts für morgen horten.",
+    "grund": "Ein knapper Satz stellt das Paradox gleich zu Beginn: Der Orden lebt von anderen, und genau das macht ihn abhängig von Herrschern."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Diese Ware von zu Hause",
+      "problem": "Der Satz über Faxians Fächer bleibt unklar: Man erfährt nicht, warum ein Fächer aus Seide ihn an die Heimat erinnert und ihn aus der Fassung bringt. Das stört an einer Stelle des Einstiegs, an der die Szene tragen soll."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine dichte, gut erzählte Kurzfassung mit einer klaren Frage, die nach dem langen Artikel verlangt; der Einstieg hat eine unklare Stelle.",
+  "datum": "2026-12-31",
+  "stand": "906e7999d268"
+}

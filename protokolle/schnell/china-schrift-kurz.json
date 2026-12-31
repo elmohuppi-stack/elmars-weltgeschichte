@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/china-schrift-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit Händler und Beamten und die Li-Bai-Anekdote erzählen, der Abschnitt über Schriftreform und Pinyin dagegen berichtet nüchtern; der Ton kippt also zwischen Szene und Lexikon.",
+  "ton_zitat": "Li Bai sah Mondlicht vor dem Bett und hielt es für Reif.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Schrift aber blieb gemeinsam.",
+    "grund": "Ein kurzer Satz nach dem Vergleich der Dialekte bringt die Grundidee des Artikels auf den Punkt: Sprachen trennen, die Schrift verbindet."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "Was hielt Menschen zusammen, die einander nicht verstanden?",
+      "problem": "Die Leitfrage des Einstiegs wird nicht ausdrücklich beantwortet. Der Leser muss die Antwort aus Einzelheiten zusammensetzen, obwohl der Schluss sie bequem aufgreifen könnte."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Unter den Tang war das Gedicht eine Währung.",
+      "problem": "Die Dynastien Tang und Qin, dazu Shang, werden nur beim Namen genannt, ohne Zeit oder Einordnung. Ohne Vorwissen fehlt der Rahmen, in dem Li Bai und die Qin-Reform stehen."
+    }
+  ],
+  "urteil": "Ein lesenswerter, anschaulicher Kurzartikel mit einer guten Anekdote; er bleibt bei den Dynastien unerklärt und beantwortet seine Leitfrage nicht ausdrücklich.",
+  "datum": "2026-12-31",
+  "stand": "052f6b8ea14e"
+}

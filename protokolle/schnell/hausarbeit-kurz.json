@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/alltag/hausarbeit-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit dem Waschtag als Szene trägt, der Mittelteil wird zu einer erklärenden Folge aus Fakten und Zusammenhängen, und der Schluss kehrt mit der Frage „Wer macht es?“ zur Erzählung zurück.",
+  "ton_zitat": "Die Arbeit lief zudem nicht neben dem Leben her, sie war mit dem Erwerb verflochten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Kessel heizen, Wasser holen, stampfen, reiben, spülen, auswringen, aufhängen.",
+    "grund": "Die Reihe kurzer Tätigkeiten lässt den Waschtag körperlich spürbar werden, bevor der Text ihn erklärt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Sie verschwand also nicht, sie wechselte die Hände.",
+      "problem": "Die Form „nicht X, sondern Y“ und „nicht X, sie Y“ kehrt mehrfach wieder (etwa „nicht nur Besitz, sondern auch gewonnene Zeit“). Beim Vorlesen fällt das Muster auf und bremst den Lesefluss."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "führten Arbeiterfrauen den Haushalt oft mit Schlafleuten und verdienten so etwas hinzu",
+      "problem": "„Schlafleuten“ wird nicht erklärt; ohne Vorwissen bleibt offen, wer gemeint ist (Untermieter, die nur zum Schlafen kommen). Auch „mit Planen und Erinnern obendrein“ ist unscharf, weil nicht klar wird, was damit gemeint ist."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text holt mit einer Waschtag-Szene ab, erklärt Waschen, Lohnarbeit und Maschine klar und schließt mit der offenen Frage, wer die Arbeit tut; die Wortwahl wiederholt sich an einigen Stellen, was beim Vorlesen auffällt.",
+  "datum": "2026-12-31",
+  "stand": "6bba829b6e15"
+}

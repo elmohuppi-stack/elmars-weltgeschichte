@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/habsburg/05-karl-v.md",
+  "ton": 4,
+  "ton_grund": "Die Szene der Abdankung in Brüssel und die Kapitel über Worms, Pavia und Mühlberg tragen den Text; die Kapitel über Kanzler, Verwaltung und die Bilanz werden erklärender, bleiben aber an Menschen und Orten.",
+  "ton_zitat": "Die Krone nahm den Gewinn an und ordnete die Verhältnisse nachträglich.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Gesetz aus Europa brauchte Monate über das Meer.",
+    "grund": "Ein kurzer Satz macht die Ferne der Kolonien greifbar und verbindet die Gesetzgebung mit dem Alltag der Eroberer und der Indigenen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Aus einem Programm wurde Verwaltung.",
+      "problem": "Der Schlusssatz eines Absatzes mit dem Muster „Aus X wurde Y“ kehrt im Text mehrfach wieder, etwa bei „Aus einem Erbe wurden zwei“. Die Pointen werden dadurch vorhersehbar und verlieren Wirkung."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Vielleicht liegt darin die nüchternste Antwort: Als Kaiser der Christenheit ist er gescheitert, als Verwalter eines Familienerbes nicht.",
+      "problem": "Nach diesem Fazit folgen noch zwei Kapitel, die dieselbe Bilanz als Pro und Contra erneut ziehen, mit Wiederholungen wie „Wer überall Ansprüche hat, hat überall Feinde.“ Der Schluss endet damit zweimal, bevor die Rückkehr in den Saal den Text schließt."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, spannend erzählter Artikel mit klarer Leitfrage und sauber getrennten Quellenangaben; er lohnt sich, wobei die doppelte Schlussbilanz und die wiederkehrenden Pointen am Ende das Lesen etwas bremsen.",
+  "datum": "2026-12-31",
+  "stand": "a4004d3ea3bd"
+}

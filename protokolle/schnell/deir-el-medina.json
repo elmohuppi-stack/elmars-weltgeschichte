@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/deir-el-medina.md",
+  "ton": 4,
+  "ton_grund": "Ein szenischer Einstieg mit Hitze, Wasser und Brot trägt Menschen und Konflikte durch den Text (Ausstand, Orakel, Paneb); die Abschnitte zu Häusern und Werkzeugen werden stellenweise beschreibend, bleiben aber mit den Arbeitern verbunden.",
+  "ton_zitat": "Wer von Rationen lebt, hat nichts, wenn sie nicht kommen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sie sind keine Sklaven. Sie sind Staatsangestellte, bekommen ihren Lohn in Lebensmitteln",
+    "grund": "Die Leitfrage wird mit konkreten Gegenbeispielen beantwortet, und die Arbeiter erscheinen als Menschen mit Rechten und Lohn statt als Kulisse der Pharaonengräber."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Grenze zwischen Heilen und Beten, die wir ziehen, kannte man nicht.",
+      "problem": "Am Ende mehrerer Abschnitte steht ein Merksatz, der die Pointe schon ausspricht (etwa auch „Für uns ein Glück.“ und „Wer daraus auf das ganze Ägypten schließt, irrt.“). Das wirkt routiniert und nimmt dem Leser den eigenen Schluss."
+    }
+  ],
+  "urteil": "Lohnt sich: ein anschaulicher, gut belegter Blick in den Alltag der Arbeiter, dessen Wirkung nur durch einige routinierte Merksätze am Absatzende etwas abgeschwächt wird.",
+  "datum": "2026-12-31",
+  "stand": "6261640bdeae"
+}

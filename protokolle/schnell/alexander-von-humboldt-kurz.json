@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/alexander-von-humboldt-kurz.md",
+  "ton": 4,
+  "ton_grund": "Eine Szene am Anfang und immer wieder Menschen im Text tragen die Erzählung; die Mitte wird stellenweise sachlicher, bleibt aber in der Erzählung.",
+  "ton_zitat": "Sein Wissen hatte viele Väter.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Man kann das klug nennen oder bequem. Vermutlich war es beides.",
+    "grund": "Ein Urteil über Humboldts Schweigen gegenüber dem Zaren, das Widersprüche offenlässt, statt sie aufzulösen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Humboldt blieb Gast der Missionare, die so etwas taten.",
+      "problem": "Nach der Geschichte der gefangenen Frau ist nicht klar, auf welche Missionare und welches Tun sich „so etwas“ bezieht; hier stolpert man über den Satz."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer Wissen verteilt, hat nicht in der Hand, was daraus wird.",
+      "problem": "Merksätze wie dieser und „Die Antwort fällt nüchtern aus.“ stehen oft am Ende von Absätzen und wirken wie Lehren, die der Text schon gezogen hat."
+    }
+  ],
+  "urteil": "Lesenswert, weil Humboldts Widersprüche zwischen Freiheit, Hof und Sklaverei konkret werden; die Stellen mit den Missionaren und die Merksätze am Absatzende bremsen den Lesefluss.",
+  "datum": "2026-12-31",
+  "stand": "3f90370340c2"
+}

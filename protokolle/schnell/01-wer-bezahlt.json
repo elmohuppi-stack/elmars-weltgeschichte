@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/geld-macht/01-wer-bezahlt.md",
+  "ton": 4,
+  "ton_grund": "Szenen mit Menschen und Konflikten tragen den Text, etwa Vespasian, Hampden, Hortensia und Didius Julianus; in den Abschnitten zu Vier Stufen und zum Geldgeber wird er erklärender.",
+  "ton_zitat": "Ein Herrscher, der jedes Jahr neu fragen musste, konnte nicht dauerhaft an seinen Geldgebern vorbei regieren.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Vater hielt ihm eine Münze aus der ersten Einnahme unter die Nase",
+    "grund": "Die Anekdote um Vespasian und den Urin macht die Steuer sofort konkret und leitet ohne Umweg in das Thema ein."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das war eine Erfindung mit Folgen.",
+      "problem": "Solche Ansagen mit Merkcharakter („Das war …“, „Das passt auffallend gut …“, „Die Steuer ist also nie nur eine Rechnung.“) kehren in vielen Absätzen wieder und klingen beim Vorlesen wie Wegweiser statt wie Erzählung."
+    }
+  ],
+  "urteil": "Lohnenswert, weil die Szenen tragen und die Fragestellung klar bleibt; die Schlussabschnitte werden mit wiederkehrenden Merksätzen etwas glatt.",
+  "datum": "2026-12-31",
+  "stand": "e637e2d8b9a1"
+}

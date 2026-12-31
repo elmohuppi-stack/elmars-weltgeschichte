@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/russland-peter-katharina-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg in der Werft ist szenisch, danach werden Jahreszahlen und Ereignisse kompakt aneinandergereiht; der Ton bleibt erklärend und wird zum Schluss wieder etwas erzählerischer.",
+  "ton_zitat": "Die Bauern zahlten die Kopfsteuer und gaben Söhne als Rekruten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein sehr großer junger Mann arbeitet mit der Axt und nennt sich Pjotr Michailow.",
+    "grund": "Die Werft-Szene bringt Neugier und Gewalt in einem Bild zusammen und weckt sofort die Frage des Artikels."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1649 schrieb ein Gesetzbuch die Leibeigenschaft ohne Frist fest",
+      "problem": "Im Kapitel „Gefesselt und gespalten“ folgen in wenigen Sätzen Jahreszahlen, Gesetz, Kirchenspaltung und Kosaken aufeinander. Man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "In derselben Zeit spaltete sich die Kirche, weil ein Patriarch Riten und Bücher änderte.",
+      "problem": "Das Gesetzbuch ist nicht benannt, und die Altgläubigen werden nicht erklärt. Ohne Vorwissen fehlt der Grund, warum die Verfolgung wichtig ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Antwort auf die Ausgangsfrage lautet deshalb: europäisch an der Spitze, mit Zwang von oben und auf Kosten von unten.",
+      "problem": "Die Schlussformel ist eine Merksatz-Konstruktion nach Lehrbuchart; die Frage wird wie in einer Aufgabenlösung abgehakt, statt aus der Geschichte selbst heraus beantwortet zu werden."
+    }
+  ],
+  "urteil": "Ein lesenswerter, dichter Kurztext mit starkem Einstieg, dessen mittlerer Teil zu viele Jahreszahlen in kurzer Folge und einige unerklärte Begriffe enthält.",
+  "datum": "2026-12-31",
+  "stand": "7352d9629d95"
+}

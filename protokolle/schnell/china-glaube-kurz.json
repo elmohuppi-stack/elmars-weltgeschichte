@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/china-glaube-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Anfang ist eine Szene mit dem Küchengott, danach herrscht erklärender Ton mit kurzen Zusammenhängen, der sich bis zum Schluss nicht wesentlich ändert.",
+  "ton_zitat": "Keine Kirche trat dem Kaiser entgegen, denn er war selbst oberster Priester.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Vor dem Frühlingsfest bekam der Küchengott vielerorts Honig auf den Mund.",
+    "grund": "Der Einstieg zeigt den Glauben an einer konkreten Handlung statt mit einer Definition."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "aus dem Bodhisattva Guanyin wurde eine gütige Frau",
+      "problem": "Der Begriff Bodhisattva wird nirgends erklärt; ohne Vorwissen bleibt offen, was damit gemeint ist."
+    }
+  ],
+  "urteil": "Ein kurzer, lebendig eröffneter Überblick, der neugierig macht; er lohnt sich, auch wenn einzelne Begriffe ohne Erklärung bleiben.",
+  "datum": "2026-12-31",
+  "stand": "5aac59538cd2"
+}

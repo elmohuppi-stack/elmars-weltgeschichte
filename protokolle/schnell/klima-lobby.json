@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/klima-lobby.md",
+  "ton": 3,
+  "ton_grund": "Der Text erklärt Zusammenhänge verständlich und hat im Treppenhaus-Anfang und bei der Kampagne in London einzelne Szenen; die Mitte und der Abschnitt über das Geld werden dagegen zu Bericht und Zahlenreihe, und die Schlussfolgerung bleibt Erklärung.",
+  "ton_zitat": "Die Koalition zerfiel, noch während sie gewann.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Weg führte nicht an den Parteien vorbei, sondern mitten durch sie hindurch.",
+    "grund": "Der Satz macht aus einer Kampagne einen Mechanismus, den man verstehen kann, statt einer Heldengeschichte, und er trägt den Abschnitt über London."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im Januar 2025 warfen Abgeordnete der Kommission vor, sie bezahle Organisationen dafür, das Parlament zu bearbeiten.",
+      "problem": "Der Absatz packt Zahlen, Jahre, Summen, einen Bericht und eine Arbeitsgruppe in wenige Sätze; beim Vorlesen muss man sich mehrere Daten gleichzeitig merken, und der Faden zur Frage nach den Verbänden wird dünn."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Aus der Nähe betrachtet fällt noch etwas auf.",
+      "problem": "Die Ansage steht vor fast jedem Abschnittsende; zusammen mit „Und noch etwas folgt daraus“ und „Die Antwort auf die Leitfrage lautet also:“ wirkt das wie ein wiederkehrendes Gerüst, das den Text vorhersehbar macht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen, ja: Der Text erklärt die Lobbywege mit Beispielen und Gegenbeispielen, der Absatz über das Geld und die dichten Zahlenketten verlangen allerdings Aufmerksamkeit.",
+  "datum": "2026-12-31",
+  "stand": "76c771ef207e"
+}

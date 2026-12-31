@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/venedig-republik-der-wenigen.md",
+  "ton": 4,
+  "ton_grund": "Der Text trägt sich über Szenen wie den Jungen mit den Kugeln, Boccono, Faliero, Cosimo und Foscari. Die Abschnitte „Was die Republik konnte“ und „Darüber lässt sich streiten“ rutschen stellenweise in Erklärung, bleiben aber an Menschen und Konflikten.",
+  "ton_zitat": "Die Herrschaft war nicht allmächtig, aber sie lief über Kanäle, die kaum jemand kontrollierte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Gefragt, ob er selbst einmal wählen dürfe, hätte ihn niemand.",
+    "grund": "Die Schlussszene nimmt den Jungen vom Anfang wieder auf und bringt die Leitfrage der Reihe auf einen Satz."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1527, als kaiserliche Truppen Rom plünderten und der Medici-Papst Clemens VII. gefangen war, jagte Florenz die Familie noch einmal fort.",
+      "problem": "Der Absatz zu Florenz nach 1502 reiht Wahl, Vertreibung, Rückkehr und Belagerung mit fünf Jahreszahlen und vier Personen aneinander. Die Rom-Plünderung steckt im Nebensatz, man muss zurücklesen, um den Faden zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Bemerkenswert ist, was das Verfahren nicht wollte.",
+      "problem": "Der Text kündigt Pointen gern an („Bemerkenswert ist“, „Das Merkwürdige daran ist“, „Aber man sollte den Preis mitdenken“). Das wirkt wie eine Lehrerstimme, die vorher sagt, was gleich wichtig ist, und nimmt dem Satz danach etwas Gewicht."
+    }
+  ],
+  "urteil": "Ja, lesenswert: eine klare Leitfrage, starke Szenen und ein sauber gebauter Bogen, getrübt nur durch die dichte Florenz-Chronik und einige Ansagen.",
+  "datum": "2026-12-31",
+  "stand": "f01af88ecda6"
+}

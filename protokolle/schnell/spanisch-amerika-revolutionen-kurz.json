@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/spanisch-amerika-revolutionen-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit Bolívar in Barranquilla, dann Erklärung mit Zusammenhängen und einzelnen Personen (Boves, Pétion, Piar); die Mitte und der Schluss werden stellenweise zur Ereignisreihung.",
+  "ton_zitat": "Ein königstreuer Spanier namens Boves sammelte in den Grasebenen ein Reiterheer aus Indigenen, Farbigen und ehemaligen Sklaven.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im November 1830 diktiert ein kranker Mann in Barranquilla einen Brief.",
+    "grund": "Der Einstieg verankert die Geschichte in einem Menschen und einem Moment, und die Frage nach den wenigen Mitbestimmenden wird im zweiten Absatz klar gestellt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Weiter südlich befreite San Martín Chile, rief in Lima die Unabhängigkeit aus und suchte für Peru einen Prinzen.",
+      "problem": "Der Absatz zu Piar und Bolívar reiht Kriegsschauplätze, Personen und Daten in einer Kette. Ohne Vorwissen verliert man bei San Martín, Lima und Ayacucho den Faden, und die Frage nach den wenigen Mitbestimmenden rückt aus dem Blick."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Danach siegte Bolívar über die Anden hinweg, Großkolumbien entstand.",
+      "problem": "Großkolumbien wird nirgends erklärt. Wer den Begriff nicht kennt, weiß nicht, welches Gebilde gemeint ist und wie groß es war."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Manches bleibt zu entdecken.",
+      "problem": "Der Schluss besteht aus einer Leerformel, gefolgt von einer Linkliste auf die lange Fassung. Das wirkt wie ein Werbeblock und nimmt dem Ende die eigene Pointe."
+    }
+  ],
+  "urteil": "Lohnt sich: ein kluger, gut erzählter Überblick mit starkem Einstieg und einer klaren Leitfrage; die Dichte im Mittelteil und ein unerklärter Begriff bremsen das Lesen.",
+  "datum": "2026-12-31",
+  "stand": "c8a402f8ff9e"
+}

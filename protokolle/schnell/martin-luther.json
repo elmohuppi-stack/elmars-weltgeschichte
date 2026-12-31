@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/martin-luther.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text von der Sterbeszene bis zum Thesenbrief, Pressen, Wartburg und Bauernkrieg; im Mittelteil zu Ablass und Leipzig wird er stellenweise dichter und sachlicher, der Schluss kehrt zur Eisleben-Szene zurück.",
+  "ton_zitat": "Luther hat das Wort Freiheit in Umlauf gebracht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Seine Größe und seine Härte kamen aus demselben Ja.",
+    "grund": "Der Schluss greift die Frage aus Eisleben wieder auf und verdichtet die Arbeitsthese des Artikels zu einem Satz, ohne eine Lehre für heute aufzudrängen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das ist kein Ausrutscher und keine Bemerkung bei Tisch, sondern ein durchkomponiertes Programm.",
+      "problem": "Solche Zuspitzungen mit Gegenüberstellung („kein X, sondern Y“) und kurze Urteilssätze wie „Entschuldigt ist sie damit nicht“ oder „Beides ist derselbe Mann“ stehen in den Deutungsabschnitten dicht hintereinander. Beim Vorlesen wirkt das gleichförmig und setzt die Deutung eher durch Tonfall als durch Belege durch."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine dichte, gut erzählte Lebensgeschichte mit klarer Leitfrage und sauberem Schluss; der Stil wird in den Deutungspassagen stellenweise zum Muster, sonst trägt der Text.",
+  "datum": "2026-12-31",
+  "stand": "c11316fa05cd"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/alltag/nachrichten.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit einer Szene im Juli 1789 und hält Erzählepisoden (Baum in Paris, Fladenbrote, Emser Depesche) in den Abschnitten durch, zwischen denen analytische Passagen mit Forschernamen stehen; der Ton ändert sich nicht grundlegend.",
+  "ton_zitat": "Sie beantworten eine Frage, auf die niemand eine verlässliche Antwort gibt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Nichts an der Meldung war frei erfunden. Gewirkt hat, was wegfiel.",
+    "grund": "Die Emser Depesche wird als Geschichte erzählt, und der Schluss bringt die Kernfrage des Textes auf einen Satz, ohne zu predigen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Gestritten wird also nicht darüber, ob die Furcht wirkte, sondern woraus sie bestand.",
+      "problem": "Das „nicht … sondern“-Muster kehrt in mehreren Abschnitten wieder, und fast jeder Abschnitt endet auf einem Merksatz. Das bremst den Erzählfluss, etwa wenn nach einer Szene wieder ein Fazit folgt."
+    },
+    {
+      "feld": "form",
+      "zitat": "Ein Hörspiel wird zum Beispiel für die Macht und den Mythos des Radios.",
+      "problem": "Die Stationszeile von 1938 ist ungelenk und unvollständig formuliert, sie passt nicht zum klaren Ton des Abschnitts Marsmenschen."
+    }
+  ],
+  "urteil": "Lesenswert und gut erzählt, mit Szenen, die tragen; die Schwächen sind Stilmuster und eine holprige Stationszeile.",
+  "datum": "2026-12-31",
+  "stand": "c41134e1a91f"
+}

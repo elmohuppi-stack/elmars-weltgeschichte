@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/soldaten/14-ukraine.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Szenen: Die Abschnitte über Ruslan, Tschornohus und Krywzow tragen, die Zahlen- und Gefangenenabschnitte in der Mitte werden trocken, und der Schluss kehrt zur Leitfrage zurück.",
+  "ton_zitat": "Das Hinten ist auch für Zivilisten verschwunden.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer eine Drohne steuert, sitzt oft einige Kilometer vom Ziel entfernt und sieht trotzdem in scharfem Bild, was er tut.",
+    "grund": "Die Ferne des Drohnenkriegs wird über ein konkretes Bild erklärt, bevor der Text die Folgen für das Töten entwickelt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Russland bis Ende 2025 rund 1,2 Millionen Tote, Verwundete und Vermisste verloren hatte",
+      "problem": "In den Abschnitten über Zahlen und Gefangene stehen Summen, Verlustgruppen und Jahresangaben dicht hintereinander. Ohne Vorwissen merkt man sich kaum, welche Zahl für wen gilt, und muss zurücklesen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer nur Pflicht oder nur Zwang sehen will, sieht die Hälfte.",
+      "problem": "Der Absatz endet mit einem Merksatz nach Muster. Ähnliche Sätze stehen am Ende mehrerer Absätze, etwa „Solche Zahlen zeigen keine Feigheit eines ganzen Volkes.“ Das belehrt den Leser und nimmt dem Text etwas von seiner Zurückhaltung."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich, weil Ruslan, Tschornohus und Krywzow den Text tragen und die Leitfrage bis zum Schluss beantwortet wird; die Zahlenabschnitte verlangen Aufmerksamkeit, und die Merksätze hängen am Ende vieler Absätze.",
+  "datum": "2026-12-31",
+  "stand": "06ac08950990"
+}

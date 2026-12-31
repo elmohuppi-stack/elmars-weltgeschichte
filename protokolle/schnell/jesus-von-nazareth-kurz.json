@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/jesus-von-nazareth-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein Ermittler-Einstieg mit Kreuzigungsszene trägt den Text; Menschen und Konflikte (Taufe, Tempel, Verhör) halten die Mitte, und das Schlussdrittel fragt weiter, statt nur zusammenzufassen.",
+  "ton_zitat": "Er sprach vom Reich Gottes, der Herrschaft, unter der endlich Gottes Wille geschieht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Was den ersten Christen peinlich sein musste, haben sie kaum erfunden.",
+    "grund": "Ein klarer Prüfstein für Quellen, den der Text sofort am Beispiel erklärt und dadurch die Leitfrage des Artikels greifbar macht."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Ein gekreuzigter Messias war ein Widerspruch in sich.",
+      "problem": "Messias, Passafest und die Zwölf werden nicht erklärt; wer das Judentum der Zeit nicht kennt, verliert hier den Faden, obwohl der Satz tragend ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Vier Bücher sind also nicht vier unabhängige Stimmen.",
+      "problem": "Merksatz am Absatzende, wie er sich in mehreren Absätzen wiederholt (etwa „Dabei hat er keine Zeile hinterlassen.“); das wirkt als Ansage statt als Gedanke, der aus dem Stoff folgt."
+    }
+  ],
+  "urteil": "Ein dichter, gut gebauter Einstieg in die Frage nach Jesus, der lesenswert ist; seine Schwäche sind einige unerklärte Begriffe und Merksätze am Absatzende.",
+  "datum": "2026-12-31",
+  "stand": "f9a3b8f44d94"
+}

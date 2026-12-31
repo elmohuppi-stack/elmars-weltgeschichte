@@ -1,8 +1,8 @@
 {
   "datei": "content/epochen/antike/indus-und-veda.md",
-  "ton": 4,
-  "ton_grund": "Menschen, Streitfragen und Alltagsszenen tragen den Text durchgehend; im Mittelteil wird die Erklärung dichter, der erzählende Ton bleibt aber erhalten.",
-  "ton_zitat": "Darin klagt ein Spieler, wie die Würfel ihn nicht loslassen.",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit der Ausgrabung von 1922 und der Abschnitt über den Würfelspieler erzählen mit Menschen und Szenen, die Mitte mit Herrschaft, Schrift und Genetik ist überwiegend Erklärung und Einordnung.",
+  "ton_zitat": "Solange die Texte schweigen, bleibt nur, die Häuser zu vergleichen, und dort sind die Unterschiede zwischen Arm und Reich zwar vorhanden, aber auffallend mäßig.",
   "dichte": "passend",
   "verstaendlichkeit": "gut",
   "stil": "teils",
@@ -11,17 +11,17 @@
   "aufbau": "gut",
   "form": "gut",
   "staerke": {
-    "zitat": "Die Menschen blieben, neue kamen hinzu, und beide prägten, was folgte.",
-    "grund": "Der Schluss nimmt den Anfang vom Bruch und der Mischung wieder auf und führt die Mitte mit dem Mohenjo-Daro-Bild zusammen."
+    "zitat": "Darin klagt ein Spieler, wie die Würfel ihn nicht loslassen.",
+    "grund": "Ein einzelner Mensch aus dem Veda macht den Ton der alten Hymnen auf einen Schlag greifbar und bricht die trockene Erklärung davor und danach."
   },
   "befunde": [
     {
       "feld": "stil",
-      "zitat": "Man sollte aus diesem Vers nicht zu viel schließen.",
-      "problem": "Wiederkehrende Mahnungen und Ansagen (Man sollte …, Wir wissen es nicht, Das macht die Sache so heikel) rahmen die Erklärungen ein wenig belehrend; einzelne Stellen wirken dadurch etwas gleichförmig."
+      "zitat": "Das macht die Sache so heikel.",
+      "problem": "Der Satz steht am Ende eines Absatzes als Merksatz, wie viele andere im Text (Beweisen lässt es sich selten; Das macht die Sache so heikel). Die Wiederholung dieses Musters bremst den Lesefluss und wirkt wie eine Ansage statt wie eine Einsicht."
     }
   ],
-  "urteil": "Ja, das Lesen lohnt sich: Die Fragen und die Menschen tragen den Text, die Schwäche liegt nur in einigen formelhaften Wendungen.",
-  "datum": "2026-12-28",
-  "stand": "ee8cb28bdb4b"
+  "urteil": "Lohnt sich das Lesen: ja, der Text führt klar durch eine schwierige Lage, und er bleibt bei Gesichertem, Vermutetem und Umstrittenem sauber getrennt; die Erzählung hält aber nur in den Szenen am Anfang und bei den Hymnen.",
+  "datum": "2026-12-31",
+  "stand": "8363273a791e"
 }

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/sauberkeit.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg, danach überwiegend Erklärung mit einzelnen Menschen wie dem Bader, al-Razi, Bazalgette und John Snow; der Ton bleibt im Verlauf ruhig erklärend.",
+  "ton_zitat": "Im Sommer 1858 stank die Themse so sehr, dass die Politik handeln musste.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Samstagabend in einer mittelalterlichen Stadt. Aus einem Haus steigt Dampf, drinnen sitzen Menschen im Wasser, reden, lachen, lassen sich die Haare schneiden.",
+    "grund": "Die Eröffnung holt den Leser mit einer konkreten Szene hinein und stellt das gängige Bild vom Mittelalter in Frage, bevor die Erklärung beginnt."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "Reiche sahen Arme als unrein, Städter die Bauern, Europäer oft Menschen in den Kolonien, Einheimische die Zugewanderten.",
+      "problem": "Der Schlussabschnitt stellt eine Reihe weitreichender Urteile ohne ein einziges Beispiel oder eine Quelle auf; an dieser Stelle wirkt die Deutung pauschal, obwohl die Prüfpunkte dieses Kapitel ausdrücklich als Hintergrundwissen kennzeichnen."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, anschaulicher Überblick, dessen letzter Abschnitt seine Deutung stärker belegen sollte.",
+  "datum": "2026-12-31",
+  "stand": "55d4c19da58e"
+}

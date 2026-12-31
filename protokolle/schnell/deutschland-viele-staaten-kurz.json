@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/deutschland-viele-staaten-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Bach vor dem Klavier in Potsdam ist szenisch, der Mittelteil über Reich, Aufklärung und Staaten wird dann überwiegend erklärt und erzählt nur stellenweise, der Schluss kehrt zur Frage zurück.",
+  "ton_zitat": "Aus dem Zweikampf wurde ein Gegensatz zwischen Berlin und Wien, der ein Jahrhundert lang die deutsche Politik bestimmte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein leibeigener Bauer in der Uckermark hätte vielleicht gesagt, keines der beiden Wörter passe.",
+    "grund": "Der Schluss stellt die Frage Flickenteppich oder Werkstatt gegen die Sicht derer, die darunter lebten, und gibt ihr so eine Wendung, die über das Urteil hinausgeht."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wer ein starkes, einheitliches Land als Ziel sieht, wird die alte Ordnung schwach finden.",
+      "problem": "Der Schlussabschnitt baut zwei Sätze mit „Wer … wird … Wer … findet“ parallel auf, und der Absatz danach beginnt wieder mit „Wer weiterlesen will“. Das wirkt als Formel in Serie, die Schluss und Verweis wie Ansage klingen lässt."
+    }
+  ],
+  "urteil": "Ein gut lesbarer und klar gegliederter Kurztext, der mit Bach beginnt, die Frage nach Flickenteppich oder Werkstatt sauber stellt und neugierig auf den langen Artikel macht; die Schlussformeln sind etwas glatt, und die Zeitangabe „nach tausend Jahren“ für das Reich sollte gegen den langen Artikel geprüft werden.",
+  "datum": "2026-12-31",
+  "stand": "28d12533d251"
+}

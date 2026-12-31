@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/wer-soll-herrschen-schluss.md",
+  "ton": 3,
+  "ton_grund": "Ein nachdenklicher Schlussessay: Er erklärt Zusammenhänge und kehrt aus den Fallbeispielen zur Frage zurück, bleibt aber über weite Strecken Argument statt Geschichte, mit wenigen Szenen am Anfang und am Ende.",
+  "ton_zitat": "Keine der Fragen genügt allein. Erst zusammen zeigen sie, wo eine Ordnung verwundbar ist.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sie waren nur in einer Lage, in der ihr Nein zählte.",
+    "grund": "Der Schluss der Fallbeispiele bringt die Reihe in einen klaren, nachvollziehbaren Gedanken, der sich ohne Vorwissen erschließt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Aufseher von Wirecard sahen Warnungen und verfolgten die Falschen.",
+      "problem": "Wirecard und Arginusae werden im Schlussteil als bekannt vorausgesetzt, ohne dass hier erklärt wird, worum es ging. Wer nur diesen Artikel liest, kann die Beispiele nicht einordnen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wie kommt jemand nach oben? Durch Wahl, Ernennung, Prüfung, Los oder Beziehungen, meist durch eine Mischung.",
+      "problem": "Der Abschnitt „Fünf Fragen, noch einmal“ reiht Frage-Antwort-Paare und parallele Sätze („Die Wahl gibt Kontrolle, belohnt aber Auftritt. Die Prüfung misst Wissen, aber nicht Urteil.“) in Serie; das Muster wird im Schluss zur Gewohnheit und bremst den Lesefluss."
+    }
+  ],
+  "urteil": "Lohnt sich als bescheidener Schlussessay mit klarer Frage und einem starken Schluss am Sokrates-Motiv; der Mittelteil ist dichter am Argument als an der Geschichte und lebt von den Verweisen auf die Reihe.",
+  "datum": "2026-12-31",
+  "stand": "d4ee7f2fc63b"
+}

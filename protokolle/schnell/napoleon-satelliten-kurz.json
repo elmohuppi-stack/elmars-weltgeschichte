@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-satelliten-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit der Szene in Mailand, erklärt in der Mitte die Herrschaft der Brüder mit konkreten Menschen und Konflikten und kehrt am Ende zur Frage von Freiheit und Rechnung zurück, ohne den Ton zu wechseln.",
+  "ton_zitat": "Ein Bauernsohn durfte nun fortziehen und ein Handwerk lernen, ohne den Herrn zu fragen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Bauernsohn durfte nun fortziehen und ein Handwerk lernen, ohne den Herrn zu fragen.",
+    "grund": "Eine konkrete Lebenssituation macht die Reform greifbar, bevor der Text sie einordnet."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Freiheit war hier ein Mittel der Macht.",
+      "problem": "Der Satz ist ein Merksatz am Ende des Absatzes, und solche Schlusssätze kehren im Text mehrfach wieder (etwa „Freiheit oder Rechnungen? Beides, und zwar aus derselben Hand.“). Beim Vorlesen wirkt das wie eine Lehre, die der Text schon vorweggenommen hat."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: Ja, der Text erzählt die Herrschaft der Brüder Napoleons als Abwägung zwischen Gesetzen und Steuern, die Schwäche sind nur die wiederkehrenden Merksätze.",
+  "datum": "2026-12-31",
+  "stand": "9074e5ecba53"
+}

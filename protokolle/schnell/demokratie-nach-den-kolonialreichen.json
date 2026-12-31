@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/demokratie-nach-den-kolonialreichen.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Shani, Ambedkar, Nkrumah und Indira Gandhi tragen den Text, Konflikte ziehen ihn weiter; im letzten Drittel wird er reflektierender, bleibt aber erzählend.",
+  "ton_zitat": "Ghulam Muhammad, ein früherer Beamter, löste die Versammlung kurzerhand auf.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Beamten legten die Listen an, während die Versammlung in Delhi noch darüber beriet, wie das Gesetz zur Staatsbürgerschaft lauten sollte.",
+    "grund": "Der Einstieg zeigt mit einer konkreten Szene und einem überraschenden Befund, dass die Wähler vor den Bürgern kamen, und stellt die Leitfrage daraus."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Sie fragte nicht, wer sich die Stimme verdient hatte. Sie fragte nur, wer da war.",
+      "problem": "Der Abschnitt-Schluss mit gegensätzlichen Kurzsätzen wiederholt sich über den Text (etwa bei Pakistan und beim Notstand). Das Muster wird nach einigen Wiederholungen zur Masche und nimmt den Schlüssen die Wirkung."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Am 7. Oktober 1958 setzte Präsident Iskander Mirza die Verfassung außer Kraft, löste die Parlamente auf, verbot die Parteien und verhängte das Kriegsrecht.",
+      "problem": "Der Pakistan-Abschnitt reiht Gouverneure, Richter, Präsidenten, Generäle und Daten in dichter Folge. Beim Vorlesen behält man kaum, wer wann wen abgelöst hat."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut erzählter Artikel mit starkem Einstieg und klarer Leitfrage; die Pakistan-Strecke ist dicht, und die Schlusssätze der Abschnitte wiederholen sich.",
+  "datum": "2026-12-31",
+  "stand": "8b913eb96fad"
+}

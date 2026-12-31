@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/klimaforschung-und-politik.md",
+  "ton": 3,
+  "ton_grund": "Überwiegend Erklärung mit Zusammenhängen und einzelnen Fallszenen wie dem Sitzungsprotokoll von 2022 und dem Fall Brown; zur Mitte und zum Ende hin bleibt die Lage sachlich, ohne dass sich der Ton merklich ändert.",
+  "ton_zitat": "Das Thermometer in der Antarktis fragt nicht nach dem Förderbescheid.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die berühmten Zusammenfassungen des Weltklimarats sind keine reinen Werke der Forschung.",
+    "grund": "Der Einstieg mit der Verhandlungsszene von 2022 führt zu einer klaren Leitfrage, und die Kapitel danach lösen sie an konkreten Fällen ein."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Fünf Forscher, nämlich Curry, John Christy, Steven Koonin, Ross McKitrick und Roy Spencer, legten im Juli einen Bericht",
+      "problem": "Der Abschnitt über die Kritiker reiht viele Namen, Gremien und Jahreszahlen in einem Atemzug aneinander; man muss zurücklesen, um zu behalten, wer wem widersprochen hat."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Frage ist also nicht, ob Widerspruch möglich ist.",
+      "problem": "Gleichförmige Ansagen und Gegenüberstellungen („Die Frage ist …“, „Das ist keine Fälschung, aber eine Auswahl“) wiederholen sich in fast jedem Abschnitt und machen den Ton zunehmend formelhaft."
+    }
+  ],
+  "urteil": "Lesenswert, weil die Leitfrage mit konkreten, belegten Fällen durchgespielt wird; die Namenshäufung im Kritikerabschnitt und die wiederkehrenden Gegenüberstellungen bremsen das Lesen.",
+  "datum": "2026-12-31",
+  "stand": "c7be2ac8c7e8"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/macht/06-britanniens-abstieg.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit erzählerischem Einstieg: Der Abschnitt mit dem Stempel und die Szenen aus Sheffield und dem Chemiker-Studium tragen, der Mittelteil mit Zahlenreihen und Forscherstreit bleibt aber über weite Strecken erklärend.",
+  "ton_zitat": "Die Verteidiger der Unternehmer haben jedoch nachgerechnet.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer auf seinen Lohn sah, merkte wenig. Wer auf die Welttabellen sah, erschrak.",
+    "grund": "Die Gegenüberstellung bringt das Kernproblem des Textes auf zwei kurze Sätze: Wohlstand im eigenen Alltag und Macht im Vergleich gehen auseinander."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1896 waren es noch 29 Prozent beim Roheisen und gut 22 beim Stahl, und die USA bauten ihre Schienen längst selbst.",
+      "problem": "Im Produktivitäts- und Stahlteil folgen Prozentzahlen, Jahre und Verfahren dicht hintereinander. Man muss zurücklesen, um Roheisen, Stahl und Anteil auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ob die Wahl klug war, ist schwer zu sagen.",
+      "problem": "Fragen und Ob-Sätze kehren in fast jedem Abschnitt wieder („War das ein Versagen?“, „War es klug“, „Ob das stimmt“). Das Muster wirkt wie eine Gesprächsroutine und nimmt dem Text Tempo."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "1913 liefen auf britischen Werften knapp 1,9 Millionen Bruttoregistertonnen Handelsschiffe vom Stapel",
+      "problem": "Der Fachbegriff Bruttoregistertonnen wird nicht erklärt, ebenso wenig der Reallohn im Abschnitt über den Lebensstandard. Ein Leser ohne Vorwissen stolpert an diesen Stellen."
+    }
+  ],
+  "urteil": "Ja, der Artikel lohnt sich: Die Frage wird klar gestellt und offen beantwortet, und der Mittelteil mit den Zahlen verlangt Aufmerksamkeit, die sich aber auszahlt.",
+  "datum": "2026-12-31",
+  "stand": "f8b04f7edb43"
+}

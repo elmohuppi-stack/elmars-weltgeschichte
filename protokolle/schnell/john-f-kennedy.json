@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/john-f-kennedy.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text vom Telefonat in Hyannis Port bis zum Dallas-Kapitel, die Fakten kommen dort, wo die Geschichte sie braucht; in den Länder-Passagen wird er kurz sachlicher, bleibt aber auf Niveau 4.",
+  "ton_zitat": "Wie tief die Enttäuschung saß, erlebte Robert Kennedy Ende Mai in New York.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Camelot ist nicht gelogen. Es ist ausgewählt.",
+    "grund": "Der Artikel stellt seine Leitfrage an den Anfang, beantwortet sie am Ende und trägt das Bild vom Mythos bis dahin durch, ohne sich zu verheddern."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Statt Truppen zu schicken, ließ er in Genf verhandeln, und im Juli 1962 wurde Laos für neutral erklärt.",
+      "problem": "Der Abschnitt „Friedenskorps, Mond und stille Kriege“ reiht Länder, Jahreszahlen und Programme in kurzer Folge aneinander (Kongo, Laos, Mond, Guayana, Wirtschaft). Man muss zurücklesen, um den roten Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist der Preis, den in diesem Haus jemand für das Bild der makellosen Familie zahlte.",
+      "problem": "Viele Absätze enden mit einem Merksatz, der die Pointe wiederholt („Das ist der Preis“, „Das war neu“, „Das macht das Bild so haltbar“). Beim Vorlesen wirkt das bald wie ein Muster."
+    }
+  ],
+  "urteil": "Ja, ein dichter, gut erzählter Text über Mythos und Mensch; die Länder-Passagen und die wiederkehrenden Merksätze verlangen etwas Geduld.",
+  "datum": "2026-12-31",
+  "stand": "27753eda350e"
+}

@@ -1,0 +1,47 @@
+{
+  "datei": "content/querschnitt/buddhismus-im-westen.md",
+  "ton": 4,
+  "ton_grund": "Menschen aus Wiesbaden, Galle, Chicago und Hannover tragen die Abschnitte, und die Sachkapitel zu Zahlen und Recht bleiben erzählend; der Ton ändert sich kaum, nur die Dichte schwankt.",
+  "ton_zitat": "Ein Musiker aus Wiesbaden dagegen blieb dem Buddhismus sein Leben lang treu.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Sie brauchen keinen Gelehrten, der ihnen die Lehre erklärt.",
+    "grund": "Der Gegensatz zwischen Gelehrten-Buddhismus und Gemeinde-Buddhismus trägt den Anfang und, am Ende wieder aufgenommen, den ganzen Text."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Schon 1999 stritt die Deutsche Buddhistische Union öffentlich über seine Äußerungen zum Islam und zur Politik, sein Auftreten und seine Beziehungen zu Frauen.",
+      "problem": "Der Absatz über Nydahl drängt in einem Stück Streit, Jahreszahlen und Vorwürfe zusammen; man muss zurücklesen, wer wann was gesagt hat."
+    },
+    {
+      "feld": "form",
+      "zitat": "Im April 1837 trafen in Paris Handschriften ein",
+      "problem": "Die Metadaten geben als Zeitraum 1850 bis heute an (von, zeit), der Text beginnt aber 1837 und die erste Station liegt in diesem Jahr; Kopf und Text passen nicht zusammen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Zum Neujahrsfest Tết und zum Ahnenfest Ullambana füllt sich das Haus.",
+      "problem": "Ullambana wird nirgends erklärt, und Tết nur als Neujahrsfest; ohne Vorwissen bleibt offen, was das Ahnenfest begeht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ist das noch Buddhismus? Kabat-Zinn selbst lehnt das Etikett ab.",
+      "problem": "Gleiche Fragen als Gliederung (Was waren das für Menschen? Was bringt das? Was folgt daraus?) und viele Merksätze am Absatzende wiederholen sich; das Muster fällt nach der Hälfte des Textes auf."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Im Teil über das buddhistische Leben blieb eine Frage offen.",
+      "problem": "Das Kapitel über das Totenbuch wirkt angehängt: Es beantwortet eine Frage aus einem anderen Artikel und steht nach dem Streit um Lehrer, bevor die Zahlen und der Schluss kommen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, die Erzählung trägt, aber die dichten Passagen zu den Lehrern und die angehängten Kapitel brauchen Nachschärfung.",
+  "datum": "2026-12-31",
+  "stand": "dea00074d8c6"
+}

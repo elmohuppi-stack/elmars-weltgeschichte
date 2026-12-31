@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/vor-und-fruehgeschichte/afrika-anfaenge-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt szenisch am Grab in Gobero, wird dann überwiegend erklärend mit Zusammenhängen und einzelnen Bildern und endet in der Deutung, ohne sich im Verlauf zur Erzählung zu wandeln.",
+  "ton_zitat": "Die Tsetsefliege tötete Rinder, deshalb gab es vielerorts weder Pflugochsen noch Lasttiere.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Vorrat auf Beinen war in einem Land mit launischem Wetter oft klüger als ein Feld, das nicht mitgehen kann.",
+    "grund": "Ein knapper, konkreter Satz erklärt die Viehhaltung über ein Bild, das man behält."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Auch die Frau von Gobero gehörte zu denen, die zurückgekehrt waren, nachdem der See schon einmal ausgetrocknet war.",
+      "problem": "Der Schluss macht aus dem Grab in Gobero eine Geschichte von Rückkehr und Austrocknen, die der Text vorher nicht belegt und die im Ton des Wissens steht. Verdacht: nicht belegt, bitte gegenprüfen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das war kein Heereszug. Familien legten ein Tal weiter eine Lichtung an, ihre Enkel wieder eines weiter.",
+      "problem": "Die Formel „kein X, sondern Y“ und Merksätze am Ende mehrerer Absätze wie „Techniken wandern auch ohne ihre Erfinder.“ oder „Jede dieser Spuren hat Lücken.“ fallen auf und glätten den Ton."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut gegliederter Überblick mit klarer Frage am Anfang und Antwort am Ende; der Gobero-Schluss sollte vor einer Veröffentlichung gegengeprüft werden.",
+  "datum": "2026-12-31",
+  "stand": "a659381a08b4"
+}

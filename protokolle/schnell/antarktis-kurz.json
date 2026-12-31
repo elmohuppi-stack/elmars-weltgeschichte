@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/antarktis-kurz.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Eisfelder und ein Wettlauf tragen den Text; im Abschnitt „Was sie suchten“ wird er mehr erklärend, bleibt aber erzählerisch.",
+  "ton_zitat": "Die Männer bekamen Skorbut, eine Mangelkrankheit, die den Körper und die Stimmung zerfrisst.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Scott hatte am Pol nur Leere gesehen. Die Steine auf seinem Schlitten erzählten derweil von Wäldern.",
+    "grund": "Ein starkes Schlussbild, das den Wettlauf in eine stille Pointe über Glück und Zufall übersetzt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Erfahrung und Essen entscheiden über Leben und Tod.",
+      "problem": "Der Merksatz am Ende des Absatzes wiederholt, was der Abschnitt schon gezeigt hat, und klingt nach Lehrbuch statt nach Erzählung."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Geschichte ist spannend und klar erzählt, und die Deutung des Wettlaufs überzeugt; nur die Merksätze sind etwas zu glatt.",
+  "datum": "2026-12-31",
+  "stand": "add1fb56c306"
+}

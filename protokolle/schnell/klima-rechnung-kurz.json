@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/klima-rechnung-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärender Ton, der Zusammenhänge sauber entwickelt; Menschen kommen kaum vor, Spannung entsteht nur aus der Streitfrage und bleibt über den ganzen Text gleich.",
+  "ton_zitat": "Die Kostenstudien klingen, als sprächen sie von verschiedenen Ländern.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Die Befürworter haben recht, dass jeder Zickzack Investitionen entwertet.",
+    "grund": "Die Wertung wird als eigene Stimme gekennzeichnet und gibt beiden Seiten recht, ehe sie begründet, warum der Vorsprung allein mit dem Klima nicht zu rechtfertigen ist."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Das Gesetz verlangt für dieses Jahr aber Klimaneutralität, also netto null.",
+      "problem": "Der Satz verlangt Klimaneutralität für „dieses Jahr“, gemeint ist aber das Zieljahr 2045. „Dieses Jahr“ liest sich wie 2026 und passt nicht zum Titel; die Zeitangabe muss ausdrücklich auf 2045 zeigen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die einen folgern daraus, man müsse schneller unabhängig werden.",
+      "problem": "Die Gegenüberstellung „Die einen … Die anderen“ taucht im Artikel zweimal auf, zuerst hier bei der Energiepolitik, später bei Befürwortern und Kritikern. So gebaut wirkt sie wie ein Muster und nimmt dem Text etwas Eigenes."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Brennstoffe werden billiger, Zertifikate werden frei, Fabriken ziehen um.",
+      "problem": "„Zertifikate“ ist nie erklärt. Ohne Vorwissen bleibt offen, dass es um CO2-Berechtigungen geht, und damit ein Glied der Argumentation."
+    },
+    {
+      "feld": "form",
+      "zitat": "in einer riskanteren Variante bei rund 5.",
+      "problem": "Die Zahl hat keine Einheit. Ob Milliarden Euro im Jahr gemeint sind, muss der Leser aus dem Satz davor erschließen."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text gibt einen klaren Überblick mit einer eigenen, begründeten Wertung; die Schwächen sind eine unklare Zeitangabe, ein verschliffener Fachbegriff und eine Zahl ohne Einheit.",
+  "datum": "2026-12-31",
+  "stand": "6e65a9703df3"
+}

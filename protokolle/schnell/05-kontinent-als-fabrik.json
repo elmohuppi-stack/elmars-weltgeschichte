@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/macht/05-kontinent-als-fabrik.md",
+  "ton": 3,
+  "ton_grund": "Der Artikel beginnt mit einer Szene am Fließband und wechselt danach in Erklärung; in der Mitte kehren Szenen wieder (Homestead, Triangle-Brand), das letzte Drittel ist wieder überwiegend Einordnung.",
+  "ton_zitat": "Der siebzigjährige J. P. Morgan übernahm die Rolle, ließ junge Fachleute die Bücher prüfen und holte das Geld zusammen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Oktober 1913 stand in Fords Werk in Highland Park bei Detroit ein neues Gerät auf dem Hallenboden: eine Seilwinde.",
+    "grund": "Eine konkrete Szene öffnet den Text, und die Frage nach dem Widerspruch zwischen Industrie und kleinem Heer ergibt sich daraus."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "amerikanische Händler bezahlten oft mit Wechseln auf London",
+      "problem": "Der Begriff Wechsel wird nicht erklärt; wer kein Finanzvorwissen hat, verliert an dieser Stelle den Faden der Kreditbeziehungen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Vorher muss die Reihe noch nach dem bisherigen Ersten sehen.",
+      "problem": "Der Satz ist umständlich und verweist unklar auf einen früheren Teil der Reihe; besser: die Reihe muss zuerst auf den ersten Teil zurückblicken."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Durchgesetzt wird ein Anspruch erst, wenn jemand bereit ist, für ihn etwas zu riskieren.",
+      "problem": "Merksätze am Ende mehrerer Abschnitte (hier und „Befehlen kann sie ihnen damit nicht“) wiederholen die Einsicht, die der Absatz schon gezeigt hat, und nehmen dem Schluss etwas von seiner Wirkung."
+    }
+  ],
+  "urteil": "Ein lesenswerter Text mit klarer Leitfrage und starkem Einstieg, dessen Mitte mit Zahlen dicht ist und dessen Sprache an einigen Stellen Merksätze und unerklärte Fachbegriffe hat.",
+  "datum": "2026-12-31",
+  "stand": "8384a76313dd"
+}

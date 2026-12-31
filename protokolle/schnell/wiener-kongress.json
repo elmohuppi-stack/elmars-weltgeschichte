@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/wiener-kongress.md",
+  "ton": 3,
+  "ton_grund": "Die Eröffnung in der Nacht und der Zug Napoleons nach Laffrey erzählen mit Spannung, die Mitte um Polen, Sachsen und die Landkarte ist dagegen Erklärung; der Ton hält sich über den ganzen Verlauf auf dieser Lage.",
+  "ton_zitat": "Die Entscheidungen fielen in einem sehr kleinen Kreis.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Niemand schoss, und die Soldaten liefen zu ihm über.",
+    "grund": "Der Zug Napoleons nach Laffrey ist eine dichte, anschauliche Szene mit einer klaren Pointe, und sie zeigt, warum die Mächte in Wien so unsicher sind."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die alte Republik Venedig, die Napoleon 1797 beseitigt hatte, wurde nicht wiederhergestellt.",
+      "problem": "Der Abschnitt „Der Rest der Landkarte“ reiht Niederlande, Österreich, Venedig, Genua, Kirchenstaat, Neapel und Schweiz in drei Absätzen mit vielen Namen und Jahreszahlen aneinander. Man muss stellenweise zurücklesen, und die Szene aus dem Anfang ist hier nicht mehr zu spüren."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Und der Kongress? Er lief weiter.",
+      "problem": "Die Fragen „Und Frankreich?“ und „Und der Kongress?“ stehen als Übergänge in Serie, dazu Merksätze wie „Das kleine Wort machte den Unterschied.“ am Ende von Absätzen. Die Muster fallen auf, sind aber nicht so häufig, dass sie den Text prägen."
+    }
+  ],
+  "urteil": "Lohnt sich, weil Wien und Napoleons Rückkehr spannend erzählt sind und die Deutung am Ende klar ausfällt; die dichte Landkarten-Mitte liest sich dagegen mühsam.",
+  "datum": "2026-12-31",
+  "stand": "59696f91e701"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/wissen-in-indien-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit Severus Sebokht und den Ausflügen zu Aryabhata und Cowasjee, sonst überwiegend erklärende Ereignisfolge, die im Verlauf nicht dichter wird.",
+  "ton_zitat": "Das Wissen ging vom Lehrer zum Schüler, in knappen Merksprüchen, die man erklärt bekommen musste.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Sterne schienen zu wandern wie Bäume am Ufer vom fahrenden Boot aus.",
+    "grund": "Ein anschauliches Bild, das eine schwierige Einsicht in einem Satz begreiflich macht."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "weil das System besser war als jedes andere",
+      "problem": "Pauschalurteil ohne Beleg im Text: Der Satz erklärt die Verbreitung zur Überlegenheit, und die Ursache bleibt offen."
+    }
+  ],
+  "urteil": "Ein dichter, klarer Kurztext über die indische Null und das Zahlensystem, der neugierig auf den langen Artikel macht; lesenswert, nur die Schlussdeutung ist zu glatt.",
+  "datum": "2026-12-31",
+  "stand": "e2028d229710"
+}

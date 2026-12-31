@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/habsburg/07-prinz-eugen-kurz.md",
+  "ton": 4,
+  "ton_grund": "Eine Szene am Anfang (die eingeschlossene Stadt, der abwesende Kaiser) und ein Mensch im Zentrum, der Eugen, tragen den Text; der Ton bleibt über alle Kapitel erzählend und wird zum Schluss nicht trocken.",
+  "ton_zitat": "Der Staat verspricht, später zu zahlen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Feldherr starb hochgeehrt und reich, der Lieferant hinterließ einen Konkurs.",
+    "grund": "Ein knapper Vergleich am Ende des Mittelteils bündelt die Frage des Artikels, wer belohnt wurde und wer bezahlte, ohne sie auszusprechen."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "nach Meinung mancher Forscher lässt der alternde Feldherr sie erstarren",
+      "problem": "Die Behauptung wird Forschern zugeschrieben, die niemand nennt. Ohne Namen kann der Leser sie weder prüfen noch einordnen. Der Artikel nennt an anderer Stelle Michael Hochedlinger namentlich; so müsste es auch hier sein."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "lässt er sich von Ständen und fremden Mächten bestätigen",
+      "problem": "„Stände“ wird nirgends erklärt. Ohne Vorwissen bleibt unklar, wer diese Gruppen sind und warum ihre Zustimmung nötig war."
+    }
+  ],
+  "urteil": "Ein lebendig erzählter Artikel mit starkem Einstieg und klarer Frage, der sich gut lesen lässt; die Gedanken werden in der Mitte dichter, und die beiden Stellen zu Forschern und zu den Ständen sollten nachgebessert werden.",
+  "datum": "2026-12-31",
+  "stand": "240f2efd4fbe"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/amerika-erbe-kurz.md",
+  "ton": 3,
+  "ton_grund": "Sachlicher Erklärton mit einem bildhaften Einstieg, der danach kaum wieder aufgenommen wird; der Ton bleibt über den ganzen Text gleich.",
+  "ton_zitat": "Die Seuchen gingen vor allem in eine Richtung.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Manche Forscher sagen, ohne sein Land wäre Englands Industrie später gekommen.",
+    "grund": "Der Streit um Amerikas Anteil am europäischen Aufstieg wird offen und mit beiden Positionen dargestellt, ohne Pauschalurteil."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Aus Afrika kamen Glaubensformen wie Candomblé und Vodou.",
+      "problem": "Candomblé und Vodou werden nicht erklärt und der Satz nennt keinen Zusammenhang; ohne Vorwissen bleibt offen, was damit gemeint ist. Ähnlich bei Quechua, Guaraní und Aymara."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Auf der anderen Seite reitet ein Mann über die Prärie, auf einem Pferd, das es dort lange nicht mehr gegeben hatte.",
+      "problem": "Der Einstiegsbild-Reiter kommt im Text nicht wieder vor. Die Eröffnungsfrage „Was hat dieses eine Jahr in Bewegung gesetzt?“ wird im Schlusskapitel nur allgemein beantwortet, und der Schluss fasst bloß zusammen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das eine lässt sich nicht ohne das andere erzählen.",
+      "problem": "Merksatz am Ende des Schlusskapitels, der nur das Gesagte wiederholt; die Wirkung ist eher Formel als Erkenntnis."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, ausgewogener Überblick, der an einigen Stellen Begriffe ohne Erklärung lässt und seinen Einstieg nicht einlöst.",
+  "datum": "2026-12-31",
+  "stand": "9c4ea941a352"
+}

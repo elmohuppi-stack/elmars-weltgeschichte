@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/tod/08-suizid-antike-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein Sterbebett als Einstieg, dann Menschen und Konflikte: Lucretia, Cato, der Befehl an Seneca; die Mitte wird sachlicher und erklärender, bleibt aber durch die Einzelschicksale getragen.",
+  "ton_zitat": "Rom machte daraus ein Muster weiblicher Ehre.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Die Antike kannte also beides, den begründeten Tod der Helden und ein Leiden, das niemand zur Haltung erklären würde.",
+    "grund": "Der Text stellt zwei Formen des Todeswunsches nebeneinander und lässt die Spannung zwischen ihnen stehen, ohne sie vorschnell aufzulösen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Aretaios von Kappadokien beschrieb Schwermütige, die klagten, sie wollten sterben.",
+      "problem": "Aretaios wird nicht als antiker Arzt vorgestellt, und die Stoiker tauchen ohne Erklärung auf; ohne Vorwissen bleibt offen, wer sie waren und warum ihre Haltung zählt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Berühmt wurde nur das erste.",
+      "problem": "Kurze Merksätze am Ende mehrerer Absätze („Frei urteilten vor allem jene, die schrieben.“, „Berühmt wurde nur das erste.“) wirken wie eine Pointe nach Schema und nehmen dem Schluss der Abschnitte etwas Eigenes."
+    },
+    {
+      "feld": "form",
+      "zitat": "hebt den Zeigefinger, um ihn trauern seine Freunde",
+      "problem": "Die Bildbeschreibung im Alt-Text ist grammatisch kaputt; es fehlt ein Wort wie „während“ zwischen den Halbsätzen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein gut erzählter Text mit klaren Fakten, dessen Verständlichkeit an zwei Stellen und dessen Alt-Text noch einmal nachgeschliffen werden sollten.",
+  "datum": "2026-12-31",
+  "stand": "2376142495fd"
+}

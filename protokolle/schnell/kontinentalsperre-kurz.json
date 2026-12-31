@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/kontinentalsperre-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene mit Leichenwagen und Zöllnern, danach überwiegt die Erklärung von Zusammenhängen, und zum Schluss kehrt die Erzählung mit dem Zucker im Wagen zurück.",
+  "ton_zitat": "Der Schwede Eli Heckscher sah in der Sperre im Kern einen teuren Fehlschlag, weil sie sich gar nicht durchsetzen ließ.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Zwischen Hamburg und Altona rollen auffällig viele Leichenwagen.",
+    "grund": "Ein konkretes Bild am Anfang zieht den Leser hinein und trägt die Frage, die der Text danach beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Kann man eine Insel aushungern, ohne sich selbst zu treffen?",
+      "problem": "Rhetorische Fragen stehen an mehreren Gliederungspunkten, teils fast wortgleich wiederholt, und wirken dadurch wie ein Muster statt wie ein gezielter Zug."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen, weil der Text mit einer Szene beginnt, konkret bleibt und mit dem Zucker im Leichenwagen einen starken Schluss hat; die Mitte ist sachlicher, aber gut verständlich.",
+  "datum": "2026-12-31",
+  "stand": "a78174ff4502"
+}

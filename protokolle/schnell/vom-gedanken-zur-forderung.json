@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/vom-gedanken-zur-forderung.md",
+  "ton": 4,
+  "ton_grund": "Szenische Einstiege in Putney, im Kaffeehaus, auf der Kanzel, bei Wilkes und beim Brotaufstand tragen Menschen und Konflikte; der Mittelteil zu Montesquieu und Rousseau wird erklärender, der Schluss mit der Historikerdebatte bleibt aber am Faden und kehrt nach Putney zurück.",
+  "ton_zitat": "Ein Demokrat in unserem Sinn war er trotzdem nicht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ich denke wirklich, der Ärmste in England hat ein Leben zu leben wie der Größte",
+    "grund": "Das Putney-Zitat setzt die Leitfrage des ganzen Längsschnitts; der Schluss „Zurück zu Putney“ greift es wieder auf und misst den Weg zwischen 1647 und 1789 daran."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Eine Menge ist eben noch kein Programm.",
+      "problem": "Viele Absätze enden mit einem Merksatz („Mehr als eine Wahrscheinlichkeit ist das nicht.“, „Der Zweifel darf für viele Bewegungen dieser Zeit gelten.“), und die Frage-Antwort-Form kehrt oft wieder („Wer stand da auf der Straße?“, „Wer fehlte?“, „Und Wilkes selbst?“). Vorgelesen klingt das im Wilkes- und im Deutungsteil gleichförmig und zerhackt den Fluss."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Im Verlauf der Debatten zeigten sich mehrere der sogenannten Leveller bereit, Dienstboten und Almosenempfänger auszuschließen.",
+      "problem": "Die Leveller werden nie erklärt; ohne Vorwissen bleibt offen, wer sie waren und was sie wollten. Ähnlich bei der „Bill of Rights“, die im Wilkes-Abschnitt ohne Erläuterung als Name einer Gesellschaft auftaucht. Ein Halbsatz zur Einordnung würde hier genügen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine gut erzählte Ideengeschichte mit echten Schauplätzen und klarem Faden von Putney bis Versailles; was stört, sind die wiederkehrenden Merksätze und Fragen sowie zwei unerklärte Begriffe.",
+  "datum": "2026-12-31",
+  "stand": "604ce6a88f9b"
+}

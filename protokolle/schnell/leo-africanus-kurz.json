@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/leo-africanus-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit einer Szene in der Engelsburg und trägt Leben und Konflikt bis zur Taufe; in „Die Spur im Wasser“ wird er kurz berichtender, bleibt aber insgesamt eine Erzählung mit Substanz.",
+  "ton_zitat": "Fern von den Bibliotheken in Fès und Kairo holte er Städte, Abgaben, Ernten und Kleidertrachten vor allem aus dem Kopf.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wäre er heil zu Hause angekommen, wäre er wohl einer von vielen gelehrten Diplomaten geblieben, die heute niemand kennt.",
+    "grund": "Ein knapper Wendepunkt: Die Seeräuberei macht aus einem Diplomaten den Mann, von dem man spricht, und der Satz erklärt das ohne Pathos."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Heimat suchte er jedenfalls nicht dort, wo er gerade saß.",
+      "problem": "Der Schluss reiht Merksätze in Serie (Vogel, Element, Heimat) und endet auf einer Pointe, die über dem Text schwebt. Das wirkt wie ein Muster, das Gewicht vortäuscht, und kostet am Ende Schärfe."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Weiterlesen: Wie versteckt man sein Gold, wenn die Begleiter mitten im Schneesturm verdächtig werden?",
+      "problem": "Die Verweisliste nach dem Schluss unterbricht die Nachwirkung der Erzählung und wirkt wie eine Werbeanzeige am Ende. Der Verweis ist ein Mittel der Reihe, hier stört seine Stellung."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine gut erzählte Lebensskizze mit klarer Frage nach der Identität, die im Schlussteil etwas zu sehr an ihrer eigenen Pointe hängt.",
+  "datum": "2026-12-31",
+  "stand": "e8a9cdfbadf5"
+}

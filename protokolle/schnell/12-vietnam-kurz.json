@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/soldaten/12-vietnam-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Auftakt ist szenisch mit Offizier und Notizbuch, die Kapitel über Einberufung und Pfad tragen Menschen und Konflikte; im Kapitel „Allein nach Hause“ und im Schluss wird der Ton sachlicher und lehrhafter.",
+  "ton_zitat": "Gestern Dschungel, morgen die Küche der Eltern, dazwischen niemand, mit dem man reden konnte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sein Dolmetscher rät ihm, es nicht ins Feuer zu werfen, es habe schon genug Feuer in sich.",
+    "grund": "Eine konkrete Szene mit Gegenstand und Figur eröffnet den Text und stellt die Leitfrage, ohne sie zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wer ein Datum hat, hält viel aus, aber er hält es für sich aus.",
+      "problem": "Die Gegenüberstellung als Merksatz am Ende eines Kapitels wiederholt sich im Schluss (Gegner, Heft, Wut); das wirkt wie eine Formel, die den Gedanken vorher schon gesagt hat."
+    }
+  ],
+  "urteil": "Lesenswert, weil die Gegenüberstellung von festem Datum und offenem Ende den Text trägt; die Schlusskapitel sind etwas aphoristischer als der Rest.",
+  "datum": "2026-12-31",
+  "stand": "b37635984ee8"
+}

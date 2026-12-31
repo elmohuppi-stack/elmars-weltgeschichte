@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/co2-weltpolitik-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg erzählt eine Szene aus Washington, danach überwiegen Zusammenhänge, Daten und Verträge; zum Schluss bleibt der Ton sachlich-erklärend.",
+  "ton_zitat": "Trotzdem trat der Vertrag 2005 in Kraft.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Washington, 23. Juni 1988, drückende Hitze.",
+    "grund": "Ein konkreter Einstieg mit Ort, Datum und Stimmung zieht sofort hinein und stellt die Leitfrage, wie aus Messwerten Politik wurde."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wer also hat die Klimapolitik groß gemacht?",
+      "problem": "Die Frage steht als Merksatz vor dem Fazit und wirkt wie eine Formel, die im Schlussteil mehrfach auftaucht; sie fällt eher auf als sie trägt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Artikel erzählt die Geschichte klar und mit Fragen, die beantwortet werden; schwächer wirken nur die Formeln am Ende.",
+  "datum": "2026-12-31",
+  "stand": "d0359e4a48ee"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/ursprung-der-sprache-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit Szenen (Herodots Kinder, die Schule in Managua) und wird in der Mitte zur Erklärung von Streitfragen; am Ende überwiegt das Argumentieren.",
+  "ton_zitat": "Sie verneint, sie vermutet, sie lügt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Auf dem Hof und im Bus aber redeten ihre Hände.",
+    "grund": "Die Schule in Managua trägt den Text mit konkreten Bildern, Zahlen und einer Beobachtung, die man sich merkt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "nachdem die Forscher Gleichklang ausgefiltert hatten",
+      "problem": "Gleichklang bleibt unerklärt; ohne Vorwissen ist unklar, ob Wörter gleich klingen oder gleich viel bedeuten. Eine Halbsatz-Erklärung würde genügen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ob es am Anfang so war wie in Managua, kann niemand beweisen.",
+      "problem": "Die Formel „Ob … kann niemand“ und die kurzen Merksätze am Absatzende („Bewiesen ist das nicht.“, „Ob es je geschah, weiß niemand.“) kehren mehrfach wieder und wirken wie ein wiederkehrendes Muster statt wie frische Wendung."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Anfang und die Schule in Managua tragen den Text, und die Mitte bleibt verständlich bis auf den unerklärten Begriff Gleichklang.",
+  "datum": "2026-12-31",
+  "stand": "41d5348e64fe"
+}

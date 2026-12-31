@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/mahlzeiten-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit szenischen Einstiegen (Bauer, Gießkanne 1890, Bruegel-Bild), die Mitte bleibt sachlich entwickelt; Spannung entsteht kaum, der Ton ändert sich im Verlauf nicht wesentlich.",
+  "ton_zitat": "Wie man sich bei Tisch benimmt, ist auch eine Frage der Herkunft.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "In Chemnitz bekamen Fabrikarbeiter um 1890 ihren Frühstückskaffee aus einer blechernen Gießkanne eingeschenkt",
+    "grund": "Ein konkretes Bild aus dem Arbeitsalltag holt die Lebensrealität in den Text und macht die Zeitlinie anschaulich."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Dreimal am Tag zu essen ist eine Gewohnheit aus Arbeit, Licht, Geld und Glauben.",
+      "problem": "Der Schlusssatz des Abschnitts fasst die Aussage noch einmal als Merksatz zusammen; solche Merksätze am Absatzende wiederholen sich im Text und wirken belehrend."
+    }
+  ],
+  "urteil": "Lohnt sich: ein gut verständlicher, anschaulicher Kurztext mit klarem Faden und bedachter Deutung, dessen Erzählstimme nur gelegentlich in Lehrbuch-Muster rutscht.",
+  "datum": "2026-12-31",
+  "stand": "478accb12141"
+}

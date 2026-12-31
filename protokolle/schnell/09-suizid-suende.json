@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/tod/09-suizid-suende.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit der Familie im Dorf ist szenisch, die Mitte und der Schluss sind erklärend und ordnen Recht, Kirche und Volksglauben ein; einzelne Szenen wie der Mönch oder die Witwe tragen den Text nur kurz.",
+  "ton_zitat": "In manchen Gegenden durfte die Leiche das Haus nicht durch die Tür verlassen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eines Morgens ist der Vater tot, durch eigene Hand.",
+    "grund": "Der Einstieg holt die Leser mit einer Familie in die Geschichte, und die Folgen für die Hinterbliebenen werden schon hier sichtbar."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Ächtung, die abschrecken sollte, hatte damit eine tödliche Nebenwirkung.",
+      "problem": "Mehrere Absätze enden mit einem Merksatz, der die Pointe noch einmal erklärt, etwa auch „Für die Angehörigen war das kein Formfehler.“ Das wirkt belehrend und nimmt dem Text etwas von seiner Wucht."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Hinter diesen Handlungen stand auch Furcht.",
+      "problem": "Der Abschnitt „Gerüchte, Gespenster, Aberglaube“ wiederholt den Gedanken der Furcht vor dem Toten und die Orte an Kreuzwegen aus „Die Strafe am Leichnam“. Der Abschnitt könnte mit dem Vorherigen zusammengeführt oder gekürzt werden."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text zeigt, wen die Ächtung wirklich traf, und hält die Fakten im Griff; die Wiederholungen in der Mitte und die Merksätze bremsen ihn leicht.",
+  "datum": "2026-12-31",
+  "stand": "ad1c49b628b1"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/ende-der-sowjetunion-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene an Weihnachten 1991, danach überwiegt die Erklärung der Ursachen; im Abschnitt 1989 wird es wieder lebendig, und der Schluss bleibt sachlich.",
+  "ton_zitat": "Er ließ wählen, und Parteibosse fielen durch.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Dann wird über dem Kreml die rote Fahne eingeholt. Keine Menge, keine Schüsse.",
+    "grund": "Der Anfang setzt mit einem konkreten Bild ein und stellt die Frage, wie eine Weltmacht so leise verschwinden konnte; die Frage wird im Text aufgegriffen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "freie Wahlen in Polen, die offene Grenze in Ungarn, Massen in Leipzig, die Mauer in Berlin, Revolution in Prag, Kämpfe in Rumänien",
+      "problem": "Der Abschnitt 1989 reiht sechs Schauplätze in einem einzigen Satz aneinander. Das ist eindrücklich, aber man muss die Liste beim Lesen einmal genau mitverfolgen, um die Reihenfolge der Ereignisse zu behalten."
+    }
+  ],
+  "urteil": "Ein kurzer, klar gegliederter Text mit einem guten Einstieg und einer offenen Frage, der sich gut lesen und vorlesen lässt; er lohnt sich, und die lange Fassung führt tiefer.",
+  "datum": "2026-12-31",
+  "stand": "37cbc3088e3a"
+}

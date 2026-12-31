@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/energiewende-gesetz-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein Erklärstück, das Beschlüsse in Reihenfolge und Zusammenhang entwickelt; Menschen bleiben meist Namen, nur der Einstieg und ein paar Sätze haben Spannung, und der Ton bleibt über den Verlauf gleich.",
+  "ton_zitat": "Was danach kommt, ist eine lange Reihe einzelner Beschlüsse.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer also hat die Zahl durchgesetzt? Keine Partei allein und keine Stiftung allein.",
+    "grund": "Die Frage aus dem Einstieg wird am Ende ausdrücklich beantwortet, und der Schluss fasst nicht nur zusammen, sondern wägt ab."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Kurz vor dem Urteil hatten Forschungsinstitute im Auftrag von Denkfabriken einen Weg bis 2045 durchgerechnet.",
+      "problem": "Verdacht: Die im Quellenverzeichnis genannte Agora-Pressemitteilung ist vom 26. April 2021 und damit nach dem Urteil vom 24. März 2021. Zeitangabe oder Quelle prüfen, sonst wirkt die Kausalkette im Abschnitt über das Urteil unstimmig."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Lehre daraus: Ein Alarm aus der Forschung kann binnen weniger Jahre zu harten Vorschriften werden.",
+      "problem": "Merksatz nach einem Absatz mit Jahreszahlen; eine Muster-Lehre, die der Text an mehreren Stellen ähnlich setzt. Wirkt belehrend, obwohl die Fakten schon für sich sprechen."
+    }
+  ],
+  "urteil": "Lesenswert und klar gebaut, mit einer Frage, die bis zum Schluss trägt; die Zeitangabe um das Urteil von 2021 muss aber gegen die Quelle geprüft werden.",
+  "datum": "2026-12-31",
+  "stand": "64c50ab162bb"
+}

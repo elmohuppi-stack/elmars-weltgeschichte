@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/domestizierung-zucht-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit Bakewells Gästen und den Böcken trägt szenisch, die Mitte mit Darwin, Mendel, Mais und Weizen wird sachlicher, und der Schluss kehrt zur Frage nach dem Zusammenleben zurück.",
+  "ton_zitat": "Ein Tier konnte nun wertvoll sein, weil sein Name an der richtigen Stelle stand.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Bakewell dagegen wusste vorher, welches Tier er haben wollte.",
+    "grund": "Ein konkreter Mensch und ein klarer Gegensatz führen in das Thema, und die Frage des Artikels entsteht aus der Szene."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Was also wird aus dem Zusammenleben, wenn man es konstruiert?",
+      "problem": "Die Frage steht zweimal fast gleich da, einmal im Einstieg und einmal im Schluss der Mitte, und „Neu war“ und „Neu ist“ rahmen den Text wie Merksätze. Das wirkt wie ein wiederkehrendes Muster und schwächt die Wirkung der Schlussfrage."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein dichter, gut lesbarer Kurztext mit einer klaren Gegenüberstellung von Gewinn und Kosten, dessen Wiederholungen im Stil leicht zu glätten wären.",
+  "datum": "2026-12-31",
+  "stand": "a63e8d644a8d"
+}

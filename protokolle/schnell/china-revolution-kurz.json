@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/china-revolution-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene vom 1. Oktober 1949, danach erklärt der Text in Bericht-Abschnitten Zusammenhänge; die Mitte wird dichter und trockener, und das Ende wird wieder etwas wertend.",
+  "ton_zitat": "Nach 1945 siegten die Kommunisten: Sie gewannen die Bauern, ihre Gegner litten an Inflation und Korruption.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Unten jubeln Hunderttausende, die fast nur Krieg kennen.",
+    "grund": "Der Einstieg mit der Ausrufung der Volksrepublik führt in einem Satz in Bild, Zeit und Widerspruch des Umbruchs."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die Qing reformierten zu spät. 1911 genügte ein Aufstand in Wuchang, und die Monarchie fiel.",
+      "problem": "Der Abschnitt zum Kaiserreich drängt Krieg, Reformversagen, Aufstand und Ende der Dynastie in wenige Sätze; man muss zurücklesen, um die Abfolge zu behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "1934 zogen die Kommunisten auf den Langen Marsch.",
+      "problem": "Der Lange Marsch, der Große Sprung und die Kulturrevolution werden nicht erklärt; ohne Vorwissen bleibt unklar, was die Begriffe bedeuten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Zerfall, fremde Kriege, eine Ideologie, die Feinde schuf, und Macht ohne Gegengewicht: So lässt sich die Gewalt erklären, entschuldigt ist sie nicht.",
+      "problem": "Die Merkformel am Ende des Abschnitts fasst zusammen, was schon erzählt wurde, und klingt wie eine Lehre; der Text wird dadurch vorhersehbar."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text bietet einen klaren Überblick mit einem starken Einstieg; die Mitte ist dicht und die unerklärten Begriffe stören beim Vorlesen.",
+  "datum": "2026-12-31",
+  "stand": "dbf46adb3428"
+}

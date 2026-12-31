@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/britische-denker-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Zusammenhängen, getragen von einzelnen Szenen (Carolina 1669, Hobbes' Titelbild, Cugoano in London); in der Mitte wird die Aufklärung stellenweise zur Reihe von Namen und Thesen, am Schluss kehrt die Erzählung mit der Frage „Freiheit für wen?“ zurück.",
+  "ton_zitat": "Gleich danach nahm Mill ganze Völker aus, die er für unreif hielt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wenige Zeilen weiter steht, dass jeder freie Mann absolute Gewalt über seine schwarzen Sklaven haben soll.",
+    "grund": "Der Einstieg stellt Glaubensfreiheit und Sklavenhalterrecht unmittelbar nebeneinander und macht so die Leitfrage des Artikels in einer Szene greifbar."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Der Ire William Thompson und Anna Wheeler widersprachen 1825 seinem Weggefährten James Mill",
+      "problem": "Der Abschnitt „Aufklärung und Umsturz“ führt in wenigen Absätzen zehn Namen ein (Hume, Smith, Cugoano, Burke, Paine, Wollstonecraft, Bentham, Thompson, Wheeler, Mill). Ohne Vorwissen verliert man bei dieser Dichte leicht, wer gegen wen argumentiert, und die einzelnen Stimmen verschwimmen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Grenze hat sich verschoben, aber nie von selbst.",
+      "problem": "Der Schlusssatz ist ein Merksatz, der die Pointe des Artikels fertig formuliert, nachdem der Text schon mit Fragen (Aber wen meinten sie damit? Und wer durfte mitreden?) und Pointen (Hier antwortete einer von ihnen.) gearbeitet hat. Das wirkt routiniert und nimmt dem Leser den eigenen Schluss."
+    }
+  ],
+  "urteil": "Lohnt sich: ein kluger, gut erzählter Einstieg in die Frage, wessen Freiheit gemeint war; die Mitte ist durch viele Namen in kurzer Folge gedrängt und der Schluss etwas zu fertig.",
+  "datum": "2026-12-31",
+  "stand": "d362b3d96719"
+}

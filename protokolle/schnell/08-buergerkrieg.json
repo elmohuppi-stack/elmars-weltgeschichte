@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/soldaten/08-buergerkrieg.md",
+  "ton": 4,
+  "ton_grund": "Menschen und Schicksale tragen den Text vom Werber bis zum Schluss mit Gooding; die Lagerschilderungen sind dichter an Zahlen, bleiben aber erzählerisch und ändern den Ton nicht.",
+  "ton_zitat": "Watkins schießt, bis sein Gewehr so heiß ist, dass das Pulver zu früh zündet, und er sich die Waffe eines Toten nimmt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Toten werden mit Haken aus umgebogenen Bajonetten in lange Gräben gezogen.",
+    "grund": "Das Grauen wird in einem nüchternen, konkreten Bild gezeigt, ohne Kommentar; der Leser sieht es selbst."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Angst dürfte dieselbe gewesen sein wie die, die Bourgognes Kameraden auf der Straße nach Smolensk kannten",
+      "problem": "Bourgogne wird nirgends vorgestellt. Der Schlusspassage fehlt damit der Bezugspunkt, und ein Leser ohne Vorwissen bleibt bei einem unbekannten Namen hängen."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Wakeman stand im April 1864 in Louisiana unter Feuer.",
+      "problem": "Verdacht auf Chronologiebruch: Zuvor heißt es, Wakeman sei zehn Wochen nach ihrem ersten Gefecht gestorben, danach ist sie noch im April 1864 im Gefecht. Die Angaben passen so nicht zusammen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Reihe prüft dabei eine Vermutung: Die Angst ist alt.",
+      "problem": "Ansage des Aufbaus, die der Text nicht braucht. Der Satz erklärt die Form, statt sie zu zeigen, und wird am Schluss mit „Was bleibt von der Vermutung vom Anfang?“ noch einmal wiederholt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Aus privatem Trost wurde ein Dokument für ein Amt.",
+      "problem": "Merksatz am Ende eines Absatzes, wie er im Text mehrfach vorkommt. Der Gedanke trägt, wirkt aber wie eine Formel, die jeden Abschnitt abschließt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein starker Längsschnitt mit Menschen, die man im Gedächtnis behält; zu verbessern sind der unerklärte Name Bourgogne und die Chronologie um Wakeman.",
+  "datum": "2026-12-31",
+  "stand": "0072308251f2"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/macht/12-chip-und-werkbank.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit Szenen (Shekou, Ideal X, Brand in Zhili, Radio vor dem Kapitol) und wird danach zur Erklärung mit Zusammenhängen; die Bilanz am Ende bleibt nüchtern-reflektierend.",
+  "ton_zitat": "Damit war freilich noch nicht gesagt, wo gefertigt wurde.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Werkbank war in Asien, die Kasse nicht.",
+    "grund": "Die Südkorea-Krise verdichtet die Leitfrage der Reihe in einen Satz, der nach Erklärung und Gegenbeweis klingt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Das war schon in Bretton Woods so, bei Suez, beim Chip.",
+      "problem": "Bretton Woods und Suez werden nirgends erklärt. In der Bilanz stehen sie als Stichworte, mit denen ein Leser ohne Vorwissen nichts anfangen kann."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Bemerkenswert an diesem Weg ist, was er nicht tat.",
+      "problem": "Eine Ansage, die den folgenden Satz nur ankündigt. Solche Wendungen und Merksätze am Absatzende (etwa Er zeigt, was in der Statistik des Aufschwungs nicht vorkommt.) häufen sich und geben dem Text einen leicht belehrenden Ton."
+    }
+  ],
+  "urteil": "Lohnt sich: eine klare, gut erzählte Analyse mit konkreten Beispielen, deren Schluss vorsichtig bleibt; die unerklärten Stichworte in der Bilanz und einige Merksätze bremsen nur an wenigen Stellen.",
+  "datum": "2026-12-31",
+  "stand": "f771dc8fb1b2"
+}

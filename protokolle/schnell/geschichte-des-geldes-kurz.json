@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/geschichte-des-geldes-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg ist szenisch mit dem Brot von 1923, danach wechseln Erzählung und sachliche Erklärung, und der Schluss greift die Gerste wieder auf.",
+  "ton_zitat": "verschenkte er so viel Gold, dass dessen Wert Chronisten zufolge noch Jahre später gedrückt war",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Gedruckt waren sie tadellos. Was fehlte, war der Glaube, dass morgen noch jemand etwas dafür hergibt.",
+    "grund": "Der Einstieg stellt eine konkrete Szene und eine Frage, die der Text dann beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der spanische Achterpeso war nun von Sevilla bis Manila bekannt",
+      "problem": "Der Achterpeso wird nicht erklärt. Wer keine Münzkunde hat, weiß nicht, was für eine Münze das ist, und der Satz bleibt im Vagen."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, anschaulicher Kurztext, der neugierig auf den langen Artikel macht; nur der unerklärte Achterpeso bremst leicht.",
+  "datum": "2026-12-31",
+  "stand": "6a17d7436dd4"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/was-diesmal-anders-ist-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit der Ever Given ist szenisch, danach überwiegt die Erklärung in Absätzen, die je einen Gedanken entwickeln; der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Entscheidend ist, ob Fehler bemerkt werden dürfen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein römischer Bauer konnte weiterpflügen, wenn das Reich zerfiel.",
+    "grund": "Ein konkretes Bild aus der Vergangenheit macht den Unterschied zu heute greifbar, bevor der Text ihn begründet."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Dafür gibt es kein historisches Beispiel.",
+      "problem": "Der Satz steht als Merksatz am Ende eines Absatzes; solche Schlusssätze wiederholen sich im Text und wirken eher nach Formel als nach Beobachtung."
+    }
+  ],
+  "urteil": "Ein knapper, klar gegliederter Überblick mit einer eigenen Antwort, der sich gut lesen lässt; als Kurzfassung erzählt er jedoch wenig und bleibt nah am Essay.",
+  "datum": "2026-12-31",
+  "stand": "34eb11966a73"
+}

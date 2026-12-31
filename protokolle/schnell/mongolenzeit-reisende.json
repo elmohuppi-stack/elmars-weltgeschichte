@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/mittelalter/mongolenzeit-reisende.md",
+  "ton": 4,
+  "ton_grund": "Menschen und Konflikte tragen den Text vom Ritt Carpinis bis zum Brunnen Rubruks; in der Mitte kippt er bei der Straße des Fernhandels und bei der Echtheitsfrage zu Erklärung, bleibt aber eine Erzählung.",
+  "ton_zitat": "Wer als Europäer weit ins Mongolenreich kam, traf dort andere Europäer, die nicht freiwillig da waren.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Pariser hatte also für den Enkel Dschingis Khans einen Trinkbrunnen gebaut.",
+    "grund": "Der silberne Baum in Karakorum ist ein konkretes Bild, an dem sich die Begegnung zweier Welten festmacht, und der Satz zieht daraus die Pointe, ohne sie auszuschreiben."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Anfang der 1260er Jahre gerieten zwei Brüder aus Venedig, Niccolò und Maffeo Polo",
+      "problem": "Nach dem Kapitel über die Fernhandelsstraße, das bis in die 1340er Jahre reicht, springt der Text zurück in die 1260er. Die Chronologie wird dadurch für den Leser unruhig, obwohl die einzelnen Kapitel stark sind."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Verbindung, für die Sauma geworben hatte, hatte keine Zukunft.",
+      "problem": "Der Merksatz schließt das Kapitel ab, und ähnliche Schlusssätze stehen am Ende vieler Abschnitte (etwa „Den Großkhan gab es längst nicht mehr“). Das Muster wiederholt sich und nimmt dem Ende etwas Wirkung."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Für den Frankenteil benutzte er unter anderem die lateinische Chronik eines Dominikaners, Martin von Troppau.",
+      "problem": "Der Absatz über Rashid al-Din, den Katalanischen Atlas, Kolumbus und Sevilla bringt in kurzer Folge fünf Personen, Werke und Orte. Die Reihe lässt sich nur schwer behalten, weil der Faden zwischen den Namen dünn bleibt."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich, weil die Begegnungen von Rubruk und Sauma als Menschen erzählt sind; der Mittelteil über Handel und Echtheit verlangt mehr Aufmerksamkeit.",
+  "datum": "2026-12-31",
+  "stand": "4e39f089e6c0"
+}

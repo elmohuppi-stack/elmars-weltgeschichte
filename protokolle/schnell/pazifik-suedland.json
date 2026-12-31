@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/pazifik-suedland.md",
+  "ton": 4,
+  "ton_grund": "Szenen wie der Anfang am Eis und die Figuren Mendaña, Barreto, Tupaia und Cook tragen den Text; die Kapitel über Karten, Kompanie und Venusmessung sind eher erklärend, insgesamt bleibt es eine Erzählung mit Substanz.",
+  "ton_zitat": "Doch zwischen „dort gewesen sein“ und „den Ort bestimmen können“ lag im 16. Jahrhundert eine Kluft.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 30. Januar 1774 steht James Cook an Deck der „Resolution“ und kann nicht weiter.",
+    "grund": "Der Anfang setzt eine Szene vor eine Leitfrage, die der Artikel am Ende einlöst; die Spannung trägt bis zum Schluss."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Dort empfing sie ein Anführer namens Malope und half zunächst mit Nahrung.",
+      "problem": "Im Kapitel über die Gouverneurin häufen sich Namen, Schiffe, Zahlen und Todesfälle in kurzer Folge; man muss zurücklesen, um Lagermeister, Brüder und Steuermann auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Er hatte etwas bewiesen, indem er nichts fand. Das ist schwerer, als es klingt.",
+      "problem": "Merksätze am Ende von Kapiteln häufen sich (etwa auch „Wissen war Besitz. Das ließ Irrtümer länger leben.“); das wirkt nach einem Muster und nimmt dem Schluss etwas von seiner Kraft."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Zweihundert Jahre lang kam kein Europäer mehr dorthin",
+      "problem": "Verdacht: Der Satz steht neben der Fahrt von 1595, die Mendaña bis Santa Cruz führte, also in die Salomonen-Region. Die Aussage braucht eine Präzisierung, wohin genau nicht mehr gefahren wurde."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, eine stark erzählte Einleitung und ein Schluss, der die Leitfrage einlöst; in der Mitte ballen sich Namen und Zahlen, und einige Merksätze wirken wie Muster.",
+  "datum": "2026-12-31",
+  "stand": "e0476cd46059"
+}

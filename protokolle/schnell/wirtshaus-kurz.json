@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/alltag/wirtshaus-kurz.md",
+  "ton": 2,
+  "ton_grund": "Die Mitte liest sich wie ein Lexikon: Epoche auf Epoche, Jahreszahl auf Jahreszahl, Menschen kommen kaum vor; die Eröffnungsszene wird nicht fortgeführt.",
+  "ton_zitat": "Bier ist sehr alt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Obrigkeiten misstrauten den Räumen, in denen getrunken und geredet wurde.",
+    "grund": "Ein klarer Gedanke, der die Kurzfassung auf ein Thema zuspitzt: Wirtshäuser als Orte, die Macht beunruhigen."
+  },
+  "befunde": [
+    {
+      "feld": "ton",
+      "zitat": "Bier ist sehr alt.",
+      "problem": "Die Mitte reiht Orte und Daten aneinander (Zweistromland, Hammurapi, Anatolien, China). Der Text erzählt nicht, er berichtet, und der Leser bekommt keine Figur, an der er hängen bleibt."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Venedig soll 1647 eines bekommen haben, Oxford 1650, London 1652, Wien 1685.",
+      "problem": "Vier Städte und Jahreszahlen in einem Satz; man muss zurücklesen, um den Faden zu behalten, und die Zahlen behält kaum jemand."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Der Fremde bringt Neues von der Straße, und vielleicht lauscht einer, der darüber berichten soll.",
+      "problem": "Die Eröffnung stellt eine Figur und eine Spannung in den Raum, die danach nicht wieder aufgenommen wird. Der Schluss mit der Frage zu den Dorfwirtshäusern knüpft nur lose daran an."
+    }
+  ],
+  "urteil": "Ein sauber geordneter, gut verständlicher Überblick, der aber trocken bleibt; er lohnt das Lesen vor allem als Einstieg in die lange Fassung.",
+  "datum": "2026-12-31",
+  "stand": "c417fd5883e6"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/wohnen-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit dem Schlafgänger im Berliner Bett ist szenisch, danach wechselt der Text in erklärende Abschnitte über Haustypen und Räume, die Spannung bleibt aber durch die Frage nach dem Weg zum eigenen Zimmer erhalten.",
+  "ton_zitat": "Im späten Mittelalter breitete sich dieser Raum weiter aus.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Häuser wackelten und brannten, und Augustus begrenzte ihre Höhe.",
+    "grund": "Konkrete Bilder aus dem römischen Mietshaus machen die Ausgangsfrage nach Wohnung und Miete anschaulich, bevor der Text in die Breite geht."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Selbst Fortschritt hat eine Rechnung.",
+      "problem": "Merksatz am Ende des Absatzes, wie er sich in der Kurzfassung mehrfach findet; er stellt das Urteil vor die Belege und wirkt wie eine Ansage. Die Wirkung ist eher Belehrung als Erzählung."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut gegliederter Kurztext, der mit der Berliner Szene beginnt und mit der Frage nach dem Preis des Zimmers schließt; er bleibt durch die eingestreuten Merksätze etwas glatter, als er sein müsste.",
+  "datum": "2026-12-31",
+  "stand": "fa1187b60384"
+}

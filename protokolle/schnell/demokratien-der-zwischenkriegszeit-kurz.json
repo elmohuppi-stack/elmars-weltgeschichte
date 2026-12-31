@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/demokratien-der-zwischenkriegszeit-kurz.md",
+  "ton": 4,
+  "ton_grund": "Szenische Anfänge in Rom und Mäntsälä und ein starkes Ende tragen den Text; die Mitte wird mit Ländern und Daten dichter und berichtender, bleibt aber an Menschen wie Dollfuß und Masaryk hängen.",
+  "ton_zitat": "Der erfahrene Ministerpräsident Giolitti nahm sie trotzdem auf seine Wahlliste.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der eine öffnete die Tür, der andere schloss sie, aber keiner stand allein.",
+    "grund": "Die Schlussformel verdichtet die Frage des Titels zu einem Bild, das die Antwort des Artikels trägt, ohne sie zu verflachen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Polen marschierte 1926 Marschall Piłsudski mit Regimentern auf Warschau.",
+      "problem": "Im Abschnitt „Nicht nur die Krise“ und in den Ländersätzen folgen neun Länder mit je Datum und Name aufeinander; die Krise als Erklärung verliert sich, weil man sich die Stationen kaum merken kann."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Ein Verbot der neuen Bewegung Konrad Henleins unterblieb allerdings.",
+      "problem": "Henleins Bewegung wird weder als sudetendeutsche Partei benannt noch erklärt, wofür sie steht; ohne Vorwissen bleibt offen, wer gemeint ist und warum das Verbot wichtig wäre."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wo die Demokratie lange geübt war, hielt sie auch schwere Krisen aus.",
+      "problem": "Der Schluss stapelt Merksätze („keiner stand allein“, „eine Antwort in einem Satz gibt es nicht“), und die Formel wirkt wie ein Fazit, das schon vorher festgestellt wurde."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Britannien, Schweden, die Tschechoslowakei und Finnland behielten sie.",
+      "problem": "Die Einleitung sagt, die Tschechoslowakei habe ihre Ordnung behalten, der Text später lässt sie 1938 unter Hitlers Druck zerbrechen; Belgien fehlt in der Aufzählung ganz."
+    }
+  ],
+  "urteil": "Ein Artikel mit starkem Einstieg und Schluss, der beim Vorlesen trägt; die Mitte verlangt viel Behalten und die Tschechoslowakei-Angabe muss korrigiert werden.",
+  "datum": "2026-12-31",
+  "stand": "eef4118fab8b"
+}

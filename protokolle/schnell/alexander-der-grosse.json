@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/alexander-der-grosse.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text vom Fluss Hyphasis bis Babylon, und die Fakten kommen dort, wo die Geschichte sie braucht; die Abschnitte Die Männer um den König und Abrechnung werden stellenweise berichthafter und reihen Namen und Zahlen aneinander.",
+  "ton_zitat": "Ein Herrscher, der den Männern nichts mehr zu verteilen hatte, war in Gefahr.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Frage, die man sich an diesem Fluss stellen muss, ist älter als jede Schlachtenkarte.",
+    "grund": "Die Leitfrage wird am Hyphasis gestellt und im letzten Kapitel wieder aufgenommen, so dass der lange Zug einen Bogen hat, den man verfolgen will."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Mehr als zehntausend Makedonen ließen ihre Verbindungen mit einheimischen Frauen eintragen und erhielten Geschenke.",
+      "problem": "Im Kapitel Abrechnung folgen in kurzer Zeit Hinrichtungen, Susa, Opis, Gefährtenehen und der Lamische Krieg aufeinander; Namen und Zahlen kommen dicht, und an mehreren Stellen muss man zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Es war ein Angriff auf die Herrschaft selbst.",
+      "problem": "Viele Abschnitte enden mit einer kurzen Pointe als Merksatz, etwa auch bei Dem Stärksten oder Persepolis; wiederholt, bremst das den Lesefluss und wirkt gesetzt."
+    }
+  ],
+  "urteil": "Lesenswert, weil der Text eine Erzählung mit Substanz ist und seine Quellenlage ehrlich benennt; die Abrechnung ist dichter als der Rest.",
+  "datum": "2026-12-31",
+  "stand": "2ba9b994aae6"
+}

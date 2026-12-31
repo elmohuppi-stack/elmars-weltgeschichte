@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/republik-indien-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene mit Wahlurnen und Elefanten, danach wird überwiegend erklärt und berichtet; die Spannung kommt nur punktuell zurück.",
+  "ton_zitat": "Statt allen Hindi aufzuzwingen, schnitt man die Bundesstaaten weitgehend nach Sprachen zu.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Winter 1951. Beamte schleppen Wahlurnen in entlegene Dörfer, auf Booten und Elefanten.",
+    "grund": "Der Einstieg holt den Leser mit einer konkreten Szene in den Text, und die Frage danach trägt bis zum Ende."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Zuvor hatte das Land über fünfhundert Fürstenstaaten eingegliedert, Millionen Flüchtlinge aufgenommen und mit den Nachbarn mehrere Kriege geführt",
+      "problem": "Ein Satz bündelt drei große Vorgänge mit Zahlen und ohne Pause; beim Lesen behält man kaum etwas davon, und die Grüne Revolution und die Kongressherrschaft folgen gleich danach in derselben Dichte."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "nach den langen Jahren der Kongressherrschaft",
+      "problem": "Die Kongresspartei wird nirgends vorgestellt; ein Leser ohne Vorwissen weiß nicht, wer hier regierte und warum das für die Wende zu regionalen Parteien wichtig ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Diese Wette ist noch offen.",
+      "problem": "Das Bild der Wette trägt Kapitelüberschrift und Schluss, und jeder Abschnitt endet auf einen Merksatz; das wirkt wie eine Formel, die den Text gegen Ende etwas glättet."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Die Demokratie hielt, weil das Land zu vielfältig für eine einzige Herrschaft ist",
+      "problem": "Eine Ursache wird als gesichert ausgesprochen, obwohl es eine Deutung ist; sichere Fakten und vermutete Gründe sind hier nicht getrennt."
+    }
+  ],
+  "urteil": "Lesenswert, weil der Einstieg packt und die Frage nach der Demokratie bis zum Schluss offen bleibt; der Geschichtsteil ist dicht und die Wette-Formel wird gegen Ende etwas zu oft bemüht.",
+  "datum": "2026-12-31",
+  "stand": "e54da513d2e1"
+}

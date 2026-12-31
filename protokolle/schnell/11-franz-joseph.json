@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/habsburg/11-franz-joseph.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit einer Szene in Buda und setzt später immer wieder szenisch an (Arad, Solferino, Twain im Saal), dazwischen aber viel Erklärung von Verträgen, Parteien und Wahlrechten; dieser Wechsel bleibt bis zum Schluss gleich.",
+  "ton_zitat": "Wie das enden kann, zeigt ein Sonntag im Oktober 1907.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Bemerkenswert ist vor allem, wer sie ihm aufsetzt.",
+    "grund": "Ein konkreter Moment, der den Ausgleich in einem Bild zeigt: der frühere Verurteilte krönt den Kaiser mit."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Wie kommt ein Herrscher von den Galgen von Arad zu diesem Hügel?",
+      "problem": "Die Frage aus der Krönungsszene wird nicht wieder aufgegriffen. Der Rahmen schließt nicht, der Text endet mit Sarajevo statt mit Buda, und der Leser muss die Antwort selbst aus den Kapiteln zusammensuchen."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Im Mai 1867 schreibt er Deák einen offenen Brief, der als »Kassandra-Brief« in die Geschichte eingeht.",
+      "problem": "Im Kapitel über den Ausgleich und die Tschechen folgen Namen, Daten und Gesetze eng aufeinander, Kossuth, Deák, Andrássy, Hohenwart und das Wahlrecht. Man muss an mehreren Stellen zurücklesen, wer wann auf welcher Seite stand."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Am 18. Februar 1853 entgeht der Kaiser nur knapp dem Tod.",
+      "problem": "Der Absatz nennt zuerst das Konkordat von 1855 und springt dann zurück ins Jahr 1853 zum Attentat. Die Reihenfolge stört den Zug der Zeit, weil das Attentat vor das Konkordat gehört."
+    }
+  ],
+  "urteil": "Ein gut erzählter, lesenswerter Artikel mit starken Szenen; die Schwächen liegen im offen gelassenen Rahmen am Ende und in einer dichten Mitte mit vielen Namen.",
+  "datum": "2026-12-31",
+  "stand": "8ad83c62ff19"
+}

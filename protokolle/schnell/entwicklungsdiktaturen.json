@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/entwicklungsdiktaturen.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text (Lee im Fernsehstudio, der Schneider am Friedensmarkt, Mobutu in Gbadolite); die Mitte bleibt erzählend und wird vor allem im Abschnitt zu den Wirtschaftsdeutungen argumentativer, ohne den Faden zu verlieren.",
+  "ton_zitat": "Wer „wegen“ sagt, verweist auf die langen Atemzüge.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Rechnung hat zwei Seiten, und keine hebt die andere auf.",
+    "grund": "Der Schlussabschnitt bündelt die Bilanz ohne Schulmeisterei: Wohnung und Stahlwerk stehen gegen Gefängnis und Schneider, und der Text lässt beide Seiten gelten."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "der durchschnittliche Mensch nur noch ein Drittel dessen erwirtschaftete wie beim Amtsantritt",
+      "problem": "Die Tabelle im Artikel zeigt für Zaire nur 1300 Dollar 1975 und 830 Dollar 1990, also knapp zwei Drittel. Der Satz vom Drittel bezieht sich auf Mobutus Amtsantritt 1965, den die Tabelle nicht enthält. Der Leser kann die Zahl nicht nachrechnen; hier sollte der Bezug ausdrücklich genannt oder die Tabelle um 1965 ergänzt werden. Verdacht, nicht geprüft."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Im Januar 1987 starb der Student Park Jong-chul beim Verhör unter Wasserfolter.",
+      "problem": "Der Abschnitt „Juni 1987“ reiht in kurzer Folge Namen, Jahre und Ereignisse (YH-Fabrik, Park, Kim Jae-gyu, Gwangju, Park Jong-chul, Lee Han-yeol, Roh Tae-woo). Ohne Vorwissen muss man hier mehrfach zurücklesen, um den Faden zu behalten."
+    }
+  ],
+  "urteil": "Ein gut erzählter, abwägender Längsschnitt, der sich lohnt; die Zahlenangabe zu Zaire und die dichte Koreastrecke sind die Stellen, an denen man nachbessern könnte.",
+  "datum": "2026-12-31",
+  "stand": "ff18d924f1b1"
+}

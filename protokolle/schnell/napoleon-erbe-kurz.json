@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-erbe-kurz.md",
+  "ton": 4,
+  "ton_grund": "Szenen am Anfang und Menschen wie Las Cases, Lowe und der Neffe tragen den Text; die Mitte wird an einzelnen Stellen trockener, das Ende bleibt bei der Frage vom Anfang.",
+  "ton_zitat": "Hat er das so gesagt? Die Briten hatten das Tagebuch einst beschlagnahmt und vor der Rückgabe abgeschrieben.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Sarg, den alle sehen, ist leer.",
+    "grund": "Ein starkes Bild als Einstieg, das sofort eine Frage aufwirft und die Erzählung in Gang setzt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Antwort auf die Frage vom Anfang fällt also geteilt aus.",
+      "problem": "Der Merksatz vor dem Schluss ist eine formelhafte Ansage, die die Pointe vorwegnimmt. Die folgenden Sätze würden ohne sie für sich wirken."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, die Geschichte um den leeren Sarg trägt bis zum Schluss, nur der Ausklang greift etwas zu oft zu Merksätzen.",
+  "datum": "2026-12-31",
+  "stand": "a8d5fa313868"
+}

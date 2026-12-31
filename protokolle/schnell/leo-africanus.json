@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/leo-africanus.md",
+  "ton": 4,
+  "ton_grund": "Ein Mensch trägt den Text von Granada über Fès und Timbuktu bis Rom, mit Gefangenschaft, Taufe und offener Frage nach seiner Verwandlung; die Kapitel über Geographie und die Quellenlage werden stellenweise trockener, der Schluss kehrt zur Figur zurück.",
+  "ton_zitat": "Er stand also auf der Seite, die kassierte, und vermittelte zugleich.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Mann aus Fès hat gezahlt, mit Jahren fern von zu Hause und mit einem Namen, den er sich nicht gesucht hatte.",
+    "grund": "Der Schluss greift die Fabel vom Vogel und die Frage nach der Verwandlung auf und führt sie in eine knappe, nicht übertriebene Antwort zusammen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Seine Stimme ist seither besser zu hören, sein Leben bleibt lückenhaft.",
+      "problem": "Schlusssätze wie dieser stehen am Ende fast jedes Abschnitts, etwa bei den Bänden über die Ausgaben und die Handschrift, und die Formel „Man sollte … nicht“ wiederholt sich in den Deutungsabschnitten. Beim Vorlesen wirkt das gleichförmig und bremst den Fluss."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine dicht erzählte Lebensgeschichte zwischen zwei Welten mit klarer Frage; die Merksätze am Ende mancher Abschnitte ermüden stellenweise.",
+  "datum": "2026-12-31",
+  "stand": "8ff1dc800fd1"
+}

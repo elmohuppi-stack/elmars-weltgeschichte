@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/brunnenvergifter-und-hexen.md",
+  "ton": 4,
+  "ton_grund": "Die Straßburg-Szene und die Verhöre tragen den Text mit Menschen und Konflikten; die Kapitel „Der Sabbat entsteht“ und „Vergeblicher Einspruch“ werden erklärender, bleiben aber am Gegenstand.",
+  "ton_zitat": "Die Fragen enthielten die Antworten, und der Gefolterte lieferte, was die Schmerzen beendete.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 14. Februar trieb man die Gemeinde auf ihren Friedhof und verbrannte sie.",
+    "grund": "Die Eröffnung setzt eine konkrete Szene an den Anfang, nennt Ort und Datum und zeigt, wie aus einem Gerücht eine Tat wurde."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Der Fall zeigt, was spätere Verschwörungserzählungen ebenfalls kennzeichnet.",
+      "problem": "Dieser Satz steht als Merksatz am Ende eines Absatzes und wiederholt, was der Absatz schon gezeigt hat. Ähnlich bei „Aus dem Zauber wurde eine Verschwörung.“ Mehrere Absätze schließen so, das wirkt wie eine Formel und nimmt dem Schluss etwas Gewicht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wo Aussagen unter Zwang entstehen und jeder Widerspruch als Teil der Schuld gilt",
+      "problem": "Der Schlussabsatz beginnt mit „Beide Jagden zeigen, worauf die Reihe immer wieder kommt“, eine Ansage, die den Ausblick auf die Reihe betont und die Lehre aufsetzt, statt sie aus dem Stoff zu entwickeln."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: Die Szenen und die Mechanik der Folter tragen den Text, die Schlussabsätze mit ihren Merksätzen fallen dagegen ab.",
+  "datum": "2026-12-31",
+  "stand": "12fa2aa6e130"
+}

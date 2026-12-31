@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/m-n-roy-kurz.md",
+  "ton": 4,
+  "ton_grund": "Eine Lebensgeschichte mit Menschen, Orten und Konflikten, die den Text trägt; die Mitte um Komintern und Haft wird etwas sachlicher, bleibt aber durch Szenen wie den Telegramm-Moment spannend.",
+  "ton_zitat": "Er zeigte einem verbündeten Politiker ein Telegramm Stalins, und der las darin den Plan, ihn zu stürzen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Sommer 1916 geht in San Francisco ein junger Mann an Land.",
+    "grund": "Der Einstieg mit einer konkreten Szene und einer offenen Frage zieht hinein und wird am Ende wieder aufgenommen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Im Ersten Weltkrieg sollte Jatins junger Gefolgsmann deutsche Gewehre beschaffen, in Java.",
+      "problem": "Der Gefolgsmann bleibt ungenannt, obwohl er im Verlauf Roy selbst ist; ohne Vorwissen weiß man nicht, wer hier gemeint ist, und die Erinnerung „Roys Erinnerung“ verwirrt zusätzlich."
+    }
+  ],
+  "urteil": "Lohnt sich: eine dichte, gut erzählte Lebensgeschichte mit klarem Bogen, deren einzige Schwäche eine unklare Stelle im zweiten Kapitel ist.",
+  "datum": "2026-12-31",
+  "stand": "ef384f0f3088"
+}

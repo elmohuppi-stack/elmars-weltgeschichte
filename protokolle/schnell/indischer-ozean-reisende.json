@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/mittelalter/indischer-ozean-reisende.md",
+  "ton": 4,
+  "ton_grund": "Ibn Battuta, Ma He und Nikitin tragen den Text, und die Erzählung verdichtet sich bei Zheng He; die Kapitel über Schiffe, Häfen und Fahrten sind dagegen erklärend und ändern den Ton nicht.",
+  "ton_zitat": "Ein Ozean ohne Herrn braucht Häfen, in denen Fremde sicher genug sind, um wiederzukommen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "So wurde aus dem Kriegsgefangenen Zheng He.",
+    "grund": "Ein kurzer Satz fasst den Weg eines Kriegsgefangenen zum Befehlshaber der Flotten zusammen und macht die Biografie zur Geschichte."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Nicht alle, die vom Meer lebten, fuhren weit.",
+      "problem": "Der Abschnitt über Perlentaucher bei Siraf und Hormus ist eine Abschweifung im Kapitel über die Häfen. Zwischen dem Sturm vor Calicut und der Rückkehr zu Ibn Battuta in Tanger liegen drei Kapitel ohne Person, sodass der Anfang an Zug verliert."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Zur selben Zeit, als Ibn Battuta diktierte, endete in China die Herrschaft der Mongolen.",
+      "problem": "Ibn Battuta diktierte nach dem Text bis Dezember 1355, die Herrschaft der Yuan endete aber erst 1368. Der Satz setzt beides gleich; hier stimmt eine Zeitangabe nicht (Verdacht, bitte an den Quellen nachprüfen)."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Sicherheit war also keine Güte, sondern ein Geschäft.",
+      "problem": "Die Formel „keine … sondern …“ und die Ansage „Darin liegt eine Lehre über die Überlieferung“ tauchen über den Text verteilt auf. Sie wirken als Merksätze am Ende von Absätzen und machen die Schlüsse vorhersehbar."
+    },
+    {
+      "feld": "form",
+      "zitat": "Richter in Delhi und auf den Inseln",
+      "problem": "Die Stationen 1341 und 1343 verweisen auf den Abschnitt „Richter in Delhi“, der so nicht heißt. Die Überschrift lautet „Richter in Delhi und auf den Inseln“. Die Station von 1442 nennt „Reisende aus Herat“, die Überschrift lautet „Reisende aus Herat, Twer und Venedig“."
+    }
+  ],
+  "urteil": "Ja, eine Reihe starker Lebensläufe trägt den Text; die lange Erklärung in der Mitte, die Mongolen-Datierung und die abweichenden Abschnittsnamen im Kopf bremsen.",
+  "datum": "2026-12-31",
+  "stand": "ab0cd73df07f"
+}

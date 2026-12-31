@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/handel-und-macht-kurz.md",
+  "ton": 4,
+  "ton_grund": "Die Szene in Calicut und die Höflinge tragen den Anfang, die Mitte wird sachlicher, bleibt aber durch Banda, Plassey und die Hungersnot erzählend.",
+  "ton_zitat": "Die Niederländer machten aus der Idee ein Unternehmen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Höflinge in Calicut hatten die Geschenke richtig eingeschätzt. Die Kanonen auf den Schiffen hatten sie nicht mitgerechnet.",
+    "grund": "Der Schluss schließt den Bogen zur Anfangsszene mit einer knappen Pointe, ohne zu belehren."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Kompanie fand Verbündete unter Bankiers und Generälen.",
+      "problem": "Die Kompanie ist hier die englische Ostindien-Kompanie, genannt wird sie aber nur für die niederländische Kompanie im Abschnitt davor. Ein Halbsatz zur Klärung würde genügen."
+    }
+  ],
+  "urteil": "Lohnt sich: eine klare Frage, eine starke Anfangsszene und eine überzeugende Antwort; nur die Kompanie-Stelle bleibt holprig.",
+  "datum": "2026-12-31",
+  "stand": "42698a1f2875"
+}

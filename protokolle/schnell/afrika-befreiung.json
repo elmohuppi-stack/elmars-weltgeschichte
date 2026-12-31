@@ -1,8 +1,8 @@
 {
   "datei": "content/epochen/neuzeit/afrika-befreiung.md",
   "ton": 3,
-  "ton_grund": "Erklärung mit starken Szenen in Ghana, Kongo und Südafrika; die Abschnitte dazwischen (Nach dem Krieg, Frankreichs Afrika, 1960) sind lexikonartiger, der Ton wechselt also im Verlauf.",
-  "ton_zitat": "Die Streitigkeiten im Land selbst, zwischen Küste, Asante und Norden, waren damit nicht gelöst.",
+  "ton_grund": "Die Ghana-Szene zu Beginn und der Absatz über Lumumba sind erzählt, der Großteil ist aber ein Bericht Land für Land und wechselt nicht zur Szene zurück.",
+  "ton_zitat": "Frankreich zog Beamte und Geräte ab, angeblich nahm man selbst Glühbirnen und Telefonkabel mit.",
   "dichte": "dicht",
   "verstaendlichkeit": "gut",
   "stil": "teils",
@@ -11,32 +11,27 @@
   "aufbau": "teils",
   "form": "gut",
   "staerke": {
-    "zitat": "Lumumbas Name wurde in ganz Afrika zum Zeichen. Er hatte keine zwölf Wochen regiert.",
-    "grund": "Der Kongo-Abschnitt verbindet Person, Machtinteressen und Folgen zu einem klaren Bogen und zeigt, was Unabhängigkeit bedeutete, wo große Interessen im Spiel waren."
+    "zitat": "Man sollte ihn nicht zum Heiligen machen: Er handelte hastig, verlor Verbündete und ließ seine Armee gegen Aufständische vorgehen.",
+    "grund": "Das Kongo-Kapitel bleibt bei Lumumba nicht beim Heldenbild stehen und gewinnt dadurch Tiefe."
   },
   "befunde": [
     {
       "feld": "dichte",
       "zitat": "1976 erhoben sich Schüler in Soweto gegen den Unterricht in Afrikaans, Hunderte starben.",
-      "problem": "Im Südafrika-Abschnitt und im Abschnitt 1960 folgen Jahreszahlen, Namen und Ereignisse dicht aufeinander; man muss oft zurücklesen, um den Faden zu halten."
+      "problem": "Der Südafrika-Absatz reiht Soweto, Biko, die 1980er Jahre, de Klerk, Mandela und die Wahl 1994 in einem Atemzug aneinander. Man muss zurücklesen, um die Abfolge zu behalten."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Die Geschichte der Befreiung wird oft als Geschichte großer Männer erzählt.",
+      "problem": "Das Kapitel „Frauen, Arbeiter, Lieder“ steht als kurzer Anhang nach Südafrika und wiederholt Gedanken, die schon vorher gelten. Die Waffen des Verhandelns wiederholen zudem Mandelas Verhandlungen aus dem Südafrika-Kapitel."
     },
     {
       "feld": "stil",
       "zitat": "Man sieht: Verhandeln bedeutete nicht für alle dasselbe.",
-      "problem": "Die Ansage „Man sieht“ und die Merksätze am Ende mehrerer Abschnitte wirken formelhaft und nehmen dem Schluss der Abschnitte etwas von ihrer Wirkung."
-    },
-    {
-      "feld": "stil",
-      "zitat": "Freiheit von fremder Herrschaft war noch nicht Freiheit im eigenen Land.",
-      "problem": "Ein Merksatz zum Abschluss des Schlussabschnitts, der die Einsicht schon vorher erklärt hat; er wiederholt, statt weiterzuführen."
-    },
-    {
-      "feld": "aufbau",
-      "zitat": "Die Antwort auf die Leitfrage lautet also",
-      "problem": "Der Schluss fasst die Leitfrage nur noch zusammen, statt sie aus dem Vorherigen zu entwickeln; die Abschnitte „Die Waffen des Verhandelns“ und „Frauen, Arbeiter, Lieder“ wirken dazu angehängt und dünn."
+      "problem": "Die Ansage „Man sieht:“ und die Merksätze am Ende mehrerer Absätze wie „Wahr ist beides in Teilen“ bremsen den Ton und klingen nach Lehrbuch."
     }
   ],
-  "urteil": "Lohnenswert, vor allem wegen der starken Kongo- und Südafrika-Abschnitte; in der Mitte wird der Text dichter und lexikonartiger, und die Merksätze am Ende bremsen.",
-  "datum": "2026-12-28",
-  "stand": "bbe3761b5a88"
+  "urteil": "Ja, der Artikel erklärt die verschiedenen Wege in die Freiheit klar und mit starken Figuren; die dichte Südafrika-Passage und der angehängte Frauenabschnitt schwächen ihn etwas.",
+  "datum": "2026-12-31",
+  "stand": "29130f27d037"
 }

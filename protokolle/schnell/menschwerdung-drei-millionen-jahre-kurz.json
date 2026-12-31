@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/vor-und-fruehgeschichte/menschwerdung-drei-millionen-jahre-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit Lucy, danach überwiegend erklärende Abschnitte mit Zusammenhängen; der Ton bleibt bis zum Schluss sachlich und verändert sich nicht wesentlich.",
+  "ton_zitat": "Dann trat Homo erectus auf, mit langen Beinen und einem Körper für weite Wege.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Erst kam der aufrechte Gang, viel später das große Gehirn.",
+    "grund": "Der Einstieg verbindet die Szene um Lucy mit einer überraschenden These und zieht den Leser sofort hinein."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Woher wissen wir das überhaupt?",
+      "problem": "Gleich mehrere Abschnitte eröffnen mit einer rhetorischen Frage („Und das Feuer?“, „Wer schlug sie?“). Das Muster fällt auf, wirkt aber nicht störend; zwei Fragen weniger würden den Text ruhiger machen."
+    }
+  ],
+  "urteil": "Lesenswert und gut verständlich, mit einem klaren roten Faden; der Stil wiederholt eine Frageform, und der Schluss ist knapp, aber tragfähig.",
+  "datum": "2026-12-31",
+  "stand": "56946cb79aa8"
+}

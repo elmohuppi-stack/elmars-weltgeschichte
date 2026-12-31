@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-satelliten.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit eingestreuten Szenen (Brief an Jérôme, Tirol, Mailand, Warschau): Die Szenen tragen die Anfänge der Kapitel, die Staatenkapitel bleiben berichtend, und der Ton ändert sich im Verlauf nur wenig.",
+  "ton_zitat": "Die Brüder wollten Könige sein. Der Kaiser brauchte Statthalter.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Satz klingt nach Befreiung, doch er enthält zugleich eine Rechnung.",
+    "grund": "Der Brief an Jérôme eröffnet den Artikel mit einer Szene und stellt gleich die Leitfrage, die der Text am Ende beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Der Hof verbrauchte 5 bis 6 Millionen, die Verwaltung rund 17 Millionen.",
+      "problem": "Im Westphalen-Kapitel folgen Kontingente, Kosten, Verluste, Dotationen und Hannover dicht aufeinander in Zahlen. Die Pointe, dass das Geld nicht reicht, geht darin teils unter; ein Teil der Zahlen könnte in eine Tabelle wandern."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Auch das gehört zur Bilanz.",
+      "problem": "Der Satz ist ein Merksatz am Ende eines Absatzes. Er taucht ähnlich im Schluss wieder auf (Die Antwort lautet: beides, und aus derselben Hand.), und die Wirkung wiederholt sich."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, mit klarer Leitfrage und starken Szenen; die Zahlenkolonnen im Westphalen-Kapitel und die Merksätze am Absatzende bremsen den Lesefluss.",
+  "datum": "2026-12-31",
+  "stand": "9d92bbd87d8f"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/england-revolution-kurz.md",
+  "ton": 4,
+  "ton_grund": "Die Eröffnung mit dem Gefangenen und die Menschen in den Kapiteln tragen den Text; nur der Abschnitt „Zurück, aber nicht ganz“ rutscht in eine Reihe von Jahreszahlen und Ereignissen.",
+  "ton_zitat": "Als der König heimlich neuen Krieg anzettelte, war die Geduld der Offiziere am Ende.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Gefangener bat um ein zweites Hemd.",
+    "grund": "Die Eröffnung mit dem Zittern im Hemd bringt eine Szene, eine Frage und den Ort in wenigen Sätzen zusammen und macht neugierig."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Als Cromwell 1658 starb, hielt sich sein Sohn kein Jahr.",
+      "problem": "Der Abschnitt „Zurück, aber nicht ganz“ reiht Jahreszahlen, Namen und Ereignisse dicht aneinander; Irland, Protektorat und Restauration sind in wenigen Sätzen zusammengedrängt, sodass man zurücklesen muss."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Cromwell regierte bald als Lordprotektor mit der Armee im Rücken.",
+      "problem": "„Lordprotektor“ wird nicht erklärt. Auch „Schiffsgeld“ bleibt unerklärt; ohne Vorwissen ist unklar, was die Abgabe war und warum sie den Konflikt auslöste."
+    }
+  ],
+  "urteil": "Lesenswert, mit einer starken Eröffnung und einem klaren Aufbau; die Mitte und der Schluss des Abschnitts zu den Nachfolgern sind dichter und schwerer zu behalten als der Rest.",
+  "datum": "2026-12-31",
+  "stand": "eb7524e70bb2"
+}

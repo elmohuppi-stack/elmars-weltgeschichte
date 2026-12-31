@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/westfahrt.md",
+  "ton": 4,
+  "ton_grund": "Kolumbus, Méndez, Vespucci und Cabot tragen den Text mit Konflikten und Orten; die späten Kapitel über Karten und Namen werden essayistischer, bleiben aber im Ton der Erzählung.",
+  "ton_zitat": "Die Gefangenen zeigten ihm ihre Welt, er ordnete sie in seine ein.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er hatte aus einer einzigen Messgröße, dem Geschmack des Wassers, auf eine Landmasse geschlossen, die kein Europäer gesehen hatte.",
+    "grund": "Der Text zeigt an einem konkreten Beobachtungsfehler, wie Kolumbus Beobachtung und Lektürewissen vermischte, und erklärt den Gedankengang nachvollziehbar."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Kolumbus ließ Quibián entführen. Der Kazike entkam und griff an, und zwölf Spanier starben.",
+      "problem": "Im Kapitel über das Kanu-Unternehmen drängen sich in einem Absatz Gefangennahme, Gegenangriff, Schiffsschäden und Landung auf Jamaika. Der Leser muss hier zurücklesen, um den Faden zu behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Diesmal waren es 17 Schiffe: zwei große Karacken und 15 Karavellen.",
+      "problem": "Karacke, Karavelle, Kazike, Legua und die päpstliche Bulle bleiben ohne Erklärung. Ohne Vorwissen fehlt die Einordnung dieser Begriffe."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Sie machte aus einem Wagnis eine Verbindung.",
+      "problem": "Viele Abschnitte enden mit einem Merksatz, etwa auch „Ein Name ist freilich kein Befund.“ Die Wiederholung dieser Schlusspointen wirkt aufgesetzt und nimmt den Abschnitten die Wirkung."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich: eine gut belegte, dramatisch erzählte Geschichte von Kolumbus bis zum Namen Amerika; die späten Kapitel über Karten und Namen geraten stellenweise zu Essay und die Dichte wächst im Mittelteil.",
+  "datum": "2026-12-31",
+  "stand": "0d62b5fed522"
+}

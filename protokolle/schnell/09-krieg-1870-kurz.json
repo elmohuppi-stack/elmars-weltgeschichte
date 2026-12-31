@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/soldaten/09-krieg-1870-kurz.md",
+  "ton": 4,
+  "ton_grund": "Zwei Männer und ein Vorfall vor Ort tragen den Text; in der Mitte, bei der Lage des Krieges, wechselt er kurz in Erklärung, und zum Schluss kehrt die Erzählung mit dem Jungen aus Einbeck zurück.",
+  "ton_zitat": "Gewehre und Kanonen töteten oft auf Weiten, auf denen man niemanden mehr sah.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Man schlief im Schlamm und trank aus einem Fluss, in dem Leichen trieben.",
+    "grund": "Konkrete Bilder machen den Krieg greifbar, ohne ihn zu erklären, und tragen den Text durch die Gefangenschaft."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Ein Freund stand dort, eine Kugel im Kopf, die niemand mehr entfernen konnte.",
+      "problem": "Verdacht: Der Freund wurde bei Vionville erschossen, steht aber im Juni 1871 in Hildesheim. Ohne Hinweis, ob Geist, Erinnerung oder Lebender gemeint ist, stolpert der Leser an dieser Stelle."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Dabei hatten manche in Legewitts Kompanie vier Jahre zuvor noch gegen Preußen gekämpft.",
+      "problem": "Verdacht: Legewitt wird als Mann aus Essen eingeführt, seine Kompanie in Einbeck erscheint aber als Truppe, die 1866 gegen Preußen kämpfte. Die Herkunft der Männer passt damit nicht zusammen und wird nicht erklärt."
+    }
+  ],
+  "urteil": "Ja, der Text lohnt sich, weil die beiden Männer ihn bis zum offenen Schluss tragen; zwei unklare Stellen bei Herkunft und Freund stören den Lesefluss.",
+  "datum": "2026-12-31",
+  "stand": "4b9fd12be3d0"
+}

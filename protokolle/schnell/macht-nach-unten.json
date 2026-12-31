@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/macht-nach-unten.md",
+  "ton": 3,
+  "ton_grund": "Sachliche Erklärung mit Vergleichen und einzelnen Beispielen; nur die Eingangsszene am Zebrastreifen ist erzählt, danach überwiegen Zusammenhänge bis zur Rückkehr zur Szene am Schluss.",
+  "ton_zitat": "Dann gibt die Zentrale womöglich erst unter dem Druck der Straße nach.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Bürgermeister, der jeden kennt, kann auch leichter von einem Bauunternehmer vereinnahmt werden.",
+    "grund": "Der Gegenargument-Abschnitt wird an einem greifbaren Bild erläutert, sodass die Schattenseite der Nähe sofort einleuchtet."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Es gibt also keine Regel, nach der unten immer besser ist.",
+      "problem": "Die Merksätze, die einen Abschnitt abschließen, kehren fast in jedem Teil wieder (etwa „Nähe bedeutet also nicht automatisch Fortschritt“). Das Muster ist für sich verständlich, wirkt aber bei jedem Absatz wie eine Zusammenfassung und bremst den Lesefluss."
+    }
+  ],
+  "urteil": "Lohnt sich: eine klare Abwägung zwischen Nähe und Zentrale mit Schweizer und französischem Beispiel und einer Eingangsszene, deren Schluss leise an den Anfang zurückführt; die Merksätze am Absatzende sind das Einzige, was stört.",
+  "datum": "2026-12-31",
+  "stand": "2b248c71b4e8"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/frauenwahlrecht.md",
+  "ton": 4,
+  "ton_grund": "Szenen tragen Anfang und Ende, Olympe de Gouges, Seneca Falls, Neuseeland und Harry Burn sind als Menschen gezeichnet; die Mitte mit den Deutungen und den Kolonien wird erklärender und stellenweise trockener.",
+  "ton_zitat": "Für den Krieg und den Umsturz spricht der Kalender.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Bestraft werden konnte eine Frau wie jeder Bürger. Mitreden durfte sie nicht.",
+    "grund": "Der Einstieg in Appenzell und in Paris stellt dieselbe Frage, und der Schluss kehrt zu den erhobenen Händen zurück, sodass der Text als Bogen zusammenhält."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Einfluss ohne Recht bleibt eine Gefälligkeit.",
+      "problem": "Am Ende vieler Absätze steht ein Merksatz, dazu kehren Formeln wie „Dagegen spricht“ und „Für den Krieg … spricht“ wieder. Beim Vorlesen wird das in den Deutungsabschnitten gleichförmig, und die Pointen verlieren ihre Wirkung, wenn jeder Absatz eine trägt."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Das Verfassungsgesetz von 1935 erweiterte den Kreis auf rund sechs Millionen Frauen",
+      "problem": "Der Indien-Absatz drängt Ausschuss, Provinzen, Besitzbedingungen, Verfassung, Religionssitze und Streit der Frauen in einen Block. Wer nicht zurückliest, verliert den Faden zwischen 1919, 1935 und 1950."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein erzählerisch starker Längsschnitt mit klarem Bogen; die Merksätze am Absatzende und die dichten Kolonialabschnitte bremsen ihn beim Vorlesen.",
+  "datum": "2026-12-31",
+  "stand": "9c2352a0ce15"
+}

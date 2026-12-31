@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/domestizierung-pferd-esel-kamel.md",
+  "ton": 3,
+  "ton_grund": "Jeder Abschnitt öffnet mit einer Szene oder einer Person, danach folgen aber oft lange Forschungsberichte und Zahlenreihen; der Ton bleibt erklärend mit erzählerischen Inseln.",
+  "ton_zitat": "Ein Tier, das sich nicht so leicht erschreckt und mehr Gewicht trägt, ist ein besseres Reit- und Zugpferd.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ehre und Verschleiß lagen dicht beieinander.",
+    "grund": "Das Esel-Grab bringt in einem Bild zusammen, was der Artikel über Tragtiere immer wieder zeigt: Ehre und Ausbeutung gehören zusammen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Dagegen kam ein sprachwissenschaftliches Team um Paul Heggarty 2023 auf ein höheres Alter und eine Urheimat südlich des Kaukasus.",
+      "problem": "Der Abschnitt zu den Indogermanen hängt viele Forscher, Jahreszahlen und Gegenden aneinander; man muss zurücklesen, um Gegner und Position auseinanderzuhalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der Archäologe Stephan Lindner hält diese Streitwagen der Sintaschta-Kultur für mindestens so alt wie die frühesten Versuche",
+      "problem": "Die Sintaschta-Kultur wird nie erklärt, ebenso wenig die Jamnaja-Kultur im Abschnitt davor; ohne Vorwissen fehlt der Ort im Raum und in der Zeit."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ein Tier, das fünftausend Jahre lang getragen hat, wird nun als Rohstoff gehandelt.",
+      "problem": "Viele Absätze enden mit einem Merksatz, der das Gesagte noch einmal zuspitzt; das wirkt in Serie wie ein wiederkehrendes Muster und nimmt dem Schluss der Kapitel etwas Gewicht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, denn Botai, der Esel und das Kamel tragen den Faden, und die Mitte mit den Forschungsstreits ist dicht, aber gut belegt.",
+  "datum": "2026-12-31",
+  "stand": "acaffc9fd291"
+}

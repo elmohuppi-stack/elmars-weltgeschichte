@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/afrika-expeditionen.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt als Szene am Niger und trägt seine Kapitel über Menschen, Konflikte und Gegenspieler; in den Essay-Passagen zu Reiseberichten und Gastgebern wird er sachlicher, bleibt aber in der Erzählung.",
+  "ton_zitat": "Er war ein schwieriger Mensch, ehrgeizig und wenig gesellig. Doch er hatte eine Gabe, die vielen Reisenden fehlte. Er hörte zu.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Morgen des 21. Juli 1796 ritt ein abgemagerter Schotte auf einem erschöpften Pferd durch das Land der Bambara.",
+    "grund": "Die Eröffnungsszene zieht sofort hinein, verbindet einen Menschen mit einem Ort und einer offenen Frage und trägt bis zum Schluss, der auf diese Szene zurückkommt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Schon einige Jahre vorher, 1884 und 1885, hatten die Mächte in Berlin über den Handel an Kongo und Niger verhandelt.",
+      "problem": "Im Kapitel „Wie aus Karten Besitz wurde“ folgen Stanley, Leopold, Emin Pascha, Berlin, Nachtigal und der Nyassasee in wenigen Absätzen aufeinander, mit vielen Namen und Jahreszahlen. Man muss mehrfach zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Was Reisende aus Afrika mitbrachten, waren eben auch Urteile.",
+      "problem": "Der Merksatz am Ende des Abschnitts kommt mehrfach vor, etwa auch bei „Die Forscher hatten die Tür nicht allein geöffnet“. Diese Schlüsse wiederholen sich in Serie und verlieren dadurch Gewicht."
+    }
+  ],
+  "urteil": "Lohnt sich: eine gut erzählte, gegen den Strich gelesene Geschichte der Reisenden, deren Hauptlast die dichten Kapitel zur Eroberung und ihre Merksätze am Ende tragen.",
+  "datum": "2026-12-31",
+  "stand": "edcc953c7452"
+}

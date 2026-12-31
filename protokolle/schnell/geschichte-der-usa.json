@@ -1,42 +1,32 @@
 {
   "datei": "content/epochen/neuzeit/geschichte-der-usa.md",
   "ton": 3,
-  "ton_grund": "Über weite Strecken Erklärung mit Zusammenhängen und Wertungen. Erzählerisch wird es nur am Einstieg, bei Jefferson, dem Sklavenschiff von 1619 und der Kubakrise; der Ton bleibt im Verlauf überwiegend gleich und endet in einer Bilanz.",
-  "ton_zitat": "Die USA waren aus einem Unabhängigkeitskrieg gegen ein europäisches Imperium hervorgegangen.",
-  "dichte": "passend",
+  "ton_grund": "Überwiegend Erklärung mit Zusammenhängen und einzelnen Szenen (Virginia 1619, Hawaii 1893); im letzten Drittel rutscht der Text stärker in Lagebericht und Ereignisreihung, ohne Menschen in den Mittelpunkt zu stellen.",
+  "ton_zitat": "Der Bürgerkrieg wurde der verlustreichste Krieg der amerikanischen Geschichte.",
+  "dichte": "dicht",
   "verstaendlichkeit": "gut",
   "stil": "teils",
   "inhalt": "gut",
-  "deutung": "teils",
-  "aufbau": "teils",
-  "form": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
   "staerke": {
-    "zitat": "Wer diesen Widerspruch versteht, hat einen Schlüssel zur ganzen Geschichte des Landes in der Hand.",
-    "grund": "Der Einstieg verankert das Thema in einem konkreten Widerspruch, und der Text löst ihn über den ganzen Verlauf immer wieder ein: Freiheit und Sklaverei, Gleichheit und Expansion."
+    "zitat": "Ende August 1619 legte an der Spitze der Halbinsel von Virginia, bei Point Comfort, ein englisches Kaperschiff an",
+    "grund": "Die Szene verankert die Sklaverei konkret in der Kolonialgeschichte und macht den Widerspruch des Gründungsversprechens greifbar."
   },
   "befunde": [
     {
+      "feld": "dichte",
+      "zitat": "Ende Februar begannen die USA gemeinsam mit Israel einen Krieg gegen Iran",
+      "problem": "Der Abschnitt zur zweiten Amtszeit reiht Datum an Datum und Ereignis an Ereignis (Zollurteil, Maduro, Iran, Kongresswahl). Ohne Vorwissen verliert man bei dieser Dichte leicht den Faden, und die Deutung kommt zu kurz."
+    },
+    {
       "feld": "stil",
       "zitat": "Darin liegt ein wiederkehrendes Muster amerikanischer Außenpolitik",
-      "problem": "Die Absätze enden oft mit einem Merksatz, der die Pointe wiederholt. „Hier zeigt sich“ und „Darin liegt“ kehren mehrfach wieder und machen die Schlüsse vorhersehbar, obwohl die Belege davor stark sind."
-    },
-    {
-      "feld": "aufbau",
-      "zitat": "Die amerikanische Führung in der Technik war also keineswegs nur das Werk privater Unternehmer oder eines besonders freien Marktes.",
-      "problem": "Das Thema der Staatsrolle in der Wirtschaft wird zweimal behandelt, im Kapitel über die Industriemacht und im Kapitel über Wissenschaft und Technik. Der zweite Anlauf wiederholt den ersten und bremst den Lesefluss."
-    },
-    {
-      "feld": "deutung",
-      "zitat": "In den USA gilt eine gescheiterte Firma nicht zwangsläufig als bleibender persönlicher Makel.",
-      "problem": "Das Kapitel über die Innovationsmacht ist insgesamt bewundernd. Behauptungen wie die über das Scheitern werden nicht belegt, und Schattenseiten des Innovationssystems, etwa Ungleichheit beim Zugang zu Kapital, kommen darin kaum vor."
-    },
-    {
-      "feld": "form",
-      "zitat": "England: Ein spätes Kolonialprojekt",
-      "problem": "Mehrere Abschnittsnamen in den Stationen stimmen nicht mit den Überschriften im Text überein, etwa „Der Unabhängigkeitskrieg“ und „Der Bürgerkrieg 1861“. Das stört bei der Verknüpfung von Zeitleiste und Text."
+      "problem": "Mehrere Absätze enden mit einem Merksatz, der die Pointe schon formuliert (Ironie, Widerspruch, Muster). Das wirkt routiniert und nimmt dem Leser die eigene Schlussfolgerung."
     }
   ],
-  "urteil": "Lohnt sich: Der Text führt mit einem starken Einstieg durch die ganze Geschichte und hält seine Widersprüche durch; Abzüge gibt es für wiederholte Abschnitte, formelhafte Schlusssätze und einige Verknüpfungen, die nicht stimmen.",
-  "datum": "2026-12-28",
-  "stand": "12d1c88d8568"
+  "urteil": "Lohnt sich: ein durchdachter, faktenreicher Überblick mit starken Widersprüchen als Leitfaden; die Lesbarkeit leidet vor allem im späten Teil unter Dichte und Routine-Schlusssätzen.",
+  "datum": "2026-12-31",
+  "stand": "bea1f52faeae"
 }

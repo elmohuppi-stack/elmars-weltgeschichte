@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/afrika-expeditionen-kurz.md",
+  "ton": 4,
+  "ton_grund": "Szenen und Menschen tragen den Text, vom Gast am Niger über Barth bis zu den Trägern; im Mittelteil wird stellenweise erklärt, der Schluss kehrt zur Szene zurück.",
+  "ton_zitat": "Sie fischten in ihm und handelten an seinen Ufern.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Anfang stand ein Gast, den eine Frau füttern musste.",
+    "grund": "Der Schluss nimmt die Eingangsszene wieder auf und macht die Frage nach dem Übergang von Gastfreundschaft zu Eroberung greifbar."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Am Anfang stand ein Gast, den eine Frau füttern musste.",
+      "problem": "Der Satz ist ein Merksatz am Ende des Abschnitts, und ähnlich kurz schließen mehrere Absätze (etwa „Viele dürften kaum gewusst haben, was sie da abtraten.“). Wiederholt sich das, wirkt die Schlusspointe gemacht statt gefunden."
+    }
+  ],
+  "urteil": "Lohnt sich: eine klar erzählte Kurzfassung mit starker Rahmung, deren Mittelteil etwas mehr Szenen statt Erklärung vertragen könnte.",
+  "datum": "2026-12-31",
+  "stand": "7ef057588679"
+}

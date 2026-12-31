@@ -1,42 +1,32 @@
 {
   "datei": "content/epochen/neuzeit/nahost-reformen.md",
   "ton": 4,
-  "ton_grund": "Menschen wie Muhammad Ali, Ismail und Abdülhamid tragen den Text, und die Fakten kommen dort, wo die Geschichte sie braucht; in den Abschnitten „Tanzimat“ und „Der Preis der Modernisierung“ wird der Ton sachlicher, bleibt aber erzählend.",
-  "ton_zitat": "Auf dem Papier wurde aus Untertanen verschiedener Glaubensgemeinschaften ein Staatsvolk, die Osmanen.",
+  "ton_grund": "Der Text trägt Menschen und Konflikte, von der Suez-Feier bis zu Muhammad Ali und dem Tanzimat; gegen Ende, in „Neue Ideen, alte Konflikte“ und „Schulen, Zeitungen, Frauen“, wird er stellenweise reihender und sachlicher.",
+  "ton_zitat": "Die Modernisierung war eine Last, die von den Ärmsten getragen wurde.",
   "dichte": "dicht",
   "verstaendlichkeit": "gut",
   "stil": "teils",
-  "inhalt": "teils",
+  "inhalt": "gut",
   "deutung": "gut",
   "aufbau": "gut",
-  "form": "teils",
+  "form": "gut",
   "staerke": {
-    "zitat": "Die Modernisierung war eine Last, die von den Ärmsten getragen wurde.",
-    "grund": "Der Text sieht die Reformen von unten, bei den Fellachen und Wehrpflichtigen, und verbindet so Herrschaft, Geld und die Menschen, die die Rechnung zahlten."
+    "zitat": "Die festlichen Schiffe auf dem Kanal zeigten, was man wollte.",
+    "grund": "Der Schluss greift die Eröffnungsszene vom Suezkanal auf und verdichtet die Frage des Artikels zu einem Bild, ohne Lehre aufzudrängen."
   },
   "befunde": [
     {
-      "feld": "dichte",
-      "zitat": "1881 übernahm eine Verwaltung der Staatsschuld, in der Gläubigervertreter saßen, feste Einnahmen des Reiches: Salz, Tabak, Seide, Stempelsteuern.",
-      "problem": "Der Abschnitt „Der Preis der Modernisierung“ drängt Jahreszahlen, Kredite und Ereignisse von 1854 bis 1881 eng zusammen; an dieser Stelle muss man zurücklesen, um den Faden zu behalten."
-    },
-    {
       "feld": "stil",
-      "zitat": "Ein Staat, der seine Einnahmen nicht mehr selbst einzieht, hat einen Teil seiner Souveränität verloren.",
-      "problem": "Der Satz steht als Merksatz am Ende des Absatzes, und ähnliche Schlusssätze folgen oft (etwa „Beides traf zusammen.“). Das wirkt auf Dauer wie ein Muster und nimmt dem Absatz etwas von seiner Zuspitzung."
+      "zitat": "Beides traf zusammen.",
+      "problem": "Merksätze am Ende mehrerer Abschnitte („Beides traf zusammen.“, „Die Hoffnung auf Gleichheit hielt nicht lange.“, „Reform blieb damit keine Sache allein der Sultane und Paschas.“) wiederholen sich und lassen den Text beim Vorlesen gleichförmig klingen."
     },
     {
-      "feld": "inhalt",
-      "zitat": "Die Feier war der Höhepunkt eines Versuchs, der ein Jahrhundert früher begonnen hatte",
-      "problem": "Zwischen 1798 (Napoleons Landung) und 1869 (Eröffnung des Kanals) liegen gut 70 Jahre, nicht ein Jahrhundert. Die Zeitangabe widerspricht den Jahreszahlen im selben Artikel."
-    },
-    {
-      "feld": "form",
-      "zitat": "Ägypten baute Eisenbahnen und den Suezkanal",
-      "problem": "Der Artikel erwähnt keine ägyptischen Eisenbahnen, und den Kanal baute eine französisch geführte Gesellschaft, wie der Text selbst sagt. Die Zusammenfassung im Kopf passt hier nicht zum Text. Außerdem behauptet die Antwort zu Napoleon in `fragen` die „Druckpresse“, die im Text nicht vorkommt."
+      "feld": "dichte",
+      "zitat": "In Iran führte 1906 eine Verfassungsrevolution zu einem Parlament",
+      "problem": "Im Abschnitt „Neue Ideen, alte Konflikte“ drängen sich in wenigen Absätzen Gelehrte, Zeitungen, Iran, Zionismus, Jungtürken und die Balkankriege mit Jahreszahlen; ohne Pause ist das schwer zu behalten, und die Verweise auf andere Teile verstärken die Dichte."
     }
   ],
-  "urteil": "Lohnt sich: Die Leitfrage ist klar beantwortet, und Muhammad Ali und Ismail tragen den Text; die dichte Mitte und einige Ungenauigkeiten im Kopf und in den Zeitangaben kosten etwas davon.",
-  "datum": "2026-12-28",
-  "stand": "458484cba3d2"
+  "urteil": "Lohnt sich das Lesen: ja, eine gut erzählte Geschichte mit klarem Faden vom Nil bis zum Bosporus; die letzten Abschnitte werden dichter und reihender, und die Merksätze fallen auf.",
+  "datum": "2026-12-31",
+  "stand": "36948972417a"
 }

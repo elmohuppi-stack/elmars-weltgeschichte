@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/iran-contra-kurz.md",
+  "ton": 4,
+  "ton_grund": "Szenen am Anfang und in der Mitte (Hasenfus am Fallschirm, North in Uniform) tragen den Text, dazwischen werden Zusammenhänge sachlich erklärt; der Schluss wird etwas lehrhaft, bleibt aber im Erzählton.",
+  "ton_zitat": "North erschien in Uniform und erklärte offen, er habe den Kongress getäuscht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Beteiligten nannten das Netz schlicht das Unternehmen.",
+    "grund": "Ein knappes, konkretes Detail macht das Geflecht aus Firmen und Konten greifbar, ohne es zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Was also geschieht, wenn der Kongress Nein sagt?",
+      "problem": "Die rhetorische Frage kommt zweimal, zuerst in der Einleitung, dann am Schluss; der Schluss-Absatz wirkt dadurch wie eine Predigt und verliert etwas von der Erzählung."
+    }
+  ],
+  "urteil": "Lohnt sich: eine dichte, gut lesbare Kurzfassung mit starken Szenen, die Lust auf den langen Artikel macht; nur der lehrhafte Schluss könnte schlanker sein.",
+  "datum": "2026-12-31",
+  "stand": "ccae17bd8f1e"
+}

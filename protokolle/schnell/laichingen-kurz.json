@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/alltag/laichingen-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Szene mit der Magd am Anfang und das Ende am Museum sind erzählt, dazwischen überwiegen Zusammenhänge und Zahlen, so dass der Ton erklärend bleibt.",
+  "ton_zitat": "Wenn jemand starb, kamen Schreiber ins Haus und zählten Betten, Töpfe, Hemden, Schulden.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Gericht aus Pfarrer und Ratsherren hat den Fall notiert, und darum wissen wir überhaupt von ihr.",
+    "grund": "Der Einstieg benennt die Quelle und zieht mit einem konkreten Fall in die Geschichte, und die Quellenlage wird gleich mit erklärt."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Daraus lässt sich ein Tag im Januar zusammensetzen, so wie er gewesen sein kann.",
+      "problem": "Der Titel „Ein Tag im Weberhaus“ und die Ankündigung versprechen einen Tag, den man mit der Magd erlebt. Im Mittelteil verschwindet sie, und es folgt ein Sachüberblick über Weberei, Sterblichkeit und Erbe. Sie taucht erst am Ende wieder auf, und die Verbindung zu einem Weberhaus wird nie hergestellt. Der Faden reißt in der Mitte."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Und dann dies: In den Nachlassverzeichnissen stehen fast 14000 Bücher, meist religiöse.",
+      "problem": "Die Ansage „Und dann dies:“ kündigt eine Überraschung an, die dann nur eine Zahl ist. Dazu kommen Merksätze am Ende von Absätzen wie „Auch das drängte zum Webstuhl.“. Das wirkt wie Muster und nicht wie eigene Sprache."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Einstieg und das Sachbild sind klar und gut belegt, doch die Magd als Faden fehlt in der Mitte, und der Titel verspricht mehr als der Text einlöst.",
+  "datum": "2026-12-31",
+  "stand": "1b7e19b0b364"
+}

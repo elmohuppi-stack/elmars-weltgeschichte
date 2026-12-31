@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/edo.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Morgenszene und wechselt dann in erklärende Abschnitte mit Zusammenhängen und Zahlen; die Erzählung kehrt nur kurz am Abend zurück.",
+  "ton_zitat": "Die Menschen richteten sich darauf ein: Wer wenig besaß, konnte es schnell greifen und fliehen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Es riecht nach Holzkohle und Suppe.",
+    "grund": "Der Einstieg holt den Leser mit konkreten Sinneseindrücken in die Gasse, und die Szene trägt den Anfang."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Und doch zeigt Edo etwas Erstaunliches: Eine Millionenstadt ohne Maschinen, die funktionierte, weil Menschen vieles miteinander teilten.",
+      "problem": "Der Schluss setzt eine Merksatz-Formel mit Ansage (etwas Erstaunliches), wie sie sich in Sachartikeln oft findet; der Satz ist brav, aber er wiederholt die Arbeitsthese statt sie zu überraschen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Einstieg ist stark und die Abschnitte sind gut verständlich, der Text bleibt aber nach der Szene überwiegend erklärend.",
+  "datum": "2026-12-31",
+  "stand": "a429626d5452"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/geburt-europas-300-800-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit der Quittung und der Schluss mit dem Dorfschreiber sind erzählt, die Mitte („Rom lebt“, „Was die Stücke zusammenhielt“) wird dagegen sachlich erklärt und verliert dort die Menschen aus dem Blick.",
+  "ton_zitat": "Im lateinischen Westen gab es nun Könige mit germanischen Namen, weniger Steuern und kleinere Städte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Alltag läuft weiter, nur der Herr hat gewechselt.",
+    "grund": "Die Eingangsszene macht die Umbruchzeit an einem Alltagsvorgang greifbar, und der Schluss greift sie wieder auf, sodass der Rahmen trägt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Er sah sich noch in der Welt der Römer, nur mit schlechterem Latein.",
+      "problem": "Der Witz ist gelungen, aber das Muster „nur“ als Pointe kehrt im Text mehrfach wieder (etwa „Rom lebt, nur woanders“, „nur der Herr hat gewechselt“), was die Schlusspointen abnutzt."
+    },
+    {
+      "feld": "ton",
+      "zitat": "Im lateinischen Westen gab es nun Könige mit germanischen Namen, weniger Steuern und kleinere Städte.",
+      "problem": "Im Mittelteil fehlen Szenen oder Personen, die Zusammenhänge werden als Aufzählung vorgetragen; hier wäre ein konkreter Mensch oder Ort hilfreich, um den Faden zu halten."
+    }
+  ],
+  "urteil": "Lesenswert: starke Szenen vorn und hinten, die Mitte ist sachlicher und die Pointen wiederholen sich etwas.",
+  "datum": "2026-12-31",
+  "stand": "479a9b320576"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/britisches-weltreich-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Anfang erzählt mit der Jubiläumskutsche und Victoria, danach überwiegt der erklärende Ton, und nur einzelne Stationen wie Gladstone oder Emily Hobhouse werden szenisch.",
+  "ton_zitat": "China kaufte wenig britische Ware, aber indisches Opium, obwohl die Einfuhr verboten war.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ob sich das Reich für das ganze Land lohnte oder vor allem für eine wohlhabende Schicht, ist bis heute umstritten.",
+    "grund": "Die Frage nach dem Nutzen wird als offene Frage markiert, statt sie zu entscheiden."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Im Krieg gegen die Buren brannte die Armee um 1901 Höfe nieder und sperrte die Bewohner in Lager.",
+      "problem": "Die Buren werden nicht erklärt; ohne Vorwissen fehlt, wer sie sind und warum es Krieg gab, obwohl der Abschnitt gerade die Lager ins Zentrum rückt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "In Nordnigeria ließ Frederick Lugard die Emire im Amt, weil ihm Männer und Geld fehlten.",
+      "problem": "Emire werden nicht erklärt; wer sie sind und was es heißt, sie im Amt zu lassen, bleibt für Leser ohne Vorwissen offen."
+    }
+  ],
+  "urteil": "Ein gut lesbarer und klar gegliederter Kurztext, der die Leitfrage beantwortet; er lohnt sich, bliebe nur in der Mitte etwas mehr Erzählung und zwei, drei Begriffe mehr Erklärung.",
+  "datum": "2026-12-31",
+  "stand": "0508d2d06fa1"
+}

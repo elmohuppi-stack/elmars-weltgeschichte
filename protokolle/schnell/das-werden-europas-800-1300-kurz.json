@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/mittelalter/das-werden-europas-800-1300-kurz.md",
+  "ton": 3,
+  "ton_grund": "Sachlicher Erklärton mit eingestreuten Szenen wie Canossa und Island; Anfang und Schluss sind erzählender als der Mittelteil, der Zusammenhänge entwickelt.",
+  "ton_zitat": "Die Wende kam leise, ohne einen einzigen großen Befreier.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Januar 1077 stand Heinrich IV. als Büßer vor der Burg Canossa.",
+    "grund": "Eine konkrete Szene mit Personen und Ort trägt die Erklärung und macht den Machtstreit zwischen Kaiser und Papst anschaulich."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In England zwangen Barone 1215 den König, Rechte zu verbriefen. In Frankreich wuchs die Macht der Krone, in Deutschland die der Fürsten.",
+      "problem": "Im Abschnitt „Papst, Kaiser, Kreuz“ folgen Kreuzzüge, Pogrome, Canossa, Palermo, England, Frankreich und die Mongolen in dichter Reihe mit vielen Jahreszahlen; man muss zurücklesen, um den Faden zu halten."
+    }
+  ],
+  "urteil": "Ein dichter, gut lesbarer Kurztext mit starkem Einstieg und klarer Frage; er lohnt sich, weil die Erzählung im Mittelteil aus Namen und Jahreszahlen besteht, die nur knapp verbunden sind.",
+  "datum": "2026-12-31",
+  "stand": "28866e15276f"
+}

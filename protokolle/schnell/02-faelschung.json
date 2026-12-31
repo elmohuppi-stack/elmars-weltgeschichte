@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/habsburg/02-faelschung.md",
+  "ton": 4,
+  "ton_grund": "Szene am Anfang, dann Menschen und Konflikte als Träger des Textes; die Abschnitte über Eidgenossen und Teilungen werden sachlicher, bleiben aber erzählt.",
+  "ton_zitat": "Rudolf baute nicht nur auf Pergament.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Es ging, mühsam, mit vielen Herren statt mit einem.",
+    "grund": "Die Schlussargumente der Reihe werden nicht nur behauptet, sondern gegeneinander abgewogen und in einem pointierten Satz zusammengeführt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1444 wurde die Besatzung von Greifensee nach der Übergabe hingerichtet, von den eigenen Eidgenossen.",
+      "problem": "Im Abschnitt über Teilungen und Zürichkrieg folgen Jahreszahlen, Orte und Bündnisse dicht aufeinander; man muss zurücklesen, um Zürich, Schwyz, Habsburg und den Aargau auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Freilich trägt dieses Argument nur halb. Dieselbe Dauer hat hier einen Betrug befestigt. Geschichten binden auch dann, wenn sie erfunden sind.",
+      "problem": "„Freilich“ taucht in mehreren Abschnitten als Gelenk auf, und fast jeder Abschnitt endet mit einem Merksatz; das wirkt wie ein wiederkehrendes Muster und nimmt den letzten Sätzen etwas von ihrer Wirkung."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine gut erzählte und in sich schlüssige Geschichte; die dichten Eidgenossen-Abschnitte verlangen Aufmerksamkeit.",
+  "datum": "2026-12-31",
+  "stand": "2e79638c4a41"
+}

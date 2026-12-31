@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/wer-kontrolliert-die-kontrolleure.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist szenisch (Wirecard, Juni 2020), danach überwiegt die Erklärung von Zusammenhängen; die Polen-Passage hat Menschen und Konflikt, bleibt aber sachlich.",
+  "ton_zitat": "Ein Teil der Lehre ist unangenehm: Die Warner kamen von außen und hatten eigene Interessen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Im Juni 2020 teilt ein Unternehmen aus Aschheim bei München mit, dass 1,9 Milliarden Euro nicht zu finden sind.",
+    "grund": "Ein konkreter Moment mit Ort und Summe trägt den Einstieg und stellt die Frage, um die es geht."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "In Polen beginnt der Streit um das Verfassungsgericht.",
+      "problem": "Die Stationen sind nicht in zeitlicher Reihenfolge: Der Eintrag 2016 steht vor dem Eintrag 2015. Außerdem nennt der Text den Zatarra-Bericht nicht beim Namen, den der Kopf als Station führt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Kontrolle ist kein Amt, sondern eine Lage, in der jemand Nein sagen kann und überlebt.",
+      "problem": "Die Formel „kein X, sondern Y“ steht als Merksatz am Ende des Abschnitts und wirkt wie eine fertige Lehre. Ähnlich gebaut sind „Erstaunlich war nicht …, Erstaunlich war …“ und „Die Kontrollen haben nicht versagt …“; in Serie fallen sie auf."
+    }
+  ],
+  "urteil": "Lesenswert, weil der Einstieg Spannung hat und die Thesen klar sind; die Mitte argumentiert stärker, als sie erzählt, und die Stationen müssen in die richtige Reihenfolge.",
+  "datum": "2026-12-31",
+  "stand": "dde864a44816"
+}

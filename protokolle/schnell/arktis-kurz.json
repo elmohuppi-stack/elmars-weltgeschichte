@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/arktis-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Text trägt Menschen und Konflikte, Rae, Dickens und die Zeugen, bleibt aber im Abschnitt über die Schiffe und Franklins Zettel etwas berichtender und kehrt am Ende zur Erzählung zurück.",
+  "ton_zitat": "Rae hielt das für glaubwürdig und schrieb es auf.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Das goldene Band in Raes Hand war eine Aussage.",
+    "grund": "Der Schluss nimmt das Bild vom Einstieg wieder auf und macht aus einem Gegenstand den Kern der Frage, wem man glaubte."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Der Schriftsteller Charles Dickens griff nicht Rae an, sondern dessen Zeugen.",
+      "problem": "Die Form „nicht X, sondern Y“ kehrt in mehreren Abschnitten wieder, etwa bei Dickens und bei Franklins Leuten. Beim Vorlesen fällt das Muster auf und nimmt dem Gegensatz etwas von seiner Schärfe."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text verbindet Franklins Verschwinden mit der Frage, wer Zeugen glauben darf, und findet dafür eine starke Schlusspointe; das Muster im Satzbau bremst nur leicht.",
+  "datum": "2026-12-31",
+  "stand": "207452fdf0d5"
+}

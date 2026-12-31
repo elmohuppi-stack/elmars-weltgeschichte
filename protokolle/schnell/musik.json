@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/musik.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene aus Cincinnati, danach überwiegen Erklärungen und kurze Vignetten; der Ton bleibt im Verlauf ziemlich gleich.",
+  "ton_zitat": "Ein solches Instrument brauchte mehrere Spieler und viel Metall.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wenn der letzte Ton verklungen war, gab es nichts mehr, was man noch einmal hervorholen konnte.",
+    "grund": "Der Satz macht die Ausgangsfrage des Artikels körperlich greifbar und trägt den ganzen Text."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Es war Gottesdienst, Stadtfest und Politik zugleich.",
+      "problem": "Das Muster „kein X, es war Y“ und Merksätze am Ende mehrerer Absätze (etwa „In beiden Fällen war Musik kein Schmuck.“) kehren häufig wieder und machen den Ton belehrend."
+    }
+  ],
+  "urteil": "Lesenswert und gut verständlich, weil Lieder, Instrumente und Menschen den Text tragen; die Pointen wiederholen sich allerdings etwas zu oft.",
+  "datum": "2026-12-31",
+  "stand": "393b0041c932"
+}

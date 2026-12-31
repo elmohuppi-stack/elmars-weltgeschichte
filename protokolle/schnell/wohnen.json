@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/alltag/wohnen.md",
+  "ton": 3,
+  "ton_grund": "Berlin um 1900 und der Schlafgänger setzen eine Szene, doch der Großteil erklärt Wohnformen Epoche für Epoche; nur einzelne Abschnitte, etwa Göhre in Chemnitz, erzählen weiter.",
+  "ton_zitat": "Die Trennung galt vor allem in eine Richtung: nach unten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Göhre sah aber auch, was bürgerliche Ankläger gern übersahen.",
+    "grund": "Der Abschnitt über die Mietskasernen bleibt nicht bei der Empörung über die Enge, sondern zeigt Ordnung und Notlagen zugleich und gewinnt dadurch Tiefe."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Nicht überall stand ein Haus an seinem Platz.",
+      "problem": "Die Jurte bekommt ein eigenes, einabsätziges Kapitel zwischen „Anderswo“ und „Ein Zimmer für jeden“. Die Frage „Die Frage nach einem eigenen Zimmer stellt sich in so einem Haus ganz anders.“ wird nicht beantwortet, das Kapitel wirkt wie angehängt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Privatheit hat also mehr als eine Gestalt.",
+      "problem": "Mehrere Kapitel enden mit einem Merksatz wie diesem oder „So hat auch ein Fortschritt seinen Preis.“. Das bremst den Erzählfluss und klingt nach Lehrbuch."
+    }
+  ],
+  "urteil": "Ja, der Artikel zeigt mit Berlin, Rom und dem Hallenhaus anschaulich, wie lange Menschen ohne eigenes Zimmer lebten; die Merksätze am Kapitelende und das angehängte Jurte-Kapitel schwächen ihn etwas.",
+  "datum": "2026-12-31",
+  "stand": "75a7777f6a2f"
+}

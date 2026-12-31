@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/zukunft-der-demokratie-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene in Bergamo und einer nächtlichen Szene in Seoul, sonst wird vor allem erklärt und abgewogen; der Ton bleibt von Anfang bis Ende derselbe.",
+  "ton_zitat": "Wer so bauen kann, kann auch einen Irrtum im ganzen Land durchsetzen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ungarns Regierungschef Viktor Orbán hatte sich in sechzehn Jahren Wahlrecht, Gerichte und Medien passend gemacht.",
+    "grund": "Ein konkreter Fall macht die abstrakte Frage nach der Abwählbarkeit einer Regierung greifbar und verankert den Gedanken im Text."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Besonders heikel wird es, wenn viele den Ausnahmezustand selbst wollen.",
+      "problem": "Die Ansage „Besonders heikel wird es“ kündigt Gewicht an, statt es zu zeigen; mit Sätzen wie „Die Führung verweist denn auch“ wirkt der Text an einigen Stellen so, als würde er seine Wendungen vorab anmelden."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, denn der Text stellt eine echte Frage und bleibt bei ihr; er hängt nur an wenigen Stellen mit Ansagen und Formeln, die sich leicht streichen ließen.",
+  "datum": "2026-12-31",
+  "stand": "212ebdc6e8b5"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/alltag/mahlzeiten.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit eingestreuten Szenen (Bruegel, Georg III., Chemnitz); die Mitte ist sachlich entwickelt, der Schluss fällt wieder in Betrachtung, ohne Spannung zu erzeugen.",
+  "ton_zitat": "Warum? Wer nicht selbst arbeiten musste, konnte lange schlafen und lange wach bleiben, denn er konnte das Licht bezahlen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Europäische Reisende, die das für unsauber hielten, übersahen meist, dass in Europa selbst lange so gegessen wurde.",
+    "grund": "Der Abschnitt über das Essen mit der Hand dreht den Blick des Lesers auf die eigene Gewohnheit zurück und stellt eine Deutung auf, ohne zu belehren."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das ist keine fehlende Kultur, sondern eine eigene, mit genauen Regeln, welche Hand, wie man greift und wann man nimmt.",
+      "problem": "Die Formel „keine X, sondern Y“ kehrt in mehreren Abschnitten wieder und verliert dadurch an Schärfe; auch „Das ist kein Widerspruch“ und „Es war nicht immer so“ wirken wie Gliederungssignale statt wie Inhalt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Zu dieser Frühzeit passt auch ein späterer griechischer Brauch",
+      "problem": "Der Satz hängt an Homers früher Mahlzeit, springt dann ins Spätere, ohne die Zeitebene klar zu halten; ein Hörer muss zurückrechnen, was „Frühzeit“ und was „später“ heißt."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Lange war es vor allem Sache der Damen.",
+      "problem": "Verdacht: Die Behauptung zum Lunch steht ohne Beleg und ohne Erklärung, wer diese Damen waren und in welchem Zeitraum; sie wirkt eher wie eine Pointe als wie ein gesichertes Detail."
+    }
+  ],
+  "urteil": "Ein lesenswerter Längsschnitt mit guten Szenen und einer klaren Arbeitsthese; er leidet an einigen Gedankensprüngen und an wiederkehrenden Formeln, nicht am Stoff.",
+  "datum": "2026-12-31",
+  "stand": "89bc55a118b7"
+}

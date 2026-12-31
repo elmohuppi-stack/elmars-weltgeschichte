@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/antike/perserreich-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg am Felsen von Bisotun ist szenisch, die Mitte mit Kyros, Kambyses und Dareios wird zum Bericht mit Jahreszahlen, und der Schluss erklärt das System des Reiches.",
+  "ton_zitat": "Sein Sohn Kambyses nahm Ägypten. Dann starb er, und Dareios riss die Macht an sich.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der König saß im Winter in Babylon oder Susa, im Sommer im kühlen Ekbatana, zu Festen in der Persis.",
+    "grund": "Ein konkretes Bild vom Hof auf Wanderschaft macht die Herrschaft greifbar, ohne Fachwörter."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Antwort lautet also: durch einen Handel.",
+      "problem": "Der Merksatz kommt als Ansage im Stil einer Formel. Er ist eingängig, wirkt aber etwas belehrend, weil der Text die Antwort vorher schon in eigenen Worten gegeben hat."
+    }
+  ],
+  "urteil": "Lohnt sich: ein dichter, gut lesbarer Überblick mit Bildern und klarer Frage am Anfang, der mit Tempo und Sachgehalt überzeugt.",
+  "datum": "2026-12-31",
+  "stand": "a4e95f76f284"
+}

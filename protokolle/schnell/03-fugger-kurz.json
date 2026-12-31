@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/geld-macht/03-fugger-kurz.md",
+  "ton": 4,
+  "ton_grund": "Eine Szene (der Brief von 1523) eröffnet den Text, Fugger, Karl und Sigmund tragen die Mitte; im letzten Abschnitt wird der Ton erklärender.",
+  "ton_zitat": "Der Haken: Ein großer Teil des Vermögens hing bald an einer einzigen Familie, den Habsburgern.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "So mahnt niemand einen Kaiser, der sich nicht sicher ist, noch gebraucht zu werden.",
+    "grund": "Der Brief von 1523 stellt die Frage des Textes schon im Einstieg, und die Mitte beantwortet sie mit Zahlen und Abwägung."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Gekauft also? Stimmen wurden bezahlt, daran ändert kein schöneres Wort etwas.",
+      "problem": "Fragen in Serie (Warum, War es also, Gekauft also?) geben dem Abschnitt einen gleichförmigen Rhythmus, der die Spannung eher bremst."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Den neuen König wählten sieben Kurfürsten.",
+      "problem": "Kurfürsten und der Schwäbische Bund werden nicht erklärt; ohne Vorwissen fehlt, wer da wählt und wer da bezahlt."
+    }
+  ],
+  "urteil": "Lesenswert: starker Einstieg und eine klare Leitfrage, die bis zum Schluss beantwortet wird; die Stil-Muster und ein paar unerklärte Begriffe trüben das Lesen nur leicht.",
+  "datum": "2026-12-31",
+  "stand": "1855de15a9df"
+}

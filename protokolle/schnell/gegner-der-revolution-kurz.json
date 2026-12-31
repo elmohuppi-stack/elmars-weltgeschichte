@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/gegner-der-revolution-kurz.md",
+  "ton": 4,
+  "ton_grund": "Burke, Fox, Polen, die Vendée und Metternich tragen den Text mit Menschen und Konflikten; die Fakten kommen dort, wo die Geschichte sie braucht, und der Ton bleibt über alle Kapitel gleich.",
+  "ton_zitat": "Beide Seiten töteten Wehrlose. In Machecoul brachten Aufständische etwa 150 bis 200 Anhänger der Republik um.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Ja, rief Burke für alle hörbar, genau das bedeute es.",
+    "grund": "Die Szene aus dem Unterhaus setzt den Konflikt in einem Satz und lässt die Figuren selbst sprechen."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Einst waren beide Seite an Seite für die Siedler in Amerika eingetreten.",
+      "problem": "Tippfehler: „Seite“ muss „Seiten“ heißen. Der Fehler fällt beim ersten Satz der Einleitung auf und mindert kurz das Vertrauen in den Text."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine lebendige Kurzfassung mit klarer Deutung, die nur einen Tippfehler braucht.",
+  "datum": "2026-12-31",
+  "stand": "532924f437ec"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/geld-macht/09-weltkrieg-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eine Szene am Abendessen in London öffnet den Text, danach überwiegt Erklärung mit Zahlen und Zusammenhängen; die Spannung um die Frage, ob die Geldgeber den Krieg verlängert haben, hält bis zum Schluss.",
+  "ton_zitat": "Dass Berlin gezahlt hat, ist sicher.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "London, Ende April 1904. Ein Japaner sitzt beim Abendessen und wird ausgefragt.",
+    "grund": "Der Einstieg setzt eine konkrete Szene mit einer klaren Frage, die der ganze Artikel am Ende beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Rund 2,3 Milliarden Dollar Kredit gingen an Großbritannien und seine Verbündeten, 27 Millionen an Deutschland.",
+      "problem": "Im Abschnitt über den Kriegseintritt stehen Kreditsummen, Daten und Ereignisse dicht hintereinander; an dieser Stelle muss man zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Lehrer warben in der Schule und Pfarrer in der Gemeinde, Plakate füllten das Land.",
+      "problem": "Die Überschrift „Die Lehrerin als Gläubigerin“ verspricht eine Figur, der Abschnitt bleibt aber bei Lehrern im Plural und erzählt kein Schicksal; die Überschrift und der Inhalt passen nicht ganz zusammen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text führt klar von der Szene zur Gegenfrage und liefert eine eigene Antwort; die Dichte im Mittelteil und die Überschrift des zweiten Kapitels kosten etwas Griff.",
+  "datum": "2026-12-31",
+  "stand": "bc976ca35314"
+}

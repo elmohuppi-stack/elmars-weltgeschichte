@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/macht/10-regeln-schreiben.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Keynes, White und Connally tragen die Abschnitte, Zahlen und Verträge kommen dort, wo die Geschichte sie braucht; der Ton bleibt bis zum Schluss ruhig und sachlich, ohne sich zu verändern.",
+  "ton_zitat": "Die Verhandlungen waren für die Briten eine Ernüchterung.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Keynes hatte die elegantere Idee. White hatte das Geld hinter sich.",
+    "grund": "Der Gegensatz zwischen Idee und Macht fasst die Leitfrage des Teils in einem Satz zusammen und führt die beiden Männer ein."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Nachdem London Anfang Dezember den Abzug zugesagt hatte, kam das Paket: rund 1,3 Milliarden Dollar, teils sofort, teils auf Abruf.",
+      "problem": "Im Suez-Abschnitt folgen Datum, Währungskurs, Reserven, Kreditgeber und Summen dicht aufeinander; wer nicht sofort rechnet, verliert den Faden zwischen Pfund, Fonds und Kabinettsbeschluss."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Es war kein Zwang mit Waffen.",
+      "problem": "Das Muster „Es war kein X“ mit anschließendem Gegensatz kehrt mehrfach wieder, etwa bei der Marshallhilfe und den Regeln der Nachkriegszeit; so wirken die Gegenüberstellungen am Ende eines Abschnitts vorhersehbar, und die Merksätze schließen fast jeden Absatz."
+    }
+  ],
+  "urteil": "Lesenswert, weil Keynes, White, Suez und Nixon eine klare Frage tragen; die Schwächen liegen in wiederkehrenden Stilmustern und in den Zahlenketten des Suez-Abschnitts.",
+  "datum": "2026-12-31",
+  "stand": "e62aa576fe46"
+}

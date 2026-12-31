@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/soldaten/07-napoleon.md",
+  "ton": 4,
+  "ton_grund": "Erzählung mit Substanz: Zwei Männer und eine Marketenderin tragen den Text, und Fakten kommen dort, wo die Geschichte sie braucht; der Ton bleibt im Verlauf stabil, im letzten Drittel wird er reflektierender, aber nicht trockener.",
+  "ton_zitat": "Die Männer zwangen Bauern, Verstecke zu zeigen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Der Oberst legt seinen Mantel über das Dach, der Wundarzt tut, was er kann.",
+    "grund": "Die Eröffnungsszene verbindet Kälte, Geburt und Gewalt des Krieges in einem Bild und zieht sofort hinein."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Man sollte diesen Unterschied im Kopf behalten.",
+      "problem": "Ein Merksatz, wie ihn der Text mehrfach setzt; er wirkt belehrend und unterbricht den Erzählfluss, obwohl die Szene schon für sich spricht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Marketenderinnen waren keine Wohltäterinnen. Sie waren Händlerinnen mit Gewerbeschein",
+      "problem": "Das Muster „keine X, sondern Y“ ist hier eine Ansage, die die Szene vorwegerklärt, statt sie wirken zu lassen."
+    },
+    {
+      "feld": "form",
+      "zitat": "bis Kairo, Lissabon und Moskau",
+      "problem": "Die Zusammenfassung nennt Lissabon, im Text kommt Lissabon nicht vor; der Vorspann passt an dieser Stelle nicht genau zum Text."
+    }
+  ],
+  "urteil": "Lohnt sich: eine starke, konkrete Erzählung über den einfachen Soldaten, der Text trägt bis zum Schluss; die Schwäche liegt in ein paar belehrenden Merksätzen und dem Vorspann.",
+  "datum": "2026-12-31",
+  "stand": "f3cf7afb6939"
+}

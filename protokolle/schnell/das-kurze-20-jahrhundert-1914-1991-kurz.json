@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/das-kurze-20-jahrhundert-1914-1991-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg in Sarajevo und der Schluss mit der roten Fahne im Kreml erzählen szenisch, die Mitte kippt in Berichtsabsätze mit Jahreszahlen und Ereignissen.",
+  "ton_zitat": "In Deutschland wird Hitler 1933 Kanzler, nicht durch eine Mehrheit der Wähler, sondern weil konservative Politiker glauben, ihn lenken zu können.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Zwei Schüsse töten den Thronfolger Österreich-Ungarns und seine Frau.",
+    "grund": "Der Anfang setzt mit einer konkreten Szene ein, die sofort Spannung und die Frage nach dem Weg in den Krieg aufwirft."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "Keines der großen Reiche war zum Untergang verurteilt. Dann kam der Krieg.",
+      "problem": "Die Frage „Wie konnte das geschehen?“ wird nur durch die Reihenfolge der Ereignisse beantwortet. Warum der Krieg die Reiche zerbrechen ließ, bleibt offen; die Antwort wird auf spätere Kapitel verschoben."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Kühlschrank, Fernseher und Auto ziehen ein, Antibiotika retten Leben, Frauen erstreiten sich Rechte, und 1969 betreten zwei Menschen den Mond.",
+      "problem": "Diese Aufzählung reiht Neuerungen ohne Zusammenhang aneinander, und im Abschnitt „Zwei Blöcke und viele neue Staaten“ folgen Kriege, Unabhängigkeiten und China in einem Atemzug. Man muss zurücklesen, um die Linien auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Nichts davon war unausweichlich. Fast jedes Mal hätten Menschen auch anders entscheiden können.",
+      "problem": "Der Merksatz am Schluss ist ein Muster, das die Erzählung mit einer Lehre abschließt; zudem kehrt die Formel „nicht …, sondern“ mehrfach wieder."
+    }
+  ],
+  "urteil": "Ein lebendiger Einstieg und ein klarer Faden über das Jahrhundert, der Text bleibt in der Mitte aber eher Chronik, die Deutung ist dünn; das Lesen lohnt sich.",
+  "datum": "2026-12-31",
+  "stand": "071eea864f1d"
+}

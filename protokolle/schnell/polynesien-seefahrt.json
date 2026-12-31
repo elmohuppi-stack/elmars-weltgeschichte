@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/polynesien-seefahrt.md",
+  "ton": 4,
+  "ton_grund": "Anfang und Schluss sind szenisch, und Menschen wie Mau, Thompson und Tupaia tragen auch die Mitte; einzelne Abschnitte wie Der große Schub werden dagegen sachlicher und erklärender.",
+  "ton_zitat": "Ein einzelnes Beil beweist freilich keinen regen Verkehr. Es kann nur einmal mitgereist sein.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Mau hatte etwas in seinem Schnabel gesehen, einen kleinen Fisch.",
+    "grund": "Die Rahmenszene wird am Ende aufgelöst, und das Detail des Fisches im Schnabel macht die Erklärung anschaulich, ohne sie zu verflachen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Beweisen lässt sich keines dieser Motive.",
+      "problem": "Die Formel „Beweisen lässt sich …“ und ähnliche Schlusssätze (etwa „Entschieden ist das nicht.“) kehren mehrfach wieder und wirken dadurch wie ein Muster, das die Vorsicht formelhaft macht."
+    }
+  ],
+  "urteil": "Das Lesen lohnt sich: Die Rahmenszene um Mau und den Vogel trägt den Text, die Mitte ist sachlich, aber gut belegt und klar; die Vorsicht-Formeln sind das Einzige, was stört.",
+  "datum": "2026-12-31",
+  "stand": "c1450f43ac8a"
+}

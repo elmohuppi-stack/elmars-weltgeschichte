@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/mittelalter/moguln-in-indien-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit erzählerischen Momenten: Der Anfang ist eine Szene am Hof Akbars, die Mitte und der Abschnitt Der Glanz tragen Menschen, aber die Abschnitte Viele Wege hinein und Die Härte bleiben oft bei Ereignissen und Namen.",
+  "ton_zitat": "Der Thronkampf gehörte zum System, denn eine feste Erbfolge gab es nicht.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Gastgeber, Akbar, fragt und hört zu.",
+    "grund": "Der Text beginnt mit einer konkreten Szene an einem Ort und mit Menschen, die sich streiten. Die Frage des Artikels ergibt sich daraus von selbst."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Sein langer Krieg gegen die Marathen erschöpfte das Reich, das nach 1707 zerfiel.",
+      "problem": "Die Marathen werden nirgends erklärt. Ohne Vorwissen weiß man nicht, wer sie waren und warum ihr Krieg das Reich erschöpfte. Ähnlich ergeht es den Parsen und Jainas im ersten Abschnitt."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Der Islam kam mit arabischen Händlern an die Küsten, mit einem Heer nach Sindh und mit Plünderern wie Mahmud von Ghazni ins Land.",
+      "problem": "Der Abschnitt Viele Wege hinein reiht in kurzer Folge Orte, Herrscher und Gruppen aneinander: Ghazni, Sindh, Delhi, Türken, Afghanen, Perser, Sufis, Kabir, Guru Nanak. Man muss an mehreren Stellen zurücklesen, um den Faden zu behalten."
+    }
+  ],
+  "urteil": "Ein dichter, aber lesenswerter Kurztext mit einem starken Anfang; die Mitte verlangt mehr Vorwissen als nötig, und die Marathen bleiben ohne Erklärung.",
+  "datum": "2026-12-31",
+  "stand": "b7e68c63f2e6"
+}

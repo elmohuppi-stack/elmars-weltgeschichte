@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/transistor-und-chip.md",
+  "ton": 4,
+  "ton_grund": "Die Erzählung trägt über den ganzen Text mit Menschen wie Brattain, Kilby, Faggin und Chang; in den Abschnitten zu Markt und Staat, Moores Gesetz und dem Abkommen von 1986 wird der Ton sachlicher, bleibt aber erzählend.",
+  "ton_zitat": "Die Zahlen kippten rasch. Bei der wichtigsten Speicherart fiel der Anteil der USA zwischen 1978 und 1986 von rund siebzig auf zwanzig Prozent.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Dann setzte sich Shima neben ihn und half.",
+    "grund": "Ein kurzer Satz nach einer Szene des Ärgers verwandelt einen Streit in eine Arbeitsbeziehung und trägt den Abschnitt über den 4004 mit wenigen Worten."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Bei der wichtigsten Speicherart fiel der Anteil der USA zwischen 1978 und 1986 von rund siebzig auf zwanzig Prozent",
+      "problem": "Im Japan-Kapitel und beim Halbleiterabkommen folgen Jahreszahlen, Prozentwerte, Firmennamen und Gesetze dicht hintereinander, sodass man zurücklesen muss, wer was war. Zwei, drei Zahlen je Absatz würden reichen."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "drei davon für die eigentliche Recheneinheit",
+      "problem": "Der Auftrag ist zuerst mit sieben Chips beschrieben, später ist vom Plan mit einem Prozessor und drei weiteren Chips die Rede. Die Zahlen passen nicht ohne Weiteres zusammen, der Text erklärt den Unterschied nicht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die ehrliche Antwort lautet: niemand allein.",
+      "problem": "Der Text setzt wiederkehrend Fragen und Merksätze an den Schluss von Abschnitten, etwa „Wer hat ihn also erfunden?“, „War das nun Markt oder Staat?“ und „Wer nur einen davon erzählt, erklärt die Sache halb.“ Das wiederholt sich oft genug, um aufzufallen."
+    }
+  ],
+  "urteil": "Ein gut lesbarer und spannender Längsschnitt mit starken Szenen; er wird vor allem in den Zahlenkapiteln dicht und lässt sich an zwei, drei Stellen verschlanken.",
+  "datum": "2026-12-31",
+  "stand": "012b26a8a0ba"
+}

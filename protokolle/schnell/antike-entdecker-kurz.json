@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/antike/antike-entdecker-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Text öffnet mit einer Szene am Ufer und trägt Menschen wie Gan Ying, Pytheas und Zhang Qian; in der Mitte wird er sachlicher und rechnender, bleibt aber bei Menschen und Konflikten.",
+  "ton_zitat": "Anderswo verreist man nicht, sondern rechnet.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Mann steht an einem Ufer und will hinüber.",
+    "grund": "Die Eröffnung setzt eine konkrete Person in eine konkrete Lage und stellt die Leitfrage, ohne sie auszusprechen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "einem Detail, das Herodot selbst nicht glauben wollte",
+      "problem": "Herodot wird nirgends vorgestellt; ohne Vorwissen bleibt offen, wer er ist und warum sein Zweifel zählt."
+    }
+  ],
+  "urteil": "Lesenswert: Die Szenen und die Frage nach dem Glauben tragen den Text, nur der Name Herodot braucht eine kurze Einführung.",
+  "datum": "2026-12-31",
+  "stand": "72c45db13653"
+}

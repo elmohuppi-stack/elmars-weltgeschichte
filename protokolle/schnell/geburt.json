@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/alltag/geburt.md",
+  "ton": 3,
+  "ton_grund": "Eine Szene zum Einstieg und einzelne Szenen wie die Amme oder Semmelweis tragen, dazwischen überwiegt die Erklärung; der Ton ändert sich nicht grundlegend.",
+  "ton_zitat": "Im 18. und 19. Jahrhundert entstanden Gebäranstalten, oft für arme und ledige Frauen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Nachts ruft jemand die Hebamme.",
+    "grund": "Der Einstieg holt den Leser mit einer konkreten Szene in die Zeit, Bilder wie Kerze, warmes Wasser und Tücher tragen die Atmosphäre, und die Frage des Artikels ist sofort da."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im Raum Trier fielen etwa 800 Frauen den Hexenprozessen zum Opfer; ein Historiker fand darunter nur drei verbrannte Hebammen.",
+      "problem": "Der Absatz „Regeln und Verdacht“ packt Jahrhunderte, Jahreszahlen, Pflichten, Hexenprozesse und einen Historiker in wenige Sätze. Man muss zurücklesen, um den Faden zu halten. Die Hexenprozess-Zahlen könnten in einen eigenen Absatz oder weg."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Was einer Frau in der Geburt hilft, hängt noch immer davon ab, wo sie lebt.",
+      "problem": "Der Schluss setzt einen Merksatz nach dem Muster der Ansagen und Schlusssätze, den der Text vorher nicht braucht. Die Zahlen sagen es schon; der Satz wirkt wie eine Lehre."
+    },
+    {
+      "feld": "form",
+      "zitat": "197 Mütter sterben je 100.000 Lebendgeburten",
+      "problem": "Der Stationen-Text liest sich so, als wären 197 Mütter gestorben. Gemeint ist eine Quote, der Fließtext sagt es richtig („etwa 197 je 100.000 Lebendgeburten“). Der Stationen-Text sollte angeglichen werden."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Artikel erzählt konkret, wie Geburt von Frauen zu Ärzten und Kliniken wandert; dichte Mitte und ein belehrender Schluss bremsen etwas.",
+  "datum": "2026-12-31",
+  "stand": "a1ba51c847ae"
+}

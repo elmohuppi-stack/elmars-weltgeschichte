@@ -1,32 +1,21 @@
 {
   "datei": "content/epochen/neuzeit/russland-sowjetzeit.md",
   "ton": 3,
-  "ton_grund": "Ein szenischer Einstieg mit dem Trinkspruch von 1945, danach überwiegend Erklärung in Abschnitten mit Zusammenhängen und Gegenüberstellungen; die Mitte wird argumentativer, die Menschen treten vor allem im Kirchen-, Dorf- und Terrorkapitel hervor und tragen den Text nur stellenweise.",
-  "ton_zitat": "Zugleich tötete sein Terror russische Bauern, Priester, Offiziere und Gelehrte in riesiger Zahl.",
+  "ton_grund": "Der Text erzählt mit einer Szene am Anfang und einzelnen Menschen wie Gagarin oder den Bauern, bleibt in der Mitte aber überwiegend eine entwickelnde Erklärung, die Zusammenhänge sauber aufbaut.",
+  "ton_zitat": "Der alte Staat ließ Eigentum, Kirche, Vereine und eine Presse bestehen, wenn auch begrenzt.",
   "dichte": "passend",
   "verstaendlichkeit": "gut",
-  "stil": "teils",
+  "stil": "gut",
   "inhalt": "gut",
   "deutung": "gut",
   "aufbau": "gut",
   "form": "gut",
   "staerke": {
-    "zitat": "Der alte Staat ließ Eigentum, Kirche, Vereine und eine Presse bestehen, wenn auch begrenzt.",
-    "grund": "Der Vergleich mit dem Zarenreich ist konkret und sachlich, und er hält die Leitfrage offen, statt sie vorschnell zu beantworten."
+    "zitat": "Am 9. Mai 1945 zogen in Moskau Menschen in Scharen auf den Roten Platz.",
+    "grund": "Eine konkrete Szene öffnet den Text, und der Satz „Ein seltsamer Satz“ führt aus ihr direkt in die Leitfrage."
   },
-  "befunde": [
-    {
-      "feld": "stil",
-      "zitat": "Das war eine Entscheidung, die in der Geschichte der Imperien selten ist.",
-      "problem": "Dieser Satz steht am Ende eines Absatzes und fasst ihn als Merksatz zusammen. Das geschieht häufiger, und der Text wirkt dadurch an mehreren Stellen belehrend statt erzählend."
-    },
-    {
-      "feld": "stil",
-      "zitat": "Raketen und Bomben gaben dem Land einen Rang, den kein Zar gehabt hatte.",
-      "problem": "Der Vergleich mit „kein Zar“ kehrt im Text mehrfach wieder und wird zum Refrain. Beim dritten Mal verliert er seine Wirkung."
-    }
-  ],
-  "urteil": "Lohnenswert: Die Leitfrage wird mit Gewicht beantwortet und die Urteile sind gerecht verteilt; die Mitte bleibt sachlich statt lebendig, und ein paar Merksätze und Wiederholungen bremsen das Lesen.",
-  "datum": "2026-12-28",
-  "stand": "d7739bfe80c6"
+  "befunde": [],
+  "urteil": "Das Lesen lohnt sich: ein durchdachter, ausgewogen argumentierender Text mit klarem Aufbau und einem starken Schluss, der eher erklärt als erzählt.",
+  "datum": "2026-12-31",
+  "stand": "37dfa1f8ec14"
 }

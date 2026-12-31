@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/tod/01-frueher-sterben-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit den Toten in Florenz und die Szene am Sterbebett sind erzählt, der Mittelteil erklärt aber Zusammenhänge und Forschungsstand, so dass der Text insgesamt im Erklärungston bleibt.",
+  "ton_zitat": "Wer plötzlich starb, hatte nicht gebeichtet und riskierte die Verdammnis.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Als die Friedhöfe voll sind, hebt man Gruben aus und schichtet die Leichen hinein, mit ein wenig Erde dazwischen.",
+    "grund": "Der Anfang holt mit einer konkreten Szene in den Text, und die Frage, ob man mit dem Tod im Frieden war, zieht durch alle Kapitel."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Ein Gedanke überrascht heute besonders.",
+      "problem": "Die Ansage kündigt nur an, was gleich kommt, und wiederholt sich als Muster in mehreren Abschnitten; der Satz davor würde auch ohne sie tragen."
+    }
+  ],
+  "urteil": "Lohnt sich: ein dichter, gut gegliederter Einstieg in den Umgang mit Tod und Sterben, der Szenen und Deutung gut verbindet; nur der Mittelteil fällt etwas stärker ins Erklärende.",
+  "datum": "2026-12-31",
+  "stand": "f45a1a60e5d9"
+}

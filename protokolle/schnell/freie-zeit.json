@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/alltag/freie-zeit.md",
+  "ton": 3,
+  "ton_grund": "Zusammenhänge werden entwickelt, und der Blaue Montag, Franklin und Blackpool tragen einzelne Szenen; im Mittelteil überwiegen aber Jahreszahlen und Gesetze, ohne dass Menschen den Text tragen.",
+  "ton_zitat": "Ein Verein gab dem Abend eine Ordnung, ein Fest im Jahr und Freunde, die man nicht geerbt hatte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der junge Benjamin Franklin, der in London in einer Druckerei arbeitete, fiel seinem Meister gerade dadurch auf, dass er montags nie fehlte.",
+    "grund": "Eine konkrete Person und ein überraschendes Detail machen den Brauch des blauen Montags anschaulich, bevor die Obrigkeit auftritt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Herzog Georg von Sachsen verbot den guten Montag 1520 und musste das Verbot 1531 wiederholen, weil sich niemand daran hielt.",
+      "problem": "Im Abschnitt Der blaue Montag folgen Jahreszahlen, Orte und Gesetze in dichter Reihe (1520, 1531, 1726, 1731, 1794). Man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Freie Zeit ist eine Errungenschaft, die man auch wieder verlieren kann.",
+      "problem": "Der Schlusssatz ist eine Merkformel, wie sie auch am Ende anderer Abschnitte steht. Er wiederholt die Arbeitsthese, statt etwas Neues zu sagen, und wirkt dadurch belehrend."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Geschichte der freien Zeit ist gut erzählt und vorlesbar, im Mittelteil wird es aber durch Jahreszahlen dicht.",
+  "datum": "2026-12-31",
+  "stand": "92c748a72f95"
+}

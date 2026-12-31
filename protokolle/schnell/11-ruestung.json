@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/geld-macht/11-ruestung.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Substanz: Der Text entwickelt die Mefo-Wechsel, die Steuern, die Sparer und die Besatzungsgelder Schritt für Schritt, mit Szenen am Anfang, bei Schacht und bei Churchill; die Zahlenreihen im Mittelteil bremsen den Erzählfluss, und der Ton bleibt dabei gleichmäßig.",
+  "ton_zitat": "Die Lösung bestand aus einem alten Werkzeug, dem Wechsel.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 20. Februar 1933 betraten etwa zwei Dutzend Männer das Amtshaus des Reichstagspräsidenten in Berlin.",
+    "grund": "Die Szene öffnet den Text konkret, mit Personen und Ort, und stellt die Leitfrage nach dem Geld, das danach fließt. Die Mefo-Erklärung mit dem Ablauf eines Wechsels ist dagegen anschaulich und gut zu verfolgen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Zentralbank hatte Nein gesagt, und das Nein hatte keine Folgen außer für die, die es ausgesprochen hatten.",
+      "problem": "Ein Merksatz am Ende eines Absatzes, dazu mehrere in dieser Art (etwa „Keiner von ihnen war gefragt worden.“). Am Ende vieler Abschnitte steht eine Pointe, die den Gedanken schon ausgesprochen hat; das wirkt nach der dritten Wiederholung wie ein Muster."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Die Verteidigungsausgaben stiegen zwischen 1940 und 1944 von 57 auf 138 Milliarden Rubel.",
+      "problem": "Der Abschnitt zur Sowjetunion und die Zahlenreihen im Teil zu Britannien und den USA drängen viele Beträge, Prozentsätze und Jahre in kurzer Folge. Man muss stellenweise zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Drei Millionen Reichsmark waren ungefähr so viel, wie knapp zweitausend Arbeitnehmer in einem Jahr verdienten.",
+      "problem": "Verdacht: Bei drei Millionen und knapp zweitausend Mark Jahreslohn wären es rund 1500 Arbeitnehmer. Der Vergleich stimmt nur, wenn der Jahreslohn 1933 deutlich niedriger lag als die später genannten knapp zweitausend Mark. Der Text erklärt das nicht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, Szene, Leitfrage und die Mefo-Mechanik tragen den Text; Dichte im Zahlenteil und die Merksätze am Absatzende bremsen ihn.",
+  "datum": "2026-12-31",
+  "stand": "dbe484b83b6e"
+}

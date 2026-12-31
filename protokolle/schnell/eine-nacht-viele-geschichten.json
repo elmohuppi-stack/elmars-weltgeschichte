@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/eine-nacht-viele-geschichten.md",
+  "ton": 4,
+  "ton_grund": "Die Bornholmer Straße, der Offizier Jäger und Domscheits Tagebuch tragen den Text als Erzählung mit Menschen und Konflikt; ab der Mitte wird er mehr Essay, mit Abschnitten wie Zwei Fernblicke und Was alle haben, die vor allem abwägen.",
+  "ton_zitat": "Die Grenzer haben keine neue Weisung. Zuerst vertrösten sie die Wartenden auf den nächsten Tag.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer so spricht, ist nicht mehr derselbe wie der Mann mit dem Abendbrot.",
+    "grund": "Der Artikel vergleicht Jägers frühe Erzählung mit seinem späteren Bekenntnis und macht daraus eine Figur mit Entwicklung, statt nur zwei Zitate nebeneinanderzustellen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Bei Krenz 1989 eine Führung, die entschied, und 2024 die Soldaten vor Ort.",
+      "problem": "Der Absatz Was alle haben und was jeder weglässt bringt in einem Zug sechs Stimmen mit Namen, Jahreszahlen und Ursachen. Man muss zurücklesen, um zu behalten, wer was sagt."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Darauf antwortet auch die Leitfrage. Dasselbe Ereignis kann Befreiung, Verlust, Triumph und Sorge sein, weil ein Ereignis noch keine Erzählung ist.",
+      "problem": "Die Antwort auf die Leitfrage kommt im Schluss, nachdem Was alle haben und Ist also alles Ansichtssache? dieselbe Einsicht schon gezogen haben. Der Schluss wiederholt damit, was der Text zweimal gesagt hat, statt noch etwas Neues zu bringen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Frühe Quellen sind deshalb nicht von selbst die besseren. Sie sind näher dran und zugleich blinder.",
+      "problem": "Solche Merksätze stehen am Ende vieler Abschnitte, etwa auch bei Wer das weiß, liest den Abend als Panne. Sie bremsen den Erzählfluss und klingen nach Lehrbuch."
+    }
+  ],
+  "urteil": "Ja, lesenswert: Die Szenen an der Bornholmer Straße und die Stimmen von Jäger und Domscheit tragen den Text, die späteren Abschnitte wiederholen aber ihre Einsicht und hätten kürzer sein dürfen.",
+  "datum": "2026-12-31",
+  "stand": "f8909c1c57be"
+}

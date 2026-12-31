@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/macht/09-rechnung-des-krieges.md",
+  "ton": 3,
+  "ton_grund": "Der Text ist überwiegend Erklärung mit Zusammenhängen und Zahlen; der Einstieg mit der Panzerfabrik in Charkiw und die Frauen in Willow Run tragen Szenen, doch die Mitte wird zunehmend zur Darlegung von Thesen und Quoten.",
+  "ton_zitat": "Solche Erfindungen erzeugen keine Panzer.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Keine dieser Schlachten war eine Rechenaufgabe.",
+    "grund": "Der Satz nimmt den Leser an die Hand und verhindert, dass die Zahlen des Krieges als bloße Rechnung erscheinen, und er leitet zur Frage über, wie Menschen und Zufall mit den Mitteln zusammenwirken."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Frankreich lieferte ihm so viel Nahrung wie die gesamte besetzte Sowjetunion und mehr Industriegüter.",
+      "problem": "Der Abschnitt „Europa als Beute“ und die Zahlenreihen in „Was aus Amerika kam“ häufen Prozentwerte, Schätzungen und Autorennamen so dicht, dass man beim Hören kaum behält, welche Zahl für welchen Staat gilt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Zahl zeigt, was Zeit und Kapital bewirken.",
+      "problem": "Merksätze wie dieser und „Solche Erfindungen erzeugen keine Panzer.“ stehen am Ende fast jedes Abschnitts. Das Muster lenkt die Deutung vor, obwohl die Zahlen selbst das Gewicht tragen."
+    }
+  ],
+  "urteil": "Lohnt sich: ein gut erzählter, sorgfältig vorsichtiger Gang durch die Kriegswirtschaft mit starkem Einstieg, dessen Mitte mit Zahlen und Merksätzen allerdings dichter und belehrender wird.",
+  "datum": "2026-12-31",
+  "stand": "f33abcb44322"
+}

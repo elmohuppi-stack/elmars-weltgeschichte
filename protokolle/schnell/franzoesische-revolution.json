@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/franzoesische-revolution.md",
+  "ton": 4,
+  "ton_grund": "Szenen wie der Regen auf dem Marsfeld, die Flucht nach Varennes und die Gefängnismorde tragen den Text; die Abschnitte zu Finanzen, Verfassung und Direktorium sind sachlicher, bleiben aber erzählerisch geführt.",
+  "ton_zitat": "Der Anwalt aus Arras, den man den Unbestechlichen nannte, lebte bescheiden und suchte keinen Reichtum.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Maschine galt als Fortschritt: Sie tötete schnell und bei jedem gleich, ob Herzog oder Dieb.",
+    "grund": "Ein knapper Satz macht aus einer technischen Neuerung eine Haltung der Zeit und verbindet sie mit dem Schicksal des Königs."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Im Dorf Le Pin-en-Mauges lebte der Fuhrmann und Wollhändler Jacques Cathelineau",
+      "problem": "Das Kapitel heißt „Der Bäcker von Le Pin“, und Cathelineau knetet Brotteig, wird aber als Fuhrmann und Wollhändler vorgestellt. Der Titel passt nicht zum Text, und die Sache wird nicht aufgelöst. Verdacht: ein Widerspruch im Kapitelkopf."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "1797 brachten die Wahlen eine royalistisch geprägte Mehrheit.",
+      "problem": "Die Abschnitte zum Direktorium reihen Staatsstreiche, Gesetze, Wahlen, Schulden und Feldzüge in kurzer Folge aneinander. Man muss zurücklesen, um die Regierungen und Wahlgänge auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Revolution richtete nun ihre eigenen Leute hin.",
+      "problem": "Viele Absätze enden mit einem Merksatz, der den Gedanken des Absatzes noch einmal zusammenfasst („Die Revolution hatte gezeigt, wozu Angst sie treiben konnte.“). Das wirkt mit der Zeit belehrend."
+    }
+  ],
+  "urteil": "Ja, ein dichter, gut erzählter Überblick; am meisten Aufmerksamkeit verlangen die Direktoriumsjahre 1795 bis 1799 und der Widerspruch um den Bäcker im Vendée-Kapitel.",
+  "datum": "2026-12-31",
+  "stand": "0933a2560f08"
+}

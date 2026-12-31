@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/edo-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Eröffnung ist eine Szene vom Morgen in der Gasse, danach werden Wohnen, Schule und Feuer sachlich erklärt; Spannung entsteht kaum, nur der Feuer-Abschnitt hat Zug.",
+  "ton_zitat": "Man kaufte in kleinen Mengen bei Händlern, die durch die Gassen zogen",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Morgen riecht es nach Holzkohle und Suppe.",
+    "grund": "Der Einstieg holt den Leser mit Geruch und Geräuschen in die Gasse, bevor die Zahlen kommen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Wer wenig hatte, konnte es schnell greifen und fliehen.",
+      "problem": "Unklar, worauf sich „es“ bezieht und wer hier was greift; der Satz muss beim Vorlesen zweimal gehört werden."
+    }
+  ],
+  "urteil": "Ein kurzer, anschaulicher Blick in die Stadt, der neugierig auf die lange Fassung macht; die sachlichen Absätze tragen, der Einstieg gefällt.",
+  "datum": "2026-12-31",
+  "stand": "2fd107e27322"
+}

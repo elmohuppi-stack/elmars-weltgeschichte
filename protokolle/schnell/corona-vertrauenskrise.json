@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/corona-vertrauenskrise.md",
+  "ton": 3,
+  "ton_grund": "Ein kurzer erzählter Einstieg mit Li Wenliang, danach überwiegend Erklärung und Abwägung entlang der Leitfragen; zum Schluss wird der Ton mahnend, bleibt aber sachlich.",
+  "ton_zitat": "Ein Unfall verlangt keine Absicht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Beide Erklärungen sind möglich, keine ist bewiesen.",
+    "grund": "Der Text trennt klar zwischen offener Frage, widerlegter Behauptung und Belegtem, und die Abschnitte ziehen daraus getrennte Schlüsse."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Möglich war es durch jahrelange Vorarbeit an der mRNA-Technik",
+      "problem": "Die mRNA-Technik wird nie erklärt, ebenso wenig der Vektorimpfstoff von AstraZeneca. Ohne Vorwissen bleibt unklar, worin sich die Impfstofftypen unterscheiden, was den Nebenwirkungen-Abschnitt an dieser Stelle trägt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist ein Urteil über Transparenz, kein Beweis für Bestechung.",
+      "problem": "Das Muster „X, kein Y“ kehrt in mehreren Abschnitten wieder, etwa bei „Ein Irrtum unter Zeitdruck ist kein Verbrechen“ und „Wissenschaft lernt, und das ist kein Makel“. Es wirkt nach dem dritten Mal wie eine Formel und nimmt den Sätzen die Schärfe."
+    }
+  ],
+  "urteil": "Das Lesen lohnt sich: ein sorgfältig abgewogener Text, der Fragen trennt und Belege nennt, dessen Erklärungen an einzelnen Stellen Fachbegriffe voraussetzen und dessen Formeln sich wiederholen.",
+  "datum": "2026-12-31",
+  "stand": "be9ca67d127c"
+}

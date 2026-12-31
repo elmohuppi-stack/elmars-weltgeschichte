@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-sturz.md",
+  "ton": 4,
+  "ton_grund": "Yorck, Reil und der Abschied in Fontainebleau tragen den Text, und Fakten kommen dort, wo die Geschichte sie braucht; mit den Deutungsabschnitten am Ende bleibt der Ton erzählend, nur etwas belehrender.",
+  "ton_zitat": "Ein Leipziger Kaufmann beschrieb im November in einem Brief, was aus seiner Stadt geworden war.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "In den letzten Tagen des Jahres 1812 steht der preußische General Yorck vor seinen Offizieren.",
+    "grund": "Eine konkrete Szene öffnet den Text, und die Leitfrage nach Völkern oder Monarchen wird am Ende ausführlich beantwortet, mit drei Sichtweisen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Erst am 7. August legte Metternich die österreichischen Forderungen förmlich als Ultimatum vor",
+      "problem": "Der Absatz über Prag und den Kriegseintritt Österreichs verbindet Verhandlungen, Nachrichten aus Spanien, Caulaincourt, den Rheinbund, den Ablauf des Waffenstillstands und die Kriegserklärung in einem Atemzug. Man muss zurücklesen, um die Reihenfolge zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das Elend war real, und die Stadt war damit allein.",
+      "problem": "Mehrere Abschnitte schließen mit einem Merksatz nach demselben Muster („Das war mehr, als je …“, „Beide dürften etwas Richtiges beschreiben“, „Das Wort blieb“). Wiederholt, nehmen sie den Schlüssen der Passagen die Wirkung und klingen nach Ansage."
+    }
+  ],
+  "urteil": "Das Lesen lohnt sich: ein gut erzählter Text mit starken Szenen von Tauroggen bis Fontainebleau, der am Ende die Leitfrage sauber beantwortet; die dichte Prag-Passage und die wiederkehrenden Merksätze bremsen ihn etwas.",
+  "datum": "2026-12-31",
+  "stand": "36daaf93f6a9"
+}

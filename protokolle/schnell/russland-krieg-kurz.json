@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/russland-krieg-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Eröffnung ist eine Szene mit Spannung, die Krim-Passage wird zum dichten Bericht mit Jahreszahlen und Namen, der Angriff-Abschnitt wird Aufzählung; insgesamt Erklärung mit Zusammenhängen.",
+  "ton_zitat": "Soldaten ohne Abzeichen besetzten die Krim, eine Abstimmung unter Besatzung besiegelte die Annexion, die die UN für ungültig erklärten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Viele erwarten, die Stadt werde in Tagen fallen. Sie fällt nicht.",
+    "grund": "Die Eröffnung setzt mit einer konkreten Szene und einer überraschenden Wendung ein und zieht den Leser sofort hinein."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Proteste, Krim, ein Aufsatz über die Einheit und am Ende der Großangriff",
+      "problem": "Die Zusammenfassung nennt die Abfolge Proteste, Krim, Aufsatz, Großangriff am Ende. Im Text kommt der Angriff aber schon zu Beginn und als Kapitel vor dem Schluss Warum; die Angabe passt nicht zur Gliederung."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "In Russland wurde der Protest leiser, Oppositionelle wie Nawalny wurden verfolgt. 2021 schrieb Putin, Russen und Ukrainer seien historisch eins.",
+      "problem": "Im Krim-Abschnitt stehen in einem Absatz Jahreszahlen, Opferzahlen, Verfolgung und ein Zitat nebeneinander; an dieser Stelle muss man zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Bei russischen Soldaten hat ein unabhängiges Portal über 300.000 Tote namentlich nachgewiesen.",
+      "problem": "Die Zahl wird einem nicht benannten Portal zugeschrieben. Das ist ein Verdacht, kein Fehler: Die Quelle sollte im Text genannt werden, damit die Zahl prüfbar ist."
+    }
+  ],
+  "urteil": "Ein kurzer, gut lesbarer Überblick mit starkem Einstieg und klarer Frage; er lohnt sich, auch wenn die Krim-Passage und die ungenannte Quelle für die Zahl der toten Soldaten nachzuarbeiten sind.",
+  "datum": "2026-12-31",
+  "stand": "455e4f15483b"
+}

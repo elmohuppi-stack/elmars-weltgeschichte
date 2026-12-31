@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/geld-macht/13-heute-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eine Szene am Anfang, dann überwiegend Erklärung mit einzelnen Menschen (Paulson, Draghi, Truss); der Schluss formuliert eine Lehre und wird trockener.",
+  "ton_zitat": "Die Gläubiger verkauften, die Zinsen schossen hoch, und die Notenbank musste einspringen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Versprechen hatte genügt, weil alle wussten, wer es gab.",
+    "grund": "Ein knapper Satz bringt den Kern der Macht auf den Punkt und verbindet die Mitte mit dem Einstieg."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Sicher ist: Über Sein oder Nichtsein großer Firmen entschied nun, wer mitten in der Panik frisches Geld bereitstellen konnte.",
+      "problem": "Ansage („Sicher ist:“) plus großes Pathos mit Shakespeare-Anklang; der Satz wirkt feierlicher als der nüchterne Sachverhalt verlangt."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Solche Macht folgt Regeln. Regeln lassen sich ändern.",
+      "problem": "Aufgesetzte Lehre im Zweischritt-Rhythmus; sie verallgemeinert den Fall Lehman zu einem Gesetz der Macht, ohne dass der Text das belegt."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Nach 49 Tagen war Truss zurückgetreten.",
+      "problem": "Verdacht: Die Zahl weicht von der meist genannten Amtszeit ab (rund 45 Tage). Nicht geprüft, nur zur Gegenprüfung notiert."
+    }
+  ],
+  "urteil": "Lesenswert: Der Einstieg zieht hinein und die Frage „Wer bestimmt?“ trägt bis zum Schluss, die Mitte ist sachlich, aber die Schlusslehre und einige Pathos-Sätze wirken aufgesetzt.",
+  "datum": "2026-12-31",
+  "stand": "fc032d76f500"
+}

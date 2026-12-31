@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/asien-nach-den-reichen-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Anfang ist eine Szene im Garten von Jakarta, die Mitte im Abschnitt „Der Aufstieg“ wird zur Aufzählung von Ländern und Jahreszahlen, am Ende kehrt die Erklärung zurück.",
+  "ton_zitat": "Dann wuchs die Wirtschaft: Japan, Südkorea, Taiwan, China, Indien, Vietnam.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Hinter den Zahlen stehen Familien, die in einer Nacht packten, und Nachbarn, die Verfolgte versteckten.",
+    "grund": "Die Opferzahlen werden in konkrete Menschen übersetzt, ohne den Text ins Pathos kippen zu lassen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1991 wurden in Zentralasien fünf Staaten geboren, 1997 ging Hongkong an China.",
+      "problem": "Der Absatz reiht Länder, Jahre und Ereignisse ohne Gewichtung aneinander; man muss zurücklesen, um den Faden wiederzufinden."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Antwort: Staaten in den Grenzen der Reiche, mit ihren alten Fragen.",
+      "problem": "Die Ansage „Die Antwort:“ vor einem Merksatz wirkt wie ein Muster, das sich in den Schlussabsätzen wiederholt."
+    }
+  ],
+  "urteil": "Lesenswerte Kurzfassung mit starkem Einstieg; die Mitte des Aufstiegs ist zu dicht und aufzählend, und genau dort fehlt der Erzählfaden.",
+  "datum": "2026-12-31",
+  "stand": "f2dd4739bf98"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/objektive-geschichte.md",
+  "ton": 3,
+  "ton_grund": "Überwiegend Erklärung, die Zusammenhänge entwickelt (Fischer, Carr, White, Koselleck), unterbrochen von Szenen wie 1964 an der Reise und dem Fischhändler; im letzten Drittel bleibt der Ton nüchtern-abwägend und wird stellenweise zur Merksatz-Prosa.",
+  "ton_zitat": "Die Bundesrepublik setzte sich gerade erst mit den Verbrechen des Nationalsozialismus auseinander, in Jerusalem stand 1961 Adolf Eichmann vor Gericht.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Fischer wollte wissen, was die deutsche Führung wollte und tat.",
+    "grund": "Der Abschnitt über Fischer und Clark macht den Streit verständlich, indem er zeigt, dass beide verschiedene Fragen stellen. Das ist die Stärke des ganzen Artikels: Er zerlegt eine scheinbar ausweglose Gegnerschaft in Fragen, die sich prüfen lassen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die ersten dreißig Hefte, die die Jahre von 1909 bis zum Kriegsbeginn abdecken, sind wahrscheinlich vernichtet worden",
+      "problem": "Der Abschnitt über Riezlers Tagebuch reiht Verlage, Herausgeber, Gutachter, Datierungen und Hefte in dichter Folge. Ohne Vorwissen verliert man leicht den Faden, welche Frage gerade geklärt wird (Echtheit, Lesart, Zugang)."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Redlich ist es, wenn man sie erkennen lässt.",
+      "problem": "Mehrere Absätze am Ende setzen einen knappen Merksatz als Pointe (\"Redlich ist es\", \"Dort kann einer von beiden auch falsch liegen\", \"Es ist kein endgültiges Urteil\"). Das wirkt routiniert und nimmt dem Leser den eigenen Schluss."
+    }
+  ],
+  "urteil": "Lohnt sich: ein durchdachter, gut erzählter Essay mit klaren Begriffen und einer Frage, die bis zum Schluss trägt; der späte Teil um Riezler leidet unter Dichte und die Absatzenden unter Routine.",
+  "datum": "2026-12-31",
+  "stand": "33641b3838a7"
+}

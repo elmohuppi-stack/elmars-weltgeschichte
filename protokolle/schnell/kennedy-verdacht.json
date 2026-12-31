@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/kennedy-verdacht.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit den Schüssen und der Festnahme ist szenisch, danach wird der Verdacht Schritt für Schritt erklärt und eingeordnet; der Ton bleibt erklärend und wird im letzten Drittel nicht bloß zusammenfassend.",
+  "ton_zitat": "Die Kommission arbeitete außerdem mit dem, was ihr die Behörden gaben.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Täter, der nicht mehr reden kann, und ein zweiter Mörder, der zum richtigen Zeitpunkt am richtigen Ort war",
+    "grund": "Der Artikel beginnt mit dem Gefühl, das den Verdacht erzeugt, und prüft es danach nüchtern an den Quellen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Es gab nachgewiesene Verschleierung durch Behörden.",
+      "problem": "Die Reihung mit „Es gab …“ und Merksätze wie „Große Wirkungen sollen große Ursachen haben.“ wiederholen sich im Schlussteil und klingen nach Formel statt nach eigener Argumentation."
+    }
+  ],
+  "urteil": "Ja, der Artikel lohnt sich: Er trennt sauber zwischen Belegtem und Offenem, und das Lesen hängt vor allem daran, dass der Schlussteil etwas formelhafter gerät als der Rest.",
+  "datum": "2026-12-31",
+  "stand": "8c6b37ed8ec5"
+}

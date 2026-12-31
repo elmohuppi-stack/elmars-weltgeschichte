@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/abraham-lincoln.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text, und die Fakten kommen dort, wo die Geschichte sie braucht; im Kriegsteil wird er sachlicher, bleibt aber erzählend.",
+  "ton_zitat": "Im Krieg lässt er Deserteure hinrichten, wenn er es für nötig hält.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Dass ein Präsident eine Abordnung freier Schwarzer zu sich bittet, um mit ihnen über ihre Zukunft zu reden, ist neu.",
+    "grund": "Eine konkrete Szene öffnet den Text, und die Frage, die sie aufwirft, wird am Ende beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im September hält sie Lee am Antietam auf, und McClellan lässt ihn entkommen.",
+      "problem": "Im Abschnitt „Der Oberbefehlshaber“ folgen Schlachten, Generäle, Minister und Gerichtsfälle in dichter Reihe, oft in einem Absatz. Man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist nicht die Sprache eines Siegers.",
+      "problem": "Am Ende fast jedes Abschnitts steht ein kurzer Merksatz nach dem Muster „Das ist nicht …“, „Es ist nur die halbe Wahrheit.“ Das Muster wiederholt sich und nimmt dem Schluss einzelner Passagen die Wirkung."
+    }
+  ],
+  "urteil": "Das Lesen lohnt sich: ein gut erzählter, ausgewogener Text, dessen Dichte im Kriegsteil und die wiederkehrenden Merksätze ihn etwas bremsen.",
+  "datum": "2026-12-31",
+  "stand": "566227653a60"
+}

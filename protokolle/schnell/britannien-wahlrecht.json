@@ -1,47 +1,47 @@
 {
   "datei": "content/epochen/neuzeit/britannien-wahlrecht.md",
   "ton": 4,
-  "ton_grund": "Erzählung mit Substanz: Peterloo, die Chartisten und die Suffragettes tragen den Text mit Menschen und Konflikten; die Abschnitte über die Reformgesetze und das Armengesetz sind lexikonhafter, der Ton wechselt also im Verlauf.",
-  "ton_zitat": "Wer hungerte, wollte das Gesetz mitbestimmen, das über seinen Hunger entschied.",
+  "ton_grund": "Der Ton ist erzählend: Peterloo, Fildes, Lees, die Zündholzarbeiterinnen und Emily Davison tragen den Text; in den Kapiteln über Gesetze und Wahlkreise wird er sachlicher und erklärender, bleibt aber mit Menschen und Konflikten verbunden.",
+  "ton_zitat": "Der Bericht sagte es offen: In ein solches Haus werde niemand freiwillig gehen.",
   "dichte": "dicht",
   "verstaendlichkeit": "teils",
-  "stil": "teils",
+  "stil": "gut",
   "inhalt": "gut",
   "deutung": "gut",
-  "aufbau": "gut",
+  "aufbau": "teils",
   "form": "gut",
   "staerke": {
-    "zitat": "Zurück blieben Verwundete, Tote, Hüte und Schuhe.",
-    "grund": "Der Peterloo-Einstieg baut mit konkreten Dingen und Zahlen eine Szene auf, die den Ernst des Tages zeigt, ohne ihn auszusprechen."
+    "zitat": "Ihr zweijähriger Sohn William Fildes fiel ihr aus den Armen und starb.",
+    "grund": "Eine konkrete Szene und ein namentlich genanntes Opfer machen das Massaker sofort greifbar, bevor der Artikel Zusammenhänge erklärt."
   },
   "befunde": [
     {
-      "feld": "dichte",
-      "zitat": "Ben Tillett, Tom Mann und John Burns führten sie, der Gewerkschafter Will Thorne hatte mit den Gasarbeitern vorgemacht, dass auch Ungelernte sich organisieren ließen.",
-      "problem": "Im Docker-Abschnitt und im Abschnitt über die Reformgesetze von 1867 bis 1884 folgen Namen, Daten und Gesetze dicht aufeinander; man muss zurücklesen, um den Faden zu halten."
+      "feld": "aufbau",
+      "zitat": "Die Frauen hatten die Frage früh gestellt.",
+      "problem": "Nach dem Abschnitt über die Zündholzarbeiterinnen und die Docker (1888/1889) springt der Text zurück ins Jahr 1865. Die Chronologie bricht, der Leser muss die Zeitebene neu einordnen."
     },
     {
-      "feld": "verstaendlichkeit",
-      "zitat": "Besitzer von Geschäften und Absolventen der Universitäten hatten noch eine zusätzliche Stimme, die erst später fiel.",
-      "problem": "Die Zusatzstimmen werden erst im Schlussabschnitt erwähnt, ohne dass vorher erklärt wird, was sie waren. Ein Leser ohne Vorwissen erfährt nicht, wer sie hatte und warum sie entfielen."
+      "feld": "dichte",
+      "zitat": "1884 erhielten auch die Männer auf dem Land, was die Stadtbewohner seit 1867 hatten",
+      "problem": "Im Abschnitt „Die Tür geht weiter auf“ folgen in kurzer Zeit Reformjahre, Gesetze, Ministerrücktritt und Wahlkreisneuordnung aufeinander. Man muss an mehreren Stellen zurücklesen, um den Faden zu halten."
     },
     {
       "feld": "verstaendlichkeit",
       "zitat": "Im Jahr darauf brachte er eine Petition mit 21 557 Unterschriften ein.",
-      "problem": "Das Pronomen „er“ steht nach dem Satz über Lydia Becker und bezieht sich auf John Stuart Mill, der im Absatz zuvor nur als Antragsteller von 1867 vorkommt. Man muss den Absatz zweimal lesen, um zu sehen, wer gemeint ist."
+      "problem": "Das Pronomen „er“ bezieht sich auf John Stuart Mill, steht aber nach Sätzen über Lydia Becker und Lilly Maxwell. Ohne Vorwissen ist unklar, wer die Petition einbrachte."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "den Dockertanner, sechs Pence die Stunde",
+      "problem": "Der Begriff Dockertanner wird nicht erklärt. Der Leser weiß nicht, dass es um eine Mindestvergütung für eine Schicht geht."
     },
     {
       "feld": "stil",
-      "zitat": "Was war das für ein Land, in dem die Forderung nach Stimmen mit Säbeln beantwortet wurde?",
-      "problem": "Rhetorische Fragen eröffnen mehrere Abschnitte (etwa bei den Suffragettes: „Haben die Suffragettes das Wahlrecht erkämpft?“). Das wiederholt sich und wirkt nach einer Formel, zumal dazu oft ein kurzer Ansage-Satz wie „Das war das Programm.“ kommt."
-    },
-    {
-      "feld": "inhalt",
-      "zitat": "Am selben Tag, an dem das Oberhaus zustimmte, stürzte Peel.",
-      "problem": "Verdacht, nicht geprüft (kein Internet): Nach meiner Kenntnis stimmte das Oberhaus der Aufhebung im Juni 1846 zu, Peel trat aber erst einige Tage später zurück. Das sollte gegen eine verlässliche Quelle geprüft werden."
+      "zitat": "Nur die jährliche Wahl wollte am Ende niemand.",
+      "problem": "Das ist ein Merksatz am Ende des Kapitels. Solche Schlusspointen kommen in mehreren Kapiteln vor und wirken bei häufigem Auftreten nach Schema."
     }
   ],
-  "urteil": "Lohnt sich: Peterloo, die Chartisten und die Suffragettes tragen den Text. Im Mittelteil zu den Reformgesetzen und Gewerkschaften wird es dichter und trockener, und einige Sätze setzen Begriffe voraus, die nicht erklärt werden.",
-  "datum": "2026-12-28",
-  "stand": "94a68925766b"
+  "urteil": "Lohnt sich, weil der Text die Wahlrechtsfrage an Menschen und Konflikten erzählt; die Schwächen liegen in einer gebrochenen Chronologie und einigen unklaren Stellen im Mittelteil.",
+  "datum": "2026-12-31",
+  "stand": "bb06e96ba108"
 }

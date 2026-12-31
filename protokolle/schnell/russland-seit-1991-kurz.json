@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/russland-seit-1991-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eine dichte Szene am Anfang, danach ein Bericht mit Erklärungen; die Mitte liest sich eher wie eine Chronik, und erst der Schluss gewinnt wieder an Zug.",
+  "ton_zitat": "1999 machte Jelzin den Geheimdienstchef Wladimir Putin zum Regierungschef.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Auf einer Moskauer Brücke stehen Schaulustige und sehen zu, wie Panzer auf das Parlament schießen.",
+    "grund": "Die Eröffnung setzt Ort, Gewalt und Zuschauer in einen Satz, und der folgende Hinweis auf 1991 verleiht dem Befehl Gewicht."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "In Tschetschenien führte der Staat zwei Kriege, die ganze Städte zerstörten.",
+      "problem": "Der Abschnitt „Der Absturz“ reiht Preisfreigabe, Verfassung, zwei Kriege, Privatisierung, Wahl und Rubelkrise in einem Absatz aneinander. Ohne Pause muss man sich jedes Ereignis einzeln merken, beim Vorlesen wird es unübersichtlich."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer Ordnung wollte, wollte nicht zwingend Unfreiheit.",
+      "problem": "Der Schlusssatz ist ein Merksatz nach dem Muster „Es war kein X, es war ein Y“ und kommt wie eine Pointe am Ende des Abschnitts; das wiederholt sich mehrfach im Text und wirkt formelhaft."
+    }
+  ],
+  "urteil": "Ein lesenswerter, ausgewogener Überblick mit starkem Einstieg, dessen dichter Mittelteil beim Lesen und Vorlesen Konzentration verlangt.",
+  "datum": "2026-12-31",
+  "stand": "95837865da69"
+}

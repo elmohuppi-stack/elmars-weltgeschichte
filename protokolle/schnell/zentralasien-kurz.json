@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/zentralasien-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein Szene-Einstieg mit dem Reiter vor Jalalabad, danach überwiegend Erklärung mit Motiven und Zusammenhängen; der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Die Betroffenen saßen nicht am Tisch.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer als Gesandter oder verkleideter Pilger kam, vermaß heimlich die Wege, mit Gebetsketten als Zählwerk.",
+    "grund": "Eine konkrete Szene mit einem überraschenden Detail macht die Spionage greifbar und verbindet Mitte und Einstieg."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1893 zog man die Durand-Linie, die die Paschtunen teilte. 1881 sprengten russische Truppen die turkmenische Festung Gök-Tepe und töteten Tausende auf der Flucht.",
+      "problem": "Im Absatz »Härte und Verträge« folgen vier Jahreszahlen, Orte und Ereignisse in drei kurzen Sätzen aufeinander; man muss zurücklesen, um Ursache und Ort zu behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "1893 zog man die Durand-Linie, die die Paschtunen teilte.",
+      "problem": "Die Durand-Linie, die Paschtunen und Gök-Tepe werden nicht erklärt; ohne Vorwissen bleibt offen, was die Linie bedeutete und wer die Paschtunen sind."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Antwort: Feldzüge, Geld und Kommissionen entschieden, die Menschen wurden gefragt, wenn man sie brauchte.",
+      "problem": "Die Ansage »Die Antwort:« als Merksatz am Schluss wirkt wie eine Formel, und sie fasst zusammen, was der Text schon gezeigt hat."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Britannien lernte in Afghanistan eine bittere Regel.",
+      "problem": "Die Lehre »Ein Land ließ sich leichter bezahlen als halten« wird als allgemeine Regel gesetzt, ohne dass der Text sie an den Fällen begründet; das klingt nach einer aufgesetzten Pauschallehre."
+    }
+  ],
+  "urteil": "Ein lesenswerter Kurztext mit starkem Einstieg und klarer Frage, der in der Mitte durch dichte Jahreszahlenreihen und unerklärte Namen an Tempo verliert.",
+  "datum": "2026-12-31",
+  "stand": "5f0bc155df06"
+}

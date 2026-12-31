@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/soldaten/11-zweiter-weltkrieg-kurz.md",
+  "ton": 4,
+  "ton_grund": "Zwei Menschen aus den Lagern, Reese und Nikulin, tragen den Text vom Eingangsbild bis zum Schluss; die Mitte wird sachlicher, bleibt aber an Namen und konkreten Fällen.",
+  "ton_zitat": "Die lange gepflegte Vorstellung einer sauberen Wehrmacht hat die Forschung widerlegt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Damm liegen Tote in Stapeln, so zugeschneit, dass sie wie Hügel aussehen.",
+    "grund": "Das Eingangsbild ist konkret und unheimlich, und es führt zwei Männer ein, die den Text tragen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Hinter den Soldaten standen Sperrabteilungen, vor ihnen ein Feind, der ihre Dörfer verbrannte.",
+      "problem": "Sperrabteilungen wird nirgends erklärt. Ohne Vorwissen bleibt unklar, wer hinter der Roten Armee stand und was diese Einheiten taten."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, die Erzählung mit Reese, Nikulin und Schmid trägt den Text, und die Frage nach Täter und Opfer bleibt bis zum Schluss offen.",
+  "datum": "2026-12-31",
+  "stand": "f2833eeb82c0"
+}

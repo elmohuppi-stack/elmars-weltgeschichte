@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/russland-sowjetzeit-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Kurzfassung eröffnet mit einer Szene im Kreml, danach überwiegt die Erklärung der Zusammenhänge; der Ton bleibt im Verlauf gleich.",
+  "ton_zitat": "Doch die Wirtschaft baute Panzer besser als Schuhe.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein seltsamer Satz für einen Staat, der die Nationen überwinden wollte.",
+    "grund": "Die Eröffnung mit dem Trinkspruch stellt die Frage des Artikels sofort und macht neugierig."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wer nur Kontinuität sieht, übersieht das Neue.",
+      "problem": "Der Satz ist ein Merksatz nach dem Muster „Wer nur … sieht“, dem ein zweiter Gegensatz folgt. Das wirkt aufgesetzt und lässt sich beim Vorlesen als Formel hören."
+    }
+  ],
+  "urteil": "Lohnt sich: eine klar erzählte und gut gegliederte Kurzfassung, die mit dem Trinkspruch neugierig macht und die Deutungsfrage im Urteil beantwortet.",
+  "datum": "2026-12-31",
+  "stand": "8e075e7ddc69"
+}

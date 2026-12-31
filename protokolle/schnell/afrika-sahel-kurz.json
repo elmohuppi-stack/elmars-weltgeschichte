@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/mittelalter/afrika-sahel-kurz.md",
+  "ton": 4,
+  "ton_grund": "Erzählung mit Substanz: Musa in Kairo, der Salzhandel und Timbuktu tragen den Text, die Fakten kommen dort, wo die Geschichte sie braucht; gegen Ende wird der Ton sachlicher, bleibt aber in der Erzählform.",
+  "ton_zitat": "Mali schrumpfte, als Thronkämpfe es schwächten und Goldwege an ihm vorbeiführten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Ein König aus dem Süden ist mit Tausenden Begleitern eingetroffen, und sein Gold wandert durch die Märkte.",
+    "grund": "Der Einstieg zeigt den König in einer konkreten Szene, bevor die Frage nach seinem Reichtum gestellt wird."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Am Niger übernahm Songhai, erobert von Sonni Ali und neu geordnet von Askia Muhammad, mit Statthaltern, Flotte und stehendem Heer.",
+      "problem": "Der Abschnitt „Ein König, zwei Welten“ reiht in wenigen Absätzen Sundiata, Ibn Battuta, Songhai, Sonni Ali, Askia Muhammad und Mekka aneinander; man muss an mehreren Stellen zurücklesen, und Sonni Ali und Askia Muhammad bleiben ohne Einordnung."
+    },
+    {
+      "feld": "form",
+      "zitat": "Und was Musa selbst über die Flotte seines Vorgängers auf dem Atlantik erzählte, beschäftigt die Fantasie bis heute.",
+      "problem": "Die Verweise auf #kapitel-4 und #kapitel-6 zeigen auf Anker, die es in dieser Kurzfassung nicht gibt; die verlinkten Themen (Eroberung Ghanas, Flotte auf dem Atlantik) kommen im Text nicht vor, der Leser findet also nichts, wohin der Link führt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine dichte, aber lebendige Kurzfassung mit klarer Frage und gutem Einstieg; die Anker-Verweise am Ende und die gedrängte Mitte sind die beiden Stellen, die man nachbessern sollte.",
+  "datum": "2026-12-31",
+  "stand": "dd967f8b3a9b"
+}

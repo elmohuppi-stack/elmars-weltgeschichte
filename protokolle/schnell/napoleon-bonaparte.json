@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-bonaparte.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Konflikte und Schauplätze tragen den Text vom Rückzug nach Fontainebleau bis zum Schluss; in den dichten Kapiteln zur Familie und zur Außenpolitik rückt die Erklärung stärker nach vorn, ohne den Erzählfaden zu verlieren.",
+  "ton_zitat": "Der Kaiser rechnete ihnen Truppen vor. Sie rechneten anders.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er gab nach, aber nur halb. Er wollte zugunsten seines dreijährigen Sohnes abtreten und schickte drei Unterhändler damit zum Zaren.",
+    "grund": "Die Szene aus Fontainebleau zeigt einen Mann, der nachgibt, ohne loszulassen, und erklärt damit das Thema des Artikels, bevor es ausgesprochen wird."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die Schwester Elisa regierte Lucca und später die Toskana, Pauline heiratete einen römischen Fürsten",
+      "problem": "Im Kapitel über die Familie und in den Abschnitten zu Spanien und Russland folgen Namen, Thronwechsel und Jahreszahlen in dichter Reihe; man muss mehrfach zurücklesen, wer wo regiert, und der Faden des Hauptgedankens geht darin kurz verloren."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Der Kaiser wusste, dass man Legenden am besten mit besseren Legenden bekämpft.",
+      "problem": "Solche Merksätze stehen am Ende von Absätzen immer wieder, ähnlich wie „Geblieben ist das Gemälde.“; sie fassen zusammen, was die Szene schon gezeigt hat, und wirken dadurch belehrend."
+    }
+  ],
+  "urteil": "Ein dicht erzählter, gut gebauter Artikel mit starker Mitte, der sich lohnt, dessen Familien- und Außenpolitikkapitel aber straffer und mit mehr Einzelszenen geschrieben sein könnten.",
+  "datum": "2026-12-31",
+  "stand": "7ed539debcd2"
+}

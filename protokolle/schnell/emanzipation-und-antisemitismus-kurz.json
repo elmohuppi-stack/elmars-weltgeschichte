@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/emanzipation-und-antisemitismus-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene mit einem Jungen am Stadttor, der Mittelteil wird dann sachlich mit Jahreszahlen erzählt, und am Schluss kommt ein Nachdenken über Gleichheit und Hass.",
+  "ton_zitat": "1879 verbreitete sich das Wort Antisemitismus.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Berlin, 1743. Ein schmächtiger Junge von vierzehn Jahren kommt zu Fuß an die Stadt.",
+    "grund": "Die Eröffnung zieht mit einer konkreten Szene und einer Person hinein, und die Frage am Ende des Einstiegs gibt dem Text eine Richtung."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Im Osten dagegen belebte der Chassidismus die Frömmigkeit.",
+      "problem": "Chassidismus, Reformjudentum und moderne Orthodoxie werden nur benannt und nicht erklärt; wer die Richtungen nicht kennt, kann die Unterscheidung nicht nachvollziehen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Unvermeidlich war das Folgende dennoch nicht.",
+      "problem": "Der Schlusssatz ist ein Merksatz nach dem Muster, das in den letzten Absätzen gehäuft auftritt, und wirkt eher wie eine Formel als wie eine Folgerung aus dem Erzählten."
+    }
+  ],
+  "urteil": "Ein dichter und gut erzählter Kurztext mit klarer Frage, dessen Lesbarkeit an wenigen unerklärten Richtungsbegriffen hängt.",
+  "datum": "2026-12-31",
+  "stand": "8a6d5de7e276"
+}

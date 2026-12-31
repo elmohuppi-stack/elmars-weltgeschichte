@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/verwaltungen-die-lernen.md",
+  "ton": 3,
+  "ton_grund": "Der Text erklärt Zusammenhänge in kurzen Abschnitten; eine Umzugsszene am Anfang und der Ablauf der Wohnbaubehörde tragen Fakten, aber Spannung entsteht selten, und der Ton bleibt von Anfang bis Ende gleich sachlich.",
+  "ton_zitat": "Wer die Gesetze nicht ändert, kann dieselbe Software kaufen und nichts gewinnen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine gedachte Szene, die viele kennen: Ein Mann zieht um und muss seine neue Adresse melden.",
+    "grund": "Der Einstieg holt den Leser mit einem alltäglichen Ärger ab und führt die Leitfrage des Textes an einem Beispiel ein."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Mit dieser Frage beginnt auch der nächste, ernstere Teil: Was geschieht, wenn die Regeln in Software gegossen werden und niemand mehr widersprechen kann.",
+      "problem": "Der Schluss verweist auf einen Folgeteil, den es nicht gibt. Der Text endet dadurch offen, und die Umzugsszene vom Anfang kehrt nicht wieder."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Vertrauen ist kein Geschenk, sondern eine Folge",
+      "problem": "Die Formel „kein X, sondern Y“ kehrt im Text mehrfach wieder, etwa bei Vertrauen, bei der Lösung und bei dem Staat, der kein Start-up ist. Dadurch wirkt das Muster wie eine feste Denkfigur und nicht wie eine eigene Formulierung."
+    }
+  ],
+  "urteil": "Lesenswert und klar erklärt; die Schwächen liegen in der Wiederholung einer Satzformel und einem Schluss, der auf einen nicht vorhandenen Folgeteil verweist.",
+  "datum": "2026-12-31",
+  "stand": "7cd4a6b06bb0"
+}

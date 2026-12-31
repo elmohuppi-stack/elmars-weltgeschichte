@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-erbe.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg und die Kapitel über Gefangenschaft, Begräbnis und Neffe tragen Menschen und Konflikte; in den Abschnitten über Gesetzbuch, Moderne und das Gedankenspiel wird stärker erklärt, der Erzählfaden reißt aber nie ab.",
+  "ton_zitat": "Der tote Napoleon wurde größer, je kleiner die lebenden Herrscher erschienen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er wiegt dreizehn Tonnen, und sechzehn schwarze Pferde in goldenen Decken ziehen ihn.",
+    "grund": "Ein konkretes Bild eröffnet den Artikel, und die Fakten stehen mitten in der Szene, ohne dass die Erzählung stockt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Eine enttäuschte Hoffnung kann länger leben als eine erfüllte.",
+      "problem": "Merksätze stehen am Ende vieler Absätze und erklären, was die Szene schon gezeigt hat. Das wiederholt sich so oft, dass es als Muster auffällt, zum Beispiel auch bei „Ein Gedankenspiel hilft beim Sortieren“ und „Damit kehrt sich die Legende beinahe um“."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: Die Geschichte trägt bis zum Schluss und bleibt nah an Menschen, geschwächt wird sie vor allem durch die vielen Merksätze am Absatzende.",
+  "datum": "2026-12-31",
+  "stand": "bec84a97cc95"
+}

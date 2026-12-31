@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/habsburg/08-maria-theresia-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eine Szene in Pressburg und ein nachdenklicher Schluss tragen den Text; dazwischen berichtet der Mittelteil über Reformen in gereihten Sätzen, und die Spannung kommt nur selten auf.",
+  "ton_zitat": "Ganz gelang der Plan nicht, und Ungarn blieb weitgehend außen vor.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Versammlung antwortet, sie wolle Leben und Blut geben.",
+    "grund": "Der Einstieg setzt eine konkrete Szene mit Menschen und einem Konflikt, und die Frage, warum eine Erbin bitten musste, zieht den Leser in den Text."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1774 folgte eine Schulordnung für Kinder von etwa sechs bis zwölf Jahren.",
+      "problem": "Im Abschnitt „Die Männer hinter der Krone“ folgen Kaunitz, van Swieten, Vampire, Pocken, Schulordnung, Folter und Frondienste dicht aufeinander, sodass man beim Lesen zurückblättern muss, um den Faden zu behalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Nach einem Aufstand in Böhmen begrenzte er 1775 die Frondienste, die Leibeigenschaft blieb.",
+      "problem": "Frondienste, Stände, Banat und Staatsräson werden nicht erklärt; ohne Vorwissen bleibt der Sinn dieser Stellen unklar."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Offen bleiben Fragen, die sich lohnen.",
+      "problem": "Die Ansage vor dem Schluss und die Merksätze am Ende mehrerer Absätze, etwa „Aber es stand.“, wiederholen ein Muster, das den Schluss eher behauptet als entwickelt."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Der Arzt Gerard van Swieten reformierte die Universität. Als aus Mähren Berichte über Vampire kamen, erklärte er sie aus natürlichen Ursachen.",
+      "problem": "Der Mittelteil reiht Reformen wie Perlen aneinander, und die Vampir-Episode wirkt wie eine Abschweifung; die Reformen folgen keiner Linie, auf die der Schluss zuläuft."
+    }
+  ],
+  "urteil": "Lesenswert, weil der Einstieg packt und die Schlussfrage nach Einsicht oder Not ernst genommen wird; der Mittelteil hätte mehr Zusammenhang und einige Erklärungen verdient.",
+  "datum": "2026-12-31",
+  "stand": "18101564c31b"
+}

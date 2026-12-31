@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/russland-voelker-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eine dichte Szene am Anfang, danach sachlich erklärend mit Zusammenhängen und wenigen Menschen; der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Zunächst förderten sie Sprachen, Schulen und einheimische Beamte und zogen Grenzen quer durch manche Völker.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wenige Stunden zum Packen, dann Güterwagen nach Kasachstan, mitten im Winter.",
+    "grund": "Die Eröffnungsszene bringt Ort, Zwang und Zeit in einem Satz und macht neugierig auf das Thema."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1939 und 1940 verschleppte der Staat auch Hunderttausende aus den neu besetzten Gebieten",
+      "problem": "Im Abschnitt „Ganze Völker in Güterwagen“ stehen sieben Jahreszahlen und etwa sechs Völker in Reihe. Man muss zurücklesen, um zu behalten, wer wann traf."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Treue galt dem Herrscher, nicht einem Volk.",
+      "problem": "Der Merksatz am Ende des Absatzes ist ein wiederkehrendes Muster des Textes. Er wirkt eher wie eine Lehre als wie ein Ergebnis aus dem Vorangegangenen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, dank der starken Eröffnung und der klaren Leitfrage; die Passage über die Deportationen ist allerdings zu dicht gepackt.",
+  "datum": "2026-12-31",
+  "stand": "39c9da219feb"
+}

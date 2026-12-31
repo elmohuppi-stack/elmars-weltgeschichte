@@ -23,10 +23,10 @@
     {
       "feld": "form",
       "zitat": "Die genaueste Sprachbeschreibung der alten Welt entsteht.",
-      "problem": "Die Station behauptet einen Superlativ, den der Text selbst nicht begründet; im Entwurf steht nur, Paninis Leistung nennt die Leistung „die vielleicht eindrucksvollste“, ohne sie mit anderen Sprachbeschreibungen zu vergleichen. Die Station sollte sich auf das belegte Maß beschränken."
+      "problem": "Die Station behauptet einen Superlativ, den der Text nicht begründet. Im Abschnitt über Panini wird Paninis Leistung nur als „vielleicht eindrucksvollste“ bezeichnet, ohne Vergleich mit anderen Sprachbeschreibungen. Die Station sollte sich auf das belegte Maß beschränken."
     }
   ],
   "urteil": "Ein lesenswerter, gut erklärter Längsschnitt mit starker Mitte; die Stilmuster am Absatzende und ein überzogener Superlativ in den Stationen sind die einzigen greifbaren Mängel.",
-  "datum": "2026-12-28",
-  "stand": "2adeb85c5998"
+  "datum": "2026-12-31",
+  "stand": "b1a353ed5e67"
 }

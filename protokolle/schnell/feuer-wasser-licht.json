@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/feuer-wasser-licht.md",
+  "ton": 3,
+  "ton_grund": "Der Text öffnet mit einem Bild und einer Szene aus der Vorzeit, danach überwiegt die Erklärung; einzelne Menschen wie der Wasserträger oder der Sklave mit Laterne tauchen nur kurz auf, und die Mitte bleibt sachlich.",
+  "ton_zitat": "Weißer Phosphor machte die Arbeiterinnen und Arbeiter in den Fabriken krank",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Schalter, ein Hahn, ein Herd. Wir drehen, und es ist warm, hell und nass.",
+    "grund": "Der Auftakt holt die heutige Selbstverständlichkeit mit wenigen Worten hervor, und der Rest des Textes erklärt, was dahintersteckt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Er ist jung, und er gilt nicht für alle.",
+      "problem": "Der Schluss wiederholt die Arbeitsthese als Merksatz; das wirkt eher wie eine Mahnung am Ende als wie ein neuer Gedanke."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text ist klar gegliedert und erklärt viel Alltägliches anschaulich; er bleibt aber eher Erklärung als Erzählung, weil Menschen selten im Mittelpunkt stehen.",
+  "datum": "2026-12-31",
+  "stand": "49f738c5a88e"
+}

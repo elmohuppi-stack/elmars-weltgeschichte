@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/buddha-kurz.md",
+  "ton": 4,
+  "ton_grund": "Die Szene am Sterbebett und die Ausfahrten aus dem Palast tragen den Text; der Abschnitt über Quellen und Datierung wird berichtender, am Ende kehrt die Erzählung zurück.",
+  "ton_zitat": "Er schor sich trotzdem Haare und Bart und legte das ockerfarbene Gewand an.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Ein alter Mann liegt zwischen zwei Salbäumen und wird sterben.",
+    "grund": "Der Einstieg setzt eine konkrete Szene und eine Frage, die der Text dann tatsächlich beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Legende sind die vielen Wunder.",
+      "problem": "Der Satz ohne Artikel stolpert beim Lesen und beim Vorlesen, obwohl er inhaltlich klar ist. Ähnlich gebaute Merksätze wie „Dass alles Entstandene vergeht, ist ein schwerer Satz“ kehren im Schlussteil wieder und bremsen den Fluss."
+    },
+    {
+      "feld": "form",
+      "zitat": "lesen Sie bei seinen Gegnern",
+      "problem": "Der Verweisabsatz wechselt zur Sie-Anrede, obwohl der Artikel sonst keine Leseranrede verwendet. Das wirkt wie ein Rest aus einer anderen Vorlage."
+    }
+  ],
+  "urteil": "Lohnt sich: eine gut erzählte Kurzfassung mit starkem Einstieg und einem Schluss, der die Frage nach dem Preis offen lässt; die Schwächen sind Stilkleinigkeiten am Ende.",
+  "datum": "2026-12-31",
+  "stand": "6508fc45ed47"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/ehernes-gesetz.md",
+  "ton": 3,
+  "ton_grund": "Die Eingangs- und Schlussszene im Saal erzählen, dazwischen wird Michels' Gesetz mit Beispielen und Gegenargumenten erklärt; der Ton bleibt über weite Strecken gleich.",
+  "ton_zitat": "Zehn Menschen können gemeinsam entscheiden. Zehntausend können es nicht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Gegen Mitternacht stimmt man über eine Frage ab, die das Leben der Organisation für Jahre bestimmen wird.",
+    "grund": "Die Eingangsszene zieht hinein, wirft die Leitfrage auf und kehrt am Ende in den Saal zurück, sodass der Text sich rundet."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das ist die vielleicht brauchbarste Antwort auf Michels.",
+      "problem": "Der Satz gehört zu einer Reihe von Ansagen mit „Das ist …“ („Das ist eine bemerkenswerte Forderung“, „Das ist auch eine Aussage“). Die Muster wiederholen sich und bremsen das Lesen, weil sie den Inhalt ankündigen, statt ihn zu sagen."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich: Die Erklärung ist klar, die Gegenbeispiele tragen den Text, und die Rahmenszene gibt ihm einen Faden; das Muster der Ansagen ist die einzige spürbare Schwäche.",
+  "datum": "2026-12-31",
+  "stand": "298ae2e5d337"
+}

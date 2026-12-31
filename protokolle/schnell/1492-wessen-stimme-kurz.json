@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/1492-wessen-stimme-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung und Reflexion mit wenigen Szenen (Bordbuch, Friedhof, Feiertag); der Text bleibt im Gedankengang und wird im Schluss eher zur Deutung als zur Erzählung.",
+  "ton_zitat": "Begegnung klingt nach Gegenseitigkeit und wurde schon 1984 als Beschönigung angegriffen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Fremder hatte ihnen Schwerter gezeigt, und weil sie kein Eisen kannten, schnitten sie sich.",
+    "grund": "Die Eröffnung holt mit einer konkreten Szene ins Geschehen und stellt die Quellenfrage gleich mit: Wer hat das aufgeschrieben, und was fehlt?"
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Ramón Pané lebte jahrelang auf Hispaniola und schrieb auf, was die Menschen dort erzählten",
+      "problem": "Hispaniola wird nicht erklärt, ebenso wenig die Taíno oder die Nahua im Schlussverweis. Ohne Vorwissen fehlt der Ort und die Gruppe, auf die sich der Text bezieht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Schweigen ist eben nicht dasselbe wie Verschwinden.",
+      "problem": "Der Absatz schließt mit einem Merksatz, der die Pointe schon ausspricht. Mehrere Absätze enden so; das wirkt routiniert und nimmt dem Leser den eigenen Schluss."
+    }
+  ],
+  "urteil": "Lohnt sich: ein klar gebauter, quellenkritischer Text mit starker Eröffnung und sauberer Trennung von Gesichertem und Vermutetem; die Lesbarkeit leidet nur an unerklärten Namen und an den routinierten Schlusssätzen.",
+  "datum": "2026-12-31",
+  "stand": "97e08b5f06ab"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/soldaten/12-vietnam.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Whitehurst, O’Brien und Dang Thuy Tram tragen den Text, der Ton bleibt bis zum Schluss erzählend, wird aber in den letzten Abschnitten stärker deutend.",
+  "ton_zitat": "Der Zug, die paar Leute, mit denen man die Wache teilte, war der wirkliche Ort der Treue.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Droge half, eine Lage zu ertragen, und als die Lage weg war, brauchten viele sie nicht mehr.",
+    "grund": "Ein persönliches Detail wird zu einer scharfen Erkenntnis über den Krieg, ohne dass der Text dabei belehrt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Kader waren mit Listen von Haus zu Haus gegangen.",
+      "problem": "Der Begriff „Kader“ wird im Artikel nie erklärt, ebenso wenig „Freifeuerzonen“ im nächsten Abschnitt. Ohne Vorwissen bleibt unklar, wer hier gemeint ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Es zeigt keine Soldatin aus Stahl, sondern eine junge Frau, die Angst hat und trotzdem weiterarbeitet.",
+      "problem": "Das „keine X, sondern Y“-Muster kehrt in mehreren Absätzen wieder, etwa auch bei „Der Roman ist Literatur, kein Protokoll.“. Es wirkt in der Mitte des Textes wie ein wiederkehrender Kunstgriff."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine starke Erzählung mit Menschen und Gegenbildern; es hängt an wenigen unerklärten Begriffen und einem wiederkehrenden Satzmuster.",
+  "datum": "2026-12-31",
+  "stand": "64b31debbf78"
+}

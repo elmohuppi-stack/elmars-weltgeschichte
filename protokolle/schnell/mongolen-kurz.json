@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/mittelalter/mongolen-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg in Buchara ist szenisch, danach überwiegen Zusammenhänge und Erklärungen; Spannung entsteht nur punktuell, etwa bei den Enkelfeldzügen.",
+  "ton_zitat": "Wie viele Menschen starben, weiß niemand genau.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Buchara, März 1220. Ein Mann mit ergrauendem Bart reitet in die große Moschee.",
+    "grund": "Eine konkrete Szene eröffnet den Text und weckt die Frage, wie dieser Mann so viel erobern konnte."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "1368 floh der letzte Kaiser der Yuan in die Steppe.",
+      "problem": "Die Dynastie Yuan wird nirgends erklärt; ohne Vorwissen bleibt offen, dass es das chinesische Kaiserhaus der Mongolen war. Dazu kommen Mamluken und Wesir ohne Erläuterung."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Antwort auf die Frage lautet also: Nicht eine angeborene Kriegslust trug den Sieg",
+      "problem": "Die Ansage „Die Antwort auf die Frage lautet also“ bremst die Erzählung und macht aus dem Schluss eine Merkformel."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut gebauter Kurztext, dessen Schwäche vor allem in einigen unerklärten Begriffen und einer formelhaften Schlussstelle liegt.",
+  "datum": "2026-12-31",
+  "stand": "dfad2563107d"
+}

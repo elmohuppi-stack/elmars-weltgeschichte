@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/gertrude-bell.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text, von der Eröffnungsszene am Naqib bis zur Schlussfrage; in den Kapiteln zu Aufstand und Kurdenfrage wird er sachlicher und reiht Zahlen und Verträge aneinander.",
+  "ton_zitat": "Die Frau, die in England gegen das Wahlrecht gestritten hatte, sorgte in Bagdad für Ärztinnen und Bücher.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ihre Macht war geliehen. Sie hatte keinen Befehl über Truppen und kein Ministerium.",
+    "grund": "Die These des Artikels wird an einer konkreten Beobachtung festgemacht und am Ende wieder aufgenommen, sodass der Lebensbogen eine Frage beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Scheich Mahmud Barzandschi, ein religiöses und weltliches Oberhaupt aus Sulaimaniya",
+      "problem": "Im Abschnitt „Berge und Gebetsführer“ folgen Barzandschi, Edward Noel, Mossul, das Öl, der Völkerbund und der Vertrag mit der Türkei in wenigen Absätzen, dazu viele Jahreszahlen. Man muss zurücklesen, um die Linie der Kurdenfrage zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Dass sie den König allein gemacht habe, ist eine Vereinfachung. Dass sie dabei unwichtig gewesen wäre, auch.",
+      "problem": "Das Muster „Dass …, ist …. Dass …, auch.“ wiederholt sich mit der Gegenüberstellung „Für die Beamtin war es …“ und mit „Ihre Macht war geliehen“ in mehreren Kapiteln. Die Wendungen nutzen sich ab und wirken eher wie Formel als wie Gedanke."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut erzählter Lebensbogen, der seine Frage ernst nimmt; die Kapitel zu Aufstand und Kurdenfrage sind dichter und trockener, und die Merksätze am Absatzende bremsen den Lesefluss.",
+  "datum": "2026-12-31",
+  "stand": "896d9021c142"
+}

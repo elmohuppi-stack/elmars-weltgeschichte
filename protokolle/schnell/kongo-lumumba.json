@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/kongo-lumumba.md",
+  "ton": 4,
+  "ton_grund": "Der Artikel beginnt mit einer Szene und trägt Menschen und Konflikte durch den ganzen Text; die Mitte wird analytischer, bleibt aber erzählend, weil jede Deutung an Personen und Telegramme gebunden ist.",
+  "ton_zitat": "Die Berufung auf Eisenhower kam also über zwei Stationen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Mann kann einen Auftrag verabscheuen und ihn trotzdem bearbeiten.",
+    "grund": "Der Artikel trennt sichere Belege, Zeugenaussagen und Deutungen und benennt Widersprüche, ohne sie zu glätten."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die Regierung, nun ausgerechnet unter Tshombe, setzte weiße Söldner ein, und die CIA stellte Flugzeuge, die von ihr geworbene Exilkubaner flogen.",
+      "problem": "In den Kapiteln über die Jahre 1964 und 1965 reihen sich Akteure, Orte und Daten dicht aneinander, sodass man zurücklesen muss, wer auf welcher Seite steht."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die sogenannten Simbas eroberten im August 1964 Stanleyville.",
+      "problem": "Der Begriff Simbas wird nicht erklärt, ebenso wenig wie das Projekt „Project Wizard“ im Kapitel über die Zahlungen an Mobutu; ohne Vorwissen bleibt beides unklar."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wie groß war der amerikanische Anteil an Mobutus Schritt?",
+      "problem": "Zwischenüberschriften und Übergänge arbeiten oft mit Fragen wie „War das ein Befehl?“ und „Und nach dreißig Jahren?“; in dieser Häufung wirkt das wie ein Muster, das den Lesefluss unterbricht."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, ein dichter, gut erzählter Text, dessen Mitte mit Namen und Datumsreihen strapaziert, aber nie den Faden verliert.",
+  "datum": "2026-12-31",
+  "stand": "3909e2804d95"
+}

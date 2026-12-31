@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/buddhismus-leben-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg mit dem Kaufmann und dem Wald trägt eine Erzählung, Mönche, Nonnen und Gaben werden als Menschen mit Interessen gezeigt, und die Frage nach der Frau am Tor treibt den Text voran; die Mitte wird etwas kühler, bleibt aber erzählend.",
+  "ton_zitat": "Zur Weihe einer Nonne gehören nach den meisten Überlieferungen auch Nonnen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Kaufmann lässt Wagen voller Münzen in einen Wald fahren.",
+    "grund": "Der Einstieg setzt mit einer konkreten Szene ein und gibt dem Thema sofort Menschen, Geld und einen Widerspruch, den der Text dann auflöst."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Der Widerspruch ist dabei nie verschwunden.",
+      "problem": "Der Schluss endet mit gleich gebauten Merksätzen („Der Widerspruch ist dabei nie verschwunden. Er hält den Kreislauf in Gang.“), die den Text eher beschließen als tragen. Das wirkt beim Vorlesen wie eine Ansage."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text führt mit Szenen und einer klaren Frage von den Gaben zur Rolle der Frauen und zum Reichtum der Klöster; nur der Schluss neigt zu Merksätzen.",
+  "datum": "2026-12-31",
+  "stand": "cf9f9339731d"
+}

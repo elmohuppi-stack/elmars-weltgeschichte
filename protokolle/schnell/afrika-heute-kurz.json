@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/afrika-heute-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Szene aus Nairobi am Anfang trägt, danach wird der Text überwiegend berichtend und Land für Land geordnet, ohne Menschen zurückzuholen.",
+  "ton_zitat": "Die Telefone verbinden Dörfer mit Märkten, und das Geld von Verwandten im Ausland ist in vielen Ländern wichtiger als die Entwicklungshilfe.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Nairobi: Eine Kundin tippt ein paar Zahlen ins Telefon, das Gerät der Marktfrau vibriert, die Ware ist bezahlt.",
+    "grund": "Der Einstieg zeigt in einer Szene, wie Afrika und Gegenwart zusammenkommen, und trägt den Artikel an den Anfang."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Ruanda wächst schnell, wird aber autoritär regiert. Nigeria streicht Subventionen und ringt mit Preisen.",
+      "problem": "Der Absatz „Acht Fälle in Kürze“ reiht acht Länder mit je mehreren Ereignissen aneinander. Man behält kaum, welches Land wofür steht, und muss zurücklesen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der Kongo liefert Kobalt, während im Osten die Rebellen der M23 und ein neues Bündnis unter dem früheren Präsidenten Kabila stehen.",
+      "problem": "M23 wird nicht erklärt, und Kabila steht ohne Vornamen und ohne Zeitangabe da. Ohne Vorwissen fehlt der Zusammenhang."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer Afrika verstehen will, sollte es wie jeden anderen Kontinent behandeln: als viele Länder mit eigenen Gründen.",
+      "problem": "Der Merksatz am Schluss wiederholt, was der Text schon dreimal gesagt hat („Die Wege gehen auseinander“). Er klingt nach Lehre und ersetzt die Deutung."
+    }
+  ],
+  "urteil": "Der Artikel lohnt sich wegen der Szene am Anfang und der Vielfalt der Länder; im Mittelteil fehlt ihm aber das Erzählen, und der Schluss wiederholt sich.",
+  "datum": "2026-12-31",
+  "stand": "6c73e75265e7"
+}

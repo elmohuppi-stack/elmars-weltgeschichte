@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/sonderwirtschaftszonen.md",
+  "ton": 3,
+  "ton_grund": "Ein Erklärstück: Der Einstieg in Shenzhen ist anschaulich, danach bleibt der Text bei Zusammenhängen und Abwägungen, ohne Menschen zu tragen, und der Schluss kehrt zur Szene zurück.",
+  "ton_zitat": "Man probiert, beobachtet, übernimmt. Wichtig ist, dass nicht jeder Versuch Erfolg haben muss.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Arbeit, Löhne, Grundstücke, alles wird neu verhandelt.",
+    "grund": "Der Einstieg verankert das Thema in einem konkreten Ort und Zustand, bevor die Begriffe kommen, und die Zahl von rund 300.000 Menschen korrigiert ein bekanntes Bild."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Zone von 1980 war kein Plan, dessen Ergebnis feststand.",
+      "problem": "Die „Es war kein X, es war ein Y“-Formel mit Merksatz am Ende des Kapitels tritt mehrfach auf, etwa auch bei „Das Verfahren zum Lernen ist dasselbe, der Preis ist verschieden“. Dazu kommen Ansagen wie „Ehrlich betrachtet ist die Bilanz gemischt“. Die Sätze tragen, aber der Rhythmus wird vorhersehbar."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Gute Praxis wäre: vorher festlegen, woran man Erfolg misst,",
+      "problem": "Die Forderung, Regeln für das Ende vor dem Anfang festzulegen, steht im Polen-Kapitel schon fast gleich. Das Italien-Kapitel bleibt bei drei Sätzen ohne Beleg, und der Abschnitt „Europas Zonen“ wirkt dadurch wie ein Vorspann für „Ein Blick nach Polen“."
+    },
+    {
+      "feld": "form",
+      "zitat": "Gerade in Afrika und Asien wurden",
+      "problem": "Nach dem Link folgt ein großes „Eine“ mitten im Satz, eine Rechtschreibung, die man beim Vorlesen hört. Sonst ist der Text sauber."
+    }
+  ],
+  "urteil": "Lohnt sich: ein klar gegliederter Essay über Sonderzonen, der mit Shenzhen beginnt und die Frage nach Lernen und Auswertung ernst nimmt, dem aber die Erzählung in den europäischen Kapiteln und ein paar Merksätze fehlen.",
+  "datum": "2026-12-31",
+  "stand": "9ae858d62c23"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/spanisch-amerika-revolutionen.md",
+  "ton": 4,
+  "ton_grund": "Ein szenischer Einstieg mit dem Brief aus Barranquilla, dann erzählende Kapitel mit Menschen und Konflikten; die Kapitel über die Caudillos und über das Wahlrecht werden erklärender, bleiben aber bei Namen und Gründen.",
+  "ton_zitat": "Für einen Bauern in Pasto klang das Versprechen der neuen Ordnung deshalb wie eine Drohung.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 9. November 1830 diktierte in der Hafenstadt Barranquilla ein kranker Mann einen Brief.",
+    "grund": "Der Einstieg setzt eine Szene, einen Menschen und ein Datum, und die Leitfrage ergibt sich daraus, ohne dass der Leser sie vorher lernen muss."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Dagegen lässt sich einwenden, dass ein solcher Präsident ein König ohne Krone wäre.",
+      "problem": "Die Form „Dagegen lässt sich einwenden“ kehrt im selben Kapitel wieder, und die Gegenrede wird mehrfach in dieselbe Schablone gegossen. Das wirkt nach dem zweiten Mal wie ein Muster und verliert an Schwung."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "sofern sie 100 Milréis im Jahr einnahmen",
+      "problem": "Die Währung Milréis wird nicht erklärt; ähnlich bleibt im Brasilien-Kapitel und bei den Hacienden auf der Strecke, ob ein Leser ohne Vorwissen weiß, was sie bedeuten."
+    }
+  ],
+  "urteil": "Lohnt sich: eine gut erzählte Geschichte mit klarer Leitfrage und ausgewogenen Gegenpositionen; Wiederholungen in der Argumentation und einige unerklärte Begriffe bremsen nur wenig.",
+  "datum": "2026-12-31",
+  "stand": "6ac1358db5ab"
+}

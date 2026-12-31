@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/revolution-1848.md",
+  "ton": 3,
+  "ton_grund": "Szenische Anfänge zu Tocqueville, Paris im Februar und den Junitagen tragen den Text, die Kapitel über die letzten Republiken und die Schlussbetrachtung erklären dagegen überwiegend.",
+  "ton_zitat": "Die Höfe waren überrascht und unsicher.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Man schlafe in diesem Augenblick auf einem Vulkan",
+    "grund": "Ein konkretes Bild und eine Person öffnen den Artikel und führen direkt zur Leitfrage."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Am 13. August kapitulierte der General Artúr Görgei bei Világos.",
+      "problem": "Im Kapitel „Die letzten Republiken“ folgen Schauplätze, Daten und Namen in dichter Reihe, Ungarn, Rom, Venedig und Sizilien; man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Dieser Zusammenhang gehört zu den wichtigsten Antworten auf unsere Leitfrage.",
+      "problem": "Die Leitfrage wird in mehreren Absätzen wörtlich wiederholt und mit Merksätzen am Absatzende zugestellt; das wirkt wie eine Ansage an den Leser und bremst den Lesefluss."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Die Antwort auf unsere Leitfrage hat mehrere Schichten.",
+      "problem": "Die Kapitel „Gescheitert oder nur vertagt?“ und „Was vom Frühling blieb“ fragen beide nach dem Ergebnis; das letzte Kapitel fasst vor allem zusammen, was schon gesagt wurde."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut erzählter Artikel mit starkem Anfang, dessen Mitte und Schluss dichter und stärker erklärend werden und sich am Ende wiederholen.",
+  "datum": "2026-12-31",
+  "stand": "0b910858541d"
+}

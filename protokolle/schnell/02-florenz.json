@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/geld-macht/02-florenz.md",
+  "ton": 4,
+  "ton_grund": "Der Einstieg ist eine Szene im Tower, danach wechseln Erzählung und Erklärung; Menschen wie Villani, Cosimo und Portinari tragen den Text, die Mitte bleibt aber lange bei Zahlen und Abrechnungen.",
+  "ton_zitat": "Zwischen beiden Orten lag ein fester Zeitraum, und die Kurse unterschieden sich je nach Richtung.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Sommer 1345 erhielt der Konstabler des Towers von London einen Befehl.",
+    "grund": "Der Artikel beginnt mit einer konkreten Szene, die die Frage nach Kredit an einen Herrscher ohne Richter sofort aufwirft, und kehrt am Ende in denselben Tower zurück."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im März 1346 sagte der König eine Zahlung zu, die nicht einmal halb so hoch war",
+      "problem": "In diesem Absatz stehen in kurzer Folge mehrere Summen, Jahre und Vergleiche in einem Satz; man muss zurücklesen, wer wem was schuldete."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Von vierzehn Teilen blieb also einer stehen.",
+      "problem": "Der Satz kommt nach den 19 von 21 Gesellschaftern und der Summe von 14.000 Gulden; was ein „Teil“ ist, wird nicht erklärt, und die Verbindung zu den Zahlen bleibt unklar (Verdacht, keine Tatsachenprüfung)."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist ein Satz, über den man lange nachdenken kann.",
+      "problem": "Diese Ansage vor einer Frage ist eines von mehreren Mustern wie „Das ist ein Befund“ oder „Das ist die leisere Form des Nichtzahlens“; wiederholt, wirkt es wie ein Merksatz-Rhythmus."
+    }
+  ],
+  "urteil": "Ein dichter, gut gebauter Längsschnitt mit starkem Einstieg, dessen Mitte mit Zahlen und Abrechnungen Aufmerksamkeit verlangt; lesenswert, wenn man die Abrechnungen mitgeht.",
+  "datum": "2026-12-31",
+  "stand": "b47b4891d352"
+}

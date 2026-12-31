@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/soldaten/05-dreissigjaehriger-krieg.md",
+  "ton": 4,
+  "ton_grund": "Ein Tagebuchschreiber mit Namen und Schicksal trägt den ganzen Text; Fakten, Kontext und Einordnung kommen dort, wo die Geschichte sie braucht, und der Ton bleibt über alle Kapitel gleich.",
+  "ton_zitat": "Den größten Teil seiner Zeit verbrachte Hagendorf nicht im Kampf.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Hagendorf notiert, wohin er marschiert ist, was das Brot kostete, wann ein Kind geboren wurde und wann es starb.",
+    "grund": "Der Text macht aus einem nüchternen Tagebuch ein Porträt: Man sieht den Mann, seine Familie und den Alltag des Söldners, ohne dass die Erzählung ins Pathetische kippt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Überleben war eine Fertigkeit, nicht nur Glück.",
+      "problem": "Die Formel „nicht nur …, sondern“ und der kurze Merksatz am Absatzende stehen in diesem Text mehrfach (etwa „Er ist eine Stimme, nicht der Durchschnitt.“); bei dreien oder vieren fällt das Muster auf und wirkt wie eine Lehre, die der Text sich selbst vorsagt."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "1634 notiert er nach der Einnahme von Landshut, er habe als Beute ein hübsches Mädchen, zwölf Taler, Kleider und Weißzeug bekommen.",
+      "problem": "Der Absatz „Die Bauern waren nicht nur wehrlos“ reiht Landshut 1634, die Schlossverbrennung 1636, das Dorf bei der Kirche, Pforzheim und die Deutung Burschels in einen Atemzug; wer das Ereignis nicht sofort behält, muss zurücklesen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, es ist eine dichte, gut erzählte Geschichte mit einem überzeugenden Erzähler, deren Stärke die Mitte und das Ende sind, und sie leidet nur an wenigen Stellen unter Dichte und Formeln.",
+  "datum": "2026-12-31",
+  "stand": "b55a99819209"
+}

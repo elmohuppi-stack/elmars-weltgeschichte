@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/soldaten/13-irak-afghanistan-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene mit Menschen, die Mitte und der Schluss werden erklärender, besonders im Abschnitt über Schuld und moralische Verletzung.",
+  "ton_zitat": "Forscher sprechen inzwischen von moralischer Verletzung.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Clair lag vier Tage beinahe dauernd unter Feuer, bis er kaum noch handeln konnte.",
+    "grund": "Ein konkreter Mensch trägt die Schilderung der Angst am Straßenrand, ohne Pathos."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Amerikanische Marineinfanteristen töteten in der irakischen Stadt Haditha unbewaffnete Zivilisten, und im Gefängnis Abu Ghraib bei Bagdad misshandelten amerikanische Soldaten Gefangene.",
+      "problem": "Der Absatz reiht in wenigen Zeilen Haditha, Abu Ghraib, die Vereinten Nationen und die Aufständischen aneinander; man muss zurücklesen, um die Täter- und Opferseiten auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer die Toten zählt, zählt vor allem die, deren Geschichten jemand aufgeschrieben hat.",
+      "problem": "Der Merksatz am Schluss wiederholt eine Pointe, die der Text schon getragen hat, und wirkt dadurch wie eine Ansage statt wie ein Schluss aus der Erzählung."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, dank der konkreten Soldatenschicksale; der Mittelteil über Schuld ist dichter und erklärender als der Rest.",
+  "datum": "2026-12-31",
+  "stand": "58e3a69f3447"
+}

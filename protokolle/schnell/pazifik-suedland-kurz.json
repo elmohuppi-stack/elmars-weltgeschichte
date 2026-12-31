@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/pazifik-suedland-kurz.md",
+  "ton": 4,
+  "ton_grund": "Cook auf dem Eis und Tupaia tragen die Erzählung mit Menschen und Konflikten; der Abschnitt über Tasman und die Salomonen ist kürzer und berichtender, der Schluss kehrt zur Szene zurück.",
+  "ton_zitat": "Dann spricht Tupaia, und man versteht ihn.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Cook hat etwas bewiesen, indem er nichts fand.",
+    "grund": "Ein knapper Satz, der die Wende des Textes auf den Punkt bringt: Die Suche endet mit einem Befund aus dem Nichts, und der Text nutzt das für seine Deutung."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Und er segelt südlich an Australien vorbei.",
+      "problem": "Mehrere Absätze beginnen mit „Und“ oder „Dann“ und reihen Ereignisse so aneinander. Beim Vorlesen wirkt das gleichförmig, besonders im Abschnitt über Tasman."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Suche nach dem Südkontinent wird über Cook, Tupaia und die Menschen vor Ort erzählt und endet mit einer klaren Deutung; die Mitte mit Tasman ist etwas trockener und die Reihung mit „Und“ und „Dann“ wirkt beim Vorlesen gleichförmig.",
+  "datum": "2026-12-31",
+  "stand": "dcbc8f9008ff"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/geld-macht/01-wer-bezahlt-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text pendelt zwischen Szene (Cicero im Senat, Hampden vor Gericht) und Erklärung; die Erzählung trägt vor allem die Anfänge der Abschnitte, die Mitte wird analytisch.",
+  "ton_zitat": "Denn wer eine Steuer bewilligt, sitzt mit am Tisch.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Schlechtes Geld ist eine Steuer, der niemand zustimmt.",
+    "grund": "Ein Satz, der einen abstrakten Mechanismus greifbar macht und die Heinrich-Episode auf den Punkt bringt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Am Geld aber ließ sich entscheiden, wer regiert.",
+      "problem": "Merksätze am Ende mehrerer Absätze (hier auch „Unbegrenzt ist das Geld jedenfalls nie“) geben der Schlussphase einen belehrenden Ton, der sich häufiger wiederholt, als der Text braucht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: Die Kurzfassung ist klar, mit starken Szenen und einer durchgehenden Frage, und hängt nur an einigen wiederkehrenden Merksätzen.",
+  "datum": "2026-12-31",
+  "stand": "a37d6b94e393"
+}

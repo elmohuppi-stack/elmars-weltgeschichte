@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-russland.md",
+  "ton": 4,
+  "ton_grund": "Szenen wie Sophie de Tisenhaus in Wilna und Jakob Walter am Pferd tragen den Text, und der Faden von der Grenze bis zur Bilanz bleibt erhalten; die Mitte um Heeresstärke, Versorgung und Ursachen des Rückzugs wird trockener, bevor der Schluss wieder zur Erzählung zurückkehrt.",
+  "ton_zitat": "Sein Heer begann unterdessen schon zu zerfallen, ohne dass eine große Schlacht geschlagen war.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Da stellte er sich mit seinem Topf neben ein Pferd, das gerade erschossen wurde, und fing das Blut auf.",
+    "grund": "Eine konkrete Szene aus dem Rückzug zeigt den Hunger ohne Pathos und macht aus der Zahl der Toten einen einzelnen Menschen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Dann an Napoleons Entscheidungen: weiterzumarschieren, fünf Wochen zu warten und zu spät umzukehren.",
+      "problem": "Die Schlussabsätze arbeiten mit Dreierreihen und parallelen Anfängen („Zuerst an …“, „Dann an …“) sowie Merksätzen wie „Vernichtet war damit eine Armee und noch nicht das Reich.“ Das gibt der Bilanz Nachdruck, wirkt beim Vorlesen aber etwas gleichförmig und erinnert an ein Fazit aus dem Lehrbuch."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine gut erzählte und quellenbewusste Darstellung mit starken Szenen und einer klaren Deutung; die Mitte ist sachlich dicht, und der Schluss greift etwas zu oft zu Merksätzen.",
+  "datum": "2026-12-31",
+  "stand": "cbe42285e1ef"
+}

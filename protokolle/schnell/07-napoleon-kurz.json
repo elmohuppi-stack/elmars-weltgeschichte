@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/soldaten/07-napoleon-kurz.md",
+  "ton": 4,
+  "ton_grund": "Die Szenen um Madame Dubois, Walter und Bourgogne tragen den Text, in den Abschnitten dazwischen wird stärker erklärt, und der Schluss kehrt zur Szene im Wald zurück.",
+  "ton_zitat": "Die Armee pflegte, was die Männer antreiben sollte: Ehre, Vaterland, Treue zum Kaiser.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Oberst gab seinen Mantel und sein Pferd, ein Regiment in höchster Not sorgte für eine Gebärende.",
+    "grund": "Die Rahmenszene aus dem Anfang kehrt am Ende zurück und bekommt durch den toten Säugling ein Gewicht, das die Erklärungen davor tragen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Für die vielen anderen sprechen sie nur zum Teil.",
+      "problem": "Ein Merksatz am Ende eines Abschnitts, wie er sich im Text mehrfach wiederholt; er fasst zusammen, was der Leser gerade selbst gesehen hat."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Gehalten haben Glaube, Ehre, Zwang und Hoffnung auf Heimkehr, am Ende aber vor allem die wenigen Menschen nebenan.",
+      "problem": "Pathetischer Schlusssatz mit Dreierreihe und Gegensatz; die Aussage ist richtig, klingt aber nach einer Formel, die den Text ausklingen lässt, statt ihn zu zeigen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, die Rahmenszene und die Einzelschicksale tragen den Text, und die Schwächen liegen nur in einigen Merksätzen am Absatzende.",
+  "datum": "2026-12-31",
+  "stand": "0f190489bc79"
+}

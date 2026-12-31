@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/julius-caesar.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Szenen und Konflikte tragen den Text, und Fakten kommen dort, wo die Geschichte sie braucht; gegen Ende wird er nachdenklicher, bleibt aber erzählend.",
+  "ton_zitat": "Er ließ 320 Paare Gladiatoren auftreten, mehr, als seinen Gegnern lieb war.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Satz klingt wie eine Entschuldigung und ist zugleich eine Anklage.",
+    "grund": "Ein Zitat wird sofort gedeutet und mit der Frage des Artikels verknüpft, der Leser hat einen Anlass weiterzulesen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die Zahl der Empfänger von kostenlosem Getreide senkte er von 320 000 auf 150 000.",
+      "problem": "Im Abschnitt „Was er ordnete“ stehen Senat, Getreide, Kolonien, Bürgerrecht, Schulden, Luxusgesetze und Kalender in einer langen Reihe mit Zahlen. Ohne Vorwissen behält man davon wenig; hier fehlt ein Gedanke pro Absatz."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das wog mehr als manche Rede im Senat.",
+      "problem": "Merksätze stehen am Ende fast jedes Absatzes („Das ändert nichts daran, was geschah.“, „Sicher ist das nicht.“). Sie wiederholen, was der Absatz schon gezeigt hat, und nehmen dem Text an mehreren Stellen das Vertrauen in seine Bilder."
+    }
+  ],
+  "urteil": "Lohnt sich ganz, weil Menschen und Entscheidungen den Text tragen; die Schwäche liegt im Ordnungsteil mit seinen dichten Zahlenreihen und den vielen Merksätzen.",
+  "datum": "2026-12-31",
+  "stand": "68e7c41458b6"
+}

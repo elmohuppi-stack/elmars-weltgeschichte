@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/reform-oder-revolution-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit Haase im Reichstag, dann überwiegend erklärender Ton mit einzelnen Szenen wie Bernstein und Luxemburg; die Mitte bleibt sachlich.",
+  "ton_zitat": "1914 fürchtete die SPD ein Verbot und den russischen Zaren, und sie wollte endlich dazugehören.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer die Reform zum Ziel mache, wähle ein anderes Ziel.",
+    "grund": "Der Streit zwischen Bernstein und Luxemburg wird an einer scharfen, merkbaren Formel zugespitzt und trägt den Text in der Mitte."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "1959 verabschiedete sich die westdeutsche SPD in Godesberg vom Marxismus.",
+      "problem": "Godesberg wird nicht erklärt; ohne Vorwissen weiß man nicht, dass hier der Parteitag von 1959 gemeint ist. Ebenso bleibt die „neue Internationale“ im Abschnitt „Zwei Lager“ unerklärt."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "1914 fürchtete die SPD ein Verbot und den russischen Zaren, und sie wollte endlich dazugehören.",
+      "problem": "Die Motive des Abstimmungstags werden als gesichert hingestellt, ohne Hinweis, dass es sich um eine Deutung handelt. Das ist gerade die Frage, die der Text stellt."
+    }
+  ],
+  "urteil": "Lesenswert und gut erzählt; die Schwächen sind eine unerklärte Parteibezeichnung und eine Motivbehauptung, die als Gewissheit auftritt.",
+  "datum": "2026-12-31",
+  "stand": "4e657ae5ace1"
+}

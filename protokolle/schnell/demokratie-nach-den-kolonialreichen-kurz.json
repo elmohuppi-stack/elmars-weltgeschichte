@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/demokratie-nach-den-kolonialreichen-kurz.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text, von der Szene der Zähler im November 1947 bis zum Notstand; in den Abschnitten zu Pakistan und Ghana rückt er stellenweise näher an den Bericht, bleibt aber in Bewegung.",
+  "ton_zitat": "Eine so kleine Wählerschaft war leichter zu lenken als ein ganzes Volk.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Beamten von 1947 hatten nicht gefragt, wer sich die Stimme verdient hatte, sondern nur, wer da war.",
+    "grund": "Der Schluss nimmt die Eingangsszene der Zähler wieder auf und verbindet sie mit der Deutung, ohne eine Lehre aufzudrängen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Als die Regierung Urdu zur einzigen Staatssprache machen wollte, schoss 1952 die Polizei in Dhaka auf Studenten.",
+      "problem": "Der Pakistan-Abschnitt reiht in kurzer Folge Sprachstreit, Schüsse, Auflösung der Versammlung, Kriegsrecht und Wahl aneinander. Ohne Vorwissen muss man hier zurücklesen, um die Ursachen zu verfolgen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Awami-Liga unter Mujibur Rahman gewann die absolute Mehrheit.",
+      "problem": "Die Awami-Liga und die Kongresspartei werden nicht als politische Parteien erklärt. Wer die Parteienlandschaft nicht kennt, weiß nicht, wer hier gegen wen antritt."
+    }
+  ],
+  "urteil": "Lohnt sich: ein dichter, gut erzählter Vergleich dreier Länder, dessen Pakistan-Abschnitt beim ersten Lesen Mühe macht und dessen Parteien ohne Erklärung bleiben.",
+  "datum": "2026-12-31",
+  "stand": "76473498212a"
+}

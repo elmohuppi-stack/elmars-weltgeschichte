@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/habsburg/07-prinz-eugen.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Belagerungen und Schlachten tragen den Text; der Mittelteil zu Oppenheimer und der Erbfolge wird berichtender, doch die Spannung bleibt an Personen hängen.",
+  "ton_zitat": "Der Fremde wurde nicht geduldet, sondern befördert, und zwar rasch.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am neunten August reißt eine Ladung eine sieben Meter breite Lücke.",
+    "grund": "Die Eröffnung mit Minen und Gegenminen macht die Belagerung anschaulich, ohne Pathos, und führt sofort in die Frage des Textes."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Am 17. April 1711 starb Kaiser Joseph I., Leopolds älterer Sohn und Nachfolger, an den Pocken.",
+      "problem": "Im Kapitel „Ein Erbe, um das Europa kämpft“ folgen Könige, Verträge, Feldzüge und Friedensschlüsse dicht aufeinander; man muss zurücklesen, um Erbe, Verbündete und Gegner auseinanderzuhalten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Stände der Erblande stimmten zwischen 1720 und 1723 zu",
+      "problem": "„Erblande“ wird nicht erklärt; ohne Vorwissen bleibt offen, welche Länder gemeint sind und warum ihre Zustimmung zählt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Dann kam der Rückschlag. Ab 1688 führte Frankreich am Rhein Krieg",
+      "problem": "Die Wendung „Dann kam“ und ähnliche Satzanfänge kehren mehrfach wieder und geben dem Text einen gleichförmigen Takt."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Leitfrage, die Figur Eugens und die Szenen von Zenta und Kahlenberg tragen den Text; die dichten Kapitel zu Erbfolge und Krieg verlangen Aufmerksamkeit.",
+  "datum": "2026-12-31",
+  "stand": "325c05eba774"
+}

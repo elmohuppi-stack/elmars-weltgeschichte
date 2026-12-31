@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/tod/12-gnadentod.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt szenisch mit der Galen-Predigt und wird dann überwiegend berichtend und erklärend, gegen Ende wieder reflektierend; Stufe 3 mit einzelnen erzählerischen Momenten, etwa beim erfundenen Fall der Frau in der Anstalt.",
+  "ton_zitat": "Im Juli 1933 erließ die neue Regierung das Gesetz zur Verhütung erbkranken Nachwuchses.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Aus den Heil- und Pflegeanstalten würden Kranke abgeholt, sagte er, und kurz darauf erhielten die Angehörigen die Nachricht vom Tod.",
+    "grund": "Der Einstieg mit der Predigt holt die Leser sofort in die Szene, und die Gliederung führt von den Gedanken über die Täter bis zur späten Erinnerung klar weiter."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Der Weg vom Mitleid zur Kostenrechnung steht in diesem kleinen Buch.",
+      "problem": "Merksätze wie dieser schließen viele Absätze, besonders in der Mitte und im letzten Drittel. Das wirkt belehrend und nimmt dem Schluss der Absätze die Wirkung."
+    },
+    {
+      "feld": "form",
+      "zitat": "meist noch am Tag der Ankunft in als Duschen getarnten Räumen",
+      "problem": "Doppeltes Wort („in als“), ein Tippfehler, der beim Vorlesen und Lesen stört."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, dank des starken Einstiegs und der klaren Gliederung, gebremst durch die Merksätze und den sachlicheren Ton in der Mitte.",
+  "datum": "2026-12-31",
+  "stand": "abb43c6fbd11"
+}

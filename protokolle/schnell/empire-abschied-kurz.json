@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/empire-abschied-kurz.md",
+  "ton": 3,
+  "ton_grund": "Szenischer Einstieg in Hanslope Park und Schluss in Hongkong, dazwischen eine Chronik mit vielen Jahreszahlen; im Mittelteil werden Lager und Gewalt konkret, der Ton bleibt aber sachlich erklärend.",
+  "ton_zitat": "1959 schlugen Wärter im Lager Hola elf Gefangene tot, die nicht auf den Feldern arbeiten wollten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Was nicht mitkommen sollte, ging in Flammen auf oder versank im Meer.",
+    "grund": "Der Einstieg mit den verbrannten Akten stellt eine konkrete Frage und zieht den Leser in den Text hinein; die Kapitel folgen einander logisch bis zur Antwort auf die Leitfrage."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Kurz darauf folgten Burma und Ceylon. In Palästina standen zeitweise rund 100.000 Soldaten und konnten den Konflikt zwischen Juden und Arabern doch nicht beenden.",
+      "problem": "Der Absatz „Die Kasse ist leer“ reiht Indien, Pakistan, Burma, Ceylon, Palästina, die UN und den Krieg von 1948 in wenigen Sätzen aneinander. Der Leser muss zurückblättern, um die Abfolge zu behalten, weil jeder Schritt einen eigenen Ort und ein eigenes Datum trägt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "wie Sèvres im Einzelnen ablief",
+      "problem": "Sèvres wird im Schlusssatz als bekannt vorausgesetzt, ist aber im Kurztext nie erklärt. Ohne Vorwissen ist nicht klar, dass dort 1956 das geheime Abkommen mit Israel und Frankreich geschlossen wurde; die Stelle im Kapitel „Die Blamage am Kanal“ nennt den Ort nicht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Einstieg und die Lager tragen den Text; die Chronik im Mittelteil ist dicht, und der Schlussverweis auf Sèvres bleibt ohne Erklärung.",
+  "datum": "2026-12-31",
+  "stand": "ef39e0684bec"
+}

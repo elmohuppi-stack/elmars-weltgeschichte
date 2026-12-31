@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/china-staat-heute-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene am Nagelhaus, danach überwiegen Zusammenhänge und Erklärungen; kurze Szenen wie Shenzhen 1979 und Ordos halten den Ton bis zum Schluss als Erklärung mit Bildern.",
+  "ton_zitat": "Die Partei gibt jedem Kreis und jeder Stadt Ziele und versetzt ihre Kader von Posten zu Posten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Das Haus in Chongqing zeigt beides zugleich. Es stand im Weg, und bald stand es nicht mehr.",
+    "grund": "Der Schluss kehrt zur Anfangsszene zurück und bündelt die Frage nach Tempo und Preis in einem Bild."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Es war noch im Jahr des Gesetzes in Betrieb.",
+      "problem": "Das Gesetz ist im Text nie benannt, ohne Vorwissen bleibt offen, welches gemeint ist; der Satz zum Flüssiggas-Terminal hängt dadurch in der Luft."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, anschaulich eingeführter Überblick, der seine Erklärungen zuverlässig trägt; lesenswert, weil das Nagelhaus und der Stuttgart-Vergleich die Frage nach Tempo und Preis greifbar machen.",
+  "datum": "2026-12-31",
+  "stand": "c6fbd027fa3f"
+}

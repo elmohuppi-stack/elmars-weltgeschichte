@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/zeichen-bilder-geister-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Text öffnet mit Szenen (zwei Vögel, die Hand auf Muna, der Löwenmensch, die Kinder von Sungir) und hält den erzählenden Zug bis zum Schluss; Einordnung kommt dort, wo die Frage sie verlangt.",
+  "ton_zitat": "So ein Wesen hat nie jemand gesehen. Es musste zuerst in einem Kopf entstehen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Grab zeigt, dass der Tote etwas galt. Es beweist noch keinen Glauben an ein Jenseits.",
+    "grund": "Der Text trennt, was ein Fund sicher zeigt, von dem, was man daraus nur schließt, und bleibt dabei spannend."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Was dort geschieht, lässt sich nicht sicher sagen.",
+      "problem": "Die Formel vom ungewissen Sinn kehrt über den Text hinweg mehrfach wieder („Wozu, weiß niemand“, „Wir wissen es nicht“); beim Vorlesen fällt das Muster auf und bremst den Erzählfluss."
+    }
+  ],
+  "urteil": "Ein kurzer, dichter und gut erzählter Text, der neugierig macht auf den langen Artikel; das Lesen lohnt sich, weil er die Frage mit wenigen, konkreten Funden stellt.",
+  "datum": "2026-12-31",
+  "stand": "3d93351f9449"
+}

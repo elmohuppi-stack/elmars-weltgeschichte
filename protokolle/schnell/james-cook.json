@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/james-cook.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Küsten und Konflikte tragen den Text vom Nagel in Mercury Bay bis zum Ufer von Kealakekua; die Kartografie-, Schiffs- und Reisepassagen dazwischen sind erklärender, der Ton wechselt aber nicht grundsätzlich.",
+  "ton_zitat": "Cook sah, dass seine eigenen Leute den Handel antrieben, und er wusste, dass er ihn nicht unterbinden konnte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Nagel und der Schuss liegen nur wenige Tage auseinander.",
+    "grund": "Der Auftakt stellt zwei Szenen nebeneinander, die später die ganze Biografie zusammenhalten, und lässt den Leser die Spannung selbst spüren."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Auf der Adventure brach er im Juli 1773 aus.",
+      "problem": "Der Satz im Kapitel über die Tonga-Inseln und die Mahlzeiten an Bord ist mehrdeutig: Man versteht nicht, ob Cook floh, ausbrach oder etwas anderes meint. Ohne Vorwissen bleibt der Faden an dieser Stelle hängen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist der Satz, den man neben seinen Tod stellen muss.",
+      "problem": "Der Merksatz als Vorausdeutung steht in einer Reihe mit ähnlichen Lenkungen wie „Hier zeigt sich“ und „Dieser Eintrag ist bezeichnend“. Gehäuft wirken solche Ansagen, als traue der Text dem Leser die eigene Deutung nicht zu."
+    }
+  ],
+  "urteil": "Lohnt sich: eine dicht erzählte, gut gegliederte Biografie mit klarer Leitfrage, deren Schwächen auf einzelne unklare Sätze und einige Lenkungsformeln beschränkt sind.",
+  "datum": "2026-12-31",
+  "stand": "8af199e245e3"
+}

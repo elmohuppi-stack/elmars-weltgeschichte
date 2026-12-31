@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/antike/buddha-und-ashoka-kurz.md",
+  "ton": 3,
+  "ton_grund": "Szenischer Einstieg und ein bündiger Schluss rahmen einen Mittelteil, der Zusammenhänge sachlich erklärt, mit Namen und Daten; der Ton wird in der Mitte nicht spannend.",
+  "ton_zitat": "Um ihn entstand eine Gemeinschaft von Bettelmönchen und, nach einigem Zögern, auch von Nonnen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "So hat die Republik den Kaiser zurückgeholt, den Prinsep aus dem Stein gelesen hatte.",
+    "grund": "Der Schluss schlägt den Bogen zur Eröffnungsszene und gibt dem Text eine klare Pointe."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Rund zweihundert Jahre später regierte Ashoka ein Reich, das fast den ganzen Subkontinent umfasste.",
+      "problem": "Verdacht: Die Zeitangabe passt nicht zu den Daten im Text. Chandragupta gründet sein Reich nach 325 v. Chr., Ashokas Eroberung von Kalinga fällt auf 261 v. Chr.; dazwischen liegen nur wenige Jahrzehnte, nicht zweihundert Jahre. Ein Leser rechnet nach und stutzt."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Daraus entstanden viele Schulen, von denen eine heute in Sri Lanka und Südostasien lebt und andere nach China und Japan zogen.",
+      "problem": "Der Absatz bringt in wenigen Sätzen Schulen, Ausbreitung, Magadha, Alexander den Großen und Chandragupta. Das ist mehr, als man behält; die Fäden zur Großmacht Magadha und zum Maurya-Reich gehören in einen eigenen Absatz oder fallen weg."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Geburt sollte dort nicht zählen.",
+      "problem": "Der Satz ist ohne Vorwissen mehrdeutig: Gemeint ist, dass die Herkunft in der Gemeinschaft keine Rolle spielt. Hier fehlt ein Halbsatz, der das ausspricht. Die Jainas werden ebenfalls nicht eingeführt."
+    }
+  ],
+  "urteil": "Ein lebendiger Einstieg und ein runder Schluss tragen den Text; die Mitte ist dichter und sachlicher, und eine falsche Zeitangabe sollte korrigiert werden.",
+  "datum": "2026-12-31",
+  "stand": "26e4ede11ddd"
+}

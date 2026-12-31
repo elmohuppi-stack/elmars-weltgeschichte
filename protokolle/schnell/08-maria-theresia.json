@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/habsburg/08-maria-theresia.md",
+  "ton": 4,
+  "ton_grund": "Eine Szene in Pressburg eröffnet den Text, danach tragen Menschen und Konflikte die Erzählung, nur die Kapitel zu Verwaltung und Recht werden stellenweise erklärend; der Ton bleibt über den ganzen Text stabil.",
+  "ton_zitat": "Ein Staat, der alles erfassen und ordnen will, hat auch bessere Werkzeuge, um Menschen zu verfolgen, die nicht in seine Ordnung passen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine Episode zeigt, was dieser Arzt unter Aufklärung verstand.",
+    "grund": "Eine konkrete Szene aus den Vampir-Berichten zeigt den Charakter van Swietens und den Anspruch des Staates klarer als ein Absatz Erklärung."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Gewonnen war nicht der Krieg, gewonnen war das Überleben.",
+      "problem": "Der Satz ist gelungen, aber die Wendung „war nicht … sondern …“ und die Merksätze am Ende mehrerer Absätze wiederholen sich im Text und werden zum Muster."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Europa nannte das eine Umkehrung der Bündnisse, und das war es.",
+      "problem": "Die Formel „X, und das war es“ und die Ansage eines Kernsatzes kehren mehrfach wieder; der Leser merkt den Ton des Erzählers, bevor er die Sache selbst sieht."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Dann wendete sich das Blatt. Der Feldmarschall Khevenhüller stieß im Winter nach Bayern vor.",
+      "problem": "Im Abschnitt „Europa verteilt das Erbe“ folgen Kurfürsten, Marschälle, Feldmarschälle, Daten und Orte dicht aufeinander; man muss an mehreren Stellen zurücklesen, um den Faden zu halten."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, gut gebauter Artikel mit klarer Leitfrage und starker Schlussabwägung, dessen Erzählung in der Mitte durch Namen- und Datendichte und einige wiederkehrende Formeln ein wenig Tempo verliert.",
+  "datum": "2026-12-31",
+  "stand": "b086bccc0821"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/alltag/fustat.md",
+  "ton": 4,
+  "ton_grund": "Ein Kaufmann, seine Frau und der Nil tragen den Anfang und das Ende; die Mitte mit Stadt, Löhnen und Geniza wird sachlicher, bleibt aber erzählend.",
+  "ton_zitat": "Ein Kaufmann reist, seine Frau bleibt zurück, verwaltet Haus und Geld, wartet auf Nachricht.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Irgendwo in einem der hohen Häuser setzt sich ein Kaufmann hin und schreibt.",
+    "grund": "Eine ruhige, konkrete Szene öffnet den Text und führt den Leser direkt zu den Briefen, um die sich alles dreht."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Schon 1752 oder 1753 berichtete ein Reisender, Simon von Geldern, ein Großonkel Heinrich Heines, von ihr.",
+      "problem": "Im Abschnitt über die Geniza folgen Jahreszahlen, Gelehrte, Reisende und Bibliotheken dicht aufeinander; man muss zurücklesen, um zu behalten, wer wann was fand."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Auch innerhalb der jüdischen Gemeinschaft gab es Unterschiede.",
+      "problem": "Der Text ist als Tagesablauf von Morgen bis Abend gegliedert, doch dazwischen stehen thematische Einschübe wie „Zwei Wege, jüdisch zu sein“, „Briefe über das Meer“ und „Löhne und Waren“; der Tagesfaden reißt dabei ab, und das Kapitel „Nachbarn“ mit dem Verweis auf Maimonides wirkt angehängt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ein Brief ist oft die einzige Nachricht, die zählt.",
+      "problem": "Mehrere Abschnitte schließen mit einem kurzen Merksatz, etwa „Man hört hier Stimmen, die anderswo verstummt sind.“; das Muster wiederholt sich und nimmt den Schlüssen die Wirkung."
+    }
+  ],
+  "urteil": "Das Lesen lohnt sich: eine stimmige Szene, konkrete Menschen und eine klare Frage; die Mitte bremst ihn mit Dichte und einer etwas zerstückelten Gliederung.",
+  "datum": "2026-12-31",
+  "stand": "0c9243558bd7"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/grosses-fahrzeug.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene am Lehrer in Nalanda, danach überwiegt Erklärung mit einzelnen Szenen, und der Schluss kehrt zur Szene zurück.",
+  "ton_zitat": "Eine solche Schule darf man sich nicht wie eine Kirche mit eigenem Oberhaupt vorstellen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Schließlich nahm Dharmasvamin den Lehrer auf die Schultern",
+    "grund": "Die Szene aus Nalanda trägt den Anfang und den Schluss, und die Fakten der Mitte werden an ihr entlang erklärt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Darf man daraus schließen, dass Frauen und Laien im Mahayana gleichgestellt waren?",
+      "problem": "Die Kapitel setzen oft auf dieselbe Frage-Antwort-Figur, etwa „Woher kam das?“ oder „Wer predigte diese Texte?“. Wiederholt, wirkt das nach einer Methode statt nach einer Gedankenführung."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich: Der Anfang und das Ende in Nalanda ziehen hinein, und die Mitte liefert klare Zusammenhänge; die vielen Fragen in Serie bremsen den Fluss ein wenig.",
+  "datum": "2026-12-31",
+  "stand": "ee96fcd8f52d"
+}

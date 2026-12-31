@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/geld-macht/07-pfand.md",
+  "ton": 4,
+  "ton_grund": "Ein Erzählton mit Menschen und Orten, der mit Szenen in der Bucht von Port-au-Prince und in Kairo beginnt und trägt; die Abschnitte zu China und Venezuela werden stellenweise zu Aufzählungen von Summen und Daten.",
+  "ton_zitat": "Die Regierung in Kairo bekam die Verfügung über ihre Einnahmen zurück.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Frage vom Anfang hat damit eine Antwort, aber keine bequeme.",
+    "grund": "Der Schluss greift die Leitfrage vom Anfang auf, beantwortet sie abgewogen und fasst die Befunde zu einer klaren Aussage zusammen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die Forderungen wurden um 150 Millionen Bolívar gesenkt, und gemischte Kommissionen sollten die einzelnen Ansprüche prüfen.",
+      "problem": "Im Venezuela-Abschnitt folgen Daten, Summen, Schiffsnamen und Verhandlungsorte dicht aufeinander; man muss mehrfach zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "In jenem Jahr einigten sich London und Paris in der Entente cordiale.",
+      "problem": "Der Begriff Entente cordiale wird nicht erklärt; ohne Vorwissen bleibt offen, was damit gemeint ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Last der Jahrzehnte aber lag bei denen, die die Steuern aufbrachten.",
+      "problem": "Der Merksatz mit Gegensatzformel steht am Ende eines Abschnitts und einer Gruppe von Sätzen mit gleichem Bau; er wirkt als Lehrsatz, den der Text sonst nicht braucht."
+    }
+  ],
+  "urteil": "Ein gut gebauter, spannend erzählter Längsschnitt mit klarer Deutung, dessen Mitte an Dichte und Fachbegriffen etwas ermüdet.",
+  "datum": "2026-12-31",
+  "stand": "a25a2ecf61a0"
+}

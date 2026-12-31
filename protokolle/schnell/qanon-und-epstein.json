@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/qanon-und-epstein.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt erzählend mit der Pizzeria und einer Schussszene, wird danach aber sachlicher; Einordnung und Erklärung tragen die Mitte und den Schluss.",
+  "ton_zitat": "Keine der angekündigten Verhaftungen trat ein.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Er feuerte, fand keinen Keller, keine Kinder, nur eine Küche, und ergab sich.",
+    "grund": "Eine kurze Reihe aus Handlung und Leerstellen zeigt die Lücke zwischen Gerücht und Wirklichkeit, ohne sie auszusprechen."
+  },
+  "befunde": [
+    {
+      "feld": "deutung",
+      "zitat": "Außerdem schadet die Erzählung dem Kinderschutz, weil Hinweise in Hilfestellen mit erfundenen Fällen überflutet werden.",
+      "problem": "Eine pauschale Folgerung ohne Beleg im Text: Wie stark Hinweislinien tatsächlich überflutet wurden, bleibt offen. Sie steht im Ton gesicherten Wissens, gehört aber als Verdacht gekennzeichnet oder belegt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Gerade deshalb greift die Verwechslung.",
+      "problem": "Am Ende mehrerer Abschnitte steht ein kurzer Merksatz, der den vorigen Gedanken nur noch einmal zuspitzt. So häufen sich Pointen in Serie und bremsen den Lesefluss in der Mitte des Textes."
+    },
+    {
+      "feld": "form",
+      "zitat": "Laut einem Bericht der „New York Times“ von 2022 sahen Sprachforscher ihn als Verfasser der späteren Botschaften.",
+      "problem": "Der Text nennt die „New York Times“ als Quelle, der Link führt aber auf Wikipedia. Der Leser erwartet den Zeitungsbericht selbst; so passen Nennung und Nachweis nicht zusammen."
+    }
+  ],
+  "urteil": "Lohnt sich: ein klug gegliederter, gut lesbarer Längsschnitt, der Wahres und Erfundenes sauber trennt; Schwächen liegen in einigen Merksätzen, einer unbelegten Folgerung zum Kinderschutz und einem falschen Quellenlink.",
+  "datum": "2026-12-31",
+  "stand": "a526141b7995"
+}

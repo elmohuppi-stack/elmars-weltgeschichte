@@ -1,32 +1,21 @@
 {
   "datei": "content/epochen/neuzeit/amerika-unabhaengigkeit.md",
-  "ton": 4,
-  "ton_grund": "Menschen wie Jefferson, Abigail Adams, Hidalgo und Bolívar tragen die Abschnitte; in den Passagen zu Brasilien und den Schlussteilen wird der Ton sachlicher, bleibt aber bei Konflikten und Entscheidungen.",
-  "ton_zitat": "Die Verfassung von 1787 schützte die Sklaverei, ohne das Wort zu nennen.",
-  "dichte": "dicht",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene und den Verfassern der Erklärung, bleibt dann aber in den Abschnitten zu Mexiko, Brasilien und Argentinien eher bei Zusammenhängen und Daten; Szenen wie der Weg der Cherokee tragen ihn nur stellenweise.",
+  "ton_zitat": "Der Weg dahin war lang und blutig.",
+  "dichte": "passend",
   "verstaendlichkeit": "gut",
   "stil": "gut",
-  "inhalt": "teils",
+  "inhalt": "gut",
   "deutung": "gut",
   "aufbau": "gut",
   "form": "gut",
   "staerke": {
-    "zitat": "Beides stand also nebeneinander: die große Verheißung und die Feindschaft gegenüber den Völkern, auf deren Land die neue Nation wachsen sollte.",
-    "grund": "Der Einstieg mit Jeffersons Widerspruch stellt die Leitfrage gleich mit einer konkreten Szene und hält den Text zusammen."
+    "zitat": "Er wurde zu etwas, womit man kämpfen konnte.",
+    "grund": "Der Schluss führt die Eröffnung zu einer Einsicht zurück: Die Verheißung von 1776 wird zu einem Werkzeug der Ausgeschlossenen, und die Leitfrage ist beantwortet."
   },
-  "befunde": [
-    {
-      "feld": "inhalt",
-      "zitat": "Sehr verschieden: in Haiti mit der Revolution, in den USA 1865, in Kuba 1886, in Brasilien 1888.",
-      "problem": "Die Antwort in den Fragen nennt Haiti als ersten Ort der Befreiung, der Haupttext erzählt die Haitianische Revolution aber nirgends. Die früheste Befreiung fehlt so im Text, der die Frage nach der Sklaverei beantworten soll."
-    },
-    {
-      "feld": "dichte",
-      "zitat": "Im Norden Südamerikas führte Simón Bolívar, im Süden José de San Martín",
-      "problem": "Der Absatz zu Spanisch-Amerika reiht Länder, Führer und Jahreszahlen dicht aneinander (Mexiko, Anden, Chile, Lima, Ayacucho). Man muss zurücklesen, um die Reihenfolge der Schauplätze zu behalten."
-    }
-  ],
-  "urteil": "Ein gut geschriebener, gut gebauter Artikel, dessen Leitfrage im Schluss beantwortet wird; die fehlende Haitianische Revolution und der dichte Südamerika-Absatz sind die Stellen, die man bessern sollte.",
-  "datum": "2026-12-28",
-  "stand": "e3d146e3a797"
+  "befunde": [],
+  "urteil": "Lohnt sich das Lesen: ja, weil die Leitfrage von Anfang bis Ende trägt und die Kapitel aufeinander aufbauen, auch wenn die Mitte stellenweise eher erklärt als erzählt.",
+  "datum": "2026-12-31",
+  "stand": "f48548aa2fcb"
 }

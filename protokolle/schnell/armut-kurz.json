@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/armut-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein Einstieg mit Szene, danach wird überwiegend erklärt und eingeordnet; der Ton bleibt bis zum Schluss beim Erklären.",
+  "ton_zitat": "Mit der Zeit unterschied man schärfer: Wer nicht arbeiten konnte, verdiente Hilfe, wer bettelte, obwohl er arbeiten konnte, nicht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Ein Maurer fällt vom Gerüst, und plötzlich reicht es nicht mehr.",
+    "grund": "Der Einstieg macht mit einem konkreten Schicksal greifbar, wie schnell Armut kommen kann, ohne Pathos."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Arbeitshäuser sollten zur Arbeit zwingen.",
+      "problem": "Der Titel nennt das Armenhaus, der Text spricht aber nur von Arbeitshäusern und erklärt den Unterschied nicht. Wer den Titel liest, erwartet eine Antwort, die der Text nicht gibt."
+    }
+  ],
+  "urteil": "Ein knapper, gut lesbarer Teaser, der neugierig macht; der Titel verspricht allerdings ein Armenhaus, das der Text nicht einlöst.",
+  "datum": "2026-12-31",
+  "stand": "ca5e858f892d"
+}

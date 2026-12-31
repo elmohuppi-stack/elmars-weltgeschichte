@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/der-westen-erobert-die-welt-1750-1914-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene vor Nanjing, danach überwiegen berichtende Abschnitte mit Jahreszahlen und Ereignissen, nur der Schluss kehrt zur Stimmung zurück.",
+  "ton_zitat": "In Indien wurde aus einer Handelsgesellschaft eine Regierung.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sommer 1842, britische Kriegsschiffe liegen vor Nanjing.",
+    "grund": "Der Einstieg setzt eine konkrete Szene und stellt sofort die Frage, wie es so weit kommen konnte."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im Kongo ließ König Leopold II. Menschen mit Peitsche und Geiselnahme zum Kautschuksammeln zwingen.",
+      "problem": "Die Abschnitte „Indien, Japan, Afrika“ und „Die Antworten“ reihen Kriege, Aufstände, Hungersnöte und Verträge in wenigen Absätzen aneinander. Ohne Vorwissen behält man kaum, was wo und wann geschah."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Eroberten waren nie bloß Zuschauer.",
+      "problem": "Solche Thesensätze am Anfang eines Abschnitts, gefolgt von einer Liste von Beispielen, wiederholen sich. Das Muster ist bekannt und nimmt dem Abschnitt etwas Spannung."
+    }
+  ],
+  "urteil": "Lohnt sich: ein starker Einstieg und ein klarer Bogen bis 1914, dessen mittlere Abschnitte zu dicht gepackt sind.",
+  "datum": "2026-12-31",
+  "stand": "88c16d3b8682"
+}

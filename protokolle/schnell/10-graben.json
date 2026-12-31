@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/soldaten/10-graben.md",
+  "ton": 4,
+  "ton_grund": "Zwei Zeugen, Barthas und Richert, und die Szene an der überfluteten Stellung tragen den Text; in den Kapiteln über Leben in der Erde und Nerven überwiegt die Erklärung mit vielen Zahlen, der Schluss kehrt zur Erzählung zurück.",
+  "ton_zitat": "Die Artillerie war die große Töterin dieses Krieges.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Heldentum war oft ein Tauschgeschäft.",
+    "grund": "Ein knapper Satz verdichtet die nüchterne Deutung aus Barthas' Tagebuch, und der Abschnitt davor liefert dafür das Beispiel von Verdun."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Er zeigt auch, dass Erschießungen allein nicht erklären, warum Männer blieben.",
+      "problem": "Viele Absätze enden mit einem Merksatz, der die Aussage des Absatzes noch einmal festhält, etwa auch „Das spricht gegen die Vorstellung, Kameradschaft allein trage einen Soldaten“. Das Muster wiederholt sich über den ganzen Text und bremst den Erzählfluss."
+    }
+  ],
+  "urteil": "Lohnt sich: eine dichte, gut geerdete Erzählung über Angst, Zwang und Kameradschaft im Graben, deren Stil am Ende der Absätze zu oft Merksätze setzt.",
+  "datum": "2026-12-31",
+  "stand": "fe867b0b60f8"
+}

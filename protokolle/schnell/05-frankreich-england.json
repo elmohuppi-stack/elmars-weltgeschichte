@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/geld-macht/05-frankreich-england.md",
+  "ton": 3,
+  "ton_grund": "Die Eröffnung erzählt mit Szene und Menschen, die Kapitel über Steuern, Anleihen und Forscherstreit werden erklärender und bleiben bis zum Schluss in diesem Modus.",
+  "ton_zitat": "Man sieht daran, wie wenig ein Bankier in solchen Stunden vermag.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Morgen des 17. Juli 1720 drängten sich in der Pariser Rue Vivienne die Menschen vor der Königlichen Bank.",
+    "grund": "Der Text beginnt mit einer konkreten Szene, Ort, Datum und Menge, und lässt die Frage nach dem Kredit daraus entstehen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Gary Cox sieht in der Revolution trotzdem einen Bruch.",
+      "problem": "Im Abschnitt „Warum London billiger borgte“ folgen in wenigen Absätzen acht Forscher und ihre Thesen aufeinander. Ohne Vorwissen behält man eher die Namen als die Argumente, und der Faden zur Leitfrage geht unter."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Hier hat der Kredit tatsächlich Geschichte gemacht.",
+      "problem": "Das Muster der Schlusssätze, die einen Absatz mit einer Behauptung über den Kredit zusammenfassen, kehrt oft wieder (etwa „Sicher ist etwas Bescheideneres.“). Es wirkt wie ein Merksatz, den man am Ende jedes Abschnitts erwartet."
+    }
+  ],
+  "urteil": "Ja, die Geschichte um Law, Plassey und die Krise von 1788 trägt; die Kapitel über Steuern und die Forscherdebatte sind dicht und trockener, lohnen sich aber für die Leitfrage.",
+  "datum": "2026-12-31",
+  "stand": "b52a04ed583f"
+}

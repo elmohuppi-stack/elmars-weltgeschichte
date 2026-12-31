@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/haiti-revolution.md",
+  "ton": 4,
+  "ton_grund": "Eine Erzählung mit Substanz: Ein Ort, Menschen und Konflikte tragen den Text durchgehend, Fakten kommen dort, wo die Geschichte sie braucht; der Ton bleibt von der Einleitung bis zum Schluss gleich ruhig und sachlich.",
+  "ton_zitat": "Viele von ihnen waren Aufseher, Kutscher und Handwerker, also Menschen, die sich zwischen den Pflanzungen bewegen konnten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die frühen Berichte stammen von Gegnern und sind knapp, das Datum schwankt.",
+    "grund": "Der Text trennt Gesichertes, Überliefertes und Umstrittenes offen voneinander und benennt die Quellenlage, ohne den Erzählfluss zu brechen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das war kein Anhängsel der Pariser Revolution.",
+      "problem": "Das Muster „Es war kein X, es war ein Y“ kehrt in Abwandlungen mehrfach wieder und wirkt beim Vorlesen wie eine feste Formel. Die Aussage ist richtig, ließe sich aber konkreter fassen, etwa mit dem Verweis auf die Freiheit, die Saint-Domingue vor Paris erreichte."
+    }
+  ],
+  "urteil": "Ja, lesenswert: eine dicht erzählte, gut belegte Geschichte, die nur an wenigen Stellen in Formeln und Ansagen verfällt.",
+  "datum": "2026-12-31",
+  "stand": "0e864e3a4902"
+}

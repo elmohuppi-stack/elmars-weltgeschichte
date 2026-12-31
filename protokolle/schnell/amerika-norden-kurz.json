@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/amerika-norden-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene aus Jamestown und wird in den Abschnitten zu Pläne und Völkern eher erklärend; der Schluss mit der Antwort auf die Leitfrage hält die Spannung zusammen.",
+  "ton_zitat": "Im Süden verkauften Händler aus Carolina gefangene Indigene in die Karibik.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Gewonnen hat, wer die meisten Menschen brachte, die Land wollten und blieben.",
+    "grund": "Die Leitfrage vom Anfang wird in einem klaren, einprägsamen Satz beantwortet, der zugleich die Gegenthese „Zwangsläufig war das nicht“ offen lässt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Haudenosaunee im heutigen New York lavierten lange zwischen den Europäern.",
+      "problem": "Der Name Haudenosaunee wird nicht erklärt; ohne Vorwissen bleibt offen, wer gemeint ist (der Irokesenbund). Ähnlich ist es mit den Powhatan im Abschnitt zu Virginia."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, weil die Leitfrage vom ersten bis zum letzten Absatz trägt und die Antwort überzeugt; die Mitte ist stellenweise eher Aufzählung, und einige Völkernamen bleiben unerklärt.",
+  "datum": "2026-12-31",
+  "stand": "c4d9307ebe68"
+}

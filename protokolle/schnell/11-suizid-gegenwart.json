@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/tod/11-suizid-gegenwart.md",
+  "ton": 3,
+  "ton_grund": "Szenische Einstiege wie die Szene um Durkheim und die Verfolgungsgeschichte tragen Abschnitte, die Mitte bleibt aber erklärend und in Zahlen und Einordnung; der Ton wechselt, bleibt insgesamt bei Erklärung.",
+  "ton_zitat": "Die Zahlen widerlegen zwei verbreitete Bilder.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Einzelne Schicksale wechseln, das Muster bleibt.",
+    "grund": "Der Text fasst Durkheims Beobachtung in einem Satz, der zugleich die Frage des Artikels stellt: Warum trifft es Gruppen so verschieden, wenn Einzelschicksale zufällig wirken."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Das Risiko steigt im Alter.",
+      "problem": "Der Satz soll offenbar eines der verbreiteten Bilder widerlegen, behauptet aber selbst, was der Text danach als richtig stehen lässt: Die Raten steigen mit dem Alter. Ohne Vorwissen weiß man nicht, welches Bild gemeint ist."
+    },
+    {
+      "feld": "form",
+      "zitat": "Es sterben weit mehr Menschen so als im Straßenverkehr.",
+      "problem": "Die Vergleichskonstruktion ist holprig (\"so als\" statt eines klaren Vergleichs), und beim Vorlesen stockt der Satz."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Bevor die Reihe zur Sterbehilfe kommt, muss sie von einem Verbrechen erzählen",
+      "problem": "Der Artikel endet mit einem Abschnitt, der aus Begriffen, Verweis auf die Reihe und Hilfe-Hinweis zusammengesetzt ist. Ein Schluss, der zur Leitfrage oder zur Arbeitsthese zurückkehrt, fehlt; der Text bricht eher ab, als dass er endet."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text verbindet Durkheim, Psychiatrie, Diktaturgeschichte und Vorbeugung zu einer klaren Frage mit einer Antwort; der Schluss und die Stelle zu den Bildern der Zahlen sind das, was noch zu schärfen ist.",
+  "datum": "2026-12-31",
+  "stand": "185a6464a2dd"
+}

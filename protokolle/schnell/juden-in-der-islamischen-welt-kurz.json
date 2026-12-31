@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/mittelalter/juden-in-der-islamischen-welt-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein Erzählanfang mit der Kammer in Kairo, danach überwiegend erklärende Abschnitte mit Zusammenhängen und Orten; der Ton ändert sich kaum und wird im Mittelteil eher aufzählend.",
+  "ton_zitat": "Die Juden des Jemen wurden 1679 in eine Wüstenstadt verbannt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Winter 1896 steigt ein Gelehrter in einer alten Synagoge in Kairo auf eine Leiter und blickt in eine dunkle Kammer.",
+    "grund": "Die Eröffnungsszene führt mit einem konkreten Bild in den Stoff und macht neugierig, was in der Kammer liegt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "In Bagdad leiteten die Gaonen die großen Lehrschulen",
+      "problem": "Die Gaonen werden nicht erklärt; ohne Vorwissen bleibt offen, wer sie waren. Ähnlich unerklärt sind die Almohaden und der Talmud, die im Text ohne Erläuterung vorkommen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Einstieg ist stark und die Kurzfassung gibt ein klares Bild; die Begriffe, die ohne Erklärung bleiben, bremsen aber an zwei, drei Stellen.",
+  "datum": "2026-12-31",
+  "stand": "cc9e01305ef8"
+}

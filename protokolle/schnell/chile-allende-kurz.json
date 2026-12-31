@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/chile-allende-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt szenisch im Oval Office und trägt danach Menschen und Konflikte; der Mittelteil wird sachlicher und dichter, der Schluss kehrt zur Erzählung zurück.",
+  "ton_zitat": "Die Regierung erhöhte die Löhne, band die Preise und ließ Geld drucken, um die Lücken zu füllen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Chance stehe vielleicht eins zu zehn, die Risiken seien gleichgültig, die Botschaft solle nichts erfahren.",
+    "grund": "Konkrete Akten-Details machen die Szene greifbar und treiben die Erzählung voran, ohne dass ein Erzähler etwas erklären muss."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Dieses Bild hängt seither an zwanzig Minuten, die ein Mann mitschrieb.",
+      "problem": "Das Bild ist schief: Ein Bild hängt nicht an Minuten. Dazu kommt die Frageform, mit der mehrere Absätze einsetzen (etwa „Was heißt Beteiligung“, „Was brachte es?“). Der Leser stolpert an der Stelle, an der der Text seine Pointe setzen will."
+    }
+  ],
+  "urteil": "Lesenswert: Ein dichter Anfang und ein klarer Bogen von Helms' Notizen bis zum Schluss tragen den Text, der Mittelteil ist etwas sachlicher und die Schlusspointe holt den Leser zurück.",
+  "datum": "2026-12-31",
+  "stand": "bf3210d8e707"
+}

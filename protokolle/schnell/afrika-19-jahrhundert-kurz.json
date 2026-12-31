@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/afrika-19-jahrhundert-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Usman dan Fodio auf der Flucht trägt, danach wechseln Szenen wie Tippu Tip und Shaka mit erklärenden Absätzen; der Schluss wird wieder etwas lehrhaft, der Ton bleibt Erklärung mit szenischen Inseln.",
+  "ton_zitat": "Europa erfuhr vom Inneren vor allem durch Reisende wie Heinrich Barth, Livingstone und Stanley.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Gelehrter flieht mit seinen Anhängern vor dem König von Gobir.",
+    "grund": "Der Einstieg setzt mit einer konkreten Szene und einem Menschen ein, stellt die Frage des Artikels und gibt dem Thema sofort Gewicht."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Antwort lautet: Afrika veränderte sich schnell, aus eigenen Kräften und im Austausch mit der Welt.",
+      "problem": "Der Schlussabsatz kündigt eine Lehre mit Formel-Ton („Die Antwort lautet“) an, wie ein Merksatz am Ende; beim Vorlesen wirkt das eher wie eine Prüfungsfrage als wie ein Ergebnis der Erzählung."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text verbindet eine Fluchtszene, Handel, Reiche und Küsten zu einer klaren Frage, ist gut verständlich und endet mit einer Antwort; die Schlussabsätze sind etwas formelhaft.",
+  "datum": "2026-12-31",
+  "stand": "357d14e6f633"
+}

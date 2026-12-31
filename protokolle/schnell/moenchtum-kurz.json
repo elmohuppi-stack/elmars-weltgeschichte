@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/moenchtum-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene um Antonius, danach wechselt der Text in Erklärung und Überblick, mit einzelnen Bildern wie der Pforte oder dem Schreiber, bleibt aber bis zum Schluss bei Zusammenhängen statt Spannung.",
+  "ton_zitat": "Die Geschenke waren nicht selbstlos.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer vor der Welt flieht, zieht sie offenbar hinter sich her.",
+    "grund": "Ein knapper Satz, der den Anfang mit dem Kern des Themas verbindet: Die Flucht aus der Welt bringt die Welt zurück."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Dann rief jemand zur Strenge zurück, in Cluny, später in Cîteaux",
+      "problem": "Cluny und Cîteaux werden nicht erklärt. Wer ohne Vorwissen nicht weiß, was diese Klöster waren, verliert hier den Faden der Reform."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Doch die Freiheit hatte enge Grenzen.",
+      "problem": "Der Satz steht am Ende eines Absatzes als Merksatz. Solche Schlusssätze kommen im Text mehrfach vor und machen den Ton belehrend."
+    }
+  ],
+  "urteil": "Ein lesenswerter Überblick mit gutem Einstieg, dessen Mitte nüchterner wird und an zwei Stellen Erklärungen braucht.",
+  "datum": "2026-12-31",
+  "stand": "6c2ca03823a0"
+}

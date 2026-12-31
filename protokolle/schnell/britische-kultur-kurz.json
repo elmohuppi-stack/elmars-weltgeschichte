@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/britische-kultur-kurz.md",
+  "ton": 3,
+  "ton_grund": "Überwiegend sachliche Erklärung mit einzelnen Szenen (Brand des Globe, Chaucer, Karneval); der Ton bleibt im Verlauf gleich und wird nur im Schlussabschnitt zur Deutung.",
+  "ton_zitat": "Geredet wurde über all das in Kaffeehäusern, Klubs und Pubs, gespottet im Witzblatt Punch und auf der Opernbühne von Gilbert und Sullivan.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Zollbeamter namens Geoffrey Chaucer schrieb trotzdem auf Englisch.",
+    "grund": "Eine konkrete Figur mit einem Widerspruch führt sofort in das Thema ein und macht neugierig."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "ein Ball, ein Zweifel eines Königs, eine Geschichte in Fortsetzungen",
+      "problem": "Der Zweifel eines Königs ist ohne Hinweis auf Shakespeares Hamlet nicht zu erkennen; ein Leser ohne Vorwissen bleibt an dieser Stelle hängen."
+    }
+  ],
+  "urteil": "Lohnt sich als flotter Überblick mit gutem Schluss; die Anspielung auf Hamlet bleibt für Leser ohne Vorwissen dunkel.",
+  "datum": "2026-12-31",
+  "stand": "19a06da1cf2e"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/alltag/vorrat.md",
+  "ton": 3,
+  "ton_grund": "Ein Einstieg in der Winterszene und ein stimmungsvoller Schluss rahmen einen Text, der in der Mitte überwiegend sachlich erklärt; der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Ohne Kühlung war die Küche eine Werkstatt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Keller liegen nur noch ein paar schrumpelige Rüben",
+    "grund": "Der Einstieg holt die Leserin sofort in den Spätwinter und stellt die Frage, um die es im ganzen Artikel geht."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Eine Keilschrifttafel aus der Zeit um 1780 vor Christus berichtet, dass König Zimri-Lim von Mari ein Eishaus bauen ließ.",
+      "problem": "Der Abschnitt „Eis im Sommer“ springt in vier Sätzen von 1780 vor Christus über Rom im 3. Jahrhundert zum 19. Jahrhundert; man muss zurücklesen, um die Reihenfolge zu behalten."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Vor allem die Frauen planten, wie viel man essen durfte und wie viel liegen blieb.",
+      "problem": "Die Aussage über die Rolle der Frauen wird pauschal und ohne Beleg oder Einschränkung als allgemein gültig dargestellt, obwohl die Prüfpunkte sie als Hintergrundwissen ausweisen."
+    }
+  ],
+  "urteil": "Ja, ein klar gebauter und anschaulicher Überblick, dessen Abschnitte zu Eis und Konserve am dichtesten zu lesen sind.",
+  "datum": "2026-12-31",
+  "stand": "959d4a6b3dc2"
+}

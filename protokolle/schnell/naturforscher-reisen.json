@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/naturforscher-reisen.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Schiffe und Konflikte tragen den Text vom Anfang bis zum Ende; die Abschnitte zu Linné, Darwin und Wallace werden etwas erklärender, bleiben aber erzählerisch.",
+  "ton_zitat": "Die Forschungsreise war ein Netz, in dem der Reisende der sichtbarste Knoten war.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wallace rettete eine kleine Blechkiste mit ein paar Hemden, einige Zeichnungen und seine Uhr.",
+    "grund": "Eine konkrete Szene mit wenigen, genau gewählten Gegenständen macht den Verlust eines Sammlers greifbar und erzählt zugleich von seiner Lage."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Ein anderer Brief, den Wallace Anfang März abschickte, kam schon am 3. Juni in England an.",
+      "problem": "Im Kapitel über den Ternate-Brief folgen Daten, Briefe und Forscher dicht hintereinander, dazu Streit um Ankunft und Absendung. Man muss mehrfach zurücklesen, um die Abfolge zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Solche Beobachtungen am Rand sind das, was ein Reisebericht einer Sammlung voraushat.",
+      "problem": "Viele Abschnitte enden mit einem Merksatz, der das Gesagte noch einmal deutet (ähnlich „Das ist mehr als eine Fußnote.“). Die Wiederkehr dieser Schlussformel nimmt dem Text etwas von seiner Spannung."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, weil der Text Menschen wie Merian, Ali und Wallace durch konkrete Szenen trägt; schwächer wird er dort, wo Daten und Streitfragen sich häufen und die Schlussformeln sich wiederholen.",
+  "datum": "2026-12-31",
+  "stand": "f4860aca09fc"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/geld-macht/09-weltkrieg.md",
+  "ton": 4,
+  "ton_grund": "Der Abend in London, die Szene im Reichstag und der Lenin-Zug tragen den Text mit Menschen und Entscheidungen; die Kapitel „Die Kassen reichen nicht“ und „Wer die Rechnung bekam“ werden dagegen eher erklärend, bleiben aber mit Figuren und Fakten gefüllt.",
+  "ton_zitat": "Eine Anleihe tut im Augenblick nicht weh.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Das Bleigewicht der Milliarden fiel auf Deutschland selbst.",
+    "grund": "Helfferichs Wort vom Bleigewicht, das die Gegner tragen sollten, kehrt am Ende gegen die eigenen Zeichner und Sparer; der Artikel führt die Rückkehr einer Parole mit Sinn vor."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die dritte im März 1905 kam schon mit viereinhalb Prozent Zinsen aus, und allein in London zeichneten mehr als 50.000 Käufer.",
+      "problem": "Der Absatz über die Japan-Anleihen reiht Zinssätze, Zeichnerzahlen, Nennwerte und Überzeichnungen in einem Zug aneinander. Man muss zurücklesen, um Anleihe und Summe auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Man muss diesen Bericht richtig lesen.",
+      "problem": "Die Ansage vor der Quellenkritik zu Page und die Merksätze wie „Erledigt ist die Frage trotzdem nicht.“ häufen sich in den Deutungskapiteln und klingen nach Lehrbuch, wo die Erzählung sonst trägt."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Ende November plante London, kurzfristige Schatzwechsel in New York unterzubringen.",
+      "problem": "Der Begriff Schatzwechsel wird nicht erklärt. Ohne Vorwissen fehlt die Vorstellung, was London dort verkaufen wollte, und die Lage im Herbst 1916 bleibt unscharf."
+    }
+  ],
+  "urteil": "Ja, der Artikel erzählt die Geldgeschichte des Krieges mit klaren Figuren und Wendepunkten und lohnt sich; die dichten Zahlenabsätze und die häufigen Deutungsansagen bremsen ihn etwas.",
+  "datum": "2026-12-31",
+  "stand": "fc23eba0d4ee"
+}

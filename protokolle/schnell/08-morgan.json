@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/geld-macht/08-morgan.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt szenisch in der Bibliothek an der Madison Avenue, wird in der Mitte zu einer Zusammenhangserklärung mit Menschen wie Jay Cooke, Siemens und Morgan selbst, und kehrt am Ende zur Frage und zur Erzählung zurück.",
+  "ton_zitat": "Das war harte Arbeit und gutes Geschäft zugleich.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sobald jemand anderes es konnte, war der Vorteil dahin.",
+    "grund": "Der Schluss fasst die Frage aus dem Einstieg in einem klaren Satz zusammen und beantwortet sie, ohne zu belehren."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Heinze war zugleich Bankpräsident, und nun fragten sich die Kunden, welche Häuser noch mit ihm und seinen Partnern verbunden waren.",
+      "problem": "Im Panikteil folgen in wenigen Absätzen Heinze, Barney, Morse, Mercantile, Knickerbocker, Clearingstelle und National Bank of Commerce aufeinander; ohne Zurückblättern verliert man den Faden, wer mit wem verbunden war."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Frage ist nicht, ob er nützlich war. Die Frage ist, wer über den Nutzen und den Preis entschied",
+      "problem": "Das Schema „nicht A, sondern B“ kehrt in den Schlussabschnitten mehrfach wieder und wirkt als Merksatz am Absatzende, was den Schluss etwas formelhaft macht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine spannend erzählte, gut belegte Geschichte, deren dichter Mittelteil mit vielen Namen und Zahlen beim Vorlesen am meisten Mühe macht.",
+  "datum": "2026-12-31",
+  "stand": "108415298726"
+}

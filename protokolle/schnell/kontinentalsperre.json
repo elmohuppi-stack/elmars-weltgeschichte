@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/kontinentalsperre.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit dem Leichenwagen aus Altona und trägt die Menschen, Schmuggler und Fabrikanten durch die Mitte; in den Abschnitten zu Gesetzen und Lizenzen wird er stellenweise sachlicher, bleibt aber insgesamt eine Erzählung mit Substanz.",
+  "ton_zitat": "Manche nahmen Geld und sahen weg, andere wurden überwältigt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Kontinentalsperre war eine Blockade mit umgedrehtem Gesicht: Sie stand nicht vor England, sie stand vor Europa.",
+    "grund": "Ein einprägsames Bild erklärt die Sache zugleich: Die Sperre richtete sich gegen den Kontinent selbst. Der Gedanke wird im Text auch belegt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Dass man es erzählte, sagt genug.",
+      "problem": "Der Satz ist ein Merksatz am Absatzende. Solche Schlusssätze kehren im Text mehrfach wieder (etwa „Das war aber nur eine Seite“ und „Ein schwacher Trost“), und beim Vorlesen wirken sie wie Ansagen statt wie Erzählung."
+    }
+  ],
+  "urteil": "Lohnt sich, weil die Geschichte von unten, vom Leichenwagen bis zu den Chemnitzer Spinnereien, die Sperre greifbar macht; die Merksätze am Absatzende nehmen dem Text an einigen Stellen den Schwung.",
+  "datum": "2026-12-31",
+  "stand": "d98766fc7a5d"
+}

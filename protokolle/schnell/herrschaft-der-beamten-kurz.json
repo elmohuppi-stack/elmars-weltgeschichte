@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/herrschaft-der-beamten-kurz.md",
+  "ton": 4,
+  "ton_grund": "Eine Szene am Anfang und die Müller-Geschichte tragen den Text; die Abschnitte zu Kritik und Schluss werden essayistischer, bleiben aber bei Menschen und Konflikten.",
+  "ton_zitat": "Der König witterte Juristen, die einen Adligen deckten, und ließ Richter einsperren.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er hat viele Jahre auf diese Tage hingelernt.",
+    "grund": "Der Einstieg holt den Leser mit einer konkreten Person in eine fremde Prüfungswelt, ohne sie zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Der Mann in der Zelle darf hoffen, dass Können zählt. Die Fragen wählt ein anderer.",
+      "problem": "Der Schluss setzt Merksätze in Serie; der letzte Satz wirkt wie eine Pointe, die man schon kennt, und schwächt den Schluss, der sonst gut trägt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine dichte, gut erzählte Kurzfassung, deren Stärke die Zelle und der Müller sind; am Ende wird der Ton etwas belehrender.",
+  "datum": "2026-12-31",
+  "stand": "ec2d116db9e9"
+}

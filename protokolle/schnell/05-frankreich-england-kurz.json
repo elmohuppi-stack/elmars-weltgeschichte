@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/geld-macht/05-frankreich-england-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit einer Szene in der Rue Vivienne und erzählt Frankreichs Weg in die Krise anschaulich mit Menschen wie dem Notenbesitzer und dem Beamten; im letzten Drittel wird er stärker erklärend, bleibt aber bei Gläubigern, Steuern und Krieg als Handlung.",
+  "ton_zitat": "Eine geschulte Verwaltung trieb sie ein, auf Bier, Branntwein, Salz und vieles mehr.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Paris, 17. Juli 1720. In der Rue Vivienne stehen die Menschen dicht an dicht.",
+    "grund": "Die Szene holt den Leser sofort in eine konkrete Lage und stellt die Frage des Textes über das Geld an einem greifbaren Ort."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Es entschied nicht, wogegen England kämpfte. Es entschied mit, wie lange es kämpfen konnte.",
+      "problem": "Die parallele Formel mit „Es entschied nicht … Es entschied mit …“ wirkt als Merksatz und klingt nach Muster, nicht nach einer eigenen Beobachtung."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Krone berief die Generalstände ein, die seit 1614 nicht getagt hatten.",
+      "problem": "Die Generalstände werden nicht erklärt; ein Leser ohne Vorwissen muss selbst wissen, dass es sich um die ständische Versammlung handelt."
+    }
+  ],
+  "urteil": "Lesenswert: Der Text erzählt die Geschichte von Frankreichs Schulden mit Menschen und Konflikten und hält bis zum Schluss den roten Faden, schwächer wirken nur einzelne Merksätze und ein unerklärter Begriff.",
+  "datum": "2026-12-31",
+  "stand": "34c042d69def"
+}

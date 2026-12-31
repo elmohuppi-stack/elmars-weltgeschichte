@@ -1,37 +1,42 @@
 {
   "datei": "content/epochen/neuzeit/russland-peter-katharina.md",
-  "ton": 3,
-  "ton_grund": "Der Text beginnt mit einer Szene in Zaandam und hat auch später Bilder (Dorffrauen am Abschied, Gutsbesitzerin und Anzeigen), wird aber in der Mitte überwiegend erklärend; die letzten Abschnitte wechseln zwischen Erzählung (1812) und Einordnung.",
-  "ton_zitat": "Diese Jahrzehnte zeigen, wie das Reich funktionierte: Ein Staatsstreich änderte die Person, nicht die Ordnung.",
+  "ton": 4,
+  "ton_grund": "Menschen, Konflikte und Schauplätze tragen den Text durchgehend, Fakten kommen dort, wo die Geschichte sie braucht; der Ton bleibt über alle Kapitel gleich, wird aber in den Kapiteln zu Adelsrechten und Verwaltung kurz sachlicher.",
+  "ton_zitat": "Nach seiner Reise begann er umzubauen, ohne großen Plan, getrieben vom Krieg.",
   "dichte": "dicht",
   "verstaendlichkeit": "teils",
   "stil": "teils",
   "inhalt": "gut",
   "deutung": "gut",
   "aufbau": "gut",
-  "form": "gut",
+  "form": "teils",
   "staerke": {
-    "zitat": "Dorffrauen beweinten ihn beim Abschied wie einen Toten.",
-    "grund": "Ein konkretes Bild zeigt, was die Rekrutierung für die Bauern bedeutete, ohne das Thema zu erklären."
+    "zitat": "Im Herbst 1697 arbeitete auf einer Werft in Zaandam bei Amsterdam ein sehr großer junger Mann mit der Axt.",
+    "grund": "Der Einstieg ist eine konkrete Szene, die im selben Atemzug die Doppelnatur Peters und das Thema des Textes anreißt, ohne zu erklären."
   },
   "befunde": [
     {
       "feld": "dichte",
-      "zitat": "Im Frieden von Nystad 1721 bekam Russland Estland, Livland und die Küste an der Newa.",
-      "problem": "Der Absatz über den Nordischen Krieg reiht Karl, Moskau, Masepa, Menschikow, Baturyn, Poltawa und Nystad mit Jahreszahlen aneinander; man muss an mehreren Stellen zurücklesen, um den Faden zu halten."
+      "zitat": "Menschikow, Peters Feldherr, ließ daraufhin Masepas Residenz Baturyn niederbrennen und die Bewohner töten.",
+      "problem": "Der Absatz über den Nordischen Krieg reiht Narwa, Karl, Glocken, Masepa, Baturyn, Poltawa und Nystad in wenigen Zeilen aneinander. Man muss zurücklesen, um Wer-gegen-wen zu behalten; hier fehlt ein Gedanke, an dem sich die Ereignisse ordnen."
     },
     {
       "feld": "verstaendlichkeit",
-      "zitat": "ließ Hunderte Strelitzen hinrichten und soll selbst zur Axt gegriffen haben.",
-      "problem": "Die Strelitzen werden nie erklärt, ebenso wenig der Hetman und der Protopope Awwakum; ohne Vorwissen bleibt unklar, wer diese Gruppen waren."
+      "zitat": "In seiner Kindheit sah er, wie die Strelitzen seine Verwandten auf Spieße warfen.",
+      "problem": "Die Strelitzen (Moskauer Garde-Truppen) werden im Text nie erklärt, auch nicht bei ihrem ersten Auftritt; ähnlich unerklärt bleiben Hetman und Gouvernement. Ein Leser ohne Vorwissen weiß nicht, wer hier handelt und warum es wichtig ist."
     },
     {
       "feld": "stil",
-      "zitat": "Russland unterschied sich nicht durch die Eroberung, sondern dadurch, dass Kolonie und Heimat ohne Meer aneinandergrenzten.",
-      "problem": "Das Muster „nicht X, sondern Y“ kehrt mehrfach wieder, und Absätze enden oft mit einem kurzen Merksatz wie „Gefragt wurde niemand.“ oder „Die Städte waren echt.“; das wirkt im Vorlesen gleichförmig."
+      "zitat": "Diese Jahrzehnte zeigen, wie das Reich funktionierte: Ein Staatsstreich änderte die Person, nicht die Ordnung.",
+      "problem": "Am Ende mehrerer Abschnitte steht ein Merksatz, der die Aussage des Kapitels noch einmal bündig festhält (\"Die Stadt war ein Programm\", \"Die Städte waren echt\"). Gelegentlich ist das wirkungsvoll, aber in dieser Häufung wirkt es wie eine Gewohnheit und nimmt dem Schluss etwas von seiner Spannung."
+    },
+    {
+      "feld": "form",
+      "zitat": "Zehntausende Zwangsarbeiter, Bauern, Soldaten und schwedische Gefangene, rammten Pfähle in den Schlamm.",
+      "problem": "Das Komma nach „Gefangene“ trennt Subjekt und Prädikat. Es muss weg, sonst stolpert man beim Lesen und beim Vorlesen über die Pause vor dem Verb."
     }
   ],
-  "urteil": "Lohnt sich: Die Leitfrage „Wurde Russland europäisch, und für wen?“ wird bis zum Schluss beantwortet, die Erzählung trägt vor allem Anfang und Ende, der Mittelteil ist dichter und erklärender.",
-  "datum": "2026-12-28",
-  "stand": "3c8582391257"
+  "urteil": "Ein lesenswerter Überblick, der mit Menschen und Schauplätzen erzählt und die Frage „Wurde Russland europäisch, und für wen?“ bis zum Ende trägt; die Schwächen sind sprachlicher Feinschliff und die Dichte im Nordischen Krieg.",
+  "datum": "2026-12-31",
+  "stand": "ae3f521521b4"
 }

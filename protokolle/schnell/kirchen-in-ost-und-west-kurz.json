@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/kirchen-in-ost-und-west-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit dem Stein von 781 ist szenisch, die Mitte und der Schluss erklären Konzile, Kirchenspaltung und Machtfragen, ohne dass viel geschieht; der Ton bleibt durchgehend erklärend.",
+  "ton_zitat": "Im Osten stehen die Gläubigen vor Ikonen, umgeben von Weihrauch und Gesang ohne Instrumente.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Dahinter standen auch Sprachen und Reiche, denn wer die Hauptstadt ablehnte, lehnte oft ihre Herren ab.",
+    "grund": "Der Streit um Worte wird als Streit um Macht und Herrschaft erklärt, so dass man versteht, warum theologische Fragen Völker trennten."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Händler und Mönche trugen den Glauben dann entlang der Seidenstraße zu Türken und Chinesen, sogar Tibet wird erwähnt.",
+      "problem": "In einem Absatz stehen Persien, Thomas, Seidenstraße, Türken, Chinesen und Tibet nebeneinander; jede Station ist kurz, man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Byzanz stritt derweil ein Jahrhundert lang um Bilder und gewann mit Kyrill, Method und dem Kiewer Fürsten die Slawen.",
+      "problem": "Kyrill, Method, der Bilderstreit und die Bannbulle von 1054 werden nicht erklärt, und ‚ein Wort im Glaubensbekenntnis‘ bleibt so vage, dass Leser ohne Vorwissen nicht wissen, worum es geht."
+    }
+  ],
+  "urteil": "Ein lesenswerter, klar gebauter Überblick, der an den Stellen mit vielen Namen und ohne Erklärung Vorwissen verlangt.",
+  "datum": "2026-12-31",
+  "stand": "04103e7ecfb6"
+}

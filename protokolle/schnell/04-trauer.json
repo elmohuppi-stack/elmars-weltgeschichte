@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/tod/04-trauer.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Victoria und den Witwenjahren ist szenisch, danach überwiegt der erklärende Ton mit Zusammenhängen und Vergleichen, der sich bis zum Schluss nicht wesentlich ändert.",
+  "ton_zitat": "Ein Witwer kam mit einem Band am Hut oder Arm und weit kürzerer Frist davon und durfte bald wieder heiraten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Victoria übertrieb, das fanden schon Zeitgenossen. Aber sie übertrieb etwas, das alle kannten.",
+    "grund": "Der Eröffnungsgedanke ist konkret, bringt die Leitfrage auf den Punkt und führt den Leser sofort in die Regeln der Trauer ein."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Ariès nannte diese Haltung den Tod des anderen",
+      "problem": "Der Historiker Philippe Ariès wird im Text nie vorgestellt, er taucht nur in den Quellen auf; ohne Vorwissen bleibt offen, wer er ist und was „der Tod des anderen“ meint."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das war streng. Es hatte aber einen Sinn, den man leicht übersieht.",
+      "problem": "Viele Abschnitte enden mit einer Merkformel oder Pointe („Die Trauernden dürfen schweigen.“, „Heute muss jemand daran denken.“), das wirkt gleichförmig und verstellt die Aussage."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Zum ersten Mal in der Geschichte kann ein großer Teil der Menschen die Stimme ihrer Toten hören.",
+      "problem": "Ein unbelegter Superlativ im Ton des Wissens; ob es so ist, wird nicht begründet und sollte als Verdacht oder mit Beleg formuliert werden."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, die Mischung aus Szene, Bräuchen und Deutung trägt; was stört, sind die Pointen am Absatzende und ein unerklärter Name.",
+  "datum": "2026-12-31",
+  "stand": "6fa69c36877d"
+}

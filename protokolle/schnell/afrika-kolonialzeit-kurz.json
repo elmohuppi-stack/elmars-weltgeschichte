@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/afrika-kolonialzeit-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg bei Adwa ist szenisch, danach überwiegt der erklärende Bericht mit Fakten und Zusammenhängen, und der Schluss fasst zusammen.",
+  "ton_zitat": "Den Kongo besaß der belgische König persönlich. Dörfer mussten Kautschuk liefern, Geiseln und abgehackte Hände setzten die Forderung durch.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Italienische Kolonnen marschieren im Dunkeln durch die Berge, verlieren einander und stehen am Morgen einzeln einem viel größeren Heer gegenüber.",
+    "grund": "Ein konkreter Einstieg in einer Szene, der sofort Neugier auf die Geschichte weckt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Widerstand gab es fast überall, von Samori Tourés Krieg im Westen bis zu den Königen von Tswana, die in London verhandelten.",
+      "problem": "Samori Touré, die Tswana und der Mahdi werden nicht erklärt; ohne Vorwissen bleibt der Satz eine Aufzählung fremder Namen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Antwort: Die Eroberung gelang durch einen kurzen Vorsprung an Waffen und Geld, durch Seuchen, Spaltungen und Helfer.",
+      "problem": "Eine Ansage mit Merksatz-Charakter, wie sie am Ende mehrerer Abschnitte wiederkehrt; wirkt etwas schematisch."
+    }
+  ],
+  "urteil": "Ein gut gebauter, lesenswerter Kurztext, der mit einer Schlachtszene beginnt und dann Konferenz, Gewalt und Alltag verständlich erklärt; die Lücken bei fremden Namen trüben das Lesen nur punktuell.",
+  "datum": "2026-12-31",
+  "stand": "627646d412fb"
+}

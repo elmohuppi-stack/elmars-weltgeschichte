@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/tibetischer-buddhismus-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein Szenenbeginn in Lhasa 1682, dann überwiegend erklärende Abschnitte über Klöster, Wiedergeburt und Mongolen, zum Schluss wieder eine Spannung aus der Geschichte um das verborgene Kind.",
+  "ton_zitat": "Der Lama bringt dem Herrscher Schutz und Verdienst, der Herrscher gibt Ämter und Waffenhilfe.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein eheloser Meister braucht nun weder Sohn noch Neffen.",
+    "grund": "Mit einem Satz wird erklärt, warum die Wiedergeburt eine neue Form der Herrschaft ermöglicht hat."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Ein Lehrer der Kagyu spricht vor seinem Tod von seiner Wiedergeburt",
+      "problem": "Der Name der Schule Kagyu wird nicht erklärt, obwohl sie für die Wiedergeburtslinie wichtig ist. Ohne Vorwissen bleibt offen, wer gemeint ist und wie sich diese Schule von den Gelug unterscheidet."
+    }
+  ],
+  "urteil": "Ja, der Artikel lohnt sich: Er erzählt eine klare Geschichte mit einem starken Anfang und einer offenen Frage am Ende, und nur wenige Begriffe bleiben ohne Erklärung.",
+  "datum": "2026-12-31",
+  "stand": "1e3231f00844"
+}

@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/palaestinenser-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit dem Schlüssel trägt den Text, danach überwiegt der Bericht mit Jahreszahlen; der Ton bleibt im Verlauf gleich.",
+  "ton_zitat": "Nach 1967 besetzte Israel Westjordanland, Ostjerusalem und Gaza.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "In vielen palästinensischen Familien liegt ein alter Schlüssel.",
+    "grund": "Ein konkretes Bild aus dem Alltag macht die Flucht von 1948 sofort greifbar und führt in das Thema ein."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "1987 begann ein Aufstand, die Intifada, und die islamistische Hamas entstand.",
+      "problem": "Im Absatz „Kampf, Hoffnung, Spaltung“ folgen Jahreszahlen, Organisationen und Ereignisse dicht aufeinander; ohne Pause muss man sich vieles merken."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "1993 erkannten sich Israel und die PLO in Oslo an.",
+      "problem": "Die PLO wird nie ausgeschrieben, und das Oslo-Abkommen wird nicht erklärt; ohne Vorwissen fehlt der Rahmen für den Satz."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Der Schlüssel erinnert daran, dass aus einer Bevölkerung trotzdem ein Volk wurde.",
+      "problem": "Der Schlusssatz ist eine Merkformel, wie sie in der Serie oft am Ende steht; er wirkt wie eine Lehre, die der Text vorher nicht erarbeitet hat."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Gründe liegen in Kriegen, Siedlungen, Gewalt, zerstrittener Führung und fremden Interessen.",
+      "problem": "Die Frage, warum es keinen Staat gibt, wird nur mit einer Aufzählung beantwortet; die Gewichtung der Gründe bleibt offen."
+    }
+  ],
+  "urteil": "Ein lesenswerter Kurzartikel mit starkem Einstieg, der in der Mitte in Jahreszahlen-Berichte kippt; das Lesen lohnt sich, bremsen tun die dichten Passagen und die unerklärten Begriffe.",
+  "datum": "2026-12-31",
+  "stand": "f1982f1d59c2"
+}

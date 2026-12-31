@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/geld-macht/02-florenz-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eine Szene im Tower rahmt den Text, und einzelne Anekdoten wie der Brief des Bürgers an Cosimo tragen die Erklärung, die Zusammenhänge aber bleiben meist im Lexikon-Ton des Erklärens.",
+  "ton_zitat": "Im Juli 1434 wollte ein Bürger Geld von ihm borgen, um seine Tochter auszustatten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Solange der König die Florentiner brauchte, bekamen sie Schutz und Geschenke. Danach prüfte er ihre Bücher.",
+    "grund": "Der Schluss kehrt zur Szene im Tower zurück und gibt der Geschichte mit wenigen Worten eine klare Pointe."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Lorenzo, Cosimos Enkel, griff nun nach Geld, das ihm nicht gehörte, vor allem aus dem Erbe seiner Vettern.",
+      "problem": "Im Absatz über Portinari und die Medici folgen Herzog, Schlacht, Verschwörung, Papst, Vertreibung und Todesjahr dicht aufeinander. Wer nicht mitzählt, verliert den Faden."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "1478 kam die Verschwörung der Pazzi dazu",
+      "problem": "Die Pazzi werden nicht als rivalisierende Florentiner Familie vorgestellt. Ohne Vorwissen bleibt offen, wer gegen die Medici arbeitete und warum das Geld kostete."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Warum also leiht man einem, den man nicht verklagen kann? Weil er etwas Handfestes bietet",
+      "problem": "Die Frage-Antwort-Figur kehrt in mehreren Absätzen wieder, etwa bei „Das ist eine seltsame Lage“ und „Aufschlussreich ist auch“. Das wirkt wie ein Muster, nicht wie eine Entwicklung."
+    }
+  ],
+  "urteil": "Lohnt sich: eine klare Erklärung, wie Kredit an Fürsten funktionierte und wer am Ende zahlte; stellenweise dichte Namensreihen und unerklärte Begriffe bremsen den Lesefluss.",
+  "datum": "2026-12-31",
+  "stand": "52ce1f818a4d"
+}

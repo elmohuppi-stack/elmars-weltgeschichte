@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/buddhismus-und-moderne-kurz.md",
+  "ton": 4,
+  "ton_grund": "Szenischer Einstieg in Nagpur und die Kambodscha-Passage tragen den Text mit Menschen und Konflikten; die Abschnitte über Japan und Sri Lanka werden zwischendurch berichthafter, bleiben aber in Bewegung.",
+  "ton_zitat": "Mönche mussten die Robe ablegen und auf die Felder.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Fallen die Könige, sucht sich die Religion neue Träger, und diese prägen sie.",
+    "grund": "Die Schlussbetrachtung fasst die Kapitel als eine Frage zusammen und gibt dem Text eine klare Deutung, ohne die Leser zu belehren."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "wo die Briten 1885 den König fortgeführt hatten",
+      "problem": "Verdacht: „fortgeführt“ passt nicht zu einer Absetzung des Königs durch die Briten im Jahr 1885; es wirkt wie das Gegenteil dessen, was gemeint ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Fallen die Könige, sucht sich die Religion neue Träger, und diese prägen sie.",
+      "problem": "Merksatz am Ende des Abschnitts; mehrere Kapitel enden mit einer solchen Zusammenfassung (etwa „So hatte die Lehre neue Hüter gefunden.“), was den Lesefluss bremst."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Auch in der Mongolei, in China und in Tibet traf staatliche Gewalt die Klöster schwer.",
+      "problem": "Auf rund 800 Wörtern kommen viele Länder, Namen und Jahreszahlen dicht hintereinander; an der Mitte muss man zurücklesen, um den Faden zu halten."
+    }
+  ],
+  "urteil": "Lohnend: Eine starke Frage und ein szenischer Einstieg führen durch die Kapitel, die Mitte ist allerdings sehr dicht und hat einen missverständlichen Satz zu Burma.",
+  "datum": "2026-12-31",
+  "stand": "4da7933c3f82"
+}

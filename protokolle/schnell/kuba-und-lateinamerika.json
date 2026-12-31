@@ -1,27 +1,27 @@
 {
   "datei": "content/epochen/neuzeit/kuba-und-lateinamerika.md",
   "ton": 3,
-  "ton_grund": "Ein szenischer Einstieg mit Castro vor Gericht und Porträts von Guevara und Allende, sonst sachlich erklärend; der Ton bleibt im Verlauf gleich.",
-  "ton_zitat": "Er war Arzt und marxistischer Sozialist, sein Bündnis Unidad Popular schloss die Kommunisten ein.",
+  "ton_grund": "Die Eröffnung mit der Moncada-Szene erzählt, danach überwiegt die erklärende Chronik mit Zusammenhängen und wenigen Szenen; der Ton bleibt bis zum Schluss gleich.",
+  "ton_zitat": "Die neue Regierung verteilte Land um und senkte Mieten.",
   "dichte": "passend",
   "verstaendlichkeit": "gut",
   "stil": "gut",
   "inhalt": "gut",
   "deutung": "gut",
-  "aufbau": "gut",
-  "form": "teils",
+  "aufbau": "teils",
+  "form": "gut",
   "staerke": {
-    "zitat": "Vor Morgengrauen versuchen gut hundert junge Männer und zwei Frauen, die Moncada-Kaserne zu stürmen.",
-    "grund": "Der Einstieg setzt eine konkrete Szene mit Personen und Gefahr, und die Zahlen stehen dort, wo die Geschichte sie braucht."
+    "zitat": "Seine Rede endet mit dem Satz, die Geschichte werde ihn freisprechen.",
+    "grund": "Der Einstieg setzt eine Person und einen Konflikt, und die Frage nach dem Weg zum Kommunismus ist damit schon gestellt."
   },
   "befunde": [
     {
-      "feld": "form",
-      "zitat": "Fidel Castro übergab das Amt 2008 an seinen Bruder Raúl und starb 2016.",
-      "problem": "Die Kopfdaten sagen „zeit: 1953 bis 1990“ und „bis: 1990“, der Text reicht aber bis 2016 (Castros Tod) und zu Ortega 2007. Das passt im Kopf nicht zum Text; wahrscheinlich sollte der Zeitraum bis mindestens 2016 reichen."
+      "feld": "aufbau",
+      "zitat": "Guevara wollte die Revolution exportieren.",
+      "problem": "Im Kapitel „Die Raketen“ geht es nach der Raketenkrise um Guevaras Tod in Bolivien. Dieser Abschnitt gehört thematisch zu einem eigenen Kapitel über die Revolution als Export, sonst passt die Überschrift nicht zum Inhalt."
     }
   ],
-  "urteil": "Ein gut lesbarer, ausgewogener Überblick mit klarer Leitfrage, der sich lohnt; der einzige Mangel ist der Zeitraum im Kopf.",
-  "datum": "2026-12-28",
-  "stand": "b097db64cd7f"
+  "urteil": "Ein gut lesbarer Überblick mit klarer Leitfrage und sauberer Sprache, dessen Kapitelzuordnung in der Mitte nachgeschärft werden sollte.",
+  "datum": "2026-12-31",
+  "stand": "1b490accf66f"
 }

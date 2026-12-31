@@ -1,0 +1,42 @@
+{
+  "datei": "content/epochen/neuzeit/geheimer-krieg-laos.md",
+  "ton": 4,
+  "ton_grund": "Der Text trägt sich durch Szenen und Menschen wie Lair, Vang Pao, Branfman und Chue Vue; der Mittelteil zu Genf und Opium wird berichtender, bleibt aber in Bewegung, und der Schluss nimmt die Eingangsszene wieder auf.",
+  "ton_zitat": "Die Verluste trafen ein kleines Volk.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Werden die Amerikaner bis zum Ende bleiben?",
+    "grund": "Die Szene zwischen Vang Pao und dem CIA-Offizier macht das Versprechen konkret, das am Ende gebrochen wird, und gibt dem Krieg eine menschliche Stimme, bevor die großen Linien folgen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wie also führt man jahrelang Krieg, ohne es zu sagen?",
+      "problem": "Rhetorische Fragen kehren in Abständen wieder (Einstieg, Mitte und Schluss fragen fast gleich), und viele Absätze enden mit einem Merksatz wie „Wer so lebte, hing an den Flugzeugen.“ Das gibt dem Text an den Gelenkstellen einen gleichförmigen Klang, der beim Vorlesen auffällt."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Im Januar 1969 mussten rund 9.000 Geflohene aus Muong Son nach Sam Thong ausgeflogen werden, von Air America und der US-Luftwaffe.",
+      "problem": "Der Abschnitt „Der Krieg frisst seine Soldaten“ reiht Stellung, Verluste, Truppenstärken, Flüchtlingszahlen und Kindersoldaten in dichter Folge. Man muss zurücklesen, um die Zahlen einzuordnen, und die Lage am Berg geht zwischen ihnen unter."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Im Sommer 1969 nahm er mit starker Luftunterstützung die gesamte Ebene der Tonkrüge ein",
+      "problem": "Der Abschnitt „Die Ebene unter den Bomben“ nennt die Eroberung der Ebene durch die Hmong im September 1969. Der Abschnitt „Der Krieg frisst seine Soldaten“ datiert sie auf den Sommer 1969. Der Widerspruch in einer Jahreszeit ist klein, fällt aber auf."
+    },
+    {
+      "feld": "form",
+      "zitat": "Der Kinofilm \"Air America\" von 1990 hat ihn trotzdem weltbekannt gemacht.",
+      "problem": "Mehrere Zitate stehen in geraden Anführungszeichen statt in „ und “ (etwa bei „Air America“, „Voices from the Plain of Jars“ und den Sätzen der Flüchtlinge). Das wirkt unfertig und sollte einheitlich gesetzt werden."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine dicht recherchierte und gut erzählte Geschichte, die Menschen in den Mittelpunkt stellt; die Zahlenreihen im Mittelteil und die wiederkehrenden Fragen bremsen sie stellenweise.",
+  "datum": "2026-12-31",
+  "stand": "e219b3cf322b"
+}

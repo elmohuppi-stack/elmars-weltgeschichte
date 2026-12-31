@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/papsttum-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene in Canossa, danach wechselt der Text zu Erklärung mit Zusammenhängen; in den Abschnitten „Könige und eine Fälschung“ und „Die Wende“ reihen sich Jahreszahlen und Ereignisse dichter aneinander.",
+  "ton_zitat": "Seit 1059 wählen die Kardinäle den Papst.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Ein König im Büßergewand steht barfuß in der Kälte.",
+    "grund": "Die Szene in Canossa setzt ein konkretes Bild an den Anfang und stellt die Leitfrage, wie ein Bischof ohne Heer zu dieser Macht kommt; der Text beantwortet sie über Ansehen, Briefe und Ideen."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Acht Jahrhunderte früher musste sich dieser Bischof noch verstecken.",
+      "problem": "Der Vorspann verspricht eine Geschichte des Versteckens aus der Frühzeit, die im Text nicht vorkommt; der Abschnitt „Am Anfang: einer unter vielen“ erzählt von Victor und Cyprian, nicht von einem Versteck. Der Leser fühlt sich um diese Antwort betrogen. Vorspann oder Text angleichen."
+    }
+  ],
+  "urteil": "Ein lesenswerter, gut erzählter Überblick über den Weg des Papsttums, dessen Vorspann allerdings eine Frage stellt, die der Text nicht beantwortet.",
+  "datum": "2026-12-31",
+  "stand": "c1af45a2da6a"
+}

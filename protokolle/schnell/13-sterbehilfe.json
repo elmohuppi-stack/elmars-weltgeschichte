@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/tod/13-sterbehilfe.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Substanz: Die Karlsruher Szene am Anfang und das gedachte Beispiel mit Herrn A. und Frau B. tragen den Text, der Rest entwickelt Zusammenhänge sachlich; die Spannung bleibt in der Mitte gering.",
+  "ton_zitat": "Jede dieser Prüfungen kostet Zeit, die ein Kranker vielleicht nicht hat, und gibt Fachleuten Macht über eine sehr persönliche Entscheidung.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Zu Beginn stand die Frage, wem der Tod gehört.",
+    "grund": "Der Schluss nimmt die Leitfrage des Anfangs auf und beantwortet sie, ohne bloß zusammenzufassen; die Reihe bekommt so einen Rahmen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Beide Erfahrungen sind echt, und keine widerlegt die andere.",
+      "problem": "Gleich mehrere Absätze enden mit einem zugespitzten Merksatz („Keine Regel ist ohne Fehler.“, „Ganz allein bekommt er ihn nicht.“). Das Muster fällt auf, wirkt beim Vorlesen wie eine Ansage und nimmt dem Schluss einzelner Abschnitte die Wirkung."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "ohne die heutigen Regeln mit ihm gleichzusetzen.",
+      "problem": "„Krankenmord“ wird im Artikel nicht erklärt. Wer den Begriff nicht kennt, erfährt nur aus dem Verweis und dem Zusatz, dass ein Vergleich gemeint ist. Ein kurzer erklärender Halbsatz würde genügen."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, sachlich fundierter Längsschnitt mit klarer Frage und ausgewogener Abwägung; lohnt sich, und die Schwächen sind Feinschliff bei Merksätzen und einem unerklärten Begriff.",
+  "datum": "2026-12-31",
+  "stand": "6dd6bdc069ea"
+}

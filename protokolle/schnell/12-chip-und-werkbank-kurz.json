@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/macht/12-chip-und-werkbank-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein Erklärstück mit Szenen: Shenzhen am Anfang, die Radio-Zertrümmerung in der Mitte und die Goldschmuck-Sammlung, aber die meisten Abschnitte entwickeln nur Zusammenhänge und bleiben ohne Spannungsbogen.",
+  "ton_zitat": "Abgeordnete zertrümmerten vor dem Kapitol ein japanisches Radio mit Vorschlaghämmern.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Um 1980 war Shenzhen ein Marktflecken mit Feldern und Fischteichen.",
+    "grund": "Ein konkretes Bild am Anfang führt sofort in die Frage des Textes, ohne Vorwissen vorauszusetzen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wer als erster Kunde fast jeden Preis zahlt, bestimmt mit, wo eine neue Technik entsteht.",
+      "problem": "Viele Absätze enden mit einem gleich gebauten Merksatz (ähnlich: „Die gerade Linie in die Zukunft hatte geknickt.“). Das Muster wiederholt sich und nimmt dem Text etwas Frische."
+    },
+    {
+      "feld": "form",
+      "zitat": "1956 verlud der Spediteur Malcom McLean verschlossene Lastwagenaufbauten auf ein Schiff.",
+      "problem": "Der Name des Erfinders des Containers lautet Malcolm McLean. Die Schreibung ist falsch."
+    },
+    {
+      "feld": "form",
+      "zitat": "Millionen Menschen brachten ihren Goldschmuck zur Sammelstelle.",
+      "problem": "Die Zusammenfassung im Kopf (summary) spricht von „Eheringen“, im Text steht Goldschmuck. Kopf und Text passen nicht zusammen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text erklärt die Frage der Reihe anschaulich und ohne Umwege; die Merksätze am Absatzende und der falsche Name schmälern es etwas.",
+  "datum": "2026-12-31",
+  "stand": "878fd99142a7"
+}

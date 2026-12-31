@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/geld-macht/04-amsterdam-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Anfang ist eine kleine Szene mit Niclaes de Meijer und dem Pergament; danach überwiegt die Erklärung von Steuern, Zinsen und Anlegern, und nur zwischendurch kehren kurze Szenen wie die Dienstmagd zurück.",
+  "ton_zitat": "Denn ein Gläubiger fragt nicht, wie tapfer sein Schuldner ist.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Auf ihm wird weiter quittiert.",
+    "grund": "Der Schluss greift das Pergament vom Anfang auf und gibt dem Thema einen trockenen, treffenden Abschluss, ohne zusammenzufassen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "nahmen die Stände den Städten die Verbrauchssteuern aus der Hand",
+      "problem": "„Die Stände“ werden nirgends erklärt; ohne Vorwissen bleibt offen, wer hier handelt und entscheidet, obwohl der ganze Abschnitt darauf beruht."
+    }
+  ],
+  "urteil": "Lohnt sich: eine knappe, gut lesbare Kurzfassung mit einer Szene am Anfang und einem klaren Schluss; nur die unerklärten Stände bremsen den Faden.",
+  "datum": "2026-12-31",
+  "stand": "d7d41d024616"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/domestizierung-zucht.md",
+  "ton": 4,
+  "ton_grund": "Szenen wie Dishley, Darwins Tauben und Leningrad tragen den Text; die Abschnitte mit Zahlen zu Huhn und Milchkuh erklären trockener, der Schluss kehrt zur Erzählung zurück.",
+  "ton_zitat": "Mendel schloss daraus, dass Eigenschaften nicht wie Farben ineinanderfließen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Züchter, der gute Körner an einen Bauern verkauft, verliert sonst beim nächsten Mal den Kunden, denn der sät nach.",
+    "grund": "Ein abstraktes Geschäftsmodell wird an einer einfachen Handlung anschaulich, und der Satz trägt die Frage des Teils."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die Menge des geförderten Grundwassers lag 2025 bei 156 Prozent dessen, was sich erneuert.",
+      "problem": "Im Punjab-Abschnitt folgen Zahlen, Ursachen und Studien dicht aufeinander; man muss zurücklesen, um Ursache und Befund zu trennen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der durchschnittliche Ertrag fiel in einem Jahr von 84 auf 72 Scheffel je Acre.",
+      "problem": "Scheffel und Acre werden nicht erklärt, Leser ohne Agrarwissen können die Größenordnung nicht einordnen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Der Preis ist ebenso echt. Er trifft Hennen, die hungern, Kühe mit kurzem Leben, Küken, die nach dem Schlüpfen getötet wurden.",
+      "problem": "Der Schluss stellt Gewinn und Preis in parallele Pathos-Sätze, wie es die Merksatz-Muster des Artikels sonst kaum tun; die Wirkung ist eher Ansage als Anschauung."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Reihe hat eine klare Frage und starke Szenen, nur die Zahlenabschnitte in der Mitte verlangen Aufmerksamkeit.",
+  "datum": "2026-12-31",
+  "stand": "960a9d0ffcab"
+}

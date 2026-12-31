@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/eine-alte-welt-zerbricht-1300-1600-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Siena und Rom ist szenisch, die Kapitel dazwischen erklären Zusammenhänge im Lexikonton; die Spannung hält sich nur am Anfang und Ende.",
+  "ton_zitat": "Bis 1500 erschienen etwa 28.000 bis 30.000 Ausgaben.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der 21-jährige Herrscher hatte riesige Kanonen gießen lassen und Schiffe über Land in den Hafen ziehen lassen.",
+    "grund": "Ein konkretes Bild macht die Eroberung Konstantinopels anschaulich und bleibt im Gedächtnis."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Erst 1417 wurde das beendet, und kurz zuvor hatte dasselbe Konzil den Prager Reformer Jan Hus verbrennen lassen.",
+      "problem": "Im Kapitel „Kronen und Kanonen“ folgen Päpste, Konzil, Hus, Hundertjähriger Krieg, Osmanen, Polen-Litauen und Moskau in vier kurzen Absätzen aufeinander; man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Bruno war kein Märtyrer der Naturforschung, aber ein Kind dieser Zeit",
+      "problem": "Das Muster „kein X, aber Y“ kehrt im Text wieder und mit ihm der Merksatz am Ende des Absatzes; das klingt nach Formel und lässt die Figur kaum konkreter werden."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Einstieg zieht hinein und die Antwort auf die Eingangsfrage kommt am Ende; die Mitte ist stellenweise dichter als nötig.",
+  "datum": "2026-12-31",
+  "stand": "d823a6676694"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/soldaten/03-kreuzzug-kurz.md",
+  "ton": 4,
+  "ton_grund": "Menschen und Szenen tragen den Text, Fakten kommen dort, wo die Geschichte sie braucht; der Ton bleibt im Verlauf gleich und wird nur im Schlusskapitel nachdenklicher.",
+  "ton_zitat": "Graf Stephan von Blois schrieb seiner Frau zärtlich, meldete reiche Beute und abgeschlagene Köpfe.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Dreißig Mann drängen mit Äxten an Bord. Jemand, der Arabisch versteht, sagt, nun würden die Köpfe fallen.",
+    "grund": "Die Eröffnungsszene setzt sofort Gewalt, Angst und einen Menschen mit Namen ins Bild, ohne Vorrede."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Macht der Glaube das Leiden leichter? Manchmal, nicht verlässlich.",
+      "problem": "Die Frage mit anschließender Antwort kehrt mehrfach wieder (Einstieg, Schlusskapitel) und wird dadurch zum Muster; beim Vorlesen wirkt das Schema vorhersehbar."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine menschliche Kurzfassung, die neugierig auf den langen Artikel macht; das Schlusskapitel könnte eine konkretere Schlusszeile vertragen.",
+  "datum": "2026-12-31",
+  "stand": "4a4b0e8af746"
+}

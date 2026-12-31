@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/nuernberg-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit dem feilenden Zündermacher, danach überwiegend verständliche Erklärung von Handwerk, Rat und Markt, die im Verlauf gleich bleibt.",
+  "ton_zitat": "Die Meisterin führt den Haushalt, versorgt Gesellen und Lehrlinge, verkauft und rechnet oft.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Ein alter Mann sitzt an der Werkbank und feilt. Über dem Bild steht sein Name, Egidi Held, Zündermacher.",
+    "grund": "Eine konkrete Szene mit Namen und Lebensweg führt sofort in die Arbeitswelt der Stadt hinein."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Nürnberg um 1500: Werkbank, Glocke, Rat",
+      "problem": "Der Titel nennt die Glocke, im Text kommt sie nicht vor (dort ist nur vom Turmwächter die Rede). Das passt nicht zusammen und sollte angeglichen werden."
+    }
+  ],
+  "urteil": "Ein kurzer, lebendiger Überblick über Arbeit und Alltag in Nürnberg, der gut lesbar ist; Titel und Text sollten nur noch in einem Punkt angeglichen werden.",
+  "datum": "2026-12-31",
+  "stand": "2584e8ef01cc"
+}

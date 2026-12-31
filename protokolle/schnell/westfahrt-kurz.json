@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/westfahrt-kurz.md",
+  "ton": 4,
+  "ton_grund": "Beginnt mit einer Szene an Deck und trägt die Erzählung über das Kanu bis zur Karte; der Abschnitt über Cabot, Vespucci und den Orinoco ist sachlicher, bleibt aber mit Menschen und Konflikten verbunden.",
+  "ton_zitat": "Im Jahr 1500 treffen erst ein Spanier und dann eine portugiesische Flotte auf Brasilien.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Die Küsten ließen sich nicht beschwören, nur befahren.",
+    "grund": "Der Schluss nimmt den Eid vom Anfang wieder auf und macht daraus die Pointe des ganzen Artikels."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Vierzehn Jahre später steht auf einer Karte aus den Vogesen ein neuer Erdteil namens America.",
+      "problem": "Die Zahl passt nicht zum Text: Die Karte erscheint 1507, also 15 Jahre nach 1492, und im Text heißt es „Ein Jahr später“ nach 1506. Der Anreißer sollte stimmen."
+    }
+  ],
+  "urteil": "Lesenswert, weil Eröffnung und Schluss tragen und die Frage nach dem Weg zur Erkenntnis klar beantwortet wird; die falsche Jahreszahl im Anreißer sollte korrigiert werden.",
+  "datum": "2026-12-31",
+  "stand": "634757b65e92"
+}

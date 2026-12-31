@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/nahost-kriege-aufstaende-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Bouazizi und das Tahrir-Bild tragen den Text, die Abschnitte zu Irak, Revolten und Libanon bleiben aber im Lexikonton mit Ereignisfolgen; der Schluss kehrt zur Szene zurück.",
+  "ton_zitat": "In Syrien schoss die Regierung auf Proteste, ein Krieg mit mehr als einer halben Million Toten folgte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 17. Dezember 2010 zündete sich in Tunesien ein junger Straßenhändler an.",
+    "grund": "Der Text beginnt mit einer konkreten Szene und einem Menschen, und das Schlusskapitel nimmt die Waage des Händlers wieder auf, sodass der Bogen trägt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Organisiert waren bei Wahlen aber vor allem die Muslimbrüder und die Armee.",
+      "problem": "Die Muslimbrüder werden nirgends erklärt, ebenso wenig Hisbollah, Huthi oder Ahmed al-Scharaa. Ohne Vorwissen bleibt unklar, wer diese Gruppen sind und warum sie wichtig sind."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wo sie nach Familie oder Glauben gebaut waren, riss ein Sturz alles mit.",
+      "problem": "Der Schlussabschnitt arbeitet mit parallelen „Wo …, blieb/riss …“-Sätzen und kurzen Thesen in Serie. Das wirkt beim Vorlesen wie ein Merksatz-Muster und verdeckt, dass hier eine Deutung steht."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text erzählt die Revolten als Geschichte von Menschen und Staaten und gibt eine klare Antwort auf die gestellte Frage; die Begriffe, die ohne Vorwissen unklar bleiben, und der parallele Schluss bremsen etwas.",
+  "datum": "2026-12-31",
+  "stand": "054f7dbc4412"
+}

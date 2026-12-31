@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/britisch-indien-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine echte Szene mit Regen, Verrat und einer Firma als Auftraggeber; in der Mitte („Die eigenen Waffen“, „Schienen und Hunger“) wechselt der Text zu Namen, Jahreszahlen und Zusammenhängen und bleibt dort bei Erklärung.",
+  "ton_zitat": "Die Briten bauten eines der größten Bahnnetze der Welt, vor allem nach ihren eigenen Interessen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Es regnet. Ein 31-jähriger Offizier namens Robert Clive steht mit etwa dreitausend Mann",
+    "grund": "Die Eröffnungsszene führt in wenigen Sätzen zu der Frage, wie so wenige so viele beherrschen konnten, und die Antwort „Mit indischen Händen“ trägt den Text durch die Mitte."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Jyotirao und Savitribai Phule hatten schon 1848 in Poona eine Schule für Mädchen eröffnet",
+      "problem": "Im Abschnitt „Die eigenen Waffen“ folgen Schulgründungen, Kongress, Teilung Bengalens und Muslimliga in dichter Folge aufeinander; man muss zurücklesen, um Jahr und Ereignis zu halten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "in England verspottete man sie als Nabobs",
+      "problem": "Der Begriff „Nabobs“ wird nicht erklärt; wer ihn nicht kennt, versteht den Spott nicht."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Schon der Parse Dadabhai Naoroji hatte vorgerechnet",
+      "problem": "„Parse“ bleibt unerklärt; die Zugehörigkeit zur Gruppe der Parsen als Zusatz zum Namen wirkt ohne Vorwissen rätselhaft."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine klare Erzählung von der Handelsfirma zur Krone mit gutem Anfang und Schluss; die Mitte wird dichter und trockener, weil Namen und Jahreszahlen sich häufen.",
+  "datum": "2026-12-31",
+  "stand": "f2fa43eccc8a"
+}

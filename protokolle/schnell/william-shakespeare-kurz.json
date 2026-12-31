@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/william-shakespeare-kurz.md",
+  "ton": 4,
+  "ton_grund": "Der Quiney-Brief und die Szene im Gasthof tragen den Anfang, danach wechselt der Text zwischen Erzählung und Sachbericht; die Mitte ist sachlicher, das Ende kehrt mit Stratford und dem Testament wieder zu Szenen zurück.",
+  "ton_zitat": "Vom Schreiben allein ließ sich schlecht leben.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Dass wir sein Geld besser kennen als sein Herz, liegt vor allem daran, was aufbewahrt wurde.",
+    "grund": "Der Schluss beantwortet die Eingangsfrage nach Geld und Gefühlen und erklärt zugleich, woher die Quellenlage kommt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Sie verkauften ein Stück an eine Truppe und bekamen meist nur einen festen Preis.",
+      "problem": "Das Subjekt „Sie“ hat keinen klaren Bezug; vorher ist nur vom Schreiben die Rede. Ohne Vorwissen weiß man nicht sofort, dass die Dramatiker gemeint sind. Ein Halbsatz wie „Die Dramatiker“ würde das klären."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "als Miteigentümer von Globe und Blackfriars",
+      "problem": "Blackfriars taucht im Fließtext nie auf und wird auch nicht erklärt; der Name erscheint nur in der Grafikbeschreibung. Für Leser ohne Vorwissen ist die Stelle im Text unklar."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Warum zahlten Verschwörer am Vorabend eines Aufstands extra dafür",
+      "problem": "Der Schluss reiht drei Fragen mit „Warum“ und „Und weshalb“ aneinander. Das ist ein Muster, das den Abschluss eher nach Werbung für den langen Artikel klingen lässt als nach einem Gedanken."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Artikel erzählt einen Lebensweg mit Spannung und Quellenblick; die Schwächen sind kleine Unklarheiten im Verständnis und eine Fragenreihe am Ende.",
+  "datum": "2026-12-31",
+  "stand": "877a2da3b680"
+}

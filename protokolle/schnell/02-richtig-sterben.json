@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/tod/02-richtig-sterben.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene am Krankenbett und bleibt dann im erklärenden Ton, belebt durch einzelne Menschen wie Luther und Hume; die Spannung kommt aus dem Thema, nicht aus der Erzählung.",
+  "ton_zitat": "Die Versuchungen sind Zustände, die jeder kennt, der bei Sterbenden gesessen hat",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Mann liegt im Bett, abgemagert, die Augen weit.",
+    "grund": "Der Einstieg setzt eine konkrete Szene vor den Leser, die sofort neugierig macht und die Leitfrage vorbereitet."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Am Sterbebett ging es also auch um das Erbe.",
+      "problem": "Viele Absätze enden mit einem Merksatz dieser Art („So übte man das Sterben im Alltag.“, „Das Sterbebett war also auch ein öffentlicher Ort.“). Das wirkt bald formelhaft und lässt den Leser den Gedanken nicht selbst finden."
+    }
+  ],
+  "urteil": "Lohnt sich: ja, der Einstieg und der Gegensatz zwischen katholischem und protestantischem Sterben tragen den Text, die Merksätze am Absatzende bremsen ihn nur leicht.",
+  "datum": "2026-12-31",
+  "stand": "43c1107795a1"
+}

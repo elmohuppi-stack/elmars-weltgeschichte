@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/klima-profiteure.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit einzelnen Szenen (Palmisano in Kyoto, Karussell, Europol), die Mitte und das Schlussdrittel argumentieren trockener, ohne dass der Ton kippt.",
+  "ton_zitat": "Das Problem liegt in einem Wort: vermieden.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Zertifikat ist eine Zahl in einem Register.",
+    "grund": "Ein kurzer, konkreter Satz erklärt die Sache so, dass der Betrugsmechanismus danach von selbst verständlich wird."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wer daraus schließt, China habe an der Wende einfach verdient, muss genauer hinsehen.",
+      "problem": "Der Satz eröffnet eine ganze Reihe von Absätzen mit „Wer …“ (etwa zu Kyoto, zu Wäldern, zu den Banken). Die Wiederkehr macht die Passagen mechanisch, weil man das Muster früh erkennt und die Pointe danach vorausahnt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Geld zählt also auf beiden Seiten, aber es erklärt nicht alles.",
+      "problem": "Ein Merksatz am Ende des Absatzes, wie er im Text mehrfach vorkommt (\"Beides kann zugleich stimmen.\", \"Das ist belegt.\"). Gleich gebaute Schlusssätze verlangsamen das Vorlesen und nehmen dem Absatz den letzten Gedanken."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text führt mit konkreten Fällen und einer klaren Frage durch Geld, Betrug, Förderung und Lobby; die Wendungen „Wer …“ und die Merksätze am Absatzende bremsen ihn nur.",
+  "datum": "2026-12-31",
+  "stand": "6b16b55add93"
+}

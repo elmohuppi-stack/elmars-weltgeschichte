@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/britannien-nach-1945-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene mit Datum und Ort; die Kapitel dazwischen erklären Zusammenhänge, doch der Abschnitt „Streik und Börse“ rückt stellenweise in Aufzählung.",
+  "ton_zitat": "Sie brach die Inflation, verkaufte Staatsbetriebe und erlaubte Mietern, ihre Sozialwohnungen zu erwerben.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 5. Juli 1948 besuchte Gesundheitsminister Aneurin Bevan ein Krankenhaus bei Manchester.",
+    "grund": "Der Einstieg setzt Datum, Ort und Person sofort in eine Szene, und die Frage, was nach der Weltmacht aus dem Land wurde, wird am Ende wieder aufgenommen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die Siebziger brachten Stromsperren, fast 25 Prozent Inflation und 1976 den Bittgang zum Internationalen Währungsfonds.",
+      "problem": "Im Abschnitt „Streik und Börse“ folgen Jahreszahlen, Ereignisse und Namen dicht aufeinander, ohne dass Zeit zum Behalten bleibt. Man muss zurücklesen, um Thatcher, die Bergleute und die Börse auseinanderzuhalten."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, anschaulich einsteigender Kurzartikel, dessen Mitte mit Daten etwas überfrachtet ist, der aber eine Frage bis zum Schluss trägt.",
+  "datum": "2026-12-31",
+  "stand": "03eab7babed7"
+}

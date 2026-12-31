@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/binnenland-expeditionen-kurz.md",
+  "ton": 4,
+  "ton_grund": "Jeder der drei Abschnitte erzählt über eine Person in einer Lage mit Konflikt, Fakten kommen dort, wo die Geschichte sie braucht; der Schlussabschnitt wird erklärender, bleibt aber bei Menschen.",
+  "ton_zitat": "Ihr Ziel war Ha'il, die Stadt einer Herrscherfamilie in Innerarabien.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Nach viereinhalb Jahren kam er in Lumpen zurück, mit fast allen Aufzeichnungen.",
+    "grund": "Ein Schicksal mit einem konkreten Bild, das den Preis der geheimen Vermessung spürbar macht, ohne dass der Text dafür erklären muss."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Kurz darauf begann der Erste Weltkrieg. Aus Reisewissen wurde Kriegswissen.",
+      "problem": "Mehrere Abschnitte schließen mit einem pointierten Merksatz (ähnlich „Geheimes Wissen bleibt selten dort, wo man es gesammelt hat.“). Einzeln wirken sie gut, in Serie werden sie zum Muster und nehmen dem Schluss der Abschnitte die Wirkung."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: Die Szenen mit Sacagawea, den Pandits und Gertrude Bell tragen den Text, die wiederkehrenden Merksätze am Absatzende fallen aber auf.",
+  "datum": "2026-12-31",
+  "stand": "a5a51b124eb5"
+}

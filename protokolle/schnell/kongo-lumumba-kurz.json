@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/kongo-lumumba-kurz.md",
+  "ton": 4,
+  "ton_grund": "Menschen und Konflikte tragen den Text, Lumumba, Gottlieb und Devlin sind Figuren; zur Mitte hin wird die Aufzählung der Geldzahlungen dichter, das Ende bleibt aber spannend.",
+  "ton_zitat": "Die CIA bezahlt Politiker und einen jungen Oberst, den Armeechef Joseph Mobutu.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Er prüft Wege in Küche und Bad, findet aber keinen Zugang.",
+    "grund": "Eine konkrete, ironische Szene, die das Scheitern des Giftplans zeigt, ohne es zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Mobutu schaltet im September Regierung und Parlament aus, und die sowjetischen Berater müssen gehen.",
+      "problem": "Im Absatz über das Geld folgen Putsch, Belgien, Ministerbrief, UN-Schutz, Flucht, Filmteam und Brief aufeinander; der Leser muss zurücklesen, um den Faden zu behalten."
+    },
+    {
+      "feld": "form",
+      "zitat": "Die CIA hatte das Gift schon im Tresor",
+      "problem": "Die Zusammenfassung behauptet, das Gift liege im Tresor; der Text sagt nur, Gottlieb bringe es im Gepäck in den Kongo. Die Angabe im Kopf sollte dem Text entsprechen."
+    }
+  ],
+  "urteil": "Lohnt sich: eine dichte, spannende Kurzfassung mit klarer Schuldfrage, deren Mittelteil zum Geld überladen ist.",
+  "datum": "2026-12-31",
+  "stand": "cc0c675a8343"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/klima-geldgeber.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit der Bilanz von 2010 und den beiden Verantwortlichen ist szenisch, danach überwiegt die Erklärung von Geldwegen und Zahlen, ohne dass der Ton sich im Verlauf deutlich ändert.",
+  "ton_zitat": "Die Stiftungen traten damit auf wie ein Investor mit Plan.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Sie handelt von Menschen, die mit privatem Geld Politik verändern wollten, sehr planvoll arbeiteten und trotzdem verloren.",
+    "grund": "Der Einstieg stellt Menschen und eine Niederlage in den Mittelpunkt und stellt damit die Frage, die den ganzen Text trägt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Den größten Betrag erhielt der Sierra Club mit 48,8 Millionen Dollar.",
+      "problem": "Im Abschnitt über die Verteilung der Zuschüsse folgen Zahlen, Organisationen und Summen dicht aufeinander. Beim Lesen muss man zurückblättern, um die Größenordnungen zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Schon hier zeigt sich ein Muster, das sich wiederholt.",
+      "problem": "Mehrere Absätze enden mit einer Ansage oder einem Merksatz, etwa auch „Das sagt freilich wenig über ihren Hebel.“ Das wirkt routiniert und nimmt dem Gedanken etwas von seiner Kraft."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Die größten Summen in diesem Artikel sind Zusagen.",
+      "problem": "Der Abschnitt „Die größten Geber und Empfänger“ wiederholt viele Summen, die vorher schon im Text und in den Abschnitten zuvor standen. Die Tabelle wirkt dadurch wie ein angehängter Rückblick."
+    }
+  ],
+  "urteil": "Ein gut lesbarer und klar gebauter Längsschnitt, der sich lohnt, wenn man die Summen nicht auf einmal aufnehmen muss; der Abschnitt zu den Gebern und Empfängern verlangt die meiste Konzentration.",
+  "datum": "2026-12-31",
+  "stand": "2e1b61bcab7e"
+}

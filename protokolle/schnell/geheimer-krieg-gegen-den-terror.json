@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/geheimer-krieg-gegen-den-terror.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit einer Szene in der Zelle bei Kabul und hält die Erzählung über Menschen wie Gul Rahman, Abu Zubaydah und Khaled el-Masri; in den Kapiteln zu Juristen und Bericht wird er zeitweise sachlicher, bleibt aber erzählend.",
+  "ton_zitat": "Ein Dienst, der bis dahin Informanten führte und Operationen in fremden Ländern lenkte, sollte nun auch Gefangene verwahren.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 20. November 2002 lag in einem Gefängnis nördlich von Kabul ein Mann tot in seiner Zelle.",
+    "grund": "Der Einstieg setzt eine konkrete Szene an den Anfang, die Neugier auf den Rest weckt, und die Leitfrage wird später ausdrücklich wieder aufgenommen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im Mai 2005 billigte Steven Bradbury sie in drei neuen Gutachten, darunter Schlafentzug bis zu 180 Stunden.",
+      "problem": "Der Abschnitt Die Juristen reiht Gutachten, Daten und Ämter dicht hintereinander; man muss zurücklesen, um den Faden zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Sicher ist, dass der Präsident in diesem Krieg über Leben und Tod entschied, meist ohne öffentliche Erklärung.",
+      "problem": "Die Formel Sicher ist oder Unstrittig ist kehrt mehrfach wieder und wirkt wie ein wiederkehrendes Muster; die Abgrenzung von Gesichertem und Umstrittenem ist gut, die Wiederholung der Formel ermüdet beim Vorlesen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: Ja, der Text erzählt die Geschichte konkret und klärt sauber, was gesichert und was umstritten ist; seine Schwächen sind die Datendichte in den Juristen-Kapiteln und wiederkehrende Formeln.",
+  "datum": "2026-12-31",
+  "stand": "8f69b883a9e6"
+}

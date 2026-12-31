@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/geschichte-der-kindheit-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein Einstieg mit einer Szene aus Mesopotamien, danach überwiegend erklärende Abschnitte mit einzelnen Bildern aus dem Alltag; die Spannung bleibt im Verlauf etwa gleich, der Schluss wird eher nachdenklich als dramatisch.",
+  "ton_zitat": "Überall lernte die Mehrheit ohne Schule, durch Zusehen und Mittun.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Die meisten Kinder hüteten Ziegen und trugen Wasser",
+    "grund": "Der Einstieg mit dem geschlagenen Schüler wird im zweiten Absatz gegen die Mehrheit gestellt, und daraus entsteht die eigentliche Frage des Textes."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Ein Schüler kommt zu spät und wird geschlagen, vor fast 4000 Jahren",
+      "problem": "Die Zusammenfassung nennt fast 4000 Jahre, der Text beginnt mit etwa 3700 Jahren. Das passt im Kopf nicht genau zusammen und sollte angeglichen werden."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, klug gebauter Kurztext, der mit dem Schulbeispiel neugierig macht; die Angabe im Kopf sollte zum Text passen.",
+  "datum": "2026-12-31",
+  "stand": "56a6a865f997"
+}

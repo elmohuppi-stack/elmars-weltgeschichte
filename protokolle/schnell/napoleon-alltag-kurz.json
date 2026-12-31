@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-alltag-kurz.md",
+  "ton": 4,
+  "ton_grund": "Szenen aus Schienen, Öhningen und Moskau tragen den Text; in der Mitte wird er mit Losverfahren, Zahlen und Forschungsstreit erklärender, bevor er zum Bauern zurückkehrt.",
+  "ton_zitat": "Nicht jeder Quartiergast war ein Räuber.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Ende bekommen sie den Wagen trotzdem.",
+    "grund": "Der Einstieg setzt eine Szene mit klarem Konflikt, die der Schluss wieder aufgreift und damit zusammenführt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Nun lassen sich die Männer auch noch drei Kronentaler auszahlen.",
+      "problem": "Kronentaler und der Obervogt als Amt werden nicht erklärt; ein Leser ohne Vorwissen weiß nicht, welche Summe oder welche Stellung gemeint ist."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Kurzfassung erzählt konkret von Menschen am Küchentisch und macht neugierig; nur wenige Begriffe brauchen eine Erklärung.",
+  "datum": "2026-12-31",
+  "stand": "4162814f9eab"
+}

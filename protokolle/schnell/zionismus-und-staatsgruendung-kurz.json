@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/zionismus-und-staatsgruendung-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine echte Szene (Ben-Gurion liest vor, Menschen tanzen, Flucht mit dem Hausschlüssel), danach wird der Text überwiegend berichtend und erklärend; Spannung entsteht nur am Anfang und kaum im weiteren Verlauf.",
+  "ton_zitat": "Unter britischem Mandat wuchsen zwei getrennte Gesellschaften.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Frage, wie zwei Völker in einem Land leben können, blieb offen.",
+    "grund": "Der Text stellt beide Perspektiven gleichwertig nebeneinander und benennt Umstrittenes als umstritten, ohne ein Urteil aufzudrängen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Nach der Schoa empfahlen die Vereinten Nationen die Teilung in zwei Staaten.",
+      "problem": "Schoa wird nicht erklärt; ohne Vorwissen bleibt unklar, was gemeint ist. Ähnlich unerklärt sind Mandat, Zion und Balfour-Erklärung."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Für die einen war die Gründung Rettung, für die anderen Verlust.",
+      "problem": "Die Formel „für die einen … für die anderen“ wiederholt sich im Schluss und wirkt als fertige Merkformel am Ende des Textes."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text ist klar, fair und bietet einen guten Einstieg, auch wenn die Erzählung nach dem Anfang ruhiger wird und einige Begriffe ohne Erklärung bleiben.",
+  "datum": "2026-12-31",
+  "stand": "f533515a684f"
+}

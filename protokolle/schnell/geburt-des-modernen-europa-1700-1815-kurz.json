@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/geburt-des-modernen-europa-1700-1815-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Anfang ist eine Szene vom Erdbeben, die Mitte wird zur Erklärung mit vielen Namen und Jahreszahlen, und das Ende deutet; die Erzählung kehrt nur in einzelnen Abschnitten zurück.",
+  "ton_zitat": "Er zerstörte das Heilige Römische Reich, gab vielen Ländern ein Gesetzbuch und führte Krieg auf Krieg.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Gewölbe stürzen, dann kommt die Flut, dann brennt die Stadt.",
+    "grund": "Der Einstieg zieht hinein: eine konkrete Katastrophe, in Stationen erzählt, die die Leser sofort vor Augen haben, bevor die Frage nach der Ordnung kommt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Voltaire kämpfte für ein Justizopfer, Kant rief dazu auf, den eigenen Verstand zu benutzen.",
+      "problem": "Das Justizopfer und die Encyclopédie bleiben unerklärt; ohne Vorwissen weiß man nicht, worum es in diesem Fall ging und warum er wichtig war."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Die Versammlung der Stände erklärte sich zur Nation, Pariser stürmten die Bastille, Bauern verbrannten die Akten ihrer Lasten.",
+      "problem": "Im Abschnitt zu 1789 folgen Ereignisse in dichter Reihe, und die Verbindung zu Brotpreis und Terror muss man sich selbst herstellen; an mehreren Stellen (Mitte des Textes) muss man zurücklesen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Seit Wien wusste man, dass Menschen sie selbst beantworten müssen, und dass es dafür keine Garantie gibt.",
+      "problem": "Der Schluss setzt auf eine Merksatz-Formel; ähnlich schließen mehrere Abschnitte mit einer knappen Pointe, was die Wirkung der Schlussbilder abnutzt."
+    }
+  ],
+  "urteil": "Lesenswert als dichter Überblick mit gutem Einstieg und klarem Schluss; die Mitte ist eher Bericht als Erzählung, und Leser ohne Vorwissen stolpern über die Begriffe.",
+  "datum": "2026-12-31",
+  "stand": "de7faa6ad157"
+}

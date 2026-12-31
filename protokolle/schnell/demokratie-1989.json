@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/demokratie-1989.md",
+  "ton": 4,
+  "ton_grund": "Szenen aus Warschau, Peking, Leipzig und Prag tragen den Text durch alle Kapitel; die Passagen über die Welle und den Deutungsstreit sind erklärender, bleiben aber erzählend.",
+  "ton_zitat": "Die Partei hatte gesiegt und konnte mit dem Sieg nichts anfangen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein runder Tisch hat keine zwei Seiten.",
+    "grund": "Ein knapper Satz erklärt die Form der Verhandlungen und trägt zugleich das ganze Kapitel über Warschau."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das war bitter und zugleich der Sinn der Sache: Auch die Helden mussten sich zählen lassen.",
+      "problem": "Fast jeder Abschnitt schließt mit einer Pointe in dieser Art. Das wirkt auf Dauer wie ein Muster und nimmt den Schlüssen die Wucht."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Im Dezember 1983 übernahm der gewählte Präsident Raúl Alfonsín ein Land, in dem Tausende Menschen verschleppt worden und nie zurückgekehrt waren.",
+      "problem": "Im Kapitel „Die Welle rollt weiter“ folgen Argentinien, Brasilien, Chile, Südafrika, Benin, Sambia, Taiwan, Jugoslawien, Ruanda und Russland in wenigen Absätzen aufeinander. Namen und Jahreszahlen häufen sich, und man muss zurücklesen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, ein gut gebauter Essay mit starken Szenen, dessen Kapitel über Lateinamerika, Afrika und Südosteuropa zu viele Namen auf einmal nennt.",
+  "datum": "2026-12-31",
+  "stand": "109973db6945"
+}

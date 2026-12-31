@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/bilanz-geheime-aussenpolitik-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene in Langley, die Mitte ist erklärend mit Zahlen und Beispielen, der Schluss wägt wieder ab; der Ton bleibt durchgehend erzählend, wird aber in der Mitte sachlicher.",
+  "ton_zitat": "Warum blieb das Mittel trotzdem beliebt? Es war billiger als ein Krieg, und ein reiches Land konnte sich Fehlschläge leisten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Hat es also genützt? Gemessen an den nächsten Zielen manchmal, gemessen an den langfristigen Zielen selten nachweisbar.",
+    "grund": "Die Antwort kommt in Stufen und beantwortet die Eingangsfrage, ohne ein Pauschalurteil zu fällen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Der erste Monat sagt wenig über das dreißigste Jahr.",
+      "problem": "Merksatz am Ende eines Absatzes, wie er im Text mehrfach vorkommt; wirkt belehrend statt aus dem Stoff heraus."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen? Ja: Die Frage ist klar gestellt und ehrlich beantwortet, nur der Stil fällt gelegentlich in Merksätze.",
+  "datum": "2026-12-31",
+  "stand": "e6e82cd73acd"
+}

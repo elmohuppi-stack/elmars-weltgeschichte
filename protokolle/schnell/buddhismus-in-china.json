@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/buddhismus-in-china.md",
+  "ton": 4,
+  "ton_grund": "Szenen wie Liu Yings Seide, Kumarajivas Werkstatt, Faxians Fächer und Xuanzangs Wüstenritt tragen den Text; in den erklärenden Mittelteilen zu Begriffen und Stil wird er sachlicher, bleibt aber lebendig.",
+  "ton_zitat": "Man muss sich diese Arbeit als Gemeinschaftswerk vorstellen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Mönch, der wegen einer fremden Lehre fortgegangen war, weinte über ein Stück Heimat.",
+    "grund": "Eine kleine Szene macht Faxians Zwiespalt zwischen fremder Lehre und Heimat greifbar, ohne zu erklären, was sie bedeutet."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Schule Huayan lehrte, dass alles in allem enthalten sei.",
+      "problem": "Die Lehre bleibt ohne Erklärung leer; anders als bei der Schule vom Berg Tiantai erfährt man nicht, was der Satz heißt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Man kann sich den Zweck gut vorstellen.",
+      "problem": "Die Formel Man muss sich vorstellen kehrt mehrfach wieder und wirkt wie ein Muster; sie verzögert die Erklärung, statt sie zu geben."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Genauigkeit allein gewinnt kein Publikum.",
+      "problem": "Der Merksatz am Ende eines Absatzes ist eine Pointe, die sich am Ende mehrerer Abschnitte wiederholt und sie gleichförmig schließt."
+    }
+  ],
+  "urteil": "Lohnt sich: ein dichter, anschaulicher Gang durch die Geschichte der Übersetzung, schwächer nur dort, wo Begriffe und Schlusssätze leer bleiben.",
+  "datum": "2026-12-31",
+  "stand": "3526f436e224"
+}

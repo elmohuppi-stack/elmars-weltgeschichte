@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/habsburg/02-faelschung-kurz.md",
+  "ton": 4,
+  "ton_grund": "Rudolf, Karl IV. und Petrarca tragen die Erzählung, der Einstieg in Wien 1358 ist szenisch; der Abschnitt über Eidgenossen und Schlachten wird sachlicher, bleibt aber mit Menschen und Konflikten verbunden.",
+  "ton_zitat": "Rudolf musste nachgeben, führte den selbst gewählten Titel Erzherzog aber weiter.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wien, im Winter 1358. Ein neuer Bogen aus Kalbshaut soll alt aussehen.",
+    "grund": "Der Einstieg zeigt eine konkrete Handlung und stellt die Frage nach Echtheit sofort an ein Objekt, das man sich vorstellen kann."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das spricht für die Krone: Eine Familie denkt in Erben.",
+      "problem": "Die Schlussabsätze arbeiten mit demselben Schema („Das spricht für …“, „Dagegen spricht …“, „Auf dem Pergament wuchs das Haus, im Feld verlor es.“). Das Muster wirkt als Merksatz am Ende und fällt beim Vorlesen auf, zumal es in mehreren Kapiteln wiederkehrt."
+    }
+  ],
+  "urteil": "Lohnt sich: Ein spannender Fälschungskrimi mit klarer Frage nach Macht und Herkunft, der Rudolf, Karl IV. und Petrarca lebendig macht; die Schweiz-Passage ist etwas sachlicher, trägt aber den Gedanken.",
+  "datum": "2026-12-31",
+  "stand": "9fb876091802"
+}

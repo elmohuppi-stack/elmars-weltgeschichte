@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/afrika-staaten-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Szenen: Der Einstieg mit Nkrumah und die Biafra-Familien erzählen, die Mitte und das Ende erklären Zusammenhänge, ohne dass Spannung entsteht.",
+  "ton_zitat": "Weil der Sold ausblieb, Offiziere sich übergangen fühlten oder eine Regierung so unbeliebt war, dass niemand sie verteidigte.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Mann, der Ghana befreit hatte, hatte Gegner ohne Gericht eingesperrt.",
+    "grund": "Der Einstieg verbindet eine konkrete Szene mit einer Ambivalenz, die den ganzen Text trägt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Auch Somalia, Liberia, Sierra Leone und der Sudan erlebten Jahre der Gewalt, und in Liberia half eine Friedensbewegung von Frauen, den Krieg zu beenden.",
+      "problem": "Ein Satz bündelt vier Länder und ein weiteres Ereignis, ohne dass einer davon Gewicht bekommt. Man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ob die Grenzen schuld sind, ist umstritten.",
+      "problem": "Der Satz „Ob … ist umstritten“ und „Ob das half oder schadete, wird gestritten“ kehren als Muster wieder. Die Vorsicht ist richtig, die Formel wirkt aber schematisch."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen, weil der Einstieg packt und die Deutung offen und begründet bleibt; die Kürze und die dichte Ruanda-Passage bremsen etwas.",
+  "datum": "2026-12-31",
+  "stand": "b755c26e00fc"
+}

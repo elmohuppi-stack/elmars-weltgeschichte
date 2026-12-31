@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/montaillou-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit zwei Szenen (Pierre Maury, Béatrice de Planissoles) und einer Rahmenszene am Anfang und Schluss; die Mitte bleibt sachlich und ändert sich nicht wesentlich.",
+  "ton_zitat": "Als der Bischof sie verhört, findet er in ihrem Beutel Nabelschnüre ihrer Enkel, Kräuter und Zettel mit Formeln.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Stellen wir uns vor: Zwei Frauen sitzen in der Sonne.",
+    "grund": "Der Einstieg holt den Leser in eine konkrete Szene, und der Schluss kehrt dorthin zurück, sodass der Text einen Rahmen hat."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Gerede ist Unterhaltung und Waffe zugleich.",
+      "problem": "Der Satz steht am Ende eines Absatzes als Merksatz; solche Schlusssätze häufen sich (auch „Frömmigkeit und Zauber liegen nah beieinander“), was den Text etwas formelhaft macht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine dichte und gut gegliederte Kurzfassung mit Rahmenszene; die Schwäche liegt nur in den vorhersehbaren Merksätzen am Absatzende.",
+  "datum": "2026-12-31",
+  "stand": "7b19d8b7e80b"
+}

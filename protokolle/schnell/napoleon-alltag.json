@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-alltag.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt szenisch mit dem Tagebuch aus Öhningen und den Soldaten am Küchentisch, wird in den Kapiteln zu Konskription, Ersatzmann und Zahlen aber sachlich erklärend und bleibt so bis zum Schluss.",
+  "ton_zitat": "Bei den Zivilisten wird es dunkel.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er setzt sich hin und schreibt auf, was geschieht, Tag für Tag, drei Wochen lang.",
+    "grund": "Das Amtstagebuch eines Obervogts holt den Leser sofort in eine konkrete Lage, und die Frage, wer hier eigentlich Opfer ist, wird aus dem Alltag heraus gestellt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Ergebnis: 439.000 in Frankreich geborene Soldaten sind nachweislich im Kampf oder im Spital gestorben.",
+      "problem": "Im Kapitel „Wie viele?“ folgen Zahlen, Namen und Rechenwege dicht aufeinander, so dass man beim Lesen oft zurückblättern muss, um die Spannen zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Für die meisten war jede Armee ein Unglück.",
+      "problem": "Der Text setzt viele Merksätze an das Ende eines Absatzes; wiederholt wirkt das wie eine Ansage, die den Gedanken schon vorher ausgesprochen hat."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, vor allem wegen der Szenen aus Öhningen, Walters Bericht und dem Moskauer Keller, während die Zahlenkapitel in der Mitte mehr Ausdauer verlangen.",
+  "datum": "2026-12-31",
+  "stand": "976870613e77"
+}

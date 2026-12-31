@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/mittelalter/islamische-weltzivilisation-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit dem Abschied in Tanger erzählt eine Reise, der Mittelteil wird zur Folge von Städten, Namen und Jahreszahlen und erklärt dann wieder, was diese Welt zusammenhielt.",
+  "ton_zitat": "Begonnen hatte vieles in Bagdad, der runden Stadt am Tigris, gegründet 762.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Mann von einundzwanzig Jahren nimmt Abschied von den Eltern.",
+    "grund": "Ein konkreter Anfang mit einer Person, die man begleiten will, und einer Frage, die den ganzen Text trägt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Am Ende des Jahrhunderts verwüstete Timur Delhi, Damaskus und Bagdad und schmückte zugleich Samarkand.",
+      "problem": "Im Abschnitt Nach dem Sturm folgen Mongolen, Pest, Ibn Chaldun und Timur in wenigen Sätzen aufeinander. Wer Zusammenhänge behalten will, muss mehrmals zurücklesen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ein Buch, eine Gebetsrichtung, eine gelehrte Sprache, ein Recht, das man überall verstand, die Pilgerfahrt und der Handel.",
+      "problem": "Die Antwort auf die Leitfrage ist eine Reihung ohne Ausführung. Der Satz wirkt wie eine Merkformel und nimmt dem Schluss etwas von seiner Kraft."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "mit Gelehrten, Sufis und Fürsten, die übertraten, über Jahrhunderte.",
+      "problem": "Sufis wird nicht erklärt, und der Satz ist schief gebaut: Die Fürsten übertraten nicht über Jahrhunderte, der Übertritt zog sich über Jahrhunderte hin."
+    }
+  ],
+  "urteil": "Lesenswert, weil die Leitfrage nach dem Zusammenhalt die Reise trägt; die Mitte ist mit Namen und Jahreszahlen zu dicht und wird beim Vorlesen anstrengend.",
+  "datum": "2026-12-31",
+  "stand": "3f000401df8c"
+}

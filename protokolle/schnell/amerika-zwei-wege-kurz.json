@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/amerika-zwei-wege-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Humboldt in Mexiko-Stadt ist szenisch, danach überwiegen Erklärung und Abwägung der Theorien; der Schluss bleibt erklärend und endet mit einem Bild.",
+  "ton_zitat": "Engerman und Sokoloff sagen: Bergwerke und Plantagen schufen eine kleine reiche Schicht, die Schulen, Land und Stimmen für sich behielt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Um 1800 sah Alexander von Humboldt in Mexiko-Stadt Reichtum und Wissenschaft.",
+    "grund": "Der Einstieg setzt mit einer Szene und einem konkreten Blick an, und die Frage am Ende des Absatzes macht den Gegenstand sofort greifbar."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Acemoglu, Johnson und Robinson sprechen von ausbeutenden und einschließenden Ordnungen.",
+      "problem": "Die zentralen Begriffe werden nicht erklärt. Der Leser ohne Vorwissen erfährt nicht, was eine einschließende Ordnung ist, obwohl der Schluss darauf aufbaut."
+    }
+  ],
+  "urteil": "Ein klarer, kurzer Einstieg mit einer gut gestellten Frage; er lohnt sich, auch wenn die Theorie der Institutionen nur knapp erklärt wird.",
+  "datum": "2026-12-31",
+  "stand": "c32324d8c6c5"
+}

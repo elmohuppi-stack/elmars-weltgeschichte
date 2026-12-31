@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/habsburg/03-friedrich-kurz.md",
+  "ton": 4,
+  "ton_grund": "Eine Szene in der belagerten Burg, dann Menschen und Konflikte: der Bruder Albrecht, die Bauern in Kärnten, Matthias; Fakten kommen dort, wo die Geschichte sie braucht. Die Mitte wird stellenweise sachlicher (Verträge, Todesfälle), trägt aber durch das Motiv des Wartens bis zum Schluss.",
+  "ton_zitat": "Den Preis des Abwartens zahlen andere.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Herrscher auf Lebenszeit konnte warten, bis sie etwas wert wurden.",
+    "grund": "Der Schlusssatz der Deutung fasst die Frage des Artikels in einem Bild zusammen, ohne eine Lehre für heute aufzusetzen."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Albrecht darf acht Jahre lang regieren.",
+      "problem": "Der Satz passt nicht zum folgenden Absatz: Wenn Albrecht acht Jahre regieren darf, stirbt er kurz darauf „ein Jahr später“. Ein Leser ohne Vorwissen erfährt nicht, wie das zusammenpasst. Verdacht: Zeitangabe oder Begründung prüfen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "1440 wählen ihn die Kurfürsten zum König.",
+      "problem": "„Kurfürsten“ und „Reichstagen“ werden nicht erklärt; wer die Kurfürsten sind und was ein Reichstag war, bleibt ohne Vorwissen offen. Die Erzherzöge bekommen nur einen Halbsatz Erklärung."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine lebendige Kurzfassung mit klarem Faden, deren Mitte an zwei Stellen etwas sachlicher und unklarer wird.",
+  "datum": "2026-12-31",
+  "stand": "ac1c2a0bc521"
+}

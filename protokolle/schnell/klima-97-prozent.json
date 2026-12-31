@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/klima-97-prozent.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Szenen: Anfang und Mitte holen Menschen wie Eunice Foote, Keeling und Muller in den Text, der Großteil aber entwickelt Zusammenhänge und wägt Einwände ab; der Ton bleibt über den ganzen Verlauf gleich.",
+  "ton_zitat": "Der Fehler lag darin, die Atmosphäre als ein einziges Rohr zu denken.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Erde hat keine Achselhöhle.",
+    "grund": "Ein kurzer, anschaulicher Einstieg in das Problem, einen Planeten mit einer einzigen Temperatur zu beschreiben, der die Frage des Kapitels sofort greifbar macht."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im März 2025 berief der amerikanische Energieminister Chris Wright fünf Fachleute, die seit Jahren Teile der herrschenden Darstellung anzweifeln:",
+      "problem": "Im Kapitel Washington, 2025 und 2026 folgen Namen, Behörden, Berichte, Gerichtsurteile und Daten dicht aufeinander; wer nicht genau mitliest, verliert bei den Gegenberichten den Faden und muss zurücklesen."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Zusammen mit den übrigen Effekten machte die Luftfahrt 2011 rund 3,5 Prozent des menschlichen Klimaantriebs aus.",
+      "problem": "Der Begriff Klimaantrieb wird nie erklärt, ebenso wenig die Antriebe, von denen später die Rede ist. Ohne Vorwissen fehlt hier der Maßstab, an dem sich die Prozentzahl misst."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Nicht alles zeigt in dieselbe Richtung, und das gehört dazu.",
+      "problem": "Solche Merksätze stehen oft am Ende eines Absatzes, dazu kommen Formeln wie „Das ist ... nicht ... sondern“. Das Muster wiederholt sich über den Text und wirkt wie Ansage statt Gedanke."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, es ist ein gut begründeter und durchgehend klarer Text, der Einwände ernst nimmt; schwer wird er vor allem im Washington-Kapitel, wo die Dichte am höchsten ist.",
+  "datum": "2026-12-31",
+  "stand": "1dcee53b7be4"
+}

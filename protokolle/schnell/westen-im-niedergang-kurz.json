@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/westen-im-niedergang-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene am Hof des Kaisers und wechselt dann zu Abwägung und Erklärung; Spannung entsteht vor allem über die Leitfrage, nicht über Handlung.",
+  "ton_zitat": "Der Abstieg wurde oft verkündet. Nach 1918 las man Spengler.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ob die Belastungen zum Verfall führen, hängt davon ab, ob Gesellschaften auf sie antworten.",
+    "grund": "Die Leitfrage wird nicht mit einem Pauschalurteil beantwortet, sondern mit einer klaren Abwägung, die sich an den Gesellschaften festmacht."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Nach 1918 las man Spengler.",
+      "problem": "Der Name Oswald Spengler wird nirgends erklärt; wer ihn nicht kennt, weiß nicht, welcher Untergangsdeutung hier gedacht wird."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich, weil der Text seine Leitfrage ernst nimmt und abwägend beantwortet; getrübt wird es nur durch einen unerklärten Namen und einen Mittelteil, der stärker aufzählt als erzählt.",
+  "datum": "2026-12-31",
+  "stand": "859446f5e8d3"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/macht/02-kohle-und-kredit.md",
+  "ton": 3,
+  "ton_grund": "Der Artikel öffnet mit einer Szene an der Nemesis und erzählt auch im Opiumkrieg-Kapitel lebendig; die Mitte und das Ende entwickeln dagegen vor allem Zusammenhänge und Thesen, so dass der Text als Erklärung trägt.",
+  "ton_zitat": "Wer die Halle durchschritt, sah eine Weltordnung, die auf Kohle gebaut war.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Es hatte Masten und Segel, aber es brauchte sie nicht.",
+    "grund": "Ein Eingangsbild, das Technik sofort sichtbar macht und die Frage nach der Macht vorbereitet, und die Szene wird im Lauf des Artikels wieder aufgenommen."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "1858 löste die Krone die Kompanie ab, und von da an regierte London direkt.",
+      "problem": "Die Station 1857 im Kasten sagt, die Krone übernehme die Herrschaft nach dem Aufstand; der Text nennt dafür 1858. Das Jahr in der Station sollte angeglichen werden."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "musste China fünf Häfen öffnen, darunter Kanton und Shanghai, Hongkong abtreten und eine Summe von rund 21 Millionen Silberdollar zahlen",
+      "problem": "Der Satz hängt Häfen, Gebietsabtretung und Summe aneinander; zusammen mit den Zahlen der Kapitel davor muss man beim Lesen zurückblättern, um nichts zu verwechseln."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das klingt selbstverständlich, war es aber nicht.",
+      "problem": "Die Formel „klingt selbstverständlich, war es aber nicht“ und Sätze wie „Das war es nicht“ oder „Die Macht hatte also eine Form“ kehren mehrfach wieder und nehmen den Gelenksätzen etwas von ihrer Wirkung."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, die Nemesis-Szene und der Opiumkrieg tragen den Text, die dichten Zahlenabschnitte und die wiederkehrenden Gelenksätze verlangen Aufmerksamkeit.",
+  "datum": "2026-12-31",
+  "stand": "45c0725385ff"
+}

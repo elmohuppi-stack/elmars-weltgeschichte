@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/komintern-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eine Szene am Anfang und eine kurze Erzählung im Hotel Lux tragen Teile des Textes, dazwischen wird die Geschichte der Komintern erklärend und in Jahreszahlen entwickelt.",
+  "ton_zitat": "Deutsche und polnische Kommunisten wurden in großer Zahl verhaftet",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Jetzt übergibt die Sowjetunion sie an die SS.",
+    "grund": "Die Szene an der Brücke setzt einen Widerspruch, der die ganze Kurzfassung trägt, und die Frage am Ende zieht den Leser weiter."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Befehlsempfänger oder Menschen mit eigenen Gründen? Beides.",
+      "problem": "Die Frage mit Gegenfrage und einem Ein-Wort-Satz ist ein Muster, das am Ende des Textes wie eine Merkformel wirkt. Der Satz ist knapp und gut, stolpert aber, weil der Text ihn so nicht vorbereitet hat."
+    }
+  ],
+  "urteil": "Lohnt sich: eine klar erzählte Kurzfassung mit starker Anfangsszene, die im mittleren Teil in Jahreszahlen und Pakten zu einer knappen Erklärung wird.",
+  "datum": "2026-12-31",
+  "stand": "ed3e464c960e"
+}

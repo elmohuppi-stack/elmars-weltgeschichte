@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/alltag/deir-el-medina-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg mit Kater und Fehlliste trägt, der Mittelteil über Arbeitszeit, Recht und Orakel wird erklärend, und der Streik am Ende wird wieder erzählt.",
+  "ton_zitat": "Acht Tage wird gearbeitet, zwei sind frei.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Mann erscheint nicht zur Arbeit. Ein Schreiber notiert den Grund: Streit mit der Ehefrau.",
+    "grund": "Die Eröffnung holt mit einer konkreten Szene ins Dorf und macht neugierig, ohne Vorwissen zu verlangen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "unter Merenptah mehr als ein Drittel des Jahres für sich",
+      "problem": "Merenptah wird nirgends eingeführt; ohne Vorwissen weiß man nicht, wer er ist oder in welcher Zeit er regierte, und der Satz über die freien Tage bleibt damit unscharf."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Einstieg und der Streik tragen, der Mittelteil ist sachlicher, und ein fehlender Herrscherhinweis fällt dort auf.",
+  "datum": "2026-12-31",
+  "stand": "708d95309c56"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/sommer-1789-kurz.md",
+  "ton": 4,
+  "ton_grund": "Die Szene mit Young und der Frau am Berg sowie der Abschnitt über die Frauen in Versailles tragen den Text; dazwischen wird Verfassungsgeschichte erklärt, was den Ton stellenweise zum Erklärungston absinken lässt.",
+  "ton_zitat": "Am 17. Juni hörte der dritte Stand auf zu warten und erklärte sich mit 491 gegen 90 Stimmen zur Nationalversammlung.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Engländer führt im Juli 1789 sein Pferd bergauf.",
+    "grund": "Der Einstieg mit Arthur Young und der Frau am Berg macht die Abgaben und die Ungleichheit sichtbar, und die Frau kehrt im Schluss wieder, so dass der Text sich rundet."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die Menge holte Zehntausende Gewehre, aber das Pulver lag in der Bastille, die sich am 14. Juli ergab.",
+      "problem": "Der Absatz über den Juli 1789 nennt Necker, Gewehre, Pulver, Bastille, Datum, Gefangene und den erstochenen Kommandanten in einem Zug; man muss zurücklesen, um die Reihenfolge zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Offen bleibt manches, was einen zweiten Blick lohnt.",
+      "problem": "Die Lektüreansage und der Verweisabsatz am Ende stehen wie eine Werbung für die lange Fassung; der Schluss wirkt dadurch angehängt statt aus dem Text gewachsen."
+    }
+  ],
+  "urteil": "Ja, der Text erzählt eine Revolution im Kleinformat und lohnt sich, auch wenn die Mitte stellenweise dicht und erklärend wird.",
+  "datum": "2026-12-31",
+  "stand": "618e005e8742"
+}

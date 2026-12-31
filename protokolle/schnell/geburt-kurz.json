@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/alltag/geburt-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein nächtlicher Einstieg mit einer Szene, danach überwiegend sachliche Erklärung mit Jahreszahlen; nur der Klinikabschnitt wird für ein paar Sätze erzählerisch.",
+  "ton_zitat": "Ignaz Semmelweis erkannte 1847, dass Ärzte Stoffe von Leichen an den Händen mitbrachten, und ließ die Ärzte ihre Hände in einer Chlorkalklösung waschen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Nachts ruft jemand die Hebamme. Eine Kerze, warmes Wasser, Tücher, die Nachbarin.",
+    "grund": "Der Einstieg setzt eine Szene mit Sinneseindrücken und einer offenen Frage, die der Text dann beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "in der der Hebammenschülerinnen weniger als vier von hundert",
+      "problem": "Die elliptische Wendung „in der der“ stolpert beim Lesen und beim Vorlesen; ein Satz mit „in der Abteilung der Hebammenschülerinnen“ würde den Faden halten."
+    },
+    {
+      "feld": "form",
+      "zitat": "Holzschnitt: eine sitzende Schwangere wird von zwei Frauen unterstützt, darüber die Überschrift Rosegarten.",
+      "problem": "Die Bildbeschreibung schreibt „Rosegarten“, der Text „Rosengarten“. Die Schreibung sollte einheitlich sein."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Regensburg erließ 1452 die erste Hebammenverordnung.",
+      "problem": "Verdacht, kein Fehler: Das Wort „die erste“ ist eine starke Aussage, die ohne Quelle nicht zu prüfen war."
+    }
+  ],
+  "urteil": "Ein lesenswerter, klar gebauter Überblick, der mit einer Szene beginnt und mit Zahlen und Fakten trägt; die Schwächen sind kleine Satz- und Schreibfragen.",
+  "datum": "2026-12-31",
+  "stand": "d64e852f0620"
+}

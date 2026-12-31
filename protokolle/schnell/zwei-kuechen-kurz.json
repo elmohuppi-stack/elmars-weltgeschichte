@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/alltag/zwei-kuechen-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit zwei erfundenen Frauen als Einstieg und einzelnen Szenen (Anstehen, Kohleheizung); der Mittelteil mit den Zahlen ist trockener, der Schluss wieder pointiert.",
+  "ton_zitat": "In der DDR endeten die letzten Lebensmittelkarten 1958. Vieles war billig, aber nicht immer da.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Die Werbung zeigte in beiden Staaten lieber Wünsche als den Abend nach der Schicht.",
+    "grund": "Ein konkreter Gedanke, der die beiden Systeme verbindet, ohne Pathos und ohne Erklärung nachzuschieben."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Die Zahlen erzählt das Kapitel über den Abstand",
+      "problem": "Grammatikfehler: „Die Zahlen“ ist Plural, es muss „erzählen“ heißen. Der Satz mit den Verweisen stolpert beim Vorlesen."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Das Gleichberechtigungsgesetz von 1958 erlaubte Frauen, auch ohne Zustimmung des Mannes zu arbeiten",
+      "problem": "Der Schachtelsatz mit Jahreszahl und Nebensatz steht im selben Absatz wie 1979, 1991 und 1994. Beim Vorlesen muss man zurücklesen, um den Faden zu halten."
+    }
+  ],
+  "urteil": "Ein dichter, klar gegliederter Vergleich mit lebendigem Einstieg und einem starken Schluss; die Zahlen im Mittelteil und ein Grammatikfehler bremsen.",
+  "datum": "2026-12-31",
+  "stand": "c5f10fc50f21"
+}

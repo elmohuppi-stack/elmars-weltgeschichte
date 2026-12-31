@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/demokratie-1989-kurz.md",
+  "ton": 4,
+  "ton_grund": "Menschen wie Walentynowicz, Havel und die Männer am Runden Tisch tragen den Text, und der Peking-Abschnitt wird szenisch; die Fachdebatte am Ende bleibt im Erzählton.",
+  "ton_zitat": "In der Führung wollte Parteichef Zhao Ziyang verhandeln, er verlor.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Tag, zwei Ausgänge, und keiner stand vorher fest.",
+    "grund": "Der Einstieg setzt die Frage des Artikels mit zwei konkreten Bildern, und der Schluss greift sie wieder auf, ohne zusammenzufassen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Ungarn verhandelte über freie Wahlen und ließ im September DDR-Bürger nach Westen ziehen.",
+      "problem": "Im Abschnitt über Warschau, Leipzig und Prag folgen binnen weniger Sätze Solidarność, Runder Tisch, Walentynowicz, Ungarn, DDR und Rumänien. Beim Vorlesen verliert man den Faden, weil zu viele Namen und Ereignisse in Reihe stehen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine dichte, gut erzählte Kurzfassung; der Warschau-Abschnitt bremst am meisten.",
+  "datum": "2026-12-31",
+  "stand": "e23b218fdb68"
+}

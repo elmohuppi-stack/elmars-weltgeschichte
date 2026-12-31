@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/mittelalter/ibn-battuta-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein Jurist mit Namen, Gefahr und Schuld trägt die Erzählung über Delhi und Tunis; die Mitte um Malediven und China rafft Stationen stärker, bleibt aber mit konkreten Menschen und Szenen tragfähig.",
+  "ton_zitat": "Ein Fremder ohne Familie im Land war allein dem Herrscher verpflichtet.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "In Tunis weinte er, weil alle einander grüßten und ihn niemand.",
+    "grund": "Ein einziger, konkreter Moment macht den jungen Reisenden greifbar und legt die Frage nach Fremdheit und Gastfreundschaft, die den Text trägt, schon an den Anfang."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Aus der Bewachung in der Audienzhalle führte ihn am Ende auch nur das: weiterziehen.",
+      "problem": "Der Eingangsszene (der Richter unter Bewachung 1341) wird im Verlauf nur beiläufig gefolgt: Der Artikel sagt, er kam frei, aber nicht, wie das Schlussbild dazu passt. Der Schluss wirkt dadurch etwas angehängt, und der Leser muss die Verbindung selbst herstellen."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text erzählt einen Mann, der von Gastfreundschaft lebt und dafür fast mit dem Leben zahlt, mit konkreten Szenen und einer klaren Antwort auf die Eingangsfrage; der Schluss könnte die Rückkehr zur Eingangsszene noch deutlicher schließen.",
+  "datum": "2026-12-31",
+  "stand": "da5512261db0"
+}

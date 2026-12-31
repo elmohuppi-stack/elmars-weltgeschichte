@@ -1,32 +1,37 @@
 {
   "datei": "content/epochen/neuzeit/iran-moderne.md",
   "ton": 4,
-  "ton_grund": "Der Text beginnt mit der Ankunft Chomeinis am Flughafen und trägt Menschen und Konflikte durch die Geschichte; in den Abschnitten zu Wirtschaft und Krieg wird er sachlicher und lexikalischer.",
-  "ton_zitat": "Die Jahre vor der Revolution brachten Gegensätze, die man in Teheran sehen konnte: Miniröcke und Tschadors, amerikanische Berater und Basare",
+  "ton_grund": "Menschen wie der Basar, Chomeini oder Mossadegh tragen die Kapitel, und die Fakten kommen dort, wo die Geschichte sie braucht; im Mittelteil wird der Ton zeitweise sachlicher, das Ende bleibt erzählend.",
+  "ton_zitat": "Der Schah verteilte Geld und erwartete Dank.",
   "dichte": "dicht",
-  "verstaendlichkeit": "teils",
-  "stil": "gut",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
   "inhalt": "gut",
   "deutung": "gut",
   "aufbau": "gut",
   "form": "gut",
   "staerke": {
-    "zitat": "Am 1. Februar 1979 landete in Teheran eine Maschine der Air France.",
-    "grund": "Der Einstieg setzt eine konkrete Szene mit Datum, Ort und einer Frage, die den ganzen Artikel trägt."
+    "zitat": "Die Frauen, die am 8. März durch den Schnee gingen, hatten es als Erste bemerkt.",
+    "grund": "Die Schlussfolgerung ist konkret, verbindet die Kapitel und setzt die Frage nach der Macht in einem Bild um, das im Gedächtnis bleibt."
   },
   "befunde": [
     {
-      "feld": "dichte",
-      "zitat": "Am 28. Februar 2026 begannen die USA und Israel einen neuen Krieg.",
-      "problem": "Der Absatz reiht in wenigen Zeilen Tötung, Nachfolge, Sperrung der Straße von Hormus, Vermittlung, Waffenruhe und Absichtserklärung aneinander. Man muss hier zurücklesen, um die Abfolge zu behalten."
+      "feld": "stil",
+      "zitat": "War das von Anfang an der Plan?",
+      "problem": "Rhetorische Fragen als Zwischenüberschrift im Text kommen in vielen Kapiteln vor. Das gliedert den Gang der Erzählung, wird aber mit der Zeit zur Masche und lässt die Antwort oft kürzer ausfallen als die Frage."
     },
     {
-      "feld": "verstaendlichkeit",
-      "zitat": "doch Wächterrat und Führer begrenzten sie",
-      "problem": "Der Wächterrat wird nirgends erklärt. Ohne Vorwissen bleibt unklar, welches Gremium Kandidaten prüft und Gesetze stoppen kann."
+      "feld": "dichte",
+      "zitat": "Bomben töteten Dutzende führende Politiker, darunter den mächtigen Richter Mohammed Beheschti und wenig später auch den neuen Präsidenten.",
+      "problem": "In den Kapiteln zu 1979 bis 1983 folgen Ämter und Namen in dichter Reihe (Bani-Sadr, Beheschti, Bazargan, Tudeh). Wer hier nicht gut mitliest, muss zurückblättern, um Parteien und Ämter auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Nichts davon musste so kommen.",
+      "problem": "Der Schlussteil setzt auf Merksätze in kurzer Folge (Nichts davon musste so kommen. Was bleibt, ist ...). Am Ende wirkt das eher feierlich als erkenntnisreich."
     }
   ],
-  "urteil": "Lohnt sich das Lesen: ja, der Text erzählt mit Substanz und klarer Frage; die Schwäche liegt in der Dichte der Ereignisse seit 2025 und in wenigen unerklärten Begriffen.",
-  "datum": "2026-12-28",
-  "stand": "97adc989008f"
+  "urteil": "Ein starker, gut lesbarer Epochenartikel mit Erzählung und Fakten im Gleichgewicht; das Lesen lohnt sich, die Dichte im Mittelteil und die gehäuften Merksätze am Ende kosten etwas Atem.",
+  "datum": "2026-12-31",
+  "stand": "20d1f036f895"
 }

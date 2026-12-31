@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/napoleon-karibik.md",
+  "ton": 4,
+  "ton_grund": "Szenisch angelegt mit Delgrès' Aufruf und dem Ende am Matouba, in der Mitte dann vor allem Gesetze und Verhandlungen; der Erzählfaden trägt bis zum Schluss.",
+  "ton_zitat": "Das Gesetz erhielt, was noch bestand, erlaubte den Handel mit neuen Sklaven und gab der Regierung für alles Übrige freie Hand.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "teils",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Ende sitzt Delgrès mit wenigen Hundert Menschen in einem Plantagenhaus am Berg Matouba.",
+    "grund": "Die Szene am Matouba verbindet Spannung, Fakten und Deutung, und der Leser weiß bis zum Schluss, worauf sie zuläuft."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Der General stirbt als Gefangener in den französischen Alpen.",
+      "problem": "Die Station nennt die französischen Alpen, der Text selbst beschreibt Fort de Joux als „eine kalte Festung im französischen Jura“. Der Widerspruch fällt einem aufmerksamen Leser auf und sollte in der Station korrigiert werden."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine dichte und gut erzählte Darstellung mit klarer Leitfrage; der Widerspruch zu Fort de Joux in den Stationen ist der einzige Mangel, der auffällt.",
+  "datum": "2026-12-31",
+  "stand": "0c264be89601"
+}

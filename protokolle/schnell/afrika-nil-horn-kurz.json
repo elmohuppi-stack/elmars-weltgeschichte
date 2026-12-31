@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/antike/afrika-nil-horn-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg am Ausgrabungsort und die Geschichte der Königin tragen den Text, die Abschnitte dazwischen bleiben erklärend; der Ton ändert sich nicht grundlegend, bleibt aber szenisch nur an einzelnen Stellen.",
+  "ton_zitat": "Lange hielt man diese Könige für Barbaren, die sich Ägyptens Kultur bloß übergestreift hätten.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Kopf blieb unter der Treppe.",
+    "grund": "Der Text beginnt mit einer konkreten Szene und führt die Frage nach Nachahmung oder Eigenem ein, die er am Ende beantwortet; das gibt ihm einen klaren Bogen."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Kuschiten regierten weiter, nun von Meroë aus",
+      "problem": "Der Name Kuschiten taucht im Text erstmals hier auf, obwohl er in der Zusammenfassung steht. Ohne Vorwissen bleibt offen, wer diese Menschen sind und wie sie zu den Königen aus dem Süden stehen."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Antwort auf die Frage lautet also: Sie waren keine Anhängsel.",
+      "problem": "Der Schluss beantwortet die Eröffnungsfrage in einer Formel, die man so schon erwartet. Das wirkt wie ein Merksatz nach Lehrbuchart und bremst beim Vorlesen den Schluss."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Szene am Anfang, der Kaiserkopf und die Königin von Meroë machen neugierig, und die Frage nach Nachahmung oder Eigenem trägt bis zum Schluss; die Namen der Kuschiten müssten vorher erklärt werden.",
+  "datum": "2026-12-31",
+  "stand": "a78f1671fc5c"
+}

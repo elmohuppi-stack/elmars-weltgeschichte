@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/mittelalter/afrika-ozean-kurz.md",
+  "ton": 4,
+  "ton_grund": "Szenen am Anfang, im Steinhaus und zum Schluss tragen den Text; dazwischen wechselt er in Berichtsabschnitte mit Jahreszahlen, bleibt aber lebendig.",
+  "ton_zitat": "Im 15. Jahrhundert kamen chinesische Flotten an die Küste, und aus Malindi reiste eine Giraffe an den Kaiserhof.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Vorn empfing man Gäste auf steinernen Bänken, dahinter lagen Hof und Räume, jeder privater als der vorige.",
+    "grund": "Ein konkretes Bild, das aus der Bauweise eine Gesellschaftsordnung ablesbar macht."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Ihre Sprache ist eine afrikanische Bantusprache mit vielen arabischen Lehnwörtern.",
+      "problem": "Der Begriff Bantusprache wird nicht erklärt; für Leser ohne Vorwissen bleibt offen, was damit gemeint ist."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Befreit war die Küste mit dem Sieg über die Portugiesen nicht.",
+      "problem": "Der Abschnitt über Fumo Liyongo steht zwischen dem Krieg gegen die Portugiesen und seiner Nachwirkung, und der Satz knüpft an den Krieg an, nicht an das Lied. Der Gedanke springt."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text führt von Ibn Battutas Kilwa über das Steinhaus bis zu Groß-Simbabwe und schließt mit dem Echo des Anfangs; die Schwächen sind klein und lassen sich leicht beheben.",
+  "datum": "2026-12-31",
+  "stand": "58cfca10e8a1"
+}

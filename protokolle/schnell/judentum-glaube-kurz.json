@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/judentum-glaube-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene am Freitagabend und fällt danach in einen erklärenden Ton, der bis zum Schluss sachlich bleibt; Zusammenhänge werden entwickelt, Menschen treten kaum als Figuren auf.",
+  "ton_zitat": "Der Talmud bewahrt auch die Meinungen auf, die unterlegen sind.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Von außen wirkt das wie ein Netz aus Verboten. Von innen wird es oft als Geschenk beschrieben.",
+    "grund": "Der Sabbat wird aus zwei Perspektiven gezeigt, das macht ein schwieriges Thema anschaulich und ohne Wertung von oben."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Wie man ein starres Verbot auslegen kann, ohne es zu streichen, zeigt",
+      "problem": "Der Artikel endet nicht mit einem eigenen Schluss, sondern mit einem Absatz aus Verweisen auf andere Kapitel. Der Leser bleibt ohne abschließenden Gedanken zurück."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich: klar gegliedert und gut verständlich, nur der Schluss bleibt hinter dem Anfang zurück.",
+  "datum": "2026-12-31",
+  "stand": "008eb6bf03f8"
+}

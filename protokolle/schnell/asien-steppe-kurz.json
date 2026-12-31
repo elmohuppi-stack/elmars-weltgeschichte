@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/mittelalter/asien-steppe-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine echte Szene im Winter 200 v. Chr., danach kippt der Text in Erklärung und im Abschnitt „Reiche auf beiden Seiten“ in eine Reihe von Völkern und Jahreszahlen; die Spannung hält nur der Anfang.",
+  "ton_zitat": "Die Türken handelten mit Seide und ritzten ihre Sorgen in Stein.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Winter, 200 vor Christus. Der Kaiser von China sitzt fest.",
+    "grund": "Ein konkreter Anfang mit einer Figur in Not und einer offenen Frage, der die Neugier auf den Rest weckt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Und 1127 nahmen die Dschurdschen die Stadt Kaifeng und verschleppten zwei Kaiser.",
+      "problem": "Der Abschnitt „Reiche auf beiden Seiten“ drängt in wenigen Sätzen vier Völker und mehrere Jahreszahlen zusammen; beim Vorlesen bleibt davon kaum etwas hängen, weil jede Station nur kurz angerissen wird."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "um die Xiongnu zu strafen",
+      "problem": "Xiongnu, Tang, Kitan und Dschurdschen werden nie erklärt; wer die Namen nicht kennt, weiß nicht, wer gemeint ist, und die Reihe springt ohne Einordnung von Volk zu Volk."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Antwort: Beweglichkeit, gebundenes Gefolge und schwache Gegner, dazu die Bereitschaft, mit Schreibern zu regieren.",
+      "problem": "Die Ansage „Die Antwort:“ und die Aufzählung als Merksatz am Ende des Abschnitts wirken wie Lehrbuch und wiederholen sich in ähnlicher Form im Schluss des Abschnitts „Bezahlen oder kämpfen“."
+    }
+  ],
+  "urteil": "Ein lesenswerter Kurztext mit starkem Anfang, der in der Mitte zu dicht und lehrbuchhaft wird; lohnt sich, weil die Leitfrage am Ende beantwortet wird.",
+  "datum": "2026-12-31",
+  "stand": "83e272851511"
+}

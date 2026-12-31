@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/greta-und-fridays.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Einstieg am Reichstag, danach wird der Text überwiegend erklärend und abwägend, mit Zahlen und Gegenrede; das Ende kehrt zur Szene und zu einem Fazit zurück.",
+  "ton_zitat": "Ein Plan, gerade dieses Mädchen vor gerade dieses Gebäude zu setzen, folgt daraus nicht.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Montag, dem 20. August 2018, setzt sich in Stockholm ein Mädchen auf das Pflaster vor dem schwedischen Parlament.",
+    "grund": "Der Einstieg setzt Ort, Datum und Bild in einen Satz und weckt die Frage, wie aus einer Einzelaktion eine Bewegung wurde."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Später gründeten Aktivisten einen Verein namens Alle fürs Klima, der die Spenden verwalten und dabei an die Beschlüsse der Bewegung gebunden sein sollte.",
+      "problem": "Der Geld-Abschnitt packt Stiftung, Treuhandkonto, Kritik der Zeit, Verein und Bewegungsbeschluss in wenige Absätze; man muss zurücklesen, um die Kassen auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Wer nur eines davon sieht, erzählt nur die halbe Geschichte.",
+      "problem": "Merksätze wie dieser und Ansagen wie „Hier liegt der Kern der Sache“ kehren in den Abschnitten am Ende wiederholt wieder und wirken gegen Ende belehrend."
+    }
+  ],
+  "urteil": "Lesenswert und gut belegt, mit einem ausgewogenen Fazit; die Mitte mit den Geldkassen ist dicht und verlangt Aufmerksamkeit.",
+  "datum": "2026-12-31",
+  "stand": "78ec15bed60e"
+}

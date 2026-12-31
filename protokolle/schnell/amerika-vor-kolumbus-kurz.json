@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/amerika-vor-kolumbus-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung: Der Einstieg mit dem Blick auf Tenochtitlan ist szenisch, danach werden Zusammenhänge und Regionen sachlich nacheinander entwickelt, ohne dass die Spannung bis zum Schluss trägt.",
+  "ton_zitat": "Ein Reich wie das der Azteken oder Inka entstand im Norden trotzdem nicht.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Mitten in einem See lag eine Stadt aus Stein, mit Tempeln, Dämmen und Kanälen, die Hauptstadt der Azteken.",
+    "grund": "Ein konkretes Bild am Anfang holt den Leser sofort in den Text, und die Frage danach führt das ganze Thema ein."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Warum also verschiedene Wege? Weil es keine Leiter gibt, die jede Gesellschaft Stufe für Stufe erklimmt.",
+      "problem": "Die rhetorische Frage mit Antwort steht als Muster am Ende mehrerer Abschnitte; wiederholt man sie, wirkt die Schlussfolgerung eher als Ansage denn als Ergebnis."
+    }
+  ],
+  "urteil": "Lesenswert, weil der Text die Frage, warum Amerika Ackerbau, Städte und Schrift anders entwickelte, klar und konkret beantwortet; der Ton bleibt sachlich und wird nur gelegentlich von formelhaften Wendungen unterbrochen.",
+  "datum": "2026-12-31",
+  "stand": "930dd5ce4870"
+}

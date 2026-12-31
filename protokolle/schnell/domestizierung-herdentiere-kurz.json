@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/domestizierung-herdentiere-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein Ziegelabdruck als Szene eröffnet den Text, danach wird überwiegend sachlich erklärt; die Erzählung tritt nur gelegentlich wieder hervor, etwa bei den Böcken und den Hirten.",
+  "ton_zitat": "Die Geißen behält man, weil sie Zicklein bringen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Man wollte Fleisch, das nicht verdarb und nicht weglief.",
+    "grund": "Ein kurzer, konkreter Satz bringt die Ausgangslage auf den Punkt, und der Text kommt von dort aus zu den Folgen für beide Seiten."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das Leben in der Herde hatte von Anfang an seinen Preis.",
+      "problem": "Am Ende mehrerer Abschnitte steht ein Merksatz, etwa auch „Damit wurde ein Tier zum Vermögen.“ Das Muster wiederholt sich und bremst den Lesefluss, ohne dass die Sätze Neues bringen."
+    }
+  ],
+  "urteil": "Lohnt sich: ein klar gegliederter, anschaulich begonnener Überblick über die Anfänge der Viehhaltung, dessen Schlusssätze der Abschnitte etwas zu oft Merksätze sind.",
+  "datum": "2026-12-31",
+  "stand": "2e518011e747"
+}

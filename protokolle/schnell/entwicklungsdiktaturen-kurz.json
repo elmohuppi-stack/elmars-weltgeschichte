@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/entwicklungsdiktaturen-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ein Regierungschef, der im Fernsehen weint, eröffnet den Text, und Lee, Park und Mobutu tragen die Mitte; nur der Schlussteil wird analytischer.",
+  "ton_zitat": "Mobutu übernahm ein zerrüttetes Land, und anfangs kehrte Ruhe ein.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am 9. August 1965 weint ein Regierungschef im Fernsehen.",
+    "grund": "Eine konkrete Szene öffnet den Text und stellt die Frage, um die es geht, ohne Umweg."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die Arbeitslosigkeit fiel von rund 14 Prozent auf rund viereinhalb Prozent.",
+      "problem": "Der Absatz über Lees Wohnungsbau bündelt Arbeitslosigkeit, Industriegebiet, 31.000 Wohnungen, Korruptionsfall und Selbstmord in wenigen Sätzen; man muss zurückblättern, um den Faden zu halten."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Zaire lebte von Minen und Krediten.",
+      "problem": "Der Text nennt das Land erst Kongo, dann Zaire, ohne den Namenswechsel zu erklären; ein Leser ohne Vorwissen weiß nicht, dass es dasselbe Land ist."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die ehrliche Antwort lautet daher: Aufstieg ist unter einer harten Hand möglich.",
+      "problem": "Die Ansage „Die ehrliche Antwort lautet daher“ kündigt eine Wahrheit an, die der Satz danach ohnehin zeigt; das wirkt wie ein Muster und nicht wie eigene Stimme."
+    }
+  ],
+  "urteil": "Ein gut gebauter, lesenswerter Kurztext mit klarer Gegenüberstellung und sauber getrennter Deutung; Dichte im Lee-Absatz und der Namenswechsel Kongo/Zaire bremsen ein wenig.",
+  "datum": "2026-12-31",
+  "stand": "1b085f2c50e1"
+}

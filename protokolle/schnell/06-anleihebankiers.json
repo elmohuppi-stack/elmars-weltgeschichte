@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/geld-macht/06-anleihebankiers.md",
+  "ton": 3,
+  "ton_grund": "Der Anfang ist szenisch (Ritt nach Ostende), danach überwiegt die Erklärung von Anleihen, Kursen und Krediten, unterbrochen von einzelnen Szenen wie dem Segelschiff Alexander Barings; zum Schluss wieder Rückbezug auf die Szene.",
+  "ton_zitat": "Die Szene passt schlecht zu der Vorstellung, Hochfinanz und Regierung hätten immer an einem Strang gezogen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Bank hat ihm allerdings Geld verschafft, das er sonst später oder gar nicht gehabt hätte.",
+    "grund": "Die Bilanz wird differenziert gezogen: Die Bank hat Geld verschafft und Louisiana ermöglicht, ohne über den Krieg zu entscheiden."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die Ökonomen Marc Flandreau und Juan Flores widersprechen.",
+      "problem": "Der Abschnitt über die Preußen- und Staatsanleihen des Stempels hält Smidt, Ferguson, Flandreau, Flores sowie Brasilien, Neapel, Russland und Preußen in einem Absatz zusammen. Der Leser muss zurückblättern, um die Positionen auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist kein Mangel an Vermögen auf dem Papier, sondern ein Mangel an Geld in der Kasse",
+      "problem": "Das Muster „nicht X, sondern Y“ und die Merksätze am Absatzende (etwa „Der Satz ist Spott, keine Buchhaltung.“) kehren oft wieder und machen die Erzählstimme stellenweise vorhersehbar."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine klare Leitfrage mit szenischem Einstieg und gut begründeter Bilanz; Schwächen liegen in der Verdichtung einzelner Abschnitte und in wiederkehrenden Stilmustern.",
+  "datum": "2026-12-31",
+  "stand": "011b2a97e3ac"
+}

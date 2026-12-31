@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/buddhismus-leben.md",
+  "ton": 4,
+  "ton_grund": "Der Text beginnt mit einer Szene am Stiftungshain und hält sich mit Almosengang, Regenzeit und Nonnenschicksalen erzählend an Menschen; in den Abschnitten zu Geld, Meditation und Totenkult wird er sachlicher, bleibt aber mit Beispielen geerdet.",
+  "ton_zitat": "Die Schale ist kein Bettelnapf. Sie ist eine Einladung.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Das ist kein Widerspruch, den spätere Generationen übersehen hätten. Er ist der Kern der Sache.",
+    "grund": "Der Schluss kehrt zur Münzen-Szene zurück und fasst die Frage des Teils in eine klare, begründete Deutung, ohne sie zu verkünden."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Aus einer Regel über Stoffreste ist ein Volksfest geworden.",
+      "problem": "Das Muster „Aus X ist Y geworden“ kehrt mehrfach wieder (Grabhügel, Klausur, Regel über Stoffreste, Pflicht und Heilkunst). Beim Vorlesen wirkt es wie ein Refrain, und die Schlusspointen werden vorhersehbar."
+    }
+  ],
+  "urteil": "Ja, der Artikel lohnt sich: eine gut erzählte, ausgewogene Gesamtdarstellung mit klarem Bogen, deren Stilmuster nur wenig stören.",
+  "datum": "2026-12-31",
+  "stand": "75fd89d40de1"
+}

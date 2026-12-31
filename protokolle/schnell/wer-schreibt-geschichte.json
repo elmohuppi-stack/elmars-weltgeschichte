@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/wer-schreibt-geschichte.md",
+  "ton": 4,
+  "ton_grund": "Menschen, Orte und Konflikte tragen den Text vom Denkmal bis zu Thukydides; im letzten Drittel überwiegen Überlegungen, die Erzählung bleibt aber spürbar.",
+  "ton_zitat": "Die Erklärung von 1860 beruft sich auch selbst auf solche Rechte, um den Austritt zu begründen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Doch in Richmond standen die Verlierer und bauten ihrem Feldherrn ein Denkmal, das für Generationen das Bild des Krieges prägen sollte.",
+    "grund": "Ein konkretes Bild eröffnet die Frage, und die Argumentation des Textes bleibt daran gebunden: Denkmal, Zeitung, Brief und Feldherr geben jedem Abschnitt einen Halt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Das ist eine wunderbare Geschichte. Lange wurde sie genau so erzählt.",
+      "problem": "Die Ansage „Das ist …“ mit Wertung kehrt in mehreren Abschnitten wieder und beim Vorlesen wirkt der Ton dann wie ein Kommentar statt wie Erzählung. Einzelne Schlusssätze der Absätze wiederholen die Pointe, etwa „Es genügte, ihm nicht zu glauben.“"
+    }
+  ],
+  "urteil": "Ein kluger, gut lesbarer Längsschnitt mit echten Menschen, der sich lohnt; die wiederkehrenden Ansagen und Merksätze bremsen ihn stellenweise, tragen ihn aber nicht.",
+  "datum": "2026-12-31",
+  "stand": "94c41d6f6150"
+}

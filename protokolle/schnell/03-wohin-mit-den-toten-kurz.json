@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/tod/03-wohin-mit-den-toten-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Szene am Anfang weicht in der Mitte einer Erklärung, die Epochen und Zusammenhänge der Reihe nach entwickelt, und bleibt so bis zum Schluss ein Erklärtext mit wenigen szenischen Einsprengseln.",
+  "ton_zitat": "Begraben ohne Aufwand, vor den Orten, womöglich in einem Sparsarg mit Klappboden",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ringsum laufen Arkaden, und über ihnen stapeln sich Schädel und Knochen.",
+    "grund": "Die Eröffnungsszene führt in einem Bild in den Ort und das Thema ein, ohne Erklärung vorwegzunehmen."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "Heute wählt man selbst, und viele wählen die Unauffälligkeit.",
+      "problem": "Der Schluss fasst die drei Epochen (Rom, Mittelalter, 19. Jahrhundert) noch einmal knapp zusammen. Nur der Satz „Ein gerader Weg vom Gemeinsamen zum Einsamen ist das nicht.“ bringt eine neue Einsicht. Die Frage vom Anfang, wer bestimmte, wo ein Toter bleiben darf, wird nicht ausdrücklich beantwortet."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text ist klar, gut gegliedert und hat einen Ort mit Geschichte, der Schluss bleibt aber etwas schwächer als der Rest.",
+  "datum": "2026-12-31",
+  "stand": "173d950e47b1"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/tod/10-suizid-krankheit.md",
+  "ton": 3,
+  "ton_grund": "Der Text pendelt zwischen szenischen Inseln (Burton am Schreibtisch, Chatterton, Esquirol, Cowper) und sachlicher Erklärung; die Abschnitte zu Gesetzen und Strafen werden im Verlauf eher eine Folge von Daten und Ländern.",
+  "ton_zitat": "Sie legte nahe, die Tat sei Ausdruck von Tiefe und Empfindsamkeit.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Er kannte sie, wie er selbst andeutet, aus eigener Erfahrung, und schrieb, um beschäftigt zu bleiben.",
+    "grund": "Der Einstieg zeigt an einer Person und einer konkreten Entstehungsgeschichte, worum es geht, und die Frage nach Gelehrsamkeit und eigener Verzweiflung trägt den Anfang."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die Balance zwischen Schutz und Freiheit, um die heute in der Psychiatrie gerungen wird, hat hier ihren Anfang.",
+      "problem": "Der Absatzschluss als Merksatz mit Bezug zur Gegenwart kehrt in mehreren Abschnitten wieder (etwa „Sie zeigen, was die alten Debatten oft vergaßen“). Beim Vorlesen wirkt das wie ein wiederkehrendes Schlusswort und bremst den Fluss."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text verbindet Burton, Hume, Kant und Goethe mit Gerichtsfällen und Gesetzen zu einer klaren Frage nach dem Wechsel der Zuständigkeit; der Ton bleibt Erklärung mit guten Szenen, und die Strafen-Abschnitte sind etwas trockener.",
+  "datum": "2026-12-31",
+  "stand": "22ec8e8c3f83"
+}

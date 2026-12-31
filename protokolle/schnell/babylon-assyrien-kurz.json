@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/antike/babylon-assyrien-kurz.md",
+  "ton": 3,
+  "ton_grund": "Die Säule, die Hammurabi-Stele und der Ischtar-Tor-Abschnitt erzählen anschaulich, die Mitte über Alltag, Handel und Briefe bleibt sachlich erklärend; der Ton ändert sich nicht grundlegend.",
+  "ton_zitat": "Die Frauen daheim webten, verkauften und stritten brieflich mit ihren Männern.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer das Auge eines freien Mannes zerstört, dem wird das eigene zerstört.",
+    "grund": "Ein konkretes Rechtsbeispiel macht die ungleiche Ordnung sofort anschaulich und trägt den Abschnitt über Hammurabi."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Wer krank war, rief einen Arzt, einen Beschwörer oder beide.",
+      "problem": "Der Absatz „Ein Blick ins Haus“ reiht Ehe, Mitgift, Tempelfrauen, Tontafeln, Heilkunst, Leberschau und Schuldenerlass in einem Zug aneinander. Ohne Pause zum Zurücklesen bleibt wenig haften."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Frage nach dem Zusammenhalt des Reichs trägt bis zum Schluss über Schrift und Recht, die Alltagspassage ist dicht, aber lebendig geschrieben.",
+  "datum": "2026-12-31",
+  "stand": "5a4d37b9bc11"
+}

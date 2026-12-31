@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/europa-zeitalter-der-imperien-1500-1700-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Bankhaus, Kaiserwahl und Tür erzählt szenisch, die Mitte kippt in aneinandergereihte Fakten und Ereignisse, der Schluss kehrt mit der Frage nach dem Warum zur Erklärung zurück.",
+  "ton_zitat": "Jeder Aufstieg rief Gegenbündnisse hervor.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Im Juni 1519 leiht ein Augsburger Bankhaus einem neunzehnjährigen Spanierkönig eine gewaltige Summe.",
+    "grund": "Der Einstieg setzt mit einer konkreten Szene und einer überraschenden Geldgeschichte ein und stellt die Frage nach dem Scheitern der Herrschaft über Europa sofort in den Raum."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Im Südosten stand Sultan Süleyman, dessen Heere 1526 Ungarn besiegten und 1529 vor Wien lagen.",
+      "problem": "Der Abschnitt „Der Erbe von allem“ reiht in kurzer Folge Karl, Frankreich, Süleyman, Reformation, Rom 1527, Abdankung, Philipp, Armada und Niederlande aneinander. Man muss an mehreren Stellen zurücklesen, um den Faden zu behalten."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Mitten in den Kriegen richtete Galileo Galilei sein Fernrohr auf den Jupiter und sah Monde, die nicht um die Erde kreisten.",
+      "problem": "Das Kapitel „Die neue Art zu wissen“ steht zwischen Krieg, Meer und Zusammenfassung und hängt nur lose am Thema. Es wirkt wie ein angefügter Exkurs, obwohl der Schluss die Wissenschaft später aufgreift."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text beginnt mit starken Szenen und hält eine klare Leitfrage durch, doch die Mitte ist dicht gepackt und ein Kapitel sitzt lose im Aufbau.",
+  "datum": "2026-12-31",
+  "stand": "e57ca3928812"
+}

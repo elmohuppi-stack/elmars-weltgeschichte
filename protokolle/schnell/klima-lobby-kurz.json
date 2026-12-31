@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/klima-lobby-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein Erklärstück mit Szene am Anfang: Der Text entwickelt Zusammenhänge, Menschen und Orte tragen nur die Einstiegsszene und die Postkarten-Passage, danach überwiegen Einordnung und Abwägung.",
+  "ton_zitat": "Die Koalition warb für den Text, aber die Sorge um Arbeitsplätze teilten viele Senatoren auch ohne Lobby.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Forderungen kommen vor allem dann durch, wenn Stimmung, Parteien und Gelegenheit zu ihnen passen.",
+    "grund": "Der Artikel zieht ein klares, nicht pauschales Fazit aus den drei Fällen und sagt zugleich, wo die Grenzen der Erklärung liegen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die zwei Menschen im Treppenhaus hatten eine gute Idee. Zum Gesetz machten sie erst viele andere.",
+      "problem": "Der Schlusssatz ist ein Merksatz nach dem bekannten Muster, das der Text zuvor schon mehrfach nutzt (etwa „Geld erklärt also nicht alles.“). Wiederholt eingesetzt wirkt das leicht formelhaft."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, ausgewogener Kurztext, der die Frage aus der Einstiegsszene ernst nimmt und im Ton eher erklärt als erzählt; Lesen lohnt sich, und die Stärke liegt in der nüchternen Abwägung.",
+  "datum": "2026-12-31",
+  "stand": "b22562752c66"
+}

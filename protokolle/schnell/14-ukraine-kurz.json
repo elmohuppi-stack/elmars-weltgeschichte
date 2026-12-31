@@ -1,0 +1,42 @@
+{
+  "datei": "content/querschnitt/soldaten/14-ukraine-kurz.md",
+  "ton": 4,
+  "ton_grund": "Ruslan rahmt den Text am Anfang und am Ende, dazwischen tragen Stimmen von Soldaten und Offizieren; die Mitte wird berichtender, mit Zahlen und Ein-sagte-Sätzen.",
+  "ton_zitat": "Ein anderer meinte, wer wochenlang unter ständigem Angriff gestanden habe, sei danach kaum noch einsatzfähig.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "teils",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ruslan rechnete mit einem Monat.",
+    "grund": "Ein konkreter Mensch und eine Erwartung, die sich später als falsch erweist, öffnen den Text und kehren am Ende wieder."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Für Mobilisierte ohne neuen Vertrag gibt es auch nach den neuen Verträgen vom Juni 2026 kein festes Ende des Dienstes",
+      "problem": "Der Satz wiederholt „neuen Vertrag“ und „neuen Verträgen“ und verwechselt, wer wen meint; ohne Vorwissen weiß man nicht, was Mobilisierte hier genau betrifft."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Von den freigekommenen ukrainischen Gefangenen, das schätzen Ärzte, schlafen neun von zehn schlecht",
+      "problem": "Im Abschnitt „Was hält, was zwingt“ folgen Zahlen, Zahlenquellen und Gefangene dicht aufeinander; man muss zurücklesen, um den Faden zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Was die Menschen hält, sind weiterhin andere Menschen, Überzeugungen und Zwang.",
+      "problem": "Die Merksatz-Formel mit Dreierreihe und das Fragespiel am Anfang („Gibt es … noch ein Hinten …? Und was hält …?“) wiederholen sich im Schluss; der Text wirkt dadurch etwas nach Schema."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "In Russland zählen Geld, Schulden, Propaganda und auch Überzeugung.",
+      "problem": "Diese Pauschalaussage über die Motive russischer Soldaten steht ohne Beleg oder Einschränkung; sie ist die einzige Stelle, an der der Text eine ganze Seite beschreibt, statt Einzelne sprechen zu lassen."
+    }
+  ],
+  "urteil": "Ein dichter, gut gerahmter Text mit starkem Anfang, der über Ruslans Schicksal neugierig auf den langen Artikel macht; die Mitte ist zahlenlastig und die Pauschalaussage zu Russland schwächt das Vertrauen etwas.",
+  "datum": "2026-12-31",
+  "stand": "a67688e2806c"
+}

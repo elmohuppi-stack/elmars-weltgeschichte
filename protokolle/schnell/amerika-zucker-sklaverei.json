@@ -1,37 +1,32 @@
 {
   "datei": "content/epochen/neuzeit/amerika-zucker-sklaverei.md",
   "ton": 4,
-  "ton_grund": "Erzählung mit Substanz: Der Equiano-Einstieg, Palmares und Saint-Domingue tragen Menschen und Konflikte, die Abschnitte „Die Inseln“ und Teile von „Wer profitierte?“ fallen dagegen in Lexikonton zurück.",
-  "ton_zitat": "Die Arbeit war so hart und die Sterblichkeit so hoch, dass viele Plantagen nur durch ständigen Zustrom neuer Menschen weiterliefen.",
+  "ton_grund": "Erzählung mit Substanz: Equiano, die Mühle, Palmares und Saint-Domingue tragen den Text; die Mitte mit Inseln und Gewinnern fällt stellenweise in Bericht zurück.",
+  "ton_zitat": "Die Engländer besiedelten Barbados 1627, anfangs arbeiteten dort viele arme Europäer mit befristeten Verträgen.",
   "dichte": "dicht",
   "verstaendlichkeit": "gut",
-  "stil": "teils",
-  "inhalt": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
   "deutung": "gut",
   "aufbau": "gut",
   "form": "gut",
   "staerke": {
-    "zitat": "Sein Verfasser nennt sich Olaudah Equiano, er war selbst versklavt und hat sich freigekauft.",
-    "grund": "Der Einstieg mit einem Zeugen aus den Ketten gibt dem Thema ein Gesicht, und der Schluss nimmt ihn wieder auf."
+    "zitat": "Im Jahr 1789 war Saint-Domingue die ertragreichste Kolonie der Welt.",
+    "grund": "Der Abschnitt baut Spannung auf: Reichtum, Revolution und Versklavte, die das Versprechen hören, werden in wenigen Sätzen zusammengebracht."
   },
   "befunde": [
     {
       "feld": "dichte",
       "zitat": "1655 nahmen die Engländer Jamaika. Die Franzosen bauten Martinique, Guadeloupe und vor allem die westliche Hälfte Hispaniolas, Saint-Domingue, zu Zuckerkolonien aus.",
-      "problem": "In diesem Abschnitt folgen Barbados, Jamaika, Martinique, Guadeloupe, Saint-Domingue, Dänen und Niederländer dicht aufeinander. Man muss zurücklesen, um die Inseln auseinanderzuhalten; hier hilft eine Zwischenzeile oder weniger Namen."
-    },
-    {
-      "feld": "stil",
-      "zitat": "Ihre Geschichte ist kein Nebenkapitel der Eroberung. Sie ist eine ihrer Hauptsachen.",
-      "problem": "Die Formel „kein X, sondern Y“ steht als Merksatz am Schluss und wirkt eher wie eine Pointe als wie eine Folgerung. „Hauptsachen“ ist zudem umgangssprachlich."
+      "problem": "Im Abschnitt Die Inseln folgen Jahreszahlen, Inseln und Kolonialmächte dicht aufeinander; man muss zurücklesen, um zu behalten, wer wann was besaß."
     },
     {
       "feld": "inhalt",
-      "zitat": "in einem Kerker in den französischen Alpen",
-      "problem": "Verdacht: Toussaint Louverture starb nach meiner Kenntnis im Fort de Joux im Jura, nicht in den Alpen. Ohne Internet nicht geprüft; bitte gegen eine Quelle prüfen."
+      "zitat": "starb in einem Kerker in den französischen Alpen",
+      "problem": "Verdacht: Der Ort der Haft Toussaint Louvertures (Fort de Joux) liegt meines Wissens im Jura, nicht in den Alpen. Nicht an Quellen geprüft."
     }
   ],
-  "urteil": "Lohnt sich: ja, die Geschichte um Palmares und Haiti trägt den Text; die dichte Inselpassage und der glatte Schluss bremsen etwas.",
-  "datum": "2026-12-28",
-  "stand": "f900bc52e641"
+  "urteil": "Lohnt sich: ja, Einstieg und Saint-Domingue tragen, die Mitte über Inseln und Gewinner wird trockener und dichter.",
+  "datum": "2026-12-31",
+  "stand": "73a30fd596d6"
 }

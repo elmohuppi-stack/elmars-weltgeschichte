@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/soldaten/02-legion-kurz.md",
+  "ton": 3,
+  "ton_grund": "Sachliche Erklärung des Dienstes, durchsetzt mit kurzen Szenen um Apion, Terentianus und Scipio; die Mitte kehrt immer wieder zur Sachdarstellung zurück.",
+  "ton_zitat": "Gekämpft wurde in dieser Zeit keineswegs ständig.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Der Dienst gab ihm Geld, Aussichten und sogar einen neuen Namen.",
+    "grund": "Ein konkreter Mensch mit Brief und Wunsch macht den abstrakten Dienst greifbar und bringt die Frage nach Lohn und Aufstieg in eine Szene."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Ein Zeichen von ihnen, und er will um Urlaub nachsuchen.",
+      "problem": "Der Satz hat kein Verb im ersten Teil und stolpert beim Lesen und Vorlesen; gemeint ist wohl, dass Polion ein Zeichen aus der Heimat erbittet und sonst um Urlaub nachsucht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine dichte, anschauliche Kurzfassung mit guten Beispielen; der holprige Einstiegssatz fällt ins Gewicht, nicht mehr.",
+  "datum": "2026-12-31",
+  "stand": "0b9e94b941fe"
+}

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/venedig-republik-der-wenigen-kurz.md",
+  "ton": 4,
+  "ton_grund": "Eine Szene am Anfang, die Enthauptung des Dogen und der Medici-Bankier tragen den Text; dazwischen viel Erklärung, der Ton bleibt aber erzählend bis zum Schluss.",
+  "ton_zitat": "Doch die Namen für das Los lagen in ledernen Beuteln, und jemand musste sie füllen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der Junge mit den Kugeln sorgte dafür, dass kein Mächtiger die Wahl in die Hand bekam.",
+    "grund": "Die Schlussfigur des Anfangs wird aufgegriffen und mit einer Frage verbunden, die der Text nicht zu Ende beantwortet, sondern offen lässt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Dann fiel die Tür zu.",
+      "problem": "Ein Merksatz am Ende eines Absatzes, wie er im Text mehrfach vorkommt (auch „Vielleicht stimmt beides.“). Er gibt den Absätzen einen gleichförmigen Schluss, der beim Vorlesen eintönig wirkt."
+    }
+  ],
+  "urteil": "Ja, das Lesen lohnt sich: Eröffnung, klare Frage und eine vorsichtige Deutung tragen den Text; nur die Merksätze am Absatzende fallen im Mittelteil auf.",
+  "datum": "2026-12-31",
+  "stand": "3659c5e39a59"
+}

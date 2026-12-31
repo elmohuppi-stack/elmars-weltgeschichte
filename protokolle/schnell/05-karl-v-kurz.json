@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/habsburg/05-karl-v-kurz.md",
+  "ton": 4,
+  "ton_grund": "Die Abdankungsszene in Brüssel und die Stationen Mühlberg und Innsbruck tragen den Text, die Mitte wird analytischer, bleibt aber über Menschen und Konflikte lebendig.",
+  "ton_zitat": "Jedes seiner Länder hatte einen eigenen Feind, und keines wollte für den der anderen zahlen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Kaiser tritt in den Saal und braucht Hilfe beim Gehen.",
+    "grund": "Der Einstieg zeigt an einer Szene den gebrechlichen Herrscher, bevor die Erklärung beginnt, und stellt die Frage, warum ein Kaiser früher abdankt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Karl erließ 1542 Gesetze zum Schutz der Indigenen und nahm einen Kernpunkt drei Jahre später zurück",
+      "problem": "„Kernpunkt“ bleibt unbestimmt, und die Gesetze werden nicht benannt. Ohne Vorwissen weiß man nicht, was zurückgenommen wurde, und der Sprung nach Amerika bleibt unklar."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Regieren konnte er all das nur, weil andere es für ihn taten.",
+      "problem": "Der Satzbau „konnte er“ mit einem Merksatz am Ende kehrt im Artikel zweimal wieder („Durchsetzen konnte er das nicht“). Das wirkt beim Vorlesen wie ein Muster und bremst etwas."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Mit vierzehn wurde er Herr der Niederlande.",
+      "problem": "Verdacht, nicht geprüft: Die Angabe des Alters für die Übernahme der Niederlande könnte ungenau sein, weil Karl dort als Kind den Titel erbte und erst später selbst regierte. Bitte an Quellen prüfen."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Text erzählt Karl als Mensch zwischen Erbe, Krieg und Schulden, mit klarer Frage und einer dichten Schlusskette; die Verständlichkeit leidet an wenigen unerklärten Stellen.",
+  "datum": "2026-12-31",
+  "stand": "dd8905153036"
+}

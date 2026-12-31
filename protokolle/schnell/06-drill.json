@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/soldaten/06-drill.md",
+  "ton": 4,
+  "ton_grund": "Die Erzählung mit Bräker und Martin trägt den Text; in den Kapiteln über Hunger, Briefe und den Schluss wird er sachlicher und erklärender, bleibt aber bei konkreten Menschen.",
+  "ton_zitat": "Blanke Angst also, dann ein Rausch.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Soldaten leerten ihre kleinen Branntweinfläschchen, weil sie ahnten, dass sie Mut brauchen würden.",
+    "grund": "Eine kleine, genaue Szene vor der Schlacht zeigt, wie Furcht und Vorbereitung aussahen, ohne sie zu erklären."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Länger als jeder Kampf dauerten die Monate dazwischen.",
+      "problem": "Der Schlusssatz eines Abschnitts setzt eine Pointe nach dem Muster des Merksatzes; solche Sätze häufen sich gegen Ende und wirken dann ein wenig vorgeformt."
+    }
+  ],
+  "urteil": "Lohnt sich: Zwei lebendige Lebensläufe tragen den Text, und die Fragestellung wird bis zum Schluss beantwortet; das Ende verdichtet sich etwas zu sehr in Merksätzen.",
+  "datum": "2026-12-31",
+  "stand": "e1b5c69d0eaf"
+}

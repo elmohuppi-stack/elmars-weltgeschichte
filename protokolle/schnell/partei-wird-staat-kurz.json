@@ -1,0 +1,32 @@
+{
+  "datei": "content/epochen/neuzeit/partei-wird-staat-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene auf dem Eis, danach erklärt der Text die Zusammenhänge, aber die Mitte fällt in einen Berichtston mit Jahreszahlen und Ereignissen in Reihe.",
+  "ton_zitat": "Die Roten siegten, weil sie die Mitte des Landes hielten und die Weißen den Bauern das Land nehmen wollten.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Drinnen sitzen Matrosen, die 1917 die Revolution getragen haben.",
+    "grund": "Der Einstieg auf dem Eis stellt die Menschen und den Konflikt in wenigen Sätzen vor und weckt die Frage, wie es so weit gekommen ist."
+  },
+  "befunde": [
+    {
+      "feld": "aufbau",
+      "zitat": "In dieser Lage kam Kronstadt. Die Festung fiel, viele Gefangene wurden erschossen.",
+      "problem": "Der Titelgegenstand, die Festung und ihr Aufstand, bekommt zwei Sätze, obwohl der Einstieg ihn als Kern ankündigt. Danach springt der Schluss zu Lenins Testament und endet in einem Verweis auf die lange Fassung, statt die Geschichte von Kronstadt zu Ende zu erzählen."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Dann kam der Bürgerkrieg: Weiße Generäle, fremde Truppen, aufständische Bauern, nationale Bewegungen.",
+      "problem": "Der Absatz unter „Polizei und Krieg“ reiht Tscheka, Pressezensur, Bürgerkrieg, Rote Armee, Roter Terror, Pogrome und die Lage der Bauern in einem Atemzug. Man muss zurücklesen, um den Zusammenhang zu behalten."
+    }
+  ],
+  "urteil": "Ja, der Einstieg ist stark und der Zusammenhang der Revolution mit den Bauernaufständen klar; der Kern des Titels, die Festung Kronstadt, kommt aber zu kurz und das Ende wirkt angehängt.",
+  "datum": "2026-12-31",
+  "stand": "742f655c20b9"
+}

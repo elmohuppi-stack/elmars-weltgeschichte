@@ -1,0 +1,47 @@
+{
+  "datei": "content/querschnitt/habsburg/10-metternich.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg am Abend des 13. März 1848 ist szenisch, danach erklärt der Text entlang der Jahre; die Kapitel zu Kongress, Zensur und Hof bleiben sachlich, und nur die Schlusskapitel werden wieder wertend.",
+  "ton_zitat": "Das Ergebnis war keine zweiköpfige Führung. Es war eher eine Lähmung.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "teils",
+  "deutung": "teils",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Rechtsgleichheit war ein Erbe der Reformzeit, die Überwachung war ihr Preis.",
+    "grund": "Der Artikel hält Überwachung und Rechtsschutz zusammen und macht aus dem Gegensatz eine Einsicht statt eines Urteils."
+  },
+  "befunde": [
+    {
+      "feld": "inhalt",
+      "zitat": "Danach hatte es dreizehn Jahre lang einen Kaiser, der das Regieren anderen überlassen musste.",
+      "problem": "Die Zeitangabe ist verrutscht: Die dreizehn Jahre gehören zu Ferdinand (1835 bis 1848), also gut 26 Jahre nach 1809. Das Wort Danach verbindet beides falsch und stiftet beim ersten Lesen Verwirrung."
+    },
+    {
+      "feld": "deutung",
+      "zitat": "Frei lebten sie nicht: Was sie lesen und sagen durften, entschied ein Amt.",
+      "problem": "Das Schlusskapitel urteilt pauschal und setzt die Gewalt in Galizien und Italien als Preis der Stille, obwohl der Text selbst sagt, die Rolle der Beamten in Galizien sei ungeklärt. Das wirkt wie ein fertiges Urteil statt eines abgewogenen."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Kolowrat gewann Erzherzog Johann, einen weiteren Bruder des alten Kaisers, als Verbündeten, und der Plan scheiterte.",
+      "problem": "Im Kapitel Zwei Männer blockieren sich folgen Ludwig, Franz Karl, Sophie, Kübeck, Johann und Kolowrat dicht aufeinander. Beim Vorlesen verliert man leicht, wer auf welcher Seite steht."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Hier zeigt sich die Kunst, die diese Dynastie besser beherrschte als jede andere: überleben, warten, die nächste Gelegenheit nutzen.",
+      "problem": "Ein Merksatz mit großer Geste am Ende eines Abschnitts, wie er im Text mehrfach vorkommt. Er sagt etwas Richtiges, aber der Satz will mehr beeindrucken als erklären."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Am Abend verlangte eine Abordnung der Bürger, dass Metternich gehe.",
+      "problem": "Das Eröffnungskapitel erzählt den Rücktritt und die Flucht, das Kapitel Der März in dem die Stille endete erzählt denselben Abend noch einmal. Der Schluss kehrt nicht zur Eröffnungsszene zurück, so bleibt der Rahmen offen."
+    }
+  ],
+  "urteil": "Lohnt sich: eine klar gefragte, gut erzählte Gesamtdarstellung, deren Schwächen in der Zeitangabe der Mitte, dem dichten Namensgeflecht und den pauschalen Schlusskapiteln liegen.",
+  "datum": "2026-12-31",
+  "stand": "627c30b561ba"
+}

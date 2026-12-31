@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/domestizierung-pferd-esel-kamel-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein szenischer Rahmen mit dem Mann am Pferch, in der Mitte überwiegen Daten und Erklärung, zum Schluss kehrt das Bild mit dem Mann in Botai zurück.",
+  "ton_zitat": "Um 2200 vor Christus begann der Siegeszug ihrer Nachkommen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Mann lehnt an einem Pferch, etwa 3500 Jahre vor Christus.",
+    "grund": "Die Szene am Anfang holt den Leser mit einem konkreten Bild herein und stellt die Frage, die der Text beantwortet: wer die Tiere hatte, kam zuerst an."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Die neue Beweglichkeit kam eben nicht allen zugute.",
+      "problem": "Merksatz am Ende eines Absatzes, der die Pointe nochmals erklärt, die die Szene schon gezeigt hat. Solche Schlusssätze kehren im Text oft wieder und wirken belehrend."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Nach Amerika brachten die Spanier das Pferd zurück",
+      "problem": "Der Abschnitt zum Kamel springt in wenigen Absätzen von Ibn Battuta und Taghaza über Gold, Salz und versklavte Menschen zu den Anden, dem Lama und Amerika. Man muss sich viele Orte und Namen merken, die für die Pointe nicht nötig sind."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Der Archäologe David Anthony und seine Mitstreiter halten dagegen.",
+      "problem": "Das zweite „dagegen“ ist nicht erklärt. Ohne Hinweis, dass Anthony die Reiterwanderung verteidigt, muss der Leser raten, für welche Seite die Gegenrede steht."
+    }
+  ],
+  "urteil": "Lesenswert wegen des Einstiegs und des Schlusses; die Mitte ist sachlicher und das Kamel-Kapitel zu dicht, aber der Faden bleibt erhalten.",
+  "datum": "2026-12-31",
+  "stand": "43be5617a530"
+}

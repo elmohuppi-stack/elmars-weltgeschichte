@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/warum-wir-daran-glauben.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer kleinen Szene am Abendessen und bleibt danach im Erklärton, am Ende kehrt die praktische Frage zurück.",
+  "ton_zitat": "Wir sehen Muster im Rauschen. Wir suchen nach Bestätigung für das, was wir schon glauben.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Man merkt, wie der Puls steigt, und hat zwei Versuchungen, zu widersprechen oder das Thema zu wechseln.",
+    "grund": "Die Eingangsszene macht die Frage persönlich, bevor die Erklärung beginnt."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Bei Tonkin wurde Unsicherheit verschwiegen",
+      "problem": "Der Golf von Tonkin wird nirgends erklärt; ohne Vorwissen bleibt offen, worum es geht, obwohl der Satz eine tragende Behauptung stützt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Aber sie zeigt, dass Genauigkeit wirkt.",
+      "problem": "Der Merksatz am Ende des Absatzes wiederholt, was schon gesagt wurde, und wirkt wie eine Lehre, die der Leser nicht selbst ziehen soll."
+    }
+  ],
+  "urteil": "Ein gut gebauter, nüchterner Artikel, der sich lohnt; er leidet nur an einzelnen unerklärten Namen und an einigen Merksätzen am Absatzende.",
+  "datum": "2026-12-31",
+  "stand": "5947cdd7972e"
+}

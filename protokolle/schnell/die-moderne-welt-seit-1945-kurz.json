@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/die-moderne-welt-seit-1945-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Vorspann ist szenisch mit Bombe und Frage, die Mitte wird über weite Strecken als Jahreszahlen-Folge berichtet, am Ende kehrt der Text mit einem Merksatz zur Erzählung zurück; die Zusammenhänge werden trotzdem entwickelt.",
+  "ton_zitat": "Die Sieger gründeten die Vereinten Nationen und eine neue Währungsordnung. Dann zerstritten sie sich.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine einzige Bombe fällt auf Hiroshima, und die Stadt steht in Flammen.",
+    "grund": "Der Einstieg zeigt ein konkretes Geschehen und stellt mit der Frage nach dem Wohlstand danach ein klares Rätsel, das der Text am Ende aufnimmt."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Zugleich zerfielen die Kolonialreiche. Indien wurde 1947 frei und geteilt, mit Millionen Flüchtlingen. 1960 entstanden siebzehn neue Staaten in Afrika.",
+      "problem": "Über weite Strecken folgen Länder, Jahre und Zahlen dicht aufeinander, ohne dass Menschen den Abschnitt tragen; man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Fragen von 1945 sind geblieben: Wie verhindert man Krieg, wie teilt man Wohlstand, und wer macht die Regeln?",
+      "problem": "Der Merksatz am Schluss fasst die Lage in drei Fragen zusammen, wie es viele Abschnitte mit ihren Kernsätzen am Ende tun; das wirkt wie eine Formel und nimmt dem Schluss etwas Eigenes."
+    },
+    {
+      "feld": "inhalt",
+      "zitat": "Nach einem Krieg mit wohl sechzig Millionen Toten.",
+      "problem": "Verdacht, nicht geprüft: Die gängigen Schätzungen für den Zweiten Weltkrieg liegen eher bei siebzig bis achtzig Millionen Toten; die Zahl sollte belegt oder mit einer Spanne angegeben werden."
+    }
+  ],
+  "urteil": "Ein lesenswerter Überblick mit gutem Einstieg, dessen Mitte dichter und trockener ist als nötig, sodass man die Kette der Jahreszahlen nur mit Mühe verfolgt.",
+  "datum": "2026-12-31",
+  "stand": "ab608db60375"
+}

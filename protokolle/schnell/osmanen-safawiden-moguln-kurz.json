@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/osmanen-safawiden-moguln-kurz.md",
+  "ton": 3,
+  "ton_grund": "Eine Szene am Anfang und einzelne Figuren wie Ismail mit vierzehn tragen den Text, die drei Abschnitte in der Mitte werden dann erklärender und bleiben es bis zum Schluss.",
+  "ton_zitat": "Die Gelehrten band der Staat eng an sich, mit Rang und Gehalt.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "teils",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "1501 zog der vierzehnjährige Ismail in Täbris ein und erklärte die Zwölferschia zur Staatsreligion, obwohl die meisten Iraner Sunniten waren.",
+    "grund": "Eine konkrete Figur und ein überraschender Widerspruch tragen den Absatz, ohne dass die Fakten verloren gehen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Akbar führte harte Kriege, schaffte aber die Kopfsteuer für Nichtmuslime ab, heiratete Prinzessinnen aus Hindu-Häusern und ließ Gelehrte vieler Religionen disputieren.",
+      "problem": "Ein Absatz reiht fünf Handlungen Akbars mit Komma und Konjunktion aneinander; man muss beim Hören mitzählen, und der Gedanke dahinter (Toleranz bei Härte) geht unter."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Die Osmanen aber bestanden bis 1922 und bauten Steuern und Heer immer wieder um. Die Safawiden fielen 1722, das Mogulreich zerbrach nach 1707, und die britische Ostindien-Kompanie füllte die Lücke.",
+      "problem": "Im Niedergangs-Kapitel stehen drei Reiche mit drei Jahreszahlen in einem Satz; das ist überladen für einen Absatz, der nur eine Aussage tragen sollte."
+    },
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Dynastie zählte, die Steuern mussten fließen",
+      "problem": "„zählte“ im Sinne von „galt etwas“ ist ohne Vorwissen schwer zu lesen, und der Satz hängt ohne Verbindung zwischen zwei Gedanken."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, weil Ismail, Mehmed und Nur Dschahan den Stoff tragen; gebremst wird er durch die dichten Mittelabsätze, die beim Vorlesen am meisten Mühe machen.",
+  "datum": "2026-12-31",
+  "stand": "9e40e7a8b409"
+}

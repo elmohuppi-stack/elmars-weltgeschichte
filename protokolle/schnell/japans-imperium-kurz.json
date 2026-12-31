@@ -1,0 +1,27 @@
+{
+  "datei": "content/epochen/neuzeit/japans-imperium-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit der Szene im Pagodapark trägt, die Mitte wird mit Jahreszahlen und Einordnung erklärender, am Ende kehrt der Text mit der Frage nach den Studenten von 1919 zur Erzählung zurück.",
+  "ton_zitat": "Warum so viel Gewalt? Die Armee erzog mit Schlägen, verachtete Gefangene, versorgte sich im Land und wurde kaum zur Rechenschaft gezogen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Seoul, 1. März 1919. Im Pagodapark verliest ein Student eine Erklärung",
+    "grund": "Der Einstieg zeigt eine konkrete Szene mit Ort, Datum und Handlung und stellt die Frage nach dem Leben in Japans Reich, die der Text am Ende beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wozu das alles? Japans Städte wuchsen, und 1918 hatten teurer Reis und Hunger für Unruhen gesorgt.",
+      "problem": "Rhetorische Fragen mit knappen Antwortsätzen kehren in mehreren Absätzen wieder („Wozu das alles?“, „Warum so viel Gewalt?“, „Die Antwort lautet:“). Das Muster wiederholt sich und wirkt beim Vorlesen wie ein Gliederungsgriff."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Kurzfassung führt mit starken Szenen durch Korea, Mandschukuo und Südostasien zu einer klaren Frage nach Selbstbestimmung, die Wiederholung der Frage-Antwort-Form bremst allerdings etwas.",
+  "datum": "2026-12-31",
+  "stand": "bfde2e7acdd9"
+}

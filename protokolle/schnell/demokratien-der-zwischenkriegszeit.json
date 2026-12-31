@@ -1,0 +1,37 @@
+{
+  "datei": "content/epochen/neuzeit/demokratien-der-zwischenkriegszeit.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Zusammenhängen, die von Szenen getragen wird: Der Einstieg mit König und Präsident und einzelne Stationen wie Mäntsälä, Matteotti oder die Vorsitzenden im Wiener Parlament sind erzählt, der Rest bleibt analytisch und bleibt so bis zum Schluss.",
+  "ton_zitat": "Wer lange gewählt und gestritten hat, weiß, dass man Niederlagen überlebt.",
+  "dichte": "passend",
+  "verstaendlichkeit": "teils",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Der eine öffnet die Tür, der andere schließt sie.",
+    "grund": "Ein knappes Bild, das den Vergleich der beiden Staatsoberhäupter auf den Punkt bringt und zugleich die Leitfrage aufwirft, ohne sie zu beantworten."
+  },
+  "befunde": [
+    {
+      "feld": "verstaendlichkeit",
+      "zitat": "Die Regierung stützte sich auf die rechten Heimwehren und auf den Schutz Mussolinis.",
+      "problem": "Die Heimwehren werden nirgends erklärt; ohne Vorwissen bleibt offen, wer sie sind und warum sie zur Macht gehören. Ähnlich ungeklärt bleiben die Schutzbündler im Februar 1934."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das Argument ist stark, denn es erklärt ein großes Muster",
+      "problem": "Die Formel „Das Argument ist …“ kehrt in fast jedem Kapitel wieder und macht die Abwägungen gleichförmig. Eine oder zwei Stellen weniger würden genügen."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Dass sich auch ein kleines Land wehren konnte, zeigt Belgien.",
+      "problem": "Belgien steht als Abschweifung am Ende des Kapitels über die Tschechoslowakei, ohne dass es dort gehört. In der Einleitung, die die Länder aufzählt, kommt Belgien gar nicht vor."
+    }
+  ],
+  "urteil": "Lesenswert, weil der Vergleich Antworten gibt und Gegenargumente ernsthaft benennt; die Schwächen sind Erklärungslücken und eine Abschweifung, nicht der Ton.",
+  "datum": "2026-12-31",
+  "stand": "5fc7e9606434"
+}

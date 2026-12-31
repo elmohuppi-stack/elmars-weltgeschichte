@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/soldaten/13-irak-afghanistan.md",
+  "ton": 4,
+  "ton_grund": "Die Eröffnung am Karfreitag bei Isa Khel und die Schicksale von Clair, Seibert, Kramer und Riverbend tragen den Text; die Abschnitte über Zahlen und Rechtsfälle werden trockener, der Schluss wird wieder essayistisch.",
+  "ton_zitat": "Zwei deutsche Soldaten, beide haben getötet, und zwei völlig verschiedene Folgen.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Kurz darauf greifen etwa achtzig Aufständische mit Gewehren und Panzerabwehrwaffen an.",
+    "grund": "Ein konkreter Einstieg in eine Szene mit Zeit, Ort und Gefahr; der Leser ist sofort im Gefecht und will wissen, wie es ausgeht."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Erst im November 2024, zwanzig Jahre später, sprach ein Gericht in den USA drei irakischen Männern",
+      "problem": "Der Absatz über Abu Ghraib reiht Jahreszahlen, Summe, Berufung und Verfahren in einer Kette; beim Vorlesen verliert man leicht den Faden, welches Urteil wann gilt."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Das ist die wichtigste Warnung vor einfachen Antworten.",
+      "problem": "Ansagen wie diese und „Das ist etwas anderes als“ häufen sich in den Erklärabschnitten und wirken als Muster, das die eigene Argumentation vorab lobt statt sie zu zeigen."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen, weil die Einstiegsszene und die Geschichten einzelner Soldaten tragen; die Zahlenabschnitte und die Ansagen im Erklärteil bremsen, aber nicht bis zur Unlesbarkeit.",
+  "datum": "2026-12-31",
+  "stand": "f461335a53c6"
+}

@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/habsburg/12-ende.md",
+  "ton": 4,
+  "ton_grund": "Der Text trägt Menschen und Entscheidungen, von Franz Joseph über Karl bis zum Ministerrat; im letzten Drittel kippt er jedoch in Bilanz und Abwägung, und die Essayform bremst die Erzählung.",
+  "ton_zitat": "Entschieden wird im gemeinsamen Ministerrat und im Arbeitszimmer des Kaisers.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Wort fehlt. Von Abdankung steht da nichts.",
+    "grund": "Der Einstieg setzt eine genaue Szene und einen konkreten Befund, der das Ende der Herrschaft in einem Satz fasst und den Rest des Artikels trägt."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Eine Herrschaft, die von wenigen abhängt, ist genau so gut wie diese wenigen an ihrem schlechtesten Tag.",
+      "problem": "Der Schlusssatz eines Abschnitts ist ein Merksatz, und die Abschnittsüberschriften „Ein Punkt für die Krone“ und „Ein Punkt dagegen“ setzen dieselbe Ansage fort. Das Muster wiederholt sich gegen Ende und wirkt wie eine Lehre, die man schon kennt."
+    },
+    {
+      "feld": "dichte",
+      "zitat": "Andrej Kokkonen und Anders Sundell fanden für die Jahre 1000 bis 1800, dass die Erbfolge des ältesten Sohnes die Herrschaft",
+      "problem": "Im Abschnitt „Andere Wege“ drängen sich in wenigen Absätzen sechs Studien mit Autorennamen, Zeiträumen und Befunden. Beim Vorlesen verliert man leicht den Faden, welche Aussage zu wem gehört."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Die Reihe hat unterwegs manche Behauptung aufgestellt, und am Ende bleiben drei Einsichten übrig.",
+      "problem": "Der Abschnitt „Drei Einsichten aus 600 Jahren“ fasst vieles noch einmal zusammen, das die Reihe schon erzählt hat, und danach folgen noch zwei sehr kurze Abschnitte. Das Ende zieht sich dadurch über mehrere Stationen, obwohl der Verzicht in Schönbrunn schon die stärkste Schlusswirkung hat."
+    }
+  ],
+  "urteil": "Lohnt sich: eine starke Erzählung vom Krieg bis zum Verzicht, die im letzten Drittel in Bilanz und Abwägung übergeht und sich dort dichter und trockener liest.",
+  "datum": "2026-12-31",
+  "stand": "927890ff70f7"
+}
