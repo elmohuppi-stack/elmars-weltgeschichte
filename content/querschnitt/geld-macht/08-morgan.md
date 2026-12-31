@@ -23,6 +23,7 @@ related:
   - geld-pfand
   - geld-weltkrieg
   - john-d-rockefeller
+  - jp-morgan
   - usa
 created: "2026-12-31"
 updated: "2026-12-31"
@@ -241,7 +242,7 @@ Um 1900 ging es nicht mehr nur um Bahnen. Morgan wandte sein Verfahren auf die I
 
 Dahinter stand dieselbe Überzeugung wie bei den Schienen. Ein Stahlwerk kostet ein Vermögen, ob es arbeitet oder stillsteht. Sinkt die Nachfrage, unterbieten sich die Werke, um wenigstens einen Teil der Kosten zu decken, und am Ende verdient keines. Ein großer Konzern kann die Produktion drosseln und die Preise halten. Für den Anleger ist das Sicherheit, für den Käufer ein höherer Preis.
 
-Ihr Kapital betrug auf dem Papier 1,4 Milliarden Dollar. Das war weit mehr als doppelt so viel, wie die Bundesregierung im selben Jahr ausgab. Eine Behörde schätzte den Wert der Anlagen später auf nur 682 Millionen. Der Rest war Erwartung, nämlich auf die Gewinne, die ein Unternehmen ohne ernsthafte Gegner erzielen würde. Kritiker nannten solche Aktien »verwässert«. Das Konsortium, das die Papiere unterbrachte, verdiente [rund 57 Millionen Dollar](https://bankingjournal.aba.com/2024/03/banking-and-the-deal-of-the-century/), Morgans Haus davon gut 11 Millionen.
+Ihr Kapital betrug auf dem Papier 1,4 Milliarden Dollar. Das war weit mehr als doppelt so viel, wie die Bundesregierung im selben Jahr ausgab. Eine Behörde schätzte den Wert der Anlagen später auf nur 682 Millionen. Der Rest war Erwartung, nämlich auf die Gewinne, die ein Unternehmen ohne ernsthafte Gegner erzielen würde. Kritiker nannten solche Aktien »verwässert«. Das Konsortium, das die Papiere unterbrachte, verdiente [rund 57 Millionen Dollar](https://www.americanheritage.com/mckinley-era-mega-merger?page=2), Morgans Haus davon gut 11 Millionen.
 
 [Rockefeller](/artikel/john-d-rockefeller/), dessen Ölkonzern schon zwanzig Jahre früher so gewachsen war, tauschte seine Erzgruben gegen Aktien des neuen Riesen.
 
