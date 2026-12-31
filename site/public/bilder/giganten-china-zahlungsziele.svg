@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" role="img" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<title>Zahlungsdauer von Autobauern an Lieferanten, 2023 und 2024</title>
+<style>.bg{fill:#fbfaf7}.t{fill:#1f2328}.s{fill:#555b63}.c{fill:#a8432a}.o{fill:#4b6f8f}@media (prefers-color-scheme: dark){.bg{fill:#17191c}.t{fill:#eceae4}.s{fill:#b4b9c0}.c{fill:#e0765a}.o{fill:#80aacd}}</style>
+<rect class="bg" width="720" height="380"/>
+<text class="t" x="24" y="40" font-size="25" font-weight="700">Wie lange Lieferanten auf ihr Geld warteten</text>
+<text class="s" x="24" y="70" font-size="19">Tage, die Autobauer Rechnungen offen ließen, 2023 und 2024</text>
+<text class="t" x="24" y="122" font-size="19">Leapmotor (China)</text>
+<rect class="c" x="210" y="100" width="382" height="32" rx="3"/>
+<text class="t" x="602" y="122" font-size="19">225 Tage</text>
+<text class="t" x="24" y="176" font-size="19">BYD (China)</text>
+<rect class="c" x="210" y="154" width="264" height="32" rx="3"/>
+<text class="t" x="484" y="176" font-size="19">rund 155 Tage</text>
+<text class="t" x="24" y="230" font-size="19">Tesla (USA)</text>
+<rect class="o" x="210" y="208" width="102" height="32" rx="3"/>
+<text class="t" x="322" y="230" font-size="19">etwa 60 Tage</text>
+<text class="t" x="24" y="284" font-size="19">Toyota (Japan)</text>
+<rect class="o" x="210" y="262" width="70" height="32" rx="3"/>
+<text class="t" x="290" y="284" font-size="19">41 Tage</text>
+<text class="s" x="24" y="338" font-size="18">Seit 2025 gilt eine Zusage von 60 Tagen; Zählweisen sind verschieden.</text>
+<text class="s" x="24" y="364" font-size="18">Quelle: Rhodium Group, Februar 2026</text>
+</svg>

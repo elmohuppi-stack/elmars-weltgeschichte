@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430">
+<title>Jahrespreis einer AIDS-Dreifachtherapie im Februar 2001</title>
+<style>
+.grund{fill:#fff}text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:20px}
+.kopf{font-size:24px;font-weight:700}.klein{font-size:18px;fill:#566068}.wert{font-weight:700}
+.in{fill:#9a3324}.us{fill:#566068}.achse{stroke:#566068;stroke-width:2}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}text{fill:#e4e8ea}.klein{fill:#9aa5ac}.in{fill:#c4604e}.us{fill:#9aa5ac}.achse{stroke:#9aa5ac}}
+</style>
+<rect class="grund" width="720" height="430"/>
+<text class="kopf" x="20" y="38">Eine AIDS-Therapie, Februar 2001</text>
+<text class="klein" x="20" y="66">Preis je Patient und Jahr in Dollar, drei Wirkstoffe kombiniert</text>
+<text x="20" y="110">In den USA</text><rect class="us" x="20" y="122" width="520" height="34"/><text class="wert" x="552" y="146">rund 10.400</text>
+<text x="20" y="196">Cipla-Angebot für Regierungen</text><rect class="in" x="20" y="208" width="30" height="34"/><text class="wert" x="62" y="232">600</text>
+<text x="20" y="282">Cipla-Angebot für Ärzte ohne Grenzen</text><rect class="in" x="20" y="294" width="17.5" height="34"/><text class="wert" x="49.5" y="318">350</text>
+<line class="achse" x1="20" y1="118" x2="20" y2="332"/>
+<text class="klein" x="20" y="374">Angaben: Ärzte ohne Grenzen, 2001.</text>
+<text class="klein" x="20" y="402">Balken maßstäblich.</text>
+</svg>

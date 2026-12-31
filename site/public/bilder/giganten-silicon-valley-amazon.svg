@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="Amazon 2025: Die Cloudsparte AWS brachte 129 von 717 Milliarden Dollar Umsatz, aber 46 von 80 Milliarden Dollar Betriebsgewinn.">
+  <style>
+    .bg { fill: #fbf8f2; }
+    text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: #26221c; font-size: 20px; }
+    .titel { font-size: 26px; font-weight: 700; }
+    .zeile { font-size: 22px; font-weight: 600; }
+    .aws { fill: #b4532a; }
+    .rest { fill: #d9d0c0; }
+    .hell { fill: #ffffff; font-weight: 700; }
+    .leise { fill: #6b6357; font-size: 18px; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #1d1b18; }
+      text { fill: #eee8dc; }
+      .aws { fill: #e08a5c; }
+      .rest { fill: #48423a; }
+      .hell { fill: #1d1b18; }
+      .leise { fill: #b3aa9a; }
+    }
+  </style>
+  <rect class="bg" width="720" height="420"/>
+  <text class="titel" x="30" y="46">Womit Amazon 2025 sein Geld verdiente</text>
+  <rect class="aws" x="30" y="70" width="22" height="22" rx="3"/>
+  <text x="62" y="88">Cloudsparte AWS</text>
+  <rect class="rest" x="270" y="70" width="22" height="22" rx="3"/>
+  <text x="302" y="88">übriger Konzern</text>
+
+  <text class="zeile" x="30" y="140">Umsatz: 717 Milliarden Dollar</text>
+  <rect class="rest" x="30" y="156" width="660" height="70" rx="4"/>
+  <rect class="aws" x="30" y="156" width="119" height="70" rx="4"/>
+  <text class="hell" x="89" y="199" text-anchor="middle">129</text>
+  <text x="420" y="199" text-anchor="middle">588</text>
+  <text class="leise" x="30" y="252">AWS: weniger als ein Fünftel</text>
+
+  <text class="zeile" x="30" y="300">Betriebsgewinn: 80 Milliarden Dollar</text>
+  <rect class="rest" x="30" y="316" width="660" height="70" rx="4"/>
+  <rect class="aws" x="30" y="316" width="380" height="70" rx="4"/>
+  <text class="hell" x="220" y="359" text-anchor="middle">46</text>
+  <text x="550" y="359" text-anchor="middle">34</text>
+  <text class="leise" x="30" y="408">AWS: mehr als die Hälfte</text>
+</svg>

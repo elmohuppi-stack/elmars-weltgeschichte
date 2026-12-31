@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500">
+<title>Wagniskapital 2025 in der EU und den USA nach Phasen</title>
+<style>
+.grund{fill:#fff}text{font-family:"Archivo Variable",Archivo,"Helvetica Neue",Arial,sans-serif;fill:#1a2024;font-size:20px}
+.kopf{font-size:24px;font-weight:700}.klein{font-size:18px;fill:#566068}.wert{font-weight:700}
+.eu{fill:#9a3324}.us{fill:#566068}.achse{stroke:#566068;stroke-width:2}
+@media (prefers-color-scheme:dark){.grund{fill:#13171a}text{fill:#e4e8ea}.klein{fill:#9aa5ac}.eu{fill:#c4604e}.us{fill:#9aa5ac}.achse{stroke:#9aa5ac}}
+</style>
+<rect class="grund" width="720" height="500"/>
+<text class="kopf" x="20" y="38">Wagniskapital 2025, in Milliarden Dollar</text>
+<text class="wert" x="20" y="90">Erste Phase junger Firmen</text>
+<text x="20" y="135">EU</text><rect class="eu" x="110" y="108" width="13.0" height="38"/><text x="135.0" y="135">rund 3</text>
+<text x="20" y="187">USA</text><rect class="us" x="110" y="160" width="13.0" height="38"/><text x="135.0" y="187">rund 3</text>
+<line class="achse" x1="110" y1="100" x2="110" y2="206"/>
+<text class="wert" x="20" y="268">Spätere Phasen, rasches Wachstum</text>
+<text x="20" y="313">EU</text><rect class="eu" x="110" y="286" width="121.7" height="38"/><text x="243.7" y="313">28</text>
+<text x="20" y="365">USA</text><rect class="us" x="110" y="338" width="500.0" height="38"/><text x="622.0" y="365">115</text>
+<line class="achse" x1="110" y1="278" x2="110" y2="384"/>
+<text class="klein" x="20" y="446">Zahlen: Fendel und Herget, Intereconomics, 2026.</text>
+<text class="klein" x="20" y="474">Balken maßstäblich, Werte gerundet.</text>
+</svg>

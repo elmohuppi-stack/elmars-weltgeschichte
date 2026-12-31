@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 886" width="720" height="886" font-family="system-ui, -apple-system, Segoe UI, sans-serif" role="img" aria-label="Schema: Fünf Engstellen der Chip-Lieferkette, wer sie besetzt und wer über sie bestimmt">
+<style>.bg{fill:#fbf7ee}.k{fill:#ffffff;stroke:#b9a98a}.t{fill:#2a241b}.s{fill:#5d5344}.a{fill:#8a3b1c}@media (prefers-color-scheme:dark){.bg{fill:#1c1a17}.k{fill:#27241f;stroke:#6d6251}.t{fill:#f0e9da}.s{fill:#c3b9a5}.a{fill:#f0a076}}</style>
+<rect class="bg" width="720" height="886"/>
+<text class="t" x="24" y="42" font-size="28" font-weight="700">Wer kann wem etwas verweigern?</text>
+<text class="s" x="24" y="72" font-size="19">Fünf Engstellen rund um den Chip, Stand Ende 2026</text>
+<rect class="k" x="16" y="96" width="688" height="138" rx="10"/>
+<text class="t" x="32" y="128" font-size="23" font-weight="700">Belichtungsmaschinen</text>
+<text class="s" x="32" y="154" font-size="18">ASML, Niederlande</text>
+<text class="a" x="32" y="184" font-size="20" font-weight="600">einziger Anbieter von EUV-Maschinen</text>
+<text class="t" x="32" y="209" font-size="18">Die Niederlande erteilen Lizenzen, die USA drängen auf Strenge.</text>
+<rect class="k" x="16" y="246" width="688" height="138" rx="10"/>
+<text class="t" x="32" y="278" font-size="23" font-weight="700">Feinste Chips</text>
+<text class="s" x="32" y="304" font-size="18">TSMC, Taiwan</text>
+<text class="a" x="32" y="334" font-size="20" font-weight="600">rund 3/4 der Auftragsfertigung*</text>
+<text class="t" x="32" y="359" font-size="18">US-Recht erfasst auch Chips, die mit US-Technik entstehen.</text>
+<rect class="k" x="16" y="396" width="688" height="138" rx="10"/>
+<text class="t" x="32" y="428" font-size="23" font-weight="700">Speicherchips</text>
+<text class="s" x="32" y="454" font-size="18">Samsung und SK Hynix, Südkorea</text>
+<text class="a" x="32" y="484" font-size="20" font-weight="600">rund 2/3 beim Arbeitsspeicher</text>
+<text class="t" x="32" y="509" font-size="18">Für ihre Werke in China brauchen sie US-Genehmigungen.</text>
+<rect class="k" x="16" y="546" width="688" height="138" rx="10"/>
+<text class="t" x="32" y="578" font-size="23" font-weight="700">Siliziumscheiben</text>
+<text class="s" x="32" y="604" font-size="18">Shin-Etsu, Sumco und andere, Japan</text>
+<text class="a" x="32" y="634" font-size="20" font-weight="600">gut die Hälfte</text>
+<text class="t" x="32" y="659" font-size="18">Japan bremste 2019 drei andere Chipstoffe nach Südkorea.</text>
+<rect class="k" x="16" y="696" width="688" height="138" rx="10"/>
+<text class="t" x="32" y="728" font-size="23" font-weight="700">Seltene Erden</text>
+<text class="s" x="32" y="754" font-size="18">China</text>
+<text class="a" x="32" y="784" font-size="20" font-weight="600">sieben Metalle nur mit Lizenz</text>
+<text class="t" x="32" y="809" font-size="18">Peking entscheidet über die Ausfuhr (seit April 2025).</text>
+<text class="s" x="24" y="868" font-size="18">* Schätzung von TrendForce, 3. Quartal 2026. Anteile gerundet.</text>
+</svg>

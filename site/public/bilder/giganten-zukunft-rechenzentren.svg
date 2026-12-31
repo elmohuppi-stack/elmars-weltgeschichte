@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<title>Stromverbrauch der Rechenzentren weltweit, 2025 und Prognose für 2030</title>
+<style>.bg{fill:#fbfaf7}.t{fill:#1f2328}.s{fill:#555b63}.c{fill:#a8432a}.p{fill:none;stroke:#a8432a;stroke-width:2.5;stroke-dasharray:7 5}@media (prefers-color-scheme: dark){.bg{fill:#17191c}.t{fill:#eceae4}.s{fill:#b4b9c0}.c{fill:#e0765a}.p{stroke:#e0765a}}</style>
+<rect class="bg" width="720" height="300"/>
+<text class="t" x="24" y="40" font-size="25" font-weight="700">Strom für Rechenzentren</text>
+<text class="s" x="24" y="70" font-size="19">Verbrauch weltweit in Terawattstunden pro Jahr</text>
+<text class="t" x="24" y="128" font-size="19">2025</text>
+<rect class="c" x="170" y="102" width="230" height="40" rx="3"/>
+<text class="t" x="412" y="128" font-size="19">485</text>
+<text class="t" x="24" y="190" font-size="19">2030</text>
+<text class="s" x="24" y="212" font-size="18">Prognose</text>
+<rect class="p" x="171" y="165" width="449" height="38" rx="3"/>
+<text class="t" x="634" y="190" font-size="19">rund 950</text>
+<text class="s" x="24" y="252" font-size="18">950 wären rund drei Prozent des Stroms der Welt.</text>
+<text class="s" x="24" y="280" font-size="18">Quelle: Internationale Energieagentur, 2026</text>
+</svg>

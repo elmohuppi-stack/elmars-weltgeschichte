@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20">
+<style>.bg{fill:#fbf8f1}text{fill:#2b2620}.h{font-weight:700;font-size:24px}.s{fill:#655c50;font-size:18px}.a{fill:#8d8577}.c{fill:#b5432f}@media (prefers-color-scheme:dark){.bg{fill:#1d1b18}text{fill:#ece6da}.s{fill:#b9b0a1}.a{fill:#8f877a}.c{fill:#e0705a}}</style>
+<rect class="bg" width="720" height="480"/>
+<text class="h" x="24" y="40">Wo die Industrie der Welt arbeitet</text>
+<text class="s" x="24" y="68">Anteil an der Wertschöpfung der Industrie weltweit</text>
+<text class="h" x="24" y="112">2000</text>
+<text x="158" y="151" text-anchor="end">USA</text><rect class="a" x="170" y="126" width="400" height="36" rx="3"/><text x="580" y="151">rund 25 %</text>
+<text x="158" y="197" text-anchor="end">Japan</text><rect class="a" x="170" y="172" width="176" height="36" rx="3"/><text x="356" y="197">11 %</text>
+<text x="158" y="243" text-anchor="end">Deutschland</text><rect class="a" x="170" y="218" width="128" height="36" rx="3"/><text x="308" y="243">8 %</text>
+<text x="158" y="289" text-anchor="end">China</text><rect class="c" x="170" y="264" width="96" height="36" rx="3"/><text x="276" y="289">6 %</text>
+<text class="h" x="24" y="344">2024</text>
+<text x="158" y="383" text-anchor="end">China</text><rect class="c" x="170" y="358" width="448" height="36" rx="3"/><text x="628" y="383">28 %</text>
+<text class="s" x="24" y="428">2024 mehr als USA, Deutschland und Japan zusammen.</text>
+<text class="s" x="24" y="458">Daten: UNIDO, zusammengefasst von der WKO (2026)</text>
+</svg>

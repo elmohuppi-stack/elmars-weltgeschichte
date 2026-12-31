@@ -665,6 +665,28 @@ export const UMBRUECHE: Reihe[] = [
     ],
     wirkung: ['industrielle-revolution', 'transistor-und-chip', 'china-wirtschaft'],
   },
+  {
+    slug: 'die-neuen-industriegiganten', titel: 'Die neuen Industriegiganten', leittitel: 'Wirtschaftliche Macht seit 2000',
+    zeit: '2000 – heute', von: 2000, bild: '/bilder/macht-chip-und-werkbank-fabrik-shenzhen.jpg',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wo sind seit 2000 neue Riesen entstanden, wer hat sie finanziert, was tat der Staat, und wird daraus politische Macht? Sieben Teile über die USA, China, Europa, Indien und die Engpässe dazwischen.',
+    gruppen: [
+      { titel: 'Die Karte', teile: [
+        { topic: 'giganten-landkarte', titel: 'Die neue Landkarte', zeit: '2000 – heute', text: 'Wo die Riesen sitzen, und womit man misst.' },
+      ] },
+      { titel: 'Die Machtzentren', teile: [
+        { topic: 'giganten-silicon-valley', titel: 'Silicon Valley', zeit: '1950 – heute', text: 'Wie aus Firmen eine Infrastruktur wurde.' },
+        { topic: 'giganten-china', titel: 'Die Werkbank wird Weltmacht', zeit: '2001 – heute', text: 'Lieferketten, Batterien, Plattformen und ihre Grenze.' },
+        { topic: 'giganten-schluesselstellen', titel: 'Die unsichtbaren Herrscher', zeit: '1980 – heute', text: 'Wer kann wem etwas verweigern?' },
+        { topic: 'giganten-europa', titel: 'Europas verpasste Revolution?', zeit: '2000 – heute', text: 'Fehlen die Firmen, oder nur die neuen Riesen?' },
+        { topic: 'giganten-indien', titel: 'Wandert die Werkbank?', zeit: '1991 – heute', text: 'Indien und die nächste Verschiebung.' },
+      ] },
+      { titel: 'Der Ausblick', teile: [
+        { topic: 'giganten-zukunft', titel: 'Wer beherrscht die Zukunft?', zeit: 'heute', text: 'Vier Antworten, keine Vorhersage.' },
+      ] },
+    ],
+    wirkung: ['macht-chip-und-werkbank', 'transistor-und-chip', 'china-wirtschaft'],
+  },
 ];
 
 /** Denken & Deuten: Fragen an die Geschichte und an das, was wir aus ihr schließen. */
