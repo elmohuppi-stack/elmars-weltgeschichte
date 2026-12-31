@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 490" width="720" height="490" role="img">
+<style>.bg{fill:#faf7f0}.r{fill:#efe8d8}.p{fill:#dfe9d6}.n{fill:#f0ded8}text{font-family:Georgia,serif;fill:#26221c}.t{font-size:28px;font-weight:bold}.k{font-size:21px;font-weight:bold}.v{font-size:21px}
+@media (prefers-color-scheme:dark){.bg{fill:#1d1b17}.r{fill:#2d2921}.p{fill:#27331f}.n{fill:#3a2621}text{fill:#ece6da}}</style>
+<rect class="bg" width="720" height="490"/>
+<text class="t" x="16" y="48">Machtbilanz um 1850</text>
+<rect class="r" x="16" y="78" width="688" height="50" rx="8"/>
+<text class="k" x="30" y="109">Energie</text>
+<text class="v" x="196" y="109">Kohle in nie gekannter Menge</text>
+<rect class="r" x="16" y="136" width="688" height="50" rx="8"/>
+<text class="k" x="30" y="167">Erzeugung</text>
+<text class="v" x="196" y="167">Führend bei Baumwolle, Eisen und Maschinen</text>
+<rect class="r" x="16" y="194" width="688" height="50" rx="8"/>
+<text class="k" x="30" y="225">Staatsgeld</text>
+<text class="v" x="196" y="225">Billiger Kredit und verlässliche Steuern</text>
+<rect class="r" x="16" y="252" width="688" height="78" rx="8"/>
+<text class="k" x="30" y="283">Wissen</text>
+<text class="v" x="196" y="283">Ingenieure und Mechaniker mit Vorsprung, wenig</text>
+<text class="v" x="196" y="311">staatliche Ausbildung</text>
+<rect class="p" x="16" y="338" width="688" height="78" rx="8"/>
+<text class="k" x="30" y="369">Möglich</text>
+<text class="v" x="196" y="369">Die Meere beherrschen, ferne Küsten zwingen,</text>
+<text class="v" x="196" y="397">die Welt mit Waren und Kredit binden</text>
+<rect class="n" x="16" y="424" width="688" height="50" rx="8"/>
+<text class="k" x="30" y="455">Nicht möglich</text>
+<text class="v" x="196" y="455">Eine Landmacht in Europa allein niederringen</text>
+</svg>

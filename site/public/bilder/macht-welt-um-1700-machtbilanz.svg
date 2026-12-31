@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 544" width="720" height="544" role="img">
+<style>.bg{fill:#faf7f0}.r{fill:#efe8d8}.p{fill:#dfe9d6}.n{fill:#f0ded8}text{font-family:Georgia,serif;fill:#26221c}.t{font-size:28px;font-weight:bold}.k{font-size:21px;font-weight:bold}.v{font-size:21px}
+@media (prefers-color-scheme:dark){.bg{fill:#1d1b17}.r{fill:#2d2921}.p{fill:#27331f}.n{fill:#3a2621}text{fill:#ece6da}}</style>
+<rect class="bg" width="720" height="544"/>
+<text class="t" x="16" y="48">Machtbilanz um 1700</text>
+<rect class="r" x="16" y="78" width="688" height="78" rx="8"/>
+<text class="k" x="30" y="109">Energie</text>
+<text class="v" x="196" y="109">Überall vor allem Holz, Muskeln und Ernten, in</text>
+<text class="v" x="196" y="137">England schon viel Kohle</text>
+<rect class="r" x="16" y="164" width="688" height="78" rx="8"/>
+<text class="k" x="30" y="195">Erzeugung</text>
+<text class="v" x="196" y="195">In Asien die größten Mengen, je Kopf führt</text>
+<text class="v" x="196" y="223">Nordwesteuropa</text>
+<rect class="r" x="16" y="250" width="688" height="106" rx="8"/>
+<text class="k" x="30" y="281">Staatsgeld</text>
+<text class="v" x="196" y="281">In Asien aus dem Boden, in England und den</text>
+<text class="v" x="196" y="309">Niederlanden zusätzlich aus Verbrauchssteuern</text>
+<text class="v" x="196" y="337">und Kredit</text>
+<rect class="r" x="16" y="364" width="688" height="78" rx="8"/>
+<text class="k" x="30" y="395">Wissen</text>
+<text class="v" x="196" y="395">Hoch in vielen Gegenden, in Europa zunehmend</text>
+<text class="v" x="196" y="423">gedruckt und ausgetauscht</text>
+<rect class="p" x="16" y="450" width="688" height="78" rx="8"/>
+<text class="k" x="30" y="481">Möglich</text>
+<text class="v" x="196" y="481">Große Landreiche halten, und für kleine</text>
+<text class="v" x="196" y="509">Seemächte, den Fernhandel beherrschen</text>
+</svg>

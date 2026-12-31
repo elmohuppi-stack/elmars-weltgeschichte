@@ -634,6 +634,35 @@ export const UMBRUECHE: Reihe[] = [
     ],
     wirkung: ['geschichte-des-geldes', 'england-geld-krieg', 'handel-und-macht'],
   },
+  {
+    slug: 'woraus-macht-gemacht-ist', titel: 'Woraus Macht gemacht ist', leittitel: 'Wirtschaft, Technik und Weltmacht seit 1700',
+    zeit: '1700 – 2000', von: 1700, bild: '/bilder/macht-kontinent-fliessband-1913.jpg',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wann macht Wirtschaftskraft ein Land mächtig, und wann nicht? Zwölf Teile über Britannien, Deutschland und die USA, mit Seitenblicken nach Asien und Russland.',
+    gruppen: [
+      { titel: 'Der Vorsprung', teile: [
+        { topic: 'macht-welt-um-1700', titel: 'Reich, aber nicht mächtig?', zeit: 'um 1700', text: 'China, Indien, die Niederlande und England im Vergleich.' },
+        { topic: 'macht-kohle-und-kredit', titel: 'Kohle, Kredit, Kanonenboote', zeit: '1763 – 1870', text: 'Was Britannien mit seinem Vorsprung konnte, und was nicht.' },
+        { topic: 'macht-aufholen', titel: 'Wie man aufholt', zeit: '1789 – 1870', text: 'Abschauen, abwerben, abschotten: wem das Nachbauen gelang.' },
+      ] },
+      { titel: 'Die Herausforderer', teile: [
+        { topic: 'macht-deutschlands-labor', titel: 'Farbe aus Teer', zeit: '1865 – 1914', text: 'Wie Deutschland eine Industrie aus dem Labor baute.' },
+        { topic: 'macht-kontinent-als-fabrik', titel: 'Ein Kontinent als Fabrik', zeit: '1865 – 1917', text: 'Warum die größte Industrie so spät Weltpolitik machte.' },
+        { topic: 'macht-britanniens-abstieg', titel: 'Überholt, und trotzdem vorn?', zeit: '1870 – 1914', text: 'Britanniens Abstieg und die Frage, ob es an den Fabriken lag.' },
+      ] },
+      { titel: 'Die Probe', teile: [
+        { topic: 'macht-erster-weltkrieg', titel: 'Brot aus der Luft, Geld aus New York', zeit: '1914 – 1919', text: 'Was den Ersten Weltkrieg entschied.' },
+        { topic: 'macht-vier-auswege', titel: 'Vier Auswege aus der Krise', zeit: '1929 – 1939', text: 'New Deal, Gold, Aufrüstung und Fünfjahresplan.' },
+        { topic: 'macht-rechnung-des-krieges', titel: 'Die Rechnung des Krieges', zeit: '1939 – 1945', text: 'Warum die ärmere Sowjetunion mehr Waffen baute als Deutschland.' },
+      ] },
+      { titel: 'Die neue Ordnung', teile: [
+        { topic: 'macht-regeln-schreiben', titel: 'Wer die Regeln schreibt', zeit: '1944 – 1975', text: 'Dollar, Öl und Marshallplan.' },
+        { topic: 'macht-wunder-und-plan', titel: 'Wunder und Plan', zeit: '1948 – 1991', text: 'Reich ohne Armee, gerüstet ohne Wohlstand.' },
+        { topic: 'macht-chip-und-werkbank', titel: 'Der Chip und die Werkbank', zeit: '1956 – 2000', text: 'Zieht die Macht den Fabriken nach? Mit Bilanz der Reihe.' },
+      ] },
+    ],
+    wirkung: ['industrielle-revolution', 'transistor-und-chip', 'china-wirtschaft'],
+  },
 ];
 
 /** Denken & Deuten: Fragen an die Geschichte und an das, was wir aus ihr schließen. */

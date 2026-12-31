@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 574" width="720" height="574" role="img">
+<style>.bg{fill:#faf7f0}.r{fill:#efe8d8}.p{fill:#dfe9d6}.n{fill:#f0ded8}text{font-family:Georgia,serif;fill:#26221c}.t{font-size:28px;font-weight:bold}.k{font-size:21px;font-weight:bold}.v{font-size:21px}
+@media (prefers-color-scheme:dark){.bg{fill:#1d1b17}.r{fill:#2d2921}.p{fill:#27331f}.n{fill:#3a2621}text{fill:#ece6da}}</style>
+<rect class="bg" width="720" height="574"/>
+<text class="t" x="16" y="48">Machtbilanz um 1975</text>
+<rect class="r" x="16" y="78" width="688" height="78" rx="8"/>
+<text class="k" x="30" y="109">Energie</text>
+<text class="v" x="196" y="109">Öl, zunehmend eingeführt und jetzt auch ein</text>
+<text class="v" x="196" y="137">Druckmittel der Förderländer</text>
+<rect class="r" x="16" y="164" width="688" height="78" rx="8"/>
+<text class="k" x="30" y="195">Erzeugung</text>
+<text class="v" x="196" y="195">Weiter groß, aber der Anteil der USA sank,</text>
+<text class="v" x="196" y="223">weil andere wuchsen</text>
+<rect class="r" x="16" y="250" width="688" height="50" rx="8"/>
+<text class="k" x="30" y="281">Staatsgeld</text>
+<text class="v" x="196" y="281">Die Währung, die alle halten</text>
+<rect class="r" x="16" y="308" width="688" height="78" rx="8"/>
+<text class="k" x="30" y="339">Wissen</text>
+<text class="v" x="196" y="339">Führende Universitäten und staatlich bezahlte</text>
+<text class="v" x="196" y="367">Forschung</text>
+<rect class="p" x="16" y="394" width="688" height="78" rx="8"/>
+<text class="k" x="30" y="425">Möglich</text>
+<text class="v" x="196" y="425">Die Regeln für die halbe Welt setzen und sie</text>
+<text class="v" x="196" y="453">ändern</text>
+<rect class="n" x="16" y="480" width="688" height="78" rx="8"/>
+<text class="k" x="30" y="511">Nicht möglich</text>
+<text class="v" x="196" y="511">Jedes Land militärisch zwingen und dauerhaft</text>
+<text class="v" x="196" y="539">das Gold halten</text>
+</svg>

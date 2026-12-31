@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 630" width="720" height="630" role="img">
+<style>.bg{fill:#faf7f0}.r{fill:#efe8d8}.p{fill:#dfe9d6}.n{fill:#f0ded8}text{font-family:Georgia,serif;fill:#26221c}.t{font-size:28px;font-weight:bold}.k{font-size:21px;font-weight:bold}.v{font-size:21px}
+@media (prefers-color-scheme:dark){.bg{fill:#1d1b17}.r{fill:#2d2921}.p{fill:#27331f}.n{fill:#3a2621}text{fill:#ece6da}}</style>
+<rect class="bg" width="720" height="630"/>
+<text class="t" x="16" y="48">Machtbilanz 1918</text>
+<rect class="r" x="16" y="78" width="688" height="106" rx="8"/>
+<text class="k" x="30" y="109">Energie</text>
+<text class="v" x="196" y="109">Kohle trug die Kriegswirtschaft, Öl für</text>
+<text class="v" x="196" y="137">Schiffe, Lastwagen und Flugzeuge wurde</text>
+<text class="v" x="196" y="165">erstmals zur Frage</text>
+<rect class="r" x="16" y="192" width="688" height="106" rx="8"/>
+<text class="k" x="30" y="223">Erzeugung</text>
+<text class="v" x="196" y="223">Massenfertigung von Munition, mit Vorteil für</text>
+<text class="v" x="196" y="251">den, der Rohstoffe und Arbeiter heranschaffen</text>
+<text class="v" x="196" y="279">konnte</text>
+<rect class="r" x="16" y="306" width="688" height="78" rx="8"/>
+<text class="k" x="30" y="337">Staatsgeld</text>
+<text class="v" x="196" y="337">Anleihen, Notenpresse, Steuern und</text>
+<text class="v" x="196" y="365">amerikanischer Kredit</text>
+<rect class="r" x="16" y="392" width="688" height="50" rx="8"/>
+<text class="k" x="30" y="423">Wissen</text>
+<text class="v" x="196" y="423">Chemie wurde zum Kriegsmittel</text>
+<rect class="p" x="16" y="450" width="688" height="50" rx="8"/>
+<text class="k" x="30" y="481">Möglich</text>
+<text class="v" x="196" y="481">Über vier Jahre Millionenheere zu unterhalten</text>
+<rect class="n" x="16" y="508" width="688" height="106" rx="8"/>
+<text class="k" x="30" y="539">Nicht möglich</text>
+<text class="v" x="196" y="539">Ohne Zugang zu fremden Märkten und ohne</text>
+<text class="v" x="196" y="567">ernährte Bevölkerung beliebig lange</text>
+<text class="v" x="196" y="595">durchzuhalten</text>
+</svg>
