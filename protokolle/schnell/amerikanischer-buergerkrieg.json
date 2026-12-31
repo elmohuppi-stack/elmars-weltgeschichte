@@ -1,37 +1,37 @@
 {
   "datei": "content/epochen/neuzeit/amerikanischer-buergerkrieg.md",
   "ton": 3,
-  "ton_grund": "Sachlich räsonierender Essay mit Erzählung nur am Rand (Einstieg, Lincoln-Wahl, Fort Sumter); der Ton bleibt von Anfang bis Ende gleich.",
-  "ton_zitat": "Die Sklaverei war nicht die moralische Verkleidung eines eigentlich ganz anderen Krieges.",
-  "dichte": "passend",
+  "ton_grund": "Durchgehend ein erklärender Essay mit klaren Zusammenhängen und wenigen Szenen; Spannung entsteht nur in den Gedankenspielen, die Kriegsjahre bleiben knapp.",
+  "ton_zitat": "Der Krieg war nicht einfach ein Aufeinandertreffen zweier Armeen.",
+  "dichte": "duenn",
   "verstaendlichkeit": "gut",
   "stil": "teils",
   "inhalt": "gut",
   "deutung": "gut",
   "aufbau": "teils",
-  "form": "teils",
+  "form": "gut",
   "staerke": {
-    "zitat": "Die Sezession war keine spontane Reaktion auf einen einzelnen politischen Beschluss.",
-    "grund": "Die Ursachen werden mit Austrittserklärungen und der Konföderationsverfassung belegt; sichere Aussagen und Deutung bleiben getrennt."
+    "zitat": "Die Vorstellung, die Sklaverei sei lediglich ein Vorwand für eine allgemeine Unabhängigkeitsbewegung gewesen, lässt sich mit diesem Dokument nur schwer vereinbaren.",
+    "grund": "Die Verfassung der Konföderation dient als Primärquelle, um die Frage zu entscheiden, ob die Sklaverei nur Vorwand war."
   },
   "befunde": [
     {
-      "feld": "form",
-      "zitat": "Die Unionsblockade erschwerte dem Süden zusätzlich den Zugang zu Waffen und anderen wichtigen Gütern. Office of the Historian+1",
-      "problem": "Ein Rest aus einer Quellenangabe mitten im Fließtext, ohne Quelle davor. Das stört den Lesefluss und sieht nach ungeprüfter KI-Ausgabe aus; der Hinweis gehört als Verweis in die Quellen oder gestrichen."
-    },
-    {
-      "feld": "aufbau",
-      "zitat": "Das Gegenbild der Geschichte: Was wäre geschehen, wenn der Süden gewonnen hätte?",
-      "problem": "Die Gedankenspiele (Gegenbild, Erster und Zweiter Weltkrieg, Nachkriegsordnung) nehmen gut die Hälfte des Textes ein, bevor die Folgen des Sieges folgen. Der Faden zur Geschichte von 1865 reißt dabei lange ab, und die Schlussbetrachtung wiederholt viel davon."
+      "feld": "dichte",
+      "zitat": "Eine weitere Frage wäre gewesen, ob sie den wirtschaftlichen Übergang zu einem System freier Lohnarbeit selbstständig hätte bewältigen können",
+      "problem": "Die Gedankenspiele kreisen in Konjunktiven und Wörtern wie möglicherweise, wahrscheinlich und denkbar, ohne neue Fakten zu bringen. Dadurch wird der Hauptteil des Artikels zäh und die Leserin verliert den Faden."
     },
     {
       "feld": "stil",
       "zitat": "An dieser Stelle wird die Geschichte besonders interessant.",
-      "problem": "Ansage statt Inhalt. Mit „besonders aufschlussreich“, „besonders interessant“ und „spannendste Frage überhaupt“ kündigt der Text Stellen an, statt sie wirken zu lassen. Die Wirkung: Der Leser wird aufgefordert, Interesse zu haben, statt es zu bekommen."
+      "problem": "Solche Ansagen wiederholen sich über den Text (Hier wird das Gedankenexperiment besonders interessant, Nun kommen wir zu einer der spannendsten Fragen überhaupt). Sie kündigen Spannung an, statt sie zu erzeugen."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Der Sieg des Nordens führte zur Abschaffung der Sklaverei und zur dauerhaften Erhaltung der Union.",
+      "problem": "Die Schlussbetrachtung wiederholt Argumente aus den Kapiteln Die Folgen des Sieges und Der Preis des Krieges, und die Kriegsjahre 1862 bis 1865 sind im Verhältnis zum Gedankenspiel sehr knapp geraten."
     }
   ],
-  "urteil": "Lohnt sich das Lesen: ja, die Ursachen des Krieges sind klar und gut belegt; die langen Gedankenspiele im Mittelteil ziehen den Text in die Länge und sind das eigentliche Problem.",
-  "datum": "2026-12-28",
-  "stand": "fb3757c5a5db"
+  "urteil": "Ein gut lesbarer und sachlich begründeter Essay, dessen Wert in den Ursachenkapiteln liegt, während die langen Gedankenspiele in ihrer Wiederholung und ihrem Hedging an Kraft verlieren.",
+  "datum": "2026-12-31",
+  "stand": "81dc7087a255"
 }

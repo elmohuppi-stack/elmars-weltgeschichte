@@ -12,7 +12,7 @@ von: 200
 bis: 800
 region: ["Europa", "Afrika", "Asien"]
 related: ["rom"]
-updated: 2026-12-26
+updated: 2026-12-31
 erschienen: 2026-12-25T12:36:35+01:00
 zeit: "Vom Römischen Reich zum mittelalterlichen Europa, ca. 200–800"
 fragen:
@@ -114,7 +114,7 @@ Besonders bemerkenswert ist, dass das Reich zeitweise tatsächlich auseinanderzu
 
 ### Die Reformen von Diokletian
 
-Mit Diokletian begann 284 eine umfassende Neuorganisation. Er erkannte, dass ein einzelner Kaiser ein so gewaltiges Reich kaum noch wirksam regieren konnte. Deshalb führte er die Tetrarchie ein: eine Herrschaft von vier Kaisern, zwei ranghöheren Augusti und zwei nachgeordneten Caesares. Das System sollte die Regierungsfähigkeit verbessern, die Nachfolge ordnen und die militärische Reaktion auf Bedrohungen beschleunigen. Weitere Reformen betrafen. Große Provinzen wurden in kleinere zerlegt, die Verwaltung straffer zentralisiert, das Heer neu geordnet und vergrößert. Die Steuern wurden planmäßiger erhoben, und manche Berufe wurden an ihre Pflichten gebunden.
+Mit Diokletian begann 284 eine umfassende Neuorganisation. Er erkannte, dass ein einzelner Kaiser ein so gewaltiges Reich kaum noch wirksam regieren konnte. Deshalb führte er die Tetrarchie ein: eine Herrschaft von vier Kaisern, zwei ranghöheren Augusti und zwei nachgeordneten Caesares. Das System sollte die Regierungsfähigkeit verbessern, die Nachfolge ordnen und die militärische Reaktion auf Bedrohungen beschleunigen. Weitere Reformen kamen hinzu. Große Provinzen wurden in kleinere zerlegt, die Verwaltung straffer zentralisiert, das Heer neu geordnet und vergrößert. Die Steuern wurden planmäßiger erhoben, und manche Berufe wurden an ihre Pflichten gebunden.
 
 Das Reich wurde dadurch wieder handlungsfähig. Allerdings hatte die Stabilisierung ihren Preis. Die Verwaltung wurde größer und teurer. Die Steuerlast nahm zu. Die Gesellschaft wurde stärker reguliert. Die militärischen und bürokratischen Anforderungen an die Bevölkerung stiegen. Es entstand ein spätantiker Staat, der wesentlich zentralisierter und durchorganisierter war als das frühere Kaiserreich.
 
@@ -208,7 +208,7 @@ Ein Händler musste neue Risiken kalkulieren. Eine Reise, die früher durch röm
 
 ## Die Städte: Vom Zentrum des römischen Lebens zum regionalen Machtort
 
-Die römische Stadt war viel mehr als eine Ansammlung von Häusern. Sie war ein politisches und wirtschaftliches Organisationszentrum. Hier saßen die lokalen Verwaltungsorgane. Hier fanden Märkte statt. Hier wurden öffentliche Gebäude errichtet, Gerichte abgehalten, Steuern organisiert und religiöse Feste gefeiert. Eine typische römische Stadt verfügte über. Dazu gehörten ein Forum als Mitte des öffentlichen Lebens, Thermen, Theater und Amphitheater, Wasserleitungen und Brunnen, gepflasterte Straßen und Plätze, Werkstätten, Märkte und Speicher, Tempel und später große Kirchen.
+Die römische Stadt war viel mehr als eine Ansammlung von Häusern. Sie war ein politisches und wirtschaftliches Organisationszentrum. Hier saßen die lokalen Verwaltungsorgane. Hier fanden Märkte statt. Hier wurden öffentliche Gebäude errichtet, Gerichte abgehalten, Steuern organisiert und religiöse Feste gefeiert. Zu einer typischen römischen Stadt gehörten ein Forum als Mitte des öffentlichen Lebens, Thermen, Theater und Amphitheater, Wasserleitungen und Brunnen, gepflasterte Straßen und Plätze, Werkstätten, Märkte und Speicher, Tempel und später große Kirchen.
 
 Diese Infrastruktur war nicht allein durch den Wohlstand einzelner Bürger möglich. Sie beruhte auf einer funktionierenden politischen und wirtschaftlichen Ordnung. Wenn diese Ordnung verschwand, gerieten die Städte unter Druck.
 
@@ -240,7 +240,7 @@ Der Handel profitierte von gemeinsamen Standards, einer weitgehend einheitlichen
 
 Ein Händler, der im dritten Jahrhundert Waren von Nordafrika nach Gallien transportierte, bewegte sich innerhalb eines zusammenhängenden Wirtschaftsraumes. Im sechsten Jahrhundert konnte dieselbe Reise wesentlich schwieriger sein. Politische Grenzen hatten sich verändert. Manche Häfen waren weniger bedeutend. Militärische Konflikte erschwerten den Transport. Kaufkraft und Nachfrage waren regional unterschiedlich. Das bedeutete nicht, dass der Fernhandel vollständig verschwand.
 
-In einigen Regionen, beispielsweise im östlichen Mittelmeer, blieb er erstaunlich lebendig. Auch im Westen bestanden weiterhin Handelsbeziehungen, allerdings häufig in kleinerem Umfang und mit veränderten Warenstrukturen. Besonders wichtig ist hier die neuere Forschung: Es gab keinen gleichmäßigen wirtschaftlichen Niedergang in ganz Europa. Manche Regionen erlebten einen deutlichen Einbruch, andere bewahrten ihre wirtschaftliche Leistungsfähigkeit über längere Zeit. Cambridge University Press & Assessment+1
+In einigen Regionen, beispielsweise im östlichen Mittelmeer, blieb er erstaunlich lebendig. Auch im Westen bestanden weiterhin Handelsbeziehungen, allerdings häufig in kleinerem Umfang und mit veränderten Warenstrukturen. Besonders wichtig ist hier die neuere Forschung: Es gab keinen gleichmäßigen wirtschaftlichen Niedergang in ganz Europa. Manche Regionen erlebten einen deutlichen Einbruch, andere bewahrten ihre wirtschaftliche Leistungsfähigkeit über längere Zeit.
 
 ### Die Rückkehr zur regionalen Wirtschaft
 
@@ -266,7 +266,7 @@ Das römische Straßennetz blieb eine der wichtigsten Grundlagen des mittelalter
 
 ## Die Entstehung der germanischen Nachfolgereiche
 
-Nach dem Ende der weströmischen Kaiserherrschaft entstand keine einheitliche neue Ordnung. Stattdessen bildeten sich auf dem Gebiet des ehemaligen Westreiches verschiedene Königreiche. Die wichtigsten waren. Die Westgoten setzten sich im 5. Jahrhundert in Südgallien fest und herrschten später über Spanien. Die Vandalen eroberten ab 429 Nordafrika und zeitweise Inseln im Mittelmeer. Die Ostgoten regierten unter Theoderich seit 493 in Italien. In Gallien stiegen unter den Merowingern die Franken auf, deren Reich später weite Teile Mitteleuropas umfasste, und im Südosten Galliens entstand das Reich der Burgunder.
+Nach dem Ende der weströmischen Kaiserherrschaft entstand keine einheitliche neue Ordnung. Stattdessen bildeten sich auf dem Gebiet des ehemaligen Westreiches verschiedene Königreiche. Die wichtigsten lassen sich rasch nennen. Die Westgoten setzten sich im 5. Jahrhundert in Südgallien fest und herrschten später über Spanien. Die Vandalen eroberten ab 429 Nordafrika und zeitweise Inseln im Mittelmeer. Die Ostgoten regierten unter Theoderich seit 493 in Italien. In Gallien stiegen unter den Merowingern die Franken auf, deren Reich später weite Teile Mitteleuropas umfasste, und im Südosten Galliens entstand das Reich der Burgunder.
 
 Diese Reiche waren keine völlig neuen Gesellschaften, die das römische Erbe ignorierten. Im Gegenteil: Viele ihrer Herrscher wollten bewusst an die römische Tradition anknüpfen. Sie benötigten römische Beamte, römische Verwaltungskenntnisse, römische Steuereinnahmen und die Kooperation der romanisierten Bevölkerung. Die neuen Könige verstanden, dass sie ihre Herrschaft nicht allein auf militärische Gewalt stützen konnten. Sie brauchten die bestehenden gesellschaftlichen Strukturen.
 
@@ -298,7 +298,7 @@ Viele germanische Herrscher waren damals arianische Christen. Die romanische Bev
 
 ### Warum die Kirche so wichtig wurde
 
-Die Kirche war eine der wenigen Institutionen, die den Zusammenbruch der westlichen Kaiserherrschaft überstanden. Sie verfügte über. Die Kirche war über Länder hinweg organisiert, hatte ausgebildete Geistliche, die schreiben und verwalten konnten, eigenen Besitz, eingespielte Verbindungen und einen gemeinsamen Glauben.
+Die Kirche war eine der wenigen Institutionen, die den Zusammenbruch der westlichen Kaiserherrschaft überstanden. Die Kirche war über Länder hinweg organisiert, hatte ausgebildete Geistliche, die schreiben und verwalten konnten, eigenen Besitz, eingespielte Verbindungen und einen gemeinsamen Glauben.
 
 Bischöfe wurden zunehmend zu wichtigen politischen Akteuren. In manchen Städten übernahmen sie Aufgaben, die zuvor von staatlichen Amtsträgern ausgeübt worden waren. Sie organisierten Armenfürsorge, vermittelten in Konflikten, verwalteten kirchliches Eigentum und vertraten die Interessen der Bevölkerung gegenüber neuen Machthabern. Das war ein fundamentaler Wandel. Die Kirche wurde nicht einfach nur zur religiösen Institution einer neuen Gesellschaft. Sie wurde zu einem wesentlichen Träger gesellschaftlicher Kontinuität.
 
@@ -360,7 +360,7 @@ Boethius stellt darin eine zeitlose Frage: Was bleibt dem Menschen, wenn er alle
 
 Isidor von Sevilla war eine weitere Schlüsselfigur.
 
-Er lebte etwa von 560 bis 636 im Westgotenreich. Sein Hauptwerk, die *Etymologiae*, war eine umfassende Wissenssammlung. Isidor versuchte, das überlieferte Wissen seiner Zeit systematisch zusammenzutragen. Dazu gehörten. Er behandelte Grammatik und Redekunst, Mathematik und Geometrie, Astronomie und Musik, Medizin und Naturkunde, Geschichte, Theologie und Philosophie.
+Er lebte etwa von 560 bis 636 im Westgotenreich. Sein Hauptwerk, die *Etymologiae*, war eine umfassende Wissenssammlung. Isidor versuchte, das überlieferte Wissen seiner Zeit systematisch zusammenzutragen. Er behandelte Grammatik und Redekunst, Mathematik und Geometrie, Astronomie und Musik, Medizin und Naturkunde, Geschichte, Theologie und Philosophie.
 
 Das Werk war keine moderne wissenschaftliche Enzyklopädie. Es enthielt auch Irrtümer und überholte Vorstellungen. Aber es erfüllte eine entscheidende Funktion: Es machte antikes Wissen in einer Zeit zugänglich, in der die ursprünglichen Bildungstraditionen teilweise verloren gingen.
 
@@ -370,7 +370,7 @@ Die Bezeichnung Dunkles Zeitalter ist problematisch. Sie suggeriert, dass nach R
 
 ## Der Aufstieg des Islam verändert die gesamte Mittelmeerwelt
 
-Eine Entwicklung, die man beim Übergang von Rom zum mittelalterlichen Europa nicht auslassen darf, ist die Entstehung des Islam. Im frühen siebten Jahrhundert entstand auf der Arabischen Halbinsel eine neue religiöse und politische Bewegung. Nach dem Tod Mohammeds 632 begannen die arabischen Eroberungen. Innerhalb weniger Jahrzehnte veränderte sich die politische Landkarte des Nahen Ostens und des Mittelmeerraumes grundlegend. Die arabischen Heere eroberten. Sie nahmen Syrien, Palästina, Ägypten und große Teile Nordafrikas ein, später auch die Iberische Halbinsel.
+Eine Entwicklung, die man beim Übergang von Rom zum mittelalterlichen Europa nicht auslassen darf, ist die Entstehung des Islam. Im frühen siebten Jahrhundert entstand auf der Arabischen Halbinsel eine neue religiöse und politische Bewegung. Nach dem Tod Mohammeds 632 begannen die arabischen Eroberungen. Innerhalb weniger Jahrzehnte veränderte sich die politische Landkarte des Nahen Ostens und des Mittelmeerraumes grundlegend. Die arabischen Heere nahmen Syrien, Palästina, Ägypten und große Teile Nordafrikas ein, später auch die Iberische Halbinsel.
 
 Das Sassanidenreich in Persien wurde vollständig beseitigt. Das Oströmische Reich verlor seine wichtigsten östlichen und südlichen Provinzen. Damit veränderte sich die Welt, in der das mittelalterliche Europa entstand, noch einmal fundamental.
 
@@ -416,7 +416,7 @@ Karl verstand sich als Nachfolger der römischen Kaiser, allerdings in einer neu
 
 ### Die Verwaltungsreformen
 
-Karl der Große versuchte, sein gewaltiges Reich besser zu organisieren. Dazu gehörten. Das Land wurde in Grafschaften gegliedert, die Amtsträger des Königs wurden gestärkt und von reisenden Königsboten überwacht. Recht und Verwaltung sollten einheitlicher werden, Bischöfe und Klöster wurden eingebunden, Schrift und Bildung gefördert.
+Karl der Große versuchte, sein gewaltiges Reich besser zu organisieren. Das Land wurde in Grafschaften gegliedert, die Amtsträger des Königs wurden gestärkt und von reisenden Königsboten überwacht. Recht und Verwaltung sollten einheitlicher werden, Bischöfe und Klöster wurden eingebunden, Schrift und Bildung gefördert.
 
 Die *missi dominici* sollten die Tätigkeit der lokalen Machthaber kontrollieren und dafür sorgen, dass königliche Anordnungen umgesetzt wurden. Das war ein bemerkenswerter Versuch, auf einem Gebiet, das seit Jahrhunderten keine einheitliche weströmische Verwaltung mehr kannte, erneut eine überregionale Ordnung herzustellen.
 
@@ -424,13 +424,13 @@ Die *missi dominici* sollten die Tätigkeit der lokalen Machthaber kontrollieren
 
 Eine besonders bedeutende Leistung war die Förderung der Bildung. Karl erkannte, dass ein großes Reich nicht allein durch militärische Gewalt zusammengehalten werden konnte. Es brauchte Menschen, die lesen, schreiben, rechnen, Gesetze verstehen und Verwaltungsaufgaben übernehmen konnten. Deshalb förderte er Klosterschulen, Domschulen und die Ausbildung von Geistlichen. Eine zentrale Persönlichkeit war Alkuin von York. Er stammte aus England und wurde einer der wichtigsten geistigen Berater Karls. Die karolingische Bildungsreform hatte mehrere langfristige Auswirkungen. Die lateinische Schriftkultur wurde erneuert, antike Texte wurden planmäßiger abgeschrieben und verbreitet, die Geistlichen besser ausgebildet. Die Verwaltung gewann mehr Mitarbeiter, die schreiben konnten, und Latein festigte sich als Sprache der Bildung und der Ämter.
 
-Besonders wichtig war die Entwicklung der karolingischen Minuskel, einer klaren und vergleichsweise leicht lesbaren Schrift. Sie wurde zu einer wichtigen Grundlage für spätere europäische Schriftformen. Die karolingische Renaissance war keine Wiedergeburt der gesamten antiken Wissenschaft. Aber sie schuf Voraussetzungen für die spätere europäische Bildungsentwicklung. Das Metropolitan Museum of Art beschreibt die Kaiserkrönung und die Wiederbelebung römischer Herrschaftsvorstellungen als zentrale Elemente der karolingischen Epoche. The Metropolitan Museum of Art+1
+Besonders wichtig war die Entwicklung der karolingischen Minuskel, einer klaren und vergleichsweise leicht lesbaren Schrift. Sie wurde zu einer wichtigen Grundlage für spätere europäische Schriftformen. Die karolingische Renaissance war keine Wiedergeburt der gesamten antiken Wissenschaft. Aber sie schuf Voraussetzungen für die spätere europäische Bildungsentwicklung. Das Metropolitan Museum of Art beschreibt die Kaiserkrönung und die Wiederbelebung römischer Herrschaftsvorstellungen als zentrale Elemente der karolingischen Epoche.
 
 ### War Karl der Große der Wiederhersteller Roms?
 
 Diese Frage lohnt eine genauere Betrachtung. Karl der Große stellte tatsächlich einige Elemente der römischen Reichsidee wieder her. Er war Kaiser, beanspruchte eine überregionale Herrschaft und förderte eine einheitliche christliche Ordnung. Aber sein Reich unterschied sich grundlegend vom antiken Rom. Das römische Reich beruhte auf einem ausgebauten Steuersystem, professioneller Verwaltung, einem großen stehenden Heer, einer urbanen Wirtschaftsstruktur und einer weit entwickelten Geldwirtschaft. Das karolingische Reich verfügte nicht über dieselbe institutionelle und wirtschaftliche Leistungsfähigkeit. Es war stärker von persönlicher Loyalität, Landbesitz, regionalen Machtträgern und kirchlichen Institutionen abhängig. Seine Herrschaft beruhte wesentlich auf der persönlichen Autorität des Kaisers und seiner Fähigkeit, die führenden Adelsfamilien einzubinden.
 
-Nach Karls Tod 814 zeigte sich die Schwäche dieses Systems. Sein Sohn Ludwig der Fromme konnte die Einheit zunächst erhalten. Doch nach dessen Tod zerstritten sich seine Söhne. 843 wurde das Reich im Vertrag von Verdun aufgeteilt. Damit begann die langfristige Entwicklung jener politischen Räume, aus denen sich später unter anderem Frankreich und das ostfränkische Reich, ein Vorläufer des mittelalterlichen deutschen Reiches, entwickeln sollten. Auch das war eine europäische Zeitenwende. Die politische Einheit, die Karl geschaffen hatte, überdauerte ihn nicht dauerhaft. De Gruyter Brill+1
+Nach Karls Tod 814 zeigte sich die Schwäche dieses Systems. Sein Sohn Ludwig der Fromme konnte die Einheit zunächst erhalten. Doch nach dessen Tod zerstritten sich seine Söhne. 843 wurde das Reich im Vertrag von Verdun aufgeteilt. Damit begann die langfristige Entwicklung jener politischen Räume, aus denen sich später unter anderem Frankreich und das ostfränkische Reich, ein Vorläufer des mittelalterlichen deutschen Reiches, entwickeln sollten. Auch das war eine europäische Zeitenwende. Die politische Einheit, die Karl geschaffen hatte, überdauerte ihn nicht dauerhaft.
 
 Wenn wir uns das Europa um 800 ansehen, erkennen wir eine Welt, die mit der des Jahres 200 kaum noch vergleichbar ist.
 
@@ -476,7 +476,7 @@ Das römische Recht blieb eine wichtige Grundlage europäischer Rechtsentwicklun
 
 ### Die lateinische Sprache
 
-Latein blieb die Sprache der Kirche, der Wissenschaft und der europäischen Diplomatie. Aus dem gesprochenen Vulgärlatein entwickelten sich im Laufe der Jahrhunderte die romanischen Sprachen. Italienisch, Französisch, Spanisch, Portugiesisch und Rumänisch.
+Latein blieb die Sprache der Kirche, der Wissenschaft und der europäischen Diplomatie. Aus dem gesprochenen Vulgärlatein entwickelten sich im Laufe der Jahrhunderte die romanischen Sprachen: Italienisch, Französisch, Spanisch, Portugiesisch und Rumänisch.
 
 Auch zahlreiche germanische Sprachen übernahmen einen großen lateinischen Wortschatz.
 
@@ -500,7 +500,7 @@ Der entscheidende Punkt war vielmehr, dass seine Institutionen immer schlechter 
 
 ### Erste Erkenntnis: Institutionen können lange funktionieren, obwohl ihre Grundlagen bereits erodieren
 
-Ein Staat kann über Jahrzehnte scheinbar stabil bleiben, obwohl seine tatsächliche Leistungsfähigkeit schwindet. Er verfügt vielleicht noch über. Es gibt noch Behörden, Parlamente, Gerichte und Ministerien, ein Heer, eine Währung und internationale Verträge.
+Ein Staat kann über Jahrzehnte scheinbar stabil bleiben, obwohl seine tatsächliche Leistungsfähigkeit schwindet. Es gibt vielleicht noch Behörden, Parlamente, Gerichte und Ministerien, ein Heer, eine Währung und internationale Verträge.
 
 Aber entscheidend ist nicht, ob diese Institutionen formal existieren. Entscheidend ist, ob sie ihre Aufgaben tatsächlich erfüllen. Rom besaß noch Kaiser, als die kaiserliche Macht in vielen Provinzen bereits weitgehend verschwunden war. Die Institutionen waren vorhanden, aber ihre tatsächliche Wirksamkeit nahm ab. Das ist eine wichtige Unterscheidung zwischen formaler Staatlichkeit und realer staatlicher Leistungsfähigkeit.
 
@@ -512,7 +512,7 @@ Die zentrale Lehre lautet: Ein Staat kann seine wirtschaftliche Grundlage nicht 
 
 ### Dritte Erkenntnis: Der Verlust wirtschaftlicher Verflechtung kann gefährlicher sein als der Verlust einzelner Gebiete
 
-Der Verlust Nordafrikas war für Rom so folgenschwer, weil damit nicht nur ein Territorium verloren ging. Es verschwanden Steuereinnahmen, Getreideversorgung, Handelsverbindungen und militärische Ressourcen. Das Reich verlor einen Teil seiner wirtschaftlichen Grundlage. Auch heute sind moderne Gesellschaften stark miteinander verflochten. Europäische Staaten sind abhängig von. Sie hängen an der Energie, an Handelswegen und Lieferketten, an Schlüsseltechnologien, an Finanzmärkten, an qualifizierten Arbeitskräften und an funktionierenden Verkehrs- und Datennetzen.
+Der Verlust Nordafrikas war für Rom so folgenschwer, weil damit nicht nur ein Territorium verloren ging. Es verschwanden Steuereinnahmen, Getreideversorgung, Handelsverbindungen und militärische Ressourcen. Das Reich verlor einen Teil seiner wirtschaftlichen Grundlage. Auch heute sind moderne Gesellschaften stark miteinander verflochten. Europäische Staaten hängen an der Energie, an Handelswegen und Lieferketten, an Schlüsseltechnologien, an Finanzmärkten, an qualifizierten Arbeitskräften und an funktionierenden Verkehrs- und Datennetzen.
 
 Eine Störung dieser Systeme kann weitreichende Folgen haben. Die Stärke einer Wirtschaft bemisst sich nicht allein an ihrer Größe, sondern auch an ihrer Widerstandsfähigkeit und ihrer Fähigkeit, kritische Versorgungssysteme aufrechtzuerhalten.
 
@@ -524,13 +524,13 @@ Die lokalen Machthaber hatten immer weniger Anreiz, die zentrale Regierung zu un
 
 ### Fünfte Erkenntnis: Militärische Macht ohne wirtschaftliche Grundlage ist nicht dauerhaft tragfähig
 
-Rom zeigt, wie gefährlich es ist, wenn die militärische Organisation von der wirtschaftlichen Basis entkoppelt wird. Eine Armee benötigt. Geld, Ausrüstung, Nachschub, Rekruten, Verwaltung und politische Treue.
+Rom zeigt, wie gefährlich es ist, wenn die militärische Organisation von der wirtschaftlichen Basis entkoppelt wird. Eine Armee benötigt Geld, Ausrüstung, Nachschub, Rekruten, Verwaltung und politische Treue.
 
 Wenn die staatliche Finanzierung nicht mehr funktioniert, wird die Armee zunehmend von einzelnen Machthabern abhängig. Genau das geschah im fünften Jahrhundert. Die militärischen Führer wurden zu eigenständigen politischen Akteuren. Der Staat verlor die Kontrolle über das Instrument, das seine Existenz garantieren sollte. Darin zeigt sich ein grundsätzliches historisches Problem: Eine staatliche Institution kann ihre ursprüngliche Aufgabe nicht mehr erfüllen, wenn sie selbst zum Gegenstand konkurrierender Machtinteressen wird.
 
 ### Sechste Erkenntnis: Der Zerfall eines Staates bedeutet nicht automatisch das Ende seiner Zivilisation
 
-Darin liegt vielleicht die wichtigste und zugleich ermutigendste Erkenntnis. Das weströmische Reich ging unter. Aber die römische Zivilisation verschwand nicht. Sie überlebte in. Sie überlebte in Sprache, Recht und Baukunst, in der Religion und in der Art zu verwalten, in den Städten, in Vorstellungen und politischen Einrichtungen.
+Darin liegt vielleicht die wichtigste und zugleich ermutigendste Erkenntnis. Das weströmische Reich ging unter. Aber die römische Zivilisation verschwand nicht. Sie überlebte in Sprache, Recht und Baukunst, in der Religion und in der Art zu verwalten, in den Städten, in Vorstellungen und politischen Einrichtungen.
 
 Die neue europäische Welt entstand aus dem römischen Erbe und den Erfahrungen der neuen Herrschaftsordnungen. Ein politisches System kann verschwinden, während wesentliche kulturelle und gesellschaftliche Elemente weiterleben. Umgekehrt kann eine Gesellschaft ihre politischen Institutionen bewahren und trotzdem ihre wirtschaftliche und kulturelle Leistungsfähigkeit verlieren. Beides muss getrennt betrachtet werden.
 
@@ -568,7 +568,7 @@ Das spätantike Rom war von erheblichen gesellschaftlichen Spannungen geprägt. 
 
 ### Die Frage der äußeren Abhängigkeiten
 
-Rom war auf die Kontrolle seiner Grenzen und seiner militärischen Ressourcen angewiesen. Die Integration fremder Gruppen in die Armee war nicht an sich ein Fehler. Problematisch wurde sie, wenn die politische Führung die Kontrolle über militärische Verbände und deren Kommandeure verlor. Für heutige Gesellschaften lässt sich daraus keine einfache Gleichsetzung mit Migration oder internationalen Bündnissen ableiten. Die historischen Situationen sind zu unterschiedlich. Eine sinnvollere Parallele betrifft die Fähigkeit eines Staates, seine Sicherheitsinteressen selbst zu vertreten und kritische Abhängigkeiten zu kontrollieren. Dazu gehören heute. Dazu gehören die Fähigkeit zur Verteidigung samt eigener Rüstungsindustrie, eine gesicherte Energieversorgung, Schutz vor Angriffen im Netz, eigene technologische Stärke, verlässliche Lieferketten und handlungsfähige staatliche Einrichtungen.
+Rom war auf die Kontrolle seiner Grenzen und seiner militärischen Ressourcen angewiesen. Die Integration fremder Gruppen in die Armee war nicht an sich ein Fehler. Problematisch wurde sie, wenn die politische Führung die Kontrolle über militärische Verbände und deren Kommandeure verlor. Für heutige Gesellschaften lässt sich daraus keine einfache Gleichsetzung mit Migration oder internationalen Bündnissen ableiten. Die historischen Situationen sind zu unterschiedlich. Eine sinnvollere Parallele betrifft die Fähigkeit eines Staates, seine Sicherheitsinteressen selbst zu vertreten und kritische Abhängigkeiten zu kontrollieren. Dazu gehören heute die Fähigkeit zur Verteidigung samt eigener Rüstungsindustrie, eine gesicherte Energieversorgung, Schutz vor Angriffen im Netz, eigene technologische Stärke, verlässliche Lieferketten und handlungsfähige staatliche Einrichtungen.
 
 Ein politischer Zusammenschluss, der seine grundlegenden Sicherheitsfunktionen dauerhaft nicht selbst gewährleisten kann, ist in einer Krisensituation verwundbar.
 

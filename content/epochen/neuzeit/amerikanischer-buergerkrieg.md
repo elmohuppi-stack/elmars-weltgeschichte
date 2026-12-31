@@ -13,7 +13,7 @@ von: 1861
 bis: 1865
 region: ["Amerika"]
 created: "2026-12-25"
-updated: "2026-12-26"
+updated: 2026-12-31
 fragen:
   - frage: "Warum kam es zum amerikanischen Bürgerkrieg?"
     abschnitt: "Die Frage der politischen Macht"
@@ -245,7 +245,7 @@ Der amerikanische Bürgerkrieg war keineswegs nur eine innere Angelegenheit der 
 
 Die Konföderation versuchte zunächst, durch die Begrenzung der Baumwollausfuhren politischen Druck auf Großbritannien und Frankreich auszuüben. Die Idee war einfach: Wenn Europa keine Baumwolle mehr erhielt, würden die Textilindustrien unter Druck geraten. Die europäischen Regierungen müssten dann eingreifen, um ihre wirtschaftlichen Interessen zu schützen. Doch die Rechnung war zu optimistisch.
 
-Großbritannien und Frankreich fanden zunehmend andere Bezugsquellen, insbesondere in Ägypten und Indien. Zudem war die politische Stimmung in Großbritannien stark von der Ablehnung der Sklaverei geprägt. Die britische Regierung blieb neutral und erkannte die Konföderation nicht als unabhängigen Staat an. Die Unionsblockade erschwerte dem Süden zusätzlich den Zugang zu Waffen und anderen wichtigen Gütern. Office of the Historian+1
+Großbritannien und Frankreich fanden zunehmend andere Bezugsquellen, insbesondere in Ägypten und Indien. Zudem war die politische Stimmung in Großbritannien stark von der Ablehnung der Sklaverei geprägt. Die britische Regierung blieb neutral und erkannte die Konföderation nicht als unabhängigen Staat an. Die Unionsblockade erschwerte dem Süden zusätzlich den Zugang zu Waffen und anderen wichtigen Gütern.
 
 ### Frankreich und Mexiko
 
