@@ -575,6 +575,7 @@ export const UMBRUECHE: Reihe[] = [
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Wie wurde aus einer Idee und einem Forschungsbefund ein Umbau, der Billionen bewegt, und wer hat ihn durchgesetzt?',
     zeit: '1798 bis heute', von: 1798,
+    bild: '/bilder/klima-lobby-kapitol.jpg',
     gruppen: [
       { titel: 'Womit alles beginnt', teile: [
         { topic: 'klima-97-prozent', titel: 'Die 97 Prozent', zeit: '1896 – heute', text: 'Wie sicher ist, worauf sich alle berufen, und was ist offen?' },
@@ -605,6 +606,7 @@ export const UMBRUECHE: Reihe[] = [
     wirkungTitel: 'Zum Weiterlesen',
     text: 'Herrscher brauchen Geld, und manche brauchen Gläubiger. Wann bestimmt mit, wer zahlt, und wer begleicht am Ende die Rechnung?',
     zeit: 'Antike bis heute', von: -431,
+    bild: '/bilder/geld-fugger-kontor.jpg', ausschnitt: '50% 18%',
     gruppen: [
       { titel: 'Die Frage', teile: [
         { topic: 'geld-wer-bezahlt', titel: 'Wer bezahlt die Macht?', zeit: 'Antike – 1923', text: 'Steuern, Beute, Ämter, schlechtes Geld und Schulden.' },
