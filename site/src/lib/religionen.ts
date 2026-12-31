@@ -865,6 +865,39 @@ export const DENKEN: Reihe[] = [
     ],
     wirkung: ['franzoesische-revolution', 'amerika-unabhaengigkeit', 'england-revolution', 'britannien-wahlrecht', 'das-lange-19-jahrhundert-1815-1914', 'die-moderne-welt-seit-1945'],
   },
+  {
+    slug: 'wer-darf-was-sagen', titel: 'Wer darf was sagen?', leittitel: 'Der Staat, die Propaganda und der Kampf um die freie Meinung',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wie haben Staaten bestimmt, was ihre Bürger wissen, sagen und glauben sollten, und was hat sie je daran gehindert?',
+    bild: '/bilder/meinung-verboten-und-erlaubt-sokrates.jpg', zeit: 'Antike bis heute', von: -399,
+    gruppen: [
+      { titel: 'Die Erlaubnis zu reden', teile: [
+        { topic: 'meinung-verboten-und-erlaubt', titel: 'Verboten und erlaubt', zeit: 'Antike – 1798', text: 'Index, Imprimatur und der Kampf um die Druckerlaubnis.' },
+        { topic: 'meinung-schere-und-guillotine', titel: 'Guillotine und Schere', zeit: '1789 – 1890', text: 'Warum die verkündete Freiheit neue Verbote brachte.' },
+      ] },
+      { titel: 'Krieg und Diktatur', teile: [
+        { topic: 'meinung-1914', titel: 'Plakate und Zensoren', zeit: '1914 – 1921', text: 'Meinung als Kriegswaffe.' },
+        { topic: 'meinung-gleichschaltung', titel: 'Die gleichgeschaltete Stimme', zeit: '1919 – 1945', text: 'Was Propaganda vermochte und was der Terror erledigte.' },
+        { topic: 'meinung-glavlit-und-ddr', titel: 'Glavlit und Schwarzer Kanal', zeit: '1917 – 1990', text: 'Das Monopol auf die Wahrheit.' },
+      ] },
+      { titel: 'Die Prüfung der Demokratien', teile: [
+        { topic: 'meinung-demokratien-taeuschen', titel: 'Wenn Demokratien täuschen', zeit: '1939 – 1973', text: 'Von der BBC im Krieg bis zu den Pentagon-Papieren.' },
+        { topic: 'meinung-spiegel-affaere', titel: 'Die Spiegel-Affäre', zeit: '1962 – 1966', text: 'Staatssicherheit gegen Pressefreiheit.' },
+        { topic: 'meinung-kuwait-und-irak', titel: 'Kuwait und Irak', zeit: '1990 – 2016', text: 'Wie eine Regierung einen Krieg verkauft.' },
+      ] },
+      { titel: 'Heute', teile: [
+        { topic: 'meinung-assange-und-snowden', titel: 'Assange und Snowden', zeit: '2007 – heute', text: 'Strafe für veröffentlichte Geheimnisse.' },
+        { topic: 'meinung-china-und-russland', titel: 'China und Russland', zeit: '1987 – heute', text: 'Die Herrschaft über das Netz.' },
+        { topic: 'meinung-melden-loeschen-sperren', titel: 'Melden, löschen, sperren', zeit: '2017 – heute', text: 'Wo im Westen der Schutz endet und die Zensur beginnt.' },
+      ] },
+      { titel: 'Der Werkzeugkasten', teile: [
+        { topic: 'meinung-ingenieure-der-masse', titel: 'Die Ingenieure der Masse', zeit: '1835 – 2020', text: 'Von Barnum bis Bernays, und der Kopf, der mitspielt.' },
+        { topic: 'meinung-rhetorik', titel: 'Weiße und schwarze Rhetorik', zeit: 'Antike bis heute', text: 'Überzeugen und Überrumpeln.' },
+        { topic: 'meinung-mittel-und-abwehr', titel: 'Die Mittel und die Abwehr', zeit: '1840 – heute', text: 'Wie man Propaganda erkennt und sich wehrt.' },
+      ] },
+    ],
+    wirkung: ['wer-kontrolliert-die-kontrolleure'],
+  },
 ];
 
 /** Mensch & Welt: wie Menschen lebten, was sie erfanden und wie sie die Welt kennenlernten. */
