@@ -1019,6 +1019,41 @@ export const MENSCH_WELT: Reihe[] = [
     ],
     wirkung: ['alltag-alter-und-tod', 'alltag-krankheit'],
   },
+  {
+    slug: 'der-krieg-der-soldaten', titel: 'Der Krieg der Soldaten', leittitel: 'Wie Soldaten den Krieg erlebten, von der Phalanx bis zur Drohne',
+    bild: '/bilder/soldat-reihe.jpg',
+    zeit: '700 v. Chr. – heute', von: -700,
+    wirkungTitel: 'Zum Weiterlesen',
+    text: 'Was hielt einen Menschen im Krieg, und was zerbrach ihn? Fünfzehn Teile vom Hopliten bis zum Drohnenpiloten.',
+    gruppen: [
+      { titel: 'Bürger, Berufssoldaten, Pilger', teile: [
+        { topic: 'soldat-hoplit', titel: 'Schild an Schild', zeit: '700 – 338 v. Chr.', text: 'Der Bürger in der Phalanx.' },
+        { topic: 'soldat-legion', titel: 'Zwanzig Jahre Legion', zeit: '209 v. Chr. – 200', text: 'Vom Aufgebot zum Beruf.' },
+        { topic: 'soldat-kreuzzug', titel: 'Für Gott nach Jerusalem', zeit: '1096 – 1291', text: 'Ritter und Fußvolk im Kreuzzug.' },
+        { topic: 'soldat-hundertjaehriger-krieg', titel: 'Schlamm und Ehre', zeit: '1337 – 1453', text: 'Bogenschützen, Ritter und Plünderzüge.' },
+      ] },
+      { titel: 'Söldner, Drill, Volksheere', teile: [
+        { topic: 'soldat-dreissigjaehriger-krieg', titel: 'Der Krieg ernährt den Krieg', zeit: '1618 – 1648', text: 'Söldner und die, von denen sie lebten.' },
+        { topic: 'soldat-drill', titel: 'In Reih und Glied', zeit: '1756 – 1783', text: 'Von Lobositz bis Yorktown.' },
+        { topic: 'soldat-napoleon', titel: 'Marschieren für den Kaiser', zeit: '1798 – 1815', text: 'Gewaltmärsche, Biwak und Lazarett.' },
+        { topic: 'soldat-buergerkrieg', titel: 'Brief nach Hause', zeit: '1861 – 1865', text: 'Der amerikanische Bürgerkrieg in Feldpost.' },
+        { topic: 'soldat-1870', titel: 'Freibier und Feldpost', zeit: '1870 – 1871', text: 'Vom Jubel am Bahnhof zum Franktireurkrieg.' },
+      ] },
+      { titel: 'Das Zeitalter der Weltkriege', teile: [
+        { topic: 'soldat-graben', titel: 'Der Graben', zeit: '1914 – 1918', text: 'Feuer, Schlamm und Kameraden.' },
+        { topic: 'soldat-zweiter-weltkrieg', titel: 'Vernichtungskrieg und Weltkrieg', zeit: '1939 – 1945', text: 'Soldaten an den Fronten und ihre Taten.' },
+      ] },
+      { titel: 'Nach 1945', teile: [
+        { topic: 'soldat-vietnam', titel: 'Vietnam: Ein Jahr, dann heim', zeit: '1965 – 1975', text: 'Wehrpflicht, Dschungel und Heimkehr.' },
+        { topic: 'soldat-irak-afghanistan', titel: 'Berufsarmee und Sprengfalle', zeit: '2001 – 2021', text: 'Irak und Afghanistan.' },
+        { topic: 'soldat-ukraine', titel: 'Unter Drohnen', zeit: 'seit 2014', text: 'Der Krieg in der Ukraine.' },
+      ] },
+      { titel: 'Die Bilanz', teile: [
+        { topic: 'soldat-bilanz', titel: 'Was hielt, was brach', zeit: '700 v. Chr. – 2026', text: 'Antworten aus vierzehn Teilen der Reihe.' },
+      ] },
+    ],
+    wirkung: ['militaer-und-zivilisation', 'amerikanischer-buergerkrieg', 'napoleon-alltag'],
+  },
 ];
 
 
