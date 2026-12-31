@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/giganten/01-landkarte-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein Erklärstück mit einer Fallgeschichte (Cisco, Nvidia) und einem Faden aus Fragen; der Ton bleibt über den ganzen Text gleich und wird nicht erzählerisch dichter.",
+  "ton_zitat": "Ranglisten ordnen jede Firma dem Land ihrer Zentrale zu.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Die Blase platzte, und bis zum Herbst 2002 verlor die Aktie fast neun Zehntel.",
+    "grund": "Eine konkrete Fallgeschichte mit Zahlen macht den abstrakten Begriff des Börsenwerts greifbar und trägt die Frage, was eine Rangliste misst."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "An jenem Freitag im März schien klar, wem die Zukunft gehört. Es kam anders.",
+      "problem": "Der Absatz endet mit einem Merksatz nach festem Muster; ähnliche Pointen („Damit gibt es zwei Sieger.“, „Wertlos sind die Listen deshalb nicht.“) wiederholen sich. Wirkt beim Vorlesen wie eine Ansage, die man schon kennt."
+    }
+  ],
+  "urteil": "Ja, der Text erklärt die drei Maße klar und mit anschaulichen Beispielen; die Schlusspointen am Ende vieler Absätze nutzen sich etwas ab.",
+  "datum": "2026-12-31",
+  "stand": "0b1c7facd00f"
+}

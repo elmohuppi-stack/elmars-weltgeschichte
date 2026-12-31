@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/giganten/02-silicon-valley-kurz.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Szenen: Der Einstieg mit dem Telefon und die Gründung von Fairchild sowie der Forscher aus Toronto tragen einzelne Momente, der Hauptteil entwickelt Zusammenhänge; der Ton ändert sich im Verlauf kaum.",
+  "ton_zitat": "Die erste große Engstelle entstand bei Seattle.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "gut",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Aus Firmen wurde eine Infrastruktur, weil sie mehr verkauften als Produkte.",
+    "grund": "Der Schlussteil fasst die Frage aus dem Einstieg mit einer klaren Antwort zusammen, ohne Aufzählung der Namen zu wiederholen."
+  },
+  "befunde": [
+    {
+      "feld": "form",
+      "zitat": "Ihre ersten Kunden kamen vor allem vom Staat, die Raumfahrt und die Raketenbauer.",
+      "problem": "Der Satz ist grammatisch holprig: Die Aufzählung nach „vom Staat“ hängt ohne Doppelpunkt oder Verbindung an, beim Vorlesen stolpert man. Eine einzelne Stelle, daher nur teils."
+    }
+  ],
+  "urteil": "Ein gut lesbarer, klar gegliederter Längsschnitt mit einer Frage am Anfang, die am Ende beantwortet wird; lohnt sich zu lesen, weil die Kurzfassung die Zugänge und den Staat anschaulich verbindet.",
+  "datum": "2026-12-31",
+  "stand": "e17865afeb80"
+}

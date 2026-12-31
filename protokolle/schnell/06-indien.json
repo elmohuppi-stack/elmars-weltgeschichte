@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/giganten/06-indien.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene am Werktor von Sriperumbudur und erzählt danach in Kapiteln mit einzelnen Geschichten weiter, etwa Infosys, Cipla und Jio, wird aber in den Mittel- und Schlussteilen überwiegend erklärend.",
+  "ton_zitat": "Die Werkbank wandert also nicht als Ganzes an einen Ort, sondern sie verteilt sich, und fast überall bleibt eine Leitung zurück nach China.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Ein Preis, der eben noch als unvermeidlich gegolten hatte, sah nun verhandelbar aus.",
+    "grund": "Der Cipla-Abschnitt verbindet eine konkrete Zahl mit einer Frage, die über Indien hinausweist, und trägt die Erklärung über Patente spürbar als Geschichte."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Zugleich kaufte Vietnam in China Waren für 186 Milliarden Dollar.",
+      "problem": "Der Vietnam-Abschnitt häuft Exportsummen, Handelsdefizit, Samsung-Anteile und IWF-Befunde in wenigen Absätzen; man muss zurückblättern, um den Faden zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Stimmt das? Und wenn ja, was entsteht dort wirklich?",
+      "problem": "Fragenketten wie „Und wer bestimmt am Ende?“ und Merksätze am Absatzende wiederholen sich, was den Text nach Vorlage klingen lässt."
+    },
+    {
+      "feld": "form",
+      "zitat": "Tatjana Schulze und Weining Xin: Demystifying Trade Patterns in a Fragmenting World",
+      "problem": "Der Link zur IWF-Arbeit endet auf „.pdf.md“ und führt damit vermutlich ins Leere; die Adresse sollte geprüft und korrigiert werden."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text bietet einen klaren Faden von Infosys bis zur Werkbank, getragen von konkreten Fällen, und wird in den Zahlenabschnitten zäh.",
+  "datum": "2026-12-31",
+  "stand": "21d32bb9356c"
+}

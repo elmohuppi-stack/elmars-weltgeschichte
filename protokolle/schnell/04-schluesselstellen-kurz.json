@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/giganten/04-schluesselstellen-kurz.md",
+  "ton": 4,
+  "ton_grund": "Honda, Nexperia, TSMC und ASML tragen den Text mit Menschen und Konflikten; die Erklärpassagen zu Wirtschaftsmacht werden trockener, die Erzählung kehrt aber immer wieder zurück.",
+  "ton_zitat": "Die koreanischen Chipkonzerne gerieten in Sorge, denn wer den Lieferanten wechselt, muss erst lange testen.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Treffender ist das Bild vom Türhüter.",
+    "grund": "Die Frage aus dem Einstieg wird am Ende mit einem klaren Bild beantwortet, und der Text bleibt beim Thema, ohne ins Pauschale zu kippen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Aus eigenem Entschluss kann sie es aber kaum.",
+      "problem": "Mehrere Absätze enden mit einem gleich gebauten Merksatz, etwa „Den verlorenen Marktanteil bekam es damit nicht von selbst zurück.“; das wirkt vorhersehbar und nimmt dem Schluss etwas Schärfe."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, eine klare und gut erzählte Kurzfassung über Chipfertigung und Abhängigkeit, die nach dem langen Artikel neugierig macht; das Schwächste sind die wiederkehrenden Merksätze am Absatzende.",
+  "datum": "2026-12-31",
+  "stand": "2f24cc96bbfa"
+}

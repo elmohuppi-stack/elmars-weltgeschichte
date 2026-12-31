@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/giganten/03-china-kurz.md",
+  "ton": 3,
+  "ton_grund": "Ein Werk aus Zhengzhou und Erklärung der Zusammenhänge: Szenen an Anfang und Schluss, dazwischen Gründer, Staat und Preiskampf als Zusammenhang; die Spannung bleibt moderat, die Erzählung trägt nicht durchgehend.",
+  "ton_zitat": "1995 lieh sich der Chemiker Wang Chuanfu Geld von seinem Vetter und gründete BYD.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Ein Werk kann man kaufen, ein solches Geflecht nicht.",
+    "grund": "Der Schlussgedanke verdichtet die Erklärung auf einen klaren, einprägsamen Unterschied zwischen Maschine und Netzwerk."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Ein Werk kann man kaufen, ein solches Geflecht nicht.",
+      "problem": "Merksatz am Ende des Abschnitts, der die Einsicht noch einmal ausspricht; wirkt wie ein Muster, das sich in den Schlüssen wiederholt, besonders wenn ähnliche Schlusssätze auch in anderen Abschnitten stehen."
+    }
+  ],
+  "urteil": "Ein dichter, gut lesbarer Einstieg in das Thema, der neugierig auf den langen Artikel macht; die Stärke liegt in den Szenen, die Schwächen sind klein.",
+  "datum": "2026-12-31",
+  "stand": "49f4f52a30fd"
+}

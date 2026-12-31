@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/giganten/03-china.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Szenen am Anfang und Schluss; die Mitte entwickelt Zusammenhänge über Zahlen, Gegenrechnungen und Gründergeschichten, ohne dass Spannung aufgebaut wird.",
+  "ton_zitat": "Ein Einwand gegen die Staatserklärung liegt deshalb nahe.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Bis hierher klingt die Geschichte nach Unternehmergeist.",
+    "grund": "Der Text kündigt den Wechsel vom Unternehmer zum Staat an und begründet ihn danach mit zwei sich widersprechenden Rechnungen."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Nach einer Einigung mit Washington setzte es dieses Paket im November für ein Jahr aus.",
+      "problem": "Der Absatz über die Ausfuhrkontrollen verbindet Datum, Verbot, Aussetzung, fortbestehende Altregeln, Genehmigungspflicht, Verlängerung und einen Reuters-Bericht in einem Stück. Man muss zurücklesen, um die Reihenfolge zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die Leitfrage lässt sich damit so beantworten.",
+      "problem": "Die Ansage vor der Schlussbilanz wirkt wie aus einem Gutachten und nimmt der Antwort etwas von ihrer Wirkung. Die Muster „Damit beantwortet sich …“ und „Das Gegenstück ist freilich …“ kehren öfter wieder."
+    }
+  ],
+  "urteil": "Lohnt sich: Die Darstellung ist gut begründet und hat eine klare Frage und Antwort; die Mitte mit den vielen Zahlen verlangt Konzentration, und der Stil wiederholt einige Formeln.",
+  "datum": "2026-12-31",
+  "stand": "cb04b1eac9ea"
+}

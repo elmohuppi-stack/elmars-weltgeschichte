@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/giganten/01-landkarte.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg am Freitag im März 2000 ist szenisch, danach überwiegt Erklärung und Vergleich; der Ton bleibt in den Zwischenkapiteln gleich und wird nicht erzählerischer.",
+  "ton_zitat": "Man multipliziert den Preis einer Aktie mit der Zahl aller Aktien.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "teils",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Freitag, dem 24. März 2000, schloss die Technikbörse Nasdaq in New York, und an der Spitze der Welt stand ein neuer Name.",
+    "grund": "Ein konkreter Tag und ein überraschender Befund ziehen in den Text; die Leitfrage folgt sofort daraus."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Die ersten zehn allein bringen es auf rund 28 Billionen Dollar.",
+      "problem": "Im Kapitel zur Rangliste folgen in kurzen Absätzen Firmennamen, Billionen-Summen, Prozentwerte und Vergleiche dicht aufeinander; man muss zurücklesen, um Börsenwert, Umsatz und Anteil auseinanderzuhalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Groß zu sein heißt also nicht, stark zu verdienen.",
+      "problem": "Der Merksatz am Absatzende wiederholt, was der Absatz gerade belegt hat; das Muster „Merksatz am Ende“ wiederholt sich über mehrere Kapitel und wirkt belehrend."
+    },
+    {
+      "feld": "aufbau",
+      "zitat": "Was hat sich also seit jenem Freitag geändert?",
+      "problem": "Der Schluss fasst die drei Maße noch einmal zusammen, obwohl die Tabelle vorher schon nebeneinanderlegt, was die Kapitel gezeigt haben; dadurch wirkt der Abschluss etwas gestreckt."
+    }
+  ],
+  "urteil": "Lohnt sich: Der Einstieg zieht hinein und die drei Maße sind klar, doch die Zahlenkapitel sind dicht und der Schluss wiederholt sich.",
+  "datum": "2026-12-31",
+  "stand": "ce474dc6de8d"
+}

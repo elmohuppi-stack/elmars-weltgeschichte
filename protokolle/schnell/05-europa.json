@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/giganten/05-europa.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg mit Arm und dem Übernahmeangebot erzählt, danach wechseln Erzählstücke wie Airbus, Novo und Spotify mit Erklärungsabschnitten; der Ton bleibt im Verlauf gleich und kehrt am Schluss zu Arm zurück.",
+  "ton_zitat": "Am 28. Oktober 1972 hob der erste A300 in Toulouse ab, wegen Nebels einen Tag später als geplant.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Wer Arm besaß, saß an einer der engsten Stellen der digitalen Wirtschaft.",
+    "grund": "Der Einstieg macht in einem Satz klar, warum eine Übernahme wichtig ist, und trägt so die Frage des Textes."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Das Forschungsinstitut EPIC verfolgt 383 Empfehlungen. Mitte 2026 waren danach 15,7 Prozent ganz umgesetzt und gut 41 Prozent mindestens teilweise.",
+      "problem": "Die Abschnitte zu Draghis Rezept und zu den Ursachen reihen Prozentzahlen, Institute und Summen dicht hintereinander, sodass man beim Lesen zurückspringen muss, um den Faden zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Die große Summe kam also von einem europäischen Industriekonzern.",
+      "problem": "Viele Absätze enden mit einem Merksatz, der mit „also“ oder „Das zeigt“ die Pointe wiederholt; das wirkt im Hörtext wie ein Muster und nimmt dem Gedanken seine Kraft."
+    }
+  ],
+  "urteil": "Ja, lesenswert: ein gut begründeter Längsschnitt mit starkem Einstieg, dessen Zahlenabschnitte in der Mitte aber Aufmerksamkeit fordern.",
+  "datum": "2026-12-31",
+  "stand": "a7127a517969"
+}

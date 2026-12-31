@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/giganten/06-indien-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Text beginnt mit einer Szene am Werktor in Sriperumbudur und kehrt am Ende dorthin zurück; dazwischen werden Zusammenhänge erklärt, der Ton bleibt durchgehend Erklärung.",
+  "ton_zitat": "Die Werkbank wandert nur zur Hälfte.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Am Werktor von Sriperumbudur lässt sich beides sehen.",
+    "grund": "Die Schlussszene greift die Ausgangsfrage auf und verbindet die Zahlen mit einem konkreten Ort, ohne die Abwägung aufzulösen."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Seitdem sucht die Welt eine zweite Werkbank. Steht sie in Indien?",
+      "problem": "Rhetorische Fragen kehren in kurzen Abständen wieder (etwa „Aber die iPhones?“, „Gilt dasselbe für die Telefone?“, „Was heißt das für die Ausgangsfrage?“). Das wirkt beim Vorlesen wie ein wiederkehrendes Muster und nimmt Tempo aus den Abschnitten."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Kurzartikel ist klar gebaut und beantwortet seine Leitfrage; die Frage-Muster sind der einzige spürbare Schwachpunkt.",
+  "datum": "2026-12-31",
+  "stand": "f125135203e3"
+}

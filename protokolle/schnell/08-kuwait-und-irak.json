@@ -1,8 +1,8 @@
 {
   "datei": "content/querschnitt/meinung/08-kuwait-und-irak.md",
   "ton": 3,
-  "ton_grund": "Der Anfang mit der weinenden Zeugin und der Powell-Auftritt sind erzählt; dazwischen überwiegen Zusammenhänge, Namen und Daten, die erklärt werden. Die Erzählung kehrt nur punktuell zurück, vor allem im Schluss der Gliederungspunkte.",
-  "ton_zitat": "Am 8. September erschien in der New York Times auf der Titelseite ein Bericht von Judith Miller und Michael Gordon.",
+  "ton_grund": "Der Einstieg mit dem weinenden Mädchen ist eine Szene, danach überwiegen Ereignisfolgen und Erklärungen von Mechanismen, Menschen treten nur noch am Rand auf; der Ton bleibt Erklärung.",
+  "ton_zitat": "Die Wahrheit war gedruckt. Sie war frei zugänglich.",
   "dichte": "dicht",
   "verstaendlichkeit": "gut",
   "stil": "teils",
@@ -12,31 +12,26 @@
   "form": "teils",
   "staerke": {
     "zitat": "Sie liest von Blättern ab, ihre Stimme bricht, sie weint.",
-    "grund": "Ein Bild, das sofort trägt und zugleich den Ausgangspunkt der ganzen Reihe setzt: eine Zeugin, deren Herkunft niemand fragt."
+    "grund": "Der Einstieg zeigt eine konkrete Szene mit einer Zeugin, die Spannung trägt und die Frage nach der Glaubwürdigkeit des Berichts aufwirft."
   },
   "befunde": [
     {
       "feld": "dichte",
-      "zitat": "Im Oktober veröffentlichte die CIA ein Papier über die irakischen Waffenprogramme.",
-      "problem": "Im Kapitel „Der Sommer der Gewissheiten“ folgen Daten, Namen, Papiere und Ausschüsse dicht aufeinander. Man muss mehrfach zurücklesen, wer wann was gesagt hat, und die Linie der Argumentation geht darin teilweise verloren."
+      "zitat": "Bei der Washington Post schrieb der erfahrene Reporter Walter Pincus kritische Stücke, die weit hinten im Blatt landeten, etwa auf Seite A17.",
+      "problem": "In den Kapiteln über Presse und Lenkung folgen Namen, Blätter, Daten und Vorgänge dicht aufeinander, etwa Knight Ridder, Pincus, Downie, Albright und Priest in wenigen Absätzen. Der Leser muss mehrfach zurücklesen, um zu behalten, wer wann was schrieb."
     },
     {
       "feld": "stil",
-      "zitat": "Das ist der entscheidende Satz.",
-      "problem": "Solche Ansagen stehen in mehreren Kapiteln, dazu Merksätze, die jedes Mal die Lehre nachreichen. Das schiebt sich vor die Erzählung und wirkt belehrend."
-    },
-    {
-      "feld": "stil",
-      "zitat": "Die Werbung wirkt sofort, die Berichtigung kommt, wenn die Toten begraben sind.",
-      "problem": "Am Ende vieler Absätze steht ein pointierter Merksatz. Gute Pointen, aber in dieser Menge nutzen sie sich ab und verdecken den Gedankengang."
+      "zitat": "Das ist eine der bittersten Einsichten dieses Krieges.",
+      "problem": "Die Kapitelenden greifen oft auf Merksätze zurück, die den Gedanken ansagen oder zusammenfassen, etwa auch Auch das ist eine Lektion. Das wirkt belehrend und nimmt dem Schluss einzelner Abschnitte die Wucht."
     },
     {
       "feld": "form",
       "zitat": "auf Deutsch etwa: Erinnern Sie sich an Nayirah, die Zeugin für Kuwait?",
-      "problem": "Im Text mischen sich typografische und gerade Anführungszeichen, etwa bei der Überschrift des MacArthur-Beitrags und bei einigen Zitaten. Das wirkt unsauber und ist zu vereinheitlichen."
+      "problem": "Im englischen Titel des Meinungsbeitrags steht ein gerades Anführungszeichen statt der deutschen Anführungszeichen, und auch in einigen englischen Zitaten im Text fehlt die typografische Form. Das fällt beim Lesen kaum auf, passt aber nicht zur übrigen Setzung."
     }
   ],
-  "urteil": "Lohnt sich: Der Text hat einen starken Einstieg und eine klare Leitfrage, doch im Mittelteil werden Daten und Namen so dicht gestapelt, dass die Erzählung mehrfach an Schwung verliert.",
+  "urteil": "Lesenswert, weil der Einstieg eine starke Szene hat und die Leitfrage bis zum Schluss beantwortet wird; die dichten Namens- und Datenketten in der Mitte verlangen aber Geduld.",
   "datum": "2026-12-31",
-  "stand": "63d7d6b6fbed"
+  "stand": "6e7883363af6"
 }

@@ -1,0 +1,27 @@
+{
+  "datei": "content/querschnitt/giganten/07-zukunft-kurz.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg ist eine Szene am Fluss, danach wird vor allem argumentiert und erklärt; die Schlussabschnitte bleiben in dieser Erklärlage und werden eher nachdenklich als spannend.",
+  "ton_zitat": "Macht entsteht dort, wo andere nicht ausweichen können.",
+  "dichte": "passend",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine schmale Insel im Susquehanna, darauf hohe Kühltürme.",
+    "grund": "Das Bild setzt die Szene sofort, und der Bogen von dieser Insel zu den Rechenzentren von heute trägt den ganzen Kurztext."
+  },
+  "befunde": [
+    {
+      "feld": "stil",
+      "zitat": "Wie lange hält so ein Vorsprung?",
+      "problem": "Fragen am Ende fast jedes Abschnitts, dazu Formeln wie „Das heißt nicht … Es heißt aber …“ und Merksätze wie „Auch die neueste Macht hängt an alten Dingen.“. Das wirkt auf Dauer nach Schema und nimmt den einzelnen Schlüssen die Wucht."
+    }
+  ],
+  "urteil": "Lohnt sich das Lesen: ja, der Text hat eine klare Frage, einen starken Einstieg und einen Schluss, der an den Anfang zurückführt; die Stilmuster bremsen nur leicht.",
+  "datum": "2026-12-31",
+  "stand": "87481e096a06"
+}

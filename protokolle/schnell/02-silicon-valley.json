@@ -1,0 +1,37 @@
+{
+  "datei": "content/querschnitt/giganten/02-silicon-valley.md",
+  "ton": 3,
+  "ton_grund": "Erklärung mit Erzählanteil: Der Einstieg und Menschen wie Terman, Shockley und Rock tragen den Text, die Abschnitte zu Staat, Chipexport und Kartellen sind dagegen überwiegend Zusammenhang und Datenfolge.",
+  "ton_zitat": "Der Staat ist auch Kunde geblieben.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "teils",
+  "staerke": {
+    "zitat": "Wer ein neues Telefon auspackt und den Browser öffnet, tippt meist einfach los.",
+    "grund": "Der Einstieg holt den Leser aus dem eigenen Alltag und führt von dort zur Frage, wer die Suchanfrage beantwortet."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Der Kongress hat im Dezember 2026 nachgelegt und ein Gesetzespaket beschlossen",
+      "problem": "Im Abschnitt über den Staat folgen Daten, Gesetze und Fristen in kurzen Abständen aufeinander: Oktober 2022, April 2025, Ende 2025, 2026, Dezember 2026, 27. Dezember, Januar 2027. Man muss zurücklesen, um den Ablauf zu behalten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Ein Programm, das einmal geschrieben ist, lässt sich eben in vielen Ländern zugleich anbieten.",
+      "problem": "Am Ende fast jedes Absatzes steht ein Merksatz, der den Gedanken schon Gesagte noch einmal ausspricht. Das macht den Text an den Stellen bemüht, an denen er selbst sicher ist."
+    },
+    {
+      "feld": "form",
+      "zitat": "der Staat sei der eigentliche Wagnisträger gewesen",
+      "problem": "Der Buchtitel „The Entrepreneurial State“ steht im Fließtext mit geraden Anführungszeichen statt mit deutschen Anführungszeichen."
+    }
+  ],
+  "urteil": "Lesenswerter Längsschnitt mit starken Fallgeschichten; die Abschnitte über Staat und Chipexport sind dicht und fallen gegen den Rest ab, aber der Faden bleibt erhalten.",
+  "datum": "2026-12-31",
+  "stand": "66637ee0f524"
+}

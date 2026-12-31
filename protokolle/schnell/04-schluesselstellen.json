@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/giganten/04-schluesselstellen.md",
+  "ton": 3,
+  "ton_grund": "Der Einstieg in Alliston und die Kapitel über Chang, die Gründung von ASML und das Hynix-Überleben tragen Menschen und Konflikte; die Passagen über Japans Stoffe, den Engpass als Waffe und den Schluss erklären dagegen überwiegend, der Ton bleibt also im Verlauf bei Erklärung mit erzählenden Einsprengseln.",
+  "ton_zitat": "Jede neue Generation von Fabriken kostet mehr als die vorige.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Es fehlte kein Motor und kein Stahl. Es fehlten winzige Chips.",
+    "grund": "Ein kurzer, konkreter Einstieg, der das Thema und die Leitfrage zugleich stellt; der Schluss in Alliston nimmt ihn wieder auf."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "ist es ungefähr die Hälfte, bei manchen Anlagen zum Auftragen dieser Lacke fast neun Zehntel",
+      "problem": "Im Japan-Absatz stehen drei Anteilswerte mit wechselnden Bezugsgrößen hintereinander, Siliziumscheiben, Lacke und Lackauftrag. Man muss zurücklesen, um zu sehen, was wozu gehört."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Gerade die Langsamkeit ist der Kern der Sache.",
+      "problem": "Solche Merksätze stehen am Ende vieler Absätze, etwa auch bei Die Fabrik schuf damit ihre eigene Kundschaft oder Das macht die Lage für Europa unbequem. Das Muster wird über das ganze Stück spürbar und bremst den Lesefluss."
+    }
+  ],
+  "urteil": "Lesenswert als Längsschnitt, der die Leitfrage Schritt für Schritt beantwortet; die Zahlenketten in der Japan- und Korea-Passage verlangen Zurückblättern, und der Schluss hält, was der Einstieg verspricht.",
+  "datum": "2026-12-31",
+  "stand": "179a6b3edceb"
+}

@@ -1,0 +1,32 @@
+{
+  "datei": "content/querschnitt/giganten/07-zukunft.md",
+  "ton": 3,
+  "ton_grund": "Die Reihe beginnt szenisch am Reaktor auf Three Mile Island, danach überwiegt die Erklärung, und nur der Starlink-Abschnitt erzählt wieder mit Personen; der Ton bleibt im Verlauf gleich.",
+  "ton_zitat": "Die Erfindung allein reicht fast nie.",
+  "dichte": "dicht",
+  "verstaendlichkeit": "gut",
+  "stil": "teils",
+  "inhalt": "gut",
+  "deutung": "gut",
+  "aufbau": "gut",
+  "form": "gut",
+  "staerke": {
+    "zitat": "Eine Technik wird groß, und plötzlich hängt sie an etwas sehr Altem und Langsamem.",
+    "grund": "Der Reaktor vom Anfang wird zum Bild für die ganze Reihe und trägt den Text bis zur Schlussfrage, ohne dass der Artikel ihn erklären muss."
+  },
+  "befunde": [
+    {
+      "feld": "dichte",
+      "zitat": "Damit wird Anfang Januar wohl gegen den Willen des Präsidenten Gesetz, dass die modernsten Chips nicht nach China gehen dürfen.",
+      "problem": "Der Abschnitt über das Chip-Gesetz und die Rechnen-Kapitel allgemein packen Kongress, Präsident, Lizenzen, H200, Stromauktionen und Firmennamen in wenige Absätze; man muss zurücklesen, um den Faden zu halten."
+    },
+    {
+      "feld": "stil",
+      "zitat": "Auch das ist eine Form, die Zukunft zu besetzen.",
+      "problem": "Am Ende vieler Absätze steht ein Merksatz wie dieser oder „Eine Struktur zu kennen, ist erst der Anfang eines langen und teuren Wegs“; das wirkt bei einem langen Text wie ein Muster und nimmt dem Schluss einzelner Absätze die Wirkung."
+    }
+  ],
+  "urteil": "Ja, der Schluss bündelt die Reihe klar und kehrt zur Insel zurück; die dichten Zahlenabschnitte im Mittelteil verlangen dafür mehr Aufmerksamkeit als der Rest.",
+  "datum": "2026-12-31",
+  "stand": "73e618031bd1"
+}
