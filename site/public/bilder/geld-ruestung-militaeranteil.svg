@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 466" width="720" height="466" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img">
+<title>Anteil des Militärs am Volkseinkommen</title>
+<desc>Säulen: 1933 etwa 1 Prozent, 1935 rund 10, 1936 11, 1938 rund 17 Prozent und mehr.</desc>
+<style>
+.bg{fill:#fbf8f1} .t{fill:#222} .m{fill:#555} .box{fill:#fff;stroke:#999} .h{fill:#f4e4cf;stroke:#c8782f} .l{stroke:#666;stroke-width:2.5;fill:none} .p{fill:#666} .a{fill:#2f6f8f}
+@media (prefers-color-scheme: dark){.bg{fill:#1c1b19} .t{fill:#eee} .m{fill:#bbb} .box{fill:#262522;stroke:#777} .h{fill:#3a2d1f;stroke:#e6a25c} .l{stroke:#aaa} .p{fill:#aaa} .a{fill:#6fb0d0}}
+</style>
+<rect class="bg" width="720" height="466"/>
+<text x="24" y="38" class="t" font-size="24" text-anchor="start" font-weight="700">Anteil des Militärs am Volkseinkommen</text>
+<text x="24" y="66" class="m" font-size="18" text-anchor="start">Deutsches Reich, gerundete Werte, in Prozent</text>
+<rect class="a" x="60" y="366" width="105" height="14"/>
+<text x="112" y="356" class="t" font-size="18" text-anchor="middle" font-weight="700">etwa 1</text>
+<text x="112" y="408" class="t" font-size="18" text-anchor="middle">1933</text>
+<rect class="a" x="225" y="240" width="105" height="140"/>
+<text x="277" y="230" class="t" font-size="18" text-anchor="middle" font-weight="700">rund 10</text>
+<text x="277" y="408" class="t" font-size="18" text-anchor="middle">1935</text>
+<rect class="a" x="390" y="226" width="105" height="154"/>
+<text x="442" y="216" class="t" font-size="18" text-anchor="middle" font-weight="700">11</text>
+<text x="442" y="408" class="t" font-size="18" text-anchor="middle">1936</text>
+<rect class="a" x="555" y="142" width="105" height="238"/>
+<text x="607" y="132" class="t" font-size="18" text-anchor="middle" font-weight="700">17 und mehr</text>
+<text x="607" y="408" class="t" font-size="18" text-anchor="middle">1938</text>
+<path class="l" d="M40 380 H680"/>
+<text x="24" y="444" class="m" font-size="18" text-anchor="start">1938: nach Österreich und Sudetenland.</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 512" width="720" height="512" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<style>
+.bg{fill:#fbfaf6}.t{fill:#1f2421}.s{fill:#535c56}.a{fill:#b4532a}.r{fill:#8aa596}.rah{fill:none;stroke:#1f2421;stroke-width:2}
+@media (prefers-color-scheme:dark){.bg{fill:#171b19}.t{fill:#eceee9}.s{fill:#b9c0ba}.a{fill:#e68a5c}.r{fill:#4f6b5c}.rah{stroke:#eceee9}}
+</style>
+<rect class="bg" width="720" height="512"/>
+<text class="t" x="36" y="50" font-size="28" font-weight="700">Wohin das Hilfsgeld floss</text>
+<text class="s" x="36" y="80" font-size="19">Erste und zweite Hilfe für Griechenland, ein Feld = ein Zwanzigstel</text>
+<g class="r">
+<rect x="164" y="108" width="72" height="72" rx="6"/><rect x="244" y="108" width="72" height="72" rx="6"/><rect x="324" y="108" width="72" height="72" rx="6"/><rect x="404" y="108" width="72" height="72" rx="6"/><rect x="484" y="108" width="72" height="72" rx="6"/>
+<rect x="164" y="188" width="72" height="72" rx="6"/><rect x="244" y="188" width="72" height="72" rx="6"/><rect x="324" y="188" width="72" height="72" rx="6"/><rect x="404" y="188" width="72" height="72" rx="6"/><rect x="484" y="188" width="72" height="72" rx="6"/>
+<rect x="164" y="268" width="72" height="72" rx="6"/><rect x="244" y="268" width="72" height="72" rx="6"/><rect x="324" y="268" width="72" height="72" rx="6"/><rect x="404" y="268" width="72" height="72" rx="6"/><rect x="484" y="268" width="72" height="72" rx="6"/>
+<rect x="244" y="348" width="72" height="72" rx="6"/><rect x="324" y="348" width="72" height="72" rx="6"/><rect x="404" y="348" width="72" height="72" rx="6"/><rect x="484" y="348" width="72" height="72" rx="6"/>
+</g>
+<rect class="rah" x="165" y="349" width="70" height="70" rx="6" stroke-dasharray="6 4"/>
+<rect class="a" x="165" y="362" width="70" height="57" rx="4"/>
+<rect class="a" x="36" y="446" width="22" height="22" rx="3"/>
+<text class="t" x="68" y="464" font-size="19">laufender Haushalt: weniger als ein Feld</text>
+<rect class="r" x="36" y="474" width="22" height="22" rx="3"/>
+<text class="t" x="68" y="492" font-size="19">der Rest: alte Schulden, Zinsen, Kapital für Banken</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" font-family="system-ui, sans-serif">
+<style>.bg{fill:#fbf8f1}.t{fill:#222}.l{stroke:#777;stroke-width:2}.b{fill:#2f6b4f}@media (prefers-color-scheme:dark){.bg{fill:#1c1b19}.t{fill:#eee}.l{stroke:#999}.b{fill:#7fc3a0}}</style>
+<rect class="bg" width="720" height="420"/>
+<text class="t" x="30" y="42" font-size="24" font-weight="bold">Auslandsschulden Lateinamerikas</text>
+<text class="t" x="30" y="72" font-size="19">in Milliarden US-Dollar</text>
+<rect class="b" x="80" y="339" width="130" height="21"/>
+<text class="t" x="145" y="329" font-size="22" text-anchor="middle">29</text>
+<text class="t" x="145" y="392" font-size="20" text-anchor="middle">Ende 1970</text>
+<rect class="b" x="295" y="243" width="130" height="117"/>
+<text class="t" x="360" y="233" font-size="22" text-anchor="middle">159</text>
+<text class="t" x="360" y="392" font-size="20" text-anchor="middle">Ende 1978</text>
+<rect class="b" x="510" y="120" width="130" height="240"/>
+<text class="t" x="575" y="110" font-size="22" text-anchor="middle">327</text>
+<text class="t" x="575" y="392" font-size="20" text-anchor="middle">1982</text>
+<line class="l" x1="50" y1="360" x2="670" y2="360"/>
+</svg>

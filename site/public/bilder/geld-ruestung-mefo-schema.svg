@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 630" width="720" height="630" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img">
+<title>So lief ein Mefo-Wechsel</title>
+<desc>Ein Rüstungswerk liefert und bekommt einen Wechsel, den die Scheinfirma Mefo annimmt. Das Reich garantiert ihn. Die Bank des Werks gibt dafür Geld, die Reichsbank kauft den Wechsel jederzeit an.</desc>
+<style>
+.bg{fill:#fbf8f1} .t{fill:#222} .m{fill:#555} .box{fill:#fff;stroke:#999} .h{fill:#f4e4cf;stroke:#c8782f} .l{stroke:#666;stroke-width:2.5;fill:none} .p{fill:#666} .a{fill:#2f6f8f}
+@media (prefers-color-scheme: dark){.bg{fill:#1c1b19} .t{fill:#eee} .m{fill:#bbb} .box{fill:#262522;stroke:#777} .h{fill:#3a2d1f;stroke:#e6a25c} .l{stroke:#aaa} .p{fill:#aaa} .a{fill:#6fb0d0}}
+</style>
+<rect class="bg" width="720" height="630"/>
+<text x="24" y="38" class="t" font-size="24" text-anchor="start" font-weight="700">So lief ein Mefo-Wechsel</text>
+<text x="24" y="66" class="m" font-size="18" text-anchor="start">Rüstung bezahlt, ohne dass der Haushalt sie zeigt</text>
+<rect x="110" y="90" width="500" height="70" class="box" rx="8"/>
+<text x="360.0" y="119.0" class="t" font-size="18" text-anchor="middle" font-weight="700">Rüstungswerk</text>
+<text x="360.0" y="143.0" class="t" font-size="18" text-anchor="middle">liefert etwa Geschütze an die Wehrmacht</text>
+<path class="l" d="M360 162 V198"/><path class="p" d="M360 208 l-7 -14 h14 z"/>
+<text x="376" y="190" class="m" font-size="18" text-anchor="start">bekommt einen Wechsel</text>
+<rect x="110" y="210" width="500" height="94" class="h" rx="8"/>
+<text x="360.0" y="239.0" class="t" font-size="18" text-anchor="middle" font-weight="700">Mefo</text>
+<text x="360.0" y="263.0" class="t" font-size="18" text-anchor="middle">Scheinfirma nimmt den Wechsel an;</text>
+<text x="360.0" y="287.0" class="t" font-size="18" text-anchor="middle">dahinter garantiert das Reich</text>
+<path class="l" d="M360 306 V342"/><path class="p" d="M360 352 l-7 -14 h14 z"/>
+<text x="376" y="334" class="m" font-size="18" text-anchor="start">Werk reicht ihn weiter</text>
+<rect x="110" y="354" width="500" height="70" class="box" rx="8"/>
+<text x="360.0" y="383.0" class="t" font-size="18" text-anchor="middle" font-weight="700">Bank des Werks</text>
+<text x="360.0" y="407.0" class="t" font-size="18" text-anchor="middle">gibt dafür Geld</text>
+<path class="l" d="M360 426 V462"/><path class="p" d="M360 472 l-7 -14 h14 z"/>
+<text x="376" y="454" class="m" font-size="18" text-anchor="start">kann ihn jederzeit verkaufen</text>
+<rect x="110" y="474" width="500" height="70" class="box" rx="8"/>
+<text x="360.0" y="503.0" class="t" font-size="18" text-anchor="middle" font-weight="700">Reichsbank</text>
+<text x="360.0" y="527.0" class="t" font-size="18" text-anchor="middle">kauft ihn an und bezahlt mit neuem Geld</text>
+<text x="360" y="582" class="m" font-size="18" text-anchor="middle">Laufzeit: erst ein halbes Jahr, verlängert bis fünf Jahre</text>
+<text x="360" y="608" class="m" font-size="18" text-anchor="middle">Zins: vier Prozent</text>
+</svg>

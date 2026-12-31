@@ -600,6 +600,40 @@ export const UMBRUECHE: Reihe[] = [
     ],
     wirkung: [],
   },
+  {
+    slug: 'geld-und-macht', titel: 'Das Geld hinter der Macht', leittitel: 'Wer lieh, wer zahlte, wer bestimmte',
+    wirkungTitel: 'Zum Weiterlesen',
+    text: 'Herrscher brauchen Geld, und manche brauchen Gläubiger. Wann bestimmt mit, wer zahlt, und wer begleicht am Ende die Rechnung?',
+    zeit: 'Antike bis heute', von: -431,
+    gruppen: [
+      { titel: 'Die Frage', teile: [
+        { topic: 'geld-wer-bezahlt', titel: 'Wer bezahlt die Macht?', zeit: 'Antike – 1923', text: 'Steuern, Beute, Ämter, schlechtes Geld und Schulden.' },
+      ] },
+      { titel: 'Fürsten und ihre Bankiers', teile: [
+        { topic: 'geld-florenz', titel: 'Wenn der König nicht zahlt', zeit: '1300 – 1494', text: 'Bardi, Peruzzi, Medici: leihen, wo niemand klagen kann.' },
+        { topic: 'geld-fugger', titel: 'Die gekaufte Krone', zeit: '1485 – 1650', text: 'Was Jakob Fugger für sein Geld bekam.' },
+      ] },
+      { titel: 'Staaten lernen borgen', teile: [
+        { topic: 'geld-amsterdam', titel: 'Die Stadt, die billig borgen konnte', zeit: '17. Jahrhundert', text: 'Warum Holland seine Kriege auf Kredit führen konnte.' },
+        { topic: 'geld-frankreich-england', titel: 'Zwei Schuldner', zeit: '1715 – 1815', text: 'Warum kippte das reiche Frankreich und nicht England?' },
+      ] },
+      { titel: 'Bankiers, Gläubiger, Fremdherrschaft', teile: [
+        { topic: 'geld-anleihebankiers', titel: 'Konnte Rothschild einen Krieg verbieten?', zeit: '1760 – 1890', text: 'Macht und Mythos der Anleihebankiers.' },
+        { topic: 'geld-pfand', titel: 'Der Staat als Pfand', zeit: '1825 – 1914', text: 'Haiti, Konstantinopel, Kairo, Peking: wann aus Schulden Herrschaft wird.' },
+        { topic: 'geld-morgan', titel: 'Hinter verschlossener Tür', zeit: '1830 – 1913', text: 'Wurde J. P. Morgan stärker als der Staat?' },
+      ] },
+      { titel: 'Zwei Weltkriege', teile: [
+        { topic: 'geld-weltkrieg', titel: 'Wer bezahlte den Ersten Weltkrieg?', zeit: '1904 – 1918', text: 'Anleihen, Morgan und deutsches Geld für Russland.' },
+        { topic: 'geld-reparationen', titel: 'Schulden im Kreis', zeit: '1919 – 1933', text: 'Reparationen, Kriegskredite und das Geld der Wall Street.' },
+        { topic: 'geld-ruestung', titel: 'Kanonen auf Wechsel', zeit: '1932 – 1948', text: 'Wer Hitlers Krieg bezahlte und wie seine Gegner zahlten.' },
+      ] },
+      { titel: 'Die neuen Gläubiger', teile: [
+        { topic: 'geld-dollar', titel: 'Der Dollar regiert mit', zeit: '1944 – 2000', text: 'Wer bestimmt, wenn der Gläubiger ein Amt ist?' },
+        { topic: 'geld-heute', titel: 'Wer bestimmt heute?', zeit: '2000 – heute', text: 'Von Lehman Brothers bis zu Russlands eingefrorenem Geld.' },
+      ] },
+    ],
+    wirkung: ['geschichte-des-geldes', 'england-geld-krieg', 'handel-und-macht'],
+  },
 ];
 
 /** Denken & Deuten: Fragen an die Geschichte und an das, was wir aus ihr schließen. */
