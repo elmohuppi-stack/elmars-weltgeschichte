@@ -766,6 +766,35 @@ export const DENKEN: Reihe[] = [
     wirkung: ['china-staat-heute', 'china-beamte', 'papsttum', 'iran-moderne', 'das-kurze-20-jahrhundert-1914-1991'],
   },
   {
+    slug: 'habsburg', titel: 'Besser mit Krone?', leittitel: 'Habsburg und die Kunst, oben zu bleiben',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Mehr als 600 Jahre hielt sich ein Haus an der Spitze. Sind Monarchien also der stabilere Staat? Eine Probe an den Habsburgern, mit den Königen, ihren Helfern und dem Preis.',
+    bild: '/bilder/habsburg-maria-theresia-meytens.jpg',
+    ausschnitt: 'center 25%',
+    zeit: '1273 bis 1918', von: 1273,
+    gruppen: [
+      { titel: 'Der unwahrscheinliche Aufstieg', teile: [
+        { topic: 'habsburg-graf', titel: 'Der harmlose Graf', zeit: '1273 – 1358', text: 'Rudolf wird König, besiegt Ottokar und verschafft seinen Söhnen Österreich.' },
+        { topic: 'habsburg-faelschung', titel: 'Fälschen und verlieren', zeit: '1291 – 1439', text: 'Eine erfundene Vergangenheit und Niederlagen gegen die Eidgenossen.' },
+        { topic: 'habsburg-friedrich', titel: 'Der Kaiser, der wartete', zeit: '1440 – 1493', text: 'Friedrich III. verliert viel und überlebt alle.' },
+        { topic: 'habsburg-heiraten', titel: 'Heiraten, erben, borgen', zeit: '1477 – 1526', text: 'Burgund, Spanien, Böhmen, Ungarn und das Geld der Fugger.' },
+      ] },
+      { titel: 'Weltmacht und Krisen', teile: [
+        { topic: 'habsburg-karl-v', titel: 'Zu groß für einen Menschen', zeit: '1519 – 1558', text: 'Karl V. und ein Reich, das er am Ende aufteilt.' },
+        { topic: 'habsburg-glaubenskrieg', titel: 'Ein Gott, ein Herrscher', zeit: '1576 – 1648', text: 'Gegenreformation, Fenstersturz und dreißig Jahre Krieg.' },
+        { topic: 'habsburg-prinz-eugen', titel: 'Wien hält', zeit: '1683 – 1740', text: 'Belagerung, Prinz Eugen und das Geld, das die Großmacht trug.' },
+      ] },
+      { titel: 'Der Staat entsteht', teile: [
+        { topic: 'habsburg-maria-theresia', titel: 'Die Frau, die den Staat baute', zeit: '1740 – 1780', text: 'Steuern, Ämter, Schulen und die Leute, die sie entwarfen.' },
+        { topic: 'habsburg-joseph', titel: 'Alles sofort', zeit: '1780 – 1792', text: 'Josephs Reformen, der Widerstand und der Rückzug.' },
+        { topic: 'habsburg-metternich', titel: 'Stillstand oder Frieden?', zeit: '1792 – 1848', text: 'Franz I., Metternich und die Revolution.' },
+        { topic: 'habsburg-franz-joseph', titel: 'Viele Völker, ein Kaiser', zeit: '1848 – 1914', text: 'Völkerkerker oder früher Versuch eines gemeinsamen Europas?' },
+        { topic: 'habsburg-1918', titel: '1918 und die Rechnung', zeit: '1914 – 1918', text: 'Das Ende und die Bilanz: War die Krone der bessere Staat?' },
+      ] },
+    ],
+    wirkung: ['herrschaft-der-koenige', 'was-ein-staat-koennen-muss', 'wie-reiche-enden'],
+  },
+  {
     slug: 'herrschaft', titel: 'Wer soll herrschen?', leittitel: 'Auslese, Kontrolle und Ablösung',
     wirkungTitel: 'Wo die Reihe anschließt',
     text: 'Wie kommen Menschen an die Spitze, was lernen sie dabei, wer prüft sie und wie wird man sie wieder los?',
