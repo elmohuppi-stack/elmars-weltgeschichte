@@ -15,12 +15,14 @@ region: ["Welt"]
 farbe: "ocker"
 zeit: "Von etwa 21.000 v. Chr. bis heute"
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-31
 ---
 
 # Entwurf
 
 Ein Hang im Südosten der Türkei, in den Sechzigerjahren. Der Pflanzenforscher Jack Harlan streift wildes Einkorn mit der bloßen Hand ab, eine alte Weizenart. In einer Stunde kommen rund zwei Kilogramm zusammen. Drei Wochen fleißiges Sammeln, rechnet er, brächten einer Familie mehr Korn ein, als sie in zwölf Monaten verbraucht.
+
+![Foto mehrerer heller Einkorn-Ährchen mit Grannen und kurzen Stielansätzen, dazwischen ein einzelnes braunes Korn.](/bilder/dom-pflanzen-einkorn.jpg "Ährchen von angebautem Einkorn aus der Genbank des US-Landwirtschaftsministeriums, dazu ein einzelnes Korn. Die Hüllen müssen erst weg, bevor man etwas zu essen hat. | Bild: [USDA/ARS, National Plant Germplasm System, über Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Usdaeinkorn1_Triticum_monococcum.jpg), gemeinfrei.")
 
 Nur warten darf man nicht. Sobald die Körner reif sind, zerbricht die Ähre, und der Wind oder eine streifende Hand verteilt die Stücke auf dem Boden. So sät sich die Pflanze selbst aus. Der Weizen auf den Feldern von heute tut das nicht mehr. Er steht reif im Sommer und hält seine Körner fest, bis eine Maschine sie herausschlägt. Ohne jemanden, der ihn sät, käme er kaum durch ein zweites Jahr.
 
@@ -47,6 +49,8 @@ Die Gegenseite hält dagegen, dass sich eine rasche Zähmung bisher an keinem gu
 ## Kolben, Knollen, Schösslinge
 
 Anderswo lief die Geschichte anders. In Mexiko wächst die Teosinte, ein buschiges Gras, dessen winzige Ähre rund ein Dutzend Körner in steinharten Kapseln trägt. Aus ihr entstand der Mais mit Hunderten nackter Körner am Kolben. Lange bestritten Botaniker, dass so etwas möglich sei. Die Genetik hat die Verwandtschaft im Wesentlichen bestätigt. Eine kleine Änderung im Erbgut genügt etwa, damit die harte Kapsel verkümmert und das Korn frei liegt. Für die Pflanze ist das riskant, für den Menschen wird daraus Essen.
+
+![Drei Fruchtstände untereinander auf rotem Grund: oben die schmale Ähre der Teosinte mit einer Reihe dreieckiger Kapseln, in der Mitte ein kleiner Kolben, unten ein großer Maiskolben.](/bilder/dom-pflanzen-teosinte-mais.jpg "Oben Teosinte, unten Mais, dazwischen eine Kreuzung aus beiden. | Bild: John Doebley, [über Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maize-teosinte.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.de), neu gespeichert.")
 
 In den Anden hieß das Hindernis Gift. Wilde Kartoffeln enthalten bittere Stoffe, die krank machen. Menschen aßen die Knollen mit einer Sauce aus feinem Ton, der solche Stoffe binden kann. Oder sie ließen sie in den Frostnächten erfrieren und trockneten sie.
 

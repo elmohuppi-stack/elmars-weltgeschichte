@@ -11,7 +11,7 @@ art: "Längsschnitt"
 region: ["Europa"]
 related: ["demokratie-1989", "deutschland-seit-1945", "ende-der-sowjetunion"]
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-31
 erschienen: "2026-12-29"
 farbe: "blau"
 von: 1989
@@ -22,6 +22,8 @@ zeit: "Der 9. November 1989 und wie man ihn später erzählte"
 # Entwurf
 
 Harald Jäger wollte nur zu Abend essen. Der Offizier hatte Dienst am Grenzübergang Bornholmer Straße in Ost-Berlin, holte sich Brötchen und Tee und sah nebenbei die Nachrichten. Dort sagte ein Funktionär der Staatspartei, die neue Reiseregelung gelte sofort. Dem Mann blieb der Bissen im Hals stecken. Wenige Stunden später drängten sich Tausende vor seinem Schlagbaum, und von oben kam keine brauchbare Weisung. Gegen Mitternacht ließ er die Kontrollen einstellen. So wurde der 9. November 1989 zu einem Datum, das fast jeder kennt. Aber was für eine Nacht war das eigentlich? Und wie kann dasselbe Ereignis für die einen Befreiung sein und für andere Verlust?
+
+![Eine dichte Menschenmenge geht über eine stählerne Bogenbrücke.](/bilder/nacht-bornholmer.jpg "Die Brücke an der Bornholmer Straße am 18. November 1989, neun Tage nach jener Nacht. Ein Foto vom selben Ort, nicht vom selben Abend. | Bild: Bundesarchiv, Bild 183-1989-1118-018, Robert Roeske, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1118-018,_Berlin,_Grenz%C3%BCbergang_Bornholmer_Stra%C3%9Fe.jpg), [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.de), verkleinert.")
 
 ## Wer hat das Tor geöffnet?
 

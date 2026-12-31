@@ -15,7 +15,7 @@ zeit: "1815 bis 1898"
 region: ["Europa"]
 farbe: "grau"
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-31
 ---
 
 # Entwurf
@@ -25,6 +25,8 @@ Berlin, ein Abend im Juli 1870. Der Ministerpräsident sitzt mit zwei Generälen
 Da kommt ein Telegramm aus Bad Ems. Der französische Botschafter hat den König auf der Promenade abgefangen und eine Zusage für alle Zukunft verlangt. Der König hat abgelehnt und überlässt es seinem Minister, ob man die Sache veröffentlicht. Bismarck nimmt einen Stift. Er streicht, zieht zusammen und formuliert um, bis aus dem Bericht über eine abgelehnte Forderung eine Abfuhr geworden ist. Sechs Tage später erklärt Frankreich den Krieg.
 
 Bismarck führt keine Partei, befehligt keine Truppen und wurde in sein Amt nicht gewählt. Seine Macht hängt am Vertrauen eines alten Königs. Wie konnte ein solcher Mann Europa neu ordnen? Und was ließ er zurück?
+
+![Schwarzweißfotografie: Der alte Bismarck im Brustbild, mit kahlem Kopf, buschigen Brauen und weißem Schnurrbart, in dunklem Rock, den Blick zur Seite gerichtet.](/bilder/bismarck-portraet-1890.jpg "Bismarck auf einer Fotografie von Jacques Pilartz aus dem Jahr 1890, dem Jahr seiner Entlassung. Als er die Depesche kürzte, war er zwanzig Jahre jünger. | Bild: Jacques Pilartz, Bundesarchiv, Bild 146-2005-0057, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2005-0057,_Otto_von_Bismarck.jpg), gemeinfrei.")
 
 ## Der letzte Ausweg eines Königs
 
@@ -41,6 +43,8 @@ Wenige Tage später erklärt Bismarck im Ausschuss des Parlaments, die großen F
 Der dritte Krieg beginnt mit dem gekürzten Telegramm. Ob Bismarck ihn von langer Hand geplant hat, ist bis heute umstritten. Neuere Biografen sehen einen Mann, der sich mehrere Wege offenhält und den nimmt, der sich gerade anbietet. Den Krieg nahm er jedenfalls in Kauf.
 
 Am 18. Januar 1871 wird Wilhelm im Spiegelsaal von Versailles Kaiser. Draußen liegen deutsche Heere um das hungernde Paris. Frankreich verliert das Elsass und einen Teil Lothringens, und niemand fragt die Menschen dort. Aus dem Gegner wird für Jahrzehnte ein Feind.
+
+![Gemälde eines Prunksaals mit hohen Spiegelbögen: Links steht Wilhelm auf einem Podest vor Fahnen, in der Mitte Bismarck in weißer Uniform, um sie Offiziere, die Helme und Säbel heben.](/bilder/bismarck-kaiserproklamation.jpg "Anton von Werner malte diese dritte Fassung der Kaiserproklamation 1885, vierzehn Jahre nach dem Ereignis, im Auftrag der Königsfamilie als Geschenk zu Bismarcks 70. Geburtstag. Der Kanzler steht hell in der Mitte: ein Erinnerungsbild, keine Momentaufnahme. | Bild: Anton von Werner, Bismarck-Museum Friedrichsruh, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_(3._Fassung_1885).jpg), gemeinfrei.")
 
 Bismarck wird Reichskanzler. Die Männer wählen nun einen Reichstag. Er kann Gesetze und Geld verweigern, den Kanzler aber nicht stürzen.
 

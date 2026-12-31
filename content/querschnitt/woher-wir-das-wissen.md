@@ -14,7 +14,7 @@ zeit: "Von Herodot bis heute"
 region: ["Welt"]
 farbe: "grau"
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-31
 erschienen: "2026-12-29"
 fragen:
   - frage: "Was ist der Unterschied zwischen einer Spur und einem Bericht?"
@@ -121,6 +121,8 @@ In Berlin hängt ein rundes Bild, kaum größer als ein Teller. Es ist mit Tempe
 
 Die Antikensammlung [beschreibt den Vorgang](https://smb.museum-digital.de/object/9185) so: Kaiser Caracalla ließ im Jahr 212 seinen Bruder Geta ermorden und verfügte, dass dessen Andenken getilgt werde. Auf dem Familienbild verschwand daraufhin Getas Gesicht. Es gibt auch die Ansicht, dass man die beiden Jungen anders zuordnen könnte. Dass jemand mit Absicht ein Gesicht entfernt hat, sieht dagegen jeder, der vor der Tafel steht.
 
+![Rundes Gemälde einer Kaiserfamilie: ein Mann mit grauem Bart, eine Frau und ein Junge; daneben ist das Gesicht eines zweiten Kindes abgekratzt.](/bilder/wissen-geta-tondo.jpg "Die Berliner Rundtafel aus Ägypten, um 200 n. Chr. Wo Getas Gesicht war, ist nur noch ein Fleck: eine Spur der Tilgung. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_family_of_Septimius_Severus_-_Altes_Museum_-_Berlin_-_Germany_2017.jpg), gemeinfrei.")
+
 Dieses Bild ist zweierlei zugleich. Als es gemalt wurde, war es eine Art Mitteilung: So sieht die Kaiserfamilie aus, so soll man sie sich vorstellen. Als es zerkratzt wurde, entstand etwas anderes. Der Mensch, der das tat, wollte nicht der Nachwelt berichten, dass Geta verfemt war. Er wollte, dass Geta verschwindet. Gerade deshalb ist die leere Stelle ein so gutes Zeugnis.
 
 Historiker unterscheiden seit langem zwischen solchen Überresten und der Überlieferung. Ein Überrest ist liegen geblieben, weil etwas geschah: eine Scherbe, eine Steuerquittung, eine Brandschicht, ein Loch in einem Balken. Überlieferung ist, was jemand weitergeben wollte: eine Chronik, eine Inschrift auf einem Siegesdenkmal, ein Tagebuch, das für die Kinder gedacht ist. Ich nenne das im Folgenden Spur und Bericht.
@@ -136,6 +138,8 @@ Die beiden ersten großen Geschichtsschreiber, die wir aus Griechenland kennen, 
 ## Sagen, was man gehört hat
 
 Herodot aus Halikarnassos beginnt sein Werk mit einer Absicht. Er will, dass die Taten der Menschen [nicht vergessen werden](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D1%3Achapter%3D1%3Asection%3D0), die der Griechen wie die der anderen, und er will erklären, warum sie gegeneinander Krieg führten. Das war in der zweiten Hälfte des 5. Jahrhunderts vor Christus, und der große Krieg gegen die Perser lag noch nicht lange zurück.
+
+![Marmorbüste eines bärtigen Mannes mit dem griechischen Namen Herodotos auf dem Sockel.](/bilder/wissen-herodot-bueste.jpg "Herodot, wie man sich ihn in römischer Zeit vorstellte. Die Büste entstand im 2. Jahrhundert n. Chr., Jahrhunderte nach seinem Tod, und ist kein Porträt nach dem Leben. | Bild: [Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/245829), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 Herodot reiste, fragte und hörte zu. Er hatte kaum Akten, in die er sehen konnte. Was Priester, Händler oder die Nachkommen der Kämpfer erzählten, war oft alles, was es gab. Und diese Leute hatten ihre Gründe.
 
@@ -172,6 +176,8 @@ Herodot und Thukydides stehen am Anfang zweier Haltungen, die beide gebraucht we
 ## Die Urkunde, die zu viel wusste
 
 Die Konstantinische Schenkung war kein verstecktes Schriftstück. Sie stand in Sammlungen des Kirchenrechts, die überall gelesen wurden. Päpste beriefen sich auf sie. Wer den weltlichen Besitz der Kirche verteidigte, hatte mit ihr ein Dokument, das bis zum ersten christlichen Kaiser zurückreichte.
+
+![Wandbild: Ein Kaiser überreicht einem sitzenden Bischof eine kegelförmige Kopfbedeckung, dahinter Gefolge und Stadtmauern.](/bilder/wissen-schenkung-silvester.jpg "So zeigte man die Schenkung 1247 in der Silvesterkapelle von Santi Quattro Coronati in Rom: Konstantin ehrt den Papst. Das Bild entstand neun Jahrhunderte nach Konstantin und beweist nur, was man damals glaubte oder glauben lassen wollte. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sylvester_I_and_Constantine.jpg), gemeinfrei.")
 
 Ganz unbestritten war sie nie. Schon die Kanzlei Kaiser Ottos des Dritten erklärte sie im Jahr 1001 für [unecht](https://en.wikipedia.org/wiki/Donation_of_Constantine), freilich aus eigenem Interesse, denn es ging um Land. Dante beklagte in der „Göttlichen Komödie“ die Schenkung, zweifelte aber nicht an ihr, sondern an ihren Folgen. Und wenige Jahre vor Valla hatte der Gelehrte Nikolaus von Kues ihre Echtheit bereits mit guten Gründen bestritten.
 

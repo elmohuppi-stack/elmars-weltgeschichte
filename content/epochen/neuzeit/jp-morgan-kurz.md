@@ -15,7 +15,7 @@ bis: 1913
 zeit: "Von 1837 bis 1913"
 farbe: "gruen"
 created: "2026-12-31"
-updated: "2026-12-31"
+updated: 2026-12-31
 ---
 
 # Entwurf
@@ -40,11 +40,15 @@ Morgan bot an, gemeinsam mit dem Haus Rothschild Gold in Europa zu beschaffen, g
 
 1900 hörte Morgan beim Abendessen, wie ein Manager von Andrew Carnegie den Traum vom einen großen Stahlkonzern ausmalte. Bald darauf redeten beide in Morgans Haus bis zum Morgengrauen. Carnegie schrieb seinen Preis mit Bleistift auf ein Blatt: 480 Millionen Dollar. Morgan las ihn und nahm an. So entstand U.S. Steel, der erste Milliardenkonzern, auf dem Papier 1,4 Milliarden wert. Die Anlagen selbst schätzte eine Behörde später auf nur etwa 700 Millionen.
 
+![Schwarzweißfoto eines weißbärtigen Mannes im Anzug, der auf einem Stuhl sitzt.](/bilder/jp-morgan-carnegie.jpg "Andrew Carnegie 1913, zwölf Jahre nach dem Verkauf seiner Werke. | Bild: Theodore C. Marceau, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Andrew_Carnegie,_three-quarter_length_portrait,_seated,_facing_slightly_left,_1913_(cropped).jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de), verkleinert.")
+
 Die Differenz war die Hoffnung auf Preise ohne Wettbewerb. In den Werken standen viele Männer noch 1919 zwölf Stunden am Tag, manche sieben Tage in der Woche. Als sie streikten, verloren sie.
 
 ## Eingeschlossen in der Bibliothek
 
 In der Panik von 1907 entschied Morgan, wer gerettet wurde. Prüfer lasen für ihn die Bücher. Eine große Treuhandbank gab er auf, eine andere stützte er. In einer Novembernacht saßen die Chefs der Finanzhäuser in seiner Bibliothek, und so wird berichtet, die Türen waren abgeschlossen. Erst als sie 25 Millionen Dollar zusagten, durften sie gehen. Sein eigener Stahlkonzern durfte in denselben Tagen einen Konkurrenten übernehmen, mit dem Segen des Präsidenten.
+
+![Saal mit zwei Galerien voller vergitterter Bücherschränke unter einer reich bemalten Decke.](/bilder/geld-morgan-bibliothek.jpg "Der East Room in Morgans Bibliothek, heute Teil der Morgan Library & Museum, fotografiert 2015. Die Aufnahme zeigt den Raum lange nach jener Nacht. | Bild: Plvlarlc, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Morgan_Library_%26_Museum_East_Room.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 Allein war er nicht. Auch der Finanzminister legte Geld in New Yorker Banken. Aber wessen Haus überlebte, entschied ein Mann, den niemand gewählt hatte. Kurz darauf sagte ein Senator sinngemäß, man werde nicht immer einen Pierpont Morgan haben.
 

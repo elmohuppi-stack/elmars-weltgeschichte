@@ -14,7 +14,7 @@ zeit: "Von retuschierten Fotos bis zu erzeugten Bildern"
 region: ["Europa", "Welt"]
 farbe: "violett"
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-31
 erschienen: "2026-12-29"
 fragen:
   - frage: "Worum ging es im Prozess von David Irving gegen Deborah Lipstadt?"
@@ -195,11 +195,15 @@ Eine Fälschung muss nichts Neues erfinden. Man kann auch etwas entfernen.
 
 Es gibt ein Foto, das Stalin mit drei Begleitern am Moskau-Wolga-Kanal zeigt: Molotow, Woroschilow und einem kleinen Mann in Uniform. Dieser Mann, rechts im Bild, ist Nikolai Jeschow, der Chef der Geheimpolizei, unter dem in den Jahren des Großen Terrors Hunderttausende erschossen wurden. In einer späteren Fassung ist der Mann verschwunden. Dort, wo er ging, ist jetzt Wasser. Jeschow war in Ungnade gefallen und wurde im Februar 1940 erschossen. Danach sollte es ihn neben Stalin nie gegeben haben. Die [Geschichte des Stalinismus](/artikel/stalinismus/) zeigt beide Bilder nebeneinander.
 
+![Schwarzweißfoto: Stalin geht mit drei Begleitern an einem Kanal entlang, rechts neben ihm ein kleiner Mann in Uniform.](/bilder/deutung-kanal-original.jpg "Das ursprüngliche Foto vom April 1937. Rechts neben Stalin geht Nikolai Jeschow, der Chef des Geheimdienstes. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nikolai_Yezhov_with_Stalin_and_Molotov_along_the_Volga%E2%80%93Don_Canal,_original.jpg), gemeinfrei.")
+
 Jeschow war kein Einzelfall. Am 5. Mai 1920 sprach Lenin in Moskau vor Soldaten, und im Vordergrund standen Leo Trotzki und Lew Kamenew. Beide wurden später zu Gegnern Stalins, und in veränderten Fassungen des Bildes fehlen sie. Der britische Designer David King hat jahrzehntelang solche Fassungen gesammelt und 1997 in dem Buch „The Commissar Vanishes“ nebeneinander gezeigt.
 
 Auch in der Tschoslowakei verschwand ein Mann aus einem berühmten Bild. Am 21. Februar 1948 sprach der Parteichef Klement Gottwald in Prag zu einer Menge, und neben ihm stand Vladimír Clementis. Clementis wurde später Außenminister, dann in einem Schauprozess verurteilt und im Dezember 1952 gehängt. Nach seinem Sturz wurde er aus dem Foto getilgt. Der Schriftsteller Milan Kundera beginnt seinen Roman „Das Buch vom Lachen und Vergessen“ mit dieser Szene: Clementis habe Gottwald seine Pelzmütze aufgesetzt, und von ihm sei nur die Mütze auf Gottwalds Kopf geblieben. Kundera erzählt das als Romanautor. Ob die Mütze wirklich Clementis gehörte, muss man nicht glauben, um das Bild zu verstehen.
 
 Was ist an diesen Retuschen Fälschung? Den Kanal gab es wirklich, und Stalin ging dort. Die Lüge liegt in der Behauptung, die ein Foto stillschweigend macht: So war es, als der Verschluss klickte. Ein retuschiertes Bild sagt, dass dort niemand neben Stalin ging, wo in Wahrheit Jeschow ging.
+
+![Dasselbe Foto, aber rechts neben Stalin ist nur noch Wasser zu sehen.](/bilder/deutung-kanal-retusche.jpg "Dieselbe Aufnahme nach der Retusche: Jeschow ist verschwunden. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stalin_and_Molotov_along_the_Volga%E2%80%93Don_Canal,_Nikolai_Yezhov_removed.jpg), gemeinfrei.")
 
 Gleichzeitig darf nicht jede Bearbeitung so heißen. Fotografen haben von Beginn an beschnitten, aufgehellt und Flecken entfernt. Die Grenze verläuft dort, wo sich ändert, was das Bild über die Welt behauptet. Ein beschnittener Rand kann harmlos sein. Er kann aber auch gerade den Menschen wegschneiden, auf den es ankommt, und dann gehört er zur selben Familie wie die Retusche.
 

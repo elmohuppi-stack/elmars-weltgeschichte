@@ -11,7 +11,7 @@ art: "Längsschnitt"
 region: ["Amerika", "Europa"]
 related: ["amerikanischer-buergerkrieg", "abraham-lincoln", "haiti-revolution"]
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-31
 erschienen: "2026-12-29"
 farbe: "rot"
 von: -424
@@ -26,6 +26,8 @@ Schreiben wirklich die Sieger die Geschichte?
 # Entwurf
 
 Im Mai 1890 zogen in Richmond Tausende an langen Seilen. Auf den Wagen lagen die Teile einer riesigen Bronzefigur. Sie zeigte General Robert E. Lee, der ein Vierteljahrhundert zuvor seinen Krieg verloren hatte. Nun sollte er hoch zu Pferd über der Hauptstadt der früheren Südstaaten stehen.
+
+![Ein verhülltes Reiterdenkmal auf hohem Sockel, davor eine dicht gedrängte Menschenmenge mit Fahnen.](/bilder/geschichte-lee-enthuellung.jpg "Richmond, 29. Mai 1890: das Denkmal für General Lee am Tag der Enthüllung. | Bild: E. Benjamin Andrews, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1890_Lee_statue_unveiling.jpg), gemeinfrei.")
 
 John Mitchell Jr. feierte nicht mit. Er war versklavt geboren worden, gab nun eine schwarze Zeitung heraus und saß im Stadtrat. Gegen das Geld für das Fest hatte er gestimmt. In seinem Blatt schrieb er, der Schwarze habe das Denkmal aufgestellt und werde da sein, um es herunterzuholen.
 

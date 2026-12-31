@@ -13,7 +13,7 @@ bis: 2026
 region: ["Amerika", "Europa"]
 related: ["westfahrt", "amerika-vor-kolumbus", "amerika-aufbruch", "amerika-grosses-sterben", "woher-wir-das-wissen"]
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-31
 erschienen: "2026-12-29"
 farbe: "gruen"
 zeit: "Von 1492 bis heute"
@@ -133,6 +133,8 @@ Hier liegt die erste Lehre. Schon die Stimme der schreibenden Seite ist gebroche
 
 Der Admiral beschreibt genau, was ihm auffällt. Die Menschen haben kurzes, kräftiges Haar, sie bemalen sich, sie sind gut gebaut. Er verschenkt rote Mützen und Glasperlen, und sie freuen sich. Er sieht Narben auf ihren Körpern. Durch Zeichen, schreibt er, hätten sie ihm zu verstehen gegeben, dass Leute von anderen Inseln kämen, um sie zu fangen.
 
+![Holzschnitt: ein großes Ruderschiff vor einer Küste mit Menschen, darüber die Worte Insula hyspana.](/bilder/wessen-kolumbus-holzschnitt.jpg "„Insula hyspana“ in einer Basler Ausgabe des Kolumbusbriefs von 1493. Der Zeichner hatte die Insel vermutlich nie gesehen: Das Schiff sieht nach Mittelmeer aus. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Columbus_Letter_%28Basel_1493%29_Illustration_1.jpg), gemeinfrei.")
+
 Dann aber wechselt der Blick. Sie sollten gute und kluge Diener sein, heißt es, und sie ließen sich leicht zu Christen machen, da sie anscheinend keine Religion hätten. Er wolle sechs von ihnen mitnehmen, damit sie sprechen lernten. Zwei Tage später, am 14. Oktober, notiert er, mit fünfzig Männern könne man sie alle unterwerfen und zu allem bringen, was verlangt werde. Im selben Satz steht, er habe bereits sieben von ihnen [festnehmen lassen](https://www.gutenberg.org/files/18571/18571-h/18571-h.htm), damit sie in Spanien die Sprache lernten und zurückkehrten.
 
 Diese Sätze sind kein Zufall und keine Entgleisung. Der Admiral schrieb an die Monarchen, die die Fahrt bezahlt hatten. Er schrieb, was sich lohnte: Untertanen, Seelen, Gold. Schon am 13. Oktober sieht er Goldstücke in den Nasen mancher Inselbewohner. Durch Zeichen glaubt er zu verstehen, dass im Süden ein König lebe, der große Gefäße voll davon besitze. Er will Cipango finden, so hieß Japan in den Büchern, die er gelesen hatte.
@@ -181,6 +183,8 @@ Er beginnt mit den Worten, er sei ein armer Einsiedler, der aufschreibe, was er 
 
 So erfahren wir von Geistern, die in geschnitzten Figuren verehrt wurden und Zemis hießen. Wir erfahren von einem unsterblichen Wesen im Himmel, das niemand sehen kann, und von seiner Mutter, die mehrere Namen trug. Wir hören von Heilern, die mit den Kranken sangen, vom Fasten über sechs oder sieben Tage und von den Visionen, die es brachte. Wir lesen Ursprungsgeschichten, in denen Männer und Frauen, Vögel, Meere und Kürbisse vorkommen. Und wir erfahren, wie diese Gesellschaft ihr Wissen aufbewahrte: in Liedern, die die Vornehmen von Kindheit an lernten und zum Klang eines hölzernen Instruments sangen. Pané verglich das mit dem Gesetz in der Heiligen Schrift der Muslime.
 
+![Geschnitzte Holzfigur in hockender Haltung mit großen Augen, sichtbaren Zähnen und einer Schale auf dem Kopf.](/bilder/wessen-zemi.jpg "Ein Zemí der Taíno aus Holz, um 1000 n. Chr., also Jahrhunderte vor der Ankunft der Europäer. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Deity_Figure_%28Zem%C3%AD%29_MET_DP295635.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
+
 Ein Satz ist für unsere Frage entscheidend. Weil sie weder Schrift noch Buchstaben hätten, schreibt er, könnten sie über das von den Vorfahren Gelernte keine gute Rechenschaft geben, und deshalb widersprächen sie einander. Er ordnet selbst, was ungeordnet klingt. An einer Stelle gesteht er, er habe in Eile geschrieben und nicht genug Papier gehabt, deshalb stehe manches am falschen Platz.
 
 Dieser Satz sagt mehr über den Schreiber als über die Erzählenden. Dass Erzählungen voneinander abweichen, ist in jeder mündlichen Überlieferung normal. Ein Mönch, der das eine richtige Buch kannte, hörte darin vor allem Verwirrung.
@@ -228,6 +232,8 @@ Für die Frage nach den Stimmen bedeutet das etwas Schlichtes. Schweigen ist nic
 ## Der Zeuge, der anklagt
 
 Las Casas steht an zwei Stellen dieser Geschichte. Er gibt uns die Worte des Admirals, und er wird selbst zum wichtigsten Zeugen dessen, was folgte. Wer ist er? Geboren 1484 in Sevilla, [kam er 1502](https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas) nach Hispaniola. Er besaß Land und Sklaven und nahm an Zügen teil, bei denen Menschen gefangen wurden. Er gehörte also zunächst zu denen, die er später anklagte. Um 1514 entschloss er sich, seine zugeteilten Arbeiter aufzugeben.
+
+![Gemälde eines Mönchs in weiß-schwarzem Habit, der mit einer Feder schreibt.](/bilder/wessen-las-casas.jpg "Bartolomé de las Casas beim Schreiben, Gemälde eines unbekannten Malers. Ob es nach dem Leben entstand, ist nicht gesichert. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fray_Bartolom%C3%A9_de_las_Casas.jpg), gemeinfrei.")
 
 Danach kämpfte er fünf Jahrzehnte lang. Er schrieb an den Hof, reiste, predigte, stritt. 1516 schlug er vor, Sklaven aus Afrika zu holen, um die Inselbewohner zu entlasten. Später bereute er das ausdrücklich. In seiner Geschichte der Indien schreibt er, er habe sich bald schuldig der Unwissenheit befunden. Die Versklavung der Schwarzen, so hatte er erkannt, sei so ungerecht wie die der Indianer. 1550 und 1551 stand er in Valladolid gegen den Gelehrten Juan Ginés de Sepúlveda. Es ging um die Frage, ob man die Menschen Amerikas mit Krieg unterwerfen dürfe. Ein klares Urteil fiel nicht, beide Seiten erklärten sich zum Sieger.
 

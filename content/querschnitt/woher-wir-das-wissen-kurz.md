@@ -14,13 +14,15 @@ zeit: "Von Herodot bis heute"
 region: ["Welt"]
 farbe: "grau"
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-31
 erschienen: "2026-12-29"
 ---
 
 # Entwurf
 
 Ein Kaiser ist krank. Er hat den Aussatz, so erzählt es eine Urkunde, und ein römischer Bischof heilt ihn durch die Taufe. Der dankbare Konstantin überlässt ihm dafür Rom, Italien und alle Länder des Westens. Er selbst, so steht es da, zieht sich in den Osten zurück, und dem Bischof bleiben Palast und Zeichen der Herrschaft. Jahrhundertelang berufen sich Päpste auf dieses Schriftstück. Wer ihren weltlichen Besitz verteidigen will, hat damit ein Zeugnis vom ersten christlichen Kaiser in der Hand. Doch 1440 erklärt ein Gelehrter namens Lorenzo Valla, es sei von vorn bis hinten erlogen. Dabei war er nicht dabei gewesen, und keiner, den er hätte fragen können, lebte noch. Wie kann man wissen, dass etwas nicht geschehen ist, wenn niemand es mehr sehen kann?
+
+![Wandbild: Ein Kaiser überreicht einem sitzenden Bischof eine kegelförmige Kopfbedeckung, dahinter Gefolge und Stadtmauern.](/bilder/wissen-schenkung-silvester.jpg "So zeigte man die Schenkung 1247 in der Silvesterkapelle von Santi Quattro Coronati in Rom: Konstantin ehrt den Papst. Das Bild entstand neun Jahrhunderte nach Konstantin und beweist nur, was man damals glaubte oder glauben lassen wollte. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sylvester_I_and_Constantine.jpg), gemeinfrei.")
 
 ## Ein Wort aus Persien
 
@@ -46,7 +48,7 @@ Deshalb unterscheidet man Spuren von Berichten. Eine Scherbe wollte niemandem et
 
 Selbst ehrliche Zeugen erzählen verschieden. Der Theologe Johann Martin Chladenius stellte sich 1742 drei Zuschauer einer Schlacht vor, jeder auf einem anderen Platz. Alle berichten sorgfältig, und doch stimmen ihre Berichte nicht ganz überein. Den Standort, mit allem, was ein Mensch mitbringt, nannte er den Sehepunkt.
 
-Später rechnete er vor, dass man schon für die vollständige Beschreibung eines kurzen Besuchs Stunden brauchte. Also lässt jeder weg. Für einen ganzen Tag gilt das erst recht. Wer alles aufschriebe, hätte am Ende einen Berg von Notizen und noch keine Geschichte. Am 12. Mai 1937, dem Krönungstag in London, hielten Freiwillige eines Vorhabens namens Mass-Observation fest, was sie sahen und hörten. Ein Buch versammelte dann Aufzeichnungen von mehr als zweihundert Beobachtern. Näher kommt man einem Tag kaum, und doch ist es nicht der Tag. Auswahl ist kein Makel. Man muss nur sagen, wonach man wählt, und andere nachprüfen lassen. 
+Später rechnete er vor, dass man schon für die vollständige Beschreibung eines kurzen Besuchs Stunden brauchte. Also lässt jeder weg. Für einen ganzen Tag gilt das erst recht. Wer alles aufschriebe, hätte am Ende einen Berg von Notizen und noch keine Geschichte. Am 12. Mai 1937, dem Krönungstag in London, hielten Freiwillige eines Vorhabens namens Mass-Observation fest, was sie sahen und hörten. Ein Buch versammelte dann Aufzeichnungen von mehr als zweihundert Beobachtern. Näher kommt man einem Tag kaum, und doch ist es nicht der Tag. Auswahl ist kein Makel. Man muss nur sagen, wonach man wählt, und andere nachprüfen lassen.
 
 Auswählen muss selbst, wer nicht urteilen will. Der Historiker Leopold Ranke schrieb 1824, er wolle nicht über die Vergangenheit richten, sondern bloß zeigen, „wie es eigentlich gewesen“. Auch er sah dabei von seinem Platz aus und entschied, was wichtig war.
 

@@ -15,7 +15,7 @@ region: ["Welt"]
 farbe: "ocker"
 zeit: "Vom 18. Jahrhundert bis heute"
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-31
 ---
 
 # Entwurf
@@ -30,7 +30,11 @@ Menschen haben Tiere und Pflanzen seit Jahrtausenden verändert, oft ohne es zu 
 
 Neu war bald auch das Aufschreiben. Die Engländer führten Stammbücher, zuerst für Rennpferde, seit 1822 auch für Rinder. So eine Liste zieht nebenbei eine Grenze. Ein eingetragenes Tier zählt zur Rasse, sein Nachbar ohne Eintrag gilt bloß als irgendein Rind. Ein Tier konnte nun wertvoll sein, weil sein Name an der richtigen Stelle stand.
 
+![Kupferstich mit zwei gescheckten Rindern im Profil, oben ein Bulle, unten eine Kuh mit vollem Euter, darüber die Überschrift „Improved Durham Short-Horned Breed“.](/bilder/dom-zucht-shorthorn.jpg "Die „verbesserte“ Kurzhornrasse aus Durham, wie sie ein Londoner Druck von 1822 zeigt. Im selben Jahr erschien das erste Herdbuch. | Bild: [Wellcome Collection](https://wellcomecollection.org/works/fkmf8bmp), [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
+
 In den 1850er Jahren hielt Charles Darwin südlich von London Tauben. An ihnen sah er, wie weit Auslese führen kann: aufgeblähte Kröpfe, Fächerschwänze, winzige Schnäbel, und alle, so schloss er, von der Felsentaube. Wenn Züchter in wenigen Jahrhunderten so viel verändern, was schafft dann die Natur in Millionen Jahren? Er bemerkte auch, dass sich nie nur ein Merkmal ändert. Wer lange auf eines auswählt, zieht andere unbemerkt mit.
+
+![Holzstich einer weißen Pfauentaube mit aufgestelltem, rundem Schwanzfächer.](/bilder/dom-zucht-pfauentaube.jpg "Eine englische Pfauentaube, Abbildung 21 aus Darwins Buch über die Veränderung der Tiere und Pflanzen unter Domestikation (1868). | Bild: [Wellcome Collection](https://wellcomecollection.org/works/nuvzyrcn), [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/deed.de).")
 
 Wie Merkmale vererbt werden, wusste Darwin nicht. Daran arbeitete gerade ein Mönch in Brünn, Gregor Mendel, mit rund 28.000 Erbsenpflanzen. Seine Antwort: Eigenschaften fließen nicht ineinander wie Farben. Sie werden als getrennte Einheiten weitergegeben. Damit ließ sich Vererbung planen.
 

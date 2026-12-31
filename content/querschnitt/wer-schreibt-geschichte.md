@@ -11,7 +11,7 @@ art: "Längsschnitt"
 region: ["Amerika", "Europa"]
 related: ["amerikanischer-buergerkrieg", "abraham-lincoln", "haiti-revolution"]
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-31
 erschienen: "2026-12-29"
 farbe: "rot"
 von: -424
@@ -114,11 +114,15 @@ Schreiben wirklich die Sieger die Geschichte, und was folgt daraus für das, was
 
 Im Mai 1890 spannten sich in Richmond lange Seile über die Straße. Daran zogen Kinder, Frauen und Männer mehrere Wagen, auf denen die Teile einer riesigen Bronzefigur lagen. Die Zeitungen schätzten die Menge auf etwa zehntausend Menschen. Es war ein Volksfest, und es galt einem Mann, der seinen Krieg verloren hatte.
 
+![Ein verhülltes Reiterdenkmal auf hohem Sockel, davor eine dicht gedrängte Menschenmenge mit Fahnen.](/bilder/geschichte-lee-enthuellung.jpg "Richmond, 29. Mai 1890: das Denkmal für General Lee am Tag der Enthüllung. | Bild: E. Benjamin Andrews, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1890_Lee_statue_unveiling.jpg), gemeinfrei.")
+
 General Robert E. Lee hatte das wichtigste Heer der Konföderierten Staaten geführt, also jenes Südens, der sich von den USA losgesagt hatte. 1865 kapitulierte er. Fünf Jahre später starb er. Nun, ein Vierteljahrhundert nach der Niederlage, sollte er in der früheren Hauptstadt der Konföderation hoch zu Pferd über der Stadt stehen. Das Werk stammte von dem französischen Bildhauer Antonin Mercié. Beim Aufstellen halfen schwarze Arbeiter.
 
 Am 29. Mai zog der frühere General Joseph E. Johnston an der Schnur, und die Hülle fiel. Die [Ortsgeschichte des Museums The Valentine](https://thevalentine.org/explore/richmond-stories/featured-stories/monument-avenue-robert-e-lee-monument) schildert, wie Vereine jahrelang Geld gesammelt und um Ort und Gestalt gestritten hatten. 1887 war der Grundstein gelegt worden.
 
 Einer in der Stadt wollte nicht mitfeiern. John Mitchell Jr. war 1863 als Kind versklavter Eltern geboren worden. Nun gab er die schwarze Wochenzeitung „Richmond Planet“ heraus und saß im Stadtrat. Als der Rat Geld für die Feierlichkeiten bewilligte, [stimmte er dagegen](https://dhr.virginia.gov/?p=24509). Und in seinem Blatt schrieb er einen Satz, der damals wie eine Prahlerei klingen musste: Der Schwarze habe das Lee-Denkmal aufgestellt, und wenn die Zeit komme, werde er da sein, um es herunterzuholen.
+
+![Schwarzweißes Porträt eines Mannes mit Schnurrbart im Anzug, im Halbprofil.](/bilder/geschichte-john-mitchell.jpg "John Mitchell Jr. auf einem Bild von 1906, sechzehn Jahre nach der Enthüllung. Damals war er auch Präsident einer Bank. | Bild: Richmond Planet, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_Mitchell_Jr,_1906.jpg), gemeinfrei.")
 
 Ein geläufiger Satz besagt, dass die Sieger die Geschichte schreiben. Er klingt abgeklärt, fast wie ein Naturgesetz. Doch in Richmond standen die Verlierer und bauten ihrem Feldherrn ein Denkmal, das für Generationen das Bild des Krieges prägen sollte. Wer hat hier eigentlich gesiegt? Und wer durfte erzählen, worum gekämpft worden war?
 
@@ -167,6 +171,8 @@ Damit ist nicht gesagt, dass jeder Soldat für die Sklaverei in den Krieg zog. M
 Über die Sklaverei stritten vor allem weiße Männer. Die Menschen, um die es ging, durften in vielen Südstaaten nicht einmal lesen und schreiben lernen. Trotzdem haben einige von ihnen Zeugnis abgelegt.
 
 1861 erschien in Boston das Buch „Incidents in the Life of a Slave Girl“. Als Verfasserin trat eine Linda Brent auf. Hinter dem Namen stand Harriet Jacobs. Sie war versklavt aufgewachsen, hatte sich sieben Jahre lang in einem winzigen Versteck verborgen und war dann in den Norden entkommen. Im [Vorwort](https://www.gutenberg.org/cache/epub/11030/pg11030.txt) versichert sie, dies sei keine Erfindung. Sie habe nichts übertrieben, ihre Schilderung bleibe sogar weit hinter den Tatsachen zurück. Die Namen der Orte und Personen habe sie verändert.
+
+![Foto einer älteren Frau in dunklem Kleid, die auf einem hohen geschnitzten Stuhl sitzt.](/bilder/geschichte-harriet-jacobs.jpg "Harriet Jacobs 1894, das einzige bekannte förmliche Porträt von ihr. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gilbert_Studios_photograph_of_Harriet_Jacobs_%28cropped%29.jpg), gemeinfrei.")
 
 Was sie erzählt, hat sich in weiten Teilen an Dokumenten bestätigen lassen. Der Arzt James Norcom, in dessen Haus sie als Besitz seiner Tochter lebte, bedrängte sie sexuell und drohte, ihre Kinder zu verkaufen. Im Buch heißt er Dr. Flint. 1835 verschwand Jacobs. Sie verbarg sich schließlich unter dem Dach ihrer Großmutter, in einem Verschlag, der an der höchsten Stelle nur etwa einen Meter maß. Durch ein gebohrtes Loch sah sie ihre Kinder, die nicht wissen durften, wie nah sie war. Erst nach sieben Jahren gelang ihr die Flucht in den Norden.
 

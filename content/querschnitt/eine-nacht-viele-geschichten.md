@@ -11,7 +11,7 @@ art: "Längsschnitt"
 region: ["Europa"]
 related: ["demokratie-1989", "deutschland-seit-1945", "ende-der-sowjetunion"]
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-31
 erschienen: "2026-12-29"
 farbe: "blau"
 von: 1989
@@ -114,11 +114,15 @@ Am Vormittag haben Mitarbeiter des Innenministeriums und der Staatssicherheit ei
 
 Um 18 Uhr beginnt Schabowski eine Pressekonferenz, die das Fernsehen überträgt. Sie zieht sich. Erst kurz vor 19 Uhr kommt er auf eine Frage hin zu der neuen Regelung und liest sie [von einem Papier ab](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/132175/9-november-1989/). Ein Journalist will wissen, wann das in Kraft trete. Schabowski sucht in seinen Unterlagen und antwortet, das trete nach seiner Kenntnis „sofort, unverzüglich“ in Kraft.
 
+![Blick in einen Saal voller Journalisten und Kameras, hinten ein langes Podium.](/bilder/nacht-schabowski.jpg "Die Pressekonferenz am 9. November 1989 in Ost-Berlin, auf der Schabowski die neue Reiseregelung verlas. | Bild: Bundesarchiv, Bild 183-1989-1109-030, Thomas Lehmann, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1109-030,_Berlin,_Schabowski_auf_Pressekonferenz.jpg), [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.de), verkleinert.")
+
 Die Nachrichtenagentur AP meldet: „DDR öffnet Grenzen“. Um 20 Uhr beginnt die Tagesschau mit derselben Zeile. In Bonn unterbricht der Bundestag seine Sitzung, und die Abgeordneten singen die Nationalhymne. In Berlin gehen Menschen zu den Übergängen. An der Bornholmer Straße sind es erst einige, dann Hunderte, dann Tausende. Sie rufen, man solle das Tor aufmachen.
 
 Die Grenzer haben keine neue Weisung. Zuerst vertrösten sie die Wartenden auf den nächsten Tag. Dann lassen sie einige gegen Vorlage des Ausweises durch. Spät am Abend stellen sie die Kontrollen ein, und die Menge läuft über die Brücke. Laut der Bundeszentrale für politische Bildung, die sich auf den Historiker Hans-Hermann Hertle stützt, stehen kurz nach Mitternacht [alle Übergänge zwischen den beiden Stadthälften offen](https://www.bpb.de/themen/deutsche-einheit/deutsche-teilung-deutsche-einheit/43731/der-9-november-1989/). In derselben Nacht klettern Menschen am Brandenburger Tor auf die Mauer.
 
 Was in diesen Stunden nirgends zu sehen ist, ist ein Plan für das, was geschieht. Die Regelung sollte am nächsten Tag beginnen, mit Anträgen und Genehmigungen. Stattdessen steht in der Nacht ein Grenzübergang vor einer Menge, mit Männern, die nicht wissen, was sie dürfen.
+
+![Eine dichte Menschenmenge geht über eine stählerne Bogenbrücke.](/bilder/nacht-bornholmer.jpg "Die Brücke an der Bornholmer Straße am 18. November 1989, neun Tage nach jener Nacht. Ein Foto vom selben Ort, nicht vom selben Abend. | Bild: Bundesarchiv, Bild 183-1989-1118-018, Robert Roeske, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1118-018,_Berlin,_Grenz%C3%BCbergang_Bornholmer_Stra%C3%9Fe.jpg), [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.de), verkleinert.")
 
 So weit der Ablauf. Er enthält keine Helden und keine Verlierer. Sobald aber jemand erzählt, was diese Nacht war, kommen sie hinein. Die folgenden Stimmen sind alle belegt. Manche sind in der Nacht selbst oder kurz danach entstanden, manche Jahre später. Bei jeder lohnt die Frage, wer da spricht, wann er spricht, was er sehen konnte und was nicht.
 

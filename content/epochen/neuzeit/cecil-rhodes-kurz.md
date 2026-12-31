@@ -15,7 +15,7 @@ bis: 1902
 zeit: "Von 1853 bis 1902"
 farbe: "rot"
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-31
 ---
 
 # Entwurf
@@ -25,6 +25,8 @@ Im Herbst 1888 warten drei weiße Männer wochenlang am Hof eines Königs. Er he
 Am 30. Oktober setzt Lobengula sein Zeichen unter das Papier. Es gibt den Besuchern das alleinige Recht auf alle Bodenschätze seines Reichs. Mündlich haben sie ihm versprochen, es kämen höchstens zehn weiße Männer, die sich an seine Gesetze halten. Davon steht im Vertrag kein Wort.
 
 Der Mann, der die drei geschickt hat, sitzt weit im Süden und jubelt. Er heißt Cecil Rhodes und ist Mitte dreißig. Sieben Jahre später heißt das Land nach ihm: Rhodesien. Wie konnte ein Geschäftsmann ohne Krone und ohne eigenes Heer so etwas erreichen? Und wer bezahlte dafür?
+
+![Schwarz-weißes Porträtfoto von Cecil Rhodes: ein kräftiger Mann mit Schnurrbart, in Jacke, Weste und Halstuch, blickt direkt in die Kamera.](/bilder/rhodes-portraet-bassano.jpg "Cecil Rhodes um 1890, dem Jahr, in dem er Premierminister der Kapkolonie wurde. Die Aufnahme wird dem Londoner Fotografen Alexander Bassano zugeschrieben. | Bild: Alexander Bassano, um 1890, Norwegische Nationalbibliothek, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cecil_John_Rhodes_%28Cropped%29.jpg), gemeinfrei.")
 
 ## Ein Herr für alle Gruben
 
@@ -51,6 +53,8 @@ Die Ndebele haben inzwischen Land und Vieh verloren, junge Männer werden zur Ar
 ## Was der Riese verdeckte
 
 Berühmt ist eine Zeichnung aus der Londoner Satirezeitschrift „Punch“. Rhodes steht darauf als Riese über Afrika, ein Stiefel am Kap, der andere in Kairo. Unter ihm ist der Kontinent leer.
+
+![Karikatur: Ein riesiger Mann mit Gewehr steht breitbeinig über der Karte Afrikas, den Hut in der erhobenen Hand. Zwischen seinen Händen und Stiefeln spannt sich ein Draht.](/bilder/rhodes-koloss-punch.jpg "„The Rhodes Colossus“: Edward Linley Sambournes Zeichnung in Punch vom 10. Dezember 1892. Unter den Stiefeln ist der Kontinent nur Landkarte, Menschen kommen nicht vor. | Bild: Edward Linley Sambourne, 1892, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Punch_Rhodes_Colossus.png), gemeinfrei.")
 
 Die Antwort auf die Frage liegt in dem, was das Bild weglässt. Er verstand Reichtum als Werkzeug. Diamanten brachten ihm Einfluss, Einfluss brachte den Freibrief, der Freibrief brachte Soldaten. Er hatte Geldgeber, Helfer und eine Regierung, die ein neues Gebiet zum Nulltarif gern annahm. Bezahlt haben die Arbeiter in den Lagern, die schwarzen Wähler am Kap, die Ndebele und die Shona.
 

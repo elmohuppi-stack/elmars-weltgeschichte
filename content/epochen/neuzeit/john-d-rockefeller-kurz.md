@@ -15,7 +15,7 @@ bis: 1937
 zeit: "Von 1839 bis 1937"
 farbe: "ocker"
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-31
 ---
 
 # Entwurf
@@ -23,6 +23,8 @@ updated: "2026-12-29"
 Im Februar 1865 boten in Cleveland Geschäftspartner gegeneinander. Versteigert wurde ihre gemeinsame Raffinerie, und wer mehr zahlte, durfte sie behalten. Auf der einen Seite saß ein Kaufmann von fünfundzwanzig Jahren ohne Anwalt. Die Gebote kletterten weit über das hinaus, was beide für angemessen hielten. Als der Gegner 72.000 Dollar nannte, fürchtete der junge Mann längst, das Geld nicht zusammenzubekommen. Er sagte trotzdem ohne Zögern: 72.500.
 
 So hat John D. Rockefeller die Szene Jahrzehnte später selbst erzählt. Fünfzehn Jahre nach diesem Tag gingen rund neun von zehn Fässern Rohöl, die in den USA raffiniert wurden, durch seinen Konzern. Wie schafft das ein frommer Buchhalter, und wer bezahlt die Rechnung?
+
+![Schwarzweißfoto: Ein Mann mit Schnurrbart, in dunklem Anzug mit Weste und Uhrkette, sitzt und blickt in die Kamera.](/bilder/rockefeller-portraet-1895.jpg "Rockefeller um 1895, mit etwa sechsundfünfzig Jahren. Er stand damals an der Spitze des Konzerns und begann, sich aus der täglichen Leitung zurückzuziehen. | Foto: unsigniert, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_J._D._Rockefeller.jpg), gemeinfrei.")
 
 ## Der Mann, der Cents zählte
 
@@ -41,6 +43,8 @@ In den folgenden Jahren kamen Raffinerien in anderen Städten, Rohrleitungen, Ta
 ## Eine Frau liest die Akten
 
 Den härtesten Schlag führte kein Konkurrent. Ida Tarbell war in der Ölregion aufgewachsen und hatte mit vierzehn Jahren erlebt, was der Winter 1872 dort bedeutete. Als Journalistin grub sie Jahrzehnte später Aussagen unter Eid, Verträge und Frachtsätze aus. Ab 1902 erschien ihre Serie über Standard Oil, Folge um Folge. Aus einem mächtigen Konzern wurde ein Skandal mit einem Gesicht.
+
+![Schwarzweißfoto: Eine Frau mit hochgestecktem Haar und hochgeschlossenem dunklem Kleid blickt ernst in die Kamera.](/bilder/rockefeller-tarbell-1904.jpg "Ida Tarbell 1904, im Jahr, in dem ihre Geschichte der Standard Oil als Buch erschien. | Foto: James E. Purdy, [Library of Congress über Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ida_M._Tarbell_crop.jpg), gemeinfrei.")
 
 1911 entschied der Oberste Gerichtshof, Standard müsse in vierunddreißig Firmen zerlegt werden. Die Strafe hatte eine merkwürdige Seite. Die Eigentümer behielten Anteile an allen Teilen, und Rockefeller wurde dadurch noch reicher.
 

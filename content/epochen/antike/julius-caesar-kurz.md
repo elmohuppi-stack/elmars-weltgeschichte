@@ -13,7 +13,7 @@ region: ["Europa", "Afrika", "Vorderer Orient"]
 von: -100
 bis: -44
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-31
 ---
 
 # Entwurf
@@ -23,6 +23,8 @@ Ein Augusttag in Griechenland, 48 vor Christus. Zwischen Tausenden Toten steht e
 Dann tut er etwas Unerwartetes. Er lässt viele Besiegte leben. Einen von ihnen, Marcus Brutus, befördert er sogar.
 
 Vier Jahre später ist Caesar tot, und Brutus gehört zu den Männern mit den Dolchen. Wie weit ging dieser Mann, um der Erste zu sein? Und warum wurde ihm ausgerechnet seine Milde zum Verhängnis?
+
+![Marmorkopf eines älteren Mannes mit hoher Stirn, schütterem Haar, hageren Wangen und langem Hals auf einem runden Sockel vor schwarzem Grund.](/bilder/caesar-portraet-tusculum.jpg "Der sogenannte Tusculum-Kopf im Antikenmuseum Turin. Viele Forscher halten ihn für ein Bildnis, das zu Caesars Lebzeiten entstand oder auf ein solches zurückgeht; beweisen lässt sich das nicht. | Bild: [Ángel M. Felicísimo](https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_%2826724093101%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), verkleinert.")
 
 ## Alles auf Kredit
 
@@ -35,6 +37,8 @@ Solange Caesar ein Amt hat, kann ihn niemand anklagen. Danach schon. Er braucht 
 ## Die Rechnung in Gallien
 
 Gallien, im Wesentlichen das heutige Frankreich und Belgien, ist ein Land mit Städten, Münzen und zerstrittenen Völkern. Caesar soll Provinzen südlich davon verwalten. Den Krieg, den er 58 beginnt, hat ihm niemand aufgetragen. Er dauert acht Jahre.
+
+![Karte Galliens zwischen Atlantik, Pyrenäen, Alpen und Rhein mit den Namen einiger Völker und den Orten Genf, Bibracte, Alesia, Cenabum, Avaricum, Gergovia und Uxellodunum; der schon römische Süden ist farbig hervorgehoben.](/bilder/caesar-gallien.svg "Gallien zur Zeit von Caesars Krieg. Farbig hervorgehoben ist das römische Gebiet um 60 v. Chr.; Grenzen und Sitze der Völker sind Annäherungen. | Eigene Karte. Römisches Gebiet: [Ancient World Mapping Center](https://github.com/AWMC/geodata), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/); Küsten und Flüsse: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/).")
 
 Was wir davon wissen, stammt zum großen Teil von ihm selbst. Er schreibt ein klares Latein und spricht von sich wie von einem Fremden, was sehr nüchtern wirkt. Es ist trotzdem Werbung in eigener Sache, denn von den Galliern hat kein einziger Bericht überlebt.
 

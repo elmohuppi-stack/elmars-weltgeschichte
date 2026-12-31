@@ -15,7 +15,7 @@ region: ["Welt"]
 farbe: "ocker"
 zeit: "Von der späten Eiszeit bis heute"
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-31
 ---
 
 # Entwurf
@@ -23,6 +23,8 @@ updated: "2026-12-29"
 Ein junger Hund liegt krank im Lager. Vermutlich hat er die Staupe. Er kann weder jagen noch wachen. Jemand hält ihn warm, macht ihn sauber und bringt ihm Wasser. Das geht vermutlich wochenlang so.
 
 Rund 14.300 Jahre später liegen seine Knochen auf dem Tisch eines Tierarztes. 1914 hatten Steinbrucharbeiter in Oberkassel bei Bonn ein Grab gefunden: ein Mann, eine Frau, zwei Hunde. Der Tierarzt Luc Janssens sah sich die Zähne des jüngeren Tieres an und [erkannte Spuren einer schweren Krankheit](https://www.universiteitleiden.nl/en/news/2018/02/emotional-bond-between-humans-and-dogs-goes-back-14000-years), sehr wahrscheinlich Staupe. Ohne Pflege wäre der Welpe wohl nach weniger als drei Wochen tot gewesen. Er lebte rund acht Wochen weiter.
+
+![Ein Unterkiefer, zwei Knochenstücke und einzelne Zähne eines Hundes auf grünem Grund](/bilder/dom-hund-oberkassel.jpg "Knochen und Zähne eines Hundes aus dem Doppelgrab von Oberkassel, ausgestellt im Rheinischen Landesmuseum Bonn: Teil des rechten Unterkiefers, ein Bruchstück des Oberkiefers und Zähne. | Bild: Thilo Parg, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hund_Doppelgrab_Oberkassel.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 Zum Jagen oder Wachen taugte er in dieser Zeit nicht. Die Menschen um ihn besaßen weder Felder noch Ställe. Wie kommen Jäger dazu, für den Nachfahren eines Raubtiers zu sorgen, das dieselbe Beute jagt wie sie?
 
@@ -47,6 +49,8 @@ Der Ursprung liegt noch früher. Wie viel früher und wo, weiß niemand. Unter d
 Danach bekam der Hund viele Berufe. In der Wüste Saudi-Arabiens ritzten Menschen Jäger in den Fels, bei denen Linien von der Hüfte zum Hals der Hunde führen, offenbar Leinen. In der sibirischen Arktis lebte vor rund 9500 Jahren ein Hund, dessen Erbgut heutigen Schlittenhunden auffallend ähnelt. Später bewachten große Hunde die Herden.
 
 Am erstaunlichsten sind die Hunde der Weberinnen. An der Küste um das heutige Vancouver und Seattle hielten Frauen der Küsten-Salish Tiere mit dichter Unterwolle. Sie schoren sie wie Schafe und webten aus der Wolle wertvolle Decken. Damit das Fell so blieb, trennten sie die Wollhunde von den anderen, etwa auf kleinen Inseln. Nur ein einziger Balg eines Wollhundes ist bekannt. Das Tier hieß Mutton und starb 1859. Krankheiten, Vertreibung und Verbote zerstörten die Welt, in der diese Hunde gebraucht wurden.
+
+![Gemälde eines Hausinneren: Eine Frau webt an einem großen Webrahmen eine helle Decke, daneben sitzt ein kleiner weißer Hund](/bilder/dom-hund-weberin-kane.jpg "Eine Weberin und ein weißer Hund, gemalt von Paul Kane im Jahr 1856. Kane hatte die Küste 1847 bereist und setzte solche Szenen später im Atelier aus Skizzen zusammen. Das Bild ist also keine Momentaufnahme. | Bild: Paul Kane, Royal Ontario Museum, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PaulKane_-_A_Woman_Weaving_a_Blanket_%28ROM2005_5163%29.jpg), gemeinfrei, verkleinert.")
 
 Die meisten Rassen, die wir heute kennen, sind dagegen jung. Im 19. Jahrhundert begannen Züchter, Hunde in Hallen auszustellen und nach dem Aussehen zu bewerten. Zuchtbücher schlossen die Rassen voneinander ab. Das brachte Vielfalt zwischen ihnen und oft enge Verwandtschaft in ihrem Inneren, mit allen Folgen für die Gesundheit.
 

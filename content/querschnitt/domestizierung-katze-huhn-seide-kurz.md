@@ -10,7 +10,7 @@ themen: ["Natur & Ernährung", "Wirtschaft & Handel", "Arbeit & Alltag"]
 art: "Längsschnitt"
 region: ["Asien", "Afrika", "Europa", "Vorderer Orient"]
 created: "2026-12-29"
-updated: 2026-12-29
+updated: 2026-12-31
 erschienen: 2026-12-29T12:00:00+01:00
 farbe: "ocker"
 von: -7500
@@ -32,6 +32,8 @@ Auch die Falbkatze fand bei frühen Bauern volle Speicher und deshalb viele Mäu
 
 In Ägypten kümmerte man sich schon früh um Wildkatzen. Auf einem Friedhof der Mächtigen in Hierakonpolis lag ein junger Kater mit verheilten Knochenbrüchen, den jemand wochenlang versorgt haben muss. Er war allerdings eine Rohrkatze, also kein Ahne unserer Hauskatze. Ein gepflegtes Tier ist demnach noch lange kein Haustier.
 
+![Gemalte Kopie einer ägyptischen Grabszene: eine rötlich gefleckte Katze mit rotem Halsband unter einem Stuhl, hinter ihr eine Schale mit Futter](/bilder/dom-katze-stuhl.jpg "Eine Katze an der Leine unter einem Stuhl, gemalt um 1500 bis 1460 vor Christus im Grab des May in Theben. Das Bild ist eine Kopie von 1916 im Maßstab eins zu eins. | Bild: [Hugh R. Hopgood, Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/557635), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).")
+
 Nach Europa kam die Hauskatze überraschend spät, nämlich erst vor ungefähr zweitausend Jahren, so jedenfalls eine Studie von 2025. In China ist sie um 730 nachgewiesen, vermutlich als Ankömmling über die Seidenstraße. Offenbar galten die fremden Tiere dort als Lieblinge der Vornehmen.
 
 ## Der bunte Vogel, den man nicht aß
@@ -47,6 +49,8 @@ Offenbar war das Tier dort zuerst etwas Besonderes. Es kam von weit her, schille
 Beim dritten Tier gibt es keinen Zweifel, wer das Sagen hatte. Die Raupe des Seidenspinners frisst wochenlang fast nur Maulbeerblätter und braucht dabei Pflege, Tag und Nacht. Dann spinnt sie sich aus einem einzigen Faden ein, der viele hundert Meter lang ist.
 
 Würde der Falter schlüpfen, wäre dieser Faden zerstört. Deshalb tötet man die Puppe im Kokon, mit Dampf oder heißer Luft, und nur ausgewählte Tiere dürfen Eier legen. Über ungezählte Generationen hat diese Zucht das Tier verändert. Der erwachsene Falter kann nicht mehr fliegen und wäre draußen bald verloren.
+
+![Ein cremeweißer Seidenfalter mit gefiederten Fühlern sitzt auf weißen Kokons](/bilder/dom-katze-falter.jpg "Ein Seidenfalter auf Kokons. Er ist dicht behaart, hat große gefiederte Fühler und kann nicht mehr fliegen. | Bild: [LuffyNamiZoro, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Adult_Moth_of_Bombyx_mori.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).")
 
 Kostbar war vor allem das Wissen um seine Pflege. Seidenstoffe reisten lange nach Westen, ohne dass man dort ihre Herstellung verstand. Um das Jahr 552 boten Mönche dem oströmischen Kaiser Justinian an, Raupeneier zu beschaffen. Wie sein Zeitgenosse Prokop berichtet, brachten sie die Eier nach Byzanz und fütterten die Raupen mit Maulbeerblättern. Kein Seidenspinner wäre je von selbst dorthin gelangt.
 

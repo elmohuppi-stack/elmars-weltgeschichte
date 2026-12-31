@@ -13,7 +13,7 @@ bis: 2026
 region: ["Amerika", "Europa"]
 related: ["westfahrt", "amerika-vor-kolumbus", "amerika-aufbruch", "amerika-grosses-sterben", "woher-wir-das-wissen"]
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-31
 erschienen: "2026-12-29"
 farbe: "gruen"
 zeit: "Von 1492 bis heute"
@@ -22,6 +22,8 @@ zeit: "Von 1492 bis heute"
 # Entwurf
 
 Die Männer griffen in die Klingen. Ein Fremder hatte ihnen Schwerter gezeigt, und weil sie kein Eisen kannten, schnitten sie sich. So geschah es im Oktober 1492 auf der Insel Guanahani, wenn man dem Bordbuch des Kolumbus folgt. Wie die Verletzten hießen, steht dort nicht. Was sie über den Fremden sagten, auch nicht.
+
+![Holzschnitt: ein großes Ruderschiff vor einer Küste mit Menschen, darüber die Worte Insula hyspana.](/bilder/wessen-kolumbus-holzschnitt.jpg "„Insula hyspana“ in einer Basler Ausgabe des Kolumbusbriefs von 1493. Der Zeichner hatte die Insel vermutlich nie gesehen: Das Schiff sieht nach Mittelmeer aus. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Columbus_Letter_%28Basel_1493%29_Illustration_1.jpg), gemeinfrei.")
 
 Von ihrer Seite ist kein geschriebenes Wort geblieben. Und von seiner Seite? Sein Buch ist ebenfalls verschwunden. Was lässt sich über ein Ereignis sagen, das fast nur eine Seite aufgeschrieben hat?
 

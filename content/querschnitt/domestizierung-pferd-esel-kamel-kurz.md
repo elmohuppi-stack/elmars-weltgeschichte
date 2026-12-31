@@ -14,7 +14,7 @@ region: ["Welt"]
 farbe: "ocker"
 zeit: "Von den Pferchen in Botai bis zum Handel mit Eselhäuten"
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-31
 erschienen: 2026-12-29T12:00:00+01:00
 ---
 
@@ -40,11 +40,15 @@ Aber saßen Menschen nicht schon früher zu Pferd? Um 3000 vor Christus zogen Hi
 
 Klar ist, wozu Menschen Pferde bald brauchten. Zwei Pferde vor einem leichten Wagen mit Speichenrädern wurden zur Waffe der Könige. Später lernten Reiter, im Galopp mit dem Bogen zu schießen. Ein chinesischer Kaiser ließ sogar Krieg führen, weil ihm gute Pferde fehlten. Wer Weiden und Reiter besaß, sah seinen Gegner früher und erreichte ihn zuerst.
 
+![Relief: Ein Pharao spannt auf einem fahrenden Wagen den Bogen, unter ihm die Beine der Pferde und ein Rad mit sechs Speichen.](/bilder/dom-traeger-kadesch.jpg "Ramses II. im Streitwagen bei Kadesch, Relief im Tempel von Abu Simbel. Das Bild feiert den König und ist kein Schlachtbericht. Deutlich zu sehen ist das leichte Speichenrad. | Bild: Warren LeMay, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rams%C3%A9s_II_en_Qadesh,_relieve_de_Abu_Simbel.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de), verkleinert.")
+
 ## Das Kamel schafft das Rad ab
 
 In den Wüsten half das Pferd wenig. Dort kam das Dromedar zum Zug, das tagelang ohne Wasser auskommt. Wo die Brunnen bisher zu weit auseinander lagen, konnte man nun Handel treiben. Dabei geschah etwas Seltsames. Noch vor der Zeit des Islam kam der Wagen zwischen Vorderem Orient und Nordafrika weithin außer Gebrauch.
 
 Der Historiker Richard Bulliet nennt als Grund, dass das Kamel als Träger schlicht billiger war. Wo nichts mehr rollen musste, durften die Gassen eng werden und Stufen bekommen. Manche Altstadt zeigt das bis heute.
+
+![Tonfigur eines Kamels mit zwei Höckern, beladen mit einem großen verzierten Packsack und Bündeln.](/bilder/dom-traeger-kamel-tang.jpg "Beladenes Trampeltier aus China, Grabfigur vom späten 6. oder 7. Jahrhundert. Auf der Satteltasche ist eine Szene um den griechischen Weingott Dionysos zu sehen. | Bild: [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/53630), [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de).")
 
 Auch die Sahara wurde passierbar. Der Reisende Ibn Battuta kam 1352 mit einer Karawane nach Taghaza, wo man sogar die Häuser aus Salz baute. Auf diesen Wegen wanderten Gold und Salz. Es wanderten auch versklavte Menschen. Die neue Beweglichkeit kam eben nicht allen zugute.
 

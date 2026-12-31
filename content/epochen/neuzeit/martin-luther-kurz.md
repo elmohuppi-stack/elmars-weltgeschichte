@@ -15,7 +15,7 @@ bis: 1546
 zeit: "Von 1483 bis 1546"
 farbe: "ocker"
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-31
 ---
 
 # Entwurf
@@ -23,6 +23,8 @@ updated: 2026-12-29
 April 1521 in Worms. Ein Mönch steht vor dem Kaiser. Neben ihm liegen seine Bücher, um ihn drängen sich Fürsten und Bischöfe. Er soll nur sagen, ob er sie widerruft. Gut hundert Jahre zuvor war ein anderer Ketzer mit freiem Geleit zu einem Konzil gereist, und man hat ihn verbrannt.
 
 Am ersten Tag bittet Martin Luther um Bedenkzeit. Am zweiten spricht er fest. Solange man ihn nicht mit der Heiligen Schrift oder mit klaren Gründen widerlege, sei sein Gewissen im Wort Gottes gefangen. Er könne und wolle nichts widerrufen.
+
+![Gemälde: Brustbild eines Mannes mit schwarzem Barett und schwarzem Gewand vor blaugrünem Grund.](/bilder/reform-luther.jpg "Martin Luther, 1528, gemalt von Lucas Cranach dem Älteren. Cranachs Werkstatt vervielfältigte solche Bildnisse in großer Zahl. | Bild: Veste Coburg, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de), verkleinert.")
 
 Vier Jahre später fordert derselbe Mann die Fürsten auf, aufständische Bauern totzuschlagen. Wie passt das zusammen: erst die Berufung auf das eigene Gewissen, dann der Ruf nach der Staatsgewalt gegen Aufrührer und Andersgläubige? Und wer hat den Preis gezahlt?
 
@@ -45,6 +47,8 @@ Luther entdeckt, dass er schreiben kann: kurz, deutsch, grob und anschaulich. Di
 ## Die Bauern
 
 1525 erheben sich die Bauern. In ihren Zwölf Artikeln steht Luthers Sprache: Christus habe alle erlöst, darum wollten sie frei sein. Viele Herren hatten Abgaben erhöht und Wälder und Gewässer an sich gezogen. Luther gibt zuerst den Herren die Schuld und rät zum Schiedsgericht. Doch Gewalt im Namen des Evangeliums hält er für Teufelswerk. Als Klöster und Burgen brennen, schreibt er, man solle die Aufrührer „zuschmeißen, würgen und stechen“ wie tolle Hunde.
+
+![Holzschnitt: Eine Schar bewaffneter Männer mit Spießen, Mistgabel, Dreschflegel und Äxten, darüber ein deutscher Titel mit der Jahreszahl 1525.](/bilder/luther-zwoelf-artikel.jpg "Titelblatt einer Flugschrift von 1525 über die Artikel der Bauernhaufen, die sich „zusammen verpflichtet“ haben. Es ist nicht der Druck der Zwölf Artikel. | Bild: Reproduktion aus Otto Henne am Rhyn, Kulturgeschichte des deutschen Volkes, 1897, über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Titelblatt_12_Artikel.jpg), [gemeinfrei](https://creativecommons.org/publicdomain/mark/1.0/deed.de), verkleinert.")
 
 Die Heere der Fürsten schlagen die Bauern nieder, bei Frankenhausen sterben Tausende. Dafür brauchen die Fürsten Luthers Erlaubnis nicht. Aber seine Schrift liest sich wie ihr Beifall. Im ganzen Reich sterben in diesem Jahr nach Schätzungen 70.000 Menschen oder mehr. Freunde drängen ihn zum Widerruf, und er nimmt kein Wort zurück.
 

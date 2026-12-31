@@ -14,7 +14,7 @@ zeit: "Von retuschierten Fotos bis zu erzeugten Bildern"
 region: ["Europa", "Welt"]
 farbe: "violett"
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-31
 erschienen: "2026-12-29"
 ---
 
@@ -45,6 +45,10 @@ Im April 2000 wies er die Klage ab. Irving hatte nach seinem Urteil die Belege v
 Manche Fälschungen entstehen vom ersten Buchstaben an. Im Frühjahr 1983 präsentierte das Magazin „Stern“ angebliche Tagebücher Adolf Hitlers. Nach wenigen Tagen Prüfung war klar, dass Papier, Bindung und Tinte zum großen Teil nicht aus der Kriegszeit stammen konnten. Die Archivare fanden sogar Fehler, die aus einem später gedruckten Buch abgeschrieben waren.
 
 Man kann auch etwas entfernen. Ein sowjetisches Foto zeigt Stalin mit drei Begleitern an einem Kanal. In einer späteren Fassung fehlt der Geheimdienstchef Jeschow, der inzwischen erschossen worden war. An seiner Stelle ist Wasser. Das Bild behauptet nun, so sei es gewesen.
+
+![Schwarzweißfoto: Stalin geht mit drei Begleitern an einem Kanal entlang, rechts neben ihm ein kleiner Mann in Uniform.](/bilder/deutung-kanal-original.jpg "Das ursprüngliche Foto vom April 1937. Rechts neben Stalin geht Nikolai Jeschow, der Chef des Geheimdienstes. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nikolai_Yezhov_with_Stalin_and_Molotov_along_the_Volga%E2%80%93Don_Canal,_original.jpg), gemeinfrei.")
+
+![Dasselbe Foto, aber rechts neben Stalin ist nur noch Wasser zu sehen.](/bilder/deutung-kanal-retusche.jpg "Dieselbe Aufnahme nach der Retusche: Jeschow ist verschwunden. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stalin_and_Molotov_along_the_Volga%E2%80%93Don_Canal,_Nikolai_Yezhov_removed.jpg), gemeinfrei.")
 
 Heute genügen wenige Wörter, um ein altes Foto zu erfinden. Die Gedenkstätte Auschwitz beschwerte sich 2025 über eine Seite, die neben echte Namen von Opfern erfundene Gesichter stellte. Die Namen stimmten, die Bilder nicht. Und wer solche Bilder kennt, zweifelt womöglich auch an den echten.
 

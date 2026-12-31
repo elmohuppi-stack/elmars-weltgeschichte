@@ -14,7 +14,7 @@ region: ["Vorderer Orient", "Afrika", "Asien"]
 farbe: "ocker"
 zeit: "Von etwa 9500 bis 1000 v. Chr."
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-31
 erschienen: 2026-12-29T12:00:00+01:00
 ---
 
@@ -32,6 +32,8 @@ So jagt niemand. Wer Wild erlegt, sucht die großen, ausgewachsenen Tiere. Tats�
 
 Äußerlich glichen die Tiere noch ganz den wilden Ziegen in den Bergen. Ihre Vermehrung wurde offenbar schon gelenkt. Sichtbar verändert hatten sich die Tiere aber kaum. Auf dem Boden lagen auch viele Knochen ungeborener und neugeborener Zicklein. Offenbar gab es Fehlgeburten, und viele Junge starben früh. Das Leben in der Herde hatte von Anfang an seinen Preis.
 
+![Eine wilde Ziege mit langen, nach hinten gebogenen Hörnern und dunklem Bart steht zwischen flechtenbewachsenen Felsen.](/bilder/dom-herde-bezoarziege.jpg "Ein Bock der Bezoarziege, der wilden Verwandten unserer Hausziege, heute in Armenien fotografiert. Die ersten gehaltenen Ziegen dürften kaum anders ausgesehen haben. | Foto: Alexander Malkhasyan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:6_Bezoar_Goat.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
+
 ## Ein Lamm für den Herbst
 
 Wie ein solcher Anfang aussehen konnte, zeigt die Siedlung Aşıklı Höyük in Zentralanatolien. Ihre Bewohner jagten, fischten und sammelten. Im Frühjahr fingen sie außerdem junge Wildschafe und Wildziegen, zogen sie zwischen den Häusern auf und schlachteten sie Monate später. Fleisch ließ sich nicht kühlen. Ein lebendes Tier hielt sich von selbst frisch.
@@ -43,6 +45,8 @@ Beim Rind war der Anfang anscheinend enger. Sein Vorfahr, der Auerochse, war ein
 ## Milch, Zugkraft und eine neue Art von Reichtum
 
 Zunächst war die Herde ein Fleischvorrat. Aber ein lebendes Tier gibt Jahr für Jahr etwas her. In Tonscherben aus dem Vorderen Orient und Südosteuropa steckt noch heute Milchfett. Gemolken wurde also schon im siebten Jahrtausend vor unserer Zeit. Frische Milch vertrugen die meisten Erwachsenen damals vermutlich nicht. Käse oder Joghurt könnten ein Ausweg gewesen sein.
+
+![Steinfries mit hellen Figuren auf dunklem Grund: Rechts hockt ein Mann hinter einer Kuh und melkt, in der Mitte steht ein Schilfbau mit Kälbern, links hantieren Männer mit Gefäßen.](/bilder/dom-herde-ubaid-melken.jpg "Fries vom Tempel der Göttin Ninhursag in Tell al-Ubaid im Irak, 2800 bis 2600 v. Chr.: Melken und Verarbeiten der Milch. Er ist Jahrtausende jünger als die ältesten Spuren von Milchfett. | Foto: Osama Shukir Muhammed Amin, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sumerian_scene,_milking_cows_and_making_dairy_products._From_the_facade_of_the_Temple_of_Ninhursag_at_Tell_al-%27Ubaid,_Iraq,_2800-2600_BCE._Iraq_Museum.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), verkleinert.")
 
 Auch Rinderknochen erzählen von Arbeit. Auf dem Westbalkan tragen sie leichte Spuren des Ziehens. Pflug und Wagen erscheinen erst deutlich später. Wildschafe tragen ein haariges Fell. Erst unter Menschenhand entstand bei ihren Nachkommen das wollige Vlies.
 

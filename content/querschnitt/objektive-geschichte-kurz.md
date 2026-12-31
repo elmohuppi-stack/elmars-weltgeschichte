@@ -15,7 +15,7 @@ region: ["Europa"]
 farbe: "blau"
 related: ["die-idee-vom-untergang", "gesetze-des-zerfalls"]
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-31
 erschienen: "2026-12-29"
 ---
 
@@ -28,6 +28,8 @@ Ist Objektivität in der Geschichtsschreibung ein Ziel, ein Verfahren oder eine 
 Im Frühjahr 1964 strich das Auswärtige Amt einem Professor die Reise. Der Hamburger Historiker Fritz Fischer sollte in den Vereinigten Staaten über den Ersten Weltkrieg vortragen, das Geld war schon zugesagt. Dann wurde bekannt, dass sein Freiburger Kollege Gerhard Ritter beim Außenminister vorstellig geworden war.
 
 Der Anlass war ein Krieg, der ein halbes Jahrhundert zurücklag. Beide Männer hatten jahrelang Akten gelesen. Fischer erkannte darin eine deutsche Führung, die den großen Krieg in Kauf nahm und weit reichende Ziele verfolgte. Ritter erkannte eine Politik, die sich im Grunde verteidigen wollte. Wenn zwei Kenner aus denselben Jahren zwei verschiedene Länder lesen, was ist dann die Wahrheit über 1914? Und gibt es überhaupt eine?
+
+![Uniformierte zerren auf einer Straße einen Mann in ein Gebäude.](/bilder/objektiv-sarajevo.jpg "Sarajevo, 28. Juni 1914. Das Foto gilt oft als Verhaftung des Attentäters Gavrilo Princip; mehrere Forscher meinen, es zeige den Passanten Ferdinand Behr. Auch Bildunterschriften wollen geprüft sein. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ferdinand_Behr_arrested_in_Sarajevo_1914.jpg), gemeinfrei.")
 
 ## Ein Papier, das bald jeder kannte
 

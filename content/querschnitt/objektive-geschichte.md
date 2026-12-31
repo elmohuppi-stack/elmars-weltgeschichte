@@ -15,7 +15,7 @@ region: ["Europa"]
 farbe: "blau"
 related: ["die-idee-vom-untergang", "gesetze-des-zerfalls"]
 created: "2026-12-29"
-updated: "2026-12-29"
+updated: 2026-12-31
 erschienen: "2026-12-29"
 fragen:
   - frage: "Warum kommen Fischer und Clark zu so verschiedenen Bildern von 1914?"
@@ -107,6 +107,8 @@ Wer hat recht? Und wenn kluge, redliche Fachleute dieselben Ereignisse so versch
 
 Die Ereignisse selbst sind rasch erzählt. Am 28. Juni 1914 erschoss ein junger bosnischer Serbe in Sarajevo den österreichischen Thronfolger Franz Ferdinand und dessen Frau. Wien machte Serbien verantwortlich und holte sich in Berlin die Zusage der Unterstützung. Am 23. Juli übergab Österreich-Ungarn in Belgrad ein Ultimatum, das fast unannehmbar war. Fünf Tage später erklärte es Serbien den Krieg.
 
+![Uniformierte zerren auf einer Straße einen Mann in ein Gebäude.](/bilder/objektiv-sarajevo.jpg "Sarajevo, 28. Juni 1914. Das Foto gilt oft als Verhaftung des Attentäters Gavrilo Princip; mehrere Forscher meinen, es zeige den Passanten Ferdinand Behr. Auch Bildunterschriften wollen geprüft sein. | Bild: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ferdinand_Behr_arrested_in_Sarajevo_1914.jpg), gemeinfrei.")
+
 Nun griffen die Bündnisse ineinander. Russland stellte sich hinter Serbien und befahl am 30. Juli die allgemeine Mobilmachung. Deutschland erklärte Russland am 1. August den Krieg und Frankreich zwei Tage darauf. Als deutsche Truppen in das neutrale Belgien einmarschierten, trat am 4. August Großbritannien in den Krieg ein. Zwischen den Schüssen und dem Weltkrieg lagen fünf Wochen.
 
 Über diese Daten streitet niemand ernsthaft. Sie stehen in Telegrammen, Protokollen und Zeitungen. Gestritten wird darüber, was sie verbindet. War der österreichische Schritt ohne die deutsche Zusage denkbar? Hätte Berlin in Wien bremsen können, und wollte es das? War die russische Mobilmachung eine Antwort oder ein Auslöser? Schon die Wortwahl legt eine Antwort nahe. Wer schreibt, die Mächte seien in den Krieg „geschlittert“, erzählt etwas anderes als jemand, der schreibt, eine Regierung habe ihn „entfesselt“.
@@ -176,6 +178,8 @@ An diesem Fall lässt sich viel ablesen. Die Quelle selbst hat eine Geschichte: 
 Dass solche Fragen überhaupt als Skandal gelten konnten, hat mit einem Versprechen zu tun, das die Geschichtswissenschaft im 19. Jahrhundert gegeben hatte. 1824 schrieb der junge Historiker Leopold Ranke in der Vorrede zu seinem ersten großen Werk, er wolle „blos zeigen, wie es eigentlich gewesen“. Später äußerte er den Wunsch, sein Selbst gleichsam auszulöschen und nur die Dinge reden zu lassen.
 
 Der Satz klingt bescheiden. Er wandte sich gegen eine Geschichtsschreibung, die belehren und richten wollte, und verlangte, zuerst hinzusehen. In ihm steckt aber auch ein großer Anspruch. Wer das eigene Selbst auslöschen kann, sieht von keinem Standpunkt aus. Und wer genug Quellen sammelt, sollte der Wahrheit immer näher kommen.
+
+![Gemälde eines alten Mannes mit grauem Haar, schwarzem Rock und Orden.](/bilder/objektiv-ranke.jpg "Leopold von Ranke in höherem Alter, nach einem Gemälde von Julius Schrader, 1875. | Bild: Adolf Jebens nach Julius Schrader, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jebens,_Adolf_-_Leopold_von_Ranke_%28detail%29_-_1875.jpg), gemeinfrei.")
 
 Aus diesem Anspruch entstand viel Gutes. Akten lesen, Überlieferungen vergleichen, Fälschungen entlarven: Dieses Handwerk trägt die Forschung bis heute, auch Fischers Archivarbeit. Nur lässt sich aus dem Handwerk nicht folgern, dass die Dinge von allein reden. Irgendjemand muss fragen, welche Dinge.
 
