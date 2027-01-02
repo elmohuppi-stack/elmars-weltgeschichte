@@ -15,7 +15,7 @@ zeit: "1979 bis Anfang 2027"
 farbe: "blau"
 created: "2027-01-02"
 updated: "2027-01-02"
-erschienen: 2027-01-02T16:00:00+01:00
+erschienen: 2027-01-02T15:12:00+01:00
 related: ["meinung-assange-und-snowden", "wer-kontrolliert-die-kontrolleure", "regieren-mit-maschinen"]
 fragen:
   - frage: "Was macht die Software von Palantir eigentlich?"

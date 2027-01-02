@@ -15,7 +15,7 @@ zeit: "2020 bis Anfang 2027"
 farbe: "blau"
 created: "2027-01-02"
 updated: "2027-01-02"
-erschienen: 2027-01-03T09:00:00+01:00
+erschienen: 2027-01-02T15:36:00+01:00
 related: ["netz-ware", "netz-geflecht", "meinung-mittel-und-abwehr"]
 fragen:
   - frage: "Was entscheidet, was ich sehe?"

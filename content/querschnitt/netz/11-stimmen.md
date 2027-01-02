@@ -15,7 +15,7 @@ zeit: "2013 bis Anfang 2027"
 farbe: "blau"
 created: "2027-01-02"
 updated: "2027-01-02"
-erschienen: 2027-01-03T10:00:00+01:00
+erschienen: 2027-01-02T15:40:00+01:00
 related: ["netz-strom", "netz-geflecht", "meinung-china-und-russland"]
 fragen:
   - frage: "Was war die Internet Research Agency?"

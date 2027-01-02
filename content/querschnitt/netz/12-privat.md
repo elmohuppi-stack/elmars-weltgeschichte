@@ -15,7 +15,7 @@ zeit: "1983 bis Anfang 2027"
 farbe: "blau"
 created: "2027-01-02"
 updated: "2027-01-02"
-erschienen: 2027-01-03T12:00:00+01:00
+erschienen: 2027-01-02T15:44:00+01:00
 related: ["netz-freiheit", "netz-palantir", "wer-kontrolliert-die-kontrolleure"]
 fragen:
   - frage: "Gibt es ein Recht auf Privatheit?"

@@ -15,7 +15,7 @@ zeit: "2005 bis Anfang 2027"
 farbe: "blau"
 created: "2027-01-02"
 updated: "2027-01-02"
-erschienen: 2027-01-02T23:00:00+01:00
+erschienen: 2027-01-02T15:24:00+01:00
 related: ["regieren-mit-maschinen", "netz-palantir"]
 fragen:
   - frage: "Was geschah in den Niederlanden?"

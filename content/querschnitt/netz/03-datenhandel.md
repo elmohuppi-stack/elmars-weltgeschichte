@@ -15,7 +15,7 @@ zeit: "2016 bis Anfang 2027"
 farbe: "blau"
 created: "2027-01-02"
 updated: "2027-01-02"
-erschienen: 2027-01-02T17:00:00+01:00
+erschienen: 2027-01-02T15:08:00+01:00
 related: ["netz-palantir", "meinung-assange-und-snowden", "pc-netz-telefon"]
 fragen:
   - frage: "Wie kommen Standortdaten aus meinem Telefon zu Händlern?"

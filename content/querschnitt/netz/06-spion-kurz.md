@@ -15,7 +15,7 @@ zeit: "2007 bis Anfang 2027"
 farbe: "blau"
 created: "2027-01-02"
 updated: "2027-01-02"
-erschienen: 2027-01-02T21:00:00+01:00
+erschienen: 2027-01-02T15:20:00+01:00
 related: ["netz-palantir"]
 ---
 
