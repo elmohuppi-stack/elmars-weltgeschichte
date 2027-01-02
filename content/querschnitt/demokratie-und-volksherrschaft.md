@@ -3,7 +3,7 @@ title: "Herrscht das Volk? Was von der Volksherrschaft in unseren Demokratien ü
 slug: "demokratie-und-volksherrschaft"
 status: veroeffentlicht
 meinung: true
-summary: "Demokratie heißt Volksherrschaft. Doch das Volk wählt meist nur, wer an seiner Stelle herrscht, und auch dabei reden Parteien, Geld, Gerichte und Märkte mit. Ein kritischer Blick auf die gelebte Demokratie, und was für sie spricht."
+summary: "Demokratie heißt Volksherrschaft. Doch das Volk wählt meist nur ein Gesamtpaket und die Leute, die an seiner Stelle herrschen, und auch dabei reden Parteien, Geld, Gerichte und Märkte mit. Ein kritischer Blick auf die gelebte Demokratie, und was für sie spricht."
 topic: "demokratie-und-volksherrschaft"
 edition: "lang"
 topics: ["Demokratie", "Volkssouveränität", "Repräsentation", "Parteien", "Lobbyismus", "Volksentscheid"]
@@ -25,6 +25,9 @@ fragen:
   - frage: "Was entscheidet der Wähler wirklich?"
     abschnitt: "Ein Kreuz für hundert Fragen"
     antwort: "Wer ins Parlament kommt und damit grob, welche Mehrheiten möglich sind. Über einzelne Sachfragen entscheidet er nicht, und an Wahlversprechen ist niemand rechtlich gebunden."
+  - frage: "Kann eine Partei gewinnen, obwohl die Mehrheit ihre Positionen ablehnt?"
+    abschnitt: "Die Mehrheit, die keiner wollte"
+    antwort: "Ja, rechnerisch sogar in jeder einzelnen Sachfrage. Das heißt Ostrogorski-Paradox. Wie oft es in dieser scharfen Form vorkommt, ist schwer zu sagen."
   - frage: "Wer bestimmt, wer überhaupt zur Wahl steht?"
     abschnitt: "Wer auf dem Zettel steht"
     antwort: "Vor allem Parteien. Ihre Mitglieder sind rund zwei Prozent der Wahlberechtigten, und an der Aufstellung der Kandidaten wirkt nur ein Teil von ihnen mit."
@@ -53,6 +56,11 @@ stationen:
     titel: "Madison gegen die reine Demokratie"
     abschnitt: "Die Erfinder wollten etwas anderes"
     text: "Gewählte Vertreter sollen die Ansichten des Volkes filtern."
+  - jahr: 1902
+    wann: "1902"
+    titel: "Ostrogorski gegen die Allzweckpartei"
+    abschnitt: "Die Mehrheit, die keiner wollte"
+    text: "Er will Bündnisse für einzelne Fragen statt Parteien für alles."
   - jahr: 1911
     wann: "1911"
     titel: "Michels untersucht die Parteien"
@@ -189,6 +197,40 @@ Die Schuldenbremse vom März 2025 zeigt, wie weit sich der Auftrag verschieben k
 Anderswo geht es noch weiter. In Frankreich brachte die Regierung im März 2023 die Rente mit 64 Jahren durch, ohne die Nationalversammlung abschließend abstimmen zu lassen. Die Verfassung erlaubt das in Artikel 49 Absatz 3: Das Gesetz gilt als angenommen, wenn die Abgeordneten die Regierung nicht stürzen. Zum Sturz [fehlten neun Stimmen](https://lcp.fr/actualites/motions-de-censure-le-gouvernement-reste-en-place-a-9-voix-pres-la-reforme-des-retraites). Monatelang hatten große Teile der Bevölkerung dagegen protestiert. Auch das war verfassungsgemäß.
 
 Man kann einwenden, dass der Wähler am Ende trotzdem Macht hat: Er kann die Regierung beim nächsten Mal abwählen. Das ist richtig und wird noch wichtig. Aber eine Abrechnung nach vier Jahren ist etwas anderes als eine Entscheidung. Sie trifft immer das ganze Paket, und sie kommt, wenn das Gesetz längst wirkt.
+
+## Die Mehrheit, die keiner wollte
+
+Viele kennen das Gefühl in der Wahlkabine. Bei den Steuern liegt einem die eine Partei näher, bei der Außenpolitik die andere, und die Rentenpläne beider hält man für falsch. Am Ende wählt man nicht, was man will, sondern was man am wenigsten schlimm findet. Das ist kein Fehler einzelner Parteien. Auch zwanzig Parteien könnten nicht jede Mischung von Meinungen anbieten. Bei nur zehn Fragen, die man mit Ja oder Nein beantworten kann, gibt es schon mehr als tausend mögliche Programme.
+
+Das Bündel kann noch Schlimmeres. Nehmen wir, als reines Gedankenspiel, fünf Wähler und zwei Parteien, A und B. Gestritten wird über Steuern, Rente und Außenpolitik. Jeder wählt die Partei, mit der er in mindestens zwei der drei Fragen übereinstimmt.
+
+| Wähler | Steuern | Rente | Außenpolitik | wählt |
+|---|---|---|---|---|
+| Erster | A | A | B | A |
+| Zweiter | A | B | A | A |
+| Dritter | B | A | A | A |
+| Vierter | B | B | B | B |
+| Fünfter | B | B | B | B |
+
+Partei A gewinnt die Wahl mit drei zu zwei Stimmen. Zählt man aber jede Frage einzeln, liegt überall B vorn, ebenfalls mit drei zu zwei. Bei den Steuern will eine Mehrheit B, bei der Rente auch, in der Außenpolitik ebenso. Regieren wird trotzdem A, mit einem Programm, das in jedem einzelnen Punkt die Minderheit vertritt. Niemand hat betrogen, niemand hat falsch gezählt.
+
+Die Politikwissenschaftler Douglas Rae und Hans Daudt gaben diesem Widerspruch 1976 den Namen [Ostrogorski-Paradox](https://link.springer.com/article/10.1007/BF00132611). Moisei Ostrogorski, ein russischer Gelehrter, hatte 1902 ein großes Werk über die Parteien in England und Amerika veröffentlicht. Er hielt die dauerhafte Partei, die alles zugleich vertreten will, für den Grundfehler. An ihre Stelle wollte er Bündnisse setzen, die sich für eine einzige Frage bilden und danach wieder auflösen.
+
+Wie oft das Paradox in seiner schärfsten Form wirklich vorkommt, lässt sich schwer sagen. Meist stimmen Wahlergebnis und Mehrheitsmeinung in vielen Punkten überein. Aber aus dem Wahlergebnis allein kann man nie ablesen, in welchen. Wenn eine Regierung erklärt, der Wähler habe ihr für jedes Vorhaben den Auftrag gegeben, behauptet sie etwas, das der Stimmzettel nicht hergibt.
+
+## Jede Frage einzeln
+
+Warum also nicht zu jeder Frage einzeln abstimmen? Lange lautete die Antwort: Man kann nicht Millionen Menschen ständig zur Urne rufen. Technisch trägt dieses Argument immer weniger. Die anderen Einwände bleiben.
+
+Niemand hat Zeit, sich in jedes Gesetz einzulesen. Darauf antwortet eine Idee, die unter dem Namen Liquid Democracy bekannt wurde, auf Deutsch etwa flüssige Demokratie. Jeder darf über jede Sache selbst abstimmen. Wer nicht will, überträgt seine Stimme an jemanden, dem er vertraut, und zwar je nach Thema an verschiedene Leute. Die Steuern vielleicht an eine Steuerberaterin aus dem Bekanntenkreis, die Gesundheit an einen Arzt. Die Übertragung lässt sich jederzeit zurücknehmen. Das ist immer noch Vertretung, aber ohne Bündel und ohne vier Jahre Bindung.
+
+In Deutschland hat die Piratenpartei so etwas mit einem Programm namens LiquidFeedback ausprobiert. Eine Forschergruppe um Christoph Kling [wertete die Daten der Jahre 2009 bis 2013 aus](https://arxiv.org/abs/1503.07723). Bei einigen Mitgliedern sammelten sich sehr viele übertragene Stimmen, sie hatten damit rechnerisch große Macht. Genutzt haben sie diese meist nicht gegen die anderen, sondern sie stimmten überwiegend mit der Mehrheit. Das war freilich eine kleine, technikbegeisterte Partei, kein Staat. Ob eine geheime Wahl, Schutz vor Stimmenkauf und Überprüfbarkeit im Großen zugleich gelingen, ist offen.
+
+Näher an der Wirklichkeit ist die Schweiz. Dort gibt es ein Parlament und Parteien, aber 50.000 Unterschriften innerhalb von hundert Tagen genügen, um ein neues Gesetz [vor das Volk zu bringen](https://www.ch.ch/de/demokratie/politische-rechte/fakultatives-referendum/). Mit 100.000 Unterschriften kann man eine [Änderung der Verfassung](https://www.ch.ch/de/demokratie/politische-rechte/volksinitiative/) zur Abstimmung stellen. Man wird nicht zu allem gefragt, kann aber einzelne Stücke aus dem Paket herauslösen.
+
+Auch die Einzelabstimmung hat ihre Tücken. Fragen hängen zusammen. Eine Mehrheit kann niedrigere Steuern wollen, eine andere Mehrheit höhere Renten, eine dritte keine neuen Schulden. Alle drei Beschlüsse zugleich gehen womöglich nicht auf. Irgendwer muss rechnen und abwägen, und wer das tut, hat wieder Macht. Und niemand bekommt bei hundert Abstimmungen hundertmal recht. In manchen Fragen wird jeder überstimmt.
+
+Der Unterschied ist trotzdem groß. Wer in der Sachfrage unterliegt, weiß, dass die anderen mehr waren. Wer das Paket wählen muss, erfährt nie, ob sie es waren. Mit Vertretern, die alles auf einmal und für Jahre bekommen, ist dieses Problem nicht zu lösen. Lösen ließe es sich nur, wenn man die Vertretung aufschnürt oder für einzelne Fragen umgeht.
 
 ## Wer auf dem Zettel steht
 
@@ -330,7 +372,7 @@ Wer trotzdem näher an das Wort heranwill, hat Vorschläge. Keiner ist ein Wunde
 
 Gegen den engen Filter der Parteien helfen offene Vorwahlen oder Listen, auf denen Wähler einzelne Personen nach oben setzen können. In vielen Kommunen und manchen Ländern gibt es das schon.
 
-Gegen das Paket helfen Volksentscheide, wenn sie verbindlich sind, klare Fragen stellen und die Geldgeber der Kampagnen offenlegen. Eine Beteiligungsschwelle kann verhindern, dass wenige Aktive für alle entscheiden.
+Gegen das Paket helfen übertragbare Stimmen nach Themen und vor allem Volksentscheide, wenn sie verbindlich sind, klare Fragen stellen und die Geldgeber der Kampagnen offenlegen. Eine Beteiligungsschwelle kann verhindern, dass wenige Aktive für alle entscheiden.
 
 Gegen die Auswahl der immer Gleichen hilft das Los. In Irland berieten 99 ausgeloste Menschen über das Abtreibungsverbot, bevor das Volk abstimmte. Ostbelgien hat einem ausgelosten Rat einen festen Platz neben dem Parlament gegeben. Ob Regierungen solchen Räten auch folgen, wenn es unbequem wird, zeigt sich erst dann. Frankreichs Klimakonvent erlebte, wie viele seiner Vorschläge auf dem Weg ins Gesetz verändert oder gestrichen wurden. Davon erzählt [Das Los und die Bürgerräte](/artikel/buergerraete-und-losverfahren/).
 
@@ -342,7 +384,7 @@ Jeder Vorschlag hat Kosten. Volksentscheide können Minderheiten treffen. Ausgel
 
 ## Der Name und die Sache
 
-Zurück in den März 2025. Ein abgewähltes Parlament änderte mit großer Mehrheit die Verfassung, rechtmäßig und in wenigen Tagen. Das Volk hatte gewählt, und entschieden haben andere.
+Zurück in den März 2025. Ein abgewähltes Parlament änderte mit großer Mehrheit die Verfassung, rechtmäßig und in wenigen Tagen. Das Volk hatte gewählt, und entschieden haben andere. Und selbst bei der Wahl konnte niemand sagen, was er zu Renten, Steuern oder Krieg im Einzelnen wollte.
 
 Meine Einschätzung lautet: Unsere Ordnungen sind keine Volksherrschaft. Sie sind Wahlherrschaft mit Widerspruchsrecht. Gewählte Wenige herrschen, eingehegt von Gerichten, Verträgen und Märkten. Vorausgewählt werden sie von noch Wenigeren, und Gehör finden manche Bürger leichter als andere. Das Volk kann die Regierenden auswechseln, reden, klagen, demonstrieren und sich organisieren. Das ist viel, und Millionen Menschen in der Geschichte haben dafür alles gewagt. Es ist trotzdem weniger, als der Name verspricht.
 
@@ -371,6 +413,9 @@ Gefährlich ist eher das Schweigen über den Abstand. Wer den Menschen erzählt,
 - C. Wright Mills: The Power Elite, 1956.
 - Maxwell McCombs, Donald Shaw: The Agenda-Setting Function of Mass Media, Public Opinion Quarterly, 1972.
 - Robert A. Dahl: Polyarchy, 1971.
+- Moisei Ostrogorski: Democracy and the Organization of Political Parties, 1902.
+- Douglas Rae, Hans Daudt: The Ostrogorski Paradox, European Journal of Political Research, 1976.
+- Christoph Kling und andere: Voting Behaviour and Power in Online Democracy, 2015.
 - Kenneth Arrow: Social Choice and Individual Values, 1951.
 - Christopher Achen, Larry Bartels: Democracy for Realists, 2016.
 - Hélène Landemore: Open Democracy, 2020.
@@ -396,4 +441,5 @@ Gefährlich ist eher das Schweigen über den Abstand. Wer den Menschen erzählt,
 - Die Beteiligung in Hamburg nach Stadtteilen stammt aus einer Analyse der Rosa-Luxemburg-Stiftung; Einzelwerte sind nicht geprüft.
 - Aus allgemeinem Wissen, ohne eigene Prüfung: Lincoln, Liz Truss, Scharpf, US-Wahlen 2000 und 2016, die soziale Zusammensetzung des Bundestags, fehlende Obergrenze für Parteispenden, Vorschläge zum irischen und französischen Bürgerrat (siehe die verlinkten Artikel).
 - Ebenfalls aus allgemeinem Wissen, ohne eigene Prüfung: Tagegeld, Kleroterion und Ämterregeln in Athen, Wahlrechtsgeschichte, Mosca, Pareto und Mills, McCombs und Shaw, Musk 2025, Brexit, Weimarer Volksentscheide.
+- Das Zahlenbeispiel zum Ostrogorski-Paradox ist selbst gebaut. Rae und Daudt sowie Kling sind nur über Auszüge erschlossen, Ostrogorskis Reformvorschlag aus allgemeinem Wissen.
 - Es fehlt der Blick auf Demokratien außerhalb Europas und Nordamerikas, etwa Indien oder Lateinamerika, und Medien und soziale Netzwerke werden nur knapp behandelt.
