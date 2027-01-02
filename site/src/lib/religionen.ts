@@ -920,6 +920,35 @@ export const DENKEN: Reihe[] = [
     ],
     wirkung: ['wer-kontrolliert-die-kontrolleure'],
   },
+  {
+    slug: 'der-durchsichtige-buerger', titel: 'Der durchsichtige Bürger', leittitel: 'Wer uns im Netz sieht, sortiert und lenkt',
+    wirkungTitel: 'Wo die Reihe anschließt',
+    text: 'Wer sammelt unsere Spuren, wer verbindet sie, wer entscheidet, was wir sehen, und was davon ist belegt?',
+    bild: '/bilder/netz-spion-telefon.jpg', zeit: '1964 bis heute', von: 1964,
+    gruppen: [
+      { titel: 'Wie es dazu kam', teile: [
+        { topic: 'netz-freiheit', titel: 'Das Netz ohne Mitte', zeit: '1964 – heute', text: 'Vom freien Netz zu neuen Engstellen.' },
+        { topic: 'netz-ware', titel: 'Du bist die Ware', zeit: '2000 – heute', text: 'Wie Werbung das Netz bezahlt.' },
+        { topic: 'netz-datenhandel', titel: 'Standort zu verkaufen', zeit: '2016 – heute', text: 'Was Datenhändler über Wege wissen.' },
+      ] },
+      { titel: 'Der sehende Staat', teile: [
+        { topic: 'netz-palantir', titel: 'Palantir', zeit: '1979 – heute', text: 'Wenn aus verstreuten Akten ein Bild wird.' },
+        { topic: 'netz-gesicht', titel: 'Das Gesicht als Ausweis', zeit: '2017 – heute', text: 'Gesichtserkennung und das Ende der Anonymität.' },
+        { topic: 'netz-spion', titel: 'Der Spion in der Tasche', zeit: '2007 – heute', text: 'Trojaner und Chatkontrolle.' },
+        { topic: 'netz-aussortiert', titel: 'Vom Programm aussortiert', zeit: '2005 – heute', text: 'Wenn Software über Menschen urteilt.' },
+      ] },
+      { titel: 'Wer lenkt die Rede?', teile: [
+        { topic: 'netz-pandemie', titel: 'Die Pandemie als Probefall', zeit: '2020 – heute', text: 'Wer befahl, löschte, meldete und verdiente.' },
+        { topic: 'netz-geflecht', titel: 'Das Geflecht', zeit: '2017 – heute', text: 'Wer im Netz Rede sortiert.' },
+        { topic: 'netz-strom', titel: 'Der endlose Strom', zeit: '2020 – heute', text: 'Was Empfehlungen mit uns tun.' },
+        { topic: 'netz-stimmen', titel: 'Erfundene Stimmen', zeit: '2013 – heute', text: 'Trolle, Fälschungen und eine aufgehobene Wahl.' },
+      ] },
+      { titel: 'Was bleibt', teile: [
+        { topic: 'netz-privat', titel: 'Wie viel bleibt privat?', zeit: '1983 – heute', text: 'Rechte, Gegenrede und eigene Schritte.' },
+      ] },
+    ],
+    wirkung: ['wer-kontrolliert-die-kontrolleure', 'regieren-mit-maschinen', 'pc-netz-telefon', 'corona-vertrauenskrise'],
+  },
 ];
 
 /** Mensch & Welt: wie Menschen lebten, was sie erfanden und wie sie die Welt kennenlernten. */
